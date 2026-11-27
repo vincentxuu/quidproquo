@@ -42,6 +42,8 @@ const reviewed = work.rating > 0;
 const hasVerdict = reviewed || Boolean(work.oneLiner || work.review) || watches.length > 0;
 const deepScenes = work.deep.scenes ?? [];
 const deepCharacters = work.deep.characters ?? [];
+const quotes = work.quotes ?? [];
+const famousScenes = work.famousScenes ?? [];
 // 場景：站主寫了看法的在前，其餘 favoriteScenes 補在後面
 const sceneList = [
   ...deepScenes,
@@ -55,8 +57,18 @@ const sectionNo = () => String(++sectionCount).padStart(2, '0');
 // 站主挑的角色：用角色名對上演員牆
 const picked = new Map(deepCharacters.map((c) => [c.name, c]));
 const cast = meta?.cast ?? [];
-const themes = meta?.themes ?? [];
-const themeLabel = { op: 'OP', ed: 'ED' } as const;
+// 電影／戲劇的配樂是站主手填，動漫的 OP/ED 由腳本產生；兩者在同一個 Soundtrack 區呈現
+const filmThemes: ThemeSong[] = (work.soundtrack ?? []).map((track) => ({
+  type: 'op',
+  label: track.kind === 'score' ? '配樂' : track.kind === 'insert' ? '插曲' : '主題曲',
+  title: track.title,
+  artist: track.artist ?? null,
+  episodes: null,
+  spotify: track.spotify ?? null,
+}));
+const themes = [...(meta?.themes ?? []), ...filmThemes];
+const themeLabel = (t: ThemeSong) => t.label ?? (t.type === 'op' ? 'OP' : 'ED');
+const themeKinds = [...new Set(themes.map(themeLabel))];
 // 主題曲多時（例如每集換 ED）先列前幾首，其餘收合
 const THEME_VISIBLE = 4;
 // MAL 的集數：「1-13」→ 第 1-13 集；「14-」（播到最後）→ 第 14 集起
@@ -256,7 +268,90 @@ const sources = meta ? (Object.entries(meta.source) as [keyof typeof sourceLabel
         </section>
       )}
 
-      <!-- 6. 主題曲：唱片封套＋曲目表（依季分組；按了才載入 YouTube／Spotify 播放器） -->
+      <!-- 6. 名場面：客觀代表場景，沿用場景橫列样式 -->
+      {famousScenes.length > 0 && (
+        <section class="work-band">
+          <div class="collection-section-header">
+            <span class="collection-section-no">{sectionNo()}</span>
+            <h2>名場面</h2>
+            <span class="collection-section-count">{famousScenes.length} 幕</span>
+          </div>
+          <ol class="work-scenes work-scenes--famous">
+            {famousScenes.map((scene, i) => {
+              const sourceLink = scene.source && (
+                <p class="work-source"><a href={scene.source.url} target="_blank" rel="noopener noreferrer">來源：{scene.source.label}</a></p>
+              );
+              return (
+                <li class="work-scene">
+                  <span class="work-scene-no" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                  <div class="work-scene-body">
+                    {scene.ref && <span class="work-scene-ref">{scene.ref}</span>}
+                    {scene.spoiler ? (
+                      <details class="work-spoiler">
+                        <summary>有雷，點開看「{scene.title}」</summary>
+                        <p class="work-scene-title">{scene.title}</p>
+                        {scene.take && <p class="work-scene-take">{scene.take}</p>}
+                        {sourceLink}
+                      </details>
+                    ) : (
+                      <>
+                        <p class="work-scene-title">{scene.title}</p>
+                        {scene.take && <p class="work-scene-take">{scene.take}</p>}
+                        {sourceLink}
+                      </>
+                    )}
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      )}
+
+      <!-- 7. 金句：語錄卡片 -->
+      {quotes.length > 0 && (
+        <section class="work-band">
+          <div class="collection-section-header">
+            <span class="collection-section-no">{sectionNo()}</span>
+            <h2>金句</h2>
+            <span class="collection-section-count">{quotes.length} 句</span>
+          </div>
+          <ul class="work-quotes">
+            {quotes.map((q) => {
+              const quoteBlock = (
+                <blockquote class="work-quote-text">
+                  <p>{q.text}</p>
+                  <footer>
+                    <cite>— {q.speaker}</cite>
+                    {q.ref && <span class="work-quote-ref">{q.ref}</span>}
+                  </footer>
+                </blockquote>
+              );
+              const sourceLink = q.source && (
+                <p class="work-source"><a href={q.source.url} target="_blank" rel="noopener noreferrer">來源：{q.source.label}</a></p>
+              );
+              return (
+                <li class="work-quote">
+                  {q.spoiler ? (
+                    <details class="work-spoiler">
+                      <summary>有雷，點開看這句金句</summary>
+                      {quoteBlock}
+                      {sourceLink}
+                    </details>
+                  ) : (
+                    <>
+                      {quoteBlock}
+                      {sourceLink}
+                    </>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+
+      <!-- 8. 主題曲：唱片封套＋曲目表（依季分組；按了才載入 YouTube／Spotify 播放器） -->
       {themes.length > 0 && (
         <section class="work-band">
           <div class="collection-section-header">
@@ -272,7 +367,7 @@ const sources = meta ? (Object.entries(meta.source) as [keyof typeof sourceLabel
               <p class="soundtrack-label">Soundtrack</p>
               <p class="soundtrack-title">{work.title}</p>
               <p class="soundtrack-meta">
-                {themeGroups.length > 1 && `${themeGroups.length} 季 · `}OP {themes.filter((t) => t.type === 'op').length} · ED {themes.filter((t) => t.type === 'ed').length}
+                {themeGroups.length > 1 && `${themeGroups.length} 季 · `}{themeKinds.map((k) => `${k} ${themes.filter((t) => themeLabel(t) === k).length}`).join(' · ')}
               </p>
               {videoCount > 0 && <p class="soundtrack-note">{videoCount} 首可在頁面上直接播放</p>}
             </div>
@@ -289,7 +384,7 @@ const sources = meta ? (Object.entries(meta.source) as [keyof typeof sourceLabel
                           <span class="theme-no">{String(offset + i + 1).padStart(2, '0')}</span>
                           <span class="theme-text">
                             <b>{t.title}</b>
-                            <small><span class="theme-type">{themeLabel[t.type]}</span>{reused && <span class="theme-reused">沿用 {reused.year}</span>}{t.artist}{t.episodes && ` · ${formatEpisodes(t.episodes)}`}</small>
+                            <small><span class="theme-type">{themeLabel(t)}</span>{reused && <span class="theme-reused">沿用 {reused.year}</span>}{t.artist}{t.episodes && ` · ${formatEpisodes(t.episodes)}`}</small>
                           </span>
                           <span class="theme-actions">
                             {video && (
@@ -357,7 +452,7 @@ const sources = meta ? (Object.entries(meta.source) as [keyof typeof sourceLabel
         </section>
       )}
 
-      <!-- 7. 同類型（橫向捲動）＋ 上下部 -->
+      <!-- 9. 同類型（橫向捲動）＋ 上下部 -->
       {sameType.length > 0 && (
         <section class="work-related">
           <div class="collection-section-header">
