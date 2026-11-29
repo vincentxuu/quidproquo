@@ -1,5 +1,6 @@
 // astro.config.mjs
 import { defineConfig } from 'astro/config';
+import { execFileSync } from 'node:child_process';
 import { unified } from '@astrojs/markdown-remark';
 import cloudflare from '@astrojs/cloudflare';
 import mdx from '@astrojs/mdx';
@@ -418,8 +419,16 @@ export default defineConfig({
     sitemap({
       filter: isPublicSitemapPage,
     }),
-    // Pagefind moved out of astro:build:done into scripts/postbuild.mjs so it
-    // can run alongside the other postbuild work instead of blocking it.
+    {
+      name: 'pagefind',
+      hooks: {
+        'astro:build:done': async ({ dir }) => {
+          execFileSync('pnpm', ['exec', 'pagefind', '--site', dir.pathname, '--glob', 'posts/**/*.html'], {
+            stdio: 'inherit',
+          });
+        },
+      },
+    },
   ],
   markdown: {
     // github-dark 的註解色 #6A737D 在程式碼底色上對比只有約 3:1（低於 WCAG 4.5:1），
