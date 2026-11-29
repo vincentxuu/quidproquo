@@ -24,6 +24,7 @@ for (const theme of ['light', 'dark']) {
     });
     await page.goto(article);
     await page.locator('#vocabulary-add').click();
+    // The page also renders other dialogs; target the vocabulary one explicitly.
     const dialog = page.locator('#vocabulary-capture-dialog');
     await expect(dialog.getByRole('textbox', { name: '單字或片語', exact: true })).toBeVisible();
     await dialog.getByRole('textbox', { name: '單字或片語', exact: true }).fill('execution-grounded');
