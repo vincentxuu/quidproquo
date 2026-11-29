@@ -1,5 +1,5 @@
 {
-  "_readme": "欄位規格見 docs/product/collection/collection PRD.md。動漫為站主提供清單；其中 rating/oneLiner/tier/favoriteScenes 是紅線欄位（AI 不代勞）：進擊的巨人沿用種子值，排球少年/鑽石王牌/咒術迴戰/鏈鋸人這四部留 rating 0、oneLiner 空，待站主填。電影與戲劇的種子佔位已於 2026-11-23 依站主指示移除；卡特教頭、環太平洋為站主提供，rating/oneLiner/tier 待站主填。2026-11-28 經站主確認，新增 quotes（金句）、famousScenes（名場面）、soundtrack（電影配樂）三個選填欄位，並新增讓子彈飛；每則附 source 外部連結，主觀內容已經站主確認清單後寫入。",
+  "_readme": "欄位規格見 docs/product/collection/collection PRD.md。動漫為站主提供清單；其中 rating/oneLiner/tier/favoriteScenes 是紅線欄位（AI 不代勞）：進擊的巨人沿用種子值，排球少年/鑽石王牌/咒術迴戰/鏈鋸人這四部留 rating 0、oneLiner 空，待站主填。電影與戲劇的種子佔位已於 2026-11-23 依站主指示移除；卡特教頭、環太平洋為站主提供，rating/oneLiner/tier 待站主填。2026-11-28 經站主確認，新增 quotes（金句）、famousScenes（名場面）、soundtrack（電影配樂）三個選填欄位，並新增讓子彈飛、鋼之鍊金術師（2003）與鋼之鍊金術師 BROTHERHOOD（2009）；每則附 source 外部連結，主觀內容已經站主確認清單後寫入。",
   "works": [
     {
       "slug": "attack-on-titan",
@@ -431,6 +431,184 @@
         { "title": "The Sun Also Rises（太陽照常升起）", "artist": "久石讓", "kind": "theme", "source": { "label": "中文 Wikipedia", "url": "https://zh.wikipedia.org/wiki/%E8%AE%93%E5%AD%90%E5%BC%B9%E9%A3%9E" } }
       ],
       "audience": "",
+      "review": "",
+      "tier": "watched",
+      "postSlugs": [],
+      "deep": { "characters": [], "scenes": [], "meaning": "" }
+    },
+    {
+      "slug": "fullmetal-alchemist-brotherhood",
+      "type": "anime",
+      "title": "鋼之鍊金術師 BROTHERHOOD",
+      "originalTitle": "鋼の錬金術師 FULLMETAL ALCHEMIST",
+      "year": 2009,
+      "genres": ["奇幻", "戰鬥", "劇情"],
+      "poster": "/images/collection/fullmetal-alchemist-brotherhood.jpg",
+      "externalIds": { "anilist": "5114" },
+      "synopsis": "愛德華與阿爾馮斯兄弟為找回因人體鍊成失敗而失去的身體，踏上追尋賢者之石的旅程；越接近真相，越牽扯出國家、人造人與父親背後的巨大陰謀。",
+      "rating": 0,
+      "status": "finished",
+      "oneLiner": "",
+      "favoriteScenes": [
+        "開場等價交換旁白與艾薩克的鍊金術",
+        "妮娜與塔克的「會說話的奇美拉」被揭發",
+        "休斯之死與羅伊的憤怒",
+        "伊茲密的「一即是全，全即是一」修行",
+        "最終話愛德回到阿爾身邊"
+      ],
+      "quotes": [
+        {
+          "text": "Human transmutation is strictly forbidden. For what could equal the value of a human soul?",
+          "speaker": "旁白",
+          "ref": "開場",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" }
+        },
+        {
+          "text": "Keep moving forward. You've got two good legs. So get up and use them. You're strong enough to make your own path.",
+          "speaker": "Edward Elric",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" }
+        },
+        {
+          "text": "I am the world, I am the universe, I am god, I am truth, I am all, I am one, and I am you.",
+          "speaker": "The Truth（真理）",
+          "ref": "最終話",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" },
+          "spoiler": true
+        },
+        {
+          "text": "DAMN IT, I'M THE FULLMETAL ALCHEMIST! IT'S NOT HIM, IT'S ME!",
+          "speaker": "Edward Elric",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" }
+        },
+        {
+          "text": "We're human... WE'RE ONLY HUMAN! ...who can't even do anything to save one innocent little girl...",
+          "speaker": "Edward Elric",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" }
+        },
+        {
+          "text": "Live on, learn more about alchemy! You can't do that by dying!",
+          "speaker": "Alphonse Elric",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" }
+        }
+      ],
+      "famousScenes": [
+        {
+          "title": "開場旁白：什麼能等於人類靈魂的價值？",
+          "ref": "第 1 話",
+          "take": "等價交換法則確立，也埋下兄弟倆觸犯禁忌的起點。",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" }
+        },
+        {
+          "title": "妮娜與會說話的奇美拉",
+          "ref": "第 3–4 話",
+          "take": "愛德揭發塔克把女兒與狗鍊成「會說話的奇美拉」。",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" }
+        },
+        {
+          "title": "阿爾要愛德活下去，繼續研究鍊金術",
+          "take": "「I won't allow you to abandon the possibility of hope.」",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" }
+        },
+        {
+          "title": "一即是全，全即是一",
+          "ref": "第 12 話",
+          "take": "伊茲密留下的功課，最後成為理解真理與萬物連結的鑰匙。",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist:_Brotherhood_(anime)" }
+        },
+        {
+          "title": "愛德走過門，回到阿爾身邊",
+          "ref": "最終話",
+          "take": "兄弟倆歷經代價後重逢。",
+          "source": { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Fullmetal_Alchemist:_Brotherhood" },
+          "spoiler": true
+        }
+      ],
+      "audience": "所有人",
+      "review": "",
+      "tier": "watched",
+      "postSlugs": [],
+      "deep": { "characters": [], "scenes": [], "meaning": "" }
+    },
+    {
+      "slug": "fullmetal-alchemist",
+      "type": "anime",
+      "title": "鋼之鍊金術師",
+      "originalTitle": "鋼の錬金術師",
+      "year": 2003,
+      "genres": ["奇幻", "戰鬥", "劇情"],
+      "poster": "/images/collection/fullmetal-alchemist.png",
+      "externalIds": { "anilist": "121" },
+      "synopsis": "荒川弘漫畫的首次動畫化，前半貼近原作，後半轉入原創劇情：兄弟倆追尋賢者之石，卻被達特與人造人利用，最終在「門」的兩端迎向不同命運。",
+      "rating": 0,
+      "status": "finished",
+      "oneLiner": "",
+      "favoriteScenes": [
+        "阿爾的等價交換開場旁白",
+        "人體鍊成失敗：愛德失去左腿右臂，阿爾失去全身",
+        "兄弟倆「我們不是神」的相互扶持",
+        "斯卡以七千名士兵生命鍊成賢者之石",
+        "最終話阿爾以賢者之石換回愛德後消失"
+      ],
+      "quotes": [
+        {
+          "text": "Humankind cannot gain anything without first giving something in return. To obtain, something of equal value must be lost. That is alchemy's first law of Equivalent Exchange.",
+          "speaker": "Alphonse Elric（開場旁白）",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist_(anime)" }
+        },
+        {
+          "text": "The Philosopher's Stone: those who possess it, no longer bound by the laws of equivalent exchange in alchemy, can gain without sacrifice... create without equal exchange.",
+          "speaker": "Edward Elric（後段旁白）",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist_(anime)" }
+        },
+        {
+          "text": "We're not gods. We're humans. Tiny, insignificant humans...who couldn't even save a little girl.",
+          "speaker": "Edward Elric",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist_(anime)" }
+        },
+        {
+          "text": "If we don't take care of each other, no one else will.",
+          "speaker": "Edward Elric",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist_(anime)" }
+        },
+        {
+          "text": "Still, if someone were to take you away from me, brother, I think I might do the same thing. Isn't that equivalent exchange?",
+          "speaker": "Alphonse Elric",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist_(anime)" }
+        }
+      ],
+      "famousScenes": [
+        {
+          "title": "人體鍊成失敗",
+          "ref": "第 1 話",
+          "take": "阿爾身體消散，愛德以右臂換回他的靈魂並固定在鎧甲上。",
+          "source": { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Fullmetal_Alchemist_(TV_series)" }
+        },
+        {
+          "title": "我們不是神，只是微不足道的人類",
+          "take": "愛德在崩潰邊緣認清兄弟倆只能靠彼此。",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist_(anime)" }
+        },
+        {
+          "title": "後段旁白改由愛德接手",
+          "ref": "第 43 話起",
+          "take": "賢者之石到手後，旁白從阿爾換成愛德，語氣也跟著翻轉。",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Fullmetal_Alchemist_(anime)" }
+        },
+        {
+          "title": "斯卡以七千名士兵鍊成賢者之石",
+          "take": "他將寶石注入阿爾的鎧甲，也讓兄弟倆再次被捲入陰謀。",
+          "source": { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Fullmetal_Alchemist_(TV_series)" },
+          "spoiler": true
+        },
+        {
+          "title": "阿爾以賢者之石換回愛德的命後消失",
+          "ref": "最終話",
+          "take": "愛德醒在世界另一側，決心找路回去；阿爾則取回原本的身體。",
+          "source": { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Fullmetal_Alchemist_(TV_series)" },
+          "spoiler": true
+        }
+      ],
+      "audience": "所有人",
       "review": "",
       "tier": "watched",
       "postSlugs": [],
