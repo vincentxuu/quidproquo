@@ -2,6 +2,12 @@ name: Quality
 
 on:
   workflow_call:
+    inputs:
+      ui_base_sha:
+        description: Commit to diff against for UI scope (deploy passes the last successful deploy)
+        required: false
+        type: string
+        default: ""
 
 jobs:
   ui-scope:
@@ -21,7 +27,7 @@ jobs:
       - id: scope
         name: Detect affected UI
         env:
-          UI_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          UI_BASE_SHA: ${{ inputs.ui_base_sha || github.event.pull_request.base.sha || github.event.before }}
           UI_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: node scripts/ui-change-scope.mjs >> "$GITHUB_OUTPUT"
 
