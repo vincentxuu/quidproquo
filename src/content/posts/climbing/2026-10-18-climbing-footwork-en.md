@@ -143,6 +143,14 @@ So far your feet have been pushing. On overhangs and roofs they also need to pul
 - **Heel hook**: hook a hold with your heel. In [UKClimbing's heel-hooking lesson](https://ukclimbing.com/articles/skills/technique_-_heel_hooking-11327), Gresham and guest coach Louis Parkinson say the most common mistake is to plonk the heel into place and hope it stays. The foot must be at the right angle, and you keep pulling back with the hamstring.
 - **Toe hook**: hook the underside of a hold with the top of your foot. [UKClimbing's toe-hooking lesson](https://ukclimbing.com/articles/skills/toe-hooking_and_clamping-11552) says its main use is stopping your feet swinging off on overhangs, by pulling with the shin muscle. Commit fully: a tentative toe hook that blows suddenly leaves you worse off than not using it at all.
 
+```body
+title: What works in a heel hook and a toe hook
+desc: Front and back body map: the hamstrings and the tibialis anterior are marked as working.
+view: both
+work: hamstring, tibialis
+caption: A heel hook pulls back with the back of the thigh; a toe hook holds the top of the foot under the hold with the front of the shin.
+```
+
 A line from Parkinson is worth keeping: don't think of your limbs as "arms, for pulling" and "legs, for pushing", but as four completely interchangeable limbs. You're as likely to pull with your legs as push with your arms.
 
 This is only an introduction. How to combine heel and toe hooks on overhangs and roofs is in post 8, [wall angles](/posts/climbing/2026-10-18-climbing-wall-angles-en).
@@ -214,6 +222,10 @@ Hands do carry more on steep walls; Baláš 2014 and Bonelli 2026 both found loa
 Once your feet are solid, the next question is your centre of gravity. With your foot placed, how do you move your body over it? When should you keep "three points of contact" and when should you let it go? That's [post 2: balance and the three-points rule](/posts/climbing/2026-10-18-climbing-balance-en).
 
 For the series map and the self-check table, go back to the [series overview](/posts/climbing/2026-10-18-climbing-movement-overview-en).
+
+## Update log
+
+- 2026-11-29: Added a body map showing what works in heel and toe hooks
 
 ## References
 

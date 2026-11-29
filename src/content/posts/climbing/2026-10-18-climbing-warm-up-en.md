@@ -137,6 +137,14 @@ If today's project has a hard dynamic move, do a few small dynamic moves on easy
 
 Hooper adds Nordic hamstring curls to prepare the back of the thighs for heel hooks: kneel on a pad with your feet back against a wall and toes pulled up, brace your core and glutes, and lean forward slowly, starting with small movements. Work up to about 8 reps without going to the point of falling forward.
 
+```body
+title: Nordic curls prepare the hamstrings for heel hooks
+desc: Back body map: the hamstrings and glutes are marked as working.
+view: back
+work: hamstring, gluteal
+caption: Nordic curls train the back of the thigh that pulls in a heel hook; keep the glutes tight throughout.
+```
+
 **Something you can do tonight**: copy the five steps into your phone, or onto a small card in your chalk bag. Lattice's advice is to write it down and repeat it every session; next time at the gym, walk through it from step one.
 
 ## Practice: four scenarios
@@ -178,6 +186,10 @@ Stop, and don't climb anything hard today. A warm-up is preparation, not a way t
 ## Next
 
 Even with a good warm-up, a finger may pop one day. The next post, [Finger pulley injuries](/posts/climbing/2026-10-18-finger-pulley-injury-en), covers the three things to do after that pop: how injuries are graded, where to get examined, and whether taping actually helps.
+
+## Update log
+
+- 2026-11-29: Added a body map in "Heel-hook days" showing what Nordic curls train
 
 ## References
 

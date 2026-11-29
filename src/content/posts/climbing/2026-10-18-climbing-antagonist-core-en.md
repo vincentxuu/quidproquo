@@ -40,6 +40,14 @@ Antagonists work in the opposite direction. For climbers there are three main gr
 - **Finger extensors**: the forearm muscles that open your fingers, opposite to the flexors that grip.
 - **Shoulder stabilisers**: the trapezius and rhomboids that position the shoulder blade, and the rotator cuff muscles that externally rotate. Lattice says these don't move through a large range, but they decide where your shoulder joint and arm sit while you climb.
 
+```body
+title: Where antagonist training works
+desc: Front and back body map: chest, triceps, forearm, trapezius and shoulder joint are marked as working.
+view: both
+work: chest, triceps, forearm, trapezius, shoulder
+caption: The pushing pecs and triceps, the forearm muscles that open the fingers, the trapezius that steadies the shoulder blade, and the rotator cuff that externally rotates. The map does not split the forearm into flexors and extensors; here it means the extensors.
+```
+
 [Eric Hörst's free tiered programs](https://trainingforclimbing.com/training-programs/) list "stabilizer and antagonist-muscle strength" among the priorities for beginners (under a year of climbing), adding rotator cuff strength at the intermediate level.
 
 **Something you can do tonight**: Do 10 press-ups. If you can't, or they're harder than your pull-ups, your pushing clearly lags your pulling.
@@ -184,4 +192,5 @@ However well you train, your body can't repair without enough food and sleep. Th
 
 ## Update Log
 
+- 2026-11-29: Added a body map in "What is an antagonist" showing the three antagonist groups
 - 2026-10-18: The Climbing Injuries and First Aid series is now published; replaced "in progress" mentions with links.
