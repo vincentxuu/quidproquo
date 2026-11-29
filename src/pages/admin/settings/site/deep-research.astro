@@ -69,7 +69,7 @@ import '@/styles/globals.css';
 
     <div class="mt-3 flex items-center justify-between gap-3">
       <div id="pagination-info" class="admin-section-desc">尚未載入</div>
-      <div class="inline-flex gap-2">
+      <div class="pager inline-flex gap-2">
         <button id="prev-page" class="btn-secondary" type="button">上一頁</button>
         <button id="next-page" class="btn-secondary" type="button">下一頁</button>
       </div>
@@ -209,7 +209,7 @@ import '@/styles/globals.css';
       state.providers = Array.isArray(payload.providers) ? payload.providers : [];
       state.catalog = Array.isArray(payload.catalog?.models) ? payload.catalog.models : [];
     } catch {
-      state.providers = ['openai', 'google', 'anthropic', 'gemini', 'cloudflare', 'nvidia', 'openrouter', 'opencode'];
+      state.providers = ['openai', 'google', 'anthropic', 'gemini', 'cloudflare', 'nvidia', 'openrouter', 'opencode', 'runcrate', 'zai'];
       state.catalog = defaultCatalog;
     }
 
