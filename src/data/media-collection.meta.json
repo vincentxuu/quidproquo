@@ -1834,6 +1834,102 @@
         }
       ],
       "themes": []
+    },
+    "let-the-bullets-fly": {
+      "fetchedAt": "2026-11-27",
+      "source": {
+        "tmdb": "https://www.themoviedb.org/movie/51533"
+      },
+      "backdrop": "/images/collection/let-the-bullets-fly-backdrop.jpg",
+      "tagline": "A comic western legend.",
+      "runtime": 132,
+      "episodes": null,
+      "seasons": null,
+      "studios": [],
+      "directors": [
+        {
+          "name": "Jiang Wen",
+          "role": "Director",
+          "id": {
+            "tmdb": 77301
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "Jiang Wen",
+          "character": "Pocky Zhang",
+          "order": 0,
+          "id": {
+            "tmdb": 77301
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-01.jpg"
+        },
+        {
+          "name": "Chow Yun-Fat",
+          "character": "Huang Silang",
+          "order": 1,
+          "id": {
+            "tmdb": 1619
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-02.jpg"
+        },
+        {
+          "name": "Ge You",
+          "character": "Old Tang",
+          "order": 2,
+          "id": {
+            "tmdb": 76913
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-03.jpg"
+        },
+        {
+          "name": "Carina Lau",
+          "character": "Magistrate's wife",
+          "order": 3,
+          "id": {
+            "tmdb": 12672
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-04.jpg"
+        },
+        {
+          "name": "Shao Bing",
+          "character": "The Second",
+          "order": 4,
+          "id": {
+            "tmdb": 131931
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-05.jpg"
+        },
+        {
+          "name": "Liao Fan",
+          "character": "The Third",
+          "order": 5,
+          "id": {
+            "tmdb": 99692
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-06.jpg"
+        },
+        {
+          "name": "Du Yiheng",
+          "character": "The Four",
+          "order": 6,
+          "id": {
+            "tmdb": 1174690
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-07.jpg"
+        },
+        {
+          "name": "Li Jing",
+          "character": "The Five",
+          "order": 7,
+          "id": {
+            "tmdb": 3548531
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-08.jpg"
+        }
+      ],
+      "themes": []
     }
   }
 }
