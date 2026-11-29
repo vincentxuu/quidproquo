@@ -30,6 +30,7 @@
 - 共用消費者：`getCollection()` 回傳的 8 部作品只讀取新欄位，未填的作品以 `?? []` 處理；build 驗證 ace-of-diamond 未出現空區塊。
 - 狀態：主觀內容有 `spoiler` 的 3 處都包在 `<details>`，來源連結也在 details 內，不會提前洩漏；金句／名場面無資料時整段不渲染。
 - 資料保存：客觀資料由 `scripts/collection-posters.mjs` 與 `scripts/collection-meta.mjs` 產生（TMDB id 51533，poster/backdrop/cast 8 位）；`media-collection.meta.json` 未手改。既有作品的 scored/排序不受影響。
+- CI 阻礙：PR #250 的 required visual job 因無關的 `tests/visual/personal-vocabulary.spec.ts` 失敗——`getByRole('dialog')` 在 CI 抓到兩個 dialog（strict mode violation）。授權後把兩處改為精確定位 `#vocabulary-capture-dialog`；本機 `pnpm exec playwright test tests/visual/personal-vocabulary.spec.ts` 4/4 通過，`pnpm verify` 全綠。
 - 例外：無。
 
 ## Delivery decision

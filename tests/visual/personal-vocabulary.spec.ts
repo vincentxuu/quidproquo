@@ -24,7 +24,7 @@ for (const theme of ['light', 'dark']) {
     });
     await page.goto(article);
     await page.locator('#vocabulary-add').click();
-    const dialog = page.getByRole('dialog');
+    const dialog = page.locator('#vocabulary-capture-dialog');
     await expect(dialog.getByRole('textbox', { name: '單字或片語', exact: true })).toBeVisible();
     await dialog.getByRole('textbox', { name: '單字或片語', exact: true }).fill('execution-grounded');
     await dialog.getByRole('button', { name: '查詞', exact: true }).click();
@@ -87,7 +87,7 @@ test('all four voices use the audio service and playable media, not browser synt
     await route.fulfill({ contentType: 'audio/wav', body: wav });
   });
   await page.goto(article); await page.locator('#vocabulary-add').click();
-  const dialog = page.getByRole('dialog');
+  const dialog = page.locator('#vocabulary-capture-dialog');
   await dialog.getByRole('textbox', { name: '單字或片語', exact: true }).fill('execution-grounded');
   await dialog.getByRole('button', { name: '查詞', exact: true }).click();
   await expect(dialog.getByRole('heading', { name: 'execution-grounded', exact: true })).toBeVisible();
