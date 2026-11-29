@@ -31,24 +31,24 @@ const { assignments } = Astro.props;
 
 <style>
   .empty-note {
-    color: var(--admin-text-muted);
-    font-size: 0.85rem;
+    color: var(--text-secondary);
+    font-size: var(--fs-sm);
   }
   .mgmt-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 0.85rem;
+    font-size: var(--fs-sm);
     overflow: hidden;
   }
   .mgmt-table th,
   .mgmt-table td {
     text-align: left;
     padding: 0.45rem 0.75rem;
-    border-bottom: 1px solid var(--admin-border);
+    border-bottom: 1px solid var(--border);
   }
   .mgmt-table th {
-    color: var(--admin-text-soft);
-    font-size: 0.72rem;
+    color: var(--text-muted);
+    font-size: var(--fs-xs);
     text-transform: uppercase;
     letter-spacing: 0.05em;
   }

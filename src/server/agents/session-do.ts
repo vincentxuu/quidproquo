@@ -8,7 +8,13 @@ import { fromSessionEvent } from '../../lib/agent/events'
 import { AIMessage, HumanMessage, SystemMessage, ToolMessage } from '@langchain/core/messages'
 import type { BaseMessageLike } from '@langchain/core/messages'
 import { createRawModel, type ProviderApiKeys } from '../../lib/retrieval/model'
-import { resolveProviderApiKeys } from '../../lib/retrieval/provider-key-store'
+import {
+  providerKeyList,
+  resolveProviderKeySets,
+  withProviderKey,
+  type ProviderApiKeyLists,
+} from '../../lib/retrieval/provider-key-store'
+import { classifyModelError, nextFailoverStep, routeFailureLabel } from '../../lib/agent/model-failover'
 import { initialState, type RagRuntimeConfig } from '../../lib/retrieval/state'
 import { listDefaultSyscalls } from '../../lib/agent/tools/register-defaults'
 import { SandboxProvider } from '../../lib/agent/runner/sandbox'
@@ -18,6 +24,7 @@ import { loadServers, discoverTools } from '../../lib/mcp-proxy/registry'
 import { callTool as mcpCallTool } from '../../lib/mcp-proxy/client'
 import type { McpServerConfig, McpToolDefinition } from '../../lib/mcp-proxy/types'
 import { dispatchRoutineNotification } from '../../lib/notification/routine-hook'
+import { recordRoutineRunStatus } from '../../lib/agent/routine-run'
 
 type StartRunOptions = {
   skill?: string
@@ -31,15 +38,13 @@ type StartRunOptions = {
 
 type ModelProvider = RagRuntimeConfig['defaultProvider']
 
-const DEFAULT_PROVIDER: ModelProvider = 'groq'
-const DEFAULT_MODEL = 'openai/gpt-oss-120b'
+const DEFAULT_PROVIDER: ModelProvider = 'gemini'
+const DEFAULT_MODEL = 'gemini-4-hydrogen'
 const PROVIDER_ALIASES: Record<string, ModelProvider> = {
-  'llm.groq': 'groq',
   'llm.openai': 'openai',
   'llm.anthropic': 'anthropic',
   'llm.gemini': 'gemini',
   'llm.openrouter': 'openrouter',
-  groq: 'groq',
   openai: 'openai',
   anthropic: 'anthropic',
   google: 'google',
@@ -48,21 +53,20 @@ const PROVIDER_ALIASES: Record<string, ModelProvider> = {
   openrouter: 'openrouter',
   opencode: 'opencode',
   nvidia: 'nvidia',
-  cerebras: 'cerebras',
-  ollama_cloud: 'ollama_cloud',
-  ollama: 'ollama',
+  runcrate: 'runcrate',
+  zai: 'zai',
 }
 
 function defaultModelForProvider(provider: ModelProvider): string {
   const defaults: Partial<Record<ModelProvider, string>> = {
-    groq: DEFAULT_MODEL,
     openai: 'gpt-4.1-mini',
-    google: 'gemini-3.7-flash',
-    gemini: 'gemini-3.7-flash',
-    openrouter: 'openrouter/auto',
+    google: DEFAULT_MODEL,
+    gemini: DEFAULT_MODEL,
+    openrouter: 'nvidia/nemotron-3-ultra-550b-a55b:free',
     opencode: 'deepseek-v4-flash',
-    nvidia: 'deepseek-ai/deepseek-r1',
-    cerebras: 'gpt-oss-120b',
+    nvidia: 'nvidia/nemotron-3-ultra-550b-a55b',
+    runcrate: 'openai/gpt-oss-120b',
+    zai: 'glm-4.5-flash',
     cloudflare: '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
   }
   return defaults[provider] ?? DEFAULT_MODEL
@@ -102,6 +106,8 @@ function stringifyModelContent(content: unknown): string {
   if (Array.isArray(content)) {
     return content.map((part) => {
       if (typeof part === 'string') return part
+      // Function calls are returned separately as tool_calls.
+      if (part && typeof part === 'object' && ('functionCall' in part || (part as { type?: unknown }).type === 'functionCall')) return ''
       if (part && typeof part === 'object' && 'text' in part) {
         return String((part as { text?: unknown }).text ?? '')
       }
@@ -157,6 +163,7 @@ async function buildRepoContext(runner: RunnerHandle, repo: string, branch?: str
   return truncateForPrompt([
     'A GitHub repository is already cloned at /workspace for this session.',
     'Use this repository context when answering. If the request needs details not shown here, say which file or command is needed instead of claiming no repository context exists.',
+    'You are on this session\'s own branch. Your changes are committed and pushed to the branch checked out when the run ends; switch branches only when the instructions name a branch to push to.',
     '',
     '--- Repository overview ---',
     overviewText,
@@ -178,9 +185,10 @@ function loopMessageToLangChain(m: LoopMessage): BaseMessageLike {
           name: tc.name,
           args: (typeof tc.input === 'object' && tc.input !== null ? tc.input : {}) as Record<string, unknown>,
         })),
+        additional_kwargs: m.providerMetadata ?? {},
       })
     }
-    return new AIMessage({ content: m.content })
+    return new AIMessage({ content: m.content, additional_kwargs: m.providerMetadata ?? {} })
   }
   return new SystemMessage(m.content)
 }
@@ -384,20 +392,89 @@ interface ModelInvokeResult {
   content: string
   toolCalls?: ToolCallResult[]
   stopReason: string
+  providerMetadata?: Record<string, unknown>
+}
+
+// Backups for when the configured model is unavailable (rate limited, overloaded, out of
+// credit). Each provider's client already retries with backoff before giving up.
+// Grouped by model: the same model on another provider comes before a different model, so a
+// provider outage or quota does not also change how the run behaves. Gemini's free quota is
+// counted per model and only Google serves it free, so another Gemini model comes first.
+// All routes are free tiers with tool calling, tested on 2026-11-27.
+const AGENT_FALLBACK_ROUTES: Array<{ provider: ModelProvider; model: string }> = [
+  { provider: 'gemini', model: 'gemini-3.8-flash' },
+  { provider: 'gemini', model: 'gemini-3.5-flash-lite' },
+  { provider: 'nvidia', model: 'nvidia/nemotron-3-ultra-550b-a55b' },
+  { provider: 'openrouter', model: 'nvidia/nemotron-3-ultra-550b-a55b:free' },
+  { provider: 'nvidia', model: 'nvidia/nemotron-3.5-super-vl-120b-a12b' },
+  { provider: 'openrouter', model: 'nvidia/nemotron-3.5-super-vl:free' },
+  { provider: 'nvidia', model: 'nvidia/nemotron-3.5-lightning-30b-a3b' },
+  { provider: 'openrouter', model: 'nvidia/nemotron-3.5-lightning:free' },
+  // One route each for providers whose free allowance is account-wide (Runcrate, Workers AI):
+  // when it runs out, every model of that provider fails the same way.
+  { provider: 'runcrate', model: 'openai/gpt-oss-120b' },
+  // Workers AI: tool calls via its OpenAI-compatible endpoint.
+  { provider: 'cloudflare', model: '@cf/meta/llama-4-scout-17b-16e-instruct' },
+  // Z.ai: only glm-4.5-flash answers reliably on the free tier; glm-4.7-flash is usually overloaded.
+  { provider: 'zai', model: 'glm-4.5-flash' },
+]
+
+interface ModelFailover {
+  /** Route that last answered; a run stays on it. */
+  routeIndex: number
+  /** Key of that route's provider that last answered; the next call starts from it. */
+  keyIndex: number
 }
 
 async function invokeModelWithTools(
   modelConfig: RagRuntimeConfig,
   apiKeys: ProviderApiKeys,
+  keyLists: ProviderApiKeyLists,
+  lcMessages: BaseMessageLike[],
+  toolDefs: LangChainToolDef[],
+  failover: ModelFailover = { routeIndex: 0, keyIndex: 0 },
+): Promise<ModelInvokeResult> {
+  const primary = { provider: modelConfig.defaultProvider, model: modelConfig.defaultModel }
+  const routes = [primary, ...AGENT_FALLBACK_ROUTES.filter((r) => r.provider !== primary.provider || r.model !== primary.model)]
+  const failures: string[] = []
+
+  // A run stays on the provider that last answered: switching back mid-conversation
+  // would send one provider's tool calls to another (Gemini rejects unsigned ones).
+  for (let index = failover.routeIndex; index < routes.length; index++) {
+    const route = routes[index]
+    const isStartRoute = index === failover.routeIndex
+    const keys = providerKeyList(keyLists, route.provider)
+    const keyCount = Math.max(keys.length, 1)
+    let keyIndex = isStartRoute ? Math.min(failover.keyIndex, keyCount - 1) : 0
+    while (keyIndex < keyCount) {
+      const routeKeys = keys.length > 0 ? withProviderKey(apiKeys, route.provider, keys[keyIndex]) : apiKeys
+      try {
+        const result = await invokeRoute(route, routeKeys, lcMessages, toolDefs)
+        failover.routeIndex = index
+        failover.keyIndex = keyIndex
+        return result
+      } catch (error) {
+        const msg = error instanceof Error ? error.message : String(error)
+        const label = routeFailureLabel(route.provider, route.model, keyIndex)
+        failures.push(`${label}: ${msg}`)
+        const step = nextFailoverStep(classifyModelError(error), { keyIndex, keyCount, isStartRoute })
+        if (step === 'throw') throw error
+        console.warn(`[agent] ${label} unavailable, trying ${step === 'next-key' ? 'next key' : 'next provider'}`, msg.slice(0, 200))
+        if (step === 'next-route') break
+        keyIndex++
+      }
+    }
+  }
+  throw new Error(`all providers failed: ${failures.join(' | ')}`)
+}
+
+async function invokeRoute(
+  route: { provider: ModelProvider; model: string },
+  apiKeys: ProviderApiKeys,
   lcMessages: BaseMessageLike[],
   toolDefs: LangChainToolDef[],
 ): Promise<ModelInvokeResult> {
-  const route = {
-    provider: modelConfig.defaultProvider,
-    model: modelConfig.defaultModel,
-    fallback: false,
-  }
-  const rawModel = createRawModel(4096, { route, apiKeys })
+  const rawModel = createRawModel(4096, { route: { ...route, fallback: false }, apiKeys })
 
   let model = rawModel
   if (toolDefs.length > 0 && typeof rawModel.bindTools === 'function') {
@@ -408,6 +485,8 @@ async function invokeModelWithTools(
   const aiMsg = response as unknown as AIMessage
 
   const content = stringifyModelContent(aiMsg.content)
+  const extra = aiMsg.additional_kwargs
+  const providerMetadata = extra && Object.keys(extra).length > 0 ? (extra as Record<string, unknown>) : undefined
   const rawCalls = (aiMsg as unknown as { tool_calls?: Array<{ id?: string; name: string; args: Record<string, unknown> }> }).tool_calls
   if (rawCalls && rawCalls.length > 0) {
     return {
@@ -418,9 +497,10 @@ async function invokeModelWithTools(
         input: tc.args,
       })),
       stopReason: 'tool_use',
+      providerMetadata,
     }
   }
-  return { content, stopReason: 'stop' }
+  return { content, stopReason: 'stop', providerMetadata }
 }
 
 export class AgentSessionDO extends DurableObject<Env> {
@@ -454,7 +534,9 @@ export class AgentSessionDO extends DurableObject<Env> {
       }
       const sessionId = body.sessionId ?? url.searchParams.get('sessionId') ?? `sess_${Date.now()}`
       const prompt = body.prompt ?? 'hello'
-      await this.startRun(sessionId, prompt, {
+      // The run outlives the request: callers stop waiting after their own waitUntil
+      // window (30s), so the DO owns the run and records its failure itself.
+      const run = this.startRun(sessionId, prompt, {
         skill: body.skill,
         mode: body.mode,
         model: body.model,
@@ -462,8 +544,17 @@ export class AgentSessionDO extends DurableObject<Env> {
         branch: body.branch,
         runnerProvider: body.runner_provider,
         trigger: 'manual',
+      }).catch(async (error) => {
+        const msg = error instanceof Error ? error.message : String(error)
+        console.error('[session-do] run failed', sessionId, msg)
+        const failedEvent: SessionEvent = { type: 'result', content: `Session failed: ${msg}`, totalTokens: 0, totalCostUsd: 0 }
+        await this.persistEventToD1(sessionId, failedEvent).catch(() => {})
+        this.broadcast(failedEvent)
+        await createSessionManager(this.env.DB).transition(sessionId, 'failed').catch(() => {})
+        await recordRoutineRunStatus(this.env.DB, sessionId, 'failed').catch(() => {})
       })
-      return Response.json({ sessionId })
+      this.ctx.waitUntil(run)
+      return Response.json({ sessionId }, { status: 202 })
     }
     if (url.pathname.endsWith('/approve') && request.method === 'POST') {
       const body = (await request.json().catch(() => ({}))) as { requestId?: string; decision?: string }
@@ -489,7 +580,14 @@ export class AgentSessionDO extends DurableObject<Env> {
       if (!sessionId || !message) {
         return Response.json({ error: 'sessionId and message required' }, { status: 400 })
       }
-      await this.resumeRun(sessionId, message)
+      try {
+        await this.resumeRun(sessionId, message)
+      } catch (error) {
+        // resumeRun marks the session running first; a failure must not leave it there.
+        await createSessionManager(this.env.DB).transition(sessionId, 'failed').catch(() => {})
+        await recordRoutineRunStatus(this.env.DB, sessionId, 'failed').catch(() => {})
+        throw error
+      }
       return Response.json({ ok: true, sessionId })
     }
     if (url.pathname.endsWith('/stop') && request.method === 'POST') {
@@ -627,9 +725,11 @@ export class AgentSessionDO extends DurableObject<Env> {
 
     const kernel = createKernel(this.env)
     const modelConfig = resolveModelConfig(options.model)
-    const apiKeys = await resolveProviderApiKeys(this.env.DB)
+    const { apiKeys, keyLists } = await resolveProviderKeySets(this.env.DB)
     const toBaseMessage = loopMessageToLangChain
+    const failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
     let runner: RunnerHandle | undefined
+    let saveError: unknown
     let repoContext = ''
 
     if (options.repo && (options.runnerProvider ?? session.runner_provider) === 'sandbox' && this.env.SANDBOX) {
@@ -701,10 +801,11 @@ export class AgentSessionDO extends DurableObject<Env> {
                 ...(skillCatalog ? [new SystemMessage(skillCatalog)] : []),
                 ...msgs.map(toBaseMessage),
               ]
-              return await invokeModelWithTools(modelConfig, apiKeys, lcMessages, toolDefs)
+              return await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, toolDefs, failover)
             } catch (e) {
+              // A model failure ends the run as failed instead of passing for an answer.
               const msg = e instanceof Error ? e.message : String(e)
-              return { content: `model error: ${msg} (skill: ${options.skill ?? 'none'})`, stopReason: 'stop' }
+              throw new Error(`model error: ${msg}`)
             }
           },
           syscall: async (name, input) => {
@@ -755,10 +856,16 @@ export class AgentSessionDO extends DurableObject<Env> {
         },
       )
     } finally {
-      if (runner) await runner.stop().catch(() => {})
+      // stop() commits and pushes the workspace; its failure means the run's changes were lost.
+      if (runner) {
+        saveError = await runner.stop().then(() => undefined, (e: unknown) => e)
+        if (saveError) console.error('[session-do] workspace save failed', session.id, saveError instanceof Error ? saveError.message : saveError)
+      }
     }
+    if (saveError) throw saveError
 
     await mgr.transition(session.id, 'done')
+    await recordRoutineRunStatus(this.env.DB, session.id, 'done').catch(() => {})
     await dispatchRoutineNotification(this.env.DB, this.env, session.id)
 
     const resultEvent: SessionEvent = { type: 'result', content: 'Session complete', totalTokens: 0, totalCostUsd: 0 }
@@ -803,7 +910,7 @@ export class AgentSessionDO extends DurableObject<Env> {
 
     const kernel = createKernel(this.env)
     const modelConfig = resolveModelConfig(session.model ?? undefined)
-    const apiKeys = await resolveProviderApiKeys(this.env.DB)
+    const { apiKeys, keyLists } = await resolveProviderKeySets(this.env.DB)
 
     const enabled = await loadEnabledComponents(this.env.DB, sessionId)
     let snapshotToolRoutes = new Map<string, { serverUrl: string; toolName: string; serverName: string }>()
@@ -818,6 +925,7 @@ export class AgentSessionDO extends DurableObject<Env> {
 
     const toolDefs = buildToolDefinitions(false, mcpTools, enabled?.snapshotToolDefs)
     if (enabled) snapshotToolRoutes = enabled.snapshotToolRoutes
+    const failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
 
     try {
       await runLoop(
@@ -829,10 +937,10 @@ export class AgentSessionDO extends DurableObject<Env> {
           modelInvoke: async (msgs) => {
             try {
               const lcMessages: BaseMessageLike[] = msgs.map(loopMessageToLangChain)
-              return await invokeModelWithTools(modelConfig, apiKeys, lcMessages, toolDefs)
+              return await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, toolDefs, failover)
             } catch (e) {
               const msg = e instanceof Error ? e.message : String(e)
-              return { content: `model error: ${msg}`, stopReason: 'stop' }
+              throw new Error(`model error: ${msg}`)
             }
           },
           syscall: async (name, input) => {
@@ -884,6 +992,7 @@ export class AgentSessionDO extends DurableObject<Env> {
     }
 
     await mgr.transition(session.id, 'done')
+    await recordRoutineRunStatus(this.env.DB, session.id, 'done').catch(() => {})
     await dispatchRoutineNotification(this.env.DB, this.env, session.id)
 
     const resultEvent: SessionEvent = { type: 'result', content: 'Session complete', totalTokens: 0, totalCostUsd: 0 }

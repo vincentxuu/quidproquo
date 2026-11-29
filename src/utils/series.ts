@@ -1074,6 +1074,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'understanding-benchmarks',
+    category: 'ai-agents',
+    names: { 'zh-TW': '認識 benchmark', en: 'Understanding AI Benchmarks' },
+    descriptions: {
+      'zh-TW': '模型發布表上的每個分數是怎麼量出來的、為什麼會失真、主要的 benchmark 各自在量什麼，以及怎麼自己建一個量得準的評測。',
+      en: 'How each score on a model release table is measured, why it gets distorted, what the major benchmarks actually measure, and how to build an evaluation of your own that measures what you mean.',
+    },
+  },
+  {
     slug: 'ai-native-sdlc-playbook',
     category: 'ai-agents',
     names: { 'zh-TW': 'AI-Native SDLC Playbook', en: 'AI-Native SDLC Playbook' },
@@ -1328,6 +1337,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
       en: 'Eleven books, one explanation chain: why collective delusions keep recurring in history, what crowd psychology and cognitive science say about why, how culture and institutions amplify them, and what contemporary platform mechanics change. Each post reads one book against later research, with the criticisms alongside.',
     },
   },
+  {
+    slug: 'human-body-basics',
+    category: 'learning',
+    names: { 'zh-TW': '認識人體', en: 'Understanding the Human Body' },
+    descriptions: {
+      'zh-TW': '從肌肉、骨骼、能量到疼痛與老化，用系統性回顧和教科書認識人體怎麼運作，並標明每個說法的證據確定性。不給訓練處方，只說哪些有證據、哪些只是關聯、哪些查不到。',
+      en: 'How the body works, from muscle, bone and energy to pain and ageing, read through systematic reviews and textbooks, with the certainty of evidence marked for each claim. No training prescriptions: what has evidence, what is only association, and what could not be found.',
+    },
+  },
 ];
 
 export function validateSeriesDefinitions(
@@ -1421,6 +1439,18 @@ export function getSeriesMeta(name: string) {
     },
     category: definition?.category,
   };
+}
+
+const SERIES_SLUG_CACHE = new Map<string, string>();
+
+/** getSeriesMeta(name).slug without allocating a fresh meta object on every call. */
+export function getSeriesSlug(name: string): string {
+  let slug = SERIES_SLUG_CACHE.get(name);
+  if (slug === undefined) {
+    slug = getSeriesMeta(name).slug;
+    SERIES_SLUG_CACHE.set(name, slug);
+  }
+  return slug;
 }
 
 export function getSeriesMetaBySlug(slug: string) {

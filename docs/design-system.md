@@ -4,7 +4,9 @@
 > 程式碼才是正本；本文件的每個數值都附 `檔案:行號`，兩者不一致時以程式碼為準，並回頭修正本文件。
 > 2026-03 的規格 `docs/superpowers/specs/2026-03-12-blog-redesign-design.md` 已經跟實作脫節，只當歷史參考。
 >
-> 範圍：文章頁（`src/layouts/PostLayout.astro`＋`src/pages/posts/[...slug].astro`）與它載入的樣式。後台 `src/styles/admin-tokens.css` 是另一套獨立介面，不在本文件範圍。
+> 範圍：全站。token（§2、§3）前台、後台、Chat 共用同一份 `src/styles/tokens.css`；§4 的元件規格目前只寫到文章頁（`src/layouts/PostLayout.astro`＋`src/pages/posts/[...slug].astro`），後台與通用元件見 §7。
+>
+> 這份文件會原樣渲染在站上的設計規範頁 [`/design/`](/design/)，同頁還有從 tokens.css 自動產生的 token 表、每個元件的實際範例，以及掃描 `src/components` 產生的元件清單。
 >
 > 行號以 2026-11-19 的工作目錄為準（§5 第二輪修正之後、尚未 commit）。
 
@@ -73,6 +75,9 @@
 | `--bg-card` | `#ffffff` | `#1e1e1e` | 卡片、details、圖表的紙面；深色 hero 漸層兩端 | 29／154 |
 | `--bg-code` | `#1e1e2e` | `#0d1117` | 程式碼區塊底（實際被 Shiki 蓋掉，見 §4.5） | 30／155 |
 | `--border` | `#e6e3de` | `#2e2e2e` | 所有 1px 邊框、h2 分隔線、表格格線、tag／膠囊外框、行內程式碼的內框線 | 23／148 |
+| `--border-strong` | `#cfcbc4` | `#3d3d3d` | 表單控制項外框（shadcn `input`）、需要比一般分隔線更明顯的框 | tokens.css |
+| `--bg-muted` | `#efedea` | `#262626` | 互動元件 hover／選取列的中性底（shadcn `accent`、後台導覽 hover）。強調色淡底 `--brand-50` 只留給「目前／啟用」狀態 | tokens.css |
+| `--focus-ring` | 強調色 28% 外光暈 | （由 `--brand-500` 衍生，自動跟主題） | 表單與按鈕的 focus `box-shadow` | tokens.css |
 | `--heading-accent` | `#1d6b4c` | `#5fcb9a` | 與強調色同值（tokens.css:31）；**目前沒有任何 `var(--heading-accent)`**（回到頂端按鈕已改 `--text-muted`），見 §5.2 | 31／156 |
 
 ### 2.4 狀態色（提示框）
@@ -86,6 +91,11 @@
 | `--warning-bg` | `#fffbeb` | `#1a1a0f` | warning 提示框底、Mermaid 第三色與 note | 36／161 |
 | `--warning-border` | `#f59e0b` | `#f59e0b` | warning 提示框左框、黃／橘狀態圓點 | 37／162 |
 | `--danger` | `#b42318` | `#f87171` | 錯誤；`--diagram-warn` 的淺色值、flow-diagram warn、紅色狀態圓點 | 38／163 |
+| `--success` | `#067647` | `#4ade80` | 成功狀態的字色：後台狀態徽章、表單成功訊息、toast | tokens.css |
+| `--warning` | `#b54708` | `#fbbf24` | 警告／進行中狀態的字色 | tokens.css |
+| `--danger-bg` | `#fef3f2` | `#2a1615` | 錯誤狀態的淡底：錯誤徽章、錯誤訊息框 | tokens.css |
+
+狀態字色對同色淡底與 `--bg-card` 都 ≥ 4.5:1。狀態色只表達狀態；info 一律中性（`--info-*`＋`--text-secondary`），不用藍。
 
 ### 2.5 徽章與螢光標記
 
@@ -459,6 +469,12 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
 
   `url`、`title` 必填；`start`、`end`、`loop`、`captions`、`embed: false` 選填（remarkYoutubeEmbed.ts:4–24）。
 - **CSS**：Post:1410–1492；外掛 `src/plugins/remarkYoutubeEmbed.ts`。
+- **側欄停靠、章節時間、小視窗**（`src/lib/videoChapters.ts`、`src/styles/videoChapters.css`；開關在 `src/data/ui-features.ts`）：
+  - **側欄停靠（≥1000px）**：文章的主影片（章節指向的那支，沒有章節就取第一支非片段循環的嵌入）移到右側固定欄、目錄上方，不管它原本嵌在文章哪裡；原位留一行 `--fs-sm` `--text-muted` 的「影片在右側欄播放」。側欄改成上限一個視窗高，目錄在欄內捲動。停靠的影片不進入分割檢視。已有 `relatedVideo` 卡片、英文口說練習頁、或側欄被 Ask AI 面板收起時不停靠。
+  - **放大影片**：圖說上方「⤢ 放大影片／⤡ 還原大小」膠囊鈕（`--corner-pill`、`--fs-xs`，`aria-pressed`），比照 YouTube 劇院模式只給兩種大小、不做自由拖曳：一般 340px；放大為畫面一半，文章欄至少留約 600px，視窗太窄放不大時隱藏按鈕。選擇記在 localStorage。
+  - **影片＋投影片（有 `data-slide-reader` 的課程導讀，如 CS329Z）**：比照 Kaltura、Panopto 的雙畫面播放器，用子母畫面。寬螢幕左文字；右欄一個 16:9 舞台，大的佔滿、小的 30% 疊在角落（`--shadow-floating`、`--corner-md`）。預設投影片大、影片小（右下）。小窗上緣有一條「⠿」拖曳條（`--bg-page`、1px `--border`、`--corner-sm` 上圓角；小窗本身是 iframe 接不到拖曳），可拖到舞台內任何位置，方向鍵每次移動 10%、Shift＋方向鍵貼邊；投影片大時不會蓋到 PDF.js 工具列。位置存成可移動範圍的比例，舞台變大變小都留在原處、不會出界。舞台下方控制列有「⇄ 影片放大／投影片放大」「↻ 換角落」（依順時針換角，方向鍵直接選角）「隱藏小窗」（隱藏時聲音照常）；選擇與位置記在 localStorage。投影片小窗時把 PDF.js 工具列推出視窗外，只留頁面。目錄在控制列下方填滿剩餘高度、欄內捲動。整欄一個畫面高、停在 Ask AI 鈕上方，期間頁面用滿視窗寬、隱藏 Ask AI 快捷鈕與回到頂端。欄寬 `pipSidebarWidth` 依視窗寬高算，文章至少留約 600px。投影片面板 `.slide-reader-panel--docked` 非 modal、隱藏自身標題列。正文「投影片第 N 頁」與目錄章節時間都會翻到該頁。窄於 1000px 或側欄收起時回到原本的彈出面板。
+  - **章節時間**：某節標題後三個區塊內有指向本頁影片的時間連結（`&t=`，或文字以 00:00 起算的連結），就算一個章節；同一支影片至少兩章才顯示。目錄項目旁加 `--brand-700`、`--fs-xs`、等寬數字的時間鈕，點了跳到該節並從那一秒播放；嵌入被拒（顯示「請前往 YouTube 觀看」）時改開 YouTube 該秒。分割檢視時側欄隱藏，章節清單改顯示在固定播放器下方（1px `--border`、`--corner-md`）。
+  - **小視窗（≥700px）**：播放中的嵌入捲出畫面時，縮成浮動播放器（`--shadow-floating`），原位用 `::before` 保留高度不讓內文跳動。預設左下角（右下已有 Ask AI、回到頂端與重點摘要鈕）。影片外側的控制列有「⠿ 移動」（可拖到畫面任何位置，四周留 `--space-6`、上方讓出頁首；位置存成比例，視窗縮放後不出界；方向鍵每次 10%、Shift＋方向鍵貼邊；控制列與縮放角依所在象限放在朝畫面中央那側）與「關閉 ×」（Esc 也可關，暫停並收起，下次播放才再浮出）；朝畫面中央的那個角有縮放拖曳角（240–720px，↑↓ 也可調）。位置與大小記在 localStorage。
 
 ### 4.21 video-gallery（```video-gallery）
 
@@ -590,7 +606,9 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
    - 文章頁：Mermaid 與 YouTube 的上下 1.5rem 與 YouTube 圖說 0.875rem 跟 token 同值卻沒有改用（Post:1395、1414、1489）；§3.1 列出的字級。
    - 這些要嘛新增級距、要嘛改外觀對齊，需要設計決定，不是機械替換。
 5. **導覽列與 About 頁只部分 token 化**：導覽列與頁首（Layout:241–380）仍多是字面值（例如 skip link 4px 圓角 Layout:189、nav 字級 0.8／0.78／0.7rem）；About 頁（Layout:761–1543）有 10／6／2／14px 圓角（Layout:908、1059、1119、1193、1226）與大量字面值字級、間距。
-6. **後台**：`admin-tokens.css` 是獨立系統，本文件不涵蓋。
+6. **後台元件規格還沒寫進 §4**：後台顏色已統一到 tokens.css（§7），但面板、表格、表單、狀態的長相與何時用只有 `/design/` 的範例，還沒有逐一寫成 §4 那樣的規格。
+7. **兩份 shadcn 對應**：`src/styles/chat.css` 與 `src/styles/globals.css` 各有一份 `@theme inline`，對應略有不同（Chat 的 `background` 是 `--bg-card`、`accent` 是 `--brand-100`；後台是 `--bg-page`、`--bg-muted`）。要不要合成一份、Chat 的 hover 要不要改中性，還沒決定。
+8. **flow builder 節點分類色**：`src/components/admin/console/flow-builder/step-fields.ts` 與 `FlowEditor.tsx` 的 `STEP_COLORS` 是 9 色分類色盤，仍是字面值；圖表色盤 `--diagram-s1`～`s5` 只有 5 色，要不要擴充成共用的分類色 token 還沒決定。
 
 ---
 
@@ -602,4 +620,29 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
 4. **看 `/styleguide/`。** 這個頁面把本文件列的每個元件都渲染一次，改完 CSS 直接在這裡比對，不用翻文章找範例。新增元件要把範例加進 `src/content/styleguide/styleguide.md`。
 5. **跑 `pnpm verify`。** 它包含 `check:chat-style`（含 `--self-test`）、`check:diagram-text` 等檢查；紅燈就修真正的問題，不弱化檢查。
 6. **版面測試會擋。** `tests/visual/styleguide.spec.ts` 在 CI 的 `pnpm test:visual` 裡跑，對 `/styleguide/` 檢查：頁面沒有橫向溢出、文字對比足夠、語言切換膠囊精簡且與內文對齊、窄表格不溢出、圖表顯示寬度不超過 viewBox。這些是 §1 原則 3–6 的自動化版本；新元件要加進 `/styleguide/` 才會被涵蓋。依專案規則，本機跑測試前要先取得同意，否則以 CI 結果為準。
-7. **回頭更新這份文件。** 改了值或行號就同步更新對應段落；新增元件就在 §4 補一節（長相、何時用、何時不用、寫法、CSS 位置）；修掉 §5.2 的項目就移到 §5.1。
+7. **看 `/design/`。** 後台與通用元件（`src/components/ui/`、`src/components/admin/`）的範例在這頁；新增元件要在 `src/components/design/UiShowcase.tsx`（React）或 `src/pages/design/index.astro`（Astro）補範例，否則元件清單會標「沒有範例」。
+8. **回頭更新這份文件。** 改了值或行號就同步更新對應段落；新增元件就在 §4 補一節（長相、何時用、何時不用、寫法、CSS 位置）；修掉 §5.2 的項目就移到 §5.1。
+
+---
+
+## 7. 全站分層與後台
+
+全站 UI 分四層，參考 Ghost Admin 的 Shade 設計系統。引用只能往下：頁面用 Pattern，Pattern 用通用元件，元件只用 token。
+
+| 層 | 位置 | 放什麼 |
+|---|---|---|
+| Token | `src/styles/tokens.css` | 顏色、字級、間距、圓角、陰影；淺色與深色各一組值 |
+| 通用元件 | `src/components/ui/`（shadcn/ui，React） | 按鈕、輸入框、對話框等，不懂任何業務 |
+| Pattern | `src/components/admin/`、`src/components/ai-elements/` 等 | 懂業務的組合：後台面板、狀態徽章、表格、session 訊息 |
+| 頁面 | `src/pages/` | 組合 Pattern，不自己定顏色 |
+
+新東西放哪一層：只是一個值 → token；通用控制項 → 先找 `ui/`，沒有才新增；懂業務且在兩個以上頁面重複 → Pattern；只出現一次就先留在頁面裡。
+
+後台的接法：
+
+- `src/styles/admin-tokens.css` 第一行 `@import "./tokens.css"`，自己只宣告後台版面尺寸（`--sidebar-width`），不宣告任何顏色。後台各頁的樣式 class 仍在這個檔。
+- shadcn 元件與 Tailwind 語意 class（`bg-primary`、`text-muted-foreground`、`border-border`）透過 `src/styles/globals.css` 的 `@theme inline` 取 token；那裡不寫字面色。
+- 深色：後台與前台共用 `localStorage` 的 `theme` 偏好與 `[data-theme="dark"]`；`globals.css` 用 `@custom-variant dark` 讓 Tailwind 的 `dark:` 跟著 `data-theme` 走。元件不需要寫 `dark:` 顏色變體，token 會自己換值。
+- 字級與圓角：後台、通用元件、AI 對話元件只用 `--fs-*`、`--corner-*`（Tailwind 寫 `text-(length:--fs-sm)`、`rounded-(--corner-md)`；`text-xs`／`text-sm` 與 token 同值也可以）。2026-11-27 把後台 27 種字面字級收斂到這組級距：≤10px→`2xs`、11–12.8px→`xs`、13–15px→`sm`；相對單位 `em` 與正圓 `50%` 保留。`check:chat-style` 規則 8 擋字面字級與圓角。
+- Astro 版（`AdminButton.astro` 等）與 React 版（`ui/button.tsx`）並存：不需要 hydrate 的頁面用 Astro 版，互動 island 用 React 版；兩者顏色都只來自 token。
+

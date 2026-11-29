@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "swebench_verified_top5": [
     { "rank": 1, "model": "Sonar Foundation Agent + Claude 4.5 Opus", "org": "Sonar", "score": 79.20 },
     { "rank": 2, "model": "live-SWE-agent + Claude 4.5 Opus medium", "org": "UIUC", "score": 79.20 },
@@ -8,11 +8,11 @@
     { "rank": 5, "model": "EPAM AI/Run Developer Agent + Atlassian Rovo Dev + Claude 4.5 Opus（三方並列 76.80）", "org": "EPAM／Atlassian／Anthropic", "score": 76.80 }
   ],
   "lmsys_agent_top5": [
-    { "rank": 1, "model": "Claude Fable 5.2 (Max)", "score": 27.42, "ci": "[24.46%, 30.38%]" },
-    { "rank": 2, "model": "Claude Opus 5.5 (Max)", "score": 18.63, "ci": "[16.60%, 20.65%]" },
-    { "rank": 3, "model": "Gemini 4 Neon (High)", "score": 18.41, "ci": "[15.90%, 20.93%]" },
-    { "rank": 4, "model": "Gemini 4 Carbon (High)", "score": 16.10, "ci": "[15.41%, 16.79%]" },
-    { "rank": 5, "model": "Claude Sonnet 5.5 (Max)", "score": 15.56, "ci": "[12.66%, 18.46%]" }
+    { "rank": 1, "model": "Claude Fable 5.2 (Max)", "score": 27.44, "ci": "[24.44%, 30.44%]" },
+    { "rank": 2, "model": "Claude Opus 5.5 (Max)", "score": 19.12, "ci": "[17.05%, 21.18%]" },
+    { "rank": 3, "model": "Gemini 4 Neon (High)", "score": 18.29, "ci": "[15.78%, 20.79%]" },
+    { "rank": 4, "model": "Gemini 4 Carbon (High)", "score": 16.13, "ci": "[15.44%, 16.82%]" },
+    { "rank": 5, "model": "Claude Sonnet 5.5 (Max)", "score": 15.21, "ci": "[12.31%, 18.11%]" }
   ],
   "aa_agentic_index_top3": [
     { "rank": 1, "model": "Gemini 4 Neon (Antigravity CLI, xhigh)", "org": "Google", "score": 59 },
@@ -22,10 +22,10 @@
   "cursorbench_top5": [
     { "rank": 1, "model": "Gemini 4 Neon (Extra High)", "org": "Google", "score": 65.4, "version": "4.1" },
     { "rank": 2, "model": "Gemini 4 Carbon (High)", "org": "Google", "score": 61.5, "version": "4.1" },
-    { "rank": 3, "model": "Gemini 4 Hydrogen (High)", "org": "Google", "score": 61.4, "version": "4.1" },
-    { "rank": 4, "model": "Claude Fable 5.2", "org": "Anthropic", "score": 61.3, "version": "4.1" },
-    { "rank": 5, "model": "Claude Opus 5.5", "org": "Anthropic", "score": 58.1, "version": "4.1" }
+    { "rank": 3, "model": "Gemini 4 Hydrogen (Extra High)", "org": "Google", "score": 61.4, "version": "4.1" },
+    { "rank": 4, "model": "Claude Fable 5.2 (Max)", "org": "Anthropic", "score": 61.3, "version": "4.1" },
+    { "rank": 5, "model": "Claude Opus 5.5 (Max)", "org": "Anthropic", "score": 58.1, "version": "4.1" }
   ],
   "morphllm_top3": null,
-  "notes": "2026-11-22：CursorBench 異動，已產出文章（2026-11-22-benchmark-cursorbench-4-1-neon）。BenchLM 11-20 把官方 current 版本從 4.0 切到 4.1（4.1 於 2026-11-18 發布，任務集改版、不可與 4.0 直接比較），Gemini 4 Neon（Extra High）以 65.4% 登頂、取代原 4.0 冠軍 Gemini 4 Carbon（4.1 版 61.5%，降為第二），Gemini 4 Hydrogen 躍升第三（61.4%）、Claude Fable 5.2 退至第四（61.3%）、Claude Opus 5.5 第五（58.1%）。這個 65.4% 數字 11-20 報導時僅為 Google 自測、未被 BenchLM 收錄，今天已轉為官方榜獨立認證結果，已用 Cursor 官方 X 公告、kingy.ai、TestingCatalog、AlphaSignal 四個獨立來源交叉確認。其餘三個常態追蹤榜單無異動：SWE-bench Verified（Bash python3 -I 直連 raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json，180 筆 Verified 結果，用 result['resolved']）前 5 名 79.20／79.20／78.80／77.40／76.80（三方並列）與昨日逐位元相同；Arena Agent（Groundlane web_fetch 打 HF datasets-server，lmarena-ai/leaderboard-dataset，config=agent，latest split）leaderboard_publish_date 仍是 2026-11-18（未推進），top5 分數與排序逐位元相同；Artificial Analysis Coding Agent Index（官網 /agents/coding-agents 用 render=always 仍只回圖表標題無數值表格，Q-023 既有阻塞持續，改用 Groundlane web_search 交叉比對 orcarouter.ai／trendingtopics.eu／dev.to／Google 官方部落格四篇報導）維持 Neon 58.6~59 第一、Fable 5.2／Opus 5.5 並列 58 第二、Carbon 54~55 第三，與昨日快照同一順位、分差在四捨五入誤差內，非顯著變動。morphllm.com/leaderboard 持續回 404，無法存取，維持既有 Q-023 阻塞。"
+  "notes": "2026-11-29：Groundlane MCP web_fetch／web_search 可用，但 lmarena.ai／cursor.com 直連 web_fetch 本次分別遇 browser-challenge 與 Bad Gateway，改用 web_search 交叉比對二次引用來源，toolDegradation 記錄於此。SWE-bench Verified（Bash curl 直連 raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json，4,091,442 bytes，與昨日同一位元數，python3 -I 解析 180 筆 Verified 結果）：前 5 名 79.20／79.20／78.80／77.40／76.80，與 2026-11-28 快照逐位元相同，無異動。LMSYS Agent Arena Index：web_search 命中 lmarena.ai／benchleader.com 官方與二次引用，前 5 名順位 Fable 5.2(Max)／Opus 5.5(Max)／Gemini 4 Neon(High)／Gemini 4 Carbon(High)／Sonnet 5.5(Max) 與昨日快照順位一致（benchleader.com 顯示的 Elo 式分數 1448.5／1342.1／1331.4／1304.1／1291.8 與快照原記的勝率% 格式為不同量表，但排名順序不變，不構成異動）。CursorBench 4.1（web_search 命中 benchlm.ai／ridgebench.com／aibenchindex.com 多方二次引用）：前 5 名 65.4／61.5／61.4／61.3／58.1 與昨日快照逐項相同；aibenchindex.com 明確標註「CursorBench 4.1 currently shows the 2026-11-19 53-row table」，changelog 仍停在 Nov 18，無新版本。Artificial Analysis Coding Agent Index：web_search 僅命中 2026-11-14 的 ArtificialAnalysis 官方 X 貼文（「Claude Fable 5.2 and Claude Opus 5.5 share the lead at 58」）與 benchlm.ai 的另一份小數點版本（58.6／58.5／58.4...），後者疑為過期或不同快照、與快照記錄的整數版（59／58／58）量表不同，但兩者都指向 Antigravity+Neon 與 Fable/Opus 並列前段的同一格局，無法找到比 2026-11-14 更新且互相牴觸的官方公告，判定無新異動。Q1/Q2 補充 web_search（day 範圍）發現 Sber GigaChat 4 自測 SWE-bench Verified 80.89%（非 swebench.com 官方榜、Sber 不在 watchlist）、ornith-ai/Ornith-1.5-397B 於 HuggingFace 社群表自報 86 分（非 swebench.com 官方榜、ornith-ai 不在 watchlist）、WarpGrep v2（YC Launch）SWE-bench Pro 加成（非本 routine P1/P2 追蹤榜單），均不構成觸發條件。morphllm.com/leaderboard 本次重新嘗試仍 404（與昨日相同），維持既有 Q-023 阻塞，無新進展。"
 }
