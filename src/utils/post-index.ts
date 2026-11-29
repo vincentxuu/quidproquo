@@ -13,6 +13,9 @@ export interface PostIndex {
   byId: Map<string, Post>;
   indexByIdByLang: Map<string, Map<string, number>>;
   bySeries: Map<string, Post[]>;
+  byTag: Map<string, Post[]>;
+  byCategory: Map<string, Post[]>;
+  byLangByDate: Map<string, { posts: Post[]; times: number[] }>;
   membershipsByPostId: Map<string, SeriesMembership[]>;
   seriesSlugsByPostId: Map<string, string[]>;
 }
@@ -21,6 +24,8 @@ export function createPostIndex(posts: Post[]): PostIndex {
   const byLang = new Map<string, Post[]>();
   const byId = new Map<string, Post>();
   const bySeries = new Map<string, Post[]>();
+  const byTag = new Map<string, Post[]>();
+  const byCategory = new Map<string, Post[]>();
   const membershipsByPostId = new Map<string, SeriesMembership[]>();
   const seriesSlugsByPostId = new Map<string, string[]>();
 
@@ -34,6 +39,17 @@ export function createPostIndex(posts: Post[]): PostIndex {
       byLang.set(lang, langPosts);
     }
     langPosts.push(post);
+
+    for (const tag of post.data.tags ?? []) {
+      const key = `${lang}|${tag}`;
+      const tagged = byTag.get(key);
+      if (tagged) tagged.push(post);
+      else byTag.set(key, [post]);
+    }
+    const categoryKey = `${lang}|${post.data.category}`;
+    const categorised = byCategory.get(categoryKey);
+    if (categorised) categorised.push(post);
+    else byCategory.set(categoryKey, [post]);
 
     const memberships = getPostSeries(post);
     const slugs = memberships.map(m => getSeriesSlug(m.name));
@@ -51,8 +67,11 @@ export function createPostIndex(posts: Post[]): PostIndex {
   }
 
   const indexByIdByLang = new Map<string, Map<string, number>>();
+  const byLangByDate = new Map<string, { posts: Post[]; times: number[] }>();
   for (const [lang, langPosts] of byLang) {
     indexByIdByLang.set(lang, new Map(langPosts.map((post, index) => [post.id, index])));
+    const byDate = [...langPosts].sort((a, b) => a.data.date.getTime() - b.data.date.getTime());
+    byLangByDate.set(lang, { posts: byDate, times: byDate.map(p => p.data.date.getTime()) });
   }
 
   return {
@@ -60,6 +79,9 @@ export function createPostIndex(posts: Post[]): PostIndex {
     byId,
     indexByIdByLang,
     bySeries,
+    byTag,
+    byCategory,
+    byLangByDate,
     membershipsByPostId,
     seriesSlugsByPostId,
   };

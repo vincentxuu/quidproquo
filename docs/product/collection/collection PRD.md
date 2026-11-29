@@ -67,6 +67,19 @@
     "status": "finished",                 // finished | watching | dropped
     "oneLiner": "…",                      // 站主手填一句話
     "favoriteScenes": ["…"],
+    // 以下三個為選填；有資料才在作品頁渲染對應區塊
+    "quotes": [{                          // 金句
+      "text": "…", "speaker": "…", "ref": "第 1 季 4 話",
+      "source": { "label": "GQ", "url": "https://…" }, "spoiler": false
+    }],
+    "famousScenes": [{                    // 名場面（客觀代表場景）
+      "title": "…", "ref": "…", "take": "…",
+      "source": { "label": "Wikiquote", "url": "https://…" }, "spoiler": false
+    }],
+    "soundtrack": [{                      // 電影／戲劇配樂；動漫 OP/ED 仍由 meta.themes 提供
+      "title": "…", "artist": "…", "kind": "score | theme | insert",
+      "source": { "label": "Wikipedia 原聲帶", "url": "https://…" }
+    }],
     "audience": "同好",
     "review": "…",                        // 心得（Phase 2 由腳本生成草稿）
     "tier": "favorite",                   // favorite(真愛) | loved | watched

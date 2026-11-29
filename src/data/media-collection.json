@@ -1,5 +1,5 @@
 {
-  "_readme": "欄位規格見 docs/product/collection/collection PRD.md。動漫為站主提供清單；其中 rating/oneLiner/tier/favoriteScenes 是紅線欄位（AI 不代勞）：進擊的巨人沿用種子值，排球少年/鑽石王牌/咒術迴戰/鏈鋸人這四部留 rating 0、oneLiner 空，待站主填。電影與戲劇的種子佔位已於 2026-11-23 依站主指示移除；卡特教頭、環太平洋為站主提供，rating/oneLiner/tier 待站主填。",
+  "_readme": "欄位規格見 docs/product/collection/collection PRD.md。動漫為站主提供清單；其中 rating/oneLiner/tier/favoriteScenes 是紅線欄位（AI 不代勞）：進擊的巨人沿用種子值，排球少年/鑽石王牌/咒術迴戰/鏈鋸人這四部留 rating 0、oneLiner 空，待站主填。電影與戲劇的種子佔位已於 2026-11-23 依站主指示移除；卡特教頭、環太平洋為站主提供，rating/oneLiner/tier 待站主填。2026-11-28 經站主確認，新增 quotes（金句）、famousScenes（名場面）、soundtrack（電影配樂）三個選填欄位，並新增讓子彈飛；每則附 source 外部連結，主觀內容已經站主確認清單後寫入。",
   "works": [
     {
       "slug": "attack-on-titan",
@@ -35,6 +35,59 @@
       "status": "finished",
       "oneLiner": "",
       "favoriteScenes": [],
+      "quotes": [
+        {
+          "text": "所以我現在能做的，就是去相信大家。",
+          "speaker": "日向翔陽",
+          "source": { "label": "GQ 十大金句", "url": "https://www.gq.com.tw/article/%E6%8E%92%E7%90%83%E5%B0%91%E5%B9%B4-%E5%8A%87%E5%A0%B4%E7%89%88-%E9%87%91%E5%8F%A5-%E8%AA%9E%E9%8C%84-%E6%97%A5%E6%9C%AC-%E5%8B%95%E6%BC%AB-%E5%8B%95%E7%95%AB" }
+        },
+        {
+          "text": "將矗立在攻擊手眼前的牆劈開，正是舉球員存在的目的。",
+          "speaker": "影山飛雄",
+          "source": { "label": "GQ 十大金句", "url": "https://www.gq.com.tw/article/%E6%8E%92%E7%90%83%E5%B0%91%E5%B9%B4-%E5%8A%87%E5%A0%B4%E7%89%88-%E9%87%91%E5%8F%A5-%E8%AA%9E%E9%8C%84-%E6%97%A5%E6%9C%AC-%E5%8B%95%E6%BC%AB-%E5%8B%95%E7%95%AB" }
+        },
+        {
+          "text": "不准低頭，排球永遠是向上看的運動！",
+          "speaker": "烏養繫心",
+          "source": { "label": "GQ 十大金句", "url": "https://www.gq.com.tw/article/%E6%8E%92%E7%90%83%E5%B0%91%E5%B9%B4-%E5%8A%87%E5%A0%B4%E7%89%88-%E9%87%91%E5%8F%A5-%E8%AA%9E%E9%8C%84-%E6%97%A5%E6%9C%AC-%E5%8B%95%E6%BC%AB-%E5%8B%95%E7%95%AB" }
+        },
+        {
+          "text": "面對快速進步的你，我可能會輸也不一定，但是，絕不是在今天。",
+          "speaker": "及川徹",
+          "source": { "label": "GQ 十大金句", "url": "https://www.gq.com.tw/article/%E6%8E%92%E7%90%83%E5%B0%91%E5%B9%B4-%E5%8A%87%E5%A0%B4%E7%89%88-%E9%87%91%E5%8F%A5-%E8%AA%9E%E9%8C%84-%E6%97%A5%E6%9C%AC-%E5%8B%95%E6%BC%AB-%E5%8B%95%E7%95%AB" }
+        },
+        {
+          "text": "不試試看，你怎麼知道不可能呢？每個下一球都有可能成功的。",
+          "speaker": "西谷夕",
+          "source": { "label": "GQ 十大金句", "url": "https://www.gq.com.tw/article/%E6%8E%92%E7%90%83%E5%B0%91%E5%B9%B4-%E5%8A%87%E5%A0%B4%E7%89%88-%E9%87%91%E5%8F%A5-%E8%AA%9E%E9%8C%84-%E6%97%A5%E6%9C%AC-%E5%8B%95%E6%BC%AB-%E5%8B%95%E7%95%AB" }
+        }
+      ],
+      "famousScenes": [
+        {
+          "title": "月之輪（官方票選第 1 位）",
+          "ref": "第 3 季 4 話",
+          "take": "月島在對白鳥澤一戰算準時機攔下關鍵球；冷靜外殼下是對排球真正的熱情。",
+          "source": { "label": "LINE Today 十大名場面", "url": "https://today.line.me/tw/v3/article/35r9XE" }
+        },
+        {
+          "title": "極限開關（官方票選第 2 位）",
+          "ref": "第 2 季 24 話",
+          "take": "及川指名岩泉後奮不顧身救球，撞到桌椅仍回到場上。",
+          "source": { "label": "LINE Today 十大名場面", "url": "https://today.line.me/tw/v3/article/35r9XE" }
+        },
+        {
+          "title": "討厭的男人（官方票選第 7 位）",
+          "ref": "第 3 季 8 話",
+          "take": "烏養教練站起來大喊：不准低頭！排球永遠是向上看的運動！",
+          "source": { "label": "LINE Today 十大名場面", "url": "https://today.line.me/tw/v3/article/35r9XE" }
+        },
+        {
+          "title": "及川徹不是天才（官方票選第 10 位）",
+          "ref": "第 1 季 20 話",
+          "take": "面對真正有天賦的後輩影山，及川選擇繼續當努力家。",
+          "source": { "label": "LINE Today 十大名場面", "url": "https://today.line.me/tw/v3/article/35r9XE" }
+        }
+      ],
       "audience": "所有人",
       "review": "",
       "tier": "watched",
@@ -114,7 +167,78 @@
       "rating": 0,
       "status": "finished",
       "oneLiner": "",
-      "favoriteScenes": [],
+      "favoriteScenes": [
+        "卡特走進球館，要每個球員喊他 sir",
+        "球員簽下成績契約，Timo 當場撕約離隊",
+        "鎖上球館：球員留在教室讀書，不達標不比賽",
+        "州賽輸掉後更衣室的「Rich-what? → Richmond!」"
+      ],
+      "quotes": [
+        {
+          "text": "As of now, you are a sir. So are the rest of you. “Sir” is a term of respect — and you will have my respect until you abuse it.",
+          "speaker": "Coach Carter",
+          "ref": "初進球館",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Coach_Carter" }
+        },
+        {
+          "text": "Our deepest fear is not that we are inadequate. Our deepest fear is that we are powerful beyond measure.",
+          "speaker": "Timo Cruz",
+          "ref": "結尾更衣室",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Coach_Carter" },
+          "spoiler": true
+        },
+        {
+          "text": "I came to coach basketball players, and you became students. I came to teach boys, and you became men.",
+          "speaker": "Coach Carter",
+          "ref": "決賽後",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Coach_Carter" },
+          "spoiler": true
+        },
+        {
+          "text": "Your job is to educate these students — I suggest you start doing yours.",
+          "speaker": "Ken Carter",
+          "ref": "與校長對話",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Coach_Carter" }
+        },
+        {
+          "text": "You said we’re a team. One person struggles, we all struggle. One person triumphs, we all triumph.",
+          "speaker": "Jason Lyle",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Coach_Carter" }
+        }
+      ],
+      "famousScenes": [
+        {
+          "title": "球員簽下成績契約",
+          "ref": "開場",
+          "take": "2.3 GPA、坐前排、繳交進度報告；簽約才准上場。",
+          "source": { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Coach_Carter" }
+        },
+        {
+          "title": "球館上鎖與董事會表決",
+          "take": "戰績不敗卻因成績被停賽；卡特在聽證會上說要辭職。",
+          "source": { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Coach_Carter" }
+        },
+        {
+          "title": "Timo Cruz 念出《Our Deepest Fear》",
+          "take": "他回到球隊，向卡特說：你救了我的命。",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Coach_Carter" }
+        },
+        {
+          "title": "決賽輸給 St. Francis 後的更衣室",
+          "ref": "結尾",
+          "take": "「我來教籃球員，你們成了學生；我來教男孩，你們成了男人。」",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Coach_Carter" },
+          "spoiler": true
+        }
+      ],
+      "soundtrack": [
+        { "title": "All Night Long", "artist": "Red Café", "kind": "insert", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Coach_Carter_(soundtrack)" } },
+        { "title": "Professional", "artist": "Chingy feat. G.I.B.", "kind": "insert", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Coach_Carter_(soundtrack)" } },
+        { "title": "Roll Wit’ You", "artist": "Ciara", "kind": "insert", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Coach_Carter_(soundtrack)" } },
+        { "title": "Hope", "artist": "Twista feat. Faith Evans", "kind": "theme", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Coach_Carter_(soundtrack)" } },
+        { "title": "Wouldn’t You Like to Ride", "artist": "Kanye West、Malik Yusef、Common", "kind": "insert", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Coach_Carter_(soundtrack)" } },
+        { "title": "Let the Drummer Kick", "artist": "Citizen Cope", "kind": "insert", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Coach_Carter_(soundtrack)" } }
+      ],
       "audience": "",
       "review": "",
       "tier": "watched",
@@ -134,7 +258,178 @@
       "rating": 0,
       "status": "finished",
       "oneLiner": "",
-      "favoriteScenes": [],
+      "favoriteScenes": [
+        "安克拉治開場：吉普賽危機與 Yancy 陣亡",
+        "羅利與真子第一次神經同步",
+        "彭圖斯在 Shatterdome 演說：取消末日",
+        "香港決戰：Gipsy 斬開 Otachi",
+        "片尾漢尼拔從怪獸體內爬出找鞋"
+      ],
+      "quotes": [
+        {
+          "text": "To fight monsters, we created monsters.",
+          "speaker": "Raleigh Becket（旁白）",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Pacific_Rim_(film)" }
+        },
+        {
+          "text": "Today, we are cancelling the apocalypse!",
+          "speaker": "Stacker Pentecost",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Pacific_Rim_(film)" }
+        },
+        {
+          "text": "The world is coming to an end. So where would you rather die? Here, or in a Jaeger?",
+          "speaker": "Stacker Pentecost",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Pacific_Rim_(film)" }
+        },
+        {
+          "text": "It’s not obedience, Mr. Becket. It’s respect.",
+          "speaker": "Mako Mori",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Pacific_Rim_(film)" }
+        },
+        {
+          "text": "I’ll always be there for you! You can always find me in the drift!",
+          "speaker": "Stacker Pentecost",
+          "ref": "結尾",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Pacific_Rim_(film)" },
+          "spoiler": true
+        }
+      ],
+      "famousScenes": [
+        {
+          "title": "「To fight monsters, we created monsters」",
+          "ref": "開場旁白",
+          "take": "Jaeger 計畫在旁白中誕生，怪獸與機甲的對稱從一開始就定調。",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Pacific_Rim_(film)" }
+        },
+        {
+          "title": "Shatterdome 的四台機甲與戰爭鐘",
+          "take": "原本進駐 30 台 Jaeger 的基地，只剩四台；倒數時鐘加速。",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Pacific_Rim_(film)" }
+        },
+        {
+          "title": "羅利為真子出頭，痛毆 Chuck 要他道歉",
+          "take": "「I said, apologize to her.」——這部片的搭檔倫理濃縮在這一幕。",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Pacific_Rim_(film)" }
+        },
+        {
+          "title": "彭圖斯與查克引爆核彈，真子在 drift 中告別",
+          "ref": "結尾",
+          "take": "「You can always find me in the drift.」",
+          "source": { "label": "Wikiquote", "url": "https://en.wikiquote.org/wiki/Pacific_Rim_(film)" },
+          "spoiler": true
+        },
+        {
+          "title": "Gipsy 馱著怪獸屍體走進裂縫",
+          "ref": "結尾",
+          "take": "反應爐熔毀封住裂縫，羅利彈射逃生。",
+          "source": { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pacific_Rim_(film)" },
+          "spoiler": true
+        }
+      ],
+      "soundtrack": [
+        { "title": "Pacific Rim", "artist": "Ramin Djawadi", "kind": "score", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Pacific_Rim_(soundtrack)" } },
+        { "title": "Canceling the Apocalypse", "artist": "Ramin Djawadi", "kind": "score", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Pacific_Rim_(soundtrack)" } },
+        { "title": "Gipsy Danger", "artist": "Ramin Djawadi", "kind": "score", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Pacific_Rim_(soundtrack)" } },
+        { "title": "Mako", "artist": "Ramin Djawadi", "kind": "score", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Pacific_Rim_(soundtrack)" } },
+        { "title": "We Are the Resistance", "artist": "Ramin Djawadi", "kind": "score", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Pacific_Rim_(soundtrack)" } },
+        { "title": "The Breach", "artist": "Ramin Djawadi", "kind": "score", "source": { "label": "Wikipedia 原聲帶", "url": "https://en.wikipedia.org/wiki/Pacific_Rim_(soundtrack)" } }
+      ],
+      "audience": "",
+      "review": "",
+      "tier": "watched",
+      "postSlugs": [],
+      "deep": { "characters": [], "scenes": [], "meaning": "" }
+    },
+    {
+      "slug": "let-the-bullets-fly",
+      "type": "film",
+      "title": "讓子彈飛",
+      "originalTitle": "讓子彈飛",
+      "year": 2010,
+      "genres": ["動作", "喜劇", "劇情"],
+      "poster": "/images/collection/let-the-bullets-fly.jpg",
+      "externalIds": { "tmdb": "51533" },
+      "synopsis": "北洋年間，土匪張牧之劫下前往鵝城赴任的縣長火車，順勢冒充縣長進城；他與地方豪強黃四郎互相試探，湯師爺夾在中間。權力、金錢與「公平」的博弈，在黑色幽默與腥風血雨之間展開。",
+      "rating": 0,
+      "status": "finished",
+      "oneLiner": "",
+      "favoriteScenes": [
+        "火車伏擊：先開幾槍，讓子彈飛一會兒",
+        "進鵝城：只辦三件事，公平！",
+        "鴻門宴：彼時彼刻，恰如此時此刻",
+        "老六剖腹取粉",
+        "廣場上「槍在手，跟我走！」"
+      ],
+      "quotes": [
+        {
+          "text": "別急，讓子彈飛一會兒。",
+          "speaker": "張牧之（張麻子）",
+          "ref": "火車伏擊",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" }
+        },
+        {
+          "text": "我來鵝城只辦三件事，公平！公平！還是他媽的公平！",
+          "speaker": "張牧之（張麻子）",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" }
+        },
+        {
+          "text": "我是想站著，還把錢掙了！",
+          "speaker": "張牧之（張麻子）",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" }
+        },
+        {
+          "text": "步子邁大了，咔！容易扯著蛋。",
+          "speaker": "馬邦德（湯師爺）",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" }
+        },
+        {
+          "text": "沒有你，對我很重要。",
+          "speaker": "張牧之（張麻子）",
+          "ref": "結尾",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" },
+          "spoiler": true
+        },
+        {
+          "text": "殺人還要誅心？好可怕啊。",
+          "speaker": "黃四郎",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" }
+        }
+      ],
+      "famousScenes": [
+        {
+          "title": "「站著掙錢」與師爺論收稅",
+          "ref": "買官上任",
+          "take": "師爺說買官就是跪著要飯；張麻子要的是站著把錢掙了。",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" }
+        },
+        {
+          "title": "鴻門宴機鋒：你不會裝糊塗",
+          "take": "「彼時彼刻，恰如此時此刻」——張牧之與黃四郎互相試探。",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" }
+        },
+        {
+          "title": "真假麻匪驗屍，張麻子反咬黃四郎",
+          "take": "「胡萬就是麻匪！麻匪就是胡萬！」",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" }
+        },
+        {
+          "title": "處決假黃四郎、率眾攻碉樓",
+          "ref": "結尾",
+          "take": "當眾斬下替身，打破黃四郎在鵝城的心理威懾。",
+          "source": { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Let_the_Bullets_Fly" },
+          "spoiler": true
+        },
+        {
+          "title": "「沒有你，對我很重要」",
+          "ref": "結尾",
+          "take": "黃四郎問自己還是錢重要，張牧之給出第三個答案。",
+          "source": { "label": "中文 Wikiquote", "url": "https://zh.wikiquote.org/wiki/%E8%AE%93%E5%AD%90%E5%BD%88%E9%A3%9B" },
+          "spoiler": true
+        }
+      ],
+      "soundtrack": [
+        { "title": "The Sun Also Rises（太陽照常升起）", "artist": "久石讓", "kind": "theme", "source": { "label": "中文 Wikipedia", "url": "https://zh.wikipedia.org/wiki/%E8%AE%93%E5%AD%90%E5%BC%B9%E9%A3%9E" } }
+      ],
       "audience": "",
       "review": "",
       "tier": "watched",

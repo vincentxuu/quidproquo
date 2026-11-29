@@ -22,6 +22,12 @@ export interface CollectionWork {
   /** 站主手填一句話 */
   oneLiner: string;
   favoriteScenes: string[];
+  /** 金句：文本、說話者、出處與來源連結 */
+  quotes?: CollectionQuote[];
+  /** 名場面：客觀代表性場景，可附出處與來源連結 */
+  famousScenes?: CollectionFamousScene[];
+  /** 電影／戲劇手填配樂曲目；動漫的 OP/ED 仍由 meta.themes 提供 */
+  soundtrack?: SoundtrackTrack[];
   audience: string;
   review: string;
   tier: 'favorite' | 'loved' | 'watched';
@@ -59,6 +65,38 @@ export interface DeepScene {
   image?: string;
   take: string;
   spoiler?: boolean;
+}
+
+/** 可點的外部來源；流程見 PRD 的「資料來源」 */
+export interface CollectionSource {
+  label: string;
+  url: string;
+}
+
+export interface CollectionQuote {
+  text: string;
+  speaker: string;
+  /** 場景或時間點 */
+  ref?: string;
+  source?: CollectionSource;
+  spoiler?: boolean;
+}
+
+export interface CollectionFamousScene {
+  title: string;
+  ref?: string;
+  take?: string;
+  source?: CollectionSource;
+  spoiler?: boolean;
+}
+
+export interface SoundtrackTrack {
+  title: string;
+  artist?: string | null;
+  /** 配樂／主題曲／插曲；頁面上取代 anime 的 OP／ED 標籤 */
+  kind?: 'score' | 'theme' | 'insert';
+  spotify?: string | null;
+  source?: CollectionSource;
 }
 
 /** scripts/collection-meta.mjs 產生的客觀資料（media-collection.meta.json），站主不手改 */
@@ -101,6 +139,8 @@ export interface SeasonInfo {
 export interface ThemeSong {
   type: 'op' | 'ed';
   title: string;
+  /** 電影配樂手填時取代 OP／ED 標籤（配樂／主題曲／插曲） */
+  label?: string;
   artist: string | null;
   episodes: string | null;
   spotify: string | null;
