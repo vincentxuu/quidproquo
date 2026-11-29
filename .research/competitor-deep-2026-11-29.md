@@ -45,6 +45,21 @@
 - ❌ [小豆 AI 日報](https://eaglhuang.github.io/AI-learning-notes/daily/archive/)：最後一期 2026-10-11，已停更；其做法不再作為定期參考。
 - ❌ [CS146S 繁中講義]：2025 秋靜態課程站，無持續更新；可作為一次性結構靈感，但不進週期追蹤。
 
+## 英文來源（2026-11-29 補充，已讀入口頁）
+
+| 來源 | 最近更新 | 型態 | 可參考的點 |
+|---|---|---|---|
+| [TLDR AI](https://tldr.tech/ai/archives) | 2026-11-27（工作日每天） | 每日連結摘要 | 每則一句摘要＋原文連結；1M+ 讀者（首頁自述） |
+| [The Batch](https://www.deeplearning.ai/the-batch/) | 2026-11-27（週刊） | 週報＋Andrew 信件 | 「一句判斷」＋深度信件；ML Research／Business 分類 |
+| [Ben's Bites](https://www.bensbites.com/archive) | 2026-11-24（約週二篇） | 個人化觀點 | 標題即觀點、評論與視覺為主 |
+| [The Deep View](https://www.thedeepview.com/) | 每日（750,000+ 讀者自述） | 每日分析 | News/Analysis/Podcast 複合、RSS |
+
+已寫入 `.research/watchlists/competitors-en.json`（與中文版分開，避免 4 個 known_pages 上限）。
+
+## 其他仍活躍的繁中候選（待選讀）
+
+[AIDaily（ChibaKuma）](https://aidaily.chiba.tw/) 每日 07:00、[AIHOT](https://aihot.news/daily) 每日 08:00（日／週／月報＋RSS）、[橘鴉 AI 早報](https://daily.juya.uk/) 每日、[一天一AI](https://1day1ai.bnextmedia.com.tw/articles) 每工作天一則實戰案例（年度會員制）、[5min AI](https://5min-ai.com/) 每日 5 分鐘（僅摘要）、[知勢](https://edge.aif.tw/subscribe/) 週刊（僅摘要）。這些已進 pool 為 candidate，未進定期 watchlist（每份上限 4 個入口）。
+
 ## 來源與偏誤
 
 - 全數 `[read]` 但只讀入口頁；文章內文、訂閱定價、流量數字**未查證**。
