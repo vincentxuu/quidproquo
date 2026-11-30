@@ -73,7 +73,7 @@
 | `--bg-page` | `#ffffff` | `#121212` | 頁面底色 | tokens.css:27／152 |
 | `--bg-subtle` | `#f6f5f3` | `#1a1a1a` | 次層底：表頭、TL;DR、TOC、tag、行內程式碼、note 提示框、語言切換膠囊 | 28／153 |
 | `--bg-card` | `#ffffff` | `#1e1e1e` | 卡片、details、圖表的紙面；深色 hero 漸層兩端 | 29／154 |
-| `--bg-code` | `#1e1e2e` | `#0d1117` | 程式碼區塊底（實際被 Shiki 蓋掉，見 §4.5） | 30／155 |
+| `--bg-code` | `#1e1e1e` | `#0d1117` | 程式碼區塊底（實際被 Shiki 蓋掉，見 §4.5）、後台 console 輸出區 | 30／155 |
 | `--border` | `#e6e3de` | `#2e2e2e` | 所有 1px 邊框、h2 分隔線、表格格線、tag／膠囊外框、行內程式碼的內框線 | 23／148 |
 | `--border-strong` | `#cfcbc4` | `#3d3d3d` | 表單控制項外框（shadcn `input`）、需要比一般分隔線更明顯的框 | tokens.css |
 | `--bg-muted` | `#efedea` | `#262626` | 互動元件 hover／選取列的中性底（shadcn `accent`、後台導覽 hover）。強調色淡底 `--brand-50` 只留給「目前／啟用」狀態 | tokens.css |
@@ -598,7 +598,7 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
 
 依影響排序。
 
-1. **程式碼區塊的底色與字色不吃 token**：Shiki 在 `pre.astro-code` 寫 inline `style="background-color:#24292e;color:#e1e4e8"`，蓋過 `.content pre` 的 `--bg-code`／`--code-text`（Layout:544–545）。結果是有語法上色的區塊在淺色、深色模式都是 github-dark 的 `#24292e` 底，tokens.css 的 `--bg-code`（淺 `#1e1e2e`、深 `#0d1117`）與 `--code-text` 只對沒有經過 Shiki 的 `pre` 有效。修法方向：在 `shikiConfig` 設 `defaultColor: false`（只輸出 CSS 變數、不寫 inline 色），或改用 `css-variables` 主題，讓底色與字色回到 CSS 控制；改之前要確認語法色在兩種主題的對比。
+1. **程式碼區塊的底色與字色不吃 token**：Shiki 在 `pre.astro-code` 寫 inline `style="background-color:#24292e;color:#e1e4e8"`，蓋過 `.content pre` 的 `--bg-code`／`--code-text`（Layout:544–545）。結果是有語法上色的區塊在淺色、深色模式都是 github-dark 的 `#24292e` 底，tokens.css 的 `--bg-code`（淺 `#1e1e1e`、深 `#0d1117`）與 `--code-text` 只對沒有經過 Shiki 的 `pre` 有效。修法方向：在 `shikiConfig` 設 `defaultColor: false`（只輸出 CSS 變數、不寫 inline 色），或改用 `css-variables` 主題，讓底色與字色回到 CSS 控制；改之前要確認語法色在兩種主題的對比。
 2. **語意層 token 還沒有**：`--brand-700` 與 `--brand-500` 同值、`--text-secondary` 與 `--text-muted` 同值、`--heading-accent` 與強調色同值且沒有任何使用者（tokens.css:18–19、25–26、31）。元件作者仍要自己判斷「這裡算不算強調色的用途」。改成語意層 token（例如 `--link`、`--accent`、`--callout-note-bg`）的提案還在等決定；在那之前照原則 2 的清單選 token。
 3. **daily 標籤與 `--cat-*` 的耦合**：daily 的 TL;DR、read-priority 等標籤底色借用 `--cat-investing`、`--cat-ai`、`--cat-policy`（Post:772、798、821），分類色改成全灰後它們也一起變灰。這是配色改動的副作用，要不要給 daily 標籤自己的 token 還沒決定。
 4. **對不上級距、保留字面值的圓角與間距**：
