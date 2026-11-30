@@ -1834,6 +1834,557 @@
         }
       ],
       "themes": []
+    },
+    "let-the-bullets-fly": {
+      "fetchedAt": "2026-11-27",
+      "source": {
+        "tmdb": "https://www.themoviedb.org/movie/51533"
+      },
+      "backdrop": "/images/collection/let-the-bullets-fly-backdrop.jpg",
+      "tagline": "A comic western legend.",
+      "runtime": 132,
+      "episodes": null,
+      "seasons": null,
+      "studios": [],
+      "directors": [
+        {
+          "name": "Jiang Wen",
+          "role": "Director",
+          "id": {
+            "tmdb": 77301
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "Jiang Wen",
+          "character": "Pocky Zhang",
+          "order": 0,
+          "id": {
+            "tmdb": 77301
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-01.jpg"
+        },
+        {
+          "name": "Chow Yun-Fat",
+          "character": "Huang Silang",
+          "order": 1,
+          "id": {
+            "tmdb": 1619
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-02.jpg"
+        },
+        {
+          "name": "Ge You",
+          "character": "Old Tang",
+          "order": 2,
+          "id": {
+            "tmdb": 76913
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-03.jpg"
+        },
+        {
+          "name": "Carina Lau",
+          "character": "Magistrate's wife",
+          "order": 3,
+          "id": {
+            "tmdb": 12672
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-04.jpg"
+        },
+        {
+          "name": "Shao Bing",
+          "character": "The Second",
+          "order": 4,
+          "id": {
+            "tmdb": 131931
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-05.jpg"
+        },
+        {
+          "name": "Liao Fan",
+          "character": "The Third",
+          "order": 5,
+          "id": {
+            "tmdb": 99692
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-06.jpg"
+        },
+        {
+          "name": "Du Yiheng",
+          "character": "The Four",
+          "order": 6,
+          "id": {
+            "tmdb": 1174690
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-07.jpg"
+        },
+        {
+          "name": "Li Jing",
+          "character": "The Five",
+          "order": 7,
+          "id": {
+            "tmdb": 3548531
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-08.jpg"
+        }
+      ],
+      "themes": []
+    },
+    "fullmetal-alchemist-brotherhood": {
+      "fetchedAt": "2026-11-29",
+      "source": {
+        "anilist": "https://anilist.co/anime/5114",
+        "mal": "https://myanimelist.net/anime/5114"
+      },
+      "ids": {
+        "anilist": 5114,
+        "mal": 5114
+      },
+      "backdrop": "/images/collection/fullmetal-alchemist-brotherhood-backdrop.jpg",
+      "tagline": null,
+      "runtime": 25,
+      "episodes": 64,
+      "seasons": null,
+      "seasonList": [
+        {
+          "title": "Fullmetal Alchemist: Brotherhood",
+          "native": "鋼の錬金術師 FULLMETAL ALCHEMIST",
+          "year": 2009,
+          "episodes": 64,
+          "status": "FINISHED",
+          "ids": {
+            "anilist": 5114,
+            "mal": 5114
+          }
+        }
+      ],
+      "studios": [
+        "bones"
+      ],
+      "directors": [
+        {
+          "name": "入江泰浩",
+          "role": "Director",
+          "id": {
+            "anilist": 101232
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "朴璐美",
+          "character": "エドワード・エルリック",
+          "characterRomaji": "Edward Elric",
+          "order": 0,
+          "role": "MAIN",
+          "id": {
+            "anilist": 11
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-01.jpg"
+        },
+        {
+          "name": "釘宮理恵",
+          "character": "アルフォンス・エルリック",
+          "characterRomaji": "Alphonse Elric",
+          "order": 1,
+          "role": "MAIN",
+          "id": {
+            "anilist": 12
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-02.jpg"
+        },
+        {
+          "name": "高本めぐみ",
+          "character": "ウィンリィ・ロックベル",
+          "characterRomaji": "Winry Rockbell",
+          "order": 2,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 63
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-03.jpg"
+        },
+        {
+          "name": "小山茉美",
+          "character": "ピナコ・ロックベル",
+          "characterRomaji": "Pinako Rockbell",
+          "order": 3,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 65
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-04.png"
+        },
+        {
+          "name": "三宅健太",
+          "character": "スカー",
+          "characterRomaji": "Scar",
+          "order": 4,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 66
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-05.png"
+        },
+        {
+          "name": "津田匠子",
+          "character": "イズミ・カーティス",
+          "characterRomaji": "Izumi Curtis",
+          "order": 5,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-06.png"
+        },
+        {
+          "name": "三木眞一郎",
+          "character": "ロイ・マスタング",
+          "characterRomaji": "Roy Mustang",
+          "order": 6,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 68
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-07.png"
+        },
+        {
+          "name": "藤原啓治",
+          "character": "マース･ヒューズ",
+          "characterRomaji": "Maes Hughes",
+          "order": 7,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 69
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-08.png"
+        }
+      ],
+      "themes": [
+        {
+          "type": "op",
+          "title": "again",
+          "artist": "YUI",
+          "episodes": "1-14",
+          "spotify": "https://open.spotify.com/track/4OQq1bcP12GQQXJNupxqfR",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Hologram (ホログラム)",
+          "artist": "NICO Touches the Walls",
+          "episodes": "15-26",
+          "spotify": "https://open.spotify.com/track/3s067jTdOv8wnuUHeXdtjT",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Golden Time Lover (ゴールデンタイムラバー)",
+          "artist": "Sukima Switch",
+          "episodes": "27-38",
+          "spotify": "https://open.spotify.com/track/66DAA9F0AFPpDvezYunqm3",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Period",
+          "artist": "Chemistry",
+          "episodes": "39-50",
+          "spotify": "https://open.spotify.com/track/2Hv8CIxNzaCJoRPEzdvMTY",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Rain (レイン)",
+          "artist": "SID",
+          "episodes": "51-62",
+          "spotify": "https://open.spotify.com/track/2LZ9iobmtiQa52mZMIebuH",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Uso (嘘)",
+          "artist": "SID",
+          "episodes": "1-14",
+          "spotify": "https://open.spotify.com/track/0ODOmKxO0CKv4DzoP3HHIC",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "LET IT OUT",
+          "artist": "Miho Fukuhara",
+          "episodes": "15-26",
+          "spotify": "https://open.spotify.com/track/3O6uWEmwDlkT7EmucuRdvB",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Tsunaida Te (つないだ手)",
+          "artist": "Lil'B",
+          "episodes": "27-38",
+          "spotify": "https://open.spotify.com/track/7934ie1UyuInkuzQimJjjn",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Shunkan Sentimental (瞬間センチメンタル)",
+          "artist": "SCANDAL",
+          "episodes": "39-50",
+          "spotify": "https://open.spotify.com/track/2CFY24ovop3Ueel7ECzw0Y",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "RAY OF LIGHT",
+          "artist": "Nakagawa Shouko",
+          "episodes": "51-62",
+          "spotify": "https://open.spotify.com/track/18dGnO3Gc6dGTgLoQLwsVN",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Rain (レイン)",
+          "artist": "SID",
+          "episodes": "63",
+          "spotify": "https://open.spotify.com/track/2LZ9iobmtiQa52mZMIebuH",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Hologram (ホログラム)",
+          "artist": "NICO Touches the Walls",
+          "episodes": "64",
+          "spotify": "https://open.spotify.com/track/3s067jTdOv8wnuUHeXdtjT",
+          "youtube": null,
+          "season": 0
+        }
+      ]
+    },
+    "fullmetal-alchemist": {
+      "fetchedAt": "2026-11-29",
+      "source": {
+        "anilist": "https://anilist.co/anime/121",
+        "mal": "https://myanimelist.net/anime/121"
+      },
+      "ids": {
+        "anilist": 121,
+        "mal": 121
+      },
+      "backdrop": "/images/collection/fullmetal-alchemist-backdrop.jpg",
+      "tagline": null,
+      "runtime": 25,
+      "episodes": 51,
+      "seasons": null,
+      "seasonList": [
+        {
+          "title": "Fullmetal Alchemist",
+          "native": "鋼の錬金術師",
+          "year": 2003,
+          "episodes": 51,
+          "status": "FINISHED",
+          "ids": {
+            "anilist": 121,
+            "mal": 121
+          }
+        }
+      ],
+      "studios": [
+        "bones"
+      ],
+      "directors": [
+        {
+          "name": "水島精二",
+          "role": "Director",
+          "id": {
+            "anilist": 100083
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "朴璐美",
+          "character": "エドワード・エルリック",
+          "characterRomaji": "Edward Elric",
+          "order": 0,
+          "role": "MAIN",
+          "id": {
+            "anilist": 11
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-01.jpg"
+        },
+        {
+          "name": "釘宮理恵",
+          "character": "アルフォンス・エルリック",
+          "characterRomaji": "Alphonse Elric",
+          "order": 1,
+          "role": "MAIN",
+          "id": {
+            "anilist": 12
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-02.jpg"
+        },
+        {
+          "name": "豊口めぐみ",
+          "character": "ウィンリィ・ロックベル",
+          "characterRomaji": "Winry Rockbell",
+          "order": 2,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 63
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-03.jpg"
+        },
+        {
+          "name": "麻生美代子",
+          "character": "ピナコ・ロックベル",
+          "characterRomaji": "Pinako Rockbell",
+          "order": 3,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 65
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-04.png"
+        },
+        {
+          "name": "置鮎龍太郎",
+          "character": "スカー",
+          "characterRomaji": "Scar",
+          "order": 4,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 66
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-05.png"
+        },
+        {
+          "name": "津田匠子",
+          "character": "イズミ・カーティス",
+          "characterRomaji": "Izumi Curtis",
+          "order": 5,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-06.png"
+        },
+        {
+          "name": "大川透",
+          "character": "ロイ・マスタング",
+          "characterRomaji": "Roy Mustang",
+          "order": 6,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 68
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-07.png"
+        },
+        {
+          "name": "藤原啓治",
+          "character": "マース･ヒューズ",
+          "characterRomaji": "Maes Hughes",
+          "order": 7,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 69
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-08.png"
+        }
+      ],
+      "themes": [
+        {
+          "type": "op",
+          "title": "Melissa (メリッサ)",
+          "artist": "Porno Graffitti",
+          "episodes": "2-13",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "READY STEADY GO",
+          "artist": "L'Arc~en~Ciel",
+          "episodes": "14-25",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "UNDO",
+          "artist": "Cool Joke",
+          "episodes": "26-41",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Rewrite (リライト)",
+          "artist": "Asian Kung-fu Generation",
+          "episodes": "42-51",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Melissa (メリッサ)",
+          "artist": "Porno Graffitti",
+          "episodes": "1",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Kesenai Tsumi (消せない罪)",
+          "artist": "Nana Kitade",
+          "episodes": "2-13",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Tobira no Mukou e (扉の向こうへ)",
+          "artist": "YeLLOW Generation",
+          "episodes": "14-24",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Motherland",
+          "artist": "Crystal Kay",
+          "episodes": "26-41",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "I Will",
+          "artist": "Sowelu",
+          "episodes": "42-51",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        }
+      ]
     }
   }
 }

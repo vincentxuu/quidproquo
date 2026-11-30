@@ -372,8 +372,8 @@ export function SearchWidget({ lang = 'zh-TW' }: Props) {
                   style={{
                     padding: '0.5rem 1.5rem',
                     borderRadius: '9999px',
-                    border: '1px solid var(--color-border, #e5e7eb)',
-                    background: 'var(--color-bg, #fff)',
+                    border: '1px solid var(--border)',
+                    background: 'var(--bg-card)',
                     cursor: isLoadingMore ? 'not-allowed' : 'pointer',
                     opacity: isLoadingMore ? 0.6 : 1,
                   }}

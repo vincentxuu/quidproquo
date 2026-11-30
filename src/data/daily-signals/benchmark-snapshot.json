@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-30",
   "swebench_verified_top5": [
     { "rank": 1, "model": "Sonar Foundation Agent + Claude 4.5 Opus", "org": "Sonar", "score": 79.20 },
     { "rank": 2, "model": "live-SWE-agent + Claude 4.5 Opus medium", "org": "UIUC", "score": 79.20 },
@@ -22,10 +22,10 @@
   "cursorbench_top5": [
     { "rank": 1, "model": "Gemini 4 Neon (Extra High)", "org": "Google", "score": 65.4, "version": "4.1" },
     { "rank": 2, "model": "Gemini 4 Carbon (High)", "org": "Google", "score": 61.5, "version": "4.1" },
-    { "rank": 3, "model": "Gemini 4 Hydrogen (High)", "org": "Google", "score": 61.4, "version": "4.1" },
-    { "rank": 4, "model": "Claude Fable 5.2", "org": "Anthropic", "score": 61.3, "version": "4.1" },
-    { "rank": 5, "model": "Claude Opus 5.5", "org": "Anthropic", "score": 58.1, "version": "4.1" }
+    { "rank": 3, "model": "Gemini 4 Hydrogen (Extra High)", "org": "Google", "score": 61.4, "version": "4.1" },
+    { "rank": 4, "model": "Claude Fable 5.2 (Max)", "org": "Anthropic", "score": 61.3, "version": "4.1" },
+    { "rank": 5, "model": "Claude Opus 5.5 (Max)", "org": "Anthropic", "score": 58.1, "version": "4.1" }
   ],
   "morphllm_top3": null,
-  "notes": "2026-11-25：Groundlane MCP 本次連線正常（`web_fetch`／`web_search` 皆成功回應，連續被拒兩天後恢復），四個常態追蹤榜單皆未達 Step 4 顯著變動門檻。SWE-bench Verified：`swebench.com/` 首頁 Groundlane `web_fetch` 仍 OUTPUT_LIMIT（既有已知限制），改用 Bash curl 直連 raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json（4,091,442 bytes），python3 -I 解析 180 筆 Verified 結果，前 5 名 79.20／79.20／78.80／77.40／76.80（三方並列）與昨日逐位元相同。Arena Agent：Groundlane `web_fetch` 直連 datasets-server.huggingface.co（200）查 lmarena-ai/leaderboard-dataset，agent 子集 latest split，leaderboard_publish_date 仍是 2026-11-22（未推進新批次），前 5 名分數與排序逐位元相同（Fable 5.2 Max 27.44／Opus 5.5 Max 19.12／Gemini 4 Neon High 18.29／Gemini 4 Carbon High 16.13／Sonnet 5.5 Max 15.21）。CursorBench 4.1（Groundlane `web_fetch` 直連 cursor.com/en/cursorbench 官方頁，200）：53 組設定中依模型去重後前 5 名仍是 Gemini 4 Neon(Extra High) 65.4／Gemini 4 Carbon(High) 61.5／Gemini 4 Hydrogen(Extra High) 61.4／Fable 5.2(Max) 61.3／Opus 5.5(Max) 58.1，與昨日快照同一順位，changelog 仍停在 Nov 18 無新版本（新增觀察：Gemini 4 Neon High 63.7% 排在同模型 Extra High 65.4% 之後、於 Carbon High 61.5% 之前，屬同模型不同 reasoning effort 的既有列，不計入「前 5 名」去重口徑）。Artificial Analysis Coding Agent Index v2.1（Groundlane `web_search` 命中 orcarouter.ai 2026-11-19 發布的完整表）：前 5 名 Gemini 4 Neon(xhigh) 58.64／Fable 5.2(xhigh) 58.47／Devin Fusion CLI 58.40／Fable 5.2(high) 58.24／Opus 5.5(max) 58.16，與昨日快照順位一致（四捨五入後皆落在既有 59／58／58／58／58 區間內），來源未更新新批次。Q1/Q2 補充 web_search（day 範圍）未發現 watchlist 公司模型新登頂或新 SOTA 公告，僅有量化／蒸餾小模型（如 Ternary Bonsai 2.5 27B 75.6%、Qwen3-Coder-30B-A3B 52.2%）分數遠低於前 5 名門檻，不構成異動。morphllm.com/leaderboard 本次（Groundlane `web_fetch`，200 轉址後 404 Page Not Found）仍無排行榜頁面，維持既有 Q-023 阻塞，無新進展。"
+  "notes": "2026-11-30：Groundlane MCP web_search 正常；web_fetch 直連 swebench.com 本次遇 OUTPUT_LIMIT（上游頁面過大），改用 Bash curl 直連 raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json（4,091,442 bytes，與前日同一位元數），python3 -I 解析出 Verified 180 筆結果：前 5 名 79.20／79.20／78.80／77.40／76.80，與 2026-11-29 快照逐項相同，無異動。LMSYS Agent Arena Index：web_search 命中 benchleader.com 二次引用，前 5 名順位 Fable 5.2(Max)／Opus 5.5(Max)／Gemini 4 Neon(High)／Gemini 4 Carbon(High)／Sonnet 5.5(Max) 與前日快照順位一致（分數 27.4／19.1 與快照原記 27.44／19.12 為同一量表的捨位差，非異動）。CursorBench 4.1：web_search 命中 aibenchindex.com／dev.to／benchleader.com 多方二次引用，前 5 名 65.4／61.5／61.4／61.3／58.1 與前日快照逐項相同；aibenchindex.com 明確標註「CursorBench 4.1 currently shows the 2026-11-19 53-row table」，無新版本。Artificial Analysis Coding Agent Index：web_search 命中 af.net（2026-11-27）、claudegpt.si（2026-11-28 讀值）等二次引用，前 3 名 Gemini 4 Neon(Antigravity, xhigh) 59／Claude Code+Fable 5.2(xhigh) 與 Claude Code+Opus 5.5(max) 並列 58／Muse Code+Wonder Full(max) 54，與前日快照完全相同，無新官方公告推翻此排名。Q1/Q2 補充 web_search（day 範圍）發現：Cognition SWE-2.1（2026-11-24 發布，自測 Terminal-Bench 由 24.2 跳到 50.0）——Cognition 在 watchlist 屬 B1 非 A1/A2，且為自測、非 qaskills.sh 官方榜異動，不觸發；Sber GigaChat 4 自測 SWE-bench Verified 80.89%（與前日同一則新聞，非官方榜、非 watchlist）；ornith-ai/Ornith-1.5-397B HuggingFace 社群自報 86 分（與前日相同、非官方榜、非 watchlist）；JetBrains Mellum2.1 Instruct 自測 SWE-bench 40.4%／47.0%（小型模型、非 watchlist、非官方榜前 10）。均不構成觸發條件。morphllm.com/leaderboard 本次重新嘗試仍 404，維持既有 Q-023 阻塞，無新進展。"
 }
