@@ -3,7 +3,7 @@
  * 載入頁面：`src/layouts/PostLayout.astro`、`src/layouts/AdminV2Layout.astro` 與
  * `src/pages/chat.astro` 經 frontmatter `import '../styles/tokens.css'` 載入。全站（前台與後台）
  * 所有顏色、字級、間距、圓角都解析到這裡；shadcn 語意名（--color-primary 等）由
- * `src/styles/globals.css` 的 `@theme inline` 接到這裡。
+ * `src/styles/shadcn-theme.css` 的 `@theme inline` 接到這裡（全站一份）。
  *
  * 規則：
  * - 改色只改這裡，不准在頁面／layout 另起 `:root` 拷貝（見 scripts/check-chat-style.mjs）。
