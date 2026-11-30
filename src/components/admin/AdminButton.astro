@@ -1,5 +1,6 @@
 ---
 import Icons from '../Icons.astro';
+import { buttonVariants } from '../ui/button';
 
 type IconName =
   | 'search' | 'clock' | 'chevron-left' | 'chevron-right' | 'list' | 'link' | 'moon' | 'sun'
@@ -26,11 +27,9 @@ const {
   id,
   class: cls,
 } = Astro.props;
-const className = [
-  variant === 'primary' ? 'btn' : variant === 'danger' ? 'btn-danger' : 'btn-secondary',
-  variant === 'ghost' ? 'is-ghost' : '',
-  cls,
-];
+// 外觀與 React 的 <Button> 同一份定義（ui/button.tsx 的 buttonVariants → ui-recipes.css）
+const VARIANT = { primary: 'default', secondary: 'outline', danger: 'danger-soft', ghost: 'ghost' } as const;
+const className = [buttonVariants({ variant: VARIANT[variant] }), cls];
 ---
 
 {href ? (
@@ -44,10 +43,3 @@ const className = [
     <slot />
   </button>
 )}
-
-<style>
-  .is-ghost {
-    border-color: transparent;
-    background: transparent;
-  }
-</style>

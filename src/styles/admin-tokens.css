@@ -1,4 +1,5 @@
 @import "./tokens.css";
+@import "./ui-recipes.css";
 @import "tailwindcss/theme";
 @import "tailwindcss/utilities";
 /* 這份 utilities 也要跟 [data-theme] 切深色，否則 dark: 會改吃系統設定 */
@@ -148,9 +149,6 @@
   color: var(--brand-700);
 }
 
-.btn,
-.btn-secondary,
-.btn-danger,
 .action-btn,
 .command-button,
 .mini-btn,
@@ -178,8 +176,6 @@
   white-space: nowrap;
 }
 
-.btn:hover,
-.btn-secondary:hover,
 .action-btn:hover,
 .command-button:hover,
 .mini-btn:hover,
@@ -193,7 +189,6 @@
   text-decoration: none;
 }
 
-.btn,
 .command-button.primary,
 #save-settings {
   border-color: var(--brand-700);
@@ -201,7 +196,6 @@
   color: var(--text-on-solid);
 }
 
-.btn:hover,
 .command-button.primary:hover,
 #save-settings:hover {
   border-color: var(--brand-900);
@@ -209,24 +203,7 @@
   color: var(--text-on-solid);
 }
 
-.btn-secondary {
-  background: var(--bg-card);
-  color: var(--text-secondary);
-}
-
-.btn-danger,
-.btn.danger {
-  border-color: color-mix(in srgb, var(--danger) 35%, transparent);
-  background: var(--danger-bg);
-  color: var(--danger);
-}
-
-.btn-danger:hover,
-.btn.danger:hover {
-  border-color: var(--danger);
-  background: var(--danger-bg);
-  color: var(--danger);
-}
+/* 按鈕（.btn、.btn-secondary、.btn-danger）的外觀在 ui-recipes.css，這裡不再定義 */
 
 .mini-btn {
   min-height: 28px;
@@ -237,8 +214,6 @@
 }
 
 button:disabled,
-.btn:disabled,
-.btn-secondary:disabled,
 .mini-btn:disabled,
 .action-btn:disabled {
   cursor: not-allowed;
@@ -1200,14 +1175,16 @@ pre {
     grid-template-columns: 1fr;
   }
 
-  .btn,
-  .btn-secondary,
-  .btn-danger,
+  /* 只套頁面 HTML 寫的整排按鈕；React <Button>（data-slot）與指定尺寸（btn--*）的圖示、小按鈕維持原尺寸 */
+  :where(.btn, .btn-secondary, .btn-danger):not([data-slot]):not([class*='btn--']),
   .action-btn,
   .command-button,
   .settings-link {
     width: 100%;
     white-space: normal;
+    /* recipe 的按鈕是固定高度；撐滿寬度後文字可能換行，改成至少一行高 */
+    height: auto;
+    min-height: 2.25rem;
   }
 
   /* 分頁按鈕並排，不跟著撐滿換行 */
@@ -2249,20 +2226,7 @@ pre {
     font-size: var(--fs-sm);
   }
 
-  .btn-secondary {
-    padding: 0.4rem 0.75rem;
-    background: transparent;
-    color: var(--text-secondary);
-    border: 1px solid var(--border);
-    border-radius: var(--corner-md);
-    cursor: pointer;
-    font-size: var(--fs-sm);
-  }
 
-  .btn-secondary:hover {
-    border-color: var(--brand-700);
-    color: var(--text-primary);
-  }
 
   .stats-grid {
     display: grid;
@@ -2462,35 +2426,9 @@ pre {
     border-color: var(--brand-700);
   }
 
-  .btn {
-    padding: 0.5rem 1rem;
-    background: var(--brand-700);
-    color: var(--text-on-solid);
-    border: none;
-    border-radius: var(--corner-md);
-    cursor: pointer;
-    font-size: var(--fs-sm);
-  }
 
-  .btn.danger {
-    background: var(--danger);
-    color: var(--text-on-solid);
-  }
 
-  .btn.danger:hover {
-    background: color-mix(in srgb, var(--danger) 85%, var(--text-primary));
-    color: var(--text-on-solid);
-  }
 
-  .btn-secondary {
-    padding: 0.5rem 1rem;
-    background: transparent;
-    color: var(--text-secondary);
-    border: 1px solid var(--border);
-    border-radius: var(--corner-md);
-    cursor: pointer;
-    font-size: var(--fs-sm);
-  }
 
   .traces-container {
     display: grid;
@@ -3263,34 +3201,9 @@ pre {
     border-top: 1px solid var(--border);
   }
 
-  .btn {
-    padding: 0.6rem 1.25rem;
-    background: var(--brand-700);
-    color: var(--text-on-solid);
-    border: none;
-    border-radius: var(--corner-md);
-    cursor: pointer;
-    font-size: var(--fs-sm);
-  }
 
-  .btn:hover {
-    background: var(--brand-900);
-  }
 
-  .btn-secondary {
-    padding: 0.6rem 1.25rem;
-    background: transparent;
-    color: var(--text-secondary);
-    border: 1px solid var(--border);
-    border-radius: var(--corner-md);
-    cursor: pointer;
-    font-size: var(--fs-sm);
-  }
 
-  .btn-secondary:hover {
-    background: var(--brand-50);
-    color: var(--text-primary);
-  }
 
   .status-text {
     font-size: var(--fs-sm);

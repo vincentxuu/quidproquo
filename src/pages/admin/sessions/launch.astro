@@ -210,7 +210,7 @@ function defaultValueFor(input: FlowInput): string {
         <p id="launch-status" class="launch-status" role="status" aria-live="polite" hidden></p>
         <div class="form-actions">
           <a href="/admin" class="btn-secondary">取消</a>
-          <button type="submit" class="btn-primary" id="launch-submit">啟動執行</button>
+          <button type="submit" class="btn" id="launch-submit">啟動執行</button>
         </div>
       </form>
     </AdminPanel>
@@ -462,37 +462,9 @@ function defaultValueFor(input: FlowInput): string {
     gap: 0.75rem;
   }
 
-  .btn-primary {
-    padding: 0.5rem 1.25rem;
-    border: none;
-    border-radius: var(--corner-md);
-    background: var(--brand-700);
-    color: var(--text-on-solid);
-    font-size: var(--fs-sm);
-    font-weight: 600;
-    cursor: pointer;
-    transition: opacity 0.15s;
-  }
 
-  .btn-primary:hover {
-    opacity: 0.88;
-  }
 
-  .btn-secondary {
-    padding: 0.5rem 1.25rem;
-    border: 1px solid var(--border);
-    border-radius: var(--corner-md);
-    background: var(--bg-card);
-    color: var(--text-secondary);
-    font-size: var(--fs-sm);
-    text-decoration: none;
-    transition: background 0.15s;
-  }
 
-  .btn-secondary:hover {
-    background: var(--bg-muted);
-    color: var(--text-primary);
-  }
 
   .launch-status {
     min-height: 1.2rem;

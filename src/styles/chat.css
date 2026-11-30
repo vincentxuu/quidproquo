@@ -1,3 +1,5 @@
+/* 層級順序先宣告：recipe（components）要排在 utilities 之前，呼叫端的 utility 才蓋得過它 */
+@layer theme, base, components, utilities;
 @import "tailwindcss/theme";
 @import "tailwindcss/utilities";
 

@@ -644,5 +644,6 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
 - 深色：後台與前台共用 `localStorage` 的 `theme` 偏好與 `[data-theme="dark"]`；`shadcn-theme.css` 用 `@custom-variant dark` 讓 Tailwind 的 `dark:` 跟著 `data-theme` 走。
 - 字面色：`check:chat-style` 規則 7 涵蓋所有頁面、元件、版型與樣式（`src/pages`、`src/components`、`src/layouts`、`src/styles`）。例外只有機制需要的情境：`mask-image` 漸層（只看透明度）、`@media print`、`::backdrop` 的備用值，以及 flow builder 節點分類色盤（`step-fields.ts`）。元件不需要寫 `dark:` 顏色變體，token 會自己換值。
 - 字級與圓角：後台、通用元件、AI 對話元件只用 `--fs-*`、`--corner-*`（Tailwind 寫 `text-(length:--fs-sm)`、`rounded-(--corner-md)`；`text-xs`／`text-sm` 與 token 同值也可以）。2026-11-27 把後台 27 種字面字級收斂到這組級距：≤10px→`2xs`、11–12.8px→`xs`、13–15px→`sm`；相對單位 `em` 與正圓 `50%` 保留。`check:chat-style` 規則 8 擋字面字級與圓角。
-- Astro 版（`AdminButton.astro` 等）與 React 版（`ui/button.tsx`）並存：不需要 hydrate 的頁面用 Astro 版，互動 island 用 React 版；兩者顏色都只來自 token。
+- 按鈕外觀全站只定義一次，在 `src/styles/ui-recipes.css`（`@layer components`）：`.btn` 主要、`.btn-secondary` 次要、`.btn-secondary.is-ghost` 幽靈、`.btn-danger` 危險（輕）、`.btn.danger` 危險（重），尺寸 `.btn--xs／sm／lg／icon*`。三種寫法吃同一份：React `<Button>` 的 `buttonVariants()` 輸出這些 class；Astro `AdminButton.astro` 呼叫 `buttonVariants()`；頁面 HTML 與 inline script 組的字串直接寫 class。單一定義放在 CSS 而不是 JS，是因為 inline script 不經打包、呼叫不到 `buttonVariants()`。呼叫端的 Tailwind utility（`h-7`、`size-8`）排在 utilities 層，仍可覆蓋 recipe。新按鈕不要再寫自己的 `.btn` 樣式；要新外觀就在 recipe 加 variant，並在 `buttonVariants` 對上。
+- 不需要 hydrate 的頁面用 Astro 版元件，互動 island 用 React 版；兩者外觀同一份定義。
 
