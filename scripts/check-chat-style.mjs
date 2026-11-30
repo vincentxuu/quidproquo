@@ -52,7 +52,7 @@ export function findTokenRedefinitions(text, names) {
 // 深色模式全壞、跟前台不同色。顏色只能是 var(--token) 或 globals.css 接好的語意 class。
 // 唯一例外：flow builder 的節點分類色盤（step-fields.ts，理由寫在檔內）。
 const LITERAL_SCOPE = [
-  'src/styles/admin-tokens.css', 'src/styles/globals.css', 'src/layouts/AdminV2Layout.astro',
+  'src/styles/admin-tokens.css', 'src/styles/globals.css', 'src/styles/ui-recipes.css', 'src/styles/shadcn-theme.css', 'src/layouts/AdminV2Layout.astro',
   'src/components/admin/', 'src/components/ui/', 'src/components/design/', 'src/pages/admin/', 'src/pages/design/',
   'src/pages/handbook/', 'src/layouts/DocsShell.astro',
   'src/components/assistant-ui/', 'src/components/ai-elements/',

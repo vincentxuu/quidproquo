@@ -1,0 +1,144 @@
+/* 元件外觀 recipe：按鈕的長相只在這裡定義一次（2026-11-30 元件收斂）。
+ *
+ * 三種寫法吃同一份定義：
+ * - React：src/components/ui/button.tsx 的 buttonVariants() 輸出這裡的 class
+ * - Astro：src/components/admin/AdminButton.astro 呼叫 buttonVariants()
+ * - 頁面 HTML 與 inline script 組出的字串：直接寫 class="btn"／"btn-secondary"
+ *   （inline script 不經打包、呼叫不到 buttonVariants，所以單一定義放在 CSS 這層）
+ *
+ * 放在 @layer components：比元素預設（base）優先，又讓呼叫端的 Tailwind utility（utilities）能覆蓋。
+ * 顏色、字級、間距、圓角只用 tokens.css。由 admin-tokens.css（後台）與 shadcn-theme.css（Chat、後台 React）引入。 */
+
+@layer theme, base, components, utilities;
+
+@layer components {
+  /* ── 共同骨架 ── */
+  .btn,
+  .btn-secondary,
+  .btn-danger {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    height: 2.25rem;
+    padding: 0 var(--space-4);
+    border: 1px solid transparent;
+    border-radius: var(--corner-md);
+    font: inherit;
+    font-size: var(--fs-sm);
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  :is(.btn, .btn-secondary, .btn-danger):focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+
+  :is(.btn, .btn-secondary, .btn-danger):is(:disabled, [aria-disabled='true']) {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
+  :is(.btn, .btn-secondary, .btn-danger) svg {
+    flex-shrink: 0;
+    pointer-events: none;
+  }
+
+  :is(.btn, .btn-secondary, .btn-danger) svg:not([class*='size-']) {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  /* ── 外觀 ── */
+  /* 主要：實心強調色 */
+  .btn {
+    background: var(--brand-700);
+    color: var(--text-on-solid);
+  }
+
+  .btn:hover {
+    background: var(--brand-900);
+  }
+
+  /* 次要：框線、白底 */
+  .btn-secondary {
+    border-color: var(--border);
+    background: var(--bg-card);
+    color: var(--text-primary);
+  }
+
+  .btn-secondary:hover {
+    background: var(--bg-muted);
+  }
+
+  /* 幽靈：沒有框也沒有底，hover 才出現底色 */
+  .btn-secondary.is-ghost {
+    border-color: transparent;
+    background: transparent;
+  }
+
+  .btn-secondary.is-ghost:hover {
+    background: var(--bg-muted);
+  }
+
+  /* 危險（輕）：淡紅底，用在刪除、撤銷這類可逆或有確認的動作 */
+  .btn-danger {
+    border-color: color-mix(in srgb, var(--danger) 35%, transparent);
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  .btn-danger:hover {
+    border-color: var(--danger);
+  }
+
+  /* 危險（重）：實心紅底，用在不可逆的動作 */
+  .btn.danger {
+    background: var(--danger);
+    color: var(--text-on-solid);
+  }
+
+  .btn.danger:hover {
+    background: color-mix(in srgb, var(--danger) 85%, var(--text-primary));
+  }
+
+  /* ── 尺寸 ── */
+  :is(.btn, .btn-secondary, .btn-danger).btn--xs {
+    height: 1.5rem;
+    padding: 0 var(--space-2);
+    gap: var(--space-1);
+    font-size: var(--fs-xs);
+  }
+
+  :is(.btn, .btn-secondary, .btn-danger).btn--xs svg:not([class*='size-']) {
+    width: 0.75rem;
+    height: 0.75rem;
+  }
+
+  :is(.btn, .btn-secondary, .btn-danger).btn--sm {
+    height: 2rem;
+    padding: 0 var(--space-3);
+    gap: 0.375rem;
+  }
+
+  :is(.btn, .btn-secondary, .btn-danger).btn--lg {
+    height: 2.5rem;
+    padding: 0 var(--space-6);
+  }
+
+  :is(.btn, .btn-secondary, .btn-danger):is(.btn--icon, .btn--icon-xs, .btn--icon-sm, .btn--icon-lg) {
+    padding: 0;
+    aspect-ratio: 1;
+  }
+
+  :is(.btn, .btn-secondary, .btn-danger).btn--icon { width: 2.25rem; height: 2.25rem; }
+  :is(.btn, .btn-secondary, .btn-danger).btn--icon-xs { width: 1.5rem; height: 1.5rem; }
+  :is(.btn, .btn-secondary, .btn-danger).btn--icon-sm { width: 2rem; height: 2rem; }
+  :is(.btn, .btn-secondary, .btn-danger).btn--icon-lg { width: 2.5rem; height: 2.5rem; }
+}

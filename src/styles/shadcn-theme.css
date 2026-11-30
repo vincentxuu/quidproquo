@@ -3,6 +3,9 @@
    值一律在 tokens.css，深色由 [data-theme="dark"] 覆寫 tokens.css 自動切換，這裡不寫任何字面色。
    由 src/styles/chat.css（前台 Chat）與 src/styles/globals.css（後台）各自 @import。 */
 
+/* 按鈕等元件外觀 recipe（React buttonVariants 輸出的 class 定義在這裡） */
+@import "./ui-recipes.css";
+
 /* 深色由 [data-theme] 切換（全站同一份偏好）；沒這行 dark: 會改吃系統設定，跟 token 對不上 */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
