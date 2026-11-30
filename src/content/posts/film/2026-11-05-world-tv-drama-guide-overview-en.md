@@ -163,7 +163,7 @@ The last row has data behind it. [Omdia's analysis of Netflix's first-half 2024 
 | 18 | [Taiwan: romance, family and youth](/posts/film/2026-11-28-tdrama-romance-family-youth-en) | Someday or One Day, The Making of an Ordinary Woman, Forget You Not, I Am Married...But! and 12 more |
 | 19 | [Britain: crime, mystery and thrillers](/posts/film/2026-11-29-ukdrama-crime-mystery-thriller-en) | Adolescence, Slow Horses, Black Mirror, Peaky Blinders and 16 more |
 | 20 | [Britain: comedy, romance, fantasy and period](/posts/film/2026-11-29-ukdrama-comedy-romance-fantasy-period-en) | The Crown, Normal People, Derry Girls, Doctor Who and 12 more |
-| 21 | European and Latin American non-English dramas | Beyond Money Heist, what else comes from Spain, France, the Nordics, Germany and Latin America? |
+| 21 | [Europe and Latin America: non-English series](/posts/film/2026-11-30-euro-latam-non-english-drama-en) | Money Heist, Dark, Lupin, One Hundred Years of Solitude and 10 more |
 
 Posts without links are still being written. Other countries with long lists will also be split by genre. Whether a Thai post follows depends on how the earlier ones go.
 
