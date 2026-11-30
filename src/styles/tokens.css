@@ -28,7 +28,7 @@
   --bg-page:   #ffffff;
   --bg-subtle: #f6f5f3;
   --bg-card:   #ffffff;
-  --bg-code:   #1e1e2e;
+  --bg-code:   #1e1e1e; /* 中性近黑，不帶藍；後台 console 輸出區與未經 Shiki 的 pre 用 */
   --heading-accent: #1d6b4c; /* 同強調色 */
   --info-bg:    #f6f5f3; /* 中性，不再是藍 */
   --info-border: #8a857e;

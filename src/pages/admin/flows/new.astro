@@ -41,9 +41,8 @@ const breadcrumb = [
 
 <AdminV2Layout title={t('flows.newTitle')} section="flows" breadcrumb={breadcrumb}>
     <form id="new-form" autocomplete="off" class="grid items-start gap-4 max-lg:grid-cols-1 lg:grid-cols-[minmax(220px,280px)_minmax(420px,1fr)_minmax(210px,260px)]">
-      <section class="sticky top-3 grid gap-4 rounded-lg border border-border bg-card p-4 max-lg:static" aria-labelledby="setup-title">
+      <section class="sticky top-0 grid gap-4 rounded-lg border border-border bg-card p-4 max-lg:static" aria-labelledby="setup-title">
         <div class="grid gap-1">
-          <span class="text-xs font-bold uppercase tracking-wide text-muted-foreground">{t('flows.setup')}</span>
           <h2 id="setup-title" class="m-0 text-base font-bold">{t('flows.setup')}</h2>
         </div>
 
@@ -78,8 +77,8 @@ const breadcrumb = [
         </div>
       </section>
 
-      <section class="grid gap-2.5" aria-labelledby="editor-title">
-        <div class="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-3 border-b border-border bg-background py-2.5">
+      <section class="grid gap-2.5 rounded-lg border border-border bg-card p-4" aria-labelledby="editor-title">
+        <div class="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-3 border-b border-border bg-card pb-2.5">
           <div class="grid gap-1">
             <span class="text-xs font-bold uppercase tracking-wide text-muted-foreground">{t('flows.definition')}</span>
             <h2 id="editor-title" class="m-0 text-base font-bold">{t('flows.yamlLabel')}</h2>
@@ -117,9 +116,8 @@ const breadcrumb = [
         <div id="validation-errors" class="validation-errors hidden" aria-live="polite" role="alert"></div>
       </section>
 
-      <aside class="sticky top-3 grid gap-4 rounded-lg border border-border bg-card p-4 max-lg:static" aria-labelledby="summary-title">
+      <aside class="sticky top-0 grid gap-4 rounded-lg border border-border bg-card p-4 max-lg:static" aria-labelledby="summary-title">
         <div class="grid gap-1">
-          <span class="text-xs font-bold uppercase tracking-wide text-muted-foreground">{t('flows.preview')}</span>
           <h2 id="summary-title" class="m-0 text-base font-bold">{t('flows.preview')}</h2>
         </div>
         <dl class="summary-list m-0 grid gap-3 max-lg:grid-cols-4 max-sm:grid-cols-2">

@@ -79,6 +79,13 @@
   margin-top: var(--space-4);
 }
 
+/* grid 子元素的 margin 不會摺疊：下方 rag 區段的 .admin-panel { margin: 1rem 0 } 疊上 gap，
+   卡片間距變成約 48px（environments、access/audit）。grid 裡的間距只交給 gap。 */
+.admin-grid > .admin-panel,
+.grid > .admin-panel {
+  margin-block: 0;
+}
+
 .admin-panel.flush,
 .inventory-panel.flush {
   overflow: hidden;
@@ -488,6 +495,11 @@ button:disabled,
   background: var(--bg-subtle);
   min-width: 0;
   padding: 0.85rem 1rem;
+}
+
+/* AdminMetric 是 KPI 卡（cost 直接放頁面上、content 放 inventory 卡頂），用卡片紙面，跟其他卡片同一種元件 */
+.admin-metric {
+  background: var(--bg-card);
 }
 
 .admin-metric-value,
@@ -1201,6 +1213,13 @@ pre {
   /* 分頁按鈕並排，不跟著撐滿換行 */
   .pager > .btn-secondary {
     width: auto;
+    white-space: nowrap;
+  }
+
+  /* 區段標題列（ops 的 Recent Jobs）：按鈕維持原尺寸，標題才不會被擠成兩行 */
+  .section-header > .btn-secondary {
+    width: auto;
+    flex: none;
     white-space: nowrap;
   }
 
@@ -2358,8 +2377,10 @@ pre {
   .error { color: var(--danger); }
 
   @media (max-width: 768px) {
+    /* 單欄 grid 要明寫 1fr：桌機的 justify-content: space-between 會讓 auto 欄只取內容寬，選單被擠成「Last 30 da」 */
     .stats-header {
       display: grid;
+      grid-template-columns: minmax(0, 1fr);
     }
 
     .header-actions {

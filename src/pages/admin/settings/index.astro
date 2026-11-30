@@ -18,7 +18,8 @@ const areas: { href: string; label: string; desc: string; icon: IconName }[] = [
   { href: '/admin/settings/permissions', label: 'Permissions', desc: '權限政策', icon: 'shield' },
   { href: '/admin/settings/access', label: 'Access', desc: '使用者、角色、稽核', icon: 'lock' },
   { href: '/admin/settings/notifications', label: 'Notifications', desc: '各 routine 通知開關與 channel', icon: 'activity' },
-  { href: '/admin/settings/behavior', label: 'Behavior', desc: '各 routine 行為預設（auto-fix／auto-create）', icon: 'settings' },
+  // \u2011 是不斷行連字號：窄欄時 auto-create 曾斷成「auto-／create」
+  { href: '/admin/settings/behavior', label: 'Behavior', desc: '各 routine 行為預設（auto\u2011fix／auto\u2011create）', icon: 'settings' },
 ];
 ---
 

@@ -557,7 +557,7 @@ export function AdminSessionChat({
       {/* Compact header */}
       <div className="flex items-center gap-2 border-b border-[var(--border)] px-3 py-2 sm:px-4 sm:py-2.5">
         <div className="flex min-w-0 flex-1 items-center gap-2 overflow-hidden">
-          <h2 className="hidden truncate text-sm font-semibold text-[var(--text-primary)] sm:block">{sessionName}</h2>
+          <h2 className="min-w-0 truncate text-sm font-semibold text-[var(--text-primary)]">{sessionName}</h2>
           <Badge variant={badgeVariant(sessionStatus)} className="shrink-0">{sessionStatus}</Badge>
           {sessionModel ? (
             <span className="hidden items-center gap-1 truncate rounded-md bg-[var(--bg-subtle)] px-2 py-0.5 text-xs text-[var(--text-secondary)] sm:inline-flex">
