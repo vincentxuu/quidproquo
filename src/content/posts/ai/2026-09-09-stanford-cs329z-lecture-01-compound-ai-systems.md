@@ -113,6 +113,7 @@ caption: 依第 29–34 頁簡化的行動迴圈；證據足夠時可以回答�
 <rect class="dg-box" x="80" y="328" width="280" height="64" rx="6"/>
 <text class="dg-label" x="220" y="352" text-anchor="middle" dominant-baseline="central">新觀察回傳</text>
 <text class="dg-sub" x="220" y="372" text-anchor="middle" dominant-baseline="central">內容、狀態或錯誤</text>
+<text class="dg-edge" x="390" y="204" text-anchor="end" dominant-baseline="central">回饋</text>
 </svg>
 ```
 
@@ -333,6 +334,7 @@ caption: 本文自擬的固定工作流程；引用檢查仍可能漏判，不�
 <rect class="dg-box" x="92" y="432" width="256" height="64" rx="6"/>
 <text class="dg-label" x="220" y="456" text-anchor="middle" dominant-baseline="central">答案</text>
 <text class="dg-sub" x="220" y="476" text-anchor="middle" dominant-baseline="central">列乙、引用 E2</text>
+<text class="dg-edge" x="50" y="204" text-anchor="start" dominant-baseline="central">來源原文</text>
 </svg>
 ```
 

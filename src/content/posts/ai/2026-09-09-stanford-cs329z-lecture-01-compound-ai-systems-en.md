@@ -113,6 +113,7 @@ caption: Action loop simplified from pages 29–34; sufficient evidence can lead
 <rect class="dg-box" x="80" y="328" width="280" height="64" rx="6"/>
 <text class="dg-label" x="220" y="352" text-anchor="middle" dominant-baseline="central">Return observation</text>
 <text class="dg-sub" x="220" y="372" text-anchor="middle" dominant-baseline="central">Content, status, errors</text>
+<text class="dg-edge" x="390" y="204" text-anchor="end" dominant-baseline="central">Result</text>
 </svg>
 ```
 
@@ -333,6 +334,7 @@ caption: An original fixed workflow; checks can miss errors. This does not defin
 <rect class="dg-box" x="92" y="432" width="256" height="64" rx="6"/>
 <text class="dg-label" x="220" y="456" text-anchor="middle" dominant-baseline="central">Answer</text>
 <text class="dg-sub" x="220" y="476" text-anchor="middle" dominant-baseline="central">Supplier B; cite E2</text>
+<text class="dg-edge" x="50" y="204" text-anchor="start" dominant-baseline="central">Sources</text>
 </svg>
 ```
 
