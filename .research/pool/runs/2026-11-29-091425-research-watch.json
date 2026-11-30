@@ -1,0 +1,4446 @@
+{
+  "version": 1,
+  "batch": {
+    "version": 1,
+    "batch_id": "2026-11-29-research-watch-batch",
+    "date": "2026-11-29",
+    "max_requests": 32,
+    "rotation_week": 2968,
+    "rotation_offset": 3,
+    "sorted_watch_ids": [
+      "climbing-crags",
+      "climbing-gear",
+      "climbing-technique",
+      "design-ui",
+      "learning-methods"
+    ],
+    "execution_order": [
+      "design-ui",
+      "learning-methods",
+      "climbing-crags",
+      "climbing-gear",
+      "climbing-technique"
+    ],
+    "enabled_watch_count": 5,
+    "planned_requests": 30,
+    "jobs": [
+      {
+        "order": 1,
+        "watch_id": "design-ui",
+        "title": "設計／介面研究追蹤",
+        "category": "design",
+        "topic": "ui",
+        "run_id": "2026-11-29-design-ui-watch",
+        "request_count": 6,
+        "status": "planned",
+        "plan_path": "design-ui/plan.json",
+        "summary_path": "design-ui/summary.json",
+        "deferred_reason": null,
+        "reason": ""
+      },
+      {
+        "order": 2,
+        "watch_id": "learning-methods",
+        "title": "學習／學習方法研究追蹤",
+        "category": "learning",
+        "topic": "methods",
+        "run_id": "2026-11-29-learning-methods-watch",
+        "request_count": 6,
+        "status": "planned",
+        "plan_path": "learning-methods/plan.json",
+        "summary_path": "learning-methods/summary.json",
+        "deferred_reason": null,
+        "reason": ""
+      },
+      {
+        "order": 3,
+        "watch_id": "climbing-crags",
+        "title": "攀岩／岩場與路線研究追蹤",
+        "category": "climbing",
+        "topic": "crags",
+        "run_id": "2026-11-29-climbing-crags-watch",
+        "request_count": 6,
+        "status": "planned",
+        "plan_path": "climbing-crags/plan.json",
+        "summary_path": "climbing-crags/summary.json",
+        "deferred_reason": null,
+        "reason": ""
+      },
+      {
+        "order": 4,
+        "watch_id": "climbing-gear",
+        "title": "攀岩／裝備研究追蹤",
+        "category": "climbing",
+        "topic": "gear",
+        "run_id": "2026-11-29-climbing-gear-watch",
+        "request_count": 6,
+        "status": "planned",
+        "plan_path": "climbing-gear/plan.json",
+        "summary_path": "climbing-gear/summary.json",
+        "deferred_reason": null,
+        "reason": ""
+      },
+      {
+        "order": 5,
+        "watch_id": "climbing-technique",
+        "title": "攀岩／技巧與安全研究追蹤",
+        "category": "climbing",
+        "topic": "technique",
+        "run_id": "2026-11-29-climbing-technique-watch",
+        "request_count": 6,
+        "status": "planned",
+        "plan_path": "climbing-technique/plan.json",
+        "summary_path": "climbing-technique/summary.json",
+        "deferred_reason": null,
+        "reason": ""
+      }
+    ]
+  },
+  "summary": {
+    "version": 1,
+    "batch_id": "2026-11-29-research-watch-batch",
+    "date": "2026-11-29",
+    "max_requests": 32,
+    "planned_requests": 30,
+    "execution_order": [
+      "design-ui",
+      "learning-methods",
+      "climbing-crags",
+      "climbing-gear",
+      "climbing-technique"
+    ],
+    "complete": false,
+    "status_counts": {
+      "complete": 3,
+      "incomplete": 2,
+      "failed": 0,
+      "pending": 0,
+      "deferred": 0
+    },
+    "completed_watches": 3,
+    "new_sources": 21,
+    "known_sources": 33,
+    "new_source_ids": [
+      "src_0848a5f18c9ff701e3ed",
+      "src_1cf41100e66e8faed875",
+      "src_285e878746088eb27d39",
+      "src_38bd9794e6ba48782a09",
+      "src_4a63a6c9ee396fc1134e",
+      "src_6307629fb0eb55e14d70",
+      "src_698fb75e3c04ae769bf7",
+      "src_708b41a492abcb0b8963",
+      "src_7119375b9488bbc11995",
+      "src_7efcb188f5bd9516ddd4",
+      "src_800c11227a324e274156",
+      "src_8e2834e5603a52f48d4c",
+      "src_a83076f7140764615108",
+      "src_b443871365d1a90afb21",
+      "src_b6b2046144ea52c0042f",
+      "src_bb00996a7369978a6901",
+      "src_c2b8418504fcd865bef5",
+      "src_d99ec836c0db85ebf773",
+      "src_dd9d3b92075faf3f0794",
+      "src_e63abb999e9a46252e4e",
+      "src_fdea7b7983a48ca45631"
+    ],
+    "jobs": [
+      {
+        "order": 1,
+        "watch_id": "design-ui",
+        "title": "設計／介面研究追蹤",
+        "category": "design",
+        "topic": "ui",
+        "run_id": "2026-11-29-design-ui-watch",
+        "request_count": 6,
+        "status": "complete",
+        "plan_path": "design-ui/plan.json",
+        "summary_path": "design-ui/summary.json",
+        "deferred_reason": null,
+        "reason": "",
+        "completed_requests": 6,
+        "failed_requests": 0,
+        "missing_requests": [],
+        "new_sources": 7,
+        "known_sources": 4
+      },
+      {
+        "order": 2,
+        "watch_id": "learning-methods",
+        "title": "學習／學習方法研究追蹤",
+        "category": "learning",
+        "topic": "methods",
+        "run_id": "2026-11-29-learning-methods-watch",
+        "request_count": 6,
+        "status": "incomplete",
+        "plan_path": "learning-methods/plan.json",
+        "summary_path": "learning-methods/summary.json",
+        "deferred_reason": null,
+        "reason": "Per-watch evidence reports failures or unexecuted requests; coverage remains incomplete.",
+        "completed_requests": 5,
+        "failed_requests": 1,
+        "missing_requests": [],
+        "new_sources": 2,
+        "known_sources": 9
+      },
+      {
+        "order": 3,
+        "watch_id": "climbing-crags",
+        "title": "攀岩／岩場與路線研究追蹤",
+        "category": "climbing",
+        "topic": "crags",
+        "run_id": "2026-11-29-climbing-crags-watch",
+        "request_count": 6,
+        "status": "complete",
+        "plan_path": "climbing-crags/plan.json",
+        "summary_path": "climbing-crags/summary.json",
+        "deferred_reason": null,
+        "reason": "",
+        "completed_requests": 6,
+        "failed_requests": 0,
+        "missing_requests": [],
+        "new_sources": 5,
+        "known_sources": 6
+      },
+      {
+        "order": 4,
+        "watch_id": "climbing-gear",
+        "title": "攀岩／裝備研究追蹤",
+        "category": "climbing",
+        "topic": "gear",
+        "run_id": "2026-11-29-climbing-gear-watch",
+        "request_count": 6,
+        "status": "incomplete",
+        "plan_path": "climbing-gear/plan.json",
+        "summary_path": "climbing-gear/summary.json",
+        "deferred_reason": null,
+        "reason": "Per-watch evidence reports failures or unexecuted requests; coverage remains incomplete.",
+        "completed_requests": 4,
+        "failed_requests": 2,
+        "missing_requests": [],
+        "new_sources": 5,
+        "known_sources": 4
+      },
+      {
+        "order": 5,
+        "watch_id": "climbing-technique",
+        "title": "攀岩／技巧與安全研究追蹤",
+        "category": "climbing",
+        "topic": "technique",
+        "run_id": "2026-11-29-climbing-technique-watch",
+        "request_count": 6,
+        "status": "complete",
+        "plan_path": "climbing-technique/plan.json",
+        "summary_path": "climbing-technique/summary.json",
+        "deferred_reason": null,
+        "reason": "",
+        "completed_requests": 6,
+        "failed_requests": 0,
+        "missing_requests": [],
+        "new_sources": 2,
+        "known_sources": 10
+      }
+    ]
+  },
+  "watches": [
+    {
+      "watch_id": "design-ui",
+      "status": "complete",
+      "plan": {
+        "version": 1,
+        "watch": {
+          "id": "design-ui",
+          "title": "設計／介面研究追蹤",
+          "category": "design",
+          "topic": "ui",
+          "enabled": true,
+          "origin": "pool-topic",
+          "tags": [],
+          "article_paths": [],
+          "context_terms": [
+            "設計 介面"
+          ],
+          "known_source_types": [
+            "video",
+            "channel",
+            "web-page",
+            "paper",
+            "book",
+            "repository",
+            "dataset",
+            "documentation",
+            "podcast",
+            "course",
+            "organization",
+            "tool",
+            "playlist"
+          ],
+          "source_limit": 4,
+          "query_limit": 2,
+          "queries": [
+            {
+              "id": "primary-zh",
+              "query": "設計 介面 官方 一手資料 研究與實務更新"
+            },
+            {
+              "id": "primary-en",
+              "query": "Find official primary sources and recent research or practical guides about design ui."
+            }
+          ]
+        },
+        "date": "2026-11-29",
+        "run_id": "2026-11-29-design-ui-watch",
+        "rotation_week": 2968,
+        "known_source_count": 7,
+        "selected_source_count": 4,
+        "source_limit": 4,
+        "known_channel_count": 0,
+        "selected_channel_count": 0,
+        "requests": [
+          {
+            "id": "source-src_1e21fe5d20531fa4db54",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_1e21fe5d20531fa4db54",
+            "url": "https://supabase.com/docs/guides/database/overview",
+            "query": "設計 介面 Supabase Docs — Ask Supabase AI",
+            "title": "Supabase Docs — Ask Supabase AI"
+          },
+          {
+            "id": "source-src_2f00e51f9e6b4cd48457",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_2f00e51f9e6b4cd48457",
+            "url": "https://vercel.com/docs/functions",
+            "query": "設計 介面 Vercel Docs — Ask AI（Vercel Agent 面板）",
+            "title": "Vercel Docs — Ask AI（Vercel Agent 面板）"
+          },
+          {
+            "id": "source-src_5335fb9aac5094f60957",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_5335fb9aac5094f60957",
+            "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview",
+            "query": "設計 介面 Microsoft Learn — Ask Learn",
+            "title": "Microsoft Learn — Ask Learn"
+          },
+          {
+            "id": "source-src_7ac3131485d958a15c18",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_7ac3131485d958a15c18",
+            "url": "https://nextjs.org/docs/app/getting-started",
+            "query": "設計 介面 Next.js Docs — Ask AI 面板",
+            "title": "Next.js Docs — Ask AI 面板"
+          },
+          {
+            "id": "query-primary-zh",
+            "kind": "query",
+            "query": "設計 介面 官方 一手資料 研究與實務更新"
+          },
+          {
+            "id": "query-primary-en",
+            "kind": "query",
+            "query": "Find official primary sources and recent research or practical guides about design ui."
+          }
+        ]
+      },
+      "summary": {
+        "run_id": "2026-11-29-design-ui-watch",
+        "date": "2026-11-29",
+        "planned_requests": 6,
+        "completed_requests": 6,
+        "failed_requests": 0,
+        "missing_requests": [],
+        "complete": true,
+        "new_sources": 7,
+        "known_sources": 4,
+        "candidates": [
+          {
+            "id": "src_0848a5f18c9ff701e3ed",
+            "url": "https://www.nngroup.com/articles/design-pattern-guidelines",
+            "title": "Design-Pattern Guidelines: Study Guide - NN/G",
+            "source_type": "web-page",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "NN/g 設計模式研讀索引；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2024-02-09"
+          },
+          {
+            "id": "src_708b41a492abcb0b8963",
+            "url": "https://www.airitilibrary.com/Article/Detail/16068327-202103-202104060018-202104060018-59-82",
+            "title": "以手勢為互動基礎的介面設計學術研究發展：文獻回顧與綜論",
+            "source_type": "paper",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "中文手勢介面研究回顧，可作介面設計學術入口；未讀全文。"
+            ],
+            "aliases": [],
+            "published_at": "2021-03-01"
+          },
+          {
+            "id": "src_7efcb188f5bd9516ddd4",
+            "url": "https://www.figma.com/resource-library/ui-design-principles/",
+            "title": "Best Practices for UI Design + How to Use Them | Figma",
+            "source_type": "web-page",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "廠商撰寫的 UI 原則整理，非一手研究；僅標題。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_a83076f7140764615108",
+            "url": "https://uxdesign.uw.edu/ux/user-interface",
+            "title": "Interface Design Guides (UW UX Design)",
+            "source_type": "documentation",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "大學維護的介面設計指南，含元件術語與使用時機；僅讀搜尋片段。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_b6b2046144ea52c0042f",
+            "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/315686/b776e3ca-62a3-43d0-b172-aeceb12324f7.pdf",
+            "title": "智慧建築使用需求與情境式設計參考手冊之研訂 資料蒐集分析報告（內政部建研所）",
+            "source_type": "documentation",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "政府情境式設計報告，與網頁 UI 關聯低，待判斷是否淘汰。"
+            ],
+            "aliases": [],
+            "published_at": "2023-12-22"
+          },
+          {
+            "id": "src_d99ec836c0db85ebf773",
+            "url": "https://developer.apple.com/design/human-interface-guidelines",
+            "title": "Human Interface Guidelines | Apple Developer Documentation",
+            "source_type": "documentation",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "一手平台設計規範入口；未讀。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_e63abb999e9a46252e4e",
+            "url": "https://www.ewant.org/admin/tool/mooccourse/mnetcourseinfo.php?hostid=13&id=15925&lang=en",
+            "title": "人機介面實作與評估（114高中自主學習）| ewant",
+            "source_type": "course",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "中文人機介面入門課程頁；未讀課綱。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_1e21fe5d20531fa4db54",
+            "url": "https://supabase.com/docs/guides/database/overview",
+            "title": "Supabase Docs — Ask Supabase AI",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "selected",
+            "decision": "selected",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_1e21fe5d20531fa4db54"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "HTTP 200 markdown, truncated at 3000 chars of database overview page; Ask AI panel itself not exercised"
+            ],
+            "reasons": [
+              "Known docs-AI-panel sample page reachable; page body is database docs, AI panel UI not observed this run."
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_2f00e51f9e6b4cd48457",
+            "url": "https://vercel.com/docs/functions",
+            "title": "Vercel Docs — Ask AI（Vercel Agent 面板）",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "selected",
+            "decision": "selected",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_2f00e51f9e6b4cd48457"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "HTTP 200 markdown, truncated at 3000 chars of Vercel Functions page; Ask AI / Agent panel not exercised"
+            ],
+            "reasons": [
+              "Known docs-AI-panel sample page reachable; panel UI not observed."
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_5335fb9aac5094f60957",
+            "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview",
+            "title": "Microsoft Learn — Ask Learn",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_5335fb9aac5094f60957"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "HTTP 200 HTML article extract, truncated at 3000 chars; Ask Learn panel not exercised"
+            ],
+            "reasons": [
+              "Known docs-AI-panel sample page reachable; Ask Learn UI not observed."
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_7ac3131485d958a15c18",
+            "url": "https://nextjs.org/docs/app/getting-started",
+            "title": "Next.js Docs — Ask AI 面板",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "selected",
+            "decision": "selected",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_7ac3131485d958a15c18"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "HTTP 200 markdown, truncated at 3000 chars of getting-started index; Ask AI panel not exercised"
+            ],
+            "reasons": [
+              "Known docs-AI-panel sample page reachable; panel UI not observed."
+            ],
+            "aliases": []
+          }
+        ],
+        "attempts": [
+          {
+            "request_id": "source-src_1e21fe5d20531fa4db54",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "HTTP 200 markdown, truncated at 3000 chars of database overview page; Ask AI panel itself not exercised",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_2f00e51f9e6b4cd48457",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "HTTP 200 markdown, truncated at 3000 chars of Vercel Functions page; Ask AI / Agent panel not exercised",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_5335fb9aac5094f60957",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "HTTP 200 HTML article extract, truncated at 3000 chars; Ask Learn panel not exercised",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_7ac3131485d958a15c18",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "HTTP 200 markdown, truncated at 3000 chars of getting-started index; Ask AI panel not exercised",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "query-primary-zh",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+            "count": 3,
+            "error": null
+          },
+          {
+            "request_id": "query-primary-en",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+            "count": 4,
+            "error": null
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.nngroup.com/articles/design-pattern-guidelines",
+          "title": "Design-Pattern Guidelines: Study Guide - NN/G",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "NN/g 設計模式研讀索引；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2024-02-09"
+          }
+        },
+        {
+          "url": "https://www.airitilibrary.com/Article/Detail/16068327-202103-202104060018-202104060018-59-82",
+          "title": "以手勢為互動基礎的介面設計學術研究發展：文獻回顧與綜論",
+          "source_type": "paper",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "中文手勢介面研究回顧，可作介面設計學術入口；未讀全文。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2021-03-01"
+          }
+        },
+        {
+          "url": "https://www.figma.com/resource-library/ui-design-principles/",
+          "title": "Best Practices for UI Design + How to Use Them | Figma",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "廠商撰寫的 UI 原則整理，非一手研究；僅標題。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://uxdesign.uw.edu/ux/user-interface",
+          "title": "Interface Design Guides (UW UX Design)",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "大學維護的介面設計指南，含元件術語與使用時機；僅讀搜尋片段。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/315686/b776e3ca-62a3-43d0-b172-aeceb12324f7.pdf",
+          "title": "智慧建築使用需求與情境式設計參考手冊之研訂 資料蒐集分析報告（內政部建研所）",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "政府情境式設計報告，與網頁 UI 關聯低，待判斷是否淘汰。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2023-12-22"
+          }
+        },
+        {
+          "url": "https://developer.apple.com/design/human-interface-guidelines",
+          "title": "Human Interface Guidelines | Apple Developer Documentation",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "一手平台設計規範入口；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.ewant.org/admin/tool/mooccourse/mnetcourseinfo.php?hostid=13&id=15925&lang=en",
+          "title": "人機介面實作與評估（114高中自主學習）| ewant",
+          "source_type": "course",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "中文人機介面入門課程頁；未讀課綱。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://supabase.com/docs/guides/database/overview",
+          "title": "Supabase Docs — Ask Supabase AI",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. HTTP 200 markdown, truncated at 3000 chars of database overview page; Ask AI panel itself not exercised",
+          "tool": "Groundlane web_fetch",
+          "decision": "selected",
+          "reason": "Previously saved (selected); discovery does not supersede earlier reading or decisions. Known docs-AI-panel sample page reachable; page body is database docs, AI panel UI not observed this run.",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://vercel.com/docs/functions",
+          "title": "Vercel Docs — Ask AI（Vercel Agent 面板）",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. HTTP 200 markdown, truncated at 3000 chars of Vercel Functions page; Ask AI / Agent panel not exercised",
+          "tool": "Groundlane web_fetch",
+          "decision": "selected",
+          "reason": "Previously saved (selected); discovery does not supersede earlier reading or decisions. Known docs-AI-panel sample page reachable; panel UI not observed.",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview",
+          "title": "Microsoft Learn — Ask Learn",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. HTTP 200 HTML article extract, truncated at 3000 chars; Ask Learn panel not exercised",
+          "tool": "Groundlane web_fetch",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. Known docs-AI-panel sample page reachable; Ask Learn UI not observed.",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://nextjs.org/docs/app/getting-started",
+          "title": "Next.js Docs — Ask AI 面板",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "design"
+          ],
+          "topics": [
+            "ui"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. HTTP 200 markdown, truncated at 3000 chars of getting-started index; Ask AI panel not exercised",
+          "tool": "Groundlane web_fetch",
+          "decision": "selected",
+          "reason": "Previously saved (selected); discovery does not supersede earlier reading or decisions. Known docs-AI-panel sample page reachable; panel UI not observed.",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "design-ui",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        }
+      ],
+      "searches": [
+        {
+          "query": "設計 介面 Supabase Docs — Ask Supabase AI",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "HTTP 200 markdown, truncated at 3000 chars of database overview page; Ask AI panel itself not exercised",
+          "result_urls": [
+            "https://supabase.com/docs/guides/database/overview"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "設計 介面 Vercel Docs — Ask AI（Vercel Agent 面板）",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "HTTP 200 markdown, truncated at 3000 chars of Vercel Functions page; Ask AI / Agent panel not exercised",
+          "result_urls": [
+            "https://vercel.com/docs/functions"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "設計 介面 Microsoft Learn — Ask Learn",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "HTTP 200 HTML article extract, truncated at 3000 chars; Ask Learn panel not exercised",
+          "result_urls": [
+            "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "設計 介面 Next.js Docs — Ask AI 面板",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "HTTP 200 markdown, truncated at 3000 chars of getting-started index; Ask AI panel not exercised",
+          "result_urls": [
+            "https://nextjs.org/docs/app/getting-started"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "設計 介面 官方 一手資料 研究與實務更新",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "result_urls": [
+            "https://www.airitilibrary.com/Article/Detail/16068327-202103-202104060018-202104060018-59-82",
+            "https://www.ewant.org/admin/tool/mooccourse/mnetcourseinfo.php?hostid=13&id=15925&lang=en",
+            "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/315686/b776e3ca-62a3-43d0-b172-aeceb12324f7.pdf"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "Find official primary sources and recent research or practical guides about design ui.",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "result_urls": [
+            "https://uxdesign.uw.edu/ux/user-interface",
+            "https://developer.apple.com/design/human-interface-guidelines",
+            "https://www.nngroup.com/articles/design-pattern-guidelines",
+            "https://www.figma.com/resource-library/ui-design-principles/"
+          ],
+          "gap": ""
+        }
+      ],
+      "report": "# 設計／介面研究追蹤候選報告\n\n日期：2026-11-29；run：2026-11-29-design-ui-watch\n\n範圍：6/6 次已嘗試，失敗 0 次，未執行 0 次。本次計畫均已嘗試成功。\n新增 7 個來源；已知 4 個。所有結果僅作候選發現，未完成內容閱讀或影片觀看。\n\n建議文章：（尚未採用，不寫入 used_in）\n\n| 優先 | 來源 | 狀態 | 主題脈絡／待查理由 |\n| --- | --- | --- | --- |\n| 1 | [Design-Pattern Guidelines: Study Guide - NN/G](<https://www.nngroup.com/articles/design-pattern-guidelines>) | 新候選 | NN/g 設計模式研讀索引；未讀。 |\n| 1 | [以手勢為互動基礎的介面設計學術研究發展：文獻回顧與綜論](<https://www.airitilibrary.com/Article/Detail/16068327-202103-202104060018-202104060018-59-82>) | 新候選 | 中文手勢介面研究回顧，可作介面設計學術入口；未讀全文。 |\n| 1 | [Best Practices for UI Design + How to Use Them \\| Figma](<https://www.figma.com/resource-library/ui-design-principles/>) | 新候選 | 廠商撰寫的 UI 原則整理，非一手研究；僅標題。 |\n| 1 | [Interface Design Guides (UW UX Design)](<https://uxdesign.uw.edu/ux/user-interface>) | 新候選 | 大學維護的介面設計指南，含元件術語與使用時機；僅讀搜尋片段。 |\n| 1 | [智慧建築使用需求與情境式設計參考手冊之研訂 資料蒐集分析報告（內政部建研所）](<https://ws.moi.gov.tw/001/Upload/404/relfile/9489/315686/b776e3ca-62a3-43d0-b172-aeceb12324f7.pdf>) | 新候選 | 政府情境式設計報告，與網頁 UI 關聯低，待判斷是否淘汰。 |\n| 1 | [Human Interface Guidelines \\| Apple Developer Documentation](<https://developer.apple.com/design/human-interface-guidelines>) | 新候選 | 一手平台設計規範入口；未讀。 |\n| 1 | [人機介面實作與評估（114高中自主學習）\\| ewant](<https://www.ewant.org/admin/tool/mooccourse/mnetcourseinfo.php?hostid=13&id=15925&lang=en>) | 新候選 | 中文人機介面入門課程頁；未讀課綱。 |\n| 3 | [Supabase Docs — Ask Supabase AI](<https://supabase.com/docs/guides/database/overview>) | 已知／selected | Known docs-AI-panel sample page reachable; page body is database docs, AI panel UI not observed this run. |\n| 3 | [Vercel Docs — Ask AI（Vercel Agent 面板）](<https://vercel.com/docs/functions>) | 已知／selected | Known docs-AI-panel sample page reachable; panel UI not observed. |\n| 3 | [Microsoft Learn — Ask Learn](<https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview>) | 已知／candidate | Known docs-AI-panel sample page reachable; Ask Learn UI not observed. |\n| 3 | [Next.js Docs — Ask AI 面板](<https://nextjs.org/docs/app/getting-started>) | 已知／selected | Known docs-AI-panel sample page reachable; panel UI not observed. |\n\n## 搜尋覆蓋\n\n- source-src\\_1e21fe5d20531fa4db54：ok；Groundlane web\\_fetch；HTTP 200 markdown, truncated at 3000 chars of database overview page; Ask AI panel itself not exercised；1 筆\n- source-src\\_2f00e51f9e6b4cd48457：ok；Groundlane web\\_fetch；HTTP 200 markdown, truncated at 3000 chars of Vercel Functions page; Ask AI / Agent panel not exercised；1 筆\n- source-src\\_5335fb9aac5094f60957：ok；Groundlane web\\_fetch；HTTP 200 HTML article extract, truncated at 3000 chars; Ask Learn panel not exercised；1 筆\n- source-src\\_7ac3131485d958a15c18：ok；Groundlane web\\_fetch；HTTP 200 markdown, truncated at 3000 chars of getting-started index; Ask AI panel not exercised；1 筆\n- query-primary-zh：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read；3 筆\n- query-primary-en：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read；4 筆\n\n零結果僅代表本次查詢範圍。發布日期若有保存，來自提供者標記，未獨立查證；既有來源不會因此自動變成最新或已讀。\n"
+    },
+    {
+      "watch_id": "learning-methods",
+      "status": "incomplete",
+      "plan": {
+        "version": 1,
+        "watch": {
+          "id": "learning-methods",
+          "title": "學習／學習方法研究追蹤",
+          "category": "learning",
+          "topic": "methods",
+          "enabled": true,
+          "origin": "pool-topic",
+          "tags": [],
+          "article_paths": [],
+          "context_terms": [
+            "學習 學習方法"
+          ],
+          "known_source_types": [
+            "video",
+            "channel",
+            "web-page",
+            "paper",
+            "book",
+            "repository",
+            "dataset",
+            "documentation",
+            "podcast",
+            "course",
+            "organization",
+            "tool",
+            "playlist"
+          ],
+          "source_limit": 4,
+          "query_limit": 2,
+          "queries": [
+            {
+              "id": "primary-zh",
+              "query": "學習 學習方法 官方 一手資料 研究與實務更新"
+            },
+            {
+              "id": "primary-en",
+              "query": "Find official primary sources and recent research or practical guides about learning methods."
+            }
+          ]
+        },
+        "date": "2026-11-29",
+        "run_id": "2026-11-29-learning-methods-watch",
+        "rotation_week": 2968,
+        "known_source_count": 138,
+        "selected_source_count": 4,
+        "source_limit": 4,
+        "known_channel_count": 0,
+        "selected_channel_count": 0,
+        "requests": [
+          {
+            "id": "source-src_081ad9e9576bc584bf32",
+            "kind": "source",
+            "source_type": "paper",
+            "source_id": "src_081ad9e9576bc584bf32",
+            "url": "https://www.science.org/doi/10.1126/science.aau2706",
+            "query": "學習 學習方法 Grinberg et al. 2019, Fake news on Twitter during the 2016 U.S. presidential election（Science）",
+            "title": "Grinberg et al. 2019, Fake news on Twitter during the 2016 U.S. presidential election（Science）"
+          },
+          {
+            "id": "source-src_0856732514b4da0e85f4",
+            "kind": "source",
+            "source_type": "paper",
+            "source_id": "src_0856732514b4da0e85f4",
+            "url": "https://www.qeios.com/read/K26NKZ",
+            "query": "學習 學習方法 Drury：crowds／collective behaviour 回顧（Annual Review of Psychology Vol 77，Qeios 預印本）",
+            "title": "Drury：crowds／collective behaviour 回顧（Annual Review of Psychology Vol 77，Qeios 預印本）"
+          },
+          {
+            "id": "source-src_0b42142f833092ad8479",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_0b42142f833092ad8479",
+            "url": "https://voicettank.org/2018-10-13-anti-intellectualism-in-american-life-review/",
+            "query": "學習 學習方法 上報：反智文化與政治——霍夫士達特《美國的反智傳統》",
+            "title": "上報：反智文化與政治——霍夫士達特《美國的反智傳統》"
+          },
+          {
+            "id": "source-src_0f73e65d3dd59c969efc",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_0f73e65d3dd59c969efc",
+            "url": "https://news.readmoo.com/2013/07/25/%E3%80%8A%E7%BE%A4%E7%9C%BE%E8%88%87%E6%AC%8A%E5%8A%9B%E3%80%8B%E6%AC%8A%E5%8A%9B%E9%97%9C%E4%B9%8E%E9%9A%8E%E5%B1%A4-%E9%9A%8E%E5%B1%A4%E8%A1%8C%E4%BD%BF%E6%AC%8A%E5%8A%9B/",
+            "query": "學習 學習方法 readmoo 百年千書評介：《群眾與權力》",
+            "title": "readmoo 百年千書評介：《群眾與權力》"
+          },
+          {
+            "id": "query-primary-zh",
+            "kind": "query",
+            "query": "學習 學習方法 官方 一手資料 研究與實務更新"
+          },
+          {
+            "id": "query-primary-en",
+            "kind": "query",
+            "query": "Find official primary sources and recent research or practical guides about learning methods."
+          }
+        ]
+      },
+      "summary": {
+        "run_id": "2026-11-29-learning-methods-watch",
+        "date": "2026-11-29",
+        "planned_requests": 6,
+        "completed_requests": 5,
+        "failed_requests": 1,
+        "missing_requests": [],
+        "complete": false,
+        "new_sources": 2,
+        "known_sources": 9,
+        "candidates": [
+          {
+            "id": "src_c2b8418504fcd865bef5",
+            "url": "https://www.edresearch.edu.au/guides-resources/practice-guides/spacing-and-retrieval-practice-guide-full-publication",
+            "title": "Spacing and retrieval practice guide | AERO",
+            "source_type": "documentation",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "澳洲教育研究組織實務指南；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2021-09-14"
+          },
+          {
+            "id": "src_dd9d3b92075faf3f0794",
+            "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full",
+            "title": "A Meta-Analysis of Ten Learning Techniques (Frontiers in Education)",
+            "source_type": "paper",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "十種學習技巧統合分析；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2021-03-31"
+          },
+          {
+            "id": "src_081ad9e9576bc584bf32",
+            "url": "https://www.science.org/doi/10.1126/science.aau2706",
+            "title": "Grinberg et al. 2019, Fake news on Twitter during the 2016 U.S. presidential election（Science）",
+            "source_type": "paper",
+            "known": true,
+            "previous_decision": "selected",
+            "decision": "selected",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_081ad9e9576bc584bf32"
+            ],
+            "tools": [
+              "Groundlane web_fetch (failed: browser-challenge) -> Exa web_fetch_exa"
+            ],
+            "coverages": [
+              "Groundlane browser-challenge unresolved; Exa fetch returned abstract, editor summary and first references (maxCharacters 3000); full paper not read"
+            ],
+            "reasons": [
+              "摘要可讀：曝露與分享高度集中；全文未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2019-01-25"
+          },
+          {
+            "id": "src_0856732514b4da0e85f4",
+            "url": "https://www.qeios.com/read/K26NKZ",
+            "title": "Drury：crowds／collective behaviour 回顧（Annual Review of Psychology Vol 77，Qeios 預印本）",
+            "source_type": "paper",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_0856732514b4da0e85f4"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "HTTP 200 but article body is client-rendered template; only title and meta description captured"
+            ],
+            "reasons": [
+              "僅 metadata：社會認同取向的群眾行為回顧；正文需 render 才看得到。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_0b42142f833092ad8479",
+            "url": "https://voicettank.org/2018-10-13-anti-intellectualism-in-american-life-review/",
+            "title": "上報：反智文化與政治——霍夫士達特《美國的反智傳統》",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_0b42142f833092ad8479"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "HTTP 200 article extract truncated at 3000 chars (opening sections only)"
+            ],
+            "reasons": [
+              "開頭段落可讀，作者王文岳；站名為思想坦克而非 pool 舊標的「上報」，標題待修正。"
+            ],
+            "aliases": [],
+            "published_at": "2018-10-13"
+          },
+          {
+            "id": "src_262bafb9f06c73624106",
+            "url": "https://extension.harvard.edu/blog/learning-strategies-that-work",
+            "title": "Learning Strategies That Work | Harvard Extension School",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "大眾向整理，非一手；僅標題。"
+            ],
+            "aliases": [],
+            "published_at": "2022-01-26"
+          },
+          {
+            "id": "src_499348feac65f4621b12",
+            "url": "https://www.deansforimpact.org/files/assets/thescienceoflearning2ndedspreads.pdf",
+            "title": "The Science of Learning II",
+            "source_type": "documentation",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "教師向學習科學摘要第二版 PDF；未讀，日期為提供者標記。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_5e0ca7e7403119556e31",
+            "url": "https://mcgraw.princeton.edu/undergraduates/resources/resource-library/how-people-learn",
+            "title": "How People Learn: Common Beliefs Vs. Research",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "大學教學中心整理迷思與研究；未讀。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_8e6e0b104b7904cbd0c1",
+            "url": "https://www.nature.com/articles/npjscilearn201613",
+            "title": "Learning strategies: a synthesis and conceptual model | npj Science of Learning",
+            "source_type": "paper",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "學習策略綜合模型；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2016-08-10"
+          },
+          {
+            "id": "src_b774235756071b50481a",
+            "url": "https://link.springer.com/article/10.1186/s41235-017-0087-y",
+            "title": "Teaching the science of learning | Cognitive Research: Principles and Implications",
+            "source_type": "paper",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "學習科學教學回顧（間隔、提取練習等）；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2018-01-24"
+          },
+          {
+            "id": "src_c24c88cd302326629311",
+            "url": "https://www.nature.com/articles/s44159-022-00089-1",
+            "title": "The science of effective learning with spacing and retrieval practice | Nature Reviews Psychology",
+            "source_type": "paper",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "間隔與提取練習回顧；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2022-08-02"
+          }
+        ],
+        "attempts": [
+          {
+            "request_id": "source-src_081ad9e9576bc584bf32",
+            "status": "ok",
+            "tool": "Groundlane web_fetch (failed: browser-challenge) -> Exa web_fetch_exa",
+            "coverage": "Groundlane browser-challenge unresolved; Exa fetch returned abstract, editor summary and first references (maxCharacters 3000); full paper not read",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_0856732514b4da0e85f4",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "HTTP 200 but article body is client-rendered template; only title and meta description captured",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_0b42142f833092ad8479",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "HTTP 200 article extract truncated at 3000 chars (opening sections only)",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_0f73e65d3dd59c969efc",
+            "status": "failed",
+            "tool": "Groundlane web_fetch -> Exa web_fetch_exa",
+            "coverage": "Groundlane HTTP 403 (CloudFront block); Exa SOURCE_NOT_AVAILABLE",
+            "count": 0,
+            "error": "Both Groundlane (HTTP 403 CloudFront) and Exa fallback (SOURCE_NOT_AVAILABLE) could not retrieve the page"
+          },
+          {
+            "request_id": "query-primary-zh",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+            "count": 4,
+            "error": null
+          },
+          {
+            "request_id": "query-primary-en",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+            "count": 4,
+            "error": null
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.edresearch.edu.au/guides-resources/practice-guides/spacing-and-retrieval-practice-guide-full-publication",
+          "title": "Spacing and retrieval practice guide | AERO",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "澳洲教育研究組織實務指南；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2021-09-14"
+          }
+        },
+        {
+          "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full",
+          "title": "A Meta-Analysis of Ten Learning Techniques (Frontiers in Education)",
+          "source_type": "paper",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "十種學習技巧統合分析；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2021-03-31"
+          }
+        },
+        {
+          "url": "https://www.science.org/doi/10.1126/science.aau2706",
+          "title": "Grinberg et al. 2019, Fake news on Twitter during the 2016 U.S. presidential election（Science）",
+          "source_type": "paper",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. Groundlane browser-challenge unresolved; Exa fetch returned abstract, editor summary and first references (maxCharacters 3000); full paper not read",
+          "tool": "Groundlane web_fetch (failed: browser-challenge) -> Exa web_fetch_exa",
+          "decision": "selected",
+          "reason": "Previously saved (selected); discovery does not supersede earlier reading or decisions. 摘要可讀：曝露與分享高度集中；全文未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2019-01-25"
+          }
+        },
+        {
+          "url": "https://www.qeios.com/read/K26NKZ",
+          "title": "Drury：crowds／collective behaviour 回顧（Annual Review of Psychology Vol 77，Qeios 預印本）",
+          "source_type": "paper",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. HTTP 200 but article body is client-rendered template; only title and meta description captured",
+          "tool": "Groundlane web_fetch",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 僅 metadata：社會認同取向的群眾行為回顧；正文需 render 才看得到。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://voicettank.org/2018-10-13-anti-intellectualism-in-american-life-review/",
+          "title": "上報：反智文化與政治——霍夫士達特《美國的反智傳統》",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. HTTP 200 article extract truncated at 3000 chars (opening sections only)",
+          "tool": "Groundlane web_fetch",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 開頭段落可讀，作者王文岳；站名為思想坦克而非 pool 舊標的「上報」，標題待修正。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2018-10-13"
+          }
+        },
+        {
+          "url": "https://extension.harvard.edu/blog/learning-strategies-that-work",
+          "title": "Learning Strategies That Work | Harvard Extension School",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 大眾向整理，非一手；僅標題。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2022-01-26"
+          }
+        },
+        {
+          "url": "https://www.deansforimpact.org/files/assets/thescienceoflearning2ndedspreads.pdf",
+          "title": "The Science of Learning II",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 教師向學習科學摘要第二版 PDF；未讀，日期為提供者標記。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://mcgraw.princeton.edu/undergraduates/resources/resource-library/how-people-learn",
+          "title": "How People Learn: Common Beliefs Vs. Research",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 大學教學中心整理迷思與研究；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.nature.com/articles/npjscilearn201613",
+          "title": "Learning strategies: a synthesis and conceptual model | npj Science of Learning",
+          "source_type": "paper",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 學習策略綜合模型；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2016-08-10"
+          }
+        },
+        {
+          "url": "https://link.springer.com/article/10.1186/s41235-017-0087-y",
+          "title": "Teaching the science of learning | Cognitive Research: Principles and Implications",
+          "source_type": "paper",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 學習科學教學回顧（間隔、提取練習等）；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2018-01-24"
+          }
+        },
+        {
+          "url": "https://www.nature.com/articles/s44159-022-00089-1",
+          "title": "The science of effective learning with spacing and retrieval practice | Nature Reviews Psychology",
+          "source_type": "paper",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "learning"
+          ],
+          "topics": [
+            "methods"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 間隔與提取練習回顧；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "learning-methods",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2022-08-02"
+          }
+        }
+      ],
+      "searches": [
+        {
+          "query": "學習 學習方法 Grinberg et al. 2019, Fake news on Twitter during the 2016 U.S. presidential election（Science）",
+          "tool": "Groundlane web_fetch (failed: browser-challenge) -> Exa web_fetch_exa",
+          "searched_at": "2026-11-29",
+          "scope": "Groundlane browser-challenge unresolved; Exa fetch returned abstract, editor summary and first references (maxCharacters 3000); full paper not read",
+          "result_urls": [
+            "https://www.science.org/doi/10.1126/science.aau2706"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "學習 學習方法 Drury：crowds／collective behaviour 回顧（Annual Review of Psychology Vol 77，Qeios 預印本）",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "HTTP 200 but article body is client-rendered template; only title and meta description captured",
+          "result_urls": [
+            "https://www.qeios.com/read/K26NKZ"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "學習 學習方法 上報：反智文化與政治——霍夫士達特《美國的反智傳統》",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "HTTP 200 article extract truncated at 3000 chars (opening sections only)",
+          "result_urls": [
+            "https://voicettank.org/2018-10-13-anti-intellectualism-in-american-life-review/"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "學習 學習方法 readmoo 百年千書評介：《群眾與權力》",
+          "tool": "Groundlane web_fetch -> Exa web_fetch_exa",
+          "searched_at": "2026-11-29",
+          "scope": "Groundlane HTTP 403 (CloudFront block); Exa SOURCE_NOT_AVAILABLE",
+          "result_urls": [],
+          "gap": "Failed: Both Groundlane (HTTP 403 CloudFront) and Exa fallback (SOURCE_NOT_AVAILABLE) could not retrieve the page"
+        },
+        {
+          "query": "學習 學習方法 官方 一手資料 研究與實務更新",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "result_urls": [
+            "https://link.springer.com/article/10.1186/s41235-017-0087-y",
+            "https://www.nature.com/articles/npjscilearn201613",
+            "https://www.nature.com/articles/s44159-022-00089-1",
+            "https://extension.harvard.edu/blog/learning-strategies-that-work"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "Find official primary sources and recent research or practical guides about learning methods.",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "result_urls": [
+            "https://www.deansforimpact.org/files/assets/thescienceoflearning2ndedspreads.pdf",
+            "https://mcgraw.princeton.edu/undergraduates/resources/resource-library/how-people-learn",
+            "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full",
+            "https://www.edresearch.edu.au/guides-resources/practice-guides/spacing-and-retrieval-practice-guide-full-publication"
+          ],
+          "gap": ""
+        }
+      ],
+      "report": "# 學習／學習方法研究追蹤候選報告\n\n日期：2026-11-29；run：2026-11-29-learning-methods-watch\n\n範圍：6/6 次已嘗試，失敗 1 次，未執行 0 次。覆蓋不完整，不得解讀為沒有新來源。\n新增 2 個來源；已知 9 個。所有結果僅作候選發現，未完成內容閱讀或影片觀看。\n\n建議文章：（尚未採用，不寫入 used_in）\n\n| 優先 | 來源 | 狀態 | 主題脈絡／待查理由 |\n| --- | --- | --- | --- |\n| 1 | [Spacing and retrieval practice guide \\| AERO](<https://www.edresearch.edu.au/guides-resources/practice-guides/spacing-and-retrieval-practice-guide-full-publication>) | 新候選 | 澳洲教育研究組織實務指南；未讀。 |\n| 1 | [A Meta-Analysis of Ten Learning Techniques (Frontiers in Education)](<https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full>) | 新候選 | 十種學習技巧統合分析；未讀。 |\n| 3 | [Grinberg et al. 2019, Fake news on Twitter during the 2016 U.S. presidential election（Science）](<https://www.science.org/doi/10.1126/science.aau2706>) | 已知／selected | 摘要可讀：曝露與分享高度集中；全文未讀。 |\n| 3 | [Drury：crowds／collective behaviour 回顧（Annual Review of Psychology Vol 77，Qeios 預印本）](<https://www.qeios.com/read/K26NKZ>) | 已知／candidate | 僅 metadata：社會認同取向的群眾行為回顧；正文需 render 才看得到。 |\n| 3 | [上報：反智文化與政治——霍夫士達特《美國的反智傳統》](<https://voicettank.org/2018-10-13-anti-intellectualism-in-american-life-review/>) | 已知／candidate | 開頭段落可讀，作者王文岳；站名為思想坦克而非 pool 舊標的「上報」，標題待修正。 |\n| 3 | [Learning Strategies That Work \\| Harvard Extension School](<https://extension.harvard.edu/blog/learning-strategies-that-work>) | 已知／candidate | 大眾向整理，非一手；僅標題。 |\n| 3 | [The Science of Learning II](<https://www.deansforimpact.org/files/assets/thescienceoflearning2ndedspreads.pdf>) | 已知／candidate | 教師向學習科學摘要第二版 PDF；未讀，日期為提供者標記。 |\n| 3 | [How People Learn: Common Beliefs Vs. Research](<https://mcgraw.princeton.edu/undergraduates/resources/resource-library/how-people-learn>) | 已知／candidate | 大學教學中心整理迷思與研究；未讀。 |\n| 3 | [Learning strategies: a synthesis and conceptual model \\| npj Science of Learning](<https://www.nature.com/articles/npjscilearn201613>) | 已知／candidate | 學習策略綜合模型；未讀。 |\n| 3 | [Teaching the science of learning \\| Cognitive Research: Principles and Implications](<https://link.springer.com/article/10.1186/s41235-017-0087-y>) | 已知／candidate | 學習科學教學回顧（間隔、提取練習等）；未讀。 |\n| 3 | [The science of effective learning with spacing and retrieval practice \\| Nature Reviews Psychology](<https://www.nature.com/articles/s44159-022-00089-1>) | 已知／candidate | 間隔與提取練習回顧；未讀。 |\n\n## 搜尋覆蓋\n\n- source-src\\_081ad9e9576bc584bf32：ok；Groundlane web\\_fetch (failed: browser-challenge) -\\> Exa web\\_fetch\\_exa；Groundlane browser-challenge unresolved; Exa fetch returned abstract, editor summary and first references (maxCharacters 3000); full paper not read；1 筆\n- source-src\\_0856732514b4da0e85f4：ok；Groundlane web\\_fetch；HTTP 200 but article body is client-rendered template; only title and meta description captured；1 筆\n- source-src\\_0b42142f833092ad8479：ok；Groundlane web\\_fetch；HTTP 200 article extract truncated at 3000 chars (opening sections only)；1 筆\n- source-src\\_0f73e65d3dd59c969efc：failed；Groundlane web\\_fetch -\\> Exa web\\_fetch\\_exa；Groundlane HTTP 403 (CloudFront block); Exa SOURCE\\_NOT\\_AVAILABLE；0 筆；Both Groundlane (HTTP 403 CloudFront) and Exa fallback (SOURCE\\_NOT\\_AVAILABLE) could not retrieve the page\n- query-primary-zh：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read；4 筆\n- query-primary-en：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read；4 筆\n\n零結果僅代表本次查詢範圍。發布日期若有保存，來自提供者標記，未獨立查證；既有來源不會因此自動變成最新或已讀。\n"
+    },
+    {
+      "watch_id": "climbing-crags",
+      "status": "complete",
+      "plan": {
+        "version": 1,
+        "watch": {
+          "id": "climbing-crags",
+          "title": "攀岩／岩場與路線研究追蹤",
+          "category": "climbing",
+          "topic": "crags",
+          "enabled": true,
+          "origin": "pool-topic",
+          "tags": [],
+          "article_paths": [],
+          "context_terms": [
+            "攀岩 岩場與路線"
+          ],
+          "known_source_types": [
+            "video",
+            "channel",
+            "web-page",
+            "paper",
+            "book",
+            "repository",
+            "dataset",
+            "documentation",
+            "podcast",
+            "course",
+            "organization",
+            "tool",
+            "playlist"
+          ],
+          "source_limit": 4,
+          "query_limit": 2,
+          "queries": [
+            {
+              "id": "primary-zh",
+              "query": "攀岩 岩場與路線 官方 一手資料 研究與實務更新"
+            },
+            {
+              "id": "primary-en",
+              "query": "Find official primary sources and recent research or practical guides about climbing crags."
+            }
+          ]
+        },
+        "date": "2026-11-29",
+        "run_id": "2026-11-29-climbing-crags-watch",
+        "rotation_week": 2968,
+        "known_source_count": 1445,
+        "selected_source_count": 4,
+        "source_limit": 4,
+        "known_channel_count": 61,
+        "selected_channel_count": 0,
+        "requests": [
+          {
+            "id": "source-src_363bfd40faa71351e9cc",
+            "kind": "source",
+            "source_type": "video",
+            "source_id": "src_363bfd40faa71351e9cc",
+            "url": "https://www.youtube.com/watch?v=8ITswnjZ7uU",
+            "query": "攀岩 岩場與路線 スティッキー・フィンガーズ 5.11b",
+            "title": "スティッキー・フィンガーズ 5.11b"
+          },
+          {
+            "id": "source-src_36661718f14d6b41fbbf",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_36661718f14d6b41fbbf",
+            "url": "https://www.rocktopo.net/areas/78",
+            "query": "攀岩 岩場與路線 Public candidate",
+            "title": "Public candidate"
+          },
+          {
+            "id": "source-src_366c51b97dd3bfdaddd6",
+            "kind": "source",
+            "source_type": "video",
+            "source_id": "src_366c51b97dd3bfdaddd6",
+            "url": "https://www.youtube.com/watch?v=fe3fiS4L0c8",
+            "query": "攀岩 岩場與路線 【リードクライミング】奥三河鳳来　鬼岩エリア　アーリーモーニングライトウォール　鬼岩入門　5.11a 祝オンサイト♪",
+            "title": "【リードクライミング】奥三河鳳来　鬼岩エリア　アーリーモーニングライトウォール　鬼岩入門　5.11a 祝オンサイト♪"
+          },
+          {
+            "id": "source-src_36715714c8d98d6d6bab",
+            "kind": "source",
+            "source_type": "video",
+            "source_id": "src_36715714c8d98d6d6bab",
+            "url": "https://www.youtube.com/watch?v=lziNwo-9QLM",
+            "query": "攀岩 岩場與路線 鳳来クライミング　鬼岩がっかりエリア　タケちゃん5.11b",
+            "title": "鳳来クライミング　鬼岩がっかりエリア　タケちゃん5.11b"
+          },
+          {
+            "id": "query-primary-zh",
+            "kind": "query",
+            "query": "攀岩 岩場與路線 官方 一手資料 研究與實務更新"
+          },
+          {
+            "id": "query-primary-en",
+            "kind": "query",
+            "query": "Find official primary sources and recent research or practical guides about climbing crags."
+          }
+        ]
+      },
+      "summary": {
+        "run_id": "2026-11-29-climbing-crags-watch",
+        "date": "2026-11-29",
+        "planned_requests": 6,
+        "completed_requests": 6,
+        "failed_requests": 0,
+        "missing_requests": [],
+        "complete": true,
+        "new_sources": 5,
+        "known_sources": 6,
+        "candidates": [
+          {
+            "id": "src_285e878746088eb27d39",
+            "url": "https://www.tocc-climbing.org/about-tocc",
+            "title": "關於協會 | 臺灣戶外攀岩協會 TOCC",
+            "source_type": "organization",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read; excluded own-site result quidproquo.cc"
+            ],
+            "reasons": [
+              "台灣戶外攀岩組織，岩場維護與一手公告入口；未讀。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_698fb75e3c04ae769bf7",
+            "url": "https://osmaps.com/discover/guides/best-climbing-crags-in-britain",
+            "title": "Top trad and sport climbing spots near you | OS GetOutside",
+            "source_type": "web-page",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "英國岩場清單；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2022-09-13"
+          },
+          {
+            "id": "src_7119375b9488bbc11995",
+            "url": "https://www.yangshuomountainretreat.com/blog/hk/2026%E5%B9%B4%E9%99%BD%E6%9C%94%E6%94%80%E5%B2%A9%E6%96%B0%E6%89%8B%E6%8C%87%E5%8D%97",
+            "title": "2026年陽朔攀岩新手指南 | Yangshuo Mountain Retreat",
+            "source_type": "web-page",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read; excluded own-site result quidproquo.cc"
+            ],
+            "reasons": [
+              "業者撰寫的陽朔岩場指南，有商業立場；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2025-11-29"
+          },
+          {
+            "id": "src_bb00996a7369978a6901",
+            "url": "https://www.sport.gov.cn/n20001280/n20067608/n20067635/c29850312/content.html",
+            "title": "新国标为攀岩运动发展筑牢安全防线 | 国家体育总局",
+            "source_type": "web-page",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read; excluded own-site result quidproquo.cc"
+            ],
+            "reasons": [
+              "中國攀岩新國標報導；與岩場相關性待查。"
+            ],
+            "aliases": [],
+            "published_at": "2026-08-13"
+          },
+          {
+            "id": "src_fdea7b7983a48ca45631",
+            "url": "https://www.ontarioallianceofclimbers.ca/crag-ratings/",
+            "title": "Crag Ratings – Ontario Alliance of Climbers",
+            "source_type": "organization",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "地方攀岩聯盟的岩場評級頁；未讀。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_363bfd40faa71351e9cc",
+            "url": "https://www.youtube.com/watch?v=8ITswnjZ7uU",
+            "title": "スティッキー・フィンガーズ 5.11b",
+            "source_type": "video",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_363bfd40faa71351e9cc"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "YouTube watch page: title and description metadata only; video not watched"
+            ],
+            "reasons": [
+              "metadata：描述說核心是 hang 越；未看片。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_36661718f14d6b41fbbf",
+            "url": "https://www.rocktopo.net/areas/78",
+            "title": "Public candidate",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "selected",
+            "decision": "selected",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_36661718f14d6b41fbbf"
+            ],
+            "tools": [
+              "Groundlane web_fetch (failed: browser-challenge) -> Exa web_fetch_exa"
+            ],
+            "coverages": [
+              "Groundlane browser-challenge unresolved; Exa fetch truncated at 3000 chars (area basics and boulder list)"
+            ],
+            "reasons": [
+              "pool 舊標題為 Public candidate；實為笠間ボルダー（茨城）區域頁，列 159 條 boulder 與子岩塊；標題待更新。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_366c51b97dd3bfdaddd6",
+            "url": "https://www.youtube.com/watch?v=fe3fiS4L0c8",
+            "title": "【リードクライミング】奥三河鳳来　鬼岩エリア　アーリーモーニングライトウォール　鬼岩入門　5.11a 祝オンサイト♪",
+            "source_type": "video",
+            "known": true,
+            "previous_decision": "selected",
+            "decision": "selected",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_366c51b97dd3bfdaddd6"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "YouTube watch page: title and description metadata only; video not watched"
+            ],
+            "reasons": [
+              "metadata：鳳来鬼岩入門 5.11a onsight 紀錄；未看片。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_36715714c8d98d6d6bab",
+            "url": "https://www.youtube.com/watch?v=lziNwo-9QLM",
+            "title": "鳳来クライミング　鬼岩がっかりエリア　タケちゃん5.11b",
+            "source_type": "video",
+            "known": true,
+            "previous_decision": "selected",
+            "decision": "selected",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_36715714c8d98d6d6bab"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "YouTube watch page: title and description metadata only; video not watched"
+            ],
+            "reasons": [
+              "metadata：描述只有 hashtag；未看片。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_bf1ee55c075666b33f98",
+            "url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2023.1214029/full",
+            "title": "Climbing crags recommender system in Arco, Italy: a comparative study",
+            "source_type": "paper",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "岩場推薦系統研究；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2023-10-11"
+          },
+          {
+            "id": "src_deb9a238625e2d8b6df3",
+            "url": "https://thebmc.co.uk/guidance-for-new-outdoor-climbers",
+            "title": "Top tips for new outdoor climbers - The British Mountaineering Council",
+            "source_type": "organization",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "BMC 戶外新手指引；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2026-07-04"
+          }
+        ],
+        "attempts": [
+          {
+            "request_id": "source-src_363bfd40faa71351e9cc",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "YouTube watch page: title and description metadata only; video not watched",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_36661718f14d6b41fbbf",
+            "status": "ok",
+            "tool": "Groundlane web_fetch (failed: browser-challenge) -> Exa web_fetch_exa",
+            "coverage": "Groundlane browser-challenge unresolved; Exa fetch truncated at 3000 chars (area basics and boulder list)",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_366c51b97dd3bfdaddd6",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "YouTube watch page: title and description metadata only; video not watched",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_36715714c8d98d6d6bab",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "YouTube watch page: title and description metadata only; video not watched",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "query-primary-zh",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read; excluded own-site result quidproquo.cc",
+            "count": 3,
+            "error": null
+          },
+          {
+            "request_id": "query-primary-en",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+            "count": 4,
+            "error": null
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.tocc-climbing.org/about-tocc",
+          "title": "關於協會 | 臺灣戶外攀岩協會 TOCC",
+          "source_type": "organization",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read; excluded own-site result quidproquo.cc",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "台灣戶外攀岩組織，岩場維護與一手公告入口；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://osmaps.com/discover/guides/best-climbing-crags-in-britain",
+          "title": "Top trad and sport climbing spots near you | OS GetOutside",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "英國岩場清單；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2022-09-13"
+          }
+        },
+        {
+          "url": "https://www.yangshuomountainretreat.com/blog/hk/2026%E5%B9%B4%E9%99%BD%E6%9C%94%E6%94%80%E5%B2%A9%E6%96%B0%E6%89%8B%E6%8C%87%E5%8D%97",
+          "title": "2026年陽朔攀岩新手指南 | Yangshuo Mountain Retreat",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read; excluded own-site result quidproquo.cc",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "業者撰寫的陽朔岩場指南，有商業立場；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2025-11-29"
+          }
+        },
+        {
+          "url": "https://www.sport.gov.cn/n20001280/n20067608/n20067635/c29850312/content.html",
+          "title": "新国标为攀岩运动发展筑牢安全防线 | 国家体育总局",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read; excluded own-site result quidproquo.cc",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "中國攀岩新國標報導；與岩場相關性待查。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2026-08-13"
+          }
+        },
+        {
+          "url": "https://www.ontarioallianceofclimbers.ca/crag-ratings/",
+          "title": "Crag Ratings – Ontario Alliance of Climbers",
+          "source_type": "organization",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "地方攀岩聯盟的岩場評級頁；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8ITswnjZ7uU",
+          "title": "スティッキー・フィンガーズ 5.11b",
+          "source_type": "video",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. YouTube watch page: title and description metadata only; video not watched",
+          "tool": "Groundlane web_fetch",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. metadata：描述說核心是 hang 越；未看片。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.rocktopo.net/areas/78",
+          "title": "Public candidate",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. Groundlane browser-challenge unresolved; Exa fetch truncated at 3000 chars (area basics and boulder list)",
+          "tool": "Groundlane web_fetch (failed: browser-challenge) -> Exa web_fetch_exa",
+          "decision": "selected",
+          "reason": "Previously saved (selected); discovery does not supersede earlier reading or decisions. pool 舊標題為 Public candidate；實為笠間ボルダー（茨城）區域頁，列 159 條 boulder 與子岩塊；標題待更新。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fe3fiS4L0c8",
+          "title": "【リードクライミング】奥三河鳳来　鬼岩エリア　アーリーモーニングライトウォール　鬼岩入門　5.11a 祝オンサイト♪",
+          "source_type": "video",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. YouTube watch page: title and description metadata only; video not watched",
+          "tool": "Groundlane web_fetch",
+          "decision": "selected",
+          "reason": "Previously saved (selected); discovery does not supersede earlier reading or decisions. metadata：鳳来鬼岩入門 5.11a onsight 紀錄；未看片。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lziNwo-9QLM",
+          "title": "鳳来クライミング　鬼岩がっかりエリア　タケちゃん5.11b",
+          "source_type": "video",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. YouTube watch page: title and description metadata only; video not watched",
+          "tool": "Groundlane web_fetch",
+          "decision": "selected",
+          "reason": "Previously saved (selected); discovery does not supersede earlier reading or decisions. metadata：描述只有 hashtag；未看片。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2023.1214029/full",
+          "title": "Climbing crags recommender system in Arco, Italy: a comparative study",
+          "source_type": "paper",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 岩場推薦系統研究；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2023-10-11"
+          }
+        },
+        {
+          "url": "https://thebmc.co.uk/guidance-for-new-outdoor-climbers",
+          "title": "Top tips for new outdoor climbers - The British Mountaineering Council",
+          "source_type": "organization",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "crags"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. BMC 戶外新手指引；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-crags",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2026-07-04"
+          }
+        }
+      ],
+      "searches": [
+        {
+          "query": "攀岩 岩場與路線 スティッキー・フィンガーズ 5.11b",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "YouTube watch page: title and description metadata only; video not watched",
+          "result_urls": [
+            "https://www.youtube.com/watch?v=8ITswnjZ7uU"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 岩場與路線 Public candidate",
+          "tool": "Groundlane web_fetch (failed: browser-challenge) -> Exa web_fetch_exa",
+          "searched_at": "2026-11-29",
+          "scope": "Groundlane browser-challenge unresolved; Exa fetch truncated at 3000 chars (area basics and boulder list)",
+          "result_urls": [
+            "https://www.rocktopo.net/areas/78"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 岩場與路線 【リードクライミング】奥三河鳳来　鬼岩エリア　アーリーモーニングライトウォール　鬼岩入門　5.11a 祝オンサイト♪",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "YouTube watch page: title and description metadata only; video not watched",
+          "result_urls": [
+            "https://www.youtube.com/watch?v=fe3fiS4L0c8"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 岩場與路線 鳳来クライミング　鬼岩がっかりエリア　タケちゃん5.11b",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "YouTube watch page: title and description metadata only; video not watched",
+          "result_urls": [
+            "https://www.youtube.com/watch?v=lziNwo-9QLM"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 岩場與路線 官方 一手資料 研究與實務更新",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read; excluded own-site result quidproquo.cc",
+          "result_urls": [
+            "https://www.tocc-climbing.org/about-tocc",
+            "https://www.sport.gov.cn/n20001280/n20067608/n20067635/c29850312/content.html",
+            "https://www.yangshuomountainretreat.com/blog/hk/2026%E5%B9%B4%E9%99%BD%E6%9C%94%E6%94%80%E5%B2%A9%E6%96%B0%E6%89%8B%E6%8C%87%E5%8D%97"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "Find official primary sources and recent research or practical guides about climbing crags.",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "result_urls": [
+            "https://www.ontarioallianceofclimbers.ca/crag-ratings/",
+            "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2023.1214029/full",
+            "https://thebmc.co.uk/guidance-for-new-outdoor-climbers",
+            "https://osmaps.com/discover/guides/best-climbing-crags-in-britain"
+          ],
+          "gap": ""
+        }
+      ],
+      "report": "# 攀岩／岩場與路線研究追蹤候選報告\n\n日期：2026-11-29；run：2026-11-29-climbing-crags-watch\n\n範圍：6/6 次已嘗試，失敗 0 次，未執行 0 次。本次計畫均已嘗試成功。\n新增 5 個來源；已知 6 個。所有結果僅作候選發現，未完成內容閱讀或影片觀看。\n\n建議文章：（尚未採用，不寫入 used_in）\n\n| 優先 | 來源 | 狀態 | 主題脈絡／待查理由 |\n| --- | --- | --- | --- |\n| 1 | [關於協會 \\| 臺灣戶外攀岩協會 TOCC](<https://www.tocc-climbing.org/about-tocc>) | 新候選 | 台灣戶外攀岩組織，岩場維護與一手公告入口；未讀。 |\n| 1 | [Top trad and sport climbing spots near you \\| OS GetOutside](<https://osmaps.com/discover/guides/best-climbing-crags-in-britain>) | 新候選 | 英國岩場清單；未讀。 |\n| 1 | [2026年陽朔攀岩新手指南 \\| Yangshuo Mountain Retreat](<https://www.yangshuomountainretreat.com/blog/hk/2026%E5%B9%B4%E9%99%BD%E6%9C%94%E6%94%80%E5%B2%A9%E6%96%B0%E6%89%8B%E6%8C%87%E5%8D%97>) | 新候選 | 業者撰寫的陽朔岩場指南，有商業立場；未讀。 |\n| 1 | [新国标为攀岩运动发展筑牢安全防线 \\| 国家体育总局](<https://www.sport.gov.cn/n20001280/n20067608/n20067635/c29850312/content.html>) | 新候選 | 中國攀岩新國標報導；與岩場相關性待查。 |\n| 1 | [Crag Ratings – Ontario Alliance of Climbers](<https://www.ontarioallianceofclimbers.ca/crag-ratings/>) | 新候選 | 地方攀岩聯盟的岩場評級頁；未讀。 |\n| 3 | [スティッキー・フィンガーズ 5.11b](<https://www.youtube.com/watch?v=8ITswnjZ7uU>) | 已知／candidate | metadata：描述說核心是 hang 越；未看片。 |\n| 3 | [Public candidate](<https://www.rocktopo.net/areas/78>) | 已知／selected | pool 舊標題為 Public candidate；實為笠間ボルダー（茨城）區域頁，列 159 條 boulder 與子岩塊；標題待更新。 |\n| 3 | [【リードクライミング】奥三河鳳来　鬼岩エリア　アーリーモーニングライトウォール　鬼岩入門　5.11a 祝オンサイト♪](<https://www.youtube.com/watch?v=fe3fiS4L0c8>) | 已知／selected | metadata：鳳来鬼岩入門 5.11a onsight 紀錄；未看片。 |\n| 3 | [鳳来クライミング　鬼岩がっかりエリア　タケちゃん5.11b](<https://www.youtube.com/watch?v=lziNwo-9QLM>) | 已知／selected | metadata：描述只有 hashtag；未看片。 |\n| 3 | [Climbing crags recommender system in Arco, Italy: a comparative study](<https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2023.1214029/full>) | 已知／candidate | 岩場推薦系統研究；未讀。 |\n| 3 | [Top tips for new outdoor climbers - The British Mountaineering Council](<https://thebmc.co.uk/guidance-for-new-outdoor-climbers>) | 已知／candidate | BMC 戶外新手指引；未讀。 |\n\n## 搜尋覆蓋\n\n- source-src\\_363bfd40faa71351e9cc：ok；Groundlane web\\_fetch；YouTube watch page: title and description metadata only; video not watched；1 筆\n- source-src\\_36661718f14d6b41fbbf：ok；Groundlane web\\_fetch (failed: browser-challenge) -\\> Exa web\\_fetch\\_exa；Groundlane browser-challenge unresolved; Exa fetch truncated at 3000 chars (area basics and boulder list)；1 筆\n- source-src\\_366c51b97dd3bfdaddd6：ok；Groundlane web\\_fetch；YouTube watch page: title and description metadata only; video not watched；1 筆\n- source-src\\_36715714c8d98d6d6bab：ok；Groundlane web\\_fetch；YouTube watch page: title and description metadata only; video not watched；1 筆\n- query-primary-zh：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read; excluded own-site result quidproquo.cc；3 筆\n- query-primary-en：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read；4 筆\n\n零結果僅代表本次查詢範圍。發布日期若有保存，來自提供者標記，未獨立查證；既有來源不會因此自動變成最新或已讀。\n"
+    },
+    {
+      "watch_id": "climbing-gear",
+      "status": "incomplete",
+      "plan": {
+        "version": 1,
+        "watch": {
+          "id": "climbing-gear",
+          "title": "攀岩／裝備研究追蹤",
+          "category": "climbing",
+          "topic": "gear",
+          "enabled": true,
+          "origin": "pool-topic",
+          "tags": [],
+          "article_paths": [],
+          "context_terms": [
+            "攀岩 裝備"
+          ],
+          "known_source_types": [
+            "video",
+            "channel",
+            "web-page",
+            "paper",
+            "book",
+            "repository",
+            "dataset",
+            "documentation",
+            "podcast",
+            "course",
+            "organization",
+            "tool",
+            "playlist"
+          ],
+          "source_limit": 4,
+          "query_limit": 2,
+          "queries": [
+            {
+              "id": "primary-zh",
+              "query": "攀岩 裝備 官方 一手資料 研究與實務更新"
+            },
+            {
+              "id": "primary-en",
+              "query": "Find official primary sources and recent research or practical guides about climbing gear."
+            }
+          ]
+        },
+        "date": "2026-11-29",
+        "run_id": "2026-11-29-climbing-gear-watch",
+        "rotation_week": 2968,
+        "known_source_count": 99,
+        "selected_source_count": 4,
+        "source_limit": 4,
+        "known_channel_count": 0,
+        "selected_channel_count": 0,
+        "requests": [
+          {
+            "id": "source-src_ed4426bbfb815b6cd5ed",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_ed4426bbfb815b6cd5ed",
+            "url": "https://hownot2.com/products/wallpinist-haul-bag",
+            "query": "攀岩 裝備 Wallpinist Haul Bag (High Mountain Gear via HowNOT2)",
+            "title": "Wallpinist Haul Bag (High Mountain Gear via HowNOT2)"
+          },
+          {
+            "id": "source-src_ed806120896bba6246e1",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_ed806120896bba6246e1",
+            "url": "https://www.climbingtechnology.com/en/outdoor-en/bags-and-backpacks/haul-bags2/zenith",
+            "query": "攀岩 裝備 ZENITH haul bag (Climbing Technology)",
+            "title": "ZENITH haul bag (Climbing Technology)"
+          },
+          {
+            "id": "source-src_efe6eb66781e5d9069c7",
+            "kind": "source",
+            "source_type": "documentation",
+            "source_id": "src_efe6eb66781e5d9069c7",
+            "url": "https://www.sport.gov.cn/dszx/n5414/c29006316/part/29006346.pdf",
+            "query": "攀岩 裝備 中国登⼭协会攀岩运动赛事办赛指南",
+            "title": "中国登⼭协会攀岩运动赛事办赛指南"
+          },
+          {
+            "id": "source-src_f11d08af4481f98b62c5",
+            "kind": "source",
+            "source_type": "web-page",
+            "source_id": "src_f11d08af4481f98b62c5",
+            "url": "https://bergfreunde.eu/black-diamond-stubby-haulbag",
+            "query": "攀岩 裝備 Black Diamond Stubby Haulbag (Bergfreunde)",
+            "title": "Black Diamond Stubby Haulbag (Bergfreunde)"
+          },
+          {
+            "id": "query-primary-zh",
+            "kind": "query",
+            "query": "攀岩 裝備 官方 一手資料 研究與實務更新"
+          },
+          {
+            "id": "query-primary-en",
+            "kind": "query",
+            "query": "Find official primary sources and recent research or practical guides about climbing gear."
+          }
+        ]
+      },
+      "summary": {
+        "run_id": "2026-11-29-climbing-gear-watch",
+        "date": "2026-11-29",
+        "planned_requests": 6,
+        "completed_requests": 4,
+        "failed_requests": 2,
+        "missing_requests": [],
+        "complete": false,
+        "new_sources": 5,
+        "known_sources": 4,
+        "candidates": [
+          {
+            "id": "src_1cf41100e66e8faed875",
+            "url": "https://www.outdoorgearlab.com/topics/climbing/best-climbing-gear",
+            "title": "Best Climbing Gear of 2026 | OutdoorGearLab",
+            "source_type": "web-page",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read; one keenable snippet read for UIAA advice"
+            ],
+            "reasons": [
+              "評測站，可能有聯盟連結；僅標題。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_38bd9794e6ba48782a09",
+            "url": "https://www.theuiaa.org/safety/rockanchors/",
+            "title": "Rock Anchors - UIAA",
+            "source_type": "documentation",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "UIAA 岩栓標準頁；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2024-06-25"
+          },
+          {
+            "id": "src_4a63a6c9ee396fc1134e",
+            "url": "https://www.theuiaa.org/uiaa-advice-ten-things-to-consider-when-buying-climbing-gear",
+            "title": "UIAA Advice: Ten things to consider when buying climbing gear",
+            "source_type": "web-page",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read; one keenable snippet read for UIAA advice"
+            ],
+            "reasons": [
+              "片段寫明 2026-02 版取代 2019-04 版。"
+            ],
+            "aliases": [],
+            "published_at": "2026-02-24"
+          },
+          {
+            "id": "src_800c11227a324e274156",
+            "url": "https://itsrcowebs.com/Files/archives/article/100015/b2f09cc29f304a139a3d89cff711798d_113-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%B1%B1%E5%B2%B3%E5%8D%94%E6%9C%83%E9%81%8B%E5%8B%95%E6%94%80%E7%99%BB%E5%AE%89%E5%85%A8%E6%89%8B%E5%86%8A.pdf",
+            "title": "中華民國山岳協會運動攀登安全手冊",
+            "source_type": "documentation",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "台灣協會安全手冊 PDF；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2024-09-13"
+          },
+          {
+            "id": "src_8e2834e5603a52f48d4c",
+            "url": "https://www.theuiaa.org/safety/safety-standards",
+            "title": "Safety Standards - UIAA",
+            "source_type": "documentation",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read; one keenable snippet read for UIAA advice"
+            ],
+            "reasons": [
+              "UIAA 安全標準總表；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2023-09-28"
+          },
+          {
+            "id": "src_0bc3df0981c220395a4c",
+            "url": "https://www.theuiaa.org/uiaa-advice-ten-things-to-consider-when-buying-climbing-gear/",
+            "title": "UIAA Advice: Ten things to consider when buying climbing gear - UIAA",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "UIAA 選購建議，2026-02 更新版；未讀全文。"
+            ],
+            "aliases": [],
+            "published_at": "2026-02-24"
+          },
+          {
+            "id": "src_4721edcbce515695829d",
+            "url": "https://www.tocc-climbing.org/post/%E5%A6%82%E4%BD%95%E6%89%93%E9%80%A0%E7%AC%AC%E4%B8%80%E5%A5%97%E5%82%B3%E6%94%80%E8%A3%9D%E5%82%99",
+            "title": "如何打造第一套傳攀裝備",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "台灣組織的傳攀裝備入門；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2024-07-12"
+          },
+          {
+            "id": "src_ed806120896bba6246e1",
+            "url": "https://www.climbingtechnology.com/en/outdoor-en/bags-and-backpacks/haul-bags2/zenith",
+            "title": "ZENITH haul bag (Climbing Technology)",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_ed806120896bba6246e1"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "HTTP 200 article extract of product features list (complete short section, not truncated)"
+            ],
+            "reasons": [
+              "廠商頁：70L 可擴至 85L、PVC 塗層聚酯；規格為廠商宣稱。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_efe6eb66781e5d9069c7",
+            "url": "https://www.sport.gov.cn/dszx/n5414/c29006316/part/29006346.pdf",
+            "title": "中国登⼭协会攀岩运动赛事办赛指南",
+            "source_type": "documentation",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_efe6eb66781e5d9069c7"
+            ],
+            "tools": [
+              "Groundlane document_parse (failed: PDF page count exceeds limit) -> Exa web_fetch_exa"
+            ],
+            "coverages": [
+              "Groundlane document_parse rejected (page limit); Exa returned first ~3000 chars (sections 1-4 opening)"
+            ],
+            "reasons": [
+              "開頭可讀：賽事器材列 EN 標準（EN892、EN12277、EN12275 等）；後半未讀。"
+            ],
+            "aliases": []
+          }
+        ],
+        "attempts": [
+          {
+            "request_id": "source-src_ed4426bbfb815b6cd5ed",
+            "status": "failed",
+            "tool": "Groundlane web_fetch",
+            "coverage": "HTTP 404 Not Found; only site footer returned",
+            "count": 0,
+            "error": "HTTP 404: product page no longer exists at this URL"
+          },
+          {
+            "request_id": "source-src_ed806120896bba6246e1",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "HTTP 200 article extract of product features list (complete short section, not truncated)",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_efe6eb66781e5d9069c7",
+            "status": "ok",
+            "tool": "Groundlane document_parse (failed: PDF page count exceeds limit) -> Exa web_fetch_exa",
+            "coverage": "Groundlane document_parse rejected (page limit); Exa returned first ~3000 chars (sections 1-4 opening)",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_f11d08af4481f98b62c5",
+            "status": "failed",
+            "tool": "Groundlane web_fetch",
+            "coverage": "HTTP 404 (redirected to www.bergfreunde.eu, not-found page)",
+            "count": 0,
+            "error": "HTTP 404: product page no longer exists at this URL"
+          },
+          {
+            "request_id": "query-primary-zh",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+            "count": 4,
+            "error": null
+          },
+          {
+            "request_id": "query-primary-en",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read; one keenable snippet read for UIAA advice",
+            "count": 3,
+            "error": null
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.outdoorgearlab.com/topics/climbing/best-climbing-gear",
+          "title": "Best Climbing Gear of 2026 | OutdoorGearLab",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "gear"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read; one keenable snippet read for UIAA advice",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "評測站，可能有聯盟連結；僅標題。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-gear",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.theuiaa.org/safety/rockanchors/",
+          "title": "Rock Anchors - UIAA",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "gear"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "UIAA 岩栓標準頁；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-gear",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2024-06-25"
+          }
+        },
+        {
+          "url": "https://www.theuiaa.org/uiaa-advice-ten-things-to-consider-when-buying-climbing-gear",
+          "title": "UIAA Advice: Ten things to consider when buying climbing gear",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "gear"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read; one keenable snippet read for UIAA advice",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "片段寫明 2026-02 版取代 2019-04 版。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-gear",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2026-02-24"
+          }
+        },
+        {
+          "url": "https://itsrcowebs.com/Files/archives/article/100015/b2f09cc29f304a139a3d89cff711798d_113-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%B1%B1%E5%B2%B3%E5%8D%94%E6%9C%83%E9%81%8B%E5%8B%95%E6%94%80%E7%99%BB%E5%AE%89%E5%85%A8%E6%89%8B%E5%86%8A.pdf",
+          "title": "中華民國山岳協會運動攀登安全手冊",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "gear"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "台灣協會安全手冊 PDF；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-gear",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2024-09-13"
+          }
+        },
+        {
+          "url": "https://www.theuiaa.org/safety/safety-standards",
+          "title": "Safety Standards - UIAA",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "gear"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read; one keenable snippet read for UIAA advice",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "UIAA 安全標準總表；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-gear",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2023-09-28"
+          }
+        },
+        {
+          "url": "https://www.theuiaa.org/uiaa-advice-ten-things-to-consider-when-buying-climbing-gear/",
+          "title": "UIAA Advice: Ten things to consider when buying climbing gear - UIAA",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "gear"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. UIAA 選購建議，2026-02 更新版；未讀全文。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-gear",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2026-02-24"
+          }
+        },
+        {
+          "url": "https://www.tocc-climbing.org/post/%E5%A6%82%E4%BD%95%E6%89%93%E9%80%A0%E7%AC%AC%E4%B8%80%E5%A5%97%E5%82%B3%E6%94%80%E8%A3%9D%E5%82%99",
+          "title": "如何打造第一套傳攀裝備",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "gear"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 台灣組織的傳攀裝備入門；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-gear",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2024-07-12"
+          }
+        },
+        {
+          "url": "https://www.climbingtechnology.com/en/outdoor-en/bags-and-backpacks/haul-bags2/zenith",
+          "title": "ZENITH haul bag (Climbing Technology)",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "gear"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. HTTP 200 article extract of product features list (complete short section, not truncated)",
+          "tool": "Groundlane web_fetch",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 廠商頁：70L 可擴至 85L、PVC 塗層聚酯；規格為廠商宣稱。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-gear",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.sport.gov.cn/dszx/n5414/c29006316/part/29006346.pdf",
+          "title": "中国登⼭协会攀岩运动赛事办赛指南",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "gear"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. Groundlane document_parse rejected (page limit); Exa returned first ~3000 chars (sections 1-4 opening)",
+          "tool": "Groundlane document_parse (failed: PDF page count exceeds limit) -> Exa web_fetch_exa",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 開頭可讀：賽事器材列 EN 標準（EN892、EN12277、EN12275 等）；後半未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-gear",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        }
+      ],
+      "searches": [
+        {
+          "query": "攀岩 裝備 Wallpinist Haul Bag (High Mountain Gear via HowNOT2)",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "HTTP 404 Not Found; only site footer returned",
+          "result_urls": [],
+          "gap": "Failed: HTTP 404: product page no longer exists at this URL"
+        },
+        {
+          "query": "攀岩 裝備 ZENITH haul bag (Climbing Technology)",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "HTTP 200 article extract of product features list (complete short section, not truncated)",
+          "result_urls": [
+            "https://www.climbingtechnology.com/en/outdoor-en/bags-and-backpacks/haul-bags2/zenith"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 裝備 中国登⼭协会攀岩运动赛事办赛指南",
+          "tool": "Groundlane document_parse (failed: PDF page count exceeds limit) -> Exa web_fetch_exa",
+          "searched_at": "2026-11-29",
+          "scope": "Groundlane document_parse rejected (page limit); Exa returned first ~3000 chars (sections 1-4 opening)",
+          "result_urls": [
+            "https://www.sport.gov.cn/dszx/n5414/c29006316/part/29006346.pdf"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 裝備 Black Diamond Stubby Haulbag (Bergfreunde)",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "HTTP 404 (redirected to www.bergfreunde.eu, not-found page)",
+          "result_urls": [],
+          "gap": "Failed: HTTP 404: product page no longer exists at this URL"
+        },
+        {
+          "query": "攀岩 裝備 官方 一手資料 研究與實務更新",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "result_urls": [
+            "https://www.theuiaa.org/uiaa-advice-ten-things-to-consider-when-buying-climbing-gear/",
+            "https://www.theuiaa.org/safety/rockanchors/",
+            "https://www.tocc-climbing.org/post/%E5%A6%82%E4%BD%95%E6%89%93%E9%80%A0%E7%AC%AC%E4%B8%80%E5%A5%97%E5%82%B3%E6%94%80%E8%A3%9D%E5%82%99",
+            "https://itsrcowebs.com/Files/archives/article/100015/b2f09cc29f304a139a3d89cff711798d_113-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%B1%B1%E5%B2%B3%E5%8D%94%E6%9C%83%E9%81%8B%E5%8B%95%E6%94%80%E7%99%BB%E5%AE%89%E5%85%A8%E6%89%8B%E5%86%8A.pdf"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "Find official primary sources and recent research or practical guides about climbing gear.",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read; one keenable snippet read for UIAA advice",
+          "result_urls": [
+            "https://www.theuiaa.org/uiaa-advice-ten-things-to-consider-when-buying-climbing-gear",
+            "https://www.theuiaa.org/safety/safety-standards",
+            "https://www.outdoorgearlab.com/topics/climbing/best-climbing-gear"
+          ],
+          "gap": ""
+        }
+      ],
+      "report": "# 攀岩／裝備研究追蹤候選報告\n\n日期：2026-11-29；run：2026-11-29-climbing-gear-watch\n\n範圍：6/6 次已嘗試，失敗 2 次，未執行 0 次。覆蓋不完整，不得解讀為沒有新來源。\n新增 5 個來源；已知 4 個。所有結果僅作候選發現，未完成內容閱讀或影片觀看。\n\n建議文章：（尚未採用，不寫入 used_in）\n\n| 優先 | 來源 | 狀態 | 主題脈絡／待查理由 |\n| --- | --- | --- | --- |\n| 1 | [Best Climbing Gear of 2026 \\| OutdoorGearLab](<https://www.outdoorgearlab.com/topics/climbing/best-climbing-gear>) | 新候選 | 評測站，可能有聯盟連結；僅標題。 |\n| 1 | [Rock Anchors - UIAA](<https://www.theuiaa.org/safety/rockanchors/>) | 新候選 | UIAA 岩栓標準頁；未讀。 |\n| 1 | [UIAA Advice: Ten things to consider when buying climbing gear](<https://www.theuiaa.org/uiaa-advice-ten-things-to-consider-when-buying-climbing-gear>) | 新候選 | 片段寫明 2026-02 版取代 2019-04 版。 |\n| 1 | [中華民國山岳協會運動攀登安全手冊](<https://itsrcowebs.com/Files/archives/article/100015/b2f09cc29f304a139a3d89cff711798d_113-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%B1%B1%E5%B2%B3%E5%8D%94%E6%9C%83%E9%81%8B%E5%8B%95%E6%94%80%E7%99%BB%E5%AE%89%E5%85%A8%E6%89%8B%E5%86%8A.pdf>) | 新候選 | 台灣協會安全手冊 PDF；未讀。 |\n| 1 | [Safety Standards - UIAA](<https://www.theuiaa.org/safety/safety-standards>) | 新候選 | UIAA 安全標準總表；未讀。 |\n| 3 | [UIAA Advice: Ten things to consider when buying climbing gear - UIAA](<https://www.theuiaa.org/uiaa-advice-ten-things-to-consider-when-buying-climbing-gear/>) | 已知／candidate | UIAA 選購建議，2026-02 更新版；未讀全文。 |\n| 3 | [如何打造第一套傳攀裝備](<https://www.tocc-climbing.org/post/%E5%A6%82%E4%BD%95%E6%89%93%E9%80%A0%E7%AC%AC%E4%B8%80%E5%A5%97%E5%82%B3%E6%94%80%E8%A3%9D%E5%82%99>) | 已知／candidate | 台灣組織的傳攀裝備入門；未讀。 |\n| 3 | [ZENITH haul bag (Climbing Technology)](<https://www.climbingtechnology.com/en/outdoor-en/bags-and-backpacks/haul-bags2/zenith>) | 已知／candidate | 廠商頁：70L 可擴至 85L、PVC 塗層聚酯；規格為廠商宣稱。 |\n| 3 | [中国登⼭协会攀岩运动赛事办赛指南](<https://www.sport.gov.cn/dszx/n5414/c29006316/part/29006346.pdf>) | 已知／candidate | 開頭可讀：賽事器材列 EN 標準（EN892、EN12277、EN12275 等）；後半未讀。 |\n\n## 搜尋覆蓋\n\n- source-src\\_ed4426bbfb815b6cd5ed：failed；Groundlane web\\_fetch；HTTP 404 Not Found; only site footer returned；0 筆；HTTP 404: product page no longer exists at this URL\n- source-src\\_ed806120896bba6246e1：ok；Groundlane web\\_fetch；HTTP 200 article extract of product features list (complete short section, not truncated)；1 筆\n- source-src\\_efe6eb66781e5d9069c7：ok；Groundlane document\\_parse (failed: PDF page count exceeds limit) -\\> Exa web\\_fetch\\_exa；Groundlane document\\_parse rejected (page limit); Exa returned first ~3000 chars (sections 1-4 opening)；1 筆\n- source-src\\_f11d08af4481f98b62c5：failed；Groundlane web\\_fetch；HTTP 404 (redirected to www.bergfreunde.eu, not-found page)；0 筆；HTTP 404: product page no longer exists at this URL\n- query-primary-zh：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read；4 筆\n- query-primary-en：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read; one keenable snippet read for UIAA advice；3 筆\n\n零結果僅代表本次查詢範圍。發布日期若有保存，來自提供者標記，未獨立查證；既有來源不會因此自動變成最新或已讀。\n"
+    },
+    {
+      "watch_id": "climbing-technique",
+      "status": "complete",
+      "plan": {
+        "version": 1,
+        "watch": {
+          "id": "climbing-technique",
+          "title": "攀岩／技巧與安全研究追蹤",
+          "category": "climbing",
+          "topic": "technique",
+          "enabled": true,
+          "origin": "pool-topic",
+          "tags": [],
+          "article_paths": [],
+          "context_terms": [
+            "攀岩 技巧與安全"
+          ],
+          "known_source_types": [
+            "video",
+            "channel",
+            "web-page",
+            "paper",
+            "book",
+            "repository",
+            "dataset",
+            "documentation",
+            "podcast",
+            "course",
+            "organization",
+            "tool",
+            "playlist"
+          ],
+          "source_limit": 4,
+          "query_limit": 2,
+          "queries": [
+            {
+              "id": "primary-zh",
+              "query": "攀岩 技巧與安全 官方 一手資料 研究與實務更新"
+            },
+            {
+              "id": "primary-en",
+              "query": "Find official primary sources and recent research or practical guides about climbing technique."
+            }
+          ]
+        },
+        "date": "2026-11-29",
+        "run_id": "2026-11-29-climbing-technique-watch",
+        "rotation_week": 2968,
+        "known_source_count": 136,
+        "selected_source_count": 4,
+        "source_limit": 4,
+        "known_channel_count": 2,
+        "selected_channel_count": 0,
+        "requests": [
+          {
+            "id": "source-src_61bfb3ed77df2823ff34",
+            "kind": "source",
+            "source_type": "documentation",
+            "source_id": "src_61bfb3ed77df2823ff34",
+            "url": "https://petzl.com/sfc/servlet.shepherd/version/download/068Tx00000K2Q1LIAV",
+            "query": "攀岩 技巧與安全 PUR LINE technical notice R0014400G (220725) (Petzl)",
+            "title": "PUR LINE technical notice R0014400G (220725) (Petzl)"
+          },
+          {
+            "id": "source-src_640fa7871f38c76197b3",
+            "kind": "source",
+            "source_type": "video",
+            "source_id": "src_640fa7871f38c76197b3",
+            "url": "https://www.youtube.com/watch?v=VoCdbU2l4Z8",
+            "query": "攀岩 技巧與安全 How to Solo Haul for Multipitch Projecting",
+            "title": "How to Solo Haul for Multipitch Projecting"
+          },
+          {
+            "id": "source-src_65a3464e921cb580b00e",
+            "kind": "source",
+            "source_type": "video",
+            "source_id": "src_65a3464e921cb580b00e",
+            "url": "https://www.youtube.com/watch?v=NvmmbX7aquc",
+            "query": "攀岩 技巧與安全 How to haul when climbing bigwalls tutorial! #bigwall #tutorial #rockclimbing #yosemite",
+            "title": "How to haul when climbing bigwalls tutorial! #bigwall #tutorial #rockclimbing #yosemite"
+          },
+          {
+            "id": "source-src_675aa0bd62f17092f6fd",
+            "kind": "source",
+            "source_type": "video",
+            "source_id": "src_675aa0bd62f17092f6fd",
+            "url": "https://www.youtube.com/watch?v=aRAQ__Fl1f4",
+            "query": "攀岩 技巧與安全 Climbing Lurking Fear, a 600m-high rock face (Part 2) - Lurking Fear (600m 20p/C2/5.6)",
+            "title": "Climbing Lurking Fear, a 600m-high rock face (Part 2) - Lurking Fear (600m 20p/C2/5.6)"
+          },
+          {
+            "id": "query-primary-zh",
+            "kind": "query",
+            "query": "攀岩 技巧與安全 官方 一手資料 研究與實務更新"
+          },
+          {
+            "id": "query-primary-en",
+            "kind": "query",
+            "query": "Find official primary sources and recent research or practical guides about climbing technique."
+          }
+        ]
+      },
+      "summary": {
+        "run_id": "2026-11-29-climbing-technique-watch",
+        "date": "2026-11-29",
+        "planned_requests": 6,
+        "completed_requests": 6,
+        "failed_requests": 0,
+        "missing_requests": [],
+        "complete": true,
+        "new_sources": 2,
+        "known_sources": 10,
+        "candidates": [
+          {
+            "id": "src_6307629fb0eb55e14d70",
+            "url": "https://scl.cornell.edu/coe/lindseth-climbing-center/rock-climbing-resources/top-rope-overview",
+            "title": "Top Rope Belay Setup Overview | Cornell University",
+            "source_type": "documentation",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "大學岩館頂繩架設說明；未讀。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_b443871365d1a90afb21",
+            "url": "https://mag.nfa.gov.tw/uploads/articles/media/1750841582-%E6%B6%88%E9%98%B2%E4%BA%8C%E4%B8%89%E4%BA%8B-%E5%B1%B1%E5%9F%9F%E5%B0%88%E6%A5%AD%E8%A8%93%E7%B7%B4%20%E6%B6%88%E9%98%B2%E4%BA%BA%E5%93%A1%E6%94%80%E5%B2%A9%E8%A8%93%E7%B7%B4%E7%B4%80%E5%AF%A6.pdf",
+            "title": "消防人員攀岩訓練紀實（消防署雜誌）",
+            "source_type": "documentation",
+            "known": false,
+            "previous_decision": null,
+            "decision": "candidate",
+            "priority": 1,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": true,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "台灣消防山域訓練紀實；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2025-06-23"
+          },
+          {
+            "id": "src_56f211f3f7d5e2e1d72a",
+            "url": "https://www.sport.gov.cn/n20001280/n20745751/c30022079/content.html",
+            "title": "以案示警防风险 凝心聚力保安全——《2025年中国攀岩运动事故报告》正式发布_国家体育总局",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "事故報告發布消息，可追原報告；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2026-09-09"
+          },
+          {
+            "id": "src_61bfb3ed77df2823ff34",
+            "url": "https://petzl.com/sfc/servlet.shepherd/version/download/068Tx00000K2Q1LIAV",
+            "title": "PUR LINE technical notice R0014400G (220725) (Petzl)",
+            "source_type": "documentation",
+            "known": true,
+            "previous_decision": "selected",
+            "decision": "selected",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_61bfb3ed77df2823ff34"
+            ],
+            "tools": [
+              "Groundlane document_parse (failed: malformed document) -> Exa web_fetch_exa"
+            ],
+            "coverages": [
+              "Groundlane document_parse rejected the download URL; Exa returned first ~3000 chars (diagram labels and EN section 1)"
+            ],
+            "reasons": [
+              "開頭可讀：hyperstatic 輔繩，用於拖包與單繩回收，不可作確保；其餘未讀。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_640fa7871f38c76197b3",
+            "url": "https://www.youtube.com/watch?v=VoCdbU2l4Z8",
+            "title": "How to Solo Haul for Multipitch Projecting",
+            "source_type": "video",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_640fa7871f38c76197b3"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "YouTube watch page: title and description metadata only; video not watched"
+            ],
+            "reasons": [
+              "metadata：Brent Barghahn 講 solo hauling 自放小包；描述含產品連結；未看片。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_65a3464e921cb580b00e",
+            "url": "https://www.youtube.com/watch?v=NvmmbX7aquc",
+            "title": "How to haul when climbing bigwalls tutorial! #bigwall #tutorial #rockclimbing #yosemite",
+            "source_type": "video",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_65a3464e921cb580b00e"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "YouTube watch page: title and description metadata only; video not watched"
+            ],
+            "reasons": [
+              "metadata only；未看片。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_675aa0bd62f17092f6fd",
+            "url": "https://www.youtube.com/watch?v=aRAQ__Fl1f4",
+            "title": "Climbing Lurking Fear, a 600m-high rock face (Part 2) - Lurking Fear (600m 20p/C2/5.6)",
+            "source_type": "video",
+            "known": true,
+            "previous_decision": "rejected",
+            "decision": "rejected",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "source-src_675aa0bd62f17092f6fd"
+            ],
+            "tools": [
+              "Groundlane web_fetch"
+            ],
+            "coverages": [
+              "YouTube watch page: title and description metadata only; video not watched"
+            ],
+            "reasons": [
+              "metadata：日文原標題與 pool 英譯不同；未看片。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_6c9a6b1aea514c998662",
+            "url": "https://www.sport.gov.cn/dszx/n5414/c30067085/content.html",
+            "title": "国家体育总局登山运动管理中心",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "標題無具體內容，待查是否相關。"
+            ],
+            "aliases": [],
+            "published_at": "2026-09-23"
+          },
+          {
+            "id": "src_7c03556f7cfcdded782f",
+            "url": "https://hkcmcu.org.hk/images/536/L1SCT_handout_20250109.pdf",
+            "title": "L1SCT Handout",
+            "source_type": "documentation",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-zh"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "香港攀山總會一級運動攀登教練講義；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2025-01-09"
+          },
+          {
+            "id": "src_b141f4290122e4090aca",
+            "url": "https://www.mountaineers.org/locations-lodges/seattle-branch/committees/seattle-climbing-committee/course-templates/alpine-climbing-courses/intense-basic-alpine-climbing-course/course-materials/standard-techniques",
+            "title": "Standard Techniques — The Mountaineers",
+            "source_type": "course",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "課程標準技術教材；未讀。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_c4242b6e77f695caddb2",
+            "url": "https://www.rei.com/learn/expert-advice/climbing-techniques.html",
+            "title": "Rock Climbing Techniques & Moves | REI Expert Advice",
+            "source_type": "web-page",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "零售商教學文，有商業立場；僅標題。"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "src_f1897d7a0b08ba51da58",
+            "url": "https://www.theuiaa.org/alpine-handbook",
+            "title": "Alpine Summer Skills Handbook - UIAA",
+            "source_type": "documentation",
+            "known": true,
+            "previous_decision": "candidate",
+            "decision": "candidate",
+            "priority": 3,
+            "source_route": null,
+            "query_routes": [],
+            "uncovered_route": false,
+            "outsider": false,
+            "request_ids": [
+              "query-primary-en"
+            ],
+            "tools": [
+              "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)"
+            ],
+            "coverages": [
+              "maxResults=4; titles/URLs and provider snippets only, no result page read"
+            ],
+            "reasons": [
+              "UIAA 夏季高山技術手冊；未讀。"
+            ],
+            "aliases": [],
+            "published_at": "2023-09-13"
+          }
+        ],
+        "attempts": [
+          {
+            "request_id": "source-src_61bfb3ed77df2823ff34",
+            "status": "ok",
+            "tool": "Groundlane document_parse (failed: malformed document) -> Exa web_fetch_exa",
+            "coverage": "Groundlane document_parse rejected the download URL; Exa returned first ~3000 chars (diagram labels and EN section 1)",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_640fa7871f38c76197b3",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "YouTube watch page: title and description metadata only; video not watched",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_65a3464e921cb580b00e",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "YouTube watch page: title and description metadata only; video not watched",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "source-src_675aa0bd62f17092f6fd",
+            "status": "ok",
+            "tool": "Groundlane web_fetch",
+            "coverage": "YouTube watch page: title and description metadata only; video not watched",
+            "count": 1,
+            "error": null
+          },
+          {
+            "request_id": "query-primary-zh",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+            "count": 4,
+            "error": null
+          },
+          {
+            "request_id": "query-primary-en",
+            "status": "ok",
+            "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+            "coverage": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+            "count": 4,
+            "error": null
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://scl.cornell.edu/coe/lindseth-climbing-center/rock-climbing-resources/top-rope-overview",
+          "title": "Top Rope Belay Setup Overview | Cornell University",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "大學岩館頂繩架設說明；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://mag.nfa.gov.tw/uploads/articles/media/1750841582-%E6%B6%88%E9%98%B2%E4%BA%8C%E4%B8%89%E4%BA%8B-%E5%B1%B1%E5%9F%9F%E5%B0%88%E6%A5%AD%E8%A8%93%E7%B7%B4%20%E6%B6%88%E9%98%B2%E4%BA%BA%E5%93%A1%E6%94%80%E5%B2%A9%E8%A8%93%E7%B7%B4%E7%B4%80%E5%AF%A6.pdf",
+          "title": "消防人員攀岩訓練紀實（消防署雜誌）",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "台灣消防山域訓練紀實；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2025-06-23"
+          }
+        },
+        {
+          "url": "https://www.sport.gov.cn/n20001280/n20745751/c30022079/content.html",
+          "title": "以案示警防风险 凝心聚力保安全——《2025年中国攀岩运动事故报告》正式发布_国家体育总局",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 事故報告發布消息，可追原報告；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2026-09-09"
+          }
+        },
+        {
+          "url": "https://petzl.com/sfc/servlet.shepherd/version/download/068Tx00000K2Q1LIAV",
+          "title": "PUR LINE technical notice R0014400G (220725) (Petzl)",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. Groundlane document_parse rejected the download URL; Exa returned first ~3000 chars (diagram labels and EN section 1)",
+          "tool": "Groundlane document_parse (failed: malformed document) -> Exa web_fetch_exa",
+          "decision": "selected",
+          "reason": "Previously saved (selected); discovery does not supersede earlier reading or decisions. 開頭可讀：hyperstatic 輔繩，用於拖包與單繩回收，不可作確保；其餘未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VoCdbU2l4Z8",
+          "title": "How to Solo Haul for Multipitch Projecting",
+          "source_type": "video",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. YouTube watch page: title and description metadata only; video not watched",
+          "tool": "Groundlane web_fetch",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. metadata：Brent Barghahn 講 solo hauling 自放小包；描述含產品連結；未看片。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NvmmbX7aquc",
+          "title": "How to haul when climbing bigwalls tutorial! #bigwall #tutorial #rockclimbing #yosemite",
+          "source_type": "video",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. YouTube watch page: title and description metadata only; video not watched",
+          "tool": "Groundlane web_fetch",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. metadata only；未看片。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=aRAQ__Fl1f4",
+          "title": "Climbing Lurking Fear, a 600m-high rock face (Part 2) - Lurking Fear (600m 20p/C2/5.6)",
+          "source_type": "video",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. YouTube watch page: title and description metadata only; video not watched",
+          "tool": "Groundlane web_fetch",
+          "decision": "rejected",
+          "reason": "Previously saved (rejected); discovery does not supersede earlier reading or decisions. metadata：日文原標題與 pool 英譯不同；未看片。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.sport.gov.cn/dszx/n5414/c30067085/content.html",
+          "title": "国家体育总局登山运动管理中心",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 標題無具體內容，待查是否相關。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2026-09-23"
+          }
+        },
+        {
+          "url": "https://hkcmcu.org.hk/images/536/L1SCT_handout_20250109.pdf",
+          "title": "L1SCT Handout",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 香港攀山總會一級運動攀登教練講義；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2025-01-09"
+          }
+        },
+        {
+          "url": "https://www.mountaineers.org/locations-lodges/seattle-branch/committees/seattle-climbing-committee/course-templates/alpine-climbing-courses/intense-basic-alpine-climbing-course/course-materials/standard-techniques",
+          "title": "Standard Techniques — The Mountaineers",
+          "source_type": "course",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 課程標準技術教材；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.rei.com/learn/expert-advice/climbing-techniques.html",
+          "title": "Rock Climbing Techniques & Moves | REI Expert Advice",
+          "source_type": "web-page",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. 零售商教學文，有商業立場；僅標題。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": []
+          }
+        },
+        {
+          "url": "https://www.theuiaa.org/alpine-handbook",
+          "title": "Alpine Summer Skills Handbook - UIAA",
+          "source_type": "documentation",
+          "aliases": [],
+          "tags": [],
+          "categories": [
+            "climbing"
+          ],
+          "topics": [
+            "technique"
+          ],
+          "observed_at": "2026-11-29",
+          "read_status": "snippet",
+          "coverage": "Discovery-only evidence. maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "decision": "candidate",
+          "reason": "Previously saved (candidate); discovery does not supersede earlier reading or decisions. UIAA 夏季高山技術手冊；未讀。",
+          "used_in": [],
+          "evidence_refs": [
+            ".research/pool/runs/2026-11-29-091425-research-watch.json"
+          ],
+          "metadata": {
+            "watch_id": "climbing-technique",
+            "suggested_article_paths": [],
+            "query_routes": [],
+            "published_at": "2023-09-13"
+          }
+        }
+      ],
+      "searches": [
+        {
+          "query": "攀岩 技巧與安全 PUR LINE technical notice R0014400G (220725) (Petzl)",
+          "tool": "Groundlane document_parse (failed: malformed document) -> Exa web_fetch_exa",
+          "searched_at": "2026-11-29",
+          "scope": "Groundlane document_parse rejected the download URL; Exa returned first ~3000 chars (diagram labels and EN section 1)",
+          "result_urls": [
+            "https://petzl.com/sfc/servlet.shepherd/version/download/068Tx00000K2Q1LIAV"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 技巧與安全 How to Solo Haul for Multipitch Projecting",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "YouTube watch page: title and description metadata only; video not watched",
+          "result_urls": [
+            "https://www.youtube.com/watch?v=VoCdbU2l4Z8"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 技巧與安全 How to haul when climbing bigwalls tutorial! #bigwall #tutorial #rockclimbing #yosemite",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "YouTube watch page: title and description metadata only; video not watched",
+          "result_urls": [
+            "https://www.youtube.com/watch?v=NvmmbX7aquc"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 技巧與安全 Climbing Lurking Fear, a 600m-high rock face (Part 2) - Lurking Fear (600m 20p/C2/5.6)",
+          "tool": "Groundlane web_fetch",
+          "searched_at": "2026-11-29",
+          "scope": "YouTube watch page: title and description metadata only; video not watched",
+          "result_urls": [
+            "https://www.youtube.com/watch?v=aRAQ__Fl1f4"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "攀岩 技巧與安全 官方 一手資料 研究與實務更新",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "result_urls": [
+            "https://www.sport.gov.cn/n20001280/n20745751/c30022079/content.html",
+            "https://mag.nfa.gov.tw/uploads/articles/media/1750841582-%E6%B6%88%E9%98%B2%E4%BA%8C%E4%B8%89%E4%BA%8B-%E5%B1%B1%E5%9F%9F%E5%B0%88%E6%A5%AD%E8%A8%93%E7%B7%B4%20%E6%B6%88%E9%98%B2%E4%BA%BA%E5%93%A1%E6%94%80%E5%B2%A9%E8%A8%93%E7%B7%B4%E7%B4%80%E5%AF%A6.pdf",
+            "https://hkcmcu.org.hk/images/536/L1SCT_handout_20250109.pdf",
+            "https://www.sport.gov.cn/dszx/n5414/c30067085/content.html"
+          ],
+          "gap": ""
+        },
+        {
+          "query": "Find official primary sources and recent research or practical guides about climbing technique.",
+          "tool": "Groundlane web_search (federated; keenable+browserbase succeeded, other providers unavailable)",
+          "searched_at": "2026-11-29",
+          "scope": "maxResults=4; titles/URLs and provider snippets only, no result page read",
+          "result_urls": [
+            "https://www.theuiaa.org/alpine-handbook",
+            "https://www.mountaineers.org/locations-lodges/seattle-branch/committees/seattle-climbing-committee/course-templates/alpine-climbing-courses/intense-basic-alpine-climbing-course/course-materials/standard-techniques",
+            "https://scl.cornell.edu/coe/lindseth-climbing-center/rock-climbing-resources/top-rope-overview",
+            "https://www.rei.com/learn/expert-advice/climbing-techniques.html"
+          ],
+          "gap": ""
+        }
+      ],
+      "report": "# 攀岩／技巧與安全研究追蹤候選報告\n\n日期：2026-11-29；run：2026-11-29-climbing-technique-watch\n\n範圍：6/6 次已嘗試，失敗 0 次，未執行 0 次。本次計畫均已嘗試成功。\n新增 2 個來源；已知 10 個。所有結果僅作候選發現，未完成內容閱讀或影片觀看。\n\n建議文章：（尚未採用，不寫入 used_in）\n\n| 優先 | 來源 | 狀態 | 主題脈絡／待查理由 |\n| --- | --- | --- | --- |\n| 1 | [Top Rope Belay Setup Overview \\| Cornell University](<https://scl.cornell.edu/coe/lindseth-climbing-center/rock-climbing-resources/top-rope-overview>) | 新候選 | 大學岩館頂繩架設說明；未讀。 |\n| 1 | [消防人員攀岩訓練紀實（消防署雜誌）](<https://mag.nfa.gov.tw/uploads/articles/media/1750841582-%E6%B6%88%E9%98%B2%E4%BA%8C%E4%B8%89%E4%BA%8B-%E5%B1%B1%E5%9F%9F%E5%B0%88%E6%A5%AD%E8%A8%93%E7%B7%B4%20%E6%B6%88%E9%98%B2%E4%BA%BA%E5%93%A1%E6%94%80%E5%B2%A9%E8%A8%93%E7%B7%B4%E7%B4%80%E5%AF%A6.pdf>) | 新候選 | 台灣消防山域訓練紀實；未讀。 |\n| 3 | [以案示警防风险 凝心聚力保安全——《2025年中国攀岩运动事故报告》正式发布\\_国家体育总局](<https://www.sport.gov.cn/n20001280/n20745751/c30022079/content.html>) | 已知／candidate | 事故報告發布消息，可追原報告；未讀。 |\n| 3 | [PUR LINE technical notice R0014400G (220725) (Petzl)](<https://petzl.com/sfc/servlet.shepherd/version/download/068Tx00000K2Q1LIAV>) | 已知／selected | 開頭可讀：hyperstatic 輔繩，用於拖包與單繩回收，不可作確保；其餘未讀。 |\n| 3 | [How to Solo Haul for Multipitch Projecting](<https://www.youtube.com/watch?v=VoCdbU2l4Z8>) | 已知／candidate | metadata：Brent Barghahn 講 solo hauling 自放小包；描述含產品連結；未看片。 |\n| 3 | [How to haul when climbing bigwalls tutorial! #bigwall #tutorial #rockclimbing #yosemite](<https://www.youtube.com/watch?v=NvmmbX7aquc>) | 已知／candidate | metadata only；未看片。 |\n| 3 | [Climbing Lurking Fear, a 600m-high rock face (Part 2) - Lurking Fear (600m 20p/C2/5.6)](<https://www.youtube.com/watch?v=aRAQ__Fl1f4>) | 已知／rejected | metadata：日文原標題與 pool 英譯不同；未看片。 |\n| 3 | [国家体育总局登山运动管理中心](<https://www.sport.gov.cn/dszx/n5414/c30067085/content.html>) | 已知／candidate | 標題無具體內容，待查是否相關。 |\n| 3 | [L1SCT Handout](<https://hkcmcu.org.hk/images/536/L1SCT_handout_20250109.pdf>) | 已知／candidate | 香港攀山總會一級運動攀登教練講義；未讀。 |\n| 3 | [Standard Techniques — The Mountaineers](<https://www.mountaineers.org/locations-lodges/seattle-branch/committees/seattle-climbing-committee/course-templates/alpine-climbing-courses/intense-basic-alpine-climbing-course/course-materials/standard-techniques>) | 已知／candidate | 課程標準技術教材；未讀。 |\n| 3 | [Rock Climbing Techniques & Moves \\| REI Expert Advice](<https://www.rei.com/learn/expert-advice/climbing-techniques.html>) | 已知／candidate | 零售商教學文，有商業立場；僅標題。 |\n| 3 | [Alpine Summer Skills Handbook - UIAA](<https://www.theuiaa.org/alpine-handbook>) | 已知／candidate | UIAA 夏季高山技術手冊；未讀。 |\n\n## 搜尋覆蓋\n\n- source-src\\_61bfb3ed77df2823ff34：ok；Groundlane document\\_parse (failed: malformed document) -\\> Exa web\\_fetch\\_exa；Groundlane document\\_parse rejected the download URL; Exa returned first ~3000 chars (diagram labels and EN section 1)；1 筆\n- source-src\\_640fa7871f38c76197b3：ok；Groundlane web\\_fetch；YouTube watch page: title and description metadata only; video not watched；1 筆\n- source-src\\_65a3464e921cb580b00e：ok；Groundlane web\\_fetch；YouTube watch page: title and description metadata only; video not watched；1 筆\n- source-src\\_675aa0bd62f17092f6fd：ok；Groundlane web\\_fetch；YouTube watch page: title and description metadata only; video not watched；1 筆\n- query-primary-zh：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read；4 筆\n- query-primary-en：ok；Groundlane web\\_search (federated; keenable+browserbase succeeded, other providers unavailable)；maxResults=4; titles/URLs and provider snippets only, no result page read；4 筆\n\n零結果僅代表本次查詢範圍。發布日期若有保存，來自提供者標記，未獨立查證；既有來源不會因此自動變成最新或已讀。\n"
+    }
+  ]
+}
