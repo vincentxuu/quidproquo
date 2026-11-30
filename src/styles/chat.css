@@ -1,10 +1,8 @@
 @import "tailwindcss/theme";
 @import "tailwindcss/utilities";
 
-/* 站內主題用 `[data-theme="dark"]` 切換（見 chat.astro / PostLayout），
-   但 shadcn／ai-elements 的 `dark:` variant 預設只認 `.dark` class，
-   不宣告這行則深色下所有 `dark:` 規則靜默失效。 */
-@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+/* shadcn 語意色對應與 dark: variant（[data-theme] 切換）全站共用一份，見 shadcn-theme.css */
+@import "./shadcn-theme.css";
 
 /* Streamdown（回答區 Markdown 渲染）把連結畫成 <button data-streamdown="link">，
    其 class（appearance-none、wrap-anywhere 等）只存在於 node_modules 的打包檔，
@@ -215,30 +213,6 @@ textarea[data-slot="input-group-control"]::placeholder {
   filter: brightness(1.15);
 }
 
-@theme inline {
-  --color-background: var(--bg-card);
-  --color-foreground: var(--text-primary);
-  --color-primary: var(--brand-700);
-  --color-primary-foreground: var(--bg-page);
-  --color-secondary: var(--bg-subtle);
-  --color-secondary-foreground: var(--text-primary);
-  --color-accent: var(--brand-100);
-  --color-accent-foreground: var(--text-primary);
-  --color-muted: var(--bg-subtle);
-  --color-muted-foreground: var(--text-muted);
-  --color-destructive: var(--danger);
-  --color-border: var(--border);
-  --color-input: var(--border);
-  --color-ring: var(--brand-500);
-  --color-popover: var(--bg-card);
-  --color-popover-foreground: var(--text-primary);
-  --color-card: var(--bg-card);
-  --color-card-foreground: var(--text-primary);
-  --radius-sm: 0.375rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.625rem;
-  --radius-xl: 0.75rem;
-}
 
 /* ===== Ask AI 活動列（工具使用顯示）=====
    比照 claude.ai：一行字 + chevron，展開一層是有邊框清單，再展開是 Request／Response。

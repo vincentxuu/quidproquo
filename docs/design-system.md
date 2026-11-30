@@ -607,7 +607,6 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
    - 這些要嘛新增級距、要嘛改外觀對齊，需要設計決定，不是機械替換。
 5. **導覽列與 About 頁只部分 token 化**：導覽列與頁首（Layout:241–380）仍多是字面值（例如 skip link 4px 圓角 Layout:189、nav 字級 0.8／0.78／0.7rem）；About 頁（Layout:761–1543）有 10／6／2／14px 圓角（Layout:908、1059、1119、1193、1226）與大量字面值字級、間距。
 6. **後台元件規格還沒寫進 §4**：後台顏色已統一到 tokens.css（§7），但面板、表格、表單、狀態的長相與何時用只有 `/design/` 的範例，還沒有逐一寫成 §4 那樣的規格。
-7. **兩份 shadcn 對應**：`src/styles/chat.css` 與 `src/styles/globals.css` 各有一份 `@theme inline`，對應略有不同（Chat 的 `background` 是 `--bg-card`、`accent` 是 `--brand-100`；後台是 `--bg-page`、`--bg-muted`）。要不要合成一份、Chat 的 hover 要不要改中性，還沒決定。
 8. **flow builder 節點分類色**：`src/components/admin/console/flow-builder/step-fields.ts` 與 `FlowEditor.tsx` 的 `STEP_COLORS` 是 9 色分類色盤，仍是字面值；圖表色盤 `--diagram-s1`～`s5` 只有 5 色，要不要擴充成共用的分類色 token 還沒決定。
 
 ---
@@ -641,8 +640,9 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
 後台的接法：
 
 - `src/styles/admin-tokens.css` 第一行 `@import "./tokens.css"`，自己只宣告後台版面尺寸（`--sidebar-width`），不宣告任何顏色。後台各頁的樣式 class 仍在這個檔。
-- shadcn 元件與 Tailwind 語意 class（`bg-primary`、`text-muted-foreground`、`border-border`）透過 `src/styles/globals.css` 的 `@theme inline` 取 token；那裡不寫字面色。
-- 深色：後台與前台共用 `localStorage` 的 `theme` 偏好與 `[data-theme="dark"]`；`globals.css` 用 `@custom-variant dark` 讓 Tailwind 的 `dark:` 跟著 `data-theme` 走。元件不需要寫 `dark:` 顏色變體，token 會自己換值。
+- shadcn 元件與 Tailwind 語意 class（`bg-primary`、`text-muted-foreground`、`border-border`）透過 `src/styles/shadcn-theme.css` 的 `@theme inline` 取 token，全站只有這一份：前台 Chat（`chat.css`）與後台（`globals.css`）兩個 Tailwind 入口都 `@import` 它，`check:chat-style` 規則 6 擋另寫一份。
+- 深色：後台與前台共用 `localStorage` 的 `theme` 偏好與 `[data-theme="dark"]`；`shadcn-theme.css` 用 `@custom-variant dark` 讓 Tailwind 的 `dark:` 跟著 `data-theme` 走。
+- 字面色：`check:chat-style` 規則 7 涵蓋所有頁面、元件、版型與樣式（`src/pages`、`src/components`、`src/layouts`、`src/styles`）。例外只有機制需要的情境：`mask-image` 漸層（只看透明度）、`@media print`、`::backdrop` 的備用值，以及 flow builder 節點分類色盤（`step-fields.ts`）。元件不需要寫 `dark:` 顏色變體，token 會自己換值。
 - 字級與圓角：後台、通用元件、AI 對話元件只用 `--fs-*`、`--corner-*`（Tailwind 寫 `text-(length:--fs-sm)`、`rounded-(--corner-md)`；`text-xs`／`text-sm` 與 token 同值也可以）。2026-11-27 把後台 27 種字面字級收斂到這組級距：≤10px→`2xs`、11–12.8px→`xs`、13–15px→`sm`；相對單位 `em` 與正圓 `50%` 保留。`check:chat-style` 規則 8 擋字面字級與圓角。
 - Astro 版（`AdminButton.astro` 等）與 React 版（`ui/button.tsx`）並存：不需要 hydrate 的頁面用 Astro 版，互動 island 用 React 版；兩者顏色都只來自 token。
 

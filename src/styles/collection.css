@@ -19,7 +19,7 @@ body.is-collection {
 
 [data-theme="dark"] body.is-collection {
   --coll-panel: var(--bg-card);
-  --coll-poster-fg: #fff;
+  --coll-poster-fg: var(--on-video);
 }
 
 body.is-collection header nav {

@@ -1,38 +1,8 @@
 @import "tailwindcss";
-/* 深色由 [data-theme] 切換（與前台同一份偏好）；沒這行 dark: 會改吃系統設定，跟 token 對不上 */
-@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@import "./shadcn-theme.css";
 
 /* Tailwind v4 的 border 預設色是 currentColor；shadcn 元件只寫 `border` 不寫顏色，靠這裡給框線色 */
 @layer base {
   *, ::before, ::after { border-color: var(--border); }
 }
 
-/* shadcn/ui 語意名 → tokens.css。shadcn 元件（src/components/ui）與 Tailwind utility
-   （bg-primary、text-muted-foreground…）只透過這裡取色；值一律在 tokens.css，深色由
-   [data-theme="dark"] 覆寫 tokens.css 自動切換，這裡不寫任何字面色。 */
-@theme inline {
-  --color-background: var(--bg-page);
-  --color-foreground: var(--text-primary);
-  --color-primary: var(--brand-700);
-  --color-primary-foreground: var(--text-on-solid);
-  --color-secondary: var(--bg-subtle);
-  --color-secondary-foreground: var(--text-primary);
-  --color-accent: var(--bg-muted);
-  --color-accent-foreground: var(--text-primary);
-  --color-muted: var(--bg-subtle);
-  --color-muted-foreground: var(--text-secondary);
-  --color-destructive: var(--danger);
-  --color-border: var(--border);
-  --color-input: var(--border-strong);
-  --color-ring: var(--brand-500);
-  --color-popover: var(--bg-card);
-  --color-popover-foreground: var(--text-primary);
-  --color-card: var(--bg-card);
-  --color-card-foreground: var(--text-primary);
-  --color-success: var(--success);
-  --color-warning: var(--warning);
-  --radius-sm: var(--corner-sm);
-  --radius-md: var(--corner-md);
-  --radius-lg: var(--corner-md);
-  --radius-xl: var(--corner-lg);
-}
