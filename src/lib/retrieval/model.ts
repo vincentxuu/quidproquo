@@ -317,7 +317,10 @@ function createRawCloudflareAiModel(
         messages: toCloudflareMessages(messages),
         max_tokens: maxTokens,
       })
-      return new AIMessage(extractCloudflareText(result))
+      const usage = extractCloudflareUsage(result)
+      return new AIMessage(usage
+        ? { content: extractCloudflareText(result), usage_metadata: usage }
+        : extractCloudflareText(result))
     },
   } as InvokableModel
 
@@ -371,6 +374,16 @@ function stringifyMessageContent(content: unknown): string {
     }).filter(Boolean).join('\n')
   }
   return content == null ? '' : String(content)
+}
+
+/** Workers AI 文字模型回傳 `usage.prompt_tokens／completion_tokens`；沒有時回 undefined，呼叫端照舊記 0 */
+function extractCloudflareUsage(result: unknown): { input_tokens: number; output_tokens: number; total_tokens: number } | undefined {
+  if (!result || typeof result !== 'object') return undefined
+  const usage = (result as Record<string, unknown>).usage as Record<string, unknown> | undefined
+  const input = Number(usage?.prompt_tokens)
+  const output = Number(usage?.completion_tokens)
+  if (!Number.isFinite(input) || !Number.isFinite(output)) return undefined
+  return { input_tokens: input, output_tokens: output, total_tokens: input + output }
 }
 
 function extractCloudflareText(result: unknown): string {
