@@ -3,6 +3,7 @@
 // 基本排版與 Markdown 內文樣式。顏色只用 tokens.css。
 import '../styles/tokens.css';
 import Icons from '../components/Icons.astro';
+import SiteAnalytics from '../components/SiteAnalytics.astro';
 
 interface Props {
   title: string;
@@ -29,6 +30,7 @@ const { title, area, anchors = [], description } = Astro.props;
     }
   </script>
   <slot name="head" />
+  <SiteAnalytics />
 </head>
 <body class="ds">
   <header class="ds-header">

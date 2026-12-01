@@ -58,6 +58,7 @@ Guard：`src/pages/admin/_guard.ts` 提供 `ensureConsoleUmbrella()`。
 | `/admin/settings/site/pipelines` | 內容 pipeline | `site/pipelines/*` |
 | `/admin/settings/site/jobs` | Pipeline job 列表 | `site/jobs/*` |
 | `/admin/settings/site/stats` | 站台統計 | `site/stats/*` |
+| `/admin/settings/site/analytics` | 讀者分析（CF／GA4／PostHog／Clarity） | `site/analytics` |
 | `/admin/settings/site/rag` | RAG flags／engine | `site/rag*` |
 | `/admin/settings/site/traces` | RAG 追蹤（Langfuse） | `site/traces/*` |
 | `/admin/settings/site/deep-research` | Deep Research 歷史 | `site/deep-research/*` |
