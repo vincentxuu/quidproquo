@@ -8,6 +8,7 @@ import {
   getWorksByType,
   getPosterStyle,
   getStatusLabel,
+  getYearLabel,
   type CollectionWork,
   type MediaType,
 } from '../lib/collection';
@@ -78,7 +79,7 @@ const posterAlt = (w: CollectionWork) => `${w.title} 海報`;
               ) : (
                 <>
                   <b>{w.title}</b>
-                  <span>{w.year} · {typeLabels[w.type]}</span>
+                  <span>{getYearLabel(w)} · {typeLabels[w.type]}</span>
                 </>
               )}
             </a>
@@ -112,7 +113,7 @@ const posterAlt = (w: CollectionWork) => `${w.title} 海報`;
           {no1.poster && <img src={no1.poster} alt={posterAlt(no1)} />}
         </a>
         <div class="spotlight-body">
-          <p class="spotlight-meta">{typeLabels[no1.type]} · {no1.year} · {no1.originalTitle}</p>
+          <p class="spotlight-meta">{typeLabels[no1.type]} · {getYearLabel(no1)} · {no1.originalTitle}</p>
           {no1.oneLiner && <blockquote class="spotlight-quote">{no1.oneLiner}</blockquote>}
           <h3><a href={`/collection/${no1.slug}`}>{no1.title}</a></h3>
           {no1.rating > 0 && <p class="spotlight-rating"><b>{no1.rating}</b><span>/ 10</span></p>}
@@ -135,7 +136,7 @@ const posterAlt = (w: CollectionWork) => `${w.title} 海報`;
                 {w.poster && <img src={w.poster} alt={posterAlt(w)} loading="lazy" />}
               </div>
               <div class="fav-card-body">
-                <span class="fav-card-meta">{typeLabels[w.type]} · {w.year} · ★ {w.rating}</span>
+                <span class="fav-card-meta">{typeLabels[w.type]} · {getYearLabel(w)} · ★ {w.rating}</span>
                 <span class="fav-card-title">{w.title}</span>
                 {w.oneLiner && <span class="fav-card-quote">{w.oneLiner}</span>}
               </div>
@@ -162,7 +163,7 @@ const posterAlt = (w: CollectionWork) => `${w.title} 海報`;
               </span>
               <span class="ranking-title">
                 <b>{w.title}</b>
-                <small>{w.originalTitle !== w.title ? `${w.originalTitle} · ` : ''}{w.year}</small>
+                <small>{w.originalTitle !== w.title ? `${w.originalTitle} · ` : ''}{getYearLabel(w)}</small>
               </span>
               <span class="ranking-genres">{w.genres.join(' · ')}</span>
               <span class="ranking-type">{typeLabels[w.type]}{w.tier === 'favorite' ? ' · 真愛' : ''}</span>
@@ -203,7 +204,7 @@ const posterAlt = (w: CollectionWork) => `${w.title} 海報`;
                 {works.map((w) => (
                   <li>
                     <a href={`/collection/${w.slug}`}>{w.title}</a>
-                    <span>{w.year} · {w.rating > 0 ? `★ ${w.rating}` : getStatusLabel(w.status, 'zh-TW')}</span>
+                    <span>{getYearLabel(w)} · {w.rating > 0 ? `★ ${w.rating}` : getStatusLabel(w.status, 'zh-TW')}</span>
                   </li>
                 ))}
               </ul>
