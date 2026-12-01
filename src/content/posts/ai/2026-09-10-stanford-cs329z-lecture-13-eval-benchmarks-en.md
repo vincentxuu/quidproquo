@@ -177,7 +177,7 @@ Calibrate subset error against full evaluation, use small runs for iteration, an
 
 ## Where it sits in the course
 
-Lecture 13 writes the evaluation specification in full. Next week opens with an Andrew Ng fireside chat on Monday (Nov 9), and on Wednesday (Nov 11) [Lecture 15](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en) handles asking a model to judge when there is no reference answer. HW2 asks for benchmark tasks built on the 4-tuple, and this lecture's checklist works as a self-review.
+Lecture 13 writes the evaluation specification in full. Next week opens with an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) on Monday (Nov 9), and on Wednesday (Nov 11) [Lecture 15](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en) handles asking a model to judge when there is no reference answer. HW2 asks for benchmark tasks built on the 4-tuple, and this lecture's checklist works as a self-review.
 
 ## Course material for this lecture
 
@@ -197,6 +197,7 @@ Lecture 13 writes the evaluation specification in full. Next week opens with an 
 ## Update log
 
 
+- 2026-12-01: The guide to the Lecture 14 Andrew Ng fireside chat is up; "Where it sits in the course" now links to it.
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: updated the lecture number and date in this post's pointer to the next guide.
 - 2026-11-28: Stanford Online published this lecture's recording; embedded the video, changed the video status to videos included, and rewrote the video sources section.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.

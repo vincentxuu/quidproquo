@@ -255,7 +255,7 @@ AutoLibra 將對軌跡的自然語言回饋轉成可重用的行為指標，並�
 
 ## 它在課程裡的位置
 
-第 15 堂讓分數能判斷品質。下一堂（11/16）是 SWE-bench 客座演講，[第 17 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)再回答另一個問題：評分過關的智慧體，實際上線為什麼還會出事。HW2 要求至少一個 LLM-as-judge，本堂的校準步驟可以直接套用。
+上一堂（11/9）的 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)指出，判斷型任務沒有標準答案，AI 在這類任務上進步慢，這正是請模型當裁判要面對的問題。第 15 堂讓分數能判斷品質。下一堂（11/16）是 SWE-bench 客座演講，[第 17 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)再回答另一個問題：評分過關的智慧體，實際上線為什麼還會出事。HW2 要求至少一個 LLM-as-judge，本堂的校準步驟可以直接套用。
 
 ## 本堂 Course Material 對照
 
@@ -276,6 +276,7 @@ AutoLibra 將對軌跡的自然語言回饋轉成可重用的行為指標，並�
 ## 更新紀錄
 
 
+- 2026-12-01：第 14 堂 Andrew Ng 爐邊對談的導讀上線，在「它在課程裡的位置」與站內參考資料加上連結。
 - 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，本堂改為第 15 堂（11/11 週三）；投影片與 Stanford Online 錄影已公開，嵌入影片、把影片狀態改為已附影片，並改寫影片來源區。
 - 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
@@ -289,6 +290,6 @@ AutoLibra 將對軌跡的自然語言回饋轉成可重用的行為指標，並�
 
 ## 參考資料
 
-- 站內：[第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)、[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)、[第 14 堂：Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 原文：[Grace et al., Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)、[Zheng et al., Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena, NeurIPS 2023](https://arxiv.org/abs/2306.05685)、[Ryan et al., AutoMetrics](https://arxiv.org/abs/2512.17267)、[Zhu et al., AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn)

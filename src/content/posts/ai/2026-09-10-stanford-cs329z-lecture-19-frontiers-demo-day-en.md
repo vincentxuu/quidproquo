@@ -120,7 +120,7 @@ Verify product attributes and user constraints instead of equating clicks or flu
 - [Lecture 11: Data for Agentic Systems](/posts/ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents-en): What Data Do Agents Need? Traces, Demonstrations, Feedback, and the Data Flywheel
 - [Lecture 12: Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection-en): More Data Is Not Always Better: Selection, Validation, and Quality
 - [Lecture 13: Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks-en): Don't Let the Score Fool You: Write the Full Evaluation as a 4-Tuple
-- Lecture 14 (Nov 9): Fireside chat with Andrew Ng, hosted by Diyi Yang (guide to come)
+- [Lecture 14: Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) (Nov 9): hosted by Diyi Yang, on error analysis, judgment tasks, and code review
 - [Lecture 15: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en): Let a Model Judge: Grader Choice, Judge Bias, and Calibration
 - Lecture 16 (Nov 16): SWE-bench guest lecture by Carlos Jimenez and Alexander Wettig (guide to come)
 - [Lecture 17: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en): Put Guardrails on the Agent: Privacy, Prompt Injection, Sandboxes, and Permissions
@@ -154,6 +154,7 @@ Checked: 2026-11-28.
 ## Update log
 
 
+- 2026-12-01: The guide to the Lecture 14 Andrew Ng fireside chat is up; the series retrospective now links to it.
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, removed the frontiers lecture once planned for Dec 2, and ends the course with the Final Project Demo Day on Dec 9, 3:30–6:30 p.m.; rewrote the title and opening, reframed the frontier topics as extended reading, and updated the lecture numbers and dates in the series retrospective.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
