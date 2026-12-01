@@ -2,7 +2,7 @@
   "_readme": "由 scripts/collection-meta.mjs 產生，勿手改。客觀資料（片長、集數、製作、演員角色、主題曲、橫幅）來自 TMDB 公開頁、AniList、MyAnimeList；動漫沿 AniList 續集關聯收集各季，themes[].season 是 seasonList 的索引；站主手寫內容在 media-collection.json。",
   "works": {
     "attack-on-titan": {
-      "fetchedAt": "2026-11-22",
+      "fetchedAt": "2026-12-01",
       "source": {
         "anilist": "https://anilist.co/anime/16498",
         "mal": "https://myanimelist.net/anime/16498"
@@ -14,8 +14,8 @@
       "backdrop": "/images/collection/attack-on-titan-backdrop.jpg",
       "tagline": null,
       "runtime": 24,
-      "episodes": 87,
-      "seasons": 6,
+      "episodes": 89,
+      "seasons": 8,
       "seasonList": [
         {
           "title": "Attack on Titan",
@@ -23,10 +23,21 @@
           "year": 2013,
           "episodes": 25,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2013-04-07",
+          "end": "2013-09-28",
+          "studios": [
+            "WIT STUDIO"
+          ],
+          "directors": [
+            "荒木哲郎"
+          ],
+          "descriptionSource": "Several hundred years ago, humans were nearly exterminated by titans. Titans are typically several stories tall, seem to have no intelligence, devour human beings and, worst of all, seem to do it for the pleasure rather than as a food source. A small percentage of humanity survived by walling themselves in a city protected by extremely high walls, even taller than the biggest of titans. Flash forward to the present and the city has not seen a titan in over 100 years. Teenage boy Eren and his foster sister Mikasa witness something horrific as the city walls are destroyed by a colossal titan that appears out of thin air. As the smaller titans flood the city, the two kids watch in horror as their mother is eaten alive. Eren vows that he will murder every single titan and take revenge for all of mankind.",
           "ids": {
             "anilist": 16498,
             "mal": 16498
-          }
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-01.jpg"
         },
         {
           "title": "Attack on Titan Season 2",
@@ -34,10 +45,22 @@
           "year": 2017,
           "episodes": 12,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2017-04-01",
+          "end": "2017-06-17",
+          "studios": [
+            "WIT STUDIO"
+          ],
+          "directors": [
+            "荒木哲郎",
+            "肥塚正史"
+          ],
+          "descriptionSource": "Eren Jaeger swore to wipe out every last Titan, but in a battle for his life he wound up becoming the thing he hates most. With his new powers, he fights for humanity's freedom facing the monsters that threaten his home. After a bittersweet victory against the Female Titan, Eren finds no time to rest—a horde of Titans is approaching Wall Rose and the battle for humanity continues!",
           "ids": {
             "anilist": 20958,
             "mal": 25777
-          }
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-02.jpg"
         },
         {
           "title": "Attack on Titan Season 3",
@@ -45,10 +68,22 @@
           "year": 2018,
           "episodes": 12,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2018-07-23",
+          "end": "2018-10-15",
+          "studios": [
+            "WIT STUDIO"
+          ],
+          "directors": [
+            "荒木哲郎",
+            "肥塚正史"
+          ],
+          "descriptionSource": "Eren and his companions in the 104th are assigned to the newly-formed Levi Squad, whose assignment is to keep Eren and Historia safe given Eren's newly-discovered power and Historia's knowledge and pedigree. Levi and Erwin have good reason to be concerned, because the priest of the Church that Hanji had hidden away was found tortured to death, making it clear that the Military Police are involved with the cover-up. Things get more harrowing when the MPs make a move on Erwin and the Levi Squad narrowly avoids capture. Eren is also having problems with his Titan transformation, and a deadly killer has been hired to secure Eren and Historia, one Levi knows all too well from his youth.",
           "ids": {
             "anilist": 99147,
             "mal": 35760
-          }
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-03.jpg"
         },
         {
           "title": "Attack on Titan Season 3 Part 2",
@@ -56,10 +91,22 @@
           "year": 2019,
           "episodes": 10,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2019-04-29",
+          "end": "2019-07-01",
+          "studios": [
+            "WIT STUDIO"
+          ],
+          "directors": [
+            "荒木哲郎",
+            "肥塚正史"
+          ],
+          "descriptionSource": "The battle to retake Wall Maria begins now! With Eren’s new hardening ability, the Scouts are confident they can seal the wall and take back Shiganshina District. If they succeed, Eren can finally unlock the secrets of the basement—and the world. But danger lies in wait as Reiner, Bertholdt, and the Beast Titan have plans of their own. Could this be humanity’s final battle for survival?",
           "ids": {
             "anilist": 104578,
             "mal": 38524
-          }
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-04.jpg"
         },
         {
           "title": "Attack on Titan Final Season",
@@ -67,10 +114,21 @@
           "year": 2021,
           "episodes": 16,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2020-12-07",
+          "end": "2021-03-29",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "林祐一郎"
+          ],
+          "descriptionSource": "It’s been four years since the Scout Regiment reached the shoreline, and the world looks different now. Things are heating up as the fate of the Scout Regiment—and the people of Paradis—are determined at last. However, Eren is missing. Will he reappear before age-old tensions between Marleyans and Eldians result in the war of all wars?",
           "ids": {
             "anilist": 110277,
             "mal": 40028
-          }
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-05.jpg"
         },
         {
           "title": "Attack on Titan Final Season Part 2",
@@ -78,10 +136,65 @@
           "year": 2022,
           "episodes": 12,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2022-01-10",
+          "end": "2022-04-04",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "林祐一郎"
+          ],
+          "descriptionSource": "The war for Paradis zeroes in on Shiganshina just as Jaegerists have seized control. After taking a huge blow from a surprise attack led by Eren, Marley swiftly acts to return the favor. With Zeke’s true plan revealed and a military forced under new rule, this battle might be fought on two fronts. Does Eren intend on fulfilling his half-brother’s wishes or does he have a plan of his own?",
           "ids": {
             "anilist": 131681,
             "mal": 48583
-          }
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-06.jpg"
+        },
+        {
+          "title": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+          "native": "進撃の巨人 The Final Season完結編 前編",
+          "year": 2023,
+          "episodes": 1,
+          "status": "FINISHED",
+          "format": "SPECIAL",
+          "start": "2023-03-04",
+          "end": "2023-03-04",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "林祐一郎"
+          ],
+          "descriptionSource": "The fate of the world hangs in the balance as Eren unleashes the ultimate power of the Titans. With a burning determination to eliminate all who threaten Eldia, he leads an unstoppable army of Colossal Titans towards Marley. Now a motley crew of his former comrades and enemies scramble to halt his deadly mission, the only question is, can they stop him?",
+          "ids": {
+            "anilist": 146984,
+            "mal": 51535
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-07.jpg"
+        },
+        {
+          "title": "Attack on Titan Final Season THE FINAL CHAPTERS Special 2",
+          "native": "進撃の巨人 The Final Season完結編 後編",
+          "year": 2023,
+          "episodes": 1,
+          "status": "FINISHED",
+          "format": "SPECIAL",
+          "start": "2023-11-05",
+          "end": "2023-11-05",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "林祐一郎"
+          ],
+          "descriptionSource": "Eren, as the Founding Titan, advances on Fort Salta with countless other Titans. Appearing before the refugees, who stand on the brink of despair, are Mikasa, Armin, Jean, Conny, Reiner, Pieck, and Levi, who narrowly escaped from the rumbling. The battle between former comrades and childhood friends with Eren concludes here.",
+          "ids": {
+            "anilist": 162314,
+            "mal": null
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-08.jpg"
         }
       ],
       "studios": [
@@ -345,11 +458,38 @@
           "spotify": null,
           "youtube": null,
           "season": 5
+        },
+        {
+          "type": "op",
+          "title": "Saigo no Kyojin (最後の巨人)",
+          "artist": "Linked Horizon (Single episodes version: eps 1-7)",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 6
+        },
+        {
+          "type": "ed",
+          "title": "UNDER THE TREE",
+          "artist": "SiM",
+          "episodes": "1",
+          "spotify": null,
+          "youtube": null,
+          "season": 6
+        },
+        {
+          "type": "ed",
+          "title": "Nisennen... Moshiku wa... Nimannengo no Kimi e... (二千年... 若しくは... 二万年後の君へ・・・)",
+          "artist": "Linked Horizon",
+          "episodes": "2",
+          "spotify": null,
+          "youtube": null,
+          "season": 6
         }
       ]
     },
     "haikyu": {
-      "fetchedAt": "2026-11-22",
+      "fetchedAt": "2026-12-01",
       "source": {
         "anilist": "https://anilist.co/anime/20464",
         "mal": "https://myanimelist.net/anime/20583"
@@ -370,10 +510,21 @@
           "year": 2014,
           "episodes": 25,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2014-04-06",
+          "end": "2014-09-21",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "満仲勧"
+          ],
+          "descriptionSource": "Ever since having witnessed the \"Little Giant\" and his astonishing skills on the volleyball court, Shouyou Hinata has been bewitched by the dynamic nature of the sport. Even though his attempt to make his debut as a volleyball regular during a middle school tournament went up in flames, he longs to prove that his less-than-impressive height ceases to be a hindrance in the face of his sheer will and perseverance. When Hinata enrolls in Karasuno High School, the Little Giant's alma mater, he believes that he is one step closer to his goal of becoming a professional volleyball player. Although the school only retains a shadow of its former glory, Hinata's conviction isn't shaken until he learns that Tobio Kageyama—the prodigy who humiliated Hinata's middle school volleyball team in a crushing defeat—is now his teammate. To fulfill his desire of leaving a mark on the realm of volleyball—so often regarded as the domain of the tall and the strong—Hinata must smooth out his differences with Kageyama. Only when Hinata learns what it takes to be a part of a team will he be able to join the race to the top in earnest.",
           "ids": {
             "anilist": 20464,
             "mal": 20583
-          }
+          },
+          "cover": "/images/collection/seasons/haikyu-01.png"
         },
         {
           "title": "HAIKYU!! 2nd Season",
@@ -381,10 +532,21 @@
           "year": 2015,
           "episodes": 25,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2015-10-04",
+          "end": "2016-03-26",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "満仲勧"
+          ],
+          "descriptionSource": "Following their participation at the Inter-High, the Karasuno High School volleyball team attempts to refocus their efforts, aiming to conquer the Spring tournament instead. When they receive an invitation from long-standing rival Nekoma High, Karasuno agrees to take part in a large training camp alongside many notable volleyball teams in Tokyo and even some national level players. By playing with some of the toughest teams in Japan, they hope not only to sharpen their skills, but also come up with new attacks that would strengthen them. Moreover, Hinata and Kageyama attempt to devise a more powerful weapon, one that could possibly break the sturdiest of blocks. Facing what may be their last chance at victory before the senior players graduate, the members of Karasuno's volleyball team must learn to settle their differences and train harder than ever if they hope to overcome formidable opponents old and new—including their archrival Aoba Jousai and its world-class setter Tooru Oikawa.",
           "ids": {
             "anilist": 20992,
             "mal": 28891
-          }
+          },
+          "cover": "/images/collection/seasons/haikyu-02.png"
         },
         {
           "title": "HAIKYU!! 3rd Season",
@@ -392,10 +554,21 @@
           "year": 2016,
           "episodes": 10,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2016-10-08",
+          "end": "2016-12-10",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "満仲勧"
+          ],
+          "descriptionSource": "After the victory against Aoba Jousai High, Karasuno High School, once called “a fallen powerhouse, a crow that can’t fly,” has finally reached the climax of the heated Spring tournament. Now, to advance to nationals, the Karasuno team has to defeat the powerhouse Shiratorizawa Academy. Karasuno’s greatest hurdle is their adversary’s ace, Wakatoshi Ushijima, the number one player in the Miyagi Prefecture, and one of the country’s top three aces. Only the strongest team will make it to the national tournament. Since this match is the third-year players’ last chance to qualify for nationals, Karasuno has to use everything they learned during the training camp and prior matches to attain victory. Filled with restlessness and excitement, both teams are determined to come out on top in the third season of Haikyuu!!.",
           "ids": {
             "anilist": 21698,
             "mal": 32935
-          }
+          },
+          "cover": "/images/collection/seasons/haikyu-03.png"
         },
         {
           "title": "HAIKYU!! TO THE TOP",
@@ -403,10 +576,21 @@
           "year": 2020,
           "episodes": 13,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2020-01-11",
+          "end": "2020-04-04",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "佐藤雅子"
+          ],
+          "descriptionSource": "The Karasuno High School Volleyball Club finally won their way into the nationals after an intense battle for the Miyagi Prefecture Spring Tournament qualifiers. As they were preparing for the nationals, Kageyama is invited to go to All-Japan Youth Training Camp. At the same time, Tsukishima is invited to go to a special rookie select training camp for first-years in Miyagi Prefecture. Hinata feels panic that he’s being left behind as one of the first-years and then decides to show up at the Miyagi Prefecture rookie select training camp anyway...",
           "ids": {
             "anilist": 106625,
             "mal": 38883
-          }
+          },
+          "cover": "/images/collection/seasons/haikyu-04.png"
         },
         {
           "title": "HAIKYU!! TO THE TOP Part 2",
@@ -414,10 +598,21 @@
           "year": 2020,
           "episodes": 12,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2020-10-03",
+          "end": "2020-12-19",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "佐藤雅子"
+          ],
+          "descriptionSource": "The second half of Haikyuu!! 4th season kicks-off where the first part ended. Karasuno High won their first match of The Spring Nationals against Tsubakihara Academy. Karasuno High is excited to be back in the Spring Nationals after many years of not making it, so can they handle the pressure of playing against the best teams in Japan? Will they make it to the top?",
           "ids": {
             "anilist": 113538,
             "mal": 40776
-          }
+          },
+          "cover": "/images/collection/seasons/haikyu-05.jpg"
         }
       ],
       "studios": [
@@ -677,7 +872,7 @@
       ]
     },
     "ace-of-diamond": {
-      "fetchedAt": "2026-11-22",
+      "fetchedAt": "2026-12-01",
       "source": {
         "anilist": "https://anilist.co/anime/18689",
         "mal": "https://myanimelist.net/anime/18689"
@@ -698,10 +893,22 @@
           "year": 2013,
           "episodes": 75,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2013-10-06",
+          "end": "2015-03-29",
+          "studios": [
+            "Production I.G",
+            "MADHOUSE"
+          ],
+          "directors": [
+            "増原光幸"
+          ],
+          "descriptionSource": "With a stray pitch that completely missed the batter, Eijun Sawamura loses his final middle school baseball game. Frustrated by this defeat, Eijun and his teammates vow to reach the national tournament once they are in high school. But everything changes when a scout unexpectedly invites him to Tokyo's prestigious Seidou High School after seeing the potential in his unusual pitching style. Encouraged by his teammates, Eijun accepts the offer, ready to improve his skills and play at a much more competitive level of baseball. However, now surrounded by a large number of skilled players, Eijun struggles to find his place on the team. He declares that he will one day become the team's ace, but that's only if fellow first year Satoru Furuya doesn't take the title first, with his breakneck fastballs that earn him a coveted spot on the starting roster. With the addition of these talented new players to an already powerful lineup, the Seidou baseball team aims to become the best in Japan, facing off against a number of formidable foes that stand in their way.",
           "ids": {
             "anilist": 18689,
             "mal": 18689
-          }
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-01.jpg"
         },
         {
           "title": "Ace of the Diamond Second Season",
@@ -709,10 +916,22 @@
           "year": 2015,
           "episodes": 51,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2015-04-06",
+          "end": "2016-03-28",
+          "studios": [
+            "Production I.G",
+            "MADHOUSE"
+          ],
+          "directors": [
+            "増原光幸"
+          ],
+          "descriptionSource": "After the National Tournament, the Seidou High baseball team moves forward with uncertainty as the Fall season quickly approaches. In an attempt to build a stronger team centered around their new captain, fresh faces join the starting roster for the very first time. Previous losses weigh heavily on the minds of the veteran players as they continue their rigorous training, preparing for what will inevitably be their toughest season yet. Rivals both new and old stand in their path as Seidou once again climbs their way toward the top, one game at a time. Needed now more than ever before, Furuya and Eijun must be determined to pitch with all their skill and strength in order to lead their team to victory. And this time, one of these young pitchers may finally claim that coveted title: \"The Ace of Seidou.\"",
           "ids": {
             "anilist": 21085,
             "mal": 30230
-          }
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-02.jpg"
         },
         {
           "title": "Ace of the Diamond act II",
@@ -720,10 +939,21 @@
           "year": 2019,
           "episodes": 52,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2019-04-02",
+          "end": "2020-03-31",
+          "studios": [
+            "MADHOUSE"
+          ],
+          "directors": [
+            "増原光幸"
+          ],
+          "descriptionSource": "Picking up the next year after the end of the fall tournament, Seidou High School baseball team battle it out with new and old faces as they begin their tournament run at Koshien.",
           "ids": {
             "anilist": 105749,
             "mal": 38731
-          }
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-03.jpg"
         },
         {
           "title": "Ace of the Diamond act II -Second Season-",
@@ -731,10 +961,21 @@
           "year": 2026,
           "episodes": 13,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2026-04-05",
+          "end": "2026-06-28",
+          "studios": [
+            "OLM"
+          ],
+          "directors": [
+            "大庭秀昭"
+          ],
+          "descriptionSource": "The Seido baseball club heads to the spring invitational for an ultimate, heated baseball game!",
           "ids": {
             "anilist": 177634,
             "mal": 58877
-          }
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-04.png"
         },
         {
           "title": "Diamond no Ace act II: Second Season Part 2",
@@ -742,10 +983,21 @@
           "year": 2026,
           "episodes": null,
           "status": "RELEASING",
+          "format": "TV",
+          "start": "2026-10-11",
+          "end": null,
+          "studios": [
+            "OLM"
+          ],
+          "directors": [
+            "大庭秀昭"
+          ],
+          "descriptionSource": "Sequel to Diamond no Ace act II: Second Season.",
           "ids": {
             "anilist": 213658,
             "mal": 64505
-          }
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-05.png"
         }
       ],
       "studios": [
@@ -1151,7 +1403,7 @@
       ]
     },
     "jujutsu-kaisen": {
-      "fetchedAt": "2026-11-22",
+      "fetchedAt": "2026-12-01",
       "source": {
         "anilist": "https://anilist.co/anime/113415",
         "mal": "https://myanimelist.net/anime/40748"
@@ -1172,10 +1424,21 @@
           "year": 2020,
           "episodes": 24,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2020-10-03",
+          "end": "2021-03-27",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "Seong-Hu Park"
+          ],
+          "descriptionSource": "A boy fights... for \"the right death.\" Hardship, regret, shame: the negative feelings that humans feel become Curses that lurk in our everyday lives. The Curses run rampant throughout the world, capable of leading people to terrible misfortune and even death. What's more, the Curses can only be exorcised by another Curse. Itadori Yuji is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a friend who has been attacked by Curses, he eats the finger of the Double-Faced Specter, taking the Curse into his own soul. From then on, he shares one body with the Double-Faced Specter. Guided by the most powerful of sorcerers, Gojou Satoru, Itadori is admitted to the Tokyo Metropolitan Technical High School of Sorcery, an organization that fights the Curses... and thus begins the heroic tale of a boy who became a Curse to exorcise a Curse, a life from which he could never turn back. (Source: Crunchyroll) Note: The first episode received an early web premiere on September 19th, 2020. The regular TV broadcast started on October 3rd, 2020.",
           "ids": {
             "anilist": 113415,
             "mal": 40748
-          }
+          },
+          "cover": "/images/collection/seasons/jujutsu-kaisen-01.jpg"
         },
         {
           "title": "JUJUTSU KAISEN Season 2",
@@ -1183,10 +1446,21 @@
           "year": 2023,
           "episodes": 23,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2023-07-06",
+          "end": "2023-12-28",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "御所園翔太"
+          ],
+          "descriptionSource": "The past comes to light when second-year students Satoru Gojou and Suguru Getou are tasked with escorting young Riko Amanai to Master Tengen. But when a non-sorcerer user tries to kill them, their mission to protect the Star Plasma Vessel threatens to turn them into bitter enemies and cement their destinies—one as the world’s strongest sorcerer, and the other its most twisted curse user!",
           "ids": {
             "anilist": 145064,
             "mal": 51009
-          }
+          },
+          "cover": "/images/collection/seasons/jujutsu-kaisen-02.jpg"
         },
         {
           "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
@@ -1194,10 +1468,19 @@
           "year": 2026,
           "episodes": 12,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2026-01-09",
+          "end": "2026-03-27",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [],
+          "descriptionSource": "After the Shibuya Incident, a deadly jujutsu battle known as the Culling Game orchestrated by Noritoshi Kamo erupts across ten colonies in Japan. Haunted by guilt over the mass killings in Shibuya and wary of Sukuna’s interest in Fushiguro, Itadori chooses not to return to Jujutsu High. Instead, he teams up with Choso to exorcise the countless cursed spirits unleashed by Noritoshi Kamo. Amid this chaos, the Jujutsu Headquarters revokes Yuji Itadori’s suspended death sentence and appoints special-grade sorcerer Yuta Okkotsu as his executioner. Newly awakened modern sorcerers and resurrected ancient ones, now fighting as players in the Culling Game, collide with conflicting motives, driving the world once more toward an age ruled by jujutsu.",
           "ids": {
             "anilist": 172463,
             "mal": 57658
-          }
+          },
+          "cover": "/images/collection/seasons/jujutsu-kaisen-03.jpg"
         }
       ],
       "studios": [
@@ -1403,7 +1686,7 @@
       ]
     },
     "chainsaw-man": {
-      "fetchedAt": "2026-11-22",
+      "fetchedAt": "2026-12-01",
       "source": {
         "anilist": "https://anilist.co/anime/127230",
         "mal": "https://myanimelist.net/anime/44511"
@@ -1424,10 +1707,21 @@
           "year": 2022,
           "episodes": 12,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2022-10-12",
+          "end": "2022-12-28",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "中山竜"
+          ],
+          "descriptionSource": "Denji is a teenage boy living with a Chainsaw Devil named Pochita. Due to the debt his father left behind, he has been living a rock-bottom life while repaying his debt by harvesting devil corpses with Pochita. One day, Denji is betrayed and killed. As his consciousness fades, he makes a contract with Pochita and gets revived as \"Chainsaw Man\" — a man with a devil's heart.",
           "ids": {
             "anilist": 127230,
             "mal": 44511
-          }
+          },
+          "cover": "/images/collection/seasons/chainsaw-man-01.png"
         }
       ],
       "studios": [
@@ -1932,7 +2226,7 @@
       "themes": []
     },
     "fullmetal-alchemist-brotherhood": {
-      "fetchedAt": "2026-11-29",
+      "fetchedAt": "2026-12-01",
       "source": {
         "anilist": "https://anilist.co/anime/5114",
         "mal": "https://myanimelist.net/anime/5114"
@@ -1953,10 +2247,21 @@
           "year": 2009,
           "episodes": 64,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2009-04-05",
+          "end": "2010-07-04",
+          "studios": [
+            "bones"
+          ],
+          "directors": [
+            "入江泰浩"
+          ],
+          "descriptionSource": "\"In order for something to be obtained, something of equal value must be lost.\" Alchemy is bound by this Law of Equivalent Exchange—something the young brothers Edward and Alphonse Elric only realize after attempting human transmutation: the one forbidden act of alchemy. They pay a terrible price for their transgression—Edward loses his left leg, Alphonse his physical body. It is only by the desperate sacrifice of Edward's right arm that he is able to affix Alphonse's soul to a suit of armor. Devastated and alone, it is the hope that they would both eventually return to their original bodies that gives Edward the inspiration to obtain metal limbs called \"automail\" and become a state alchemist, the Fullmetal Alchemist. Three years of searching later, the brothers seek the Philosopher's Stone, a mythical relic that allows an alchemist to overcome the Law of Equivalent Exchange. Even with military allies Colonel Roy Mustang, Lieutenant Riza Hawkeye, and Lieutenant Colonel Maes Hughes on their side, the brothers find themselves caught up in a nationwide conspiracy that leads them not only to the true nature of the elusive Philosopher's Stone, but their country's murky history as well. In between finding a serial killer and racing against time, Edward and Alphonse must ask themselves if what they are doing will make them human again... or take away their humanity.",
           "ids": {
             "anilist": 5114,
             "mal": 5114
-          }
+          },
+          "cover": "/images/collection/seasons/fullmetal-alchemist-brotherhood-01.jpg"
         }
       ],
       "studios": [
@@ -2173,7 +2478,7 @@
       ]
     },
     "fullmetal-alchemist": {
-      "fetchedAt": "2026-11-29",
+      "fetchedAt": "2026-12-01",
       "source": {
         "anilist": "https://anilist.co/anime/121",
         "mal": "https://myanimelist.net/anime/121"
@@ -2194,10 +2499,21 @@
           "year": 2003,
           "episodes": 51,
           "status": "FINISHED",
+          "format": "TV",
+          "start": "2003-10-04",
+          "end": "2004-10-02",
+          "studios": [
+            "bones"
+          ],
+          "directors": [
+            "水島精二"
+          ],
+          "descriptionSource": "The rules of alchemy state that to gain something, one must lose something of equal value. Alchemy is the process of taking apart and reconstructing an object into a different entity, with the rules of alchemy to govern this procedure. However, there exists an object that can bring any alchemist above these rules, the object known as the Philosopher's Stone. The young Edward Elric is a particularly talented alchemist who through an accident years back lost his younger brother Alphonse and one of his legs. Sacrificing one of his arms as well, he used alchemy to bind his brother's soul to a suit of armor. This lead to the beginning of their journey to restore their bodies, in search for the legendary Philosopher's Stone. Note: Episodes 11, 12 and 37 were adapted from the light novel \"Fullmetal Alchemist: The Land of Sand.\"",
           "ids": {
             "anilist": 121,
             "mal": 121
-          }
+          },
+          "cover": "/images/collection/seasons/fullmetal-alchemist-01.png"
         }
       ],
       "studios": [
