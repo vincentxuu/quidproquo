@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag, compound-ai-systems]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 23
+  order: 24
 tldr: "Lecture 04 follows tool use from training and API retrieval to function calling, MCP and reliability evaluation. Lecture 05 compares DSPy, LangGraph, harnesses, Temporal and observability. Separate MCP and DSPy reading digests explain the protocol and optimization mechanisms; HW1 remains a hand-built harness."
 description: "A guided reading of the Stanford CS329Z Week 3 anchors: the MCP spec's host-client-server shape and safety rules, DSPy's compilable-pipeline design, and how each lines up with a framework-free HW1."
 draft: false

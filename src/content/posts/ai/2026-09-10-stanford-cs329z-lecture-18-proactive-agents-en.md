@@ -1,5 +1,5 @@
 ---
-title: "From Waiting for Instructions to Acting First: Proactive Agents and General User Models | Stanford CS329Z Lecture 18"
+title: "From Waiting for Instructions to Acting First: Personal Agents and General User Models | Stanford CS329Z Lecture 19"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,9 +8,9 @@ tags: [cs329z, ai-course, stanford, ai-agent]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 19
-tldr: "Per the schedule, Lecture 18 covers the move from reactive to proactive agents: General User Models, Next Action Prediction, open-source proactive personal agents, privacy and trust, and when agents should initiate versus wait. The readings are GUM, Next Action Predictors and OpenClaw."
-description: "A preview of Stanford CS329Z Lecture 18, Proactive Agents: digests of Shaikh et al.'s General User Models, Next Action Predictors and OpenClaw, split into observation, inference and intervention."
+  order: 20
+tldr: "Per the schedule, Lecture 19 (Personal Agents) covers the move from reactive to proactive personal agents: General User Models, Next Action Prediction, open-source proactive personal agents, privacy and trust, and when agents should initiate versus wait. The readings are GUM, Next Action Predictors and OpenClaw."
+description: "A preview of Stanford CS329Z Lecture 19, Personal Agents, from reactive to proactive: digests of Shaikh et al.'s General User Models, Next Action Predictors and OpenClaw, split into observation, inference and intervention."
 draft: false
 ---
 
@@ -18,9 +18,9 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-Picture two assistants. The first always waits for you to ask; if you say nothing, it does nothing. The second watches: when a friend's wedding invitation arrives, it looks up suit rentals and budgets and puts the results in front of you. The first is reactive; the second is a [proactive agent](https://arxiv.org/abs/2505.10831), the subject of Lecture 18 (Nov 30, Proactive Agents).
+Picture two assistants. The first always waits for you to ask; if you say nothing, it does nothing. The second watches: when a friend's wedding invitation arrives, it looks up suit rentals and budgets and puts the results in front of you. The first is reactive; the second is a [proactive agent](https://arxiv.org/abs/2505.10831), the subject of the first line of the schedule's description for Lecture 19 (Wed Dec 2, Personal Agents): "From reactive to proactive."
 
-The difference is not model size but who moves first. A reactive agent's loop starts from your instruction; a proactive agent's loop starts from its observations of you. Observation needs eyes, inference needs a user model, and acting needs rules for when to interrupt. The assigned reading is Shaikh et al.'s [General User Models](https://arxiv.org/abs/2505.10831), with Next Action Predictors and OpenClaw as additional readings; this post digests all three. Paper video peer reviews are also due that day. As of 2026-10-29 this lecture has no public slides, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. Lecture numbers after 11 follow schedule order; the course site currently lists only dates and topics.
+The difference is not model size but who moves first. A reactive agent's loop starts from your instruction; a proactive agent's loop starts from its observations of you. Observation needs eyes, inference needs a user model, and acting needs rules for when to interrupt. The assigned reading is Shaikh et al.'s [General User Models](https://arxiv.org/abs/2505.10831), with Next Action Predictors and OpenClaw as additional readings; this post digests all three. As of 2026-12-01 the course site has not linked slides for this lecture, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. This series numbers lectures by the official slide file names; Lecture 19 is inferred from schedule order and will be confirmed once the slides are posted.
 
 | Comparison | Reactive | Proactive |
 |---|---|---|
@@ -31,7 +31,7 @@ The difference is not model size but who moves first. A reactive agent's loop st
 
 ## Before proactive assistance: observation, inference, and intervention
 
-The [official schedule](https://cs329z.stanford.edu/) places Proactive Agents on November 30 and Frontiers & Open Problems on December 2. Final demonstrations belong to the December 7–11 examination period, with exact time and location still TBA. As of October 23, 2026, these classes have no public slide links. This guide separates GUM, next-action prediction, and open questions without treating future lectures or research demonstrations as validated products.
+The [official schedule](https://cs329z.stanford.edu/) places Personal Agents on December 2, covering General User Models, Next Action Prediction, open-source proactive personal agents, privacy and trust, and mixed initiative. It is the last regular lecture; the Final Project Demo Day follows on December 9, 3:30–6:30 p.m. (location TBA). This guide separates GUM, next-action prediction, and open questions without treating future lectures or research demonstrations as validated products.
 
 ### Observations do not establish intent
 
@@ -92,7 +92,7 @@ caption: Simplified from the Gumbo discussion; GUM internals and rate limiting a
 <svg viewBox="0 0 440 544"><path class="dg-line" d="M220 88V128" marker-end="url(#arrow)"/><path class="dg-line" d="M220 192V232" marker-end="url(#arrow)"/><path class="dg-line" d="M220 328V372Q220 380 212 380H120Q112 380 112 388V448" marker-end="url(#arrow)"/><path class="dg-line" d="M380 280H400Q408 280 408 288V404Q408 412 400 412H340Q332 412 332 420V448" marker-end="url(#arrow)"/><rect class="dg-box" x="20" y="16" width="400" height="72" rx="6"/><text class="dg-label" x="220.0" y="52.0" text-anchor="middle" dominant-baseline="central">Observation + user model</text><rect class="dg-box" x="40" y="128" width="360" height="64" rx="6"/><text class="dg-label" x="220.0" y="160.0" text-anchor="middle" dominant-baseline="central">Generate a suggestion</text><path class="dg-box" d="M220 232L380 280L220 328L60 280Z"/><text class="dg-label" x="220" y="280" text-anchor="middle" dominant-baseline="central">Worth interrupting?</text><rect class="dg-box dg-box--accent" x="16" y="452" width="192" height="72" rx="6"/><text class="dg-label" x="112.0" y="488.0" text-anchor="middle" dominant-baseline="central">Present assistance</text><rect class="dg-box" x="240" y="452" width="184" height="72" rx="6"/><text class="dg-label" x="332.0" y="488.0" text-anchor="middle" dominant-baseline="central">Do not interrupt</text><text class="dg-edge" x="164" y="356" text-anchor="middle" dominant-baseline="central">Yes</text><text class="dg-edge" x="376" y="352" text-anchor="middle" dominant-baseline="central">No</text></svg>
 ```
 
-The Audit module filters observations by [contextual integrity](https://arxiv.org/abs/2505.10831). Plainly put: would recording this information fit the setting it appeared in? The evaluation's verdict is honest: mostly compliant, but violations are bad when they happen. That is why Lecture 18 pairs privacy and trust with proactivity. When a reactive agent errs, you are at least present; when a proactive agent errs, you are often away.
+The Audit module filters observations by [contextual integrity](https://arxiv.org/abs/2505.10831). Plainly put: would recording this information fit the setting it appeared in? The evaluation's verdict is honest: mostly compliant, but violations are bad when they happen. That is why Lecture 19 pairs privacy and trust with proactivity. When a reactive agent errs, you are at least present; when a proactive agent errs, you are often away.
 
 The paper gives the privacy paradox its own section. The same participants wanted an assistant that remembers enough, yet flinched at seeing their habits written out as propositions. There is no technical fix here, only a tradeoff: the more it remembers, the more it helps — and the more it can get wrong.
 
@@ -191,11 +191,11 @@ List enabled channels, data, and actions and check permissions and disable contr
 
 ## Where it sits in the course
 
-Lecture 18 moves the agent's starting point from instructions to observations. [Lecture 19](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en) closes the course with open problems in multimodal, web and computer-use agents, followed by the final Demo Day.
+Lecture 19 moves the agent's starting point from instructions to observations, and it is the last regular lecture. The course ends with the Final Project Demo Day on Dec 9; the [finale guide](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en) covers the Demo Day arrangements and treats open problems in multimodal, web and computer-use agents as extended reading.
 
 ## Course material for this lecture
 
-- Official slides: not yet public (as of 2026-10-29)
+- Official slides: not yet public (as of 2026-12-01)
 - Assigned reading: Shaikh et al., "Creating General User Models from Computer Use" (digested here)
 - Additional readings: Shaikh et al., "Learning Next Action Predictors from Human-Computer Interaction"; Steinberger, "OpenClaw" (both digested here)
 - Schedule: [CS329Z site](https://cs329z.stanford.edu/)
@@ -214,6 +214,7 @@ Checked: 2026-11-28.
 ## Update log
 
 
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, so this lecture moved to Wed Dec 2, is inferred to be Lecture 19, and is now officially titled Personal Agents; Dec 2 no longer has a frontiers lecture and the course ends with the Dec 9 Final Project Demo Day. Updated the dates, lecture numbers and next-post pointer, and removed the peer-review reminder tied to the old date.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 - 2026-10-29: The series moved from one post per week to one post per lecture. This post now holds Lecture 18 (Mon Nov 30), previously part of the "Week 11: from waiting for instructions to acting first" guide; earlier entries below predate the split.
@@ -225,6 +226,6 @@ Checked: 2026-11-28.
 
 ## References
 
-- On this site: [Lecture 17: Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en), [Lecture 19: Frontiers & Open Problems](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 18: Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en), [Finale: Final Project Demo Day and extended frontier topics](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Shaikh et al., Creating General User Models from Computer Use, UIST 2025](https://arxiv.org/abs/2505.10831), [Shaikh et al., Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923), [GUM project page and open-source package](https://generalusermodels.github.io/), [Horvitz, Principles of Mixed-Initiative User Interfaces, CHI 1999](https://dl.acm.org/doi/10.1145/302979.303030)

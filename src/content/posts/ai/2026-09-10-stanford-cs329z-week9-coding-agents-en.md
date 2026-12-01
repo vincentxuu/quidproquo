@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, rag]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 29
+  order: 30
 tldr: "Week nine turns to coding agents: SWE-agent shows interface is performance, OpenHands packs sandbox plus benchmarks into one general base, and the second homework is due Friday — ship one working bug-fix exam this week."
 description: "A guided reading of Stanford CS329Z Week 9: SWE-agent's ACI design and ablation evidence, OpenHands' event-stream sandbox and multi-benchmark eval, the SWE-bench 4-tuple, and one hands-on packaging exercise."
 draft: false
@@ -18,15 +18,17 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-Week nine is coding week. Monday the sixteenth brings a guest session. Wednesday the eighteenth covers Coding and Software Agents. The second homework is due Friday the twentieth.
+This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an Andrew Ng fireside chat was added on Nov 9, a SWE-bench guest lecture on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 16, SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) (Nov 16), [Lecture 17, Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en) (Nov 18), and [Lecture 18, Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30).
+
+Week nine is coding week. Monday the sixteenth brings the SWE-bench guest session. Coding and Software Agents falls on Monday the thirtieth, after the Thanksgiving recess. The second homework is due Friday the twentieth.
 
 The week's question is simple: hand an agent a GitHub issue and see if it can fix the bug on its own. The end-to-end loop has five steps: read the request, find the relevant code, write a reproduction script, edit the code, and run the tests. What comes out is a patch plus a green test suite.
 
-Think of the coding agent as an apprentice engineer with a computer: give it a task and tools, and let it fail and recover inside a sandbox. Two anchor readings carry the week. [SWE-agent](https://arxiv.org/abs/2405.15793) asks the interface question: what tools does an agent need before it can change code at all? [OpenHands](https://arxiv.org/abs/2407.16741) asks the platform question: how do sandboxes, tool libraries, and benchmarks snap into one general base? The guest lecture lists no required reading, so this guide skips it.
+Think of the coding agent as an apprentice engineer with a computer: give it a task and tools, and let it fail and recover inside a sandbox. Two anchor readings carry the week. [SWE-agent](https://arxiv.org/abs/2405.15793) asks the interface question: what tools does an agent need before it can change code at all? [OpenHands](https://arxiv.org/abs/2407.16741) asks the platform question: how do sandboxes, tool libraries, and benchmarks snap into one general base? The guest lecture's assigned reading, SWE-bench, is Reading 5 here.
 
 ## Follow one repair through interface, environment, patch, and verification
 
-The [official schedule](https://cs329z.stanford.edu/) still marks November 16's guest lecture TBA and places Coding & Software Agents on November 18. As of October 23, 2026, no public slides are linked. This preparation path follows SWE-agent, OpenHands, and the assigned long-running harness article; it does not fill the unknown guest session with invented content.
+The [official schedule](https://cs329z.stanford.edu/) lists November 16 as the SWE-bench guest lecture (Carlos Jimenez and Alexander Wettig) and places Coding & Software Agents on November 30, with no slides linked yet. This preparation path follows SWE-agent, OpenHands, and the assigned long-running harness article; it does not fill in unpublished lecture content.
 
 ### Interfaces determine what evidence the next decision receives
 
@@ -279,8 +281,8 @@ Fix the base commit and clean environment and separately test the repair and beh
 
 Three further readings round out the week. [Anthropic's Claude Code best practices](https://www.anthropic.com/engineering/claude-code-best-practices) treats the context window as the scarcest resource and asks for an executable check before any edit. Next, [Young on harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) has an initializer agent lay out the environment, then each session advances in small steps while leaving progress notes behind. Finally, the [SWE-bench paper](https://arxiv.org/abs/2310.06770) is the source of the week's exam, with the strongest model at publication solving only about two percent.
 
-- Monday 11/16 guest lecture: no required reading.
-- Wednesday 11/18 Coding & Software Agents: anchors SWE-agent and OpenHands (covered above); further reading Anthropic's Claude Code best practices, Young on harnesses for long-running agents, Jimenez et al. on SWE-bench.
+- Monday 11/16 guest lecture: [SWE-bench](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en), by Carlos Jimenez and Alexander Wettig; assigned reading Jimenez et al., SWE-bench (Reading 5 here).
+- Monday 11/30 Coding & Software Agents: anchors SWE-agent and OpenHands (covered above); further reading Anthropic's Claude Code best practices, Young on harnesses for long-running agents, Jimenez et al. on SWE-bench.
 - Schedule: [CS329Z Week 9](https://cs329z.stanford.edu/)
 
 ## Course video sources
@@ -297,6 +299,8 @@ Checked: 2026-11-28.
 ## Update Log
 
 
+- 2026-12-01: The guide to the Lecture 16 SWE-bench guest lecture is up; the list of per-lecture guides at the top and this week's schedule mapping now link to it.
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: corrected this post's lecture dates, noted that Nov 16 was the SWE-bench guest lecture, and added a pointer at the top to the per-lecture guides with the current dates.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-10-23: Rebuilt the guide around source status, mechanisms, a worked scenario, and answer criteria; separated detailed assigned readings from lecture preparation.
 

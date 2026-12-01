@@ -8,8 +8,8 @@ tags: [cs329z, ai-course, stanford, ai-agent, rag]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 29
-tldr: "第九週週三談寫程式智慧體：SWE-agent 證明介面即效能，OpenHands 把沙箱與評測做成通用底座；第二份作業週五到期，本週交付是一道會動的修 bug 考題。"
+  order: 30
+tldr: "第九週談寫程式智慧體：SWE-agent 證明介面即效能，OpenHands 把沙箱與評測做成通用底座；第二份作業週五到期，本週交付是一道會動的修 bug 考題。"
 description: "帶讀 Stanford CS329Z Week 9 兩大主讀物：SWE-agent 的 ACI 介面設計與消融證據、OpenHands 的事件流沙箱與多基準評測，以及 SWE-bench 四元組考題結構與一條可動手的打包建議。"
 draft: false
 ---
@@ -18,15 +18,17 @@ draft: false
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 
-第九週是寫程式週。週一是 Guest 場（十一月十六日）。週三談 Coding 與 Software Agents（十一月十八日）。第二份作業在週五到期（十一月二十日）。
+這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 Andrew Ng 爐邊對談、11/16 加入 SWE-bench 客座演講，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 16 堂 SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)（11/16）、[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)（11/18）、[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）。
+
+第九週是寫程式週。週一（十一月十六日）是 SWE-bench 客座場。Coding 與 Software Agents 則排在感恩節停課後的十一月三十日（週一）。第二份作業在週五到期（十一月二十日）。
 
 給智慧體一個 GitHub issue，它能不能自己修好，這是本週的起點。端到端流程有五步：讀懂需求、找到相關程式碼、寫出重現腳本、動手改程式、跑測試確認。最後交出的是一份 patch，外加全部通過的測試。
 
-你可以把它想成一位會用電腦的工程師學徒：給它任務與工具，它在沙箱裡試錯前進。本週有兩篇主讀物。[SWE-agent](https://arxiv.org/abs/2405.15793) 回答介面問題：給智慧體什麼樣的工具，它才改得動程式。[OpenHands](https://arxiv.org/abs/2407.16741) 回答平台問題：沙箱、工具庫、評測如何兜成通用底座。Guest 場沒有指定讀物，本篇不寫。
+你可以把它想成一位會用電腦的工程師學徒：給它任務與工具，它在沙箱裡試錯前進。本週有兩篇主讀物。[SWE-agent](https://arxiv.org/abs/2405.15793) 回答介面問題：給智慧體什麼樣的工具，它才改得動程式。[OpenHands](https://arxiv.org/abs/2407.16741) 回答平台問題：沙箱、工具庫、評測如何兜成通用底座。客座場的指定讀物 SWE-bench 收在本篇讀物 5。
 
 ## 沿一次修復追蹤：介面、環境、patch 與驗收
 
-[官方課表](https://cs329z.stanford.edu/)的 11/16 客座課仍標 TBA，11/18 才是 Coding & Software Agents；截至 2026-10-23 尚無公開投影片。本文依 SWE-agent、OpenHands 與長任務 harness 指定閱讀建立預習路徑，不把未知客座內容補成課程事實。對正在維護實際專案的讀者，這週要學的是讓修復可追蹤，而非只讓模型多寫幾行程式。
+[官方課表](https://cs329z.stanford.edu/)的 11/16 是 SWE-bench 客座（Carlos Jimenez、Alexander Wettig），Coding & Software Agents 在 11/30，這堂尚未掛上投影片。本文依 SWE-agent、OpenHands 與長任務 harness 指定閱讀建立預習路徑，不把未公開的課堂內容補成課程事實。對正在維護實際專案的讀者，這週要學的是讓修復可追蹤，而非只讓模型多寫幾行程式。
 
 ### 介面決定下一步看得到什麼
 
@@ -279,8 +281,8 @@ Patch是否有效，由行為與測試決定。
 
 延伸閱讀有三份。[Anthropic 的 Claude Code 實戰建議](https://www.anthropic.com/engineering/claude-code-best-practices)把上下文窗口當成最稀缺的資源，動手前先給智慧體可執行的驗證手段。第二份是[Young 談長運行智慧體的 harness](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)，初始化智慧體先鋪環境，每輪小步推進並留下進度紀錄。第三份 [SWE-bench 原文](https://arxiv.org/abs/2310.06770)是整週考題的源頭，發表時最強模型僅解出約二個百分點。
 
-- 週一 11/16 Guest Lecture：客座場，無指定讀物。
-- 週三 11/18 Coding & Software Agents：主讀物 SWE-agent、OpenHands（本文已導讀）；延伸閱讀 [Anthropic Claude Code 實戰建議](https://www.anthropic.com/engineering/claude-code-best-practices)、[Young 談長運行智慧體的 harness](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)、[Jimenez 等人 SWE-bench：LLM 能否解真實 GitHub issue](https://arxiv.org/abs/2310.06770)。
+- 週一 11/16 Guest Lecture：[SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)（Carlos Jimenez、Alexander Wettig），指定讀物 Jimenez 等人 SWE-bench（本文讀物 5）。
+- 週一 11/30 Coding & Software Agents：主讀物 SWE-agent、OpenHands（本文已導讀）；延伸閱讀 [Anthropic Claude Code 實戰建議](https://www.anthropic.com/engineering/claude-code-best-practices)、[Young 談長運行智慧體的 harness](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)、[Jimenez 等人 SWE-bench：LLM 能否解真實 GitHub issue](https://arxiv.org/abs/2310.06770)。
 - 課表原文：[CS329Z 官網 Week 9](https://cs329z.stanford.edu/)
 
 ## 課程影片來源
@@ -297,6 +299,8 @@ Patch是否有效，由行為與測試決定。
 ## 更新紀錄
 
 
+- 2026-12-01：第 16 堂 SWE-bench 客座的導讀上線，開頭的單堂導讀清單與本週課表對照改為連結。
+- 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，後續講次往後順延：更正本篇的課堂日期、補上 11/16 是 SWE-bench 客座，並在開頭指向記錄現行日期的單堂導讀。
 - 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-10-23：依第一堂模板重整材料狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。
 

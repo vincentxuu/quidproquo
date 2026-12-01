@@ -10,6 +10,7 @@ import {
   getPosterStyle,
   getStatusLabel,
   getThemeVideo,
+  getYearLabel,
   spotifyTrackId,
   type CollectionWork,
   type ThemeSong,
@@ -91,13 +92,29 @@ const reusedFrom = (t: ThemeSong) => {
   return seasonList.length > 1 && first < (t.season ?? 0) ? seasonList[first] : null;
 };
 
+// 各季：客觀資料來自 meta.seasonList，簡介與站主評分依 anilist id 對上 work.seasons；只有一季時不列
+const seasonNotes = new Map((work.seasons ?? []).map((n) => [n.anilist, n]));
+const seasonCards =
+  seasonList.length > 1
+    ? seasonList.map((s, i) => ({ ...s, no: i + 1, note: s.ids ? seasonNotes.get(s.ids.anilist) : undefined }))
+    : [];
+// 播出期間：同月開播完結只寫一次（單集特別篇），播出中寫「起」
+const month = (d?: string | null) => d?.slice(0, 7).replace('-', '.') ?? null;
+const airingRange = (s: (typeof seasonCards)[number]) => {
+  const from = month(s.start);
+  const to = month(s.end);
+  if (!from) return s.year ? String(s.year) : null;
+  if (s.status === 'RELEASING' || !to) return `${from} 起`;
+  return from === to ? from : `${from} – ${to}`;
+};
+
 // 規格表：有值才列
 const formatRuntime = (min: number) => (min >= 60 ? `${Math.floor(min / 60)} 小時 ${min % 60} 分` : `${min} 分`);
 const directorLabel = work.type === 'film' ? '導演' : work.type === 'drama' ? '主創' : '導演';
 const studioLabel = work.type === 'anime' ? '製作' : '電視台';
 const specs: [string, string][] = [
   ['類型', typeLabels[work.type]],
-  ['年份', String(work.year)],
+  ['年份', getYearLabel(work).replace(/ · .*$/, '')],
   ['原名', work.originalTitle],
   ...(meta?.directors.length ? [[directorLabel, meta.directors.map((d) => d.name).join('、')] as [string, string]] : []),
   ...(meta?.studios.length ? [[studioLabel, meta.studios.join('、')] as [string, string]] : []),
@@ -133,7 +150,7 @@ const sources = meta ? (Object.entries(meta.source) as [keyof typeof sourceLabel
           {work.poster ? <img src={work.poster} alt={`${work.title} 海報`} /> : <b>{work.title}</b>}
         </div>
         <div class="work-hero-text">
-          <p class="collection-eyebrow">{typeLabels[work.type]} · {work.year}{reviewed && ` · ${tierLabels[work.tier]}`}</p>
+          <p class="collection-eyebrow">{typeLabels[work.type]} · {getYearLabel(work)}{reviewed && ` · ${tierLabels[work.tier]}`}</p>
           <h1>{work.title}</h1>
           {work.originalTitle !== work.title && <p class="work-hero-original">{work.originalTitle}</p>}
           {meta?.tagline && <p class="work-hero-tagline">{meta.tagline}</p>}
@@ -208,6 +225,61 @@ const sources = meta ? (Object.entries(meta.source) as [keyof typeof sourceLabel
           )}
         </aside>
       </div>
+
+      <!-- 各季：封面＋播出資料＋簡介；第二季起的簡介帶到前季劇情，預設收合 -->
+      {seasonCards.length > 0 && (
+        <section class="work-band">
+          <div class="collection-section-header">
+            <span class="collection-section-no">{sectionNo()}</span>
+            <h2>各季</h2>
+            <span class="collection-section-count">{seasonCards.length} 季 · {meta?.episodes} 集</span>
+          </div>
+          <ol class="season-list">
+            {seasonCards.map((s) => {
+              const facts = [
+                airingRange(s),
+                s.episodes ? `${s.episodes} 集` : null,
+                s.format === 'SPECIAL' ? '特別篇' : null,
+                s.studios?.join('、'),
+                s.directors?.length ? `導演 ${s.directors.join('、')}` : null,
+              ].filter(Boolean);
+              const source = s.note?.source ?? (s.ids ? { label: 'AniList', url: `https://anilist.co/anime/${s.ids.anilist}` } : null);
+              return (
+                <li class="season">
+                  <span class="season-cover" style={getPosterStyle(work.slug)}>
+                    {s.cover ? <img src={s.cover} alt={`${s.native ?? s.title} 封面`} loading="lazy" /> : <b>S{s.no}</b>}
+                  </span>
+                  <div class="season-body">
+                    <p class="season-no">S{s.no}{s.status === 'RELEASING' && <em class="theme-season-airing">播出中</em>}</p>
+                    <h3 class="season-title">{s.native ?? s.title}</h3>
+                    {s.native && s.native !== s.title && <p class="season-alt">{s.title}</p>}
+                    <p class="season-facts">{facts.join(' · ')}</p>
+                    {(s.note?.rating || s.note?.oneLiner) && (
+                      <p class="season-verdict">
+                        {s.note?.rating ? <b>★ {s.note.rating}</b> : null}
+                        {s.note?.oneLiner && <span>{s.note.oneLiner}</span>}
+                      </p>
+                    )}
+                    {s.note?.synopsis && (
+                      s.no === 1 ? (
+                        <p class="season-synopsis">{s.note.synopsis}</p>
+                      ) : (
+                        <details class="work-spoiler season-spoiler">
+                          <summary>簡介（含前季劇情）</summary>
+                          <p class="season-synopsis">{s.note.synopsis}</p>
+                        </details>
+                      )
+                    )}
+                    {source && (
+                      <p class="work-source"><a href={source.url} target="_blank" rel="noopener noreferrer">來源：{source.label}</a></p>
+                    )}
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      )}
 
       <!-- 4. 角色與演員：全寬底色帶，直式頭像卡 -->
       {cast.length > 0 && (

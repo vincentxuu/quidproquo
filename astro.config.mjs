@@ -1,6 +1,7 @@
 // astro.config.mjs
 import { defineConfig } from 'astro/config';
 import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { unified } from '@astrojs/markdown-remark';
 import cloudflare from '@astrojs/cloudflare';
 import mdx from '@astrojs/mdx';
@@ -65,6 +66,18 @@ function isPublicSitemapPage(page) {
   if (pathname.replace(/\/$/, '') === '/styleguide') return false;
   return pathname !== '/admin' && !pathname.startsWith('/admin/');
 }
+
+// 前台分析腳本（SiteAnalytics.astro）的 flag 與公開 ID：在這裡用 Node 讀 wrangler.jsonc，
+// 經 vite.define 注入。元件不能自己 import wrangler.jsonc：Vite dev server 拒絕讀它（Denied ID），
+// 每頁會 500。只帶 ANALYTICS_ 開頭的 vars，secret 本來就不在 wrangler.jsonc。
+const siteAnalyticsVars = (() => {
+  try {
+    const vars = JSON.parse(readFileSync(new URL('./wrangler.jsonc', import.meta.url), 'utf8')).vars ?? {};
+    return Object.fromEntries(Object.entries(vars).filter(([key]) => key.startsWith('ANALYTICS_')));
+  } catch {
+    return {};
+  }
+})();
 
 export default defineConfig({
   site: 'https://quidproquo.cc',
@@ -388,6 +401,9 @@ export default defineConfig({
   }),
   vite: {
     plugins: [devCacheIsolation(), tailwindcss()],
+    define: {
+      __SITE_ANALYTICS_VARS__: JSON.stringify(siteAnalyticsVars),
+    },
     ssr: {
       external: ['@lanefoundry/gatelane-sdk'],
       // Vite's SSR dep optimizer periodically re-bundles this module (imported by

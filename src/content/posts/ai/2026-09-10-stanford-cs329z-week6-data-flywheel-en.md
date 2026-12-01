@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, compound-ai-systems]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 26
+  order: 27
 tldr: "Week 6 connects Terminal-Bench outcome verification with Shankar’s data flywheel: check what the agent actually changed, turn reviewed failures into development examples, and keep independent test tasks separate. HW1 is due October 30."
 description: "Read the Terminal-Bench task formulation alongside Shankar’s data flywheel for CS329Z Week 6, with a CSV verification example, a trace-to-improvement diagram, and checks against evaluation leakage."
 draft: false

@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, compound-ai-systems]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 26
+  order: 27
 tldr: "第 6 週把 Terminal-Bench 的成果驗收接上 Shankar 資料飛輪：先查 agent 實際改了什麼，再把人工複核的失敗變成開發示範，另外保留測試題。HW1 於 10/30 截止。"
 description: "帶讀 CS329Z 第 6 週 Terminal-Bench 任務定義與 Shankar 資料飛輪：用 CSV 例子設計成果驗收，圖解軌跡如何成為改善資料，並區分開發示範與保留測試。"
 draft: false
