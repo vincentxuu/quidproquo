@@ -18,7 +18,7 @@ draft: false
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 
-這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 Andrew Ng 爐邊對談、11/16 加入 SWE-bench 客座演講，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 15 堂 LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)、[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)。
+這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、11/16 加入 [SWE-bench 客座演講](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 15 堂 LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)、[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)。
 
 Week 8 是裁判週加安全週。LLM-as-Judge 與評測基建在 11/11（週三），Agent Safety 與 Guardrails 在 11/18（週三）。週五 paper video 到期，季度專案進入最後彩排。
 
@@ -586,6 +586,7 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 ## 更新紀錄
 
 
+- 2026-12-01：開頭提到的 11/9、11/16 兩堂客座課改成連到各自的導讀。
 - 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，後續講次往後順延：更正本篇的課堂日期，並在開頭指向記錄現行日期的單堂導讀。
 - 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-10-23：逐篇補齊十份讀物的背景、獨立編輯判斷與實作練習；依完整論文釐清 AutoMetrics 流程及 AutoLibra redundancy 定義。

@@ -18,7 +18,7 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an Andrew Ng fireside chat was added on Nov 9, a SWE-bench guest lecture on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 15, LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en) and [Lecture 17, Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en).
+This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) was added on Nov 9, a [SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 15, LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en) and [Lecture 17, Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en).
 
 Week 8 is judges week plus safety week. LLM-as-a-Judge and eval infrastructure fall on Wednesday 11/11, and Agent Safety and Guardrails on Wednesday 11/18. The paper video is due Friday, and quarter projects enter final rehearsal.
 
@@ -571,6 +571,7 @@ Write release conditions for one high-risk feature: the dangerous scenario, requ
 ## Update log
 
 
+- 2026-12-01: Linked the Nov 9 and Nov 16 guest sessions mentioned at the top to their guides.
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: corrected this post's lecture dates and added a pointer at the top to the per-lecture guides with the current dates.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-10-23: Expanded all ten readings with distinct background, editorial judgments, mechanisms, and exercises; checked the full AutoMetrics pipeline and AutoLibra redundancy definition.

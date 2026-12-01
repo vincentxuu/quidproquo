@@ -18,7 +18,7 @@ draft: false
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 
-這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 Andrew Ng 爐邊對談、11/16 加入 SWE-bench 客座演講，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）、[第 19 堂 Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)（12/2）、[最終回：期末 Demo Day](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)（12/9）。
+這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、11/16 加入 [SWE-bench 客座演講](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）、[第 19 堂 Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)（12/2）、[最終回：期末 Demo Day](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)（12/9）。
 
 想像兩種助理。第一種永遠等你開口，你沒說，它就不動。第二種會看：你收到朋友的婚禮邀請，它先查好租西裝的地點與預算，把結果放在你面前。第一種叫 reactive，第二種叫 [proactive agent](https://arxiv.org/abs/2505.10831)，Week 11 的 Personal Agents 課（12/2 週三）談的正是第二種。
 
@@ -312,6 +312,7 @@ WebShop 在模擬電商環境用自然語言購物指令測搜尋與選擇，連
 ## 更新紀錄
 
 
+- 2026-12-01：開頭提到的 11/9、11/16 兩堂客座課改成連到各自的導讀。
 - 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，後續講次往後順延：更正本篇的課堂日期，註明前沿主題課已移除、Demo Day 定在 12/9 下午 3:30–6:30，並在開頭指向記錄現行日期的單堂導讀。
 - 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-10-23：依第一堂模板重整材料狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。

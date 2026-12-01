@@ -18,7 +18,7 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an Andrew Ng fireside chat was added on Nov 9, a SWE-bench guest lecture on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 18, Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30), [Lecture 19, Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en) (Dec 2), and [the finale on the Final Project Demo Day](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en) (Dec 9).
+This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) was added on Nov 9, a [SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 18, Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30), [Lecture 19, Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en) (Dec 2), and [the finale on the Final Project Demo Day](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en) (Dec 9).
 
 Picture two assistants. The first waits for your orders and never moves until told. The second watches: you receive a wedding invitation from a friend, and it already has suit-rental options and a budget waiting for you. The first is reactive, the second is a [proactive agent](https://arxiv.org/abs/2505.10831), and Week 11's Personal Agents lecture (Wed Dec 2) is about the second kind.
 
@@ -301,6 +301,7 @@ Verify product attributes and user constraints instead of equating clicks or flu
 ## Update log
 
 
+- 2026-12-01: Linked the Nov 9 and Nov 16 guest sessions mentioned at the top to their guides.
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: corrected this post's lecture dates, noted that the frontiers lecture was removed and the Demo Day is set for Dec 9, 3:30–6:30 p.m., and added a pointer at the top to the per-lecture guides with the current dates.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-10-23: Rebuilt the guide around source status, mechanisms, a worked scenario, and answer criteria; separated detailed assigned readings from lecture preparation.
