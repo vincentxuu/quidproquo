@@ -41,7 +41,7 @@ const isAdmin = (await requireAdmin(Astro.cookies, Astro.request)).ok
       <a href="/">← 首頁</a>
       {isAdmin && <form method="POST" action="/api/auth/logout"><button type="submit">登出</button></form>}
     </nav>
-    <ChatWidget client:load />
+    <ChatWidget client:only="react" />
   </div>
 
 </body>

@@ -19,12 +19,14 @@
 	],
 	"durable_objects": {
 		"bindings": [
-			{ "name": "AGENT_SESSION_DO", "class_name": "AgentSessionDO" }
+			{ "name": "AGENT_SESSION_DO", "class_name": "AgentSessionDO" },
+			{ "name": "FRAMEWORK_AGENT", "class_name": "FrameworkAgent" }
 		]
 	},
 	"migrations": [
 		{ "tag": "v1", "new_sqlite_classes": ["AgentSessionDO"] },
-		{ "tag": "v2", "new_sqlite_classes": ["AgentSandbox"] }
+		{ "tag": "v2", "new_sqlite_classes": ["AgentSandbox"] },
+		{ "tag": "v3", "new_sqlite_classes": ["FrameworkAgent"] }
 	],
 	"triggers": {
 		"crons": [

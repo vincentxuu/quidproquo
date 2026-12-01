@@ -18,7 +18,7 @@ if (!sessionId) return Astro.redirect('/admin/sessions');
   breadcrumb={[{ label: 'Sessions', href: '/admin/sessions' }, { label: sessionId.slice(0, 8) }]}
 >
   <div class="session-standalone">
-    <AdminSessionChat sessionId={sessionId} client:load />
+    <AdminSessionChat sessionId={sessionId} client:only="react" />
   </div>
 
 
