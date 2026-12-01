@@ -1,0 +1,69 @@
+---
+// 前台讀者分析腳本（GA4、Clarity、PostHog）。Cloudflare Web Analytics 由邊緣注入，不在這裡。
+// 公開頁多半在 build 時於 Node 預先產生，拿不到 Worker 的執行期 env，所以 flag 與公開 ID
+// 一律在 build 時從 wrangler.jsonc 的 vars 讀：改 flag 要重新部署才生效（改 vars 本來就要部署）。
+// 載入條件：flag 開＋ID 非空（clientAnalyticsConfig）、非 dev、正式網域、非排除路徑。
+// 站主決定不放同意橫幅，腳本直接載入。
+import {
+  clientAnalyticsConfig,
+  ANALYTICS_EXCLUDED_PATH,
+  ANALYTICS_PRODUCTION_HOSTS,
+} from '../lib/analytics/config';
+
+const wranglerRaw = Object.values(
+  import.meta.glob('/wrangler.jsonc', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+)[0] ?? '{}';
+
+let vars: Record<string, string> = {};
+try {
+  vars = (JSON.parse(wranglerRaw) as { vars?: Record<string, string> }).vars ?? {};
+} catch {
+  vars = {};
+}
+
+const config = clientAnalyticsConfig(vars);
+const enabled = !import.meta.env.DEV && Object.keys(config).length > 0;
+const payload = JSON.stringify({
+  config,
+  hosts: ANALYTICS_PRODUCTION_HOSTS,
+  exclude: ANALYTICS_EXCLUDED_PATH.source,
+}).replace(/</g, '\\u003c');
+---
+
+{enabled && (
+  <script is:inline data-site-analytics set:html={`(function () {
+  var o = ${payload};
+  if (o.hosts.indexOf(location.hostname) === -1) return;
+  if (new RegExp(o.exclude).test(location.pathname)) return;
+  var c = o.config;
+  function load(src) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = src;
+    document.head.appendChild(s);
+    return s;
+  }
+  if (c.ga) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', c.ga.measurementId);
+    load('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(c.ga.measurementId));
+  }
+  if (c.clarity) {
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    load('https://www.clarity.ms/tag/' + encodeURIComponent(c.clarity.projectId));
+  }
+  if (c.posthog) {
+    // posthog-js 官方 snippet 的 stub：在 array.js 載入前先排隊呼叫
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    window.posthog.init(c.posthog.key, {
+      api_host: c.posthog.host,
+      person_profiles: 'identified_only',
+      autocapture: true,
+      capture_pageview: true,
+      disable_session_recording: !c.posthog.recording
+    });
+  }
+})();`} />
+)}

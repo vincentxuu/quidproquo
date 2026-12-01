@@ -1,6 +1,7 @@
 ---
 import { requireAdmin } from '../lib/auth/admin'
 import { ChatWidget } from '../components/Chat/ChatWidget'
+import SiteAnalytics from '../components/SiteAnalytics.astro'
 import '../styles/tokens.css'
 import '../styles/chat.css'
 const isAdmin = (await requireAdmin(Astro.cookies, Astro.request)).ok
@@ -32,6 +33,7 @@ const isAdmin = (await requireAdmin(Astro.cookies, Astro.request)).ok
       document.documentElement.setAttribute('data-theme', 'dark');
     }
   </script>
+  <SiteAnalytics />
 </head>
 <body class="chat-page">
   <div class="page">

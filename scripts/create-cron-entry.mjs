@@ -53,6 +53,7 @@ import { runConsoleRollupDaily } from '../src/lib/console/cost/rollup.ts';
 import { checkCostThresholds } from '../src/lib/console/cost/threshold.ts';
 import { detectToolDrift } from '../src/lib/mcp-proxy/drift-detector.ts';
 import { cleanupAgentBranches } from '../src/lib/github/agent-branch-cleanup.ts';
+import { runClarityDailySnapshot } from '../src/lib/analytics/clarity.ts';
 export { AgentFlowWorkflow } from '../src/server/agent-flow-workflow.ts';
 export { AgentSessionDO } from '../src/server/agents/session-do.ts';
 export { AgentSandbox, ContainerProxy } from '../src/server/agents/agent-sandbox.ts';
@@ -78,6 +79,8 @@ export default {
       ctx.waitUntil(runConsoleRollupDaily(env))
       ctx.waitUntil(checkCostThresholds(env))
       ctx.waitUntil(cleanupAgentBranches(env).catch((err) => console.error('[cron] agent branch cleanup failed:', err)))
+      // Clarity 每日快照：沒設 CLARITY_API_TOKEN 就跳過；一天只拉一次（API 每日 10 次上限）
+      ctx.waitUntil(runClarityDailySnapshot(env).then((r) => console.log('[cron] clarity snapshot:', r)).catch((err) => console.error('[cron] clarity snapshot failed:', err)))
     }
 
     const baseUrl = normalizeCronBaseUrl(env.APP_BASE_URL || env.CRAWL_BASE_URL || env.WORKER_URL || env.CF_PAGES_URL || 'https://quidproquo.cc')
