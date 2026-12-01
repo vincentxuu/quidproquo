@@ -62,7 +62,7 @@ describe('resolveEffectiveModel', () => {
   })
 
   it('keeps Workers AI routes and substitutes others for the createAI frameworks', () => {
-    for (const framework of ['ai-sdk', 'cf-agents'] as const) {
+    for (const framework of ['ai-sdk', 'cf-agents', 'mastra'] as const) {
       expect(resolveEffectiveModel(framework, scout)).toEqual({ provider: 'cloudflare', model: scout.model })
       const substituted = resolveEffectiveModel(framework, openrouter)
       expect(substituted).toMatchObject({ provider: 'cloudflare', model: WORKERS_AI_SUBSTITUTE_MODEL, substitutedFrom: { provider: 'openrouter', model: 'x/y' } })

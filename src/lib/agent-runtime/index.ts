@@ -19,6 +19,8 @@ async function loadAdapter(framework: AgentFramework): Promise<AgentAdapter> {
       return (await import('./adapters/ai-sdk')).runAiSdkAgent
     case 'cf-agents':
       return (await import('./adapters/cf-agents')).runCfAgentsAgent
+    case 'mastra':
+      return (await import('./adapters/mastra')).runMastraAgent
     case 'langchain':
       return (await import('./adapters/langchain')).runLangChainAgent
     case 'langgraph':

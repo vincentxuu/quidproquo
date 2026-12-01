@@ -7,7 +7,7 @@
  */
 
 /** 可切換的工具迴圈實作。`native` 是站上原本手寫的迴圈，也是預設值。 */
-export const AGENT_FRAMEWORKS = ['native', 'ai-sdk', 'cf-agents', 'langchain', 'langgraph'] as const
+export const AGENT_FRAMEWORKS = ['native', 'ai-sdk', 'cf-agents', 'mastra', 'langchain', 'langgraph'] as const
 export type AgentFramework = (typeof AGENT_FRAMEWORKS)[number]
 export const DEFAULT_AGENT_FRAMEWORK: AgentFramework = 'native'
 
