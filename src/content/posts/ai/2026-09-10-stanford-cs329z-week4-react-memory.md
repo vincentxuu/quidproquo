@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 24
+  order: 25
 tldr: "Week 4 從 ReAct 迴圈與 MemGPT 分層記憶出發，接上 Lecture 06／07 的設計模式、context 管理與記憶評測。透過一個 email 助理例子，學會區分原始紀錄與模型輸入，並檢查摘要後是否仍遵守使用者限制。"
 description: "帶讀 Stanford CS329Z Week 4 兩篇主讀物：Yao 等人的 ReAct 如何交錯推理與行動，Packer 等人的 MemGPT 如何用虛擬記憶體管理突破 context 上限，以及它們如何對應 HW1 的 agent harness。"
 draft: false

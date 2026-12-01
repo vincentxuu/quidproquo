@@ -1,5 +1,5 @@
 ---
-title: "Let a Model Judge: Grader Choice, Judge Bias, and Calibration | Stanford CS329Z Lecture 14"
+title: "Let a Model Judge: Grader Choice, Judge Bias, and Calibration | Stanford CS329Z Lecture 15"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,23 +8,28 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 15
-tldr: "Per the schedule, Lecture 14 covers the three grader types, judge prompt design, known biases, pairwise versus pointwise evaluation, non-determinism metrics such as pass@k and pass^k, harness design and Anthropic's eight-step roadmap. The readings run from Demystifying Evals and MT-Bench to AutoMetrics and AutoLibra."
-description: "A preview of Stanford CS329Z Lecture 14, LLM-as-Judge & Evaluation Infrastructure: digests of Demystifying Evals, MT-Bench, AutoMetrics and AutoLibra on judge formats, biases and calibration."
+  order: 16
+tldr: "Per the schedule, Lecture 15 covers the three grader types, judge prompt design, known biases, pairwise versus pointwise evaluation, non-determinism metrics such as pass@k and pass^k, harness design and Anthropic's eight-step roadmap. The readings run from Demystifying Evals and MT-Bench to AutoMetrics and AutoLibra."
+description: "A preview of Stanford CS329Z Lecture 15, LLM-as-Judge & Evaluation Infrastructure: digests of Demystifying Evals, MT-Bench, AutoMetrics and AutoLibra on judge formats, biases and calibration."
 draft: false
 ---
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)
 
-**Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
+**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 80 minutes (the YouTube title numbers it Lecture 13, which differs from this series' numbering, but it is this lecture). This post follows the official schedule and readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
-Open-ended answers have no reference answer, and that is where Lecture 14 (Nov 9, LLM-as-Judge & Evaluation Infrastructure) begins. Traditional multiple-choice benchmarks such as [MMLU](https://arxiv.org/abs/2009.03300) measure whether knowledge is right or wrong. Two answers can both be correct while only one is useful, and traditional benchmarks cannot see that gap.
+Open-ended answers have no reference answer, and that is where Lecture 15 (Wed Nov 11, LLM-as-Judge & Evaluation Infrastructure) begins. Traditional multiple-choice benchmarks such as [MMLU](https://arxiv.org/abs/2009.03300) measure whether knowledge is right or wrong. Two answers can both be correct while only one is useful, and traditional benchmarks cannot see that gap.
 
-Human grading is the gold standard, but it is slow and expensive; you cannot recruit dozens of graduate students again every time the prompt changes. The fix is to have a strong model judge, an approach validated in the [MT-Bench paper](https://arxiv.org/abs/2306.05685), and Anthropic's [evals guide](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) places it within full agent evaluation. The assigned readings also include Ryan et al.'s AutoMetrics, with AutoLibra as an additional reading; this post digests all four. Judges make mistakes too, so the lecture is as much about checking the judge as about using one. As of 2026-10-29 this lecture has no public slides, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. Lecture numbers after 11 follow schedule order; the course site currently lists only dates and topics.
+Human grading is the gold standard, but it is slow and expensive; you cannot recruit dozens of graduate students again every time the prompt changes. The fix is to have a strong model judge, an approach validated in the [MT-Bench paper](https://arxiv.org/abs/2306.05685), and Anthropic's [evals guide](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) places it within full agent evaluation. The assigned readings also include Ryan et al.'s AutoMetrics, with AutoLibra as an additional reading; this post digests all four. Judges make mistakes too, so the lecture is as much about checking the judge as about using one. This post was written before the lecture as a preview built from the official schedule and assigned readings. The official [slides](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) were published later, but this post has not been rewritten from them, so it is not a record of what was said in class. Lecture numbers follow the official slide file names.
+
+```youtube
+url: https://www.youtube.com/watch?v=J61-q-mk9y0
+title: LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang
+```
 
 ## Check the evidence before choosing who grades
 
-The [official schedule](https://cs329z.stanford.edu/) puts judges and evaluation infrastructure on Nov 9. As of 2026-10-29 no public slides exist for this lecture, so this section previews it from the assigned readings. A Chinese-language support assistant can sound natural and still get a refund status wrong, and a single total score should not hide that difference.
+The [official schedule](https://cs329z.stanford.edu/) puts judges and evaluation infrastructure on Nov 11. This section previews it from the assigned readings and has not been checked against the slides published later. A Chinese-language support assistant can sound natural and still get a refund status wrong, and a single total score should not hide that difference.
 
 ### Match each requirement to observable evidence
 
@@ -250,29 +255,28 @@ Collect complaints paired with actual trajectories. Mark the relevant action and
 
 ## Where it sits in the course
 
-Lecture 14 lets scores judge quality; [Lecture 15](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en) answers a different question: why an agent that passes evaluation can still cause harm in deployment. HW2 requires at least one LLM-as-judge, and this lecture's calibration steps apply directly.
+Lecture 15 lets scores judge quality. The next session (Nov 16) is the SWE-bench guest lecture, and [Lecture 17](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en) then answers a different question: why an agent that passes evaluation can still cause harm in deployment. HW2 requires at least one LLM-as-judge, and this lecture's calibration steps apply directly.
 
 ## Course material for this lecture
 
-- Official slides: not yet public (as of 2026-10-29)
+- Official slides: [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) (this post has not been rewritten from them)
 - Assigned readings: Grace et al., "Demystifying Evals for AI Agents" (digested here); Zheng et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena" (digested here); Ryan et al., "AutoMetrics" (digested here)
 - Additional reading: Zhu et al., "AutoLibra" (digested here)
 - Schedule: [CS329Z site](https://cs329z.stanford.edu/)
 
 ## Course video sources
 
-The Lecture Recordings section of the official Logistics page (read live on 2026-11-09) says recordings are available only by logging into the course Canvas site. I opened the course Canvas entry (canvas.stanford.edu/courses/233286) and was redirected to the Stanford login page, confirming the sign-in wall. Neither the course site nor a web search turned up a public YouTube or OCW recording, so there is nothing to embed.
-
-Course and recording entries:
-
-- [Official course / lecture source](https://cs329z.stanford.edu/)
-- [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
-
-Checked: 2026-11-28.
+- Recording: [LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang](https://www.youtube.com/watch?v=J61-q-mk9y0) (Stanford Online channel, published 2026-11-28, about 80 minutes).
+- The YouTube title numbers lectures differently from this series: YouTube calls this Lecture 13, while this series follows the official slide file name, Lecture 15; the recording is matched by the recording date in its description (Nov 11).
+- Official slides: [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)
+- [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
+- This post follows the official schedule and readings; its content was not checked against the slides or the recording transcript.
+- Checked: 2026-12-01.
 
 ## Update log
 
 
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, so this lecture is now Lecture 15 (Wed Nov 11); the slides and the Stanford Online recording are public, so the video is embedded, the video status changed to videos included, and the video sources section was rewritten.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 - 2026-10-29: The series moved from one post per week to one post per lecture. This post now holds Lecture 14 (Mon Nov 9), previously part of the "Week 8: let a model judge, then put guardrails on the agent" guide; earlier entries below predate the split.
@@ -285,6 +289,6 @@ Checked: 2026-11-28.
 
 ## References
 
-- On this site: [Lecture 13: Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks-en), [Lecture 15: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 13: Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks-en), [Lecture 17: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Grace et al., Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents), [Zheng et al., Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena, NeurIPS 2023](https://arxiv.org/abs/2306.05685), [Ryan et al., AutoMetrics](https://arxiv.org/abs/2512.17267), [Zhu et al., AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn)

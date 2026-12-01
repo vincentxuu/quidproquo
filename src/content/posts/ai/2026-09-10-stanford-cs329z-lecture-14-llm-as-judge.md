@@ -1,5 +1,5 @@
 ---
-title: "請模型當裁判：grader 選擇、裁判偏誤與校準｜Stanford CS329Z 第 14 堂"
+title: "請模型當裁判：grader 選擇、裁判偏誤與校準｜Stanford CS329Z 第 15 堂"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,23 +8,28 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 15
-tldr: "第 14 堂依課表談三種 grader、judge prompt 設計、已知偏誤、pairwise 與 pointwise、pass@k 與 pass^k 等非確定性指標、harness 設計與 Anthropic 的八步路線圖。讀物從 Demystifying Evals、MT-Bench 讀到 AutoMetrics 與 AutoLibra。"
-description: "依課表與指定閱讀預習 Stanford CS329Z 第 14 堂 LLM-as-Judge & Evaluation Infrastructure：深讀 Demystifying Evals、MT-Bench、AutoMetrics 與 AutoLibra，說明裁判形態、偏誤與校準。"
+  order: 16
+tldr: "第 15 堂依課表談三種 grader、judge prompt 設計、已知偏誤、pairwise 與 pointwise、pass@k 與 pass^k 等非確定性指標、harness 設計與 Anthropic 的八步路線圖。讀物從 Demystifying Evals、MT-Bench 讀到 AutoMetrics 與 AutoLibra。"
+description: "依課表與指定閱讀預習 Stanford CS329Z 第 15 堂 LLM-as-Judge & Evaluation Infrastructure：深讀 Demystifying Evals、MT-Bench、AutoMetrics 與 AutoLibra，說明裁判形態、偏誤與校準。"
 draft: false
 ---
 
 > :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 80 分鐘（YouTube 標題把這堂編為 Lecture 13，與本站編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
-開放式回答沒有標準答案，這是第 14 堂（11/9，LLM-as-Judge & Evaluation Infrastructure）的起點。傳統選擇題基準量的是知識對錯，例如 [MMLU](https://arxiv.org/abs/2009.03300) 這類多選題。兩個回答可以都對，只有一個讓人想用，這段差距傳統基準看不見。
+開放式回答沒有標準答案，這是第 15 堂（11/11 週三，LLM-as-Judge & Evaluation Infrastructure）的起點。傳統選擇題基準量的是知識對錯，例如 [MMLU](https://arxiv.org/abs/2009.03300) 這類多選題。兩個回答可以都對，只有一個讓人想用，這段差距傳統基準看不見。
 
-人工評分是黃金標準，代價是又貴又慢。Prompt 一改，總不能重請幾十位研究生再投一次票。解法是請強模型當裁判，做法在 [MT-Bench 論文](https://arxiv.org/abs/2306.05685)裡完整驗證過；Anthropic 的[評測指南](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)則把它放進智慧體評測的完整拼圖。指定讀物還有 Ryan 等人的 AutoMetrics，延伸閱讀是 AutoLibra，本文四篇都深讀。裁判本身也會犯錯，所以這堂的重點不只是怎麼請裁判，還有怎麼檢查裁判。截至 2026-10-29，這堂還沒有公開投影片，本文是依官方課表與指定閱讀寫的預習，不代表講師在課堂上說過的內容。第 11 堂以後的堂次編號依課表順序推算，官網目前只列日期與主題。
+人工評分是黃金標準，代價是又貴又慢。Prompt 一改，總不能重請幾十位研究生再投一次票。解法是請強模型當裁判，做法在 [MT-Bench 論文](https://arxiv.org/abs/2306.05685)裡完整驗證過；Anthropic 的[評測指南](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)則把它放進智慧體評測的完整拼圖。指定讀物還有 Ryan 等人的 AutoMetrics，延伸閱讀是 AutoLibra，本文四篇都深讀。裁判本身也會犯錯，所以這堂的重點不只是怎麼請裁判，還有怎麼檢查裁判。本文寫於這堂開課前，是依官方課表與指定閱讀寫的預習。官方[投影片](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)後來已公開，本文尚未依投影片改寫，不代表講師在課堂上說過的內容。堂次編號依官方投影片檔名。
+
+```youtube
+url: https://www.youtube.com/watch?v=J61-q-mk9y0
+title: LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang
+```
 
 ## 先確認證據，再決定由誰判分
 
-依[官方課表](https://cs329z.stanford.edu/)，11/9 談 judge 與評估基礎設施。截至 2026-10-29 尚未發布這堂的公開投影片；以下依指定閱讀預習。繁中客服助理即使語氣自然，也可能答錯退款狀態，不能用一個總分掩蓋這種差別。
+依[官方課表](https://cs329z.stanford.edu/)，11/11 談 judge 與評估基礎設施。以下依指定閱讀預習，尚未對照後來公開的投影片。繁中客服助理即使語氣自然，也可能答錯退款狀態，不能用一個總分掩蓋這種差別。
 
 ### 先確認哪種證據能判哪件事
 
@@ -250,29 +255,28 @@ AutoLibra 將對軌跡的自然語言回饋轉成可重用的行為指標，並�
 
 ## 它在課程裡的位置
 
-第 14 堂讓分數能判斷品質，[第 15 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)接著回答另一個問題：評分過關的智慧體，實際上線為什麼還會出事。HW2 要求至少一個 LLM-as-judge，本堂的校準步驟可以直接套用。
+第 15 堂讓分數能判斷品質。下一堂（11/16）是 SWE-bench 客座演講，[第 17 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)再回答另一個問題：評分過關的智慧體，實際上線為什麼還會出事。HW2 要求至少一個 LLM-as-judge，本堂的校準步驟可以直接套用。
 
 ## 本堂 Course Material 對照
 
-- 官方投影片：尚未公開（截至 2026-10-29）
+- 官方投影片：[lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)（本文尚未依投影片改寫）
 - 指定閱讀：Grace 等人〈Demystifying Evals for AI Agents〉（本文深讀）、Zheng 等人〈Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena〉（本文深讀）、Ryan 等人〈AutoMetrics〉（本文深讀）
 - 延伸閱讀：Zhu 等人〈AutoLibra〉（本文深讀）
 - 課表原文：[CS329Z 官網](https://cs329z.stanford.edu/)
 
 ## 課程影片來源
 
-官方 Logistics 頁（2026-11-09 即時讀取）的 Lecture Recordings 一節寫明：講課錄影只能登入課程 Canvas 取得。我實際開啟課程 Canvas 入口（canvas.stanford.edu/courses/233286），被導向 Stanford 登入頁，確認有登入牆。課程官網與搜尋都沒有找到公開的 YouTube 或 OCW 錄影，所以沒有可嵌入的影片。
-
-課程與錄影入口：
-
-- [官方課程／講次來源](https://cs329z.stanford.edu/)
-- [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
-
-查核日期：2026-11-28。
+- 錄影：[LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang](https://www.youtube.com/watch?v=J61-q-mk9y0)（Stanford Online 頻道，2026-11-28 上架，全片約 80 分鐘）。
+- YouTube 標題的講次編號與本站不同：YouTube 把這堂編為 Lecture 13，本站依官方投影片檔名編為第 15 堂；以影片說明的錄製日期（11/11）對應。
+- 官方投影片：[lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)
+- [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
+- 本文依官方課表與指定讀物整理，沒有依投影片或錄影字幕核對內容。
+- 查核日期：2026-12-01。
 
 ## 更新紀錄
 
 
+- 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，本堂改為第 15 堂（11/11 週三）；投影片與 Stanford Online 錄影已公開，嵌入影片、把影片狀態改為已附影片，並改寫影片來源區。
 - 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 - 2026-10-29：系列由一週一篇改為一堂一篇。本篇收錄 Lecture 14（11/9 週一）的內容，原屬「第 8 週：請模型當裁判，再幫 agent 上護欄」導讀；以下保留拆分前的紀錄。
@@ -285,6 +289,6 @@ AutoLibra 將對軌跡的自然語言回饋轉成可重用的行為指標，並�
 
 ## 參考資料
 
-- 站內：[第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)、[第 15 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)、[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 原文：[Grace et al., Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)、[Zheng et al., Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena, NeurIPS 2023](https://arxiv.org/abs/2306.05685)、[Ryan et al., AutoMetrics](https://arxiv.org/abs/2512.17267)、[Zhu et al., AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn)

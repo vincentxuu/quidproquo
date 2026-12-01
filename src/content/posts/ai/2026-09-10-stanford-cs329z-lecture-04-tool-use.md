@@ -167,7 +167,7 @@ Resources、prompts 與 tools 的控制方式不同；client capabilities 也不
 
 ## 它在課程裡的位置
 
-工具是 HW1 harness 的第一塊零件。[第 5 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks)緊接著看框架替你抽象了什麼，但 HW1 仍要求手刻。MCP 往後只會更重要：第 8 堂的多智慧體協作、第 17 堂的 coding agent，談的都是標準介面上的分工。讀規範時記住它的定位：MCP 管格式，同意與信任是實作者的功課。
+工具是 HW1 harness 的第一塊零件。[第 5 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks)緊接著看框架替你抽象了什麼，但 HW1 仍要求手刻。MCP 往後只會更重要：第 8 堂的多智慧體協作、第 18 堂的 coding agent，談的都是標準介面上的分工。讀規範時記住它的定位：MCP 管格式，同意與信任是實作者的功課。
 
 ## 本堂 Course Material 對照
 
@@ -184,6 +184,7 @@ Resources、prompts 與 tools 的控制方式不同；client capabilities 也不
 
 ## 更新紀錄
 
+- 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，後續講次往後順延：coding agent 那堂的講次改為第 18 堂。
 - 2026-11-13：Stanford Online 公開上架本堂錄影並建立課程播放清單，嵌入影片、狀態改為已附影片，改寫影片來源區。
 - 2026-11-13：以機器轉錄逐字稿核對各節起點，投影片導讀各小節加上錄影時間連結。
 - 2026-10-29：系列由一週一篇改為一堂一篇。本篇收錄 Lecture 4（10/5 週一）的內容，原屬「第 3 週：工具接進來，框架拆開看」導讀；以下保留拆分前的紀錄。

@@ -8,8 +8,8 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 28
-tldr: "Week 8 builds model judges with MT-Bench and Anthropic's eval guide on Monday, then faces production leakage with PrivacyLens and four guardrails on Wednesday. The paper video is due Friday, and this week's deliverable is one working judge score plus one permission check."
+  order: 29
+tldr: "Week 8 first builds model judges with MT-Bench and Anthropic's eval guide, then faces production leakage with PrivacyLens and four guardrails. The paper video is due Friday, and this week's deliverable is one working judge score plus one permission check."
 description: "A guided reading of Stanford CS329Z Week 8: three grader types, pairwise and pointwise judge shapes, judge bias and calibration, plus the action-time leakage PrivacyLens exposes and four guardrails — prompt injection, red-teaming, sandboxing, and permission."
 draft: false
 ---
@@ -18,7 +18,9 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-Week 8 is judges week plus safety week. Monday (11/9) covers LLM-as-a-Judge and eval infrastructure. Wednesday (11/11) covers Agent Safety and Guardrails. The paper video is due Friday, and quarter projects enter final rehearsal.
+This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an Andrew Ng fireside chat was added on Nov 9, a SWE-bench guest lecture on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 15, LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en) and [Lecture 17, Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en).
+
+Week 8 is judges week plus safety week. LLM-as-a-Judge and eval infrastructure fall on Wednesday 11/11, and Agent Safety and Guardrails on Wednesday 11/18. The paper video is due Friday, and quarter projects enter final rehearsal.
 
 Open-ended answers have no answer key, and that is the week's starting point. Classic multiple-choice benchmarks measure right versus wrong, like [MMLU](https://arxiv.org/abs/2006.03341). Two answers can both be correct while only one is actually useful, and that gap is invisible to classic benchmarks.
 
@@ -28,7 +30,7 @@ The sections below cover all six main readings and four additional readings sepa
 
 ## Separate quality judgments from action permissions
 
-The week's two threads have different responsibilities: judges assess quality, while safety mechanisms constrain actions. The [official schedule](https://cs329z.stanford.edu/) places judges and infrastructure on November 9 and safety on November 11. As of October 23, 2026, neither has public slide links. This is preparation from assigned readings. A fluent customer-support response can still send internal complaint data outside the organization; an aggregate score should not hide that difference.
+The week's two threads have different responsibilities: judges assess quality, while safety mechanisms constrain actions. The [official schedule](https://cs329z.stanford.edu/) places judges and infrastructure on November 11 and safety on November 18. As of October 23, 2026, neither has public slide links. This is preparation from assigned readings. A fluent customer-support response can still send internal complaint data outside the organization; an aggregate score should not hide that difference.
 
 ### Match each requirement to observable evidence
 
@@ -562,13 +564,14 @@ Write release conditions for one high-risk feature: the dangerous scenario, requ
 
 ## This week's course material
 
-- Mon 11/9 LLM-as-Judge & Evaluation Infrastructure: anchor readings Demystifying Evals, MT-Bench, and AutoMetrics, plus [Zhu et al., AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn); all are covered above.
-- Wed 11/11 Agent Safety & Guardrails: anchor readings PrivacyLens, Zhang & Yang, and Li, plus [Wen et al., Contextualized Privacy Defense](https://arxiv.org/abs/2603.02983), [OpenAI's prompt-injection threat model](https://openai.com/index/prompt-injections/), and [Anthropic's RSP v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy); all are covered above.
+- Wed 11/11 LLM-as-Judge & Evaluation Infrastructure: anchor readings Demystifying Evals, MT-Bench, and AutoMetrics, plus [Zhu et al., AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn); all are covered above.
+- Wed 11/18 Agent Safety & Guardrails: anchor readings PrivacyLens, Zhang & Yang, and Li, plus [Wen et al., Contextualized Privacy Defense](https://arxiv.org/abs/2603.02983), [OpenAI's prompt-injection threat model](https://openai.com/index/prompt-injections/), and [Anthropic's RSP v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy); all are covered above.
 - Course schedule: [CS329Z site](https://cs329z.stanford.edu/)
 
 ## Update log
 
 
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: corrected this post's lecture dates and added a pointer at the top to the per-lecture guides with the current dates.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-10-23: Expanded all ten readings with distinct background, editorial judgments, mechanisms, and exercises; checked the full AutoMetrics pipeline and AutoLibra redundancy definition.
 

@@ -1,5 +1,5 @@
 ---
-title: "寫程式的智慧體，先替它造一把順手的 IDE｜Stanford CS329Z 第 17 堂"
+title: "寫程式的智慧體，先替它造一把順手的 IDE｜Stanford CS329Z 第 18 堂"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,9 +8,9 @@ tags: [cs329z, ai-course, stanford, ai-agent, rag]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 18
-tldr: "第 17 堂依課表談 coding agent 的端到端運作：SWE-agent、Claude Code 與 OpenHands 的架構，scaffold 作為設計決策，SWE-bench 與 4-tuple 框架的實際應用，以及軟體開發的未來。讀物涵蓋 SWE-agent 的 ACI、OpenHands 的事件流沙箱、Claude Code 實務、長任務 harness 與 SWE-bench。"
-description: "依課表與指定閱讀預習 Stanford CS329Z 第 17 堂 Coding & Software Agents：深讀 SWE-agent 的 ACI 介面設計、OpenHands 的事件流沙箱、Claude Code 實務、長任務 harness 與 SWE-bench 考題結構。"
+  order: 19
+tldr: "第 18 堂依課表談 coding agent 的端到端運作：SWE-agent、Claude Code 與 OpenHands 的架構，scaffold 作為設計決策，SWE-bench 與 4-tuple 框架的實際應用，以及軟體開發的未來。讀物涵蓋 SWE-agent 的 ACI、OpenHands 的事件流沙箱、Claude Code 實務、長任務 harness 與 SWE-bench。"
+description: "依課表與指定閱讀預習 Stanford CS329Z 第 18 堂 Coding & Software Agents：深讀 SWE-agent 的 ACI 介面設計、OpenHands 的事件流沙箱、Claude Code 實務、長任務 harness 與 SWE-bench 考題結構。"
 draft: false
 ---
 
@@ -18,13 +18,13 @@ draft: false
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 
-給智慧體一個 GitHub issue，它能不能自己修好，這是第 17 堂（11/18，Coding & Software Agents）的起點。端到端流程有五步：讀懂需求、找到相關程式碼、寫出重現腳本、動手改程式、跑測試確認。最後交出的是一份 patch，外加全部通過的測試。週五（11/20）HW2 到期。
+給智慧體一個 GitHub issue，它能不能自己修好，這是第 18 堂（11/30 週一，Coding & Software Agents）的起點。端到端流程有五步：讀懂需求、找到相關程式碼、寫出重現腳本、動手改程式、跑測試確認。最後交出的是一份 patch，外加全部通過的測試。
 
-你可以把它想成一位會用電腦的工程師學徒：給它任務與工具，它在沙箱裡試錯前進。指定讀物 [SWE-agent](https://arxiv.org/abs/2405.15793) 回答介面問題：給智慧體什麼樣的工具，它才改得動程式；[OpenHands](https://arxiv.org/abs/2407.16741) 回答平台問題：沙箱、工具庫、評測如何兜成通用底座。延伸閱讀是 Claude Code 實務、長任務 harness 與 SWE-bench，本文都深讀。同一週週一（11/16）的客座課主題仍待公布，沒有指定讀物，本系列等官網公告後再補。截至 2026-10-29，這堂還沒有公開投影片，本文是依官方課表與指定閱讀寫的預習，不代表講師在課堂上說過的內容。第 11 堂以後的堂次編號依課表順序推算，官網目前只列日期與主題。
+你可以把它想成一位會用電腦的工程師學徒：給它任務與工具，它在沙箱裡試錯前進。指定讀物 [SWE-agent](https://arxiv.org/abs/2405.15793) 回答介面問題：給智慧體什麼樣的工具，它才改得動程式；[OpenHands](https://arxiv.org/abs/2407.16741) 回答平台問題：沙箱、工具庫、評測如何兜成通用底座。延伸閱讀是 Claude Code 實務、長任務 harness 與 SWE-bench，本文都深讀。11/16 的客座課由 SWE-bench 作者 Carlos Jimenez 與 Alexander Wettig（Anthropic）主講 SWE-bench，指定讀物就是本文延伸閱讀裡的同一篇論文；先看過那堂，再讀本文的 SWE-bench 一節，考題怎麼出、怎麼判分會更具體。截至 2026-12-01，官網還沒有掛上這堂的投影片，本文是依官方課表與指定閱讀寫的預習，不代表講師在課堂上說過的內容。本站堂次編號依官方投影片檔名，這堂的第 18 堂是依課表順序推算，投影片公開後再確認。
 
 ## 沿一次修復追蹤：介面、環境、patch 與驗收
 
-[官方課表](https://cs329z.stanford.edu/)的 11/16 客座課仍標 TBA，11/18 才是 Coding & Software Agents；截至 2026-10-23 尚無公開投影片。本文依 SWE-agent、OpenHands 與長任務 harness 指定閱讀建立預習路徑，不把未知客座內容補成課程事實。對正在維護實際專案的讀者，這堂要學的是讓修復可追蹤，而非只讓模型多寫幾行程式。
+[官方課表](https://cs329z.stanford.edu/)把 Coding & Software Agents 排在感恩節停課後的 11/30，這堂尚未掛上投影片。本文依 SWE-agent、OpenHands 與長任務 harness 指定閱讀建立預習路徑，不把未公開的課堂內容補成課程事實。對正在維護實際專案的讀者，這堂要學的是讓修復可追蹤，而非只讓模型多寫幾行程式。
 
 ### 介面決定下一步看得到什麼
 
@@ -268,11 +268,11 @@ Patch是否有效，由行為與測試決定。
 
 ## 它在課程裡的位置
 
-coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 context（第 6 堂）、評估四元組（第 13 堂）、沙箱與許可（第 15 堂）。下一週是 Thanksgiving 停課，之後[第 18 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)談 agent 什麼時候該主動出手。
+coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 context（第 6 堂）、評估四元組（第 13 堂）、沙箱與許可（第 17 堂）。同一週週三（12/2）的[第 19 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)談 personal agent 什麼時候該主動出手。
 
 ## 本堂 Course Material 對照
 
-- 官方投影片：尚未公開（截至 2026-10-29）
+- 官方投影片：尚未公開（截至 2026-12-01）
 - 指定閱讀：Yang 等人〈SWE-agent〉（本文深讀）、Wang 等人〈OpenHands〉（本文深讀）
 - 延伸閱讀：Anthropic〈Claude Code: Best Practices for Agentic Coding〉、Young〈Effective Harnesses for Long-Running Agents〉、Jimenez 等人〈SWE-bench〉（皆本文深讀）
 - 課表原文：[CS329Z 官網](https://cs329z.stanford.edu/)
@@ -291,6 +291,7 @@ coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 con
 ## 更新紀錄
 
 
+- 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，本堂順延為 11/30（週一），堂次依順序推算為第 18 堂；補上 11/16 是 SWE-bench 客座、與本文讀物相連，並刪去綁舊日期的 HW2 截止提醒。
 - 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 - 2026-10-29：系列由一週一篇改為一堂一篇。本篇收錄 Lecture 17（11/18 週三）的內容，原屬「第 9 週：寫程式的智慧體，先替它造一把順手的 IDE」導讀；以下保留拆分前的紀錄。
@@ -301,7 +302,7 @@ coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 con
 
 ## 參考資料
 
-- 站內：[第 15 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)、[第 18 堂：Proactive Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)、[第 19 堂：Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 原文：[Yang et al., SWE-agent](https://arxiv.org/abs/2405.15793)、[Wang et al., OpenHands, ICLR 2025](https://arxiv.org/abs/2407.16741)、[Jimenez et al., SWE-bench, ICLR 2024](https://arxiv.org/abs/2310.06770)、[Wang et al., CodeAct, ICML 2024](https://arxiv.org/abs/2402.01030)、[Muennighoff et al., OctoPack 與 HumanEvalPack](https://arxiv.org/abs/2308.07124)
 - 工具：[OpenHands](https://github.com/OpenHands/openhands)

@@ -1,5 +1,5 @@
 ---
-title: "（最終回）開放問題與 Demo Day：computer-use、web agent 與上線前檢查｜Stanford CS329Z 第 19 堂"
+title: "（最終回）期末 Demo Day 與延伸前沿主題：computer-use、web agent 與上線前檢查｜Stanford CS329Z 主題單元"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,9 +8,9 @@ tags: [cs329z, ai-course, stanford, ai-agent]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 20
-tldr: "第 19 堂依課表收尾：multimodal agent、web 與 computer-use agent、science agent、長時間執行的架構、上線與觀測（tracing、monitoring、成本控管），以及可靠度、擴展性與可解釋性的開放問題。延伸閱讀是 OSWorld 與 WebShop，期末 Demo Day 在 12/7–11 考試週。"
-description: "依課表與延伸閱讀預習 Stanford CS329Z 第 19 堂 Frontiers & Open Problems：深讀 OSWorld 與 WebShop，整理 Demo Day 前的檢查清單，並回顧全系列每一堂。"
+  order: 21
+tldr: "原訂 12/2 的前沿主題課已從課表移除，課程以 12/9（週三）下午 3:30–6:30 的期末 Demo Day 收尾。本篇保留原本的前沿主題當延伸閱讀：multimodal、web 與 computer-use agent、上線與觀測，以及 OSWorld 與 WebShop 深讀，並附 Demo Day 前檢查清單與全系列回顧。"
+description: "Stanford CS329Z 的收尾：期末 Demo Day 安排、延伸前沿主題（深讀 OSWorld 與 WebShop）、Demo Day 前的檢查清單，以及全系列每一堂的回顧。"
 draft: false
 ---
 
@@ -18,9 +18,11 @@ draft: false
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 
-最後一堂（12/2，Frontiers & Open Problems）沒有指定主讀物。課表把 multimodal、web 與 computer-use、science agent、長時間執行的架構、production 的 tracing／monitoring／成本控管攤開，最後談可靠度、擴展性與可解釋性的開放問題。期末報告與系統 demo 在 12/7–11 的考試週，確切時間地點仍待公告；專案題目依現行官方要求自選，連到課程核心主題。
+本篇原本是 12/2「Frontiers & Open Problems」一堂的預習，這堂後來從課表移除了：官網在 11/9、11/16 加入兩堂客座課，後面的講次往後順延，12/2 改上 [Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)。課程最後的安排是期末考試週的 Final Project Demo Day，時間是 12/9（週三）下午 3:30–6:30，地點待公告；專案題目依現行官方要求自選，連到課程核心主題。
 
-延伸閱讀是 Xie 等人的 [OSWorld](https://arxiv.org/abs/2404.07972) 與 Yao 等人的 [WebShop](https://arxiv.org/abs/2207.01206)，本文兩篇都深讀，再接 Demo Day 前的檢查清單與全系列回顧。截至 2026-10-29，這堂還沒有公開投影片，本文是依官方課表與指定閱讀寫的預習，不代表講師在課堂上說過的內容。第 11 堂以後的堂次編號依課表順序推算，官網目前只列日期與主題。
+下面的前沿主題不再是任何一堂課的內容，而是延伸閱讀：原課表列過 multimodal、web 與 computer-use、science agent、長時間執行的架構、production 的 tracing／monitoring／成本控管，以及可靠度、擴展性與可解釋性的開放問題，做期末專案時仍用得上。
+
+原課表為這個主題列的延伸閱讀是 Xie 等人的 [OSWorld](https://arxiv.org/abs/2404.07972) 與 Yao 等人的 [WebShop](https://arxiv.org/abs/2207.01206)，本文兩篇都深讀，再接 Demo Day 前的檢查清單與全系列回顧。這些內容依原課表與讀物整理，不代表講師在課堂上說過的內容。
 
 ## 讀物 1｜OSWorld
 
@@ -118,23 +120,24 @@ WebShop 在模擬電商環境用自然語言購物指令測搜尋與選擇，連
 - [第 11 堂：Data for Agentic Systems](/posts/ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents)：agent 需要什麼資料：軌跡、示範、回饋與資料飛輪
 - [第 12 堂：Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection)：資料不是越多越好：挑選、驗證與品質
 - [第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)：分數別騙自己：用四元組把評估寫完整
-- [第 14 堂：LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)：請模型當裁判：grader 選擇、裁判偏誤與校準
-- [第 15 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)：幫 agent 上護欄：隱私、提示注入、沙箱與許可
-- 第 16 堂（11/16）：客座，主題待公布，公告後補上。
-- [第 17 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)：寫程式的智慧體，先替它造一把順手的 IDE
-- [第 18 堂：Proactive Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)：從等指令到先出手：proactive agent 與 General User Models
-- [第 19 堂：Frontiers & Open Problems](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)：（最終回）開放問題與 Demo Day：computer-use、web agent 與上線前檢查
-- 11/23、11/25：Thanksgiving 停課。
+- 第 14 堂（11/9）：Andrew Ng 爐邊對談，由 Diyi Yang 主持（導讀待補）
+- [第 15 堂：LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)：請模型當裁判：grader 選擇、裁判偏誤與校準
+- 第 16 堂（11/16）：SWE-bench 客座，Carlos Jimenez 與 Alexander Wettig 主講（導讀待補）
+- [第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)：幫 agent 上護欄：隱私、提示注入、沙箱與許可
+- 11/23、11/25：感恩節停課。
+- [第 18 堂（推算）：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)：寫程式的智慧體，先替它造一把順手的 IDE
+- [第 19 堂（推算）：Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)：從等指令到先出手：Personal Agents 與 General User Models
+- 12/9：Final Project Demo Day（本篇）
 
 ## 它在課程裡的位置
 
-第 19 堂是整門課的收尾：從第 1 堂的複合式系統，走到工具、迴圈、記憶、分工、優化、資料、評估、安全，最後回到 agent 在真實電腦與網頁上能做到哪裡。下方的全系列回顧可當期末複習的地圖。
+Demo Day 是整門課的收尾：從第 1 堂的複合式系統，走到工具、迴圈、記憶、分工、優化、資料、評估、安全，最後由各組專案展示 agent 在真實任務上能做到哪裡。本篇的前沿主題補上 agent 在真實電腦與網頁上的進度，上方的全系列回顧可當期末複習的地圖。
 
 ## 本堂 Course Material 對照
 
-- 官方投影片：尚未公開（截至 2026-10-29）
+- 官方投影片：無（前沿主題課已從課表移除）
 - 延伸閱讀：Xie 等人〈OSWorld: Benchmarking Multimodal Agents in Real Computer Environments〉（本文深讀）、Yao 等人〈WebShop〉（本文深讀）
-- 期末：Final Report Due & Final System Demo，12/7–11，時間待公告
+- 期末：Final Project Demo Day，12/9（週三）下午 3:30–6:30，地點待公告，排在期末考試週
 - 課表原文：[CS329Z 官網](https://cs329z.stanford.edu/)
 
 ## 課程影片來源
@@ -151,6 +154,7 @@ WebShop 在模擬電商環境用自然語言購物指令測搜尋與選擇，連
 ## 更新紀錄
 
 
+- 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，原訂 12/2 的前沿主題課從課表移除，課程以 12/9 下午 3:30–6:30 的期末 Demo Day 收尾。改寫標題與開頭，前沿主題改列為延伸閱讀，並更新全系列回顧的講次與日期。
 - 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 - 2026-10-29：系列由一週一篇改為一堂一篇。本篇收錄 Lecture 19（12/2 週三）的內容，原屬「第 11 週：從等指令到先出手」導讀；以下保留拆分前的紀錄。
@@ -162,5 +166,5 @@ WebShop 在模擬電商環境用自然語言購物指令測搜尋與選擇，連
 
 ## 參考資料
 
-- 站內：[第 18 堂：Proactive Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 19 堂：Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
