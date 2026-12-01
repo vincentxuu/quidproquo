@@ -28,7 +28,8 @@ function cosineSimilarity(a: number[], b: number[]): number {
   return dot / (Math.sqrt(magA) * Math.sqrt(magB))
 }
 
-async function embedQuery(query: string): Promise<number[]> {
+/** 查快取與寫快取用同一個向量；呼叫端先算一次再傳進兩個函式，省掉重複 embedding */
+export async function embedSemanticCacheQuery(query: string): Promise<number[]> {
   const { AI } = env as unknown as CacheEnv
   const [queryVector] = await embedQueries(AI, [query])
   return queryVector
@@ -56,9 +57,9 @@ export async function buildSemanticCacheId(query: string, namespace?: string): P
   return `${semanticCachePrefix(namespace)}:${hash}`
 }
 
-export async function lookupSemanticCache(query: string, threshold: number, namespace?: string): Promise<SemanticCacheHit | null> {
+export async function lookupSemanticCache(query: string, threshold: number, namespace?: string, precomputedVector?: number[]): Promise<SemanticCacheHit | null> {
   const { DB } = env as unknown as CacheEnv
-  const queryVector = await embedQuery(query)
+  const queryVector = precomputedVector ?? await embedSemanticCacheQuery(query)
   const rows = await DB.prepare(
     `SELECT id, response, confidence, query_vector
      FROM semantic_cache
@@ -104,9 +105,9 @@ export async function lookupSemanticCache(query: string, threshold: number, name
   return best
 }
 
-export async function storeSemanticCache(query: string, response: string, confidence: number, namespace?: string): Promise<void> {
+export async function storeSemanticCache(query: string, response: string, confidence: number, namespace?: string, precomputedVector?: number[]): Promise<void> {
   const { DB } = env as unknown as CacheEnv
-  const queryVector = await embedQuery(query)
+  const queryVector = precomputedVector ?? await embedSemanticCacheQuery(query)
   const cacheId = await buildSemanticCacheId(query, namespace)
   await DB.prepare(
     `INSERT INTO semantic_cache (id, query, response, query_vector, confidence, hit_count, created_at, updated_at)

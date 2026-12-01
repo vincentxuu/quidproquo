@@ -10,7 +10,7 @@ import { agentFromStage, getStepKind, getStepLabel } from '../../lib/conversatio
 import { createSpan, createTrace, scoreTrace, updateTrace } from '../../lib/langfuse'
 import { loadRagSettings, buildShadowBaselineConfig } from '../../lib/retrieval/settings'
 import { loadLatestCheckpoint, maybeSaveCheckpoint } from '../../lib/conversation/checkpoints'
-import { lookupSemanticCache, storeSemanticCache } from '../../lib/conversation/cache'
+import { embedSemanticCacheQuery, lookupSemanticCache, storeSemanticCache } from '../../lib/conversation/cache'
 import { pageCacheNamespace, resolvePageContext } from '../../lib/conversation/page-context'
 import { parseRecentTurns, recentTurnsCacheNamespace, renderRecentTurns } from '../../lib/conversation/recent-turns'
 import type { GraphState, RagRuntimeConfig } from '../../lib/retrieval/state'
@@ -127,7 +127,8 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   const ip = clientAddress ?? request.headers.get('CF-Connecting-IP') ?? 'unknown'
   const ragConfig = await loadRagSettings()
   const providerApiKeys = await resolveProviderApiKeys((env as unknown as Env).DB)
-  const requestedEngine = body.pipelineEngine
+  // 指定引擎只給站主（離線評測、A/B）；訪客一律走設定值，避免挑較貴的引擎
+  const requestedEngine = isAdmin ? body.pipelineEngine : undefined
   if (requestedEngine && ['langgraph', 'manual', 'agent'].includes(requestedEngine)) {
     ragConfig.pipelineEngine = requestedEngine
   }
@@ -147,11 +148,16 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
     .catch(() => null)
   // agent 引擎的答案風格不同，快取分開放，避免 A/B 時互相污染；帶文章脈絡時再依文章分開
   const cacheNamespace = await pageCacheNamespace(ragConfig.pipelineEngine === 'agent' ? 'agent' : undefined, pageContext)
-  // 同一句追問在不同上下文是不同問題（「那正2呢？」），再把最近的對話併進快取命名空間
-  const cacheScope = await recentTurnsCacheNamespace(`${cacheNamespace ?? 'public'}-${thread_id}`, recentTurns)
-  const cached = bypassSemanticCache
-    ? null
-    : await lookupSemanticCache(message, ragConfig.semanticCacheThreshold, cacheScope).catch(() => null)
+  // 同一句追問在不同上下文是不同問題（「那正2呢？」），再把最近的對話併進快取命名空間。
+  // 登入者的回答可能用到私人 checkpoint，快取綁在自己的 thread；訪客不讀 checkpoint，
+  // 回答只由問題、近期對話、文章脈絡與引擎決定（都已在命名空間裡），訪客之間共用才會命中。
+  const cacheBase = scope.ownerId ? `${cacheNamespace ?? 'public'}-${thread_id}` : cacheNamespace
+  const cacheScope = await recentTurnsCacheNamespace(cacheBase, recentTurns)
+  const cacheVector = bypassSemanticCache ? null : embedSemanticCacheQuery(message)
+  cacheVector?.catch(() => {})
+  const cached = cacheVector
+    ? await cacheVector.then(vector => lookupSemanticCache(message, ragConfig.semanticCacheThreshold, cacheScope, vector)).catch(() => null)
+    : null
   if (cached) {
     return new Response(new ReadableStream({
       start(controller) {
@@ -408,8 +414,9 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
         if (intentAlignmentScore !== null) {
           enqueueTraceOp(scoreTrace(traceId, 'intent_alignment', intentAlignmentScore))
         }
-        if (!bypassSemanticCache && state.final_response?.trim()) {
-          await storeSemanticCache(message, state.final_response ?? '', state.critique?.confidence ?? 0, cacheScope).catch(() => {})
+        if (cacheVector && state.final_response?.trim()) {
+          const response = state.final_response
+          await cacheVector.then(vector => storeSemanticCache(message, response, state.critique?.confidence ?? 0, cacheScope, vector)).catch(() => {})
         }
         if (scope.ownerId) await maybeSaveCheckpoint(state, ragConfig.checkpointThresholdRatio).catch(() => {})
         await persistTraceSteps(traceId, thread_id, state, traceScope, stepSpanMapping).catch(() => {})
