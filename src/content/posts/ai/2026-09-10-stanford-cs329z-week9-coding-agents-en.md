@@ -18,7 +18,7 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an Andrew Ng fireside chat was added on Nov 9, a SWE-bench guest lecture on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 17, Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en) (Nov 18) and [Lecture 18, Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30).
+This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an Andrew Ng fireside chat was added on Nov 9, a SWE-bench guest lecture on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 16, SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) (Nov 16), [Lecture 17, Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en) (Nov 18), and [Lecture 18, Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30).
 
 Week nine is coding week. Monday the sixteenth brings the SWE-bench guest session. Coding and Software Agents falls on Monday the thirtieth, after the Thanksgiving recess. The second homework is due Friday the twentieth.
 
@@ -281,7 +281,7 @@ Fix the base commit and clean environment and separately test the repair and beh
 
 Three further readings round out the week. [Anthropic's Claude Code best practices](https://www.anthropic.com/engineering/claude-code-best-practices) treats the context window as the scarcest resource and asks for an executable check before any edit. Next, [Young on harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) has an initializer agent lay out the environment, then each session advances in small steps while leaving progress notes behind. Finally, the [SWE-bench paper](https://arxiv.org/abs/2310.06770) is the source of the week's exam, with the strongest model at publication solving only about two percent.
 
-- Monday 11/16 guest lecture: SWE-bench, by Carlos Jimenez and Alexander Wettig; assigned reading Jimenez et al., SWE-bench (Reading 5 here).
+- Monday 11/16 guest lecture: [SWE-bench](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en), by Carlos Jimenez and Alexander Wettig; assigned reading Jimenez et al., SWE-bench (Reading 5 here).
 - Monday 11/30 Coding & Software Agents: anchors SWE-agent and OpenHands (covered above); further reading Anthropic's Claude Code best practices, Young on harnesses for long-running agents, Jimenez et al. on SWE-bench.
 - Schedule: [CS329Z Week 9](https://cs329z.stanford.edu/)
 
@@ -299,6 +299,7 @@ Checked: 2026-11-28.
 ## Update Log
 
 
+- 2026-12-01: The guide to the Lecture 16 SWE-bench guest lecture is up; the list of per-lecture guides at the top and this week's schedule mapping now link to it.
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: corrected this post's lecture dates, noted that Nov 16 was the SWE-bench guest lecture, and added a pointer at the top to the per-lecture guides with the current dates.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-10-23: Rebuilt the guide around source status, mechanisms, a worked scenario, and answer criteria; separated detailed assigned readings from lecture preparation.

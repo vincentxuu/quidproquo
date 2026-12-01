@@ -18,7 +18,7 @@ draft: false
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 
-這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 Andrew Ng 爐邊對談、11/16 加入 SWE-bench 客座演講，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)（11/18）、[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）。
+這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 Andrew Ng 爐邊對談、11/16 加入 SWE-bench 客座演講，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 16 堂 SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)（11/16）、[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)（11/18）、[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）。
 
 第九週是寫程式週。週一（十一月十六日）是 SWE-bench 客座場。Coding 與 Software Agents 則排在感恩節停課後的十一月三十日（週一）。第二份作業在週五到期（十一月二十日）。
 
@@ -281,7 +281,7 @@ Patch是否有效，由行為與測試決定。
 
 延伸閱讀有三份。[Anthropic 的 Claude Code 實戰建議](https://www.anthropic.com/engineering/claude-code-best-practices)把上下文窗口當成最稀缺的資源，動手前先給智慧體可執行的驗證手段。第二份是[Young 談長運行智慧體的 harness](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)，初始化智慧體先鋪環境，每輪小步推進並留下進度紀錄。第三份 [SWE-bench 原文](https://arxiv.org/abs/2310.06770)是整週考題的源頭，發表時最強模型僅解出約二個百分點。
 
-- 週一 11/16 Guest Lecture：SWE-bench 客座（Carlos Jimenez、Alexander Wettig），指定讀物 Jimenez 等人 SWE-bench（本文讀物 5）。
+- 週一 11/16 Guest Lecture：[SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)（Carlos Jimenez、Alexander Wettig），指定讀物 Jimenez 等人 SWE-bench（本文讀物 5）。
 - 週一 11/30 Coding & Software Agents：主讀物 SWE-agent、OpenHands（本文已導讀）；延伸閱讀 [Anthropic Claude Code 實戰建議](https://www.anthropic.com/engineering/claude-code-best-practices)、[Young 談長運行智慧體的 harness](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)、[Jimenez 等人 SWE-bench：LLM 能否解真實 GitHub issue](https://arxiv.org/abs/2310.06770)。
 - 課表原文：[CS329Z 官網 Week 9](https://cs329z.stanford.edu/)
 
@@ -299,6 +299,7 @@ Patch是否有效，由行為與測試決定。
 ## 更新紀錄
 
 
+- 2026-12-01：第 16 堂 SWE-bench 客座的導讀上線，開頭的單堂導讀清單與本週課表對照改為連結。
 - 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，後續講次往後順延：更正本篇的課堂日期、補上 11/16 是 SWE-bench 客座，並在開頭指向記錄現行日期的單堂導讀。
 - 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-10-23：依第一堂模板重整材料狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。

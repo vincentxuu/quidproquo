@@ -255,7 +255,7 @@ Collect complaints paired with actual trajectories. Mark the relevant action and
 
 ## Where it sits in the course
 
-The previous session (Nov 9), the [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en), pointed out that judgment tasks have no reference answer and that AI improves slowly on them, which is exactly the problem a model judge has to face. Lecture 15 lets scores judge quality. The next session (Nov 16) is the SWE-bench guest lecture, and [Lecture 17](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en) then answers a different question: why an agent that passes evaluation can still cause harm in deployment. HW2 requires at least one LLM-as-judge, and this lecture's calibration steps apply directly.
+The previous session (Nov 9), the [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en), pointed out that judgment tasks have no reference answer and that AI improves slowly on them, which is exactly the problem a model judge has to face. Lecture 15 lets scores judge quality. The next session (Nov 16) is the [SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en), and [Lecture 17](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en) then answers a different question: why an agent that passes evaluation can still cause harm in deployment. HW2 requires at least one LLM-as-judge, and this lecture's calibration steps apply directly.
 
 ## Course material for this lecture
 
@@ -276,6 +276,7 @@ The previous session (Nov 9), the [Andrew Ng fireside chat](/posts/ai/2026-09-10
 ## Update log
 
 
+- 2026-12-01: The guide to the Lecture 16 SWE-bench guest lecture is up; the pointer to the next session in "Where it sits in the course" now links to it.
 - 2026-12-01: The guide to the Lecture 14 Andrew Ng fireside chat is up; added links to it in "Where it sits in the course" and the on-site references.
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, so this lecture is now Lecture 15 (Wed Nov 11); the slides and the Stanford Online recording are public, so the video is embedded, the video status changed to videos included, and the video sources section was rewritten.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.

@@ -122,7 +122,7 @@ WebShop 在模擬電商環境用自然語言購物指令測搜尋與選擇，連
 - [第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)：分數別騙自己：用四元組把評估寫完整
 - [第 14 堂：Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)（11/9）：由 Diyi Yang 主持，談誤差分析、判斷型任務與程式碼審查
 - [第 15 堂：LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)：請模型當裁判：grader 選擇、裁判偏誤與校準
-- 第 16 堂（11/16）：SWE-bench 客座，Carlos Jimenez 與 Alexander Wettig 主講（導讀待補）
+- [第 16 堂（11/16）：SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，Carlos Jimenez 與 Alexander Wettig 主講
 - [第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)：幫 agent 上護欄：隱私、提示注入、沙箱與許可
 - 11/23、11/25：感恩節停課。
 - [第 18 堂（推算）：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)：寫程式的智慧體，先替它造一把順手的 IDE
@@ -154,6 +154,7 @@ Demo Day 是整門課的收尾：從第 1 堂的複合式系統，走到工具�
 ## 更新紀錄
 
 
+- 2026-12-01：第 16 堂 SWE-bench 客座的導讀上線，全系列回顧改為連結。
 - 2026-12-01：第 14 堂 Andrew Ng 爐邊對談的導讀上線，全系列回顧改為連結。
 - 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，原訂 12/2 的前沿主題課從課表移除，課程以 12/9 下午 3:30–6:30 的期末 Demo Day 收尾。改寫標題與開頭，前沿主題改列為延伸閱讀，並更新全系列回顧的講次與日期。
 - 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
