@@ -1,7 +1,7 @@
 ---
 // 前台讀者分析腳本（GA4、Clarity、PostHog）。Cloudflare Web Analytics 由邊緣注入，不在這裡。
 // 公開頁多半在 build 時於 Node 預先產生，拿不到 Worker 的執行期 env，所以 flag 與公開 ID
-// 一律在 build 時從 wrangler.jsonc 的 vars 讀：改 flag 要重新部署才生效（改 vars 本來就要部署）。
+// 一律在 build 時從 wrangler.jsonc 的 vars 讀（astro.config.mjs 讀檔後經 vite.define 注入 __SITE_ANALYTICS_VARS__）：改 flag 要重新部署才生效（改 vars 本來就要部署）。
 // 載入條件：flag 開＋ID 非空（clientAnalyticsConfig）、非 dev、正式網域、非排除路徑。
 // 站主決定不放同意橫幅，腳本直接載入。
 import {
@@ -10,16 +10,8 @@ import {
   ANALYTICS_PRODUCTION_HOSTS,
 } from '../lib/analytics/config';
 
-const wranglerRaw = Object.values(
-  import.meta.glob('/wrangler.jsonc', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
-)[0] ?? '{}';
-
-let vars: Record<string, string> = {};
-try {
-  vars = (JSON.parse(wranglerRaw) as { vars?: Record<string, string> }).vars ?? {};
-} catch {
-  vars = {};
-}
+declare const __SITE_ANALYTICS_VARS__: Record<string, string>;
+const vars: Record<string, string> = typeof __SITE_ANALYTICS_VARS__ === 'object' && __SITE_ANALYTICS_VARS__ ? __SITE_ANALYTICS_VARS__ : {};
 
 const config = clientAnalyticsConfig(vars);
 const enabled = !import.meta.env.DEV && Object.keys(config).length > 0;
