@@ -56,6 +56,7 @@ import { cleanupAgentBranches } from '../src/lib/github/agent-branch-cleanup.ts'
 export { AgentFlowWorkflow } from '../src/server/agent-flow-workflow.ts';
 export { AgentSessionDO } from '../src/server/agents/session-do.ts';
 export { AgentSandbox, ContainerProxy } from '../src/server/agents/agent-sandbox.ts';
+export { FrameworkAgent } from '../src/server/agents/framework-agent.ts';
 
 export default {
   // 保留 Astro 的所有 handlers

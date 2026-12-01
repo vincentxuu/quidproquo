@@ -13,7 +13,8 @@ import { loadLatestCheckpoint, maybeSaveCheckpoint } from '../../lib/conversatio
 import { embedSemanticCacheQuery, lookupSemanticCache, storeSemanticCache } from '../../lib/conversation/cache'
 import { pageCacheNamespace, resolvePageContext } from '../../lib/conversation/page-context'
 import { parseRecentTurns, recentTurnsCacheNamespace, renderRecentTurns } from '../../lib/conversation/recent-turns'
-import type { GraphState, RagRuntimeConfig } from '../../lib/retrieval/state'
+import { isRagPipelineEngine, type GraphState, type RagRuntimeConfig } from '../../lib/retrieval/state'
+import { isAgentFramework } from '../../lib/agent-runtime/types'
 import { resolveProviderApiKeys } from '../../lib/retrieval/provider-key-store'
 import type { Env } from '@/lib/config/env'
 import { getSetting } from '@/lib/db/settings-store'
@@ -35,6 +36,8 @@ type ChatBody = {
   /** 最近幾輪對話（前端逐字稿）；伺服器一律重新驗證與裁切，見 conversation/recent-turns.ts */
   history?: unknown
   pipelineEngine?: PipelineEngineOverride
+  /** 站主專用：agent 引擎這次用哪個框架（比較框架用），值見 agent-runtime 的 AGENT_FRAMEWORKS */
+  agentFramework?: string
   traceScope?: TraceScope
   cacheMode?: ChatCacheMode
 }
@@ -129,8 +132,12 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   const providerApiKeys = await resolveProviderApiKeys((env as unknown as Env).DB)
   // 指定引擎只給站主（離線評測、A/B）；訪客一律走設定值，避免挑較貴的引擎
   const requestedEngine = isAdmin ? body.pipelineEngine : undefined
-  if (requestedEngine && ['langgraph', 'manual', 'agent'].includes(requestedEngine)) {
+  if (isRagPipelineEngine(requestedEngine)) {
     ragConfig.pipelineEngine = requestedEngine
+  }
+  const requestedFramework = isAdmin ? body.agentFramework : undefined
+  if (isAgentFramework(requestedFramework)) {
+    ragConfig.agentFramework = requestedFramework
   }
   const checkpointSummary = scope.ownerId ? await loadLatestCheckpoint(thread_id) : undefined
   // 最近幾輪由前端逐字稿帶上來；只驗證、裁切、渲染成純文字，內容不落 D1
@@ -147,7 +154,8 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   const pageContext = await resolvePageContext((env as unknown as Env).DB, body.page_context, ragConfig.pageContextEnabled)
     .catch(() => null)
   // agent 引擎的答案風格不同，快取分開放，避免 A/B 時互相污染；帶文章脈絡時再依文章分開
-  const cacheNamespace = await pageCacheNamespace(ragConfig.pipelineEngine === 'agent' ? 'agent' : undefined, pageContext)
+  // 非 native 框架的答案也分開放，比較框架時不會吃到別的框架的快取
+  const cacheNamespace = await pageCacheNamespace(agentCacheNamespace(ragConfig), pageContext)
   // 同一句追問在不同上下文是不同問題（「那正2呢？」），再把最近的對話併進快取命名空間。
   // 登入者的回答可能用到私人 checkpoint，快取綁在自己的 thread；訪客不讀 checkpoint，
   // 回答只由問題、近期對話、文章脈絡與引擎決定（都已在命名空間裡），訪客之間共用才會命中。
@@ -192,6 +200,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
       trace_scope: traceScope,
       cache_mode: cacheMode,
       pipeline_engine: ragConfig.pipelineEngine,
+      agent_framework: ragConfig.pipelineEngine === 'agent' ? (ragConfig.agentFramework ?? 'native') : undefined,
       thread_id,
       page_context_slug: pageContext?.slug ?? null,
       recent_turns: recentTurns.length,
@@ -654,4 +663,10 @@ function buildStepSpans({
       mappingMode: usedMapped ? 'mapped' : 'fallback',
     }]
   })
+}
+
+function agentCacheNamespace(config: RagRuntimeConfig): string | undefined {
+  if (config.pipelineEngine !== 'agent') return undefined
+  const framework = config.agentFramework ?? 'native'
+  return framework === 'native' ? 'agent' : `agent-${framework}`
 }

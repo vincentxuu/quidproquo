@@ -15,6 +15,8 @@ export interface Env {
   VOCABULARY_ACCESS_AUD?: string
   SESSION: KVNamespace
   AGENT_SESSION_DO: DurableObjectNamespace
+  /** agent runtime 的 cf-agents 框架（src/server/agents/framework-agent.ts） */
+  FRAMEWORK_AGENT?: DurableObjectNamespace
   SANDBOX?: unknown
   RATE: KVNamespace
   DEEP_RESEARCH_KV?: KVNamespace

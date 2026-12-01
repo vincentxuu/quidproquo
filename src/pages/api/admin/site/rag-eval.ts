@@ -8,9 +8,11 @@ import {
   type RagPipelineEngine,
 } from '../../../../lib/retrieval/admin-eval'
 import { json } from '@/lib/api/response'
+import { isRagPipelineEngine } from '../../../../lib/retrieval/state'
 import { nowIso } from '@/lib/utils/dates'
 
-const SUPPORTED_ENGINES: RagPipelineEngine[] = ['manual', 'langgraph']
+// 沒指定時跑的引擎；指定時接受 RAG_PIPELINE_ENGINES 內任一個
+const DEFAULT_ENGINES: RagPipelineEngine[] = ['manual', 'langgraph']
 const MAX_CASES = 12
 
 interface EvalRequestBody {
@@ -23,9 +25,7 @@ export const POST: APIRoute = async ({ request, cookies }) => {
   if (!auth.ok) return auth.response
 
   const body = await request.json().catch(() => ({})) as EvalRequestBody
-  const engines = (body.engines || SUPPORTED_ENGINES)
-    .filter((engine): engine is RagPipelineEngine => SUPPORTED_ENGINES.includes(engine as RagPipelineEngine))
-    .slice(0)
+  const engines = (body.engines || DEFAULT_ENGINES).filter(isRagPipelineEngine)
 
   if (engines.length === 0) {
     return json({ error: 'No valid engine selected.' }, 400)

@@ -1,5 +1,6 @@
 import { env } from 'cloudflare:workers'
-import type { RagRuntimeConfig } from './state'
+import { RAG_PIPELINE_ENGINES, type RagRuntimeConfig } from './state'
+import { AGENT_FRAMEWORK_SETTING_KEY, parseAgentFramework } from '../agent-runtime/types'
 import { SUPPORTED_PROVIDERS } from './providers'
 import { SUPPORTED_SEARCH_TOOL_PROVIDERS } from '../search-tools'
 import { getSettings } from '@/lib/db/settings-store'
@@ -39,6 +40,7 @@ const DEFAULTS: RagRuntimeConfig = {
 
 const SETTINGS_KEYS = {
   pipelineEngine: 'rag_pipeline_engine',
+  agentFramework: AGENT_FRAMEWORK_SETTING_KEY,
   defaultProvider: 'rag_default_provider',
   defaultModel: 'rag_default_model',
   stageOverrides: 'rag_stage_overrides',
@@ -116,9 +118,10 @@ export async function loadRagSettings(): Promise<RagRuntimeConfig> {
   return {
     pipelineEngine: parseChoice(
       byKey.get(SETTINGS_KEYS.pipelineEngine),
-      ['langgraph', 'manual', 'agent'] as const,
+      RAG_PIPELINE_ENGINES,
       DEFAULTS.pipelineEngine,
     ),
+    agentFramework: parseAgentFramework(byKey.get(SETTINGS_KEYS.agentFramework)),
     defaultProvider: parseChoice(
       byKey.get(SETTINGS_KEYS.defaultProvider),
       SUPPORTED_PROVIDERS,
