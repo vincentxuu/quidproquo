@@ -33,7 +33,8 @@ export type LoopState = {
   pendingApprovals: Map<string, unknown>
 }
 
-const SANDBOX_TOOLS = new Set(['Bash', 'Read', 'Write', 'Edit', 'Glob', 'Grep'])
+// 與 session-do.ts 的 SANDBOX_TOOL_DEFS 對齊：只執行有提供給模型的工具，模型自己編出的名字走 syscall 回報未知工具
+const SANDBOX_TOOLS = new Set(['Bash', 'Read', 'Write', 'Glob', 'Grep'])
 
 export type HookDecision = 'allow' | 'deny'
 
@@ -156,12 +157,6 @@ async function executeTool(
         await deps.runner.writeFile(
           String(inp.file_path ?? inp.path ?? ''),
           String(inp.content ?? ''),
-        )
-        return { ok: true }
-      case 'Edit':
-        await deps.runner.writeFile(
-          String(inp.file_path ?? inp.path ?? ''),
-          String(inp.content ?? inp.new_content ?? ''),
         )
         return { ok: true }
       case 'Glob':
