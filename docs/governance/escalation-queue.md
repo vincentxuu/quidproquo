@@ -681,6 +681,14 @@
 - 本次已完成的拆分：`verify.mjs` 的 `stagedPlan()` 只把 `src/content/posts/**/*.md`、`.agents|.claude/skills/**/*.md`、`docs/**/*.md`、`.work/`、`progress.txt` 視為安全路徑，`src/data/daily-signals/benchmark-snapshot.json` 不在其中、一律退回完整 verify，才踩到上述 pre-existing 紅燈。因此本次只 commit `progress.txt`（＋本條目），`benchmark-snapshot.json` 的異動留在工作目錄不 commit；內容數字已完整寫入本條目與 progress.txt 新條目，之後直接 `git add` 補 commit 即可，不是遺失資料。
 - **解除**：上方「2026-11-04：部署品質閘門修復待發布核准」條目已修好 `.work/reviews/2026-10-12-japan-crag-odo-kaigan.md`／`.work/reviews/2026-10-21-korea-crag-seoninbong.md` 的影片統計並 commit／push（`d8a65ed`），`check:crag-coverage` 恢復綠燈。`benchmark-snapshot.json` 現在可以直接補 commit，不需再等。
 
+## 2026-11-09：check:course-videos 因「查核日期 2026-10-10」過期全站紅燈，擋住所有 commit
+
+- 現象：`pnpm verify` 的 `check:course-videos` 回報 872 個問題。約 40 門 AI 課程文章的影片狀態段落寫「查核日期：2026-10-10」／「Checked: 2026-10-10」，在 2026-11-09 超過 `genericStaleAfterDays`（30 天）。另有登錄表 `scripts/config/course-videos.json` 的 11 筆 cmu-11768 項目（checkedAt 2026-10-10），也一起列入。最多的課程是 stanford-cs111／cs103、cmu-11785／07280，各 29 篇。
+- 影響：pre-commit 會退回完整 verify，任何 commit 都被擋。韓劇職人篇（`src/content/posts/film/2026-11-09-kdrama-medical-legal-workplace(.md/-en.md)`、審稿紀錄、總覽第 8 列連結、progress.txt）已完成並通過所有文章檢查，但還留在 `claude/dreamy-lovelace-mb4jv3` 的工作區，沒有 commit。
+- 為何不能直接做：要依 post-update skill「課程影片狀態」回各課程原始來源即時重查，才能更新日期。這會改到約 870 檔，屬 Tier 2 的批次改動；不能只改日期，也不能 `--no-verify`。使用者 2026-11-09 選擇自行處理。
+- 接手第一步：`pnpm -s check:course-videos` 列出清單，依課程分組重查。仍無錄影的課程更新查核日期，有新錄影的課程改嵌入影片。verify 轉綠後，補 commit 職人篇那幾個檔案。
+- **解除**：2026-11-26 合併 origin/main（main 已重查並更新查核日期，check:course-videos 通過），pending 文章可還原提交。
+
 ### Q-051 補充：另一次撞上同一紅燈（daily-digest-security routine）
 
 - 登錄：2026-11-10（來源：daily-digest-security routine 執行 `pnpm verify:staged`，暫存新文章時被 Q-051 同一個紅燈擋下；與上方 Q-051 是同一個根因，不另開新編號）
@@ -923,6 +931,11 @@
 - 為什麼現在不能做：同上方 Q-054 原始條目——`check-series-plan.mjs` 全站掃描、不限暫存範圍，`understanding-benchmarks` 系列缺規劃表這個缺口擋住**任何一次** commit，不是 daily-digest-report routine 能處理或繞過的範圍；也不能直接把 `understanding-benchmarks` 加進 baseline grandfathered 清單繞過，那是 Tier 3 禁止項目。
 - 接手第一步：同上方 Q-054 原始條目（補 `.work/series-plans/understanding-benchmarks.md` 或把該系列從 `series.ts` 移除／移入 baseline grandfathered 清單）。另外建議：鑑於今天至少 7 支 daily-digest routine（含本篇）都卡在同一紅燈、且上游 Stage 1 的暫存內容已經分散遺失在互不相通的 session 容器裡，`understanding-benchmarks` 這個缺口的修復優先度應該提高——它現在擋的不是單一系列的 commit，是整站 daily-digest 產線的出口。解除後，本次暫存的 3 個檔案可直接 `git commit` 補上，不需重做內容或重新查證。
 - 被擋下的本次產出：`src/content/posts/daily/2026-11-25-ai-agent-daily.md`、`src/content/posts/daily/2026-11-25-ai-agent-daily-en.md`、`.work/daily-log/2026-11-25/daily-digest-report.md`，皆已 `git add` 留在暫存區未 commit。
+
+## 2026-11-26：main 上草稿 cyber-verification-program-guide 讓 verify 紅燈（已最小修正）
+
+- 現象：`src/content/posts/ai/2026-11-12-cyber-verification-program-guide.md`（draft: true，另一個 session 的稿）開頭語言導覽列用 🌏 emoji（check:no-emoji 擋），而且連到不存在的 `-en` 版（check:references、check:post-quality 擋），main 本身因此紅燈。
+- 處理（使用者 2026-11-26 同意「最小修正」）：只刪掉那一行語言導覽列，內文不動。英文版寫好後，請加回 `> :globe: [English version](/posts/ai/2026-11-12-cyber-verification-program-guide-en)`。
 
 ## Q-055 「認識人體」系列：OpenStax 授權（CC BY-NC-SA）與系列登錄（原登錄為 Q-041，與 main 的 Q-041 撞號，合併時改號）
 - 狀態：使用者於 2026-10-26 回覆「同意」（同意 OpenStax CC BY-NC-SA 4.0 改寫並附授權說明、同意在 `src/utils/series.ts` 登錄）。已登錄系列；22 篇仍為 `draft: true`，上線（改 false）與 deploy 另案。

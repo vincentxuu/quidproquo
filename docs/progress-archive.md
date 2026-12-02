@@ -1,3 +1,7 @@
+## 2026-11-05 封存：2026-09-17 條目（各國影劇導讀 order 0 壓回 90 行上限）
+
+- **內容販售商業模式系列群（2026-09-17）**：母系列總覽已重寫；B2B orders 0–6、創作者平台 orders 1–7、免費內容 orders 1–8、AI 搜尋 orders 0–6 及三個子系列導讀，合計 66 個中英文章檔（33 組）均完成。交叉審稿必修已修；完成度稽核確認雙向語言連結、References、Mermaid、表格、orders 與內鏈無 blocking gap。`pnpm verify` 於整合後全綠；待使用者 review 才依 scoped paths commit／push，CUA 無可用 browser，Mermaid／手機視覺仍未取得瀏覽器證據。SSOT：`.work/content-business-series-plan.md`。
+
 ## 2026-11-24 封存：常駐型 AI agent 系列完成
 
 - **新系列：常駐型 AI agent（always-on-agents）2026-11-20**：規劃表 `.work/series-plans/always-on-agents.md`（25 篇、四條路線，使用者確認 11-20）。order 0 總覽、order 1 零件與三級階梯中英已上線；既有安全專文收為 order 18。order 2 Tasks in Gemini 中英已上線（532264753）。order 3 Meta Muse 中英已上線（總覽同步修正 Muse 開放地區）。order 4 Hark Pro 中英已上線（總覽台灣表補 Hark）。order 5 Instinct 中英已上線。order 6 Claude Duet 中英已上線。order 7 OpenAI Dots 中英已上線。order 8 Grok Bot 中英已上線（路線一完成）。order 9 Devin Bots 中英已上線（路線二開始）。order 10 Perplexity teammates 中英已上線。order 11 Microsoft Autopilot 中英已上線。order 12 Salesforce long-horizon agents 中英已上線。order 13 OpenClaw Enterprise 中英已上線（路線二完成）。order 14 自架常駐 agent 中英已上線（路線三開始）。order 15 中國的 Claw 家族中英已上線（路線三完成）。order 16 超級 app agent 中英已上線（四條路線完成）。order 17 主動過頭中英已上線，總覽「前身」一節已補。order 19 人的那一面中英已上線。order 20 怎麼評估中英已上線。order 21 常駐的錢誰出中英已上線；OpenClaw Proactive check 預設關閉的說法已修正 4 篇中英。order 22 另一端中英已上線。order 23 出事誰負責中英已上線。下一篇 order 24 從唯讀開始（最後一篇），等使用者說要寫再動；Firecrawl 額度到 12-14 重置，研究改用 Exa；新稿照全站規範用 shortcode／✓，不放 emoji；每篇動筆前照範圍卡讀一手全文。待辦：OpenClaw 03-28 系列的 heartbeat 說法已於 11-20 對照官方現行文件更新（5 組中英）。
