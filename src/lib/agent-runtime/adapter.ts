@@ -1,9 +1,14 @@
-import type { AgentRuntimeEffectiveModel, AgentRuntimeStep, AgentRuntimeUsage, RunAgentInput, RunAgentResult } from './types'
+import type { AgentRuntimeStep, AgentRuntimeUsage, RunAgentInput, RunAgentResult } from './types'
 import type { BoundRuntimeTool } from './tools'
+import type { AgentRouteController } from './route'
+import type { RouteKeyContext } from './route-keys'
 
 export interface AdapterContext {
   input: RunAgentInput
-  model: AgentRuntimeEffectiveModel
+  /** 這次執行的路由控制器（AI SDK 系、LangChain 系都經過它呼叫模型） */
+  route: AgentRouteController
+  /** 建路由控制器用的金鑰來源；cf-agents 要把它帶進 Durable Object 重建控制器 */
+  keys: Omit<RouteKeyContext, 'workersAi' | 'hasWorkersAiBinding'>
   tools: BoundRuntimeTool[]
   emit: (step: AgentRuntimeStep) => void
 }
@@ -35,6 +40,14 @@ export function contentToText(content: unknown): string {
       .join('')
   }
   return ''
+}
+
+/**
+ * 單輪模型呼叫的外層上限。單一請求的逾時（limits.stepTimeoutMs）在路由控制器裡，
+ * 逾時會換下一項；這裡只防一輪因連續備援拖過整段預算。
+ */
+export function turnTimeoutMs(limits: RunAgentInput['limits']): number {
+  return limits.deadlineMs + limits.stepTimeoutMs
 }
 
 export function withTimeout<T>(promise: Promise<T>, timeoutMs: number, describe: string): Promise<T> {

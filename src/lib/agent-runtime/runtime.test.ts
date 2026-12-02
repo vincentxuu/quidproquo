@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest'
 import { bindRuntimeTools, TOOL_BUDGET_EXHAUSTED } from './tools'
-import { resolveEffectiveModel, WORKERS_AI_SUBSTITUTE_MODEL } from './models'
 import { hasToolBudget } from './adapter'
 import { AGENT_FRAMEWORKS, parseAgentFramework, type AgentRuntimeStep, type AgentRuntimeTool } from './types'
 
@@ -48,25 +47,6 @@ describe('bindRuntimeTools', () => {
     const { tools } = bindRuntimeTools([echo], { onStep: (s) => steps.push(s) })
     await tools[0].run('not an object')
     expect(steps[0]).toMatchObject({ args: {} })
-  })
-})
-
-describe('resolveEffectiveModel', () => {
-  const scout = { provider: 'cloudflare', model: '@cf/meta/llama-4-scout-17b-16e-instruct', maxOutputTokens: 100 }
-  const openrouter = { provider: 'openrouter', model: 'x/y', maxOutputTokens: 100 }
-
-  it('keeps any route for the LangChain-based frameworks', () => {
-    for (const framework of ['native', 'langchain', 'langgraph'] as const) {
-      expect(resolveEffectiveModel(framework, openrouter)).toEqual({ provider: 'openrouter', model: 'x/y' })
-    }
-  })
-
-  it('keeps Workers AI routes and substitutes others for the createAI frameworks', () => {
-    for (const framework of ['ai-sdk', 'cf-agents', 'mastra'] as const) {
-      expect(resolveEffectiveModel(framework, scout)).toEqual({ provider: 'cloudflare', model: scout.model })
-      const substituted = resolveEffectiveModel(framework, openrouter)
-      expect(substituted).toMatchObject({ provider: 'cloudflare', model: WORKERS_AI_SUBSTITUTE_MODEL, substitutedFrom: { provider: 'openrouter', model: 'x/y' } })
-    }
   })
 })
 

@@ -1,7 +1,7 @@
 import { AIMessage, HumanMessage, SystemMessage, ToolMessage, type BaseMessage } from '@langchain/core/messages'
-import { createToolCallingChatModel, type ModelRoute } from '../../retrieval/model'
 import { WRAP_UP_INSTRUCTION } from '../types'
-import { contentToText, hasToolBudget, withTimeout, type AgentAdapter } from '../adapter'
+import { contentToText, hasToolBudget, turnTimeoutMs, withTimeout, type AgentAdapter } from '../adapter'
+import { RouteChatModel } from '../langchain-route-model'
 import { toLangChainMessages, usageFromMetadata } from './langchain'
 
 /**
@@ -12,12 +12,11 @@ import { toLangChainMessages, usageFromMetadata } from './langchain'
 
 type ChatModelLike = { invoke: (messages: BaseMessage[]) => Promise<unknown>; bindTools?: (tools: unknown[]) => unknown }
 
-export const runLangGraphAgent: AgentAdapter = async ({ input, model, tools, emit }) => {
+export const runLangGraphAgent: AgentAdapter = async ({ input, route, tools, emit }) => {
   const { StateGraph, MessagesAnnotation, START, END } = await import('@langchain/langgraph')
-  const route = { provider: model.provider, model: model.model, fallback: false } as ModelRoute
-  const chatModel = createToolCallingChatModel(input.model.maxOutputTokens, { route, apiKeys: input.apiKeys }) as ChatModelLike
-  if (typeof chatModel.bindTools !== 'function') throw new Error(`${model.provider}/${model.model} does not support tool calling`)
-  const withTools = chatModel.bindTools(
+  const routeModel = new RouteChatModel({ controller: route, maxTokens: input.maxOutputTokens, apiKeys: input.apiKeys ?? {} })
+  const chatModel = routeModel as unknown as ChatModelLike
+  const withTools = routeModel.bindTools(
     tools.map((t) => ({ type: 'function', function: { name: t.name, description: t.description, parameters: t.inputSchema } })),
   ) as ChatModelLike
   const byName = new Map(tools.map((t) => [t.name, t]))
@@ -33,7 +32,7 @@ export const runLangGraphAgent: AgentAdapter = async ({ input, model, tools, emi
     if (!allowTools) forcedFinish = true
     const prompt = [new SystemMessage(input.system), ...state.messages, ...(allowTools ? [] : [new HumanMessage(WRAP_UP_INSTRUCTION)])]
     const callStartedAt = Date.now()
-    const raw = (await withTimeout((allowTools ? withTools : chatModel).invoke(prompt), input.limits.stepTimeoutMs, `langgraph turn ${turns + 1}`)) as AIMessage
+    const raw = (await withTimeout((allowTools ? withTools : chatModel).invoke(prompt), turnTimeoutMs(input.limits), `langgraph turn ${turns + 1}`)) as AIMessage
     turns += 1
     const calls = allowTools ? (raw.tool_calls ?? []).map((c, i) => ({ id: c.id ?? `call_${turns}_${i}`, name: c.name, args: c.args ?? {} })) : []
     const stepUsage = usageFromMetadata(raw.usage_metadata)
@@ -88,7 +87,7 @@ export const runLangGraphAgent: AgentAdapter = async ({ input, model, tools, emi
     followUp: async (prompt) => {
       const response = (await withTimeout(
         chatModel.invoke([new SystemMessage(input.system), ...history, new HumanMessage(prompt)]),
-        input.limits.stepTimeoutMs,
+        turnTimeoutMs(input.limits),
         'langgraph follow-up',
       )) as AIMessage
       return { text: contentToText(response.content), usage: usageFromMetadata(response.usage_metadata) }

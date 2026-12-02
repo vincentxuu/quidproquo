@@ -17,7 +17,9 @@ const KEY_MESSAGE = /\b(401|402|429)\b|too many requests|rate.?limit|quota|unaut
 const PROVIDER_MESSAGE = /\b(408|5\d\d)\b|overloaded|unavailable|timeout|timed out|ECONNRESET|ETIMEDOUT/i
 
 export function classifyModelError(error: unknown): ModelErrorKind {
-  const { status, code } = (error ?? {}) as { status?: unknown; code?: unknown }
+  // LangChain clients put the HTTP status on `status`; AI SDK's APICallError on `statusCode`.
+  const { status: lcStatus, statusCode, code } = (error ?? {}) as { status?: unknown; statusCode?: unknown; code?: unknown }
+  const status = typeof lcStatus === 'number' ? lcStatus : statusCode
   const msg = error instanceof Error ? error.message : String(error)
   // Runcrate's free tier caps the prompt size (413): another provider can still take it.
   if (code === 'free_prompt_too_large' || msg.includes('free_prompt_too_large')) return 'provider'

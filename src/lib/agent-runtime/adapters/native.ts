@@ -1,33 +1,29 @@
 import { HumanMessage } from '@langchain/core/messages'
 import type { RagMessage } from '../../retrieval/state'
-import { createRawModel, extractReasoningText, type ChatModelResponse, type ModelRoute } from '../../retrieval/model'
+import { extractReasoningText, type ChatModelResponse } from '../../retrieval/model'
 import { runAgentLoop, type AgentModelResponse, type AgentToolHandler } from '../../conversation/engines/agent/loop'
-import { contentToText, withTimeout, type AgentAdapter } from '../adapter'
+import { contentToText, turnTimeoutMs, withTimeout, type AgentAdapter } from '../adapter'
+import { RouteChatModel } from '../langchain-route-model'
 
 /**
  * `native`：站上原本手寫的工具迴圈（runAgentLoop + LangChain 模型 bindTools）。
  * 語意與改成 runtime 之前相同：步數／工具數／時間由迴圈判斷，預算用完強制收尾。
+ * 模型是路由 chat model，每輪沿路由備援。
  */
 
 type RawToolCall = { id?: string; name: string; args?: Record<string, unknown> }
 type RawAiMessage = ChatModelResponse & { tool_calls?: RawToolCall[] }
 type BoundModel = { invoke: (messages: RagMessage[]) => Promise<unknown> }
 
-export class AgentRuntimeUnsupported extends Error {}
-
-export const runNativeAgent: AgentAdapter = async ({ input, model, tools, emit }) => {
-  const route = { provider: model.provider, model: model.model, fallback: false } as ModelRoute
-  const rawModel = createRawModel(input.model.maxOutputTokens, { route, apiKeys: input.apiKeys ?? {} })
-  if (typeof rawModel.bindTools !== 'function') {
-    throw new AgentRuntimeUnsupported(`${model.provider}/${model.model} does not support tool calling`)
-  }
-  const toolSchemas = tools.map((t) => ({ type: 'function', function: { name: t.name, description: t.description, parameters: t.inputSchema } }))
-  const withTools = rawModel.bindTools(toolSchemas) as BoundModel
-  const withoutTools = rawModel as unknown as BoundModel
+export const runNativeAgent: AgentAdapter = async ({ input, route, tools, emit }) => {
+  const routeModel = new RouteChatModel({ controller: route, maxTokens: input.maxOutputTokens, apiKeys: input.apiKeys ?? {} })
+  const toolSchemas = tools.map((t) => ({ type: 'function' as const, function: { name: t.name, description: t.description, parameters: t.inputSchema } }))
+  const withTools = routeModel.bindTools(toolSchemas) as unknown as BoundModel
+  const withoutTools = routeModel as unknown as BoundModel
 
   const invoke = async (messages: RagMessage[], options: { allowTools: boolean; turn: number }): Promise<AgentModelResponse> => {
     const bound = options.allowTools ? withTools : withoutTools
-    const raw = (await withTimeout(bound.invoke(messages), input.limits.stepTimeoutMs, `agent turn ${options.turn}`)) as RawAiMessage
+    const raw = (await withTimeout(bound.invoke(messages), turnTimeoutMs(input.limits), `agent turn ${options.turn}`)) as RawAiMessage
     const toolCalls = (raw.tool_calls ?? []).map((c, i) => ({ id: c.id ?? `call_${options.turn}_${i}`, name: c.name, args: c.args ?? {} }))
     return {
       text: contentToText(raw.content),

@@ -1,12 +1,12 @@
 import { env } from 'cloudflare:workers'
 import { WRAP_UP_INSTRUCTION, type AgentRuntimeToolCall, type AgentRuntimeUsage } from '../types'
 import { hasToolBudget, type AgentAdapter } from '../adapter'
-import { createWorkersAiModel } from './workers-ai'
+import { createAiSdkRouteModel } from './ai-sdk-route-model'
 import type { JSONSchema7 } from 'ai'
 
 /**
- * `mastra`：Mastra Agent + createTool，模型是 `createAI` 建的 AI SDK 模型物件，
- * 與 ai-sdk／cf-agents 同一個模型。
+ * `mastra`：Mastra Agent + createTool，模型是與 ai-sdk／cf-agents 相同的 AI SDK
+ * 路由模型（備援在模型層）。
  */
 
 type LooseUsage = { inputTokens?: number; outputTokens?: number } | undefined
@@ -22,15 +22,14 @@ function toolCallOf(raw: LooseToolCall, fallbackId: string): AgentRuntimeToolCal
   return { id: call.toolCallId ?? fallbackId, name: call.toolName ?? 'unknown', args: args as Record<string, unknown> }
 }
 
-export const runMastraAgent: AgentAdapter = async ({ input, model, tools, emit }) => {
+export const runMastraAgent: AgentAdapter = async ({ input, route, tools, emit }) => {
   const binding = (env as unknown as { AI?: Ai }).AI
-  if (!binding) throw new Error('Cloudflare Workers AI binding (AI) is missing')
-  const [{ Agent }, { createTool }, { jsonSchema }, languageModel] = await Promise.all([
+  const [{ Agent }, { createTool }, { jsonSchema }] = await Promise.all([
     import('@mastra/core/agent'),
     import('@mastra/core/tools'),
     import('ai'),
-    createWorkersAiModel(binding, model.model),
   ])
+  const languageModel = createAiSdkRouteModel(route, { binding })
 
   const mastraTools = Object.fromEntries(
     tools.map((t) => [
@@ -61,7 +60,7 @@ export const runMastraAgent: AgentAdapter = async ({ input, model, tools, emit }
   const messages = input.messages.map((m) => (m.role === 'user' ? { role: 'user' as const, content: m.content } : { role: 'assistant' as const, content: m.content }))
   const result = await agent.generate(messages, {
     maxSteps: input.limits.maxSteps,
-    modelSettings: { maxOutputTokens: input.model.maxOutputTokens },
+    modelSettings: { maxOutputTokens: input.maxOutputTokens },
     abortSignal: AbortSignal.timeout(input.limits.deadlineMs + input.limits.stepTimeoutMs),
     prepareStep: () => {
       stepStartedAt = Date.now()
@@ -100,7 +99,7 @@ export const runMastraAgent: AgentAdapter = async ({ input, model, tools, emit }
     followUp: async (prompt) => {
       const out = await agent.generate(
         [...messages, { role: 'assistant' as const, content: text }, { role: 'user' as const, content: prompt }],
-        { maxSteps: 1, toolChoice: 'none', modelSettings: { maxOutputTokens: input.model.maxOutputTokens } },
+        { maxSteps: 1, toolChoice: 'none', modelSettings: { maxOutputTokens: input.maxOutputTokens } },
       )
       const o = out as { text?: string; totalUsage?: LooseUsage; usage?: LooseUsage }
       return { text: o.text ?? '', usage: usageOf(o.totalUsage ?? o.usage) }

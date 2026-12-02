@@ -15,7 +15,7 @@ import { pageCacheNamespace, resolvePageContext } from '../../lib/conversation/p
 import { parseRecentTurns, recentTurnsCacheNamespace, renderRecentTurns } from '../../lib/conversation/recent-turns'
 import { isRagPipelineEngine, type GraphState, type RagRuntimeConfig } from '../../lib/retrieval/state'
 import { isAgentFramework } from '../../lib/agent-runtime/types'
-import { resolveProviderApiKeys } from '../../lib/retrieval/provider-key-store'
+import { resolveProviderKeySets } from '../../lib/retrieval/provider-key-store'
 import type { Env } from '@/lib/config/env'
 import { getSetting } from '@/lib/db/settings-store'
 import { normalizeAnswerLanguage } from '../../lib/retrieval/language'
@@ -129,7 +129,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   const traceId = crypto.randomUUID()
   const ip = clientAddress ?? request.headers.get('CF-Connecting-IP') ?? 'unknown'
   const ragConfig = await loadRagSettings()
-  const providerApiKeys = await resolveProviderApiKeys((env as unknown as Env).DB)
+  const { apiKeys: providerApiKeys, keyLists: providerKeyLists } = await resolveProviderKeySets((env as unknown as Env).DB)
   // 指定引擎只給站主（離線評測、A/B）；訪客一律走設定值，避免挑較貴的引擎
   const requestedEngine = isAdmin ? body.pipelineEngine : undefined
   if (isRagPipelineEngine(requestedEngine)) {
@@ -303,7 +303,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
               sendStep({ id, kind: 'tool', label: getStepLabel('Research'), status: 'complete', output: { count: resultsData.length, results: resultsData } })
             },
           },
-          { providerApiKeys }
+          { providerApiKeys, providerKeyLists }
         )
 
         if (ragConfig.shadowModeEnabled) {
@@ -321,7 +321,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
               onToken: () => {},
               onRelated: () => {},
             },
-            { providerApiKeys }
+            { providerApiKeys, providerKeyLists }
           )
 
           const { DB } = env as unknown as Env

@@ -6,6 +6,7 @@ import { env } from 'cloudflare:workers'
 import type { RagRuntimeConfig } from './state'
 import type { BaseMessageLike } from '@langchain/core/messages'
 import { gatelaneCapture } from '../gatelane'
+import { OPENAI_COMPATIBLE_BASE_URLS, workersAiOpenAiBaseUrl } from '../model-routes/providers'
 
 /**
  * Structural response type for chat model invocations.
@@ -158,28 +159,28 @@ export function createRawModel(
 
   if (route.provider === 'openrouter') {
     const apiKey = apiKeys.openrouter || apiKeys.OPENROUTER_API_KEY || e.OPENROUTER_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://openrouter.ai/api/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.openrouter)
   }
 
   if (route.provider === 'opencode') {
     // The deployed secret is OPENCODE_ZEN_API_KEY (shared with the agent-flow workflow).
     const apiKey = apiKeys.opencode || apiKeys.OPENCODE_API_KEY || e.OPENCODE_API_KEY || e.OPENCODE_ZEN_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://opencode.ai/zen/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.opencode)
   }
 
   if (route.provider === 'nvidia') {
     const apiKey = apiKeys.nvidia || apiKeys.NVIDIA_API_KEY || e.NVIDIA_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://integrate.api.nvidia.com/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.nvidia)
   }
 
   if (route.provider === 'runcrate') {
     const apiKey = apiKeys.runcrate || apiKeys.RUNCRATE_API_KEY || e.RUNCRATE_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://api.runcrate.ai/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.runcrate)
   }
 
   if (route.provider === 'zai') {
     const apiKey = apiKeys.zai || apiKeys.ZAI_API_KEY || e.ZAI_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://api.z.ai/api/paas/v4')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.zai)
   }
 
   if (route.provider === 'cloudflare') {
@@ -189,7 +190,7 @@ export function createRawModel(
 
   if (route.provider === 'anthropic') {
     const apiKey = apiKeys.anthropic || apiKeys.ANTHROPIC_API_KEY || e.ANTHROPIC_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://api.anthropic.com/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.anthropic)
   }
 
   throw new Error(`Unsupported provider: ${route.provider}`)
@@ -332,10 +333,6 @@ function createRawCloudflareAiModel(
   return Object.assign(textModel, {
     bindTools: (...args: Parameters<NonNullable<InvokableModel['bindTools']>>) => (toolModel.bindTools as NonNullable<InvokableModel["bindTools"]>)(...args),
   })
-}
-
-function workersAiOpenAiBaseUrl(accountId: string): string {
-  return `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(accountId)}/ai/v1`
 }
 
 /**

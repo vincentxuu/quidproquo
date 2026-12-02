@@ -14,7 +14,8 @@ import {
   withProviderKey,
   type ProviderApiKeyLists,
 } from '../../lib/retrieval/provider-key-store'
-import { classifyModelError, nextFailoverStep, routeFailureLabel } from '../../lib/agent/model-failover'
+import { callWithRouteFailover } from '../../lib/model-routes/failover'
+import { getModelRoute, withPrimaryEntry } from '../../lib/model-routes/defaults'
 import { initialState, type RagRuntimeConfig } from '../../lib/retrieval/state'
 import { listDefaultSyscalls } from '../../lib/agent/tools/register-defaults'
 import { SandboxProvider } from '../../lib/agent/runner/sandbox'
@@ -395,30 +396,6 @@ interface ModelInvokeResult {
   providerMetadata?: Record<string, unknown>
 }
 
-// Backups for when the configured model is unavailable (rate limited, overloaded, out of
-// credit). Each provider's client already retries with backoff before giving up.
-// Grouped by model: the same model on another provider comes before a different model, so a
-// provider outage or quota does not also change how the run behaves. Gemini's free quota is
-// counted per model and only Google serves it free, so another Gemini model comes first.
-// All routes are free tiers with tool calling, tested on 2026-11-27.
-const AGENT_FALLBACK_ROUTES: Array<{ provider: ModelProvider; model: string }> = [
-  { provider: 'gemini', model: 'gemini-3.8-flash' },
-  { provider: 'gemini', model: 'gemini-3.5-flash-lite' },
-  { provider: 'nvidia', model: 'nvidia/nemotron-3-ultra-550b-a55b' },
-  { provider: 'openrouter', model: 'nvidia/nemotron-3-ultra-550b-a55b:free' },
-  { provider: 'nvidia', model: 'nvidia/nemotron-3.5-super-vl-120b-a12b' },
-  { provider: 'openrouter', model: 'nvidia/nemotron-3.5-super-vl:free' },
-  { provider: 'nvidia', model: 'nvidia/nemotron-3.5-lightning-30b-a3b' },
-  { provider: 'openrouter', model: 'nvidia/nemotron-3.5-lightning:free' },
-  // One route each for providers whose free allowance is account-wide (Runcrate, Workers AI):
-  // when it runs out, every model of that provider fails the same way.
-  { provider: 'runcrate', model: 'openai/gpt-oss-120b' },
-  // Workers AI: tool calls via its OpenAI-compatible endpoint.
-  { provider: 'cloudflare', model: '@cf/meta/llama-4-scout-17b-16e-instruct' },
-  // Z.ai: only glm-4.5-flash answers reliably on the free tier; glm-4.7-flash is usually overloaded.
-  { provider: 'zai', model: 'glm-4.5-flash' },
-]
-
 interface ModelFailover {
   /** Route that last answered; a run stays on it. */
   routeIndex: number
@@ -434,38 +411,26 @@ async function invokeModelWithTools(
   toolDefs: LangChainToolDef[],
   failover: ModelFailover = { routeIndex: 0, keyIndex: 0 },
 ): Promise<ModelInvokeResult> {
+  // The configured model first, then the shared `agent-tools` route (src/lib/model-routes).
   const primary = { provider: modelConfig.defaultProvider, model: modelConfig.defaultModel }
-  const routes = [primary, ...AGENT_FALLBACK_ROUTES.filter((r) => r.provider !== primary.provider || r.model !== primary.model)]
-  const failures: string[] = []
-
+  const routes = withPrimaryEntry(getModelRoute('agent-tools'), primary)
   // A run stays on the provider that last answered: switching back mid-conversation
   // would send one provider's tool calls to another (Gemini rejects unsigned ones).
-  for (let index = failover.routeIndex; index < routes.length; index++) {
-    const route = routes[index]
-    const isStartRoute = index === failover.routeIndex
-    const keys = providerKeyList(keyLists, route.provider)
-    const keyCount = Math.max(keys.length, 1)
-    let keyIndex = isStartRoute ? Math.min(failover.keyIndex, keyCount - 1) : 0
-    while (keyIndex < keyCount) {
-      const routeKeys = keys.length > 0 ? withProviderKey(apiKeys, route.provider, keys[keyIndex]) : apiKeys
-      try {
-        const result = await invokeRoute(route, routeKeys, lcMessages, toolDefs)
-        failover.routeIndex = index
-        failover.keyIndex = keyIndex
-        return result
-      } catch (error) {
-        const msg = error instanceof Error ? error.message : String(error)
-        const label = routeFailureLabel(route.provider, route.model, keyIndex)
-        failures.push(`${label}: ${msg}`)
-        const step = nextFailoverStep(classifyModelError(error), { keyIndex, keyCount, isStartRoute })
-        if (step === 'throw') throw error
-        console.warn(`[agent] ${label} unavailable, trying ${step === 'next-key' ? 'next key' : 'next provider'}`, msg.slice(0, 200))
-        if (step === 'next-route') break
-        keyIndex++
-      }
-    }
-  }
-  throw new Error(`all providers failed: ${failures.join(' | ')}`)
+  const state = { entryIndex: failover.routeIndex, keyIndex: failover.keyIndex }
+  const { value } = await callWithRouteFailover({
+    entries: routes,
+    state,
+    keysFor: (route) => providerKeyList(keyLists, route.provider),
+    attempt: ({ entry, key }) => invokeRoute(entry, key !== undefined ? withProviderKey(apiKeys, entry.provider, key) : apiKeys, lcMessages, toolDefs),
+    onFailure: ({ label, step, error }) => {
+      if (step === 'throw') return
+      const msg = error instanceof Error ? error.message : String(error)
+      console.warn(`[agent] ${label} unavailable, trying ${step === 'next-key' ? 'next key' : 'next provider'}`, msg.slice(0, 200))
+    },
+  })
+  failover.routeIndex = state.entryIndex
+  failover.keyIndex = state.keyIndex
+  return value
 }
 
 async function invokeRoute(

@@ -16,7 +16,8 @@ import { searchBlogPosts } from '../../../retrieval/tools/search-posts'
 import { getPostDetailMarkdown } from '../../../tool-registry/definitions/get-post-detail'
 import { countUniquePostResults, dedupePostResultsByDocument, formatSearchExcerpt } from '../../../retrieval/search-result-format'
 import { normalizeAnswerLanguage } from '../../../retrieval/language'
-import { runAgent, resolveEffectiveModel, type AgentRuntimeStep, type AgentRuntimeTool, type AgentToolOutput } from '../../../agent-runtime'
+import { runAgent, type AgentRuntimeStep, type AgentRuntimeTool, type AgentToolOutput, type RunAgentResult } from '../../../agent-runtime'
+import { getModelRoute, withPrimaryEntry, type ModelRouteEntry } from '../../../model-routes/defaults'
 import { runLangGraphQuery } from '../langgraph/query'
 import type { RagLifecycleInput, RagLifecycleOutput } from '../contract'
 import { buildFirstUserMessage } from './loop'
@@ -26,8 +27,9 @@ import { buildAgentSystemPrompt } from './prompt'
  * Ask AI 的 agent 引擎：Planner 做意圖／語言／離題把關（程式控制），
  * 之後由單一 agent 自己決定搜幾次、讀哪篇全文、何時作答；
  * 程式負責步數、時間、引用檢查與備援。工具迴圈交給 agent runtime，
- * 框架由全站設定 agent_framework 決定（預設 native，即原本手寫的迴圈）。
- * native 硬失敗（模型不支援工具、迴圈丟例外、收尾仍無文字）就退回 langgraph
+ * 框架由全站設定 agent_framework 決定（預設 native，即原本手寫的迴圈）；
+ * 模型走共用路由 `agent-tools`（後台 rag_stage_overrides.agent 有設就排第一）。
+ * native 硬失敗（整條路由都失敗、迴圈丟例外、收尾仍無文字）就退回 langgraph
  * 固定 pipeline；其他框架是實驗用，失敗直接丟例外，不換引擎。
  */
 
@@ -54,6 +56,34 @@ const GET_POST_DETAIL_SCHEMA: AgentRuntimeTool['inputSchema'] = {
   type: 'object',
   required: ['slug'],
   properties: { slug: { type: 'string', description: 'Post slug, e.g. "ai/2024-01-15-rag-intro"' } },
+}
+
+const AGENT_ROUTE_NAME = 'agent-tools'
+
+/**
+ * agent 引擎的模型路由：共用路由 `agent-tools`；後台對 agent 階段設了覆寫
+ * （rag_stage_overrides.agent）就把它排第一，其後接路由（去重）。
+ */
+export function resolveAgentRoute(config: GraphState['config']): ModelRouteEntry[] {
+  const override = config.stageOverrides?.agent
+  const primary = override && (override.provider || override.model) ? resolveModelRoute(config, 'agent') : null
+  return withPrimaryEntry(getModelRoute(AGENT_ROUTE_NAME), primary ? { provider: primary.provider, model: primary.model } : null)
+}
+
+/** trace 用：哪個項目回答、送了幾個請求、跳過哪些與原因。 */
+function routeTraceMetadata(loop: Pick<RunAgentResult, 'model' | 'route'>): Record<string, unknown> {
+  const skippedReasons: Record<string, number> = {}
+  for (const skip of loop.route.skipped) skippedReasons[skip.reason] = (skippedReasons[skip.reason] ?? 0) + 1
+  return {
+    route: loop.route.name,
+    model: loop.model ? `${loop.model.provider}/${loop.model.model}` : null,
+    route_entry: loop.model?.entryIndex ?? null,
+    model_calls: loop.route.calls,
+    model_attempts: loop.route.attempts,
+    route_skipped: loop.route.skipped.length,
+    route_skipped_reasons: skippedReasons,
+    route_skips: loop.route.skipped.slice(0, 20).map((s) => ({ provider: s.provider, model: s.model, reason: s.reason, ...(s.message ? { message: s.message } : {}) })),
+  }
 }
 
 function postUrl(slug: string): string {
@@ -181,16 +211,24 @@ export async function runAgentQuery(input: RagLifecycleInput, callbacks: Pipelin
   ]
 
   const framework = config.agentFramework ?? 'native'
-  const route = resolveModelRoute(config, 'agent')
-  const requestedModel = { provider: route.provider, model: route.model, maxOutputTokens: AGENT_MAX_OUTPUT_TOKENS }
-  const effectiveModel = resolveEffectiveModel(framework, requestedModel)
+  const route = { name: AGENT_ROUTE_NAME, entries: resolveAgentRoute(config) }
 
   const onStep = (step: AgentRuntimeStep) => {
     if (step.type === 'model') {
       const stage = step.final ? 'writer' : 'agent_turn'
-      state.model_usage.push({ stage: 'agent', provider: effectiveModel.provider, model: effectiveModel.model, fallback: false, ...(step.reasoning ? { reasoning: step.reasoning } : {}) })
+      const answered = step.answeredBy
+      state.model_usage.push({
+        stage: 'agent',
+        provider: answered?.provider ?? 'unknown',
+        model: answered?.model ?? 'unknown',
+        fallback: (answered?.entryIndex ?? 0) > 0,
+        ...(step.reasoning ? { reasoning: step.reasoning } : {}),
+      })
       forwardReasoning(step.final ? 'writer' : 'agent', step.reasoning)
-      record(stage, Date.now() - step.durationMs, step.final ? `${step.text.length} chars` : `${step.toolCalls.length} tool calls`, { turn: step.turn })
+      record(stage, Date.now() - step.durationMs, step.final ? `${step.text.length} chars` : `${step.toolCalls.length} tool calls`, {
+        turn: step.turn,
+        ...(answered ? { model: `${answered.provider}/${answered.model}` } : {}),
+      })
       if (!step.final) callbacks.onStep('Agent', { turn: step.turn, tool_calls: step.toolCalls.map((c) => c.name) })
       return
     }
@@ -202,12 +240,14 @@ export async function runAgentQuery(input: RagLifecycleInput, callbacks: Pipelin
   const loopStartedAt = Date.now()
   const loop = await runAgent({
     framework,
-    model: requestedModel,
+    route,
+    maxOutputTokens: AGENT_MAX_OUTPUT_TOKENS,
     system: buildAgentSystemPrompt(state, AGENT_LIMITS),
     messages: [{ role: 'user', content: buildFirstUserMessage({ question: input.message, conversationSummary: input.conversationSummary, recentTurns: input.recentTurns }) }],
     tools,
     limits: { maxSteps: AGENT_LIMITS.maxTurns, maxToolCalls: AGENT_LIMITS.maxToolCalls, deadlineMs: AGENT_LIMITS.deadlineMs, stepTimeoutMs: AGENT_LIMITS.invokeTimeoutMs },
     apiKeys,
+    keyLists: input.providerKeyLists,
     instanceName: state.thread_id,
     onStep,
   })
@@ -219,7 +259,8 @@ export async function runAgentQuery(input: RagLifecycleInput, callbacks: Pipelin
     tool_calls: loop.toolCallCount,
     forced_finish: loop.forcedFinish,
     unique_posts: countUniquePostResults(state.search_results),
-    ...(framework === 'native' ? {} : { framework, model: `${effectiveModel.provider}/${effectiveModel.model}`, model_substituted_from: effectiveModel.substitutedFrom }),
+    framework,
+    ...routeTraceMetadata(loop),
   })
 
   if (!loop.text) {
@@ -284,8 +325,8 @@ export async function runAgentQuery(input: RagLifecycleInput, callbacks: Pipelin
       events,
       metadata: {
         total_ms: Date.now() - startedAt,
-        route: `${route.provider}/${route.model}`,
-        ...(framework === 'native' ? {} : { framework, model: `${effectiveModel.provider}/${effectiveModel.model}`, model_substituted_from: effectiveModel.substitutedFrom }),
+        framework,
+        ...routeTraceMetadata(loop),
       },
     },
   }

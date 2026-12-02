@@ -64,6 +64,8 @@
     "rag:trace-retention:dry-run": "RAG_TRACE_RETENTION_DRY_RUN=1 node scripts/rag-trace-retention.mjs"
   },
   "dependencies": {
+    "@ai-sdk/google": "4.0.57",
+    "@ai-sdk/openai-compatible": "3.0.40",
     "@ai-sdk/react": "^4.0.87",
     "@assistant-ui/react": "^0.15.17",
     "@astrojs/cloudflare": "^14.4.9",

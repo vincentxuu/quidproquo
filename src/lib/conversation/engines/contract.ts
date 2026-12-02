@@ -1,5 +1,6 @@
 import type { PipelineCallbacks, GraphState, NativeTrace } from '../../retrieval/state'
 import type { ProviderApiKeys } from '../../retrieval/model'
+import type { ProviderApiKeyLists } from '../../retrieval/provider-key-store'
 
 export type RagPipelineEngine = GraphState['config']['pipelineEngine']
 export type RagEvaluationSummary = {
@@ -26,6 +27,8 @@ export interface RagLifecycleInput {
   pageContext?: GraphState['page_context']
   config: GraphState['config']
   providerApiKeys?: ProviderApiKeys
+  /** 每個 provider 的多把金鑰（agent 引擎的模型路由會輪換）；沒給就只用 providerApiKeys */
+  providerKeyLists?: ProviderApiKeyLists
   indexProfile?: {
     sourceFilters?: Array<'posts' | 'docs'>
     offset?: number

@@ -6,6 +6,10 @@
  * 讓 Worker 啟動時不必評估它們。
  */
 
+import type { ModelRouteEntry } from '../model-routes/defaults'
+import type { RouteFailoverSkip } from '../model-routes/failover'
+import type { ProviderApiKeyLists } from '../retrieval/provider-key-store'
+
 /** 可切換的工具迴圈實作。`native` 是站上原本手寫的迴圈，也是預設值。 */
 export const AGENT_FRAMEWORKS = ['native', 'ai-sdk', 'cf-agents', 'mastra', 'langchain', 'langgraph'] as const
 export type AgentFramework = (typeof AGENT_FRAMEWORKS)[number]
@@ -22,18 +26,30 @@ export function parseAgentFramework(value: unknown, fallback: AgentFramework = D
   return isAgentFramework(value) ? value : fallback
 }
 
-/** 呼叫端要的模型（通常來自既有路由設定），adapter 依框架能力決定實際用哪個。 */
-export interface AgentRuntimeModel {
-  provider: string
-  model: string
-  maxOutputTokens: number
+/** 模型路由：有序清單，第一項是首選，之後是備援（見 src/lib/model-routes）。 */
+export interface AgentRuntimeRoute {
+  /** 路由名稱，記進 trace，例如 `agent-tools` */
+  name: string
+  entries: ModelRouteEntry[]
 }
 
-/** 實際跑的模型；`substitutedFrom` 有值代表框架不支援原路由而改用了替代模型。 */
-export interface AgentRuntimeEffectiveModel {
+/** 實際回答的路由項目 */
+export interface AgentRuntimeModelRef {
   provider: string
   model: string
-  substitutedFrom?: { provider: string; model: string; reason: string }
+  /** 在路由裡的位置；0 是首選 */
+  entryIndex: number
+}
+
+/** 一次執行的路由紀錄：誰回答、送了幾個請求、跳過哪些項目與原因 */
+export interface AgentRuntimeRouteReport {
+  name: string
+  answeredBy: AgentRuntimeModelRef | null
+  /** 模型呼叫次數（每輪一次） */
+  calls: number
+  /** 實際送出的請求數（含失敗與換金鑰） */
+  attempts: number
+  skipped: RouteFailoverSkip[]
 }
 
 export interface AgentToolOutput {
@@ -93,6 +109,8 @@ export type AgentRuntimeStep =
       /** 這一輪沒有工具呼叫（框架判定為收尾） */
       final: boolean
       reasoning?: string
+      /** 這一輪實際回答的路由項目 */
+      answeredBy?: AgentRuntimeModelRef
     }
   | {
       type: 'tool'
@@ -107,13 +125,19 @@ export type AgentRuntimeStep =
 
 export interface RunAgentInput {
   framework: AgentFramework
-  model: AgentRuntimeModel
+  /** 模型路由；每次模型呼叫沿著它備援，一段執行黏在最後回答的項目上 */
+  route: AgentRuntimeRoute
+  maxOutputTokens: number
   system: string
   messages: AgentRuntimeMessage[]
   tools: AgentRuntimeTool[]
   limits: AgentRuntimeLimits
-  /** 後台存的 provider 金鑰（native 用；其他框架目前只走 Workers AI binding） */
+  /** provider 金鑰（各 secret 的第一把）；沒有金鑰的 provider 會被跳過 */
   apiKeys?: Partial<Record<string, string>>
+  /** 每個 secret 的多把金鑰（provider-key-store）；有給才輪換 */
+  keyLists?: ProviderApiKeyLists
+  /** 單次模型呼叫最多送出幾個請求（含換金鑰），預設 6 */
+  maxModelAttempts?: number
   /** 每完成一次模型呼叫或工具呼叫就通知一次 */
   onStep?: (step: AgentRuntimeStep) => void
   /** cf-agents：Durable Object 實例名稱（同一段對話用同一個）。沒給就每次新開。 */
@@ -122,7 +146,9 @@ export interface RunAgentInput {
 
 export interface RunAgentResult {
   framework: AgentFramework
-  model: AgentRuntimeEffectiveModel
+  /** 最後回答的路由項目；沒有任何模型回答時為 null */
+  model: AgentRuntimeModelRef | null
+  route: AgentRuntimeRouteReport
   text: string
   steps: AgentRuntimeStep[]
   usage: AgentRuntimeUsage
