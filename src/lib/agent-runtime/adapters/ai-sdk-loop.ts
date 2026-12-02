@@ -3,7 +3,8 @@ import { WRAP_UP_INSTRUCTION, type AgentRuntimeLimits, type AgentRuntimeMessage,
 import { hasToolBudget } from '../adapter'
 
 /**
- * AI SDK 的工具迴圈（generateText + tools + stopWhen + prepareStep）。
+ * AI SDK 的工具迴圈（generateText + tools + stopWhen + prepareStep）。模型是
+ * ai-sdk-route-model 的路由模型，備援在模型層，迴圈本身不知道。
  * ai-sdk adapter 在 Worker 裡跑它，cf-agents adapter 在 Agent Durable Object 裡跑它；
  * 兩邊只差在由誰執行，所以共用這一份。只能在 adapter 的 dynamic import 路徑上引用。
  */
@@ -71,7 +72,9 @@ export async function runAiSdkLoop(model: LanguageModel, spec: AiSdkLoopSpec): P
     tools,
     maxOutputTokens: spec.maxOutputTokens,
     stopWhen: isStepCount(spec.limits.maxSteps),
-    timeout: { stepMs: spec.limits.stepTimeoutMs, totalMs: spec.limits.deadlineMs + spec.limits.stepTimeoutMs },
+    // 單一請求逾時與重試交給路由模型（逾時換下一項）；這裡只留整段上限，不讓 AI SDK 自己重試
+    maxRetries: 0,
+    timeout: { totalMs: spec.limits.deadlineMs + spec.limits.stepTimeoutMs },
     prepareStep: () => {
       if (hasToolBudget({ turns, toolCalls, elapsedMs: Date.now() - startedAt }, spec.limits)) return undefined
       forcedFinish = true
@@ -122,7 +125,8 @@ export async function runAiSdkFollowUp(model: LanguageModel, spec: AiSdkFollowUp
     system: spec.system,
     messages,
     maxOutputTokens: spec.maxOutputTokens,
-    timeout: { stepMs: spec.stepTimeoutMs },
+    // 逾時由路由模型逐請求處理（stepTimeoutMs），這裡不再另設 step 上限，否則第一個請求逾時就整個中止
+    maxRetries: 0,
   })
   return { text: result.text, usage: usageOf(result.totalUsage) }
 }

@@ -1,20 +1,19 @@
 import { env } from 'cloudflare:workers'
 import type { AgentAdapter } from '../adapter'
-import { asAiSdkModel, createWorkersAiModel } from './workers-ai'
+import { createAiSdkRouteModel } from './ai-sdk-route-model'
 import { runAiSdkFollowUp, runAiSdkLoop } from './ai-sdk-loop'
 
 /** `ai-sdk`：Vercel AI SDK 的 generateText 工具迴圈，在目前的 Worker 請求裡執行。 */
-export const runAiSdkAgent: AgentAdapter = async ({ input, model, tools, emit }) => {
+export const runAiSdkAgent: AgentAdapter = async ({ input, route, tools, emit }) => {
   const binding = (env as unknown as { AI?: Ai }).AI
-  if (!binding) throw new Error('Cloudflare Workers AI binding (AI) is missing')
-  const languageModel = asAiSdkModel(await createWorkersAiModel(binding, model.model))
+  const languageModel = createAiSdkRouteModel(route, { binding })
 
   const loop = await runAiSdkLoop(languageModel, {
     system: input.system,
     messages: input.messages,
     tools,
     limits: input.limits,
-    maxOutputTokens: input.model.maxOutputTokens,
+    maxOutputTokens: input.maxOutputTokens,
     onStep: emit,
   })
 
@@ -29,7 +28,7 @@ export const runAiSdkAgent: AgentAdapter = async ({ input, model, tools, emit })
         messages: input.messages,
         responseMessages: loop.responseMessages,
         prompt,
-        maxOutputTokens: input.model.maxOutputTokens,
+        maxOutputTokens: input.maxOutputTokens,
         stepTimeoutMs: input.limits.stepTimeoutMs,
       }),
   }
