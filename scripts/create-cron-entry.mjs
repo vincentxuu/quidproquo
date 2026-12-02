@@ -261,6 +261,9 @@ if (existsSync(SERVER_WRANGLER)) {
   // upload limit and fail the deploy (code 10021), so keep the pre-4.150 behaviour.
   wranglerConfig.upload_source_maps = false
   wranglerConfig.no_bundle = false
+  // Worker 會把自己的原始碼留在 isolate 記憶體裡（128 MB 上限），壓縮後約小一半，留給請求的記憶體較多。
+  // keep_names 預設為 true，constructor.name 與錯誤名稱不受影響。
+  wranglerConfig.minify = true
   wranglerConfig.rules = [
     { type: 'ESModule', globs: ['**/*.js', '**/*.mjs', '**/*.ts'] },
   ]
