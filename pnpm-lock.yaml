@@ -13,13 +13,13 @@ importers:
     dependencies:
       '@ai-sdk/google':
         specifier: 4.0.57
-        version: 4.0.57(zod@4.3.6)
+        version: 4.0.57(zod@4.6.7)
       '@ai-sdk/openai-compatible':
         specifier: 3.0.40
-        version: 3.0.40(zod@4.3.6)
+        version: 3.0.40(zod@4.6.7)
       '@ai-sdk/react':
         specifier: ^4.0.87
-        version: 4.0.87(react@19.2.5)(zod@4.3.6)
+        version: 4.0.87(react@19.2.5)(zod@4.6.7)
       '@assistant-ui/react':
         specifier: ^0.15.17
         version: 0.15.17(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(use-sync-external-store@1.6.0(react@19.2.5))
@@ -46,19 +46,19 @@ importers:
         version: 0.1.0
       '@langchain/core':
         specifier: ^1.5.1
-        version: 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
+        version: 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
       '@langchain/google-genai':
         specifier: ^2.3.7
-        version: 2.3.7(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))
+        version: 2.3.7(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))
       '@langchain/langgraph':
         specifier: ^1.7.5
-        version: 1.7.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(zod@4.3.6)
+        version: 1.7.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(zod@4.6.7)
       '@langchain/openai':
         specifier: ^1.8.5
-        version: 1.8.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(undici@8.13.1)(ws@8.23.1)
+        version: 1.8.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(undici@8.13.1)(ws@8.23.1)
       '@mastra/core':
         specifier: ^1.86.0
-        version: 1.86.0(@opentelemetry/api@1.10.0)(ai@7.0.84(zod@4.3.6))(zod@4.3.6)
+        version: 1.86.0(@opentelemetry/api@1.10.0)(ai@7.0.84(zod@4.6.7))(zod@4.6.7)
       '@playwright/test':
         specifier: ^1.58.2
         version: 1.58.2
@@ -88,16 +88,16 @@ importers:
         version: 12.10.2(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       agents:
         specifier: ^0.34.1
-        version: 0.34.1(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.87(react@19.2.5)(zod@4.3.6))(@babel/core@7.29.0)(@babel/runtime@7.29.7)(@modelcontextprotocol/client@2.4.0)(ai@7.0.84(zod@4.3.6))(chat@4.45.0(ai@7.0.84(zod@4.3.6))(zod@4.3.6))(react@19.2.5)(rolldown@1.3.3)(vite@8.3.8(@types/node@25.4.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.0))(zod@4.3.6)
+        version: 0.34.1(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.87(react@19.2.5)(zod@4.6.7))(@babel/core@7.29.0)(@babel/runtime@7.29.7)(@modelcontextprotocol/client@2.4.0)(ai@7.0.84(zod@4.6.7))(chat@4.45.0(ai@7.0.84(zod@4.6.7))(zod@4.6.7))(react@19.2.5)(rolldown@1.3.3)(vite@8.3.8(@types/node@25.4.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.0))(zod@4.6.7)
       ai:
         specifier: ^7.0.84
-        version: 7.0.84(zod@4.3.6)
+        version: 7.0.84(zod@4.6.7)
       astro:
         specifier: ^7.4.13
         version: 7.4.13(@astrojs/markdown-remark@7.3.10)(@types/node@25.4.0)(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.0)
       chat:
         specifier: ^4.45.0
-        version: 4.45.0(ai@7.0.84(zod@4.3.6))(zod@4.3.6)
+        version: 4.45.0(ai@7.0.84(zod@4.6.7))(zod@4.6.7)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -118,7 +118,7 @@ importers:
         version: 0.16.47
       langchain:
         specifier: ^1.6.8
-        version: 1.6.8(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(ws@8.23.1)
+        version: 1.6.8(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(ws@8.23.1)
       langfuse:
         specifier: ^3.38.20
         version: 3.38.20
@@ -192,8 +192,8 @@ importers:
         specifier: ^2.9.0
         version: 2.9.0
       zod:
-        specifier: ^4.3.6
-        version: 4.3.6
+        specifier: ^4.6.7
+        version: 4.6.7
     devDependencies:
       '@astrojs/check':
         specifier: ^0.9.12
@@ -7037,12 +7037,6 @@ packages:
   zod-from-json-schema@0.5.2:
     resolution: {integrity: sha512-/dNaicfdhJTOuUd4RImbLUE2g5yrSzzDjI/S6C2vO2ecAGZzn9UcRVgtyLSnENSmAOBRiSpUdzDS6fDWX3Z35g==}
 
-  zod@4.3.6:
-    resolution: {integrity: sha512-rftlrkhHZOcjDwkGlnUtZZkvaPHCsDATp4pGpuOOMDaTdDDXF91wuVDJoWoPsKX/3YPQ5fHuF3STjcYyKr+Qhg==}
-
-  zod@4.5.2:
-    resolution: {integrity: sha512-XkYXCol10+ba/6F/cueWV+TezUeOqXW0hdeJt5CdXjTYeAgAQg5N03RQdJ80mhfFE72+pblvYMW4wy2Qp4Qbrg==}
-
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
@@ -7093,57 +7087,57 @@ snapshots:
       jose: 6.2.19
       uuid: 11.1.1
 
-  '@ai-sdk/gateway@4.0.68(zod@4.3.6)':
+  '@ai-sdk/gateway@4.0.68(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.8
-      '@ai-sdk/provider-utils': 5.0.33(zod@4.3.6)
+      '@ai-sdk/provider-utils': 5.0.33(zod@4.6.7)
       '@vercel/oidc': 3.2.0
-      zod: 4.3.6
+      zod: 4.6.7
 
-  '@ai-sdk/google@4.0.57(zod@4.3.6)':
+  '@ai-sdk/google@4.0.57(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.8
-      '@ai-sdk/provider-utils': 5.0.33(zod@4.3.6)
-      zod: 4.3.6
+      '@ai-sdk/provider-utils': 5.0.33(zod@4.6.7)
+      zod: 4.6.7
 
-  '@ai-sdk/mcp@2.0.40(zod@4.3.6)':
+  '@ai-sdk/mcp@2.0.40(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.8
-      '@ai-sdk/provider-utils': 5.0.33(zod@4.3.6)
+      '@ai-sdk/provider-utils': 5.0.33(zod@4.6.7)
       cross-spawn: 7.0.6
       pkce-challenge: 5.0.1
-      zod: 4.3.6
+      zod: 4.6.7
 
-  '@ai-sdk/openai-compatible@3.0.40(zod@4.3.6)':
+  '@ai-sdk/openai-compatible@3.0.40(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.8
-      '@ai-sdk/provider-utils': 5.0.33(zod@4.3.6)
-      zod: 4.3.6
+      '@ai-sdk/provider-utils': 5.0.33(zod@4.6.7)
+      zod: 4.6.7
 
-  '@ai-sdk/provider-utils@4.0.66(zod@4.3.6)':
+  '@ai-sdk/provider-utils@4.0.66(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 3.0.19
       '@standard-schema/spec': 1.1.0
       eventsource-parser: 3.1.1
       undici: 6.29.1
-      zod: 4.3.6
+      zod: 4.6.7
 
-  '@ai-sdk/provider-utils@5.0.33(zod@4.3.6)':
+  '@ai-sdk/provider-utils@5.0.33(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.8
       '@standard-schema/spec': 1.1.0
       '@workflow/serde': 4.1.0
       eventsource-parser: 3.1.1
       undici: 7.30.2
-      zod: 4.3.6
+      zod: 4.6.7
 
-  '@ai-sdk/provider-utils@5.0.81(zod@4.3.6)':
+  '@ai-sdk/provider-utils@5.0.81(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.38
       '@standard-schema/spec': 1.1.0
       '@workflow/serde': 4.1.0
       eventsource-parser: 3.1.1
-      zod: 4.3.6
+      zod: 4.6.7
 
   '@ai-sdk/provider@2.0.5':
     dependencies:
@@ -7161,12 +7155,12 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
 
-  '@ai-sdk/react@4.0.87(react@19.2.5)(zod@4.3.6)':
+  '@ai-sdk/react@4.0.87(react@19.2.5)(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/mcp': 2.0.40(zod@4.3.6)
+      '@ai-sdk/mcp': 2.0.40(zod@4.6.7)
       '@ai-sdk/provider': 4.0.8
-      '@ai-sdk/provider-utils': 5.0.33(zod@4.3.6)
-      ai: 7.0.84(zod@4.3.6)
+      '@ai-sdk/provider-utils': 5.0.33(zod@4.6.7)
+      ai: 7.0.84(zod@4.6.7)
       react: 19.2.5
       swr: 2.5.1(react@19.2.5)
       throttleit: 2.1.0
@@ -7205,7 +7199,7 @@ snapshots:
       react-dom: 19.2.5(react@19.2.5)
       react-textarea-autosize: 8.5.9(@types/react@19.2.14)(react@19.2.5)
       safe-content-frame: 0.0.28
-      zod: 4.5.2
+      zod: 4.6.7
       zustand: 5.0.15(@types/react@19.2.14)(react@19.2.5)(use-sync-external-store@1.6.0(react@19.2.5))
     optionalDependencies:
       '@types/react': 19.2.14
@@ -7447,7 +7441,7 @@ snapshots:
     dependencies:
       fast-xml-parser: 5.11.1
       piccolore: 0.1.3
-      zod: 4.5.2
+      zod: 4.6.7
 
   '@astrojs/runtime@0.1.2':
     dependencies:
@@ -8346,12 +8340,12 @@ snapshots:
 
   '@lanefoundry/gatelane-sdk@0.1.0': {}
 
-  '@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)':
+  '@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)':
     dependencies:
       '@cfworker/json-schema': 4.1.7
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
-      langsmith: 0.14.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
+      langsmith: 0.14.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
       mustache: 4.2.0
       p-queue: 6.6.2
       zod: 4.6.7
@@ -8362,18 +8356,18 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/google-genai@2.3.7(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))':
+  '@langchain/google-genai@2.3.7(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))':
     dependencies:
       '@google/generative-ai': 0.24.1
-      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
+      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
 
-  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))':
+  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))':
     dependencies:
-      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
+      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
 
-  '@langchain/langgraph-sdk@1.17.0(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
+  '@langchain/langgraph-sdk@1.17.0(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
     dependencies:
-      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
+      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
       '@langchain/protocol': 0.0.21
       '@types/json-schema': 7.0.15
       p-queue: 9.1.0
@@ -8382,23 +8376,11 @@ snapshots:
       react: 19.2.5
       react-dom: 19.2.5(react@19.2.5)
 
-  '@langchain/langgraph@1.7.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(zod@4.3.6)':
+  '@langchain/langgraph@1.7.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(zod@4.6.7)':
     dependencies:
-      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))
-      '@langchain/langgraph-sdk': 1.17.0(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
-      '@langchain/protocol': 0.0.21
-      '@standard-schema/spec': 1.1.0
-      zod: 4.3.6
-    transitivePeerDependencies:
-      - react
-      - react-dom
-
-  '@langchain/langgraph@1.7.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(zod@4.6.7)':
-    dependencies:
-      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))
-      '@langchain/langgraph-sdk': 1.17.0(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
+      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))
+      '@langchain/langgraph-sdk': 1.17.0(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@langchain/protocol': 0.0.21
       '@standard-schema/spec': 1.1.0
       zod: 4.6.7
@@ -8406,9 +8388,9 @@ snapshots:
       - react
       - react-dom
 
-  '@langchain/openai@1.8.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(undici@8.13.1)(ws@8.23.1)':
+  '@langchain/openai@1.8.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(undici@8.13.1)(ws@8.23.1)':
     dependencies:
-      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
+      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
       js-tiktoken: 1.0.21
       openai: 7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7)
       zod: 4.6.7
@@ -8428,26 +8410,26 @@ snapshots:
     dependencies:
       '@lukeed/csprng': 1.1.0
 
-  '@mastra/core@1.86.0(@opentelemetry/api@1.10.0)(ai@7.0.84(zod@4.3.6))(zod@4.3.6)':
+  '@mastra/core@1.86.0(@opentelemetry/api@1.10.0)(ai@7.0.84(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@a2a-js/sdk-v0_3': '@a2a-js/sdk@0.3.14'
       '@a2a-js/sdk-v1': '@a2a-js/sdk@1.0.1'
-      '@ai-sdk/provider-utils-v6': '@ai-sdk/provider-utils@4.0.66(zod@4.3.6)'
-      '@ai-sdk/provider-utils-v7': '@ai-sdk/provider-utils@5.0.81(zod@4.3.6)'
+      '@ai-sdk/provider-utils-v6': '@ai-sdk/provider-utils@4.0.66(zod@4.6.7)'
+      '@ai-sdk/provider-utils-v7': '@ai-sdk/provider-utils@5.0.81(zod@4.6.7)'
       '@ai-sdk/provider-v5': '@ai-sdk/provider@2.0.5'
       '@ai-sdk/provider-v6': '@ai-sdk/provider@3.0.19'
       '@ai-sdk/provider-v7': '@ai-sdk/provider@4.0.38'
       '@isaacs/ttlcache': 2.1.5
       '@lukeed/uuid': 2.0.1
-      '@mastra/schema-compat': 1.4.1(zod@4.3.6)
+      '@mastra/schema-compat': 1.4.1(zod@4.6.7)
       '@standard-schema/spec': 1.1.0
-      chat: 4.45.0(ai@7.0.84(zod@4.3.6))(zod@4.3.6)
+      chat: 4.45.0(ai@7.0.84(zod@4.6.7))(zod@4.6.7)
       croner: 10.0.1
       dotenv: 17.4.2
       execa: 9.6.1
       fastq: 1.20.3
       hono: 4.13.23
-      hono-openapi: 1.6.0(hono@4.13.23)(zod@4.3.6)
+      hono-openapi: 1.6.0(hono@4.13.23)(zod@4.6.7)
       ignore: 7.0.17
       jpeg-js: 0.4.4
       json-schema: 0.4.0
@@ -8460,7 +8442,7 @@ snapshots:
       ws: 8.23.1
       xxhash-wasm: 1.1.0
       yaml: 2.9.1
-      zod: 4.3.6
+      zod: 4.6.7
     transitivePeerDependencies:
       - '@bufbuild/protobuf'
       - '@grpc/grpc-js'
@@ -8482,10 +8464,10 @@ snapshots:
       - zod-openapi
       - zod-to-json-schema
 
-  '@mastra/schema-compat@1.4.1(zod@4.3.6)':
+  '@mastra/schema-compat@1.4.1(zod@4.6.7)':
     dependencies:
       json-schema-to-zod: 2.8.1
-      zod: 4.3.6
+      zod: 4.6.7
       zod-from-json-schema: 0.5.2
 
   '@mdx-js/mdx@3.1.1':
@@ -9808,21 +9790,21 @@ snapshots:
 
   '@speed-highlight/core@1.2.14': {}
 
-  '@standard-community/standard-json@0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.3.6)':
+  '@standard-community/standard-json@0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.6.7)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       '@types/json-schema': 7.0.15
       quansync: 0.2.11
     optionalDependencies:
-      zod: 4.3.6
+      zod: 4.6.7
 
-  '@standard-community/standard-openapi@0.2.12(@standard-community/standard-json@0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.3.6))(@standard-schema/spec@1.1.0)(openapi-types@12.1.3)(zod@4.3.6)':
+  '@standard-community/standard-openapi@0.2.12(@standard-community/standard-json@0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.6.7))(@standard-schema/spec@1.1.0)(openapi-types@12.1.3)(zod@4.6.7)':
     dependencies:
-      '@standard-community/standard-json': 0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.3.6)
+      '@standard-community/standard-json': 0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.6.7)
       '@standard-schema/spec': 1.1.0
       openapi-types: 12.1.3
     optionalDependencies:
-      zod: 4.3.6
+      zod: 4.6.7
 
   '@standard-schema/spec@1.1.0': {}
 
@@ -10328,7 +10310,7 @@ snapshots:
     dependencies:
       humanize-ms: 1.2.1
 
-  agents@0.34.1(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.87(react@19.2.5)(zod@4.3.6))(@babel/core@7.29.0)(@babel/runtime@7.29.7)(@modelcontextprotocol/client@2.4.0)(ai@7.0.84(zod@4.3.6))(chat@4.45.0(ai@7.0.84(zod@4.3.6))(zod@4.3.6))(react@19.2.5)(rolldown@1.3.3)(vite@8.3.8(@types/node@25.4.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.0))(zod@4.3.6):
+  agents@0.34.1(@ai-sdk/provider@4.0.38)(@ai-sdk/react@4.0.87(react@19.2.5)(zod@4.6.7))(@babel/core@7.29.0)(@babel/runtime@7.29.7)(@modelcontextprotocol/client@2.4.0)(ai@7.0.84(zod@4.6.7))(chat@4.45.0(ai@7.0.84(zod@4.6.7))(zod@4.6.7))(react@19.2.5)(rolldown@1.3.3)(vite@8.3.8(@types/node@25.4.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.0))(zod@4.6.7):
     dependencies:
       '@babel/plugin-proposal-decorators': 8.0.2(@babel/core@7.29.0)
       '@cfworker/json-schema': 4.1.7
@@ -10342,12 +10324,12 @@ snapshots:
       partysocket: 1.3.0(react@19.2.5)
       postal-mime: 2.7.6
       yaml: 2.9.1
-      zod: 4.3.6
+      zod: 4.6.7
     optionalDependencies:
       '@ai-sdk/provider': 4.0.38
-      '@ai-sdk/react': 4.0.87(react@19.2.5)(zod@4.3.6)
-      ai: 7.0.84(zod@4.3.6)
-      chat: 4.45.0(ai@7.0.84(zod@4.3.6))(zod@4.3.6)
+      '@ai-sdk/react': 4.0.87(react@19.2.5)(zod@4.6.7)
+      ai: 7.0.84(zod@4.6.7)
+      chat: 4.45.0(ai@7.0.84(zod@4.6.7))(zod@4.6.7)
       react: 19.2.5
       vite: 8.3.8(@types/node@25.4.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.0)
     transitivePeerDependencies:
@@ -10356,12 +10338,12 @@ snapshots:
       - '@babel/runtime'
       - rolldown
 
-  ai@7.0.84(zod@4.3.6):
+  ai@7.0.84(zod@4.6.7):
     dependencies:
-      '@ai-sdk/gateway': 4.0.68(zod@4.3.6)
+      '@ai-sdk/gateway': 4.0.68(zod@4.6.7)
       '@ai-sdk/provider': 4.0.8
-      '@ai-sdk/provider-utils': 5.0.33(zod@4.3.6)
-      zod: 4.3.6
+      '@ai-sdk/provider-utils': 5.0.33(zod@4.6.7)
+      zod: 4.6.7
 
   ajv-draft-04@1.0.0(ajv@8.20.0):
     optionalDependencies:
@@ -10576,7 +10558,7 @@ snapshots:
 
   character-reference-invalid@2.0.1: {}
 
-  chat@4.45.0(ai@7.0.84(zod@4.3.6))(zod@4.3.6):
+  chat@4.45.0(ai@7.0.84(zod@4.6.7))(zod@4.6.7):
     dependencies:
       '@chat-adapter/catalog': 4.45.0
       '@workflow/serde': 4.1.0-beta.2
@@ -10587,8 +10569,8 @@ snapshots:
       remend: 1.3.1
       unified: 11.0.5
     optionalDependencies:
-      ai: 7.0.84(zod@4.3.6)
-      zod: 4.3.6
+      ai: 7.0.84(zod@4.6.7)
+      zod: 4.6.7
     transitivePeerDependencies:
       - supports-color
 
@@ -11560,11 +11542,11 @@ snapshots:
 
   hex-rgb@4.3.0: {}
 
-  hono-openapi@1.6.0(hono@4.13.23)(zod@4.3.6):
+  hono-openapi@1.6.0(hono@4.13.23)(zod@4.6.7):
     dependencies:
       '@hono/standard-validator': 0.4.1(@standard-schema/spec@1.1.0)(hono@4.13.23)
-      '@standard-community/standard-json': 0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.3.6)
-      '@standard-community/standard-openapi': 0.2.12(@standard-community/standard-json@0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.3.6))(@standard-schema/spec@1.1.0)(openapi-types@12.1.3)(zod@4.3.6)
+      '@standard-community/standard-json': 0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.6.7)
+      '@standard-community/standard-openapi': 0.2.12(@standard-community/standard-json@0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.6.7))(@standard-schema/spec@1.1.0)(openapi-types@12.1.3)(zod@4.6.7)
       '@standard-schema/spec': 1.1.0
       '@types/json-schema': 7.0.15
       hono: 4.13.23
@@ -11719,12 +11701,12 @@ snapshots:
 
   kleur@4.1.5: {}
 
-  langchain@1.6.8(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(ws@8.23.1):
+  langchain@1.6.8(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(ws@8.23.1):
     dependencies:
-      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
-      '@langchain/langgraph': 1.7.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(zod@4.6.7)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1))
-      langsmith: 0.14.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1)
+      '@langchain/core': 1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+      '@langchain/langgraph': 1.7.5(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(zod@4.6.7)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))
+      langsmith: 0.14.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@opentelemetry/api'
@@ -11743,12 +11725,12 @@ snapshots:
     dependencies:
       langfuse-core: 3.38.20
 
-  langsmith@0.14.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6))(ws@8.23.1):
+  langsmith@0.14.1(@opentelemetry/api@1.10.0)(openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
-      openai: 7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6)
+      openai: 7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7)
       ws: 8.23.1
 
   layout-base@1.0.2: {}
@@ -12581,13 +12563,6 @@ snapshots:
       oniguruma-parser: 0.12.2
       regex: 6.1.0
       regex-recursion: 6.0.2
-
-  openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.3.6):
-    optionalDependencies:
-      undici: 8.13.1
-      ws: 8.23.1
-      zod: 4.3.6
-    optional: true
 
   openai@7.66.0(undici@8.13.1)(ws@8.23.1)(zod@4.6.7):
     optionalDependencies:
@@ -14098,10 +14073,6 @@ snapshots:
   zod-from-json-schema@0.5.2:
     dependencies:
       zod: 4.6.7
-
-  zod@4.3.6: {}
-
-  zod@4.5.2: {}
 
   zod@4.6.7: {}
 
