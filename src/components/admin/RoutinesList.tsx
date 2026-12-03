@@ -1,6 +1,15 @@
 import { useState, useEffect } from "react";
+import { ChevronDown } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { describeCron } from "@/lib/agent/routine-schedule";
+import { RoutineFormDialog } from "./RoutineForm";
 
 interface Routine {
   id: string;
@@ -18,9 +27,18 @@ export default function RoutinesList() {
   const [query, setQuery] = useState("");
   // The home page links here with ?status=failed.
   const [failedOnly, setFailedOnly] = useState(false);
+  const [createOpen, setCreateOpen] = useState(false);
 
   useEffect(() => {
-    setFailedOnly(new URLSearchParams(window.location.search).get("status") === "failed");
+    const params = new URLSearchParams(window.location.search);
+    setFailedOnly(params.get("status") === "failed");
+    // /admin/routines/new redirects here with ?new=1.
+    if (params.get("new") === "1") {
+      setCreateOpen(true);
+      params.delete("new");
+      const qs = params.toString();
+      history.replaceState(null, "", `${window.location.pathname}${qs ? `?${qs}` : ""}`);
+    }
     (async () => {
       try {
         const res = await fetch("/api/admin/routines");
@@ -58,10 +76,32 @@ export default function RoutinesList() {
             or webhook.
           </p>
         </div>
-        <a href="/admin/routines/new">
-          <Button size="sm">+ New routine</Button>
-        </a>
+        <DropdownMenu>
+          <DropdownMenuTrigger asChild>
+            <Button size="sm" className="gap-1 self-start sm:self-auto">
+              新增任務
+              <ChevronDown className="size-4" />
+            </Button>
+          </DropdownMenuTrigger>
+          <DropdownMenuContent align="end">
+            {/* Needs an agent tool that creates routines; disabled until that exists. */}
+            <DropdownMenuItem disabled>
+              使用 AI 建立
+              <span className="ml-auto text-xs text-muted-foreground">即將推出</span>
+            </DropdownMenuItem>
+            <DropdownMenuItem onSelect={() => setCreateOpen(true)}>手動設定</DropdownMenuItem>
+          </DropdownMenuContent>
+        </DropdownMenu>
       </div>
+
+      <RoutineFormDialog
+        open={createOpen}
+        onOpenChange={setCreateOpen}
+        mode="create"
+        onSaved={(saved) => {
+          window.location.href = `/admin/routines/${encodeURIComponent(saved.id)}`;
+        }}
+      />
 
       {/* Quick templates */}
       <div className="rounded-lg border border-border bg-card p-4">
@@ -103,7 +143,7 @@ export default function RoutinesList() {
         ) : filtered.length === 0 ? (
           <p className="py-8 text-center text-sm text-muted-foreground">
             {routines.length === 0
-              ? "No routines yet. Click New routine."
+              ? "尚無排程任務，從右上角「新增任務」建立。"
               : failedOnly
                 ? "目前沒有失敗中的 routine。"
                 : "No matching routines."}
@@ -120,11 +160,7 @@ export default function RoutinesList() {
                   {r.name}
                 </div>
                 <div className="text-xs text-muted-foreground">
-                  {r.trigger_type === "schedule"
-                    ? r.cron
-                      ? `Cron: ${r.cron}`
-                      : "Schedule"
-                    : r.trigger_type}
+                  {r.trigger_type === "schedule" ? describeCron(r.cron) : r.trigger_type}
                   {!r.enabled && " · Paused"}
                 </div>
                 {r.last_run_status === "failed" && (
