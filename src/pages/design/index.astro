@@ -20,6 +20,7 @@ import AdminPanel from '../../components/admin/AdminPanel.astro';
 import AdminTable from '../../components/admin/AdminTable.astro';
 import AdminMetric from '../../components/admin/AdminMetric.astro';
 import AdminState from '../../components/admin/AdminState.astro';
+import RoutineFormDemo from '../../components/design/RoutineFormDemo';
 
 const groups = parseTokens(tokensCss);
 const tokenCount = groups.reduce((n, g) => n + g.tokens.length, 0);
@@ -27,7 +28,7 @@ const tokenCount = groups.reduce((n, g) => n + g.tokens.length, 0);
 const specHtml = await renderMarkdown(designDoc, 'docs/design-system.md');
 
 // 元件清單：掃檔案系統，新元件不用登記也會出現；有沒有範例由 demo 名單判斷。
-const ADMIN_DEMOS = new Set(['AdminButton', 'AdminBadge', 'AdminField', 'AdminPanel', 'AdminTable', 'AdminMetric', 'AdminState']);
+const ADMIN_DEMOS = new Set(['AdminButton', 'AdminBadge', 'AdminField', 'AdminPanel', 'AdminTable', 'AdminMetric', 'AdminState', 'RoutineForm']);
 const uiDemos = new Set<string>(UI_DEMOS);
 const baseName = (p: string) => p.split('/').pop()!.replace(/\.(astro|tsx)$/, '');
 const inventory = [
@@ -149,7 +150,7 @@ const isColor = (v: string) => /^(#|rgb|hsl|oklch|color-mix|var\()/.test(v);
       <UiShowcase client:visible />
 
       <h3>後台 Pattern <code>components/admin/</code></h3>
-      <p class="ds-muted">Astro 元件，給不需要 hydrate 的後台頁面用；樣式在 <code>admin-tokens.css</code>。</p>
+      <p class="ds-muted">多數是 Astro 元件，給不需要 hydrate 的後台頁面用，樣式在 <code>admin-tokens.css</code>；標「React」的是互動 island，只用 <code>components/ui/</code> 與 token。</p>
       <div class="ds-demo-grid">
         <section class="ds-demo" id="admin-AdminButton">
           <h4 class="ds-demo__name"><code>admin/AdminButton</code></h4>
@@ -192,6 +193,12 @@ const isColor = (v: string) => /^(#|rgb|hsl|oklch|color-mix|var\()/.test(v);
             <AdminState>尚無資料</AdminState>
             <AdminState tone="loading">載入中…</AdminState>
             <AdminState tone="error">載入失敗：連線逾時</AdminState>
+          </div>
+        </section>
+        <section class="ds-demo ds-demo--wide" id="admin-RoutineForm">
+          <h4 class="ds-demo__name"><code>admin/RoutineForm</code>（React）</h4>
+          <div class="ds-demo__stage">
+            <RoutineFormDemo client:visible />
           </div>
         </section>
         <section class="ds-demo ds-demo--wide" id="admin-AdminPanel">

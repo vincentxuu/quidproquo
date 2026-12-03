@@ -39,8 +39,9 @@ export const POST: APIRoute = async ({ cookies, request }) => {
   const nextRunAt = cron ? nextRoutineRunAt(cron, stagger) : null
   await e.DB.prepare(
     `INSERT INTO routines (id, name, instructions, trigger_type, cron, repo, enabled, connectors, model,
-     stagger_seconds, next_run_at, notification_enabled, created_at, updated_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+     stagger_seconds, next_run_at, notification_enabled, notification_channels,
+     behavior_auto_fix_pr, behavior_auto_create_pr, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
   )
     .bind(
       id,
@@ -48,13 +49,16 @@ export const POST: APIRoute = async ({ cookies, request }) => {
       String(body.instructions ?? ''),
       String(body.trigger_type ?? 'schedule'),
       cron,
-      body.repo ? String(body.repo) : null,
+      body.repo ? String(body.repo).trim() || null : null,
       body.enabled === 0 ? 0 : 1,
       body.connectors ? JSON.stringify(body.connectors) : null,
-      body.model ? String(body.model) : null,
+      body.model ? String(body.model).trim() || null : null,
       stagger,
       nextRunAt,
       body.notification_enabled ? 1 : 0,
+      Array.isArray(body.notification_channels) ? JSON.stringify(body.notification_channels) : null,
+      body.behavior_auto_fix_pr ? 1 : 0,
+      body.behavior_auto_create_pr ? 1 : 0,
       now,
       now,
     )

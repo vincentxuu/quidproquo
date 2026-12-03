@@ -26,6 +26,7 @@ import { callTool as mcpCallTool } from '../../lib/mcp-proxy/client'
 import type { McpServerConfig, McpToolDefinition } from '../../lib/mcp-proxy/types'
 import { dispatchRoutineNotification } from '../../lib/notification/routine-hook'
 import { recordRoutineRunStatus } from '../../lib/agent/routine-run'
+import { AGENT_DEFAULT_MODEL } from '../../lib/agent/default-model'
 import { toGeminiToolDefs } from '../../lib/agent/gemini-tool-schema'
 import { createToolNameCodec, type ToolNameCodec } from '../../lib/agent/tool-name-codec'
 import { AGENT_INPUT_TOKEN_BUDGET, estimateTextTokens, pruneOldToolResults } from '../../lib/agent/context-pruner'
@@ -42,8 +43,8 @@ type StartRunOptions = {
 
 type ModelProvider = RagRuntimeConfig['defaultProvider']
 
-const DEFAULT_PROVIDER: ModelProvider = 'gemini'
-const DEFAULT_MODEL = 'gemini-4-hydrogen'
+const DEFAULT_PROVIDER: ModelProvider = AGENT_DEFAULT_MODEL.provider
+const DEFAULT_MODEL: string = AGENT_DEFAULT_MODEL.model
 const PROVIDER_ALIASES: Record<string, ModelProvider> = {
   'llm.openai': 'openai',
   'llm.anthropic': 'anthropic',
