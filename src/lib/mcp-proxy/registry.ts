@@ -15,6 +15,7 @@ export async function loadServers(db: D1Database): Promise<McpServerConfig[]> {
     url: row.url as string | null,
     command: row.command as string | null,
     env: parseJson(row.env as string | null, {}),
+    tools: parseJson<string[] | null>(row.tools as string | null, null),
     toolPermissions: parseJson(row.tool_permissions as string | null, {}),
     enabled: true,
   }))
@@ -49,7 +50,10 @@ export async function discoverTools(
       }
     }
 
+    // `tools` is an allowlist: a server exposing dozens of tools would otherwise fill every session's tool list.
+    const allowed = server.tools?.length ? new Set(server.tools) : null
     for (const tool of tools) {
+      if (allowed && !allowed.has(tool.name)) continue
       const key = `mcp__${server.name}__${tool.name}`
       all.set(key, { server, tool })
     }
