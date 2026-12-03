@@ -4,32 +4,29 @@ import { runLoop, type LoopMessage, type LoopState } from '../../lib/agent/durab
 import { createKernel } from '../../lib/agent/kernel'
 import { createSessionManager } from '../../lib/agent/session-manager'
 import type { SessionEvent } from '../../lib/agent/events'
-import { fromSessionEvent } from '../../lib/agent/events'
-import { AIMessage, HumanMessage, SystemMessage, ToolMessage } from '@langchain/core/messages'
+import { SystemMessage } from '@langchain/core/messages'
 import type { BaseMessageLike } from '@langchain/core/messages'
-import { createRawModel, type ProviderApiKeys } from '../../lib/retrieval/model'
-import {
-  providerKeyList,
-  resolveProviderKeySets,
-  withProviderKey,
-  type ProviderApiKeyLists,
-} from '../../lib/retrieval/provider-key-store'
-import { callWithRouteFailover } from '../../lib/model-routes/failover'
-import { getModelRoute, withPrimaryEntry } from '../../lib/model-routes/defaults'
-import { initialState, type RagRuntimeConfig } from '../../lib/retrieval/state'
+import { resolveProviderKeySets } from '../../lib/retrieval/provider-key-store'
 import { listDefaultSyscalls } from '../../lib/agent/tools/register-defaults'
 import { SandboxProvider } from '../../lib/agent/runner/sandbox'
 import type { RunnerHandle } from '../../lib/agent/runner/types'
 import { resolveCloneUrl } from '../../lib/github/app'
+import { buildRepoContext } from '../../lib/agent/repo-context'
 import { loadServers, discoverTools, mcpServerCredential } from '../../lib/mcp-proxy/registry'
 import { callTool as mcpCallTool } from '../../lib/mcp-proxy/client'
 import type { McpServerConfig, McpToolDefinition } from '../../lib/mcp-proxy/types'
 import { dispatchRoutineNotification } from '../../lib/notification/routine-hook'
 import { recordRoutineRunStatus } from '../../lib/agent/routine-run'
-import { AGENT_DEFAULT_MODEL } from '../../lib/agent/default-model'
-import { toGeminiToolDefs } from '../../lib/agent/gemini-tool-schema'
-import { createToolNameCodec, type ToolNameCodec } from '../../lib/agent/tool-name-codec'
-import { AGENT_INPUT_TOKEN_BUDGET, estimateTextTokens, pruneOldToolResults } from '../../lib/agent/context-pruner'
+import { appendSessionEvent, appendSessionMessage } from '../../lib/agent/session-log'
+import {
+  invokeModelWithTools,
+  planModelRequests,
+  resolveModelConfig,
+  toModelMessages,
+  withOriginalToolNames,
+  type LangChainToolDef,
+  type ModelFailover,
+} from '../../lib/agent/model-request'
 
 type StartRunOptions = {
   skill?: string
@@ -40,165 +37,6 @@ type StartRunOptions = {
   runnerProvider?: string
   trigger?: string
 }
-
-type ModelProvider = RagRuntimeConfig['defaultProvider']
-
-const DEFAULT_PROVIDER: ModelProvider = AGENT_DEFAULT_MODEL.provider
-const DEFAULT_MODEL: string = AGENT_DEFAULT_MODEL.model
-const PROVIDER_ALIASES: Record<string, ModelProvider> = {
-  'llm.openai': 'openai',
-  'llm.anthropic': 'anthropic',
-  'llm.gemini': 'gemini',
-  'llm.openrouter': 'openrouter',
-  openai: 'openai',
-  anthropic: 'anthropic',
-  google: 'google',
-  gemini: 'gemini',
-  cloudflare: 'cloudflare',
-  openrouter: 'openrouter',
-  opencode: 'opencode',
-  nvidia: 'nvidia',
-  runcrate: 'runcrate',
-  zai: 'zai',
-}
-
-function defaultModelForProvider(provider: ModelProvider): string {
-  const defaults: Partial<Record<ModelProvider, string>> = {
-    openai: 'gpt-4.1-mini',
-    google: DEFAULT_MODEL,
-    gemini: DEFAULT_MODEL,
-    openrouter: 'nvidia/nemotron-3-ultra-550b-a55b:free',
-    opencode: 'deepseek-v4-flash',
-    nvidia: 'nvidia/nemotron-3-ultra-550b-a55b',
-    runcrate: 'openai/gpt-oss-120b',
-    zai: 'glm-4.5-flash',
-    cloudflare: '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
-  }
-  return defaults[provider] ?? DEFAULT_MODEL
-}
-
-function resolveModelConfig(raw: string | undefined): RagRuntimeConfig {
-  const base = initialState().config
-  if (!raw) {
-    return { ...base, defaultProvider: DEFAULT_PROVIDER, defaultModel: DEFAULT_MODEL }
-  }
-
-  const trimmed = raw.trim()
-  const providerOnly = PROVIDER_ALIASES[trimmed]
-  if (providerOnly) {
-    return {
-      ...base,
-      defaultProvider: providerOnly,
-      defaultModel: defaultModelForProvider(providerOnly),
-    }
-  }
-
-  const separator = trimmed.indexOf(':')
-  if (separator > 0) {
-    const providerRaw = trimmed.slice(0, separator)
-    const model = trimmed.slice(separator + 1).trim()
-    const provider = PROVIDER_ALIASES[providerRaw]
-    if (provider && model) {
-      return { ...base, defaultProvider: provider, defaultModel: model }
-    }
-  }
-
-  return { ...base, defaultProvider: DEFAULT_PROVIDER, defaultModel: trimmed }
-}
-
-function stringifyModelContent(content: unknown): string {
-  if (typeof content === 'string') return content
-  if (Array.isArray(content)) {
-    return content.map((part) => {
-      if (typeof part === 'string') return part
-      // Function calls are returned separately as tool_calls.
-      if (part && typeof part === 'object' && ('functionCall' in part || (part as { type?: unknown }).type === 'functionCall')) return ''
-      if (part && typeof part === 'object' && 'text' in part) {
-        return String((part as { text?: unknown }).text ?? '')
-      }
-      return JSON.stringify(part)
-    }).filter(Boolean).join('\n')
-  }
-  return content == null ? '' : JSON.stringify(content)
-}
-
-function truncateForPrompt(text: string, maxLength: number): string {
-  if (text.length <= maxLength) return text
-  return `${text.slice(0, maxLength)}\n...[truncated]`
-}
-
-function shellSingleQuote(value: string): string {
-  return `'${value.replace(/'/g, `'\\''`)}'`
-}
-
-async function buildRepoContext(runner: RunnerHandle, repo: string, branch?: string): Promise<string> {
-  const overviewScript = [
-    'cd /workspace',
-    'printf "Repository: "',
-    'printf "%s\\n" ' + shellSingleQuote(repo),
-    branch ? 'printf "Requested branch: "' : '',
-    branch ? 'printf "%s\\n" ' + shellSingleQuote(branch) : '',
-    'printf "Current branch: "',
-    'git rev-parse --abbrev-ref HEAD 2>/dev/null || true',
-    'printf "Latest commit: "',
-    'git log -1 --oneline 2>/dev/null || true',
-    'echo ""',
-    'echo "Top-level files:"',
-    'find . -maxdepth 2 -type f | sed "s#^./##" | sort | head -120',
-  ].filter(Boolean).join('\n')
-
-  const docsScript = [
-    'cd /workspace',
-    'for file in README.md readme.md README package.json pnpm-workspace.yaml pyproject.toml Cargo.toml go.mod deno.json deno.jsonc wrangler.toml wrangler.jsonc; do',
-    '  if [ -f "$file" ]; then',
-    '    echo ""',
-    '    echo "----- $file -----"',
-    '    sed -n "1,120p" "$file"',
-    '  fi',
-    'done',
-  ].join('\n')
-
-  const [overview, docs] = await Promise.all([
-    runner.exec(['sh', '-lc', overviewScript]).catch((error) => ({ exitCode: 1, stdout: '', stderr: String(error) })),
-    runner.exec(['sh', '-lc', docsScript]).catch((error) => ({ exitCode: 1, stdout: '', stderr: String(error) })),
-  ])
-
-  const overviewText = overview.stdout || overview.stderr
-  const docsText = docs.stdout || docs.stderr
-  return truncateForPrompt([
-    'A GitHub repository is already cloned at /workspace for this session.',
-    'Use this repository context when answering. If the request needs details not shown here, say which file or command is needed instead of claiming no repository context exists.',
-    'You are on this session\'s own branch. Your changes are committed and pushed to the branch checked out when the run ends; switch branches only when the instructions name a branch to push to.',
-    '',
-    '--- Repository overview ---',
-    overviewText,
-    '',
-    '--- Entry files ---',
-    docsText || 'No common entry files found.',
-  ].join('\n'), 18_000)
-}
-
-function loopMessageToLangChain(m: LoopMessage, wireToolName: (name: string) => string = (name) => name): BaseMessageLike {
-  if (m.role === 'user') return new HumanMessage(m.content)
-  if (m.role === 'tool_result' && m.toolCallId) return new ToolMessage({ content: m.content, tool_call_id: m.toolCallId })
-  if (m.role === 'assistant') {
-    if (m.toolCalls?.length) {
-      return new AIMessage({
-        content: m.content || '',
-        tool_calls: m.toolCalls.map((tc) => ({
-          id: tc.id,
-          name: wireToolName(tc.name),
-          args: (typeof tc.input === 'object' && tc.input !== null ? tc.input : {}) as Record<string, unknown>,
-        })),
-        additional_kwargs: m.providerMetadata ?? {},
-      })
-    }
-    return new AIMessage({ content: m.content, additional_kwargs: m.providerMetadata ?? {} })
-  }
-  return new SystemMessage(m.content)
-}
-
-type LangChainToolDef = { type: 'function'; function: { name: string; description: string; parameters: Record<string, unknown> } }
 
 const SANDBOX_TOOL_DEFS: LangChainToolDef[] = [
   {
@@ -391,116 +229,6 @@ function buildToolDefinitions(
   ]
 }
 
-type ToolCallResult = { id: string; name: string; input: unknown }
-
-/** What one run sends with every model request: wire-safe tool names and the room left for history. */
-interface ModelRequestPlan {
-  toolNames: ToolNameCodec
-  wireToolDefs: LangChainToolDef[]
-  /** AGENT_INPUT_TOKEN_BUDGET minus the system prompts and tool definitions sent every turn. */
-  historyBudget: number
-}
-
-function planModelRequests(toolDefs: LangChainToolDef[], systemTexts: string[]): ModelRequestPlan {
-  const toolNames = createToolNameCodec(toolDefs.map((def) => def.function.name))
-  const wireToolDefs = toolDefs.map((def) => ({ ...def, function: { ...def.function, name: toolNames.encode(def.function.name) } }))
-  const fixedTokens = estimateTextTokens(systemTexts.join('\n') + JSON.stringify(wireToolDefs))
-  return { toolNames, wireToolDefs, historyBudget: Math.max(0, AGENT_INPUT_TOKEN_BUDGET - fixedTokens) }
-}
-
-/** History as sent to the model: older tool results cleared to fit the budget, tool names on the wire. */
-function toModelMessages(sessionId: string, msgs: LoopMessage[], plan: ModelRequestPlan): BaseMessageLike[] {
-  const pruned = pruneOldToolResults(msgs, plan.historyBudget)
-  if (pruned.cleared > 0) {
-    console.info(`[agent] ${sessionId}: cleared ${pruned.cleared} older tool results, history ~${pruned.estimatedTokens} tokens (budget ${plan.historyBudget})`)
-  }
-  return pruned.messages.map((m) => loopMessageToLangChain(m, plan.toolNames.encode))
-}
-
-function withOriginalToolNames(result: ModelInvokeResult, plan: ModelRequestPlan): ModelInvokeResult {
-  if (!result.toolCalls?.length) return result
-  return { ...result, toolCalls: result.toolCalls.map((tc) => ({ ...tc, name: plan.toolNames.decode(tc.name) })) }
-}
-
-interface ModelInvokeResult {
-  content: string
-  toolCalls?: ToolCallResult[]
-  stopReason: string
-  providerMetadata?: Record<string, unknown>
-}
-
-interface ModelFailover {
-  /** Route that last answered; a run stays on it. */
-  routeIndex: number
-  /** Key of that route's provider that last answered; the next call starts from it. */
-  keyIndex: number
-}
-
-async function invokeModelWithTools(
-  modelConfig: RagRuntimeConfig,
-  apiKeys: ProviderApiKeys,
-  keyLists: ProviderApiKeyLists,
-  lcMessages: BaseMessageLike[],
-  toolDefs: LangChainToolDef[],
-  failover: ModelFailover = { routeIndex: 0, keyIndex: 0 },
-): Promise<ModelInvokeResult> {
-  // The configured model first, then the shared `agent-tools` route (src/lib/model-routes).
-  const primary = { provider: modelConfig.defaultProvider, model: modelConfig.defaultModel }
-  const routes = withPrimaryEntry(getModelRoute('agent-tools'), primary)
-  // A run stays on the provider that last answered: switching back mid-conversation
-  // would send one provider's tool calls to another (Gemini rejects unsigned ones).
-  const state = { entryIndex: failover.routeIndex, keyIndex: failover.keyIndex }
-  const { value } = await callWithRouteFailover({
-    entries: routes,
-    state,
-    keysFor: (route) => providerKeyList(keyLists, route.provider),
-    attempt: ({ entry, key }) => invokeRoute(entry, key !== undefined ? withProviderKey(apiKeys, entry.provider, key) : apiKeys, lcMessages, toolDefs),
-    onFailure: ({ label, step, error }) => {
-      if (step === 'throw') return
-      const msg = error instanceof Error ? error.message : String(error)
-      console.warn(`[agent] ${label} unavailable, trying ${step === 'next-key' ? 'next key' : 'next provider'}`, msg.slice(0, 200))
-    },
-  })
-  failover.routeIndex = state.entryIndex
-  failover.keyIndex = state.keyIndex
-  return value
-}
-
-async function invokeRoute(
-  route: { provider: ModelProvider; model: string },
-  apiKeys: ProviderApiKeys,
-  lcMessages: BaseMessageLike[],
-  toolDefs: LangChainToolDef[],
-): Promise<ModelInvokeResult> {
-  const rawModel = createRawModel(4096, { route: { ...route, fallback: false }, apiKeys })
-
-  let model = rawModel
-  if (toolDefs.length > 0 && typeof rawModel.bindTools === 'function') {
-    const isGemini = route.provider === 'google' || route.provider === 'gemini'
-    model = rawModel.bindTools(isGemini ? toGeminiToolDefs(toolDefs) : toolDefs) as typeof rawModel
-  }
-
-  const response = await model.invoke(lcMessages as Parameters<typeof model.invoke>[0])
-  const aiMsg = response as unknown as AIMessage
-
-  const content = stringifyModelContent(aiMsg.content)
-  const extra = aiMsg.additional_kwargs
-  const providerMetadata = extra && Object.keys(extra).length > 0 ? (extra as Record<string, unknown>) : undefined
-  const rawCalls = (aiMsg as unknown as { tool_calls?: Array<{ id?: string; name: string; args: Record<string, unknown> }> }).tool_calls
-  if (rawCalls && rawCalls.length > 0) {
-    return {
-      content,
-      toolCalls: rawCalls.map((tc) => ({
-        id: tc.id || `call_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
-        name: tc.name,
-        input: tc.args,
-      })),
-      stopReason: 'tool_use',
-      providerMetadata,
-    }
-  }
-  return { content, stopReason: 'stop', providerMetadata }
-}
 
 export class AgentSessionDO extends DurableObject<Env> {
   constructor(ctx: DurableObjectState, env: Env) {
@@ -661,25 +389,7 @@ export class AgentSessionDO extends DurableObject<Env> {
   }
 
   private async persistEventToD1(sessionId: string, event: SessionEvent): Promise<void> {
-    const seqRow = await this.env.DB.prepare('SELECT COALESCE(MAX(seq), -1) + 1 AS n FROM agent_events WHERE session_id = ?')
-      .bind(sessionId)
-      .first<{ n: number }>()
-    const seq = seqRow?.n ?? 0
-    const row = fromSessionEvent(sessionId, seq, event)
-
-    const result = await this.env.DB.prepare(
-      'INSERT INTO agent_events (session_id, seq, type, payload_json, created_at, event_id) VALUES (?, ?, ?, ?, ?, NULL)',
-    )
-      .bind(row.session_id, row.seq, row.type, row.payload_json, row.created_at)
-      .run()
-
-    const eventId = result.meta?.last_row_id
-    if (eventId) {
-      await this.env.DB.prepare('UPDATE agent_events SET event_id = ? WHERE session_id = ? AND seq = ?')
-        .bind(eventId, sessionId, seq)
-        .run()
-      await this.env.SESSION.put(`session:${sessionId}:last_event`, String(eventId))
-    }
+    await appendSessionEvent(this.env.DB, sessionId, event, this.env.SESSION)
   }
 
   private async startRun(sessionId: string, prompt: string, options: StartRunOptions = {}): Promise<void> {
@@ -1011,15 +721,7 @@ export class AgentSessionDO extends DurableObject<Env> {
   }
 
   private async persistMessage(sessionId: string, msg: LoopMessage): Promise<void> {
-    const seqRow = await this.env.DB.prepare('SELECT COALESCE(MAX(seq), -1) + 1 AS n FROM agent_messages WHERE session_id = ?')
-      .bind(sessionId)
-      .first<{ n: number }>()
-    const seq = seqRow?.n ?? 0
-    await this.env.DB.prepare(
-      'INSERT INTO agent_messages (session_id, seq, role, content_json, tool_call_id, tool_name, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)',
-    )
-      .bind(sessionId, seq, msg.role, JSON.stringify(msg.content), msg.toolCallId ?? null, msg.toolName ?? null, Date.now())
-      .run()
+    await appendSessionMessage(this.env.DB, sessionId, msg)
   }
 
   private async persistLegacyEvent(sessionId: string, type: string, payload: unknown): Promise<void> {

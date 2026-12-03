@@ -118,6 +118,10 @@ export interface Env {
   PIPELINE_KNOWLEDGE_GRAPH_PROTOTYPE_USE_FLOW?: string
   PIPELINE_METADATA_SUGGESTIONS_USE_FLOW?: string
   PIPELINE_INTERNAL_LINKS_USE_FLOW?: string
+  // routine runner on GitHub Actions (ADR 0009): flag in vars, the two credentials are secrets
+  AGENT_ROUTINE_RUNNER_ACTIONS?: string
+  ROUTINE_RUNNER_GITHUB_TOKEN?: string
+  ROUTINE_RUNNER_SECRET?: string
   // GitHub App integration for admin repo access
   GITHUB_APP_ID?: string
   GITHUB_APP_SLUG?: string
