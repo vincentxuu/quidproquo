@@ -68,7 +68,7 @@ The typical symptoms he lists: pain in the deltoid or outer upper arm when reach
 
 Hooper says the most important thing is to distinguish impingement from a rotator cuff tear. His split:
 
-- **Impingement**: external rotation hurts, but strength is largely intact; it usually develops gradually.
+- **Impingement**: raising the arm overhead hurts; the external rotation test (step 3 of the self-check below) may hurt too, but strength is largely intact; it usually develops gradually.
 - **Rotator cuff tear**: pain plus clear weakness, especially in external rotation; the arm drops when you try to lower it from overhead; often linked to a single traumatic event.
 
 His conclusion: "Best advice: see a professional." Whether the problem is mobility, stability or bone shape is hard to work out yourself.
@@ -192,6 +192,10 @@ Share it, but state the limits: it's one group's trial in 84 male students aged 
 ## Next
 
 From fingers to shoulder, the upper body is mostly about overuse. Switch to emergency department data and the picture changes: [Lin et al.'s analysis of US ED data from 2014–2023](https://pubmed.ncbi.nlm.nih.gov/41550581/) found lower-extremity injuries made up about half; fractures were the most common injury type, and falls the most common cause. The next post, [Bouldering Falls and Ankles](/posts/climbing/2026-10-18-bouldering-falls-ankle-en), covers how to land, gaps between pads, and ankle sprains and fractures.
+
+## Update log
+
+- 2026-11-29: Reworded Hooper's distinction for impingement to make clear that "pain with external rotation" refers to the external rotation test; the everyday symptom is pain raising the arm overhead
 
 ## References
 

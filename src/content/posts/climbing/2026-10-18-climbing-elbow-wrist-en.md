@@ -57,6 +57,15 @@ This is a self-report survey (**research**), not doctors' diagnoses. It tells yo
 
 The bony bump on the inside of the elbow is where the wrist and finger flexors start. Pain here is usually called golfer's elbow, medically medial epicondylitis. Taiwanese physical therapist [Li Bin of Anjian Weikang PT](https://www.ajwkptc.com/news/details.php?id=57515) (in Chinese) attributes it to prolonged gripping, pull-ups, or over-flexing the wrist while gripping.
 
+```body
+title: Where elbow and wrist pain sits
+desc: Front body map: the forearm is marked as working; the elbow and wrist are marked as common pain sites.
+view: front
+work: forearm
+injury: elbow, wrist
+caption: The wrist and finger flexors start at the inside of the elbow and the extensors at the outside, so too much gripping shows up as elbow pain. Wrist pain is mostly on the little-finger side.
+```
+
 But physical therapist Jason Hooper, in [Hooper's Beta Ep. 162](https://hoopersbeta.com/library/fix-stubborn-medial-elbow-pain), warns that medial elbow pain has two common causes, **tendons** and **nerve compression**, and the second one is the one people miss. Nerve compression doesn't only cause numbness; it can also feel like a dull ache or a stabbing pain, which makes it hard to tell apart yourself. His clues (**physical therapist experience**):
 
 - **Numbness or tingling**: only nerves cause these. If numbness is the main symptom, it's a nerve.
@@ -198,6 +207,10 @@ Diffuse wrist pain is exactly when the Lutter group recommends imaging: an X-ray
 ## Next
 
 Elbow problems often lead back to the shoulder: Esther Smith's approach starts with the shoulder and core, and the UIAA names the rotator cuff. The next post, [The Shoulder](/posts/climbing/2026-10-18-climbing-shoulder-en), covers common causes of shoulder pain in climbers, why a finding on MRI isn't the same as an injury, and a shoulder self-check.
+
+## Update log
+
+- 2026-11-29: Added a body map showing the forearm muscles and where elbow and wrist pain sits
 
 ## References
 
