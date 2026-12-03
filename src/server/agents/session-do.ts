@@ -26,6 +26,7 @@ import { callTool as mcpCallTool } from '../../lib/mcp-proxy/client'
 import type { McpServerConfig, McpToolDefinition } from '../../lib/mcp-proxy/types'
 import { dispatchRoutineNotification } from '../../lib/notification/routine-hook'
 import { recordRoutineRunStatus } from '../../lib/agent/routine-run'
+import { toGeminiToolDefs } from '../../lib/agent/gemini-tool-schema'
 
 type StartRunOptions = {
   skill?: string
@@ -443,7 +444,8 @@ async function invokeRoute(
 
   let model = rawModel
   if (toolDefs.length > 0 && typeof rawModel.bindTools === 'function') {
-    model = rawModel.bindTools(toolDefs) as typeof rawModel
+    const isGemini = route.provider === 'google' || route.provider === 'gemini'
+    model = rawModel.bindTools(isGemini ? toGeminiToolDefs(toolDefs) : toolDefs) as typeof rawModel
   }
 
   const response = await model.invoke(lcMessages as Parameters<typeof model.invoke>[0])
