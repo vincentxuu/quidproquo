@@ -1,5 +1,8 @@
 import type { Env } from '../config/env'
 import { createSessionManager } from './session-manager'
+import { appendSessionEvent, appendSessionMessage } from './session-log'
+import { ACTIONS_RUNNER_PROVIDER, actionsRunDeadline, shouldRunOnActions } from './runner/actions-protocol'
+import { dispatchRoutineWorkflow } from './runner/actions-dispatch'
 
 export type WaitUntil = (promise: Promise<unknown>) => void
 
@@ -52,12 +55,14 @@ export async function startRoutineRun(
 ): Promise<{ sessionId: string; run: Promise<void> }> {
   const sessions = createSessionManager(env.DB)
   const instruction = options.instruction ?? routine.instructions
+  const onActions = shouldRunOnActions(env.AGENT_ROUTINE_RUNNER_ACTIONS, routine.repo)
   const session = await sessions.create({
     instruction,
     model: routine.model ?? undefined,
     repo: routine.repo ?? undefined,
     trigger: options.trigger,
     routineId: routine.id,
+    ...(onActions ? { runnerProvider: ACTIONS_RUNNER_PROVIDER } : {}),
   })
 
   const now = Date.now()
@@ -65,6 +70,10 @@ export async function startRoutineRun(
     .prepare('UPDATE routines SET last_run_id = ?, last_run_at = ?, last_run_status = ?, updated_at = ? WHERE id = ?')
     .bind(session.id, now, 'running', now, routine.id)
     .run()
+
+  if (onActions) {
+    return { sessionId: session.id, run: startActionsRun(env, session.id, routine.id, session.created_at, instruction) }
+  }
 
   const stub = env.AGENT_SESSION_DO.get(env.AGENT_SESSION_DO.idFromName(session.id))
   const run = stub
@@ -94,4 +103,32 @@ export async function startRoutineRun(
     })
 
   return { sessionId: session.id, run }
+}
+
+/**
+ * Hands the run to GitHub Actions (ADR 0009). The instruction is stored before dispatch because
+ * the runner reads it from the session, not from workflow inputs, which are public.
+ */
+async function startActionsRun(
+  env: Env,
+  sessionId: string,
+  routineId: string,
+  createdAt: number,
+  instruction: string,
+): Promise<void> {
+  try {
+    await appendSessionMessage(env.DB, sessionId, { role: 'user', content: instruction })
+    await appendSessionEvent(env.DB, sessionId, { type: 'user', content: instruction }, env.SESSION)
+    await dispatchRoutineWorkflow(env.ROUTINE_RUNNER_GITHUB_TOKEN, {
+      sessionId,
+      routineId,
+      expiresAt: actionsRunDeadline(createdAt),
+    })
+  } catch (error) {
+    const msg = error instanceof Error ? error.message : String(error)
+    console.error('[routine-run] actions dispatch failed', sessionId, msg)
+    await appendSessionEvent(env.DB, sessionId, { type: 'result', content: `Session failed: ${msg}`, totalTokens: 0, totalCostUsd: 0 }, env.SESSION).catch(() => {})
+    await createSessionManager(env.DB).transition(sessionId, 'failed').catch(() => {})
+    await recordRoutineRunStatus(env.DB, sessionId, 'failed').catch(() => {})
+  }
 }

@@ -11,6 +11,7 @@ import { ConcurrencyExceededError } from '@/lib/agent/scheduler'
 import { scheduledAgentEntries, type ScheduledAgentEntry } from '@/lib/agent/scheduler/cron-registry'
 import { createRoutineTrigger } from '@/lib/agent/routine-trigger'
 import { getWaitUntil } from '@/lib/agent/routine-run'
+import { failExpiredActionsRuns } from '@/lib/agent/runner/actions-runs'
 import { ensureAgentOsEnabled } from './_guard'
 
 interface ScheduledAgentRequestBody {
@@ -29,9 +30,14 @@ export const POST: APIRoute = async ({ request, cookies, locals }) => {
 
   const body = await request.json().catch(() => ({})) as ScheduledAgentRequestBody
   if (body.routinesOnly) {
+    // Close GitHub Actions runs whose runner died without reporting (ADR 0009).
+    const expiredActionsRuns = await failExpiredActionsRuns(env as unknown as Env).catch((error) => {
+      console.error('[scheduled] actions run sweep failed', error instanceof Error ? error.message : error)
+      return []
+    })
     const routineTrigger = createRoutineTrigger(env as unknown as Env, getWaitUntil(locals))
     const routines = await routineTrigger.triggerDueRoutines()
-    return json({ ok: true, source, runs: [], routines })
+    return json({ ok: true, source, runs: [], routines, expiredActionsRuns })
   }
   const entries = resolveEntries(body)
   if (entries.length === 0) return badRequest('agentId or cronExpression is required')

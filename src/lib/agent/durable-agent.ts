@@ -9,7 +9,7 @@
  */
 
 import type { SessionEvent } from './events'
-import { fromSessionEvent } from './events'
+import { appendSessionEvent } from './session-log'
 import type { RunnerHandle } from './runner/types'
 import type { SessionMode, ToolPermissionPolicy } from './mode'
 import { shouldRequestApproval, decisionReason } from './mode'
@@ -93,33 +93,12 @@ async function writeEventToD1(
   deps: LoopDeps,
   event: SessionEvent,
 ): Promise<void> {
-  if (!deps.db) return
-
-  const seqRow = await deps.db
-    .prepare('SELECT COALESCE(MAX(seq), -1) + 1 AS n FROM agent_events WHERE session_id = ?')
-    .bind(deps.sessionId)
-    .first<{ n: number }>()
-  const seq = seqRow?.n ?? 0
-  const row = fromSessionEvent(deps.sessionId, seq, event)
-
-  const result = await deps.db
-    .prepare(
-      'INSERT INTO agent_events (session_id, seq, type, payload_json, created_at, event_id) VALUES (?, ?, ?, ?, ?, NULL)',
-    )
-    .bind(row.session_id, row.seq, row.type, row.payload_json, row.created_at)
-    .run()
-
-  const eventId = result.meta?.last_row_id
-  if (eventId) {
-    await deps.db
-      .prepare('UPDATE agent_events SET event_id = ? WHERE session_id = ? AND seq = ?')
-      .bind(eventId, deps.sessionId, seq)
-      .run()
-
-    if (deps.kv) {
-      await deps.kv.put(`session:${deps.sessionId}:last_event`, String(eventId))
-    }
+  // Executors without D1 (the GitHub Actions runner) forward events through emitSessionEvent.
+  if (!deps.db) {
+    await deps.emitSessionEvent?.(event)
+    return
   }
+  await appendSessionEvent(deps.db, deps.sessionId, event, deps.kv)
 }
 
 async function evaluateHooks(
