@@ -1,7 +1,7 @@
 import type { ExcludedCandidate, ProbeCandidate } from './types'
 
 /**
- * 預設探測候選。2026-12-02 對照各家公開清單核對過 id：
+ * 預設探測候選。2026-12-02 對照各家公開清單核對過 id，2026-12-03 依同一批清單補齊免費文字模型：
  * - OpenRouter：https://openrouter.ai/api/v1/models
  * - NVIDIA：https://integrate.api.nvidia.com/v1/models（公開清單不完整，查不到的標 unlisted 照樣探測）
  * - Runcrate：https://api.runcrate.ai/v1/models
@@ -35,19 +35,63 @@ export const OPENROUTER_FREE_STATIC = [
   'nvidia/nemotron-3-ultra-550b-a55b:free',
   'nvidia/nemotron-3.5-super-vl:free',
   'nvidia/nemotron-3.5-lightning:free',
+  'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free',
   'google/gemma-4-31b-it:free',
   'google/gemma-4-26b-a4b-it:free',
   'baidu/ernie-5.5-flash-preview:free',
+  'recursive/flint-v1.1:free',
+  '~recursive/flint-latest:free',
+  'scaledown/toolcall:free',
+  'liquid/lfm-3-1.7b:free',
+  'particle-ai/particle-1:free',
   'openrouter/free',
 ]
 
+// Workers AI 的文字生成模型裡，有 function_calling 屬性的全部（2026-12-03 /ai/models/search）。
 const WORKERS_AI_LLM = [
   '@cf/meta/llama-4-scout-17b-16e-instruct',
   '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
   '@cf/zai-org/glm-4.7-flash',
+  '@cf/zai-org/glm-5.3',
   '@cf/google/gemma-4-26b-a4b-it',
   '@cf/openai/gpt-oss-120b',
-  '@cf/qwen/qwen3-30b-a3b-fp8',
+  '@cf/openai/gpt-oss-20b',
+  '@cf/deepseek-ai/deepseek-v4.1-flash-1017',
+  '@cf/qwen/qwen3.8-27b',
+  '@cf/mistralai/mistral-small-3.1-24b-instruct',
+  '@cf/thinkingmachines/inkling-2-small',
+  '@cf/ibm-granite/granite-4.0-h-micro',
+  '@cf/utter-project/eurollm-9b-it',
+  '@cf/swiss-ai/apertus-v1.5-8b',
+  '@cf/daily-co/phonellm-mini-alpha-2',
+]
+
+// NVIDIA /v1/models（2026-12-03）裡的通用聊天模型；embedding、安全、翻譯、程式補全與特定領域模型不列。
+const NVIDIA_LLM = [
+  'moonshotai/kimi-k3.1-pro',
+  'mistralai/mistral-large-4-1t-a52b',
+  'minimaxai/minimax-m3.1-flash',
+  'z-ai/glm-5.3-flash',
+  'stepfun-ai/step-5-preview',
+  'thinkingmachines/inkling-2-small',
+  'poolside/laguna-xs-2.1',
+  'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
+  'nvidia/nemotron-3.5-bolt-e4b',
+  'google/gemma-3-12b-it',
+  'google/gemma-3-4b-it',
+]
+
+// opencode Zen（https://opencode.ai/zen/v1/models，2026-12-03）input／output 價格皆為 0 且支援工具呼叫的模型。
+const OPENCODE_FREE = [
+  'big-pickle',
+  'deepseek-v4.1-flash-free',
+  'mimo-v2.6-flash-free',
+  'hy4-flash-free',
+  'iceman-free',
+  'flint-40b-free',
+  'seaglass-alpha-free',
+  'nemotron-3.5-super-vl-free',
+  'nemotron-3.5-lightning-free',
 ]
 
 const NON_LLM: ProbeCandidate[] = [
@@ -97,6 +141,9 @@ const NON_LLM: ProbeCandidate[] = [
 /** 不探測的模型與理由，報告照列。 */
 export const EXCLUDED_CANDIDATES: ExcludedCandidate[] = [
   { type: 'moderation', provider: 'openrouter', model: 'nvidia/nemotron-3.5-content-safety:free', reason: 'OpenRouter /api/v1/models 2026-12-02 查不到這個 id' },
+  { type: 'llm', provider: 'cloudflare', model: '@cf/qwen/qwen3-30b-a3b-fp8', reason: 'Workers AI 2026-11-20 停用（2026-12-02 探測回 5028）' },
+  { type: 'llm', provider: 'cloudflare', model: '@cf/aisingapore/gemma-sea-lion-v4-27b-it、@cf/qwen/qwen2.5-coder-32b-instruct、@cf/meta/llama-3.2-11b-vision-instruct、@cf/mistral/mistral-7b-instruct-v0.2-lora', reason: 'Workers AI 模型頁沒有 function_calling（2026-12-03）' },
+  { type: 'llm', provider: 'opencode', model: 'jev-1.13-free', reason: '不支援工具呼叫，是替請求挑模型的路由器（opencode Zen 清單 2026-12-03）' },
   { type: 'image', provider: 'cloudflare', model: '@cf/stabilityai/stable-diffusion-xl-base-1.0', reason: 'Workers AI 模型頁標示 2026-11-20 停用' },
   { type: 'image', provider: 'cloudflare', model: '@cf/bytedance/stable-diffusion-xl-lightning', reason: 'Workers AI 模型頁標示 2026-11-20 停用' },
   { type: 'image', provider: 'cloudflare', model: '@cf/lykon/dreamshaper-8-lcm', reason: 'Workers AI 模型頁標示 2026-11-20 停用' },
@@ -135,7 +182,9 @@ export function defaultCandidates(openRouterFree: readonly string[] = OPENROUTER
     ...GEMINI_LLM.map((m) => llm('gemini', m)),
     ...openRouterFree.map((m) => llm('openrouter', m)),
     ...WORKERS_AI_LLM.map((m) => llm('cloudflare', m)),
+    ...NVIDIA_LLM.map((m) => llm('nvidia', m)),
     llm('nvidia', 'openai/gpt-oss-20b'),
+    ...OPENCODE_FREE.map((m) => llm('opencode', m)),
     ...NON_LLM,
   ])
 }
