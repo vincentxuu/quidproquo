@@ -16,6 +16,7 @@ import { shouldRequestApproval, decisionReason } from './mode'
 import { buildToolControlRequest, buildControlRequestEvent } from './control-protocol'
 import { waitForApproval } from './approval-queue'
 import { isPlanModeExitRequest } from './plan-mode'
+import { limitToolResult } from './tool-result-limit'
 
 export type LoopMessage = {
   role: 'user' | 'assistant' | 'tool_result'
@@ -305,7 +306,7 @@ export async function runLoop(
         const durationMs = Date.now() - toolUseStart
         const toolMsg: LoopMessage = {
           role: 'tool_result',
-          content: typeof result === 'string' ? result : JSON.stringify(result),
+          content: limitToolResult(typeof result === 'string' ? result : (JSON.stringify(result) ?? ''), tc.name),
           toolCallId: tc.id,
           toolName: tc.name,
         }
@@ -327,7 +328,7 @@ export async function runLoop(
         const durationMs = Date.now() - toolUseStart
         const toolMsg: LoopMessage = {
           role: 'tool_result',
-          content: `Error: ${err}`,
+          content: limitToolResult(`Error: ${err}`, tc.name),
           toolCallId: tc.id,
           toolName: tc.name,
         }

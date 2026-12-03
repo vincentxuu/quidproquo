@@ -27,6 +27,8 @@ import type { McpServerConfig, McpToolDefinition } from '../../lib/mcp-proxy/typ
 import { dispatchRoutineNotification } from '../../lib/notification/routine-hook'
 import { recordRoutineRunStatus } from '../../lib/agent/routine-run'
 import { toGeminiToolDefs } from '../../lib/agent/gemini-tool-schema'
+import { createToolNameCodec, type ToolNameCodec } from '../../lib/agent/tool-name-codec'
+import { AGENT_INPUT_TOKEN_BUDGET, estimateTextTokens, pruneOldToolResults } from '../../lib/agent/context-pruner'
 
 type StartRunOptions = {
   skill?: string
@@ -175,7 +177,7 @@ async function buildRepoContext(runner: RunnerHandle, repo: string, branch?: str
   ].join('\n'), 18_000)
 }
 
-function loopMessageToLangChain(m: LoopMessage): BaseMessageLike {
+function loopMessageToLangChain(m: LoopMessage, wireToolName: (name: string) => string = (name) => name): BaseMessageLike {
   if (m.role === 'user') return new HumanMessage(m.content)
   if (m.role === 'tool_result' && m.toolCallId) return new ToolMessage({ content: m.content, tool_call_id: m.toolCallId })
   if (m.role === 'assistant') {
@@ -184,7 +186,7 @@ function loopMessageToLangChain(m: LoopMessage): BaseMessageLike {
         content: m.content || '',
         tool_calls: m.toolCalls.map((tc) => ({
           id: tc.id,
-          name: tc.name,
+          name: wireToolName(tc.name),
           args: (typeof tc.input === 'object' && tc.input !== null ? tc.input : {}) as Record<string, unknown>,
         })),
         additional_kwargs: m.providerMetadata ?? {},
@@ -389,6 +391,35 @@ function buildToolDefinitions(
 }
 
 type ToolCallResult = { id: string; name: string; input: unknown }
+
+/** What one run sends with every model request: wire-safe tool names and the room left for history. */
+interface ModelRequestPlan {
+  toolNames: ToolNameCodec
+  wireToolDefs: LangChainToolDef[]
+  /** AGENT_INPUT_TOKEN_BUDGET minus the system prompts and tool definitions sent every turn. */
+  historyBudget: number
+}
+
+function planModelRequests(toolDefs: LangChainToolDef[], systemTexts: string[]): ModelRequestPlan {
+  const toolNames = createToolNameCodec(toolDefs.map((def) => def.function.name))
+  const wireToolDefs = toolDefs.map((def) => ({ ...def, function: { ...def.function, name: toolNames.encode(def.function.name) } }))
+  const fixedTokens = estimateTextTokens(systemTexts.join('\n') + JSON.stringify(wireToolDefs))
+  return { toolNames, wireToolDefs, historyBudget: Math.max(0, AGENT_INPUT_TOKEN_BUDGET - fixedTokens) }
+}
+
+/** History as sent to the model: older tool results cleared to fit the budget, tool names on the wire. */
+function toModelMessages(sessionId: string, msgs: LoopMessage[], plan: ModelRequestPlan): BaseMessageLike[] {
+  const pruned = pruneOldToolResults(msgs, plan.historyBudget)
+  if (pruned.cleared > 0) {
+    console.info(`[agent] ${sessionId}: cleared ${pruned.cleared} older tool results, history ~${pruned.estimatedTokens} tokens (budget ${plan.historyBudget})`)
+  }
+  return pruned.messages.map((m) => loopMessageToLangChain(m, plan.toolNames.encode))
+}
+
+function withOriginalToolNames(result: ModelInvokeResult, plan: ModelRequestPlan): ModelInvokeResult {
+  if (!result.toolCalls?.length) return result
+  return { ...result, toolCalls: result.toolCalls.map((tc) => ({ ...tc, name: plan.toolNames.decode(tc.name) })) }
+}
 
 interface ModelInvokeResult {
   content: string
@@ -693,7 +724,6 @@ export class AgentSessionDO extends DurableObject<Env> {
     const kernel = createKernel(this.env)
     const modelConfig = resolveModelConfig(options.model)
     const { apiKeys, keyLists } = await resolveProviderKeySets(this.env.DB)
-    const toBaseMessage = loopMessageToLangChain
     const failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
     let runner: RunnerHandle | undefined
     let saveError: unknown
@@ -752,6 +782,13 @@ export class AgentSessionDO extends DurableObject<Env> {
       } catch { /* non-fatal */ }
     }
 
+    const systemTexts = [
+      ...(skillContext ? [`Skill ${options.skill}:\n${skillContext}`] : []),
+      ...(repoContext ? [repoContext] : []),
+      ...(skillCatalog ? [skillCatalog] : []),
+    ]
+    const requestPlan = planModelRequests(toolDefs, systemTexts)
+
     try {
       await runLoop(
         [userMsg],
@@ -763,12 +800,11 @@ export class AgentSessionDO extends DurableObject<Env> {
           modelInvoke: async (msgs) => {
             try {
               const lcMessages: BaseMessageLike[] = [
-                ...(skillContext ? [new SystemMessage(`Skill ${options.skill}:\n${skillContext}`)] : []),
-                ...(repoContext ? [new SystemMessage(repoContext)] : []),
-                ...(skillCatalog ? [new SystemMessage(skillCatalog)] : []),
-                ...msgs.map(toBaseMessage),
+                ...systemTexts.map((text) => new SystemMessage(text)),
+                ...toModelMessages(session.id, msgs, requestPlan),
               ]
-              return await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, toolDefs, failover)
+              const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover)
+              return withOriginalToolNames(result, requestPlan)
             } catch (e) {
               // A model failure ends the run as failed instead of passing for an answer.
               const msg = e instanceof Error ? e.message : String(e)
@@ -893,6 +929,7 @@ export class AgentSessionDO extends DurableObject<Env> {
     const toolDefs = buildToolDefinitions(false, mcpTools, enabled?.snapshotToolDefs)
     if (enabled) snapshotToolRoutes = enabled.snapshotToolRoutes
     const failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
+    const requestPlan = planModelRequests(toolDefs, [])
 
     try {
       await runLoop(
@@ -903,8 +940,9 @@ export class AgentSessionDO extends DurableObject<Env> {
           kv: this.env.SESSION,
           modelInvoke: async (msgs) => {
             try {
-              const lcMessages: BaseMessageLike[] = msgs.map(loopMessageToLangChain)
-              return await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, toolDefs, failover)
+              const lcMessages = toModelMessages(sessionId, msgs, requestPlan)
+              const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover)
+              return withOriginalToolNames(result, requestPlan)
             } catch (e) {
               const msg = e instanceof Error ? e.message : String(e)
               throw new Error(`model error: ${msg}`)
