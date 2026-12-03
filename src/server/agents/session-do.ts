@@ -1,6 +1,6 @@
 import { DurableObject } from 'cloudflare:workers'
 import type { Env } from '../../lib/config/env'
-import { runLoop, type LoopMessage } from '../../lib/agent/durable-agent'
+import { runLoop, type LoopMessage, type LoopState } from '../../lib/agent/durable-agent'
 import { createKernel } from '../../lib/agent/kernel'
 import { createSessionManager } from '../../lib/agent/session-manager'
 import type { SessionEvent } from '../../lib/agent/events'
@@ -789,8 +789,9 @@ export class AgentSessionDO extends DurableObject<Env> {
     ]
     const requestPlan = planModelRequests(toolDefs, systemTexts)
 
+    let loopState: LoopState | undefined
     try {
-      await runLoop(
+      loopState = await runLoop(
         [userMsg],
         {
           sessionId: session.id,
@@ -867,8 +868,9 @@ export class AgentSessionDO extends DurableObject<Env> {
     }
     if (saveError) throw saveError
 
-    await mgr.transition(session.id, 'done')
-    await recordRoutineRunStatus(this.env.DB, session.id, 'done').catch(() => {})
+    const finalStatus = loopState?.hitMaxTurns ? 'failed' : 'done'
+    await mgr.transition(session.id, finalStatus)
+    await recordRoutineRunStatus(this.env.DB, session.id, finalStatus).catch(() => {})
     await dispatchRoutineNotification(this.env.DB, this.env, session.id)
 
     const resultEvent: SessionEvent = { type: 'result', content: 'Session complete', totalTokens: 0, totalCostUsd: 0 }
@@ -931,8 +933,9 @@ export class AgentSessionDO extends DurableObject<Env> {
     const failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
     const requestPlan = planModelRequests(toolDefs, [])
 
+    let loopState: LoopState | undefined
     try {
-      await runLoop(
+      loopState = await runLoop(
         history,
         {
           sessionId,
@@ -996,8 +999,9 @@ export class AgentSessionDO extends DurableObject<Env> {
       // runLoop error handled by transition below
     }
 
-    await mgr.transition(session.id, 'done')
-    await recordRoutineRunStatus(this.env.DB, session.id, 'done').catch(() => {})
+    const finalStatus = loopState?.hitMaxTurns ? 'failed' : 'done'
+    await mgr.transition(session.id, finalStatus)
+    await recordRoutineRunStatus(this.env.DB, session.id, finalStatus).catch(() => {})
     await dispatchRoutineNotification(this.env.DB, this.env, session.id)
 
     const resultEvent: SessionEvent = { type: 'result', content: 'Session complete', totalTokens: 0, totalCostUsd: 0 }

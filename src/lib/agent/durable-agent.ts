@@ -32,6 +32,8 @@ export type LoopState = {
   messages: LoopMessage[]
   turnCount: number
   pendingApprovals: Map<string, unknown>
+  /** 輪數用完時模型還在呼叫工具：工作沒做完，不能記成完成 */
+  hitMaxTurns?: boolean
 }
 
 // 與 session-do.ts 的 SANDBOX_TOOL_DEFS 對齊：只執行有提供給模型的工具，模型自己編出的名字走 syscall 回報未知工具
@@ -84,7 +86,8 @@ export type LoopDeps = {
   hooks?: ToolHook[]
 }
 
-const MAX_TURNS = 30
+// 一支 daily-digest 要讀 skill、抓多個來源、寫中英兩篇、跑檢查再 commit，30 輪連讀完規則都不夠。
+const MAX_TURNS = 150
 
 async function writeEventToD1(
   deps: LoopDeps,
@@ -351,6 +354,7 @@ export async function runLoop(
   }
 
   if (state.turnCount >= MAX_TURNS) {
+    state.hitMaxTurns = true
     const resultEvent: SessionEvent = {
       type: 'result',
       content: `Max turns reached (${state.turnCount})`,
