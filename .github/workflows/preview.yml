@@ -23,7 +23,7 @@ jobs:
           version: 10.33.3
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       # node_modules/.astro 存的是 Markdown 渲染結果；文章沒改就沿用。前綴要涵蓋
@@ -35,9 +35,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: node_modules/.astro
-          key: ${{ runner.os }}-astro-v2-${{ hashFiles('astro.config.mjs', 'pnpm-lock.yaml', 'src/plugins/**', 'src/data/climbing-videos.ts') }}-${{ hashFiles('src/content/**/*.md') }}
+          key: ${{ runner.os }}-astro-v2-${{ hashFiles('astro.config.mjs', 'pnpm-lock.yaml', 'src/plugins/**', 'src/data/climbing-videos.ts', 'src/data/bodyMap.ts') }}-${{ hashFiles('src/content/**/*.md') }}
           restore-keys: |
-            ${{ runner.os }}-astro-v2-${{ hashFiles('astro.config.mjs', 'pnpm-lock.yaml', 'src/plugins/**', 'src/data/climbing-videos.ts') }}-
+            ${{ runner.os }}-astro-v2-${{ hashFiles('astro.config.mjs', 'pnpm-lock.yaml', 'src/plugins/**', 'src/data/climbing-videos.ts', 'src/data/bodyMap.ts') }}-
       - name: Restore OG image cache
         uses: actions/cache@v6
         with:

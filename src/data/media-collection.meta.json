@@ -1,0 +1,2706 @@
+{
+  "_readme": "由 scripts/collection-meta.mjs 產生，勿手改。客觀資料（片長、集數、製作、演員角色、主題曲、橫幅）來自 TMDB 公開頁、AniList、MyAnimeList；動漫沿 AniList 續集關聯收集各季，themes[].season 是 seasonList 的索引；站主手寫內容在 media-collection.json。",
+  "works": {
+    "attack-on-titan": {
+      "fetchedAt": "2026-12-01",
+      "source": {
+        "anilist": "https://anilist.co/anime/16498",
+        "mal": "https://myanimelist.net/anime/16498"
+      },
+      "ids": {
+        "anilist": 16498,
+        "mal": 16498
+      },
+      "backdrop": "/images/collection/attack-on-titan-backdrop.jpg",
+      "tagline": null,
+      "runtime": 24,
+      "episodes": 89,
+      "seasons": 8,
+      "seasonList": [
+        {
+          "title": "Attack on Titan",
+          "native": "進撃の巨人",
+          "year": 2013,
+          "episodes": 25,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2013-04-07",
+          "end": "2013-09-28",
+          "studios": [
+            "WIT STUDIO"
+          ],
+          "directors": [
+            "荒木哲郎"
+          ],
+          "descriptionSource": "Several hundred years ago, humans were nearly exterminated by titans. Titans are typically several stories tall, seem to have no intelligence, devour human beings and, worst of all, seem to do it for the pleasure rather than as a food source. A small percentage of humanity survived by walling themselves in a city protected by extremely high walls, even taller than the biggest of titans. Flash forward to the present and the city has not seen a titan in over 100 years. Teenage boy Eren and his foster sister Mikasa witness something horrific as the city walls are destroyed by a colossal titan that appears out of thin air. As the smaller titans flood the city, the two kids watch in horror as their mother is eaten alive. Eren vows that he will murder every single titan and take revenge for all of mankind.",
+          "ids": {
+            "anilist": 16498,
+            "mal": 16498
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-01.jpg"
+        },
+        {
+          "title": "Attack on Titan Season 2",
+          "native": "進撃の巨人 Season２",
+          "year": 2017,
+          "episodes": 12,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2017-04-01",
+          "end": "2017-06-17",
+          "studios": [
+            "WIT STUDIO"
+          ],
+          "directors": [
+            "荒木哲郎",
+            "肥塚正史"
+          ],
+          "descriptionSource": "Eren Jaeger swore to wipe out every last Titan, but in a battle for his life he wound up becoming the thing he hates most. With his new powers, he fights for humanity's freedom facing the monsters that threaten his home. After a bittersweet victory against the Female Titan, Eren finds no time to rest—a horde of Titans is approaching Wall Rose and the battle for humanity continues!",
+          "ids": {
+            "anilist": 20958,
+            "mal": 25777
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-02.jpg"
+        },
+        {
+          "title": "Attack on Titan Season 3",
+          "native": "進撃の巨人 Season３",
+          "year": 2018,
+          "episodes": 12,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2018-07-23",
+          "end": "2018-10-15",
+          "studios": [
+            "WIT STUDIO"
+          ],
+          "directors": [
+            "荒木哲郎",
+            "肥塚正史"
+          ],
+          "descriptionSource": "Eren and his companions in the 104th are assigned to the newly-formed Levi Squad, whose assignment is to keep Eren and Historia safe given Eren's newly-discovered power and Historia's knowledge and pedigree. Levi and Erwin have good reason to be concerned, because the priest of the Church that Hanji had hidden away was found tortured to death, making it clear that the Military Police are involved with the cover-up. Things get more harrowing when the MPs make a move on Erwin and the Levi Squad narrowly avoids capture. Eren is also having problems with his Titan transformation, and a deadly killer has been hired to secure Eren and Historia, one Levi knows all too well from his youth.",
+          "ids": {
+            "anilist": 99147,
+            "mal": 35760
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-03.jpg"
+        },
+        {
+          "title": "Attack on Titan Season 3 Part 2",
+          "native": "進撃の巨人 Season３ Part.2",
+          "year": 2019,
+          "episodes": 10,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2019-04-29",
+          "end": "2019-07-01",
+          "studios": [
+            "WIT STUDIO"
+          ],
+          "directors": [
+            "荒木哲郎",
+            "肥塚正史"
+          ],
+          "descriptionSource": "The battle to retake Wall Maria begins now! With Eren’s new hardening ability, the Scouts are confident they can seal the wall and take back Shiganshina District. If they succeed, Eren can finally unlock the secrets of the basement—and the world. But danger lies in wait as Reiner, Bertholdt, and the Beast Titan have plans of their own. Could this be humanity’s final battle for survival?",
+          "ids": {
+            "anilist": 104578,
+            "mal": 38524
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-04.jpg"
+        },
+        {
+          "title": "Attack on Titan Final Season",
+          "native": "進撃の巨人 The Final Season",
+          "year": 2021,
+          "episodes": 16,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2020-12-07",
+          "end": "2021-03-29",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "林祐一郎"
+          ],
+          "descriptionSource": "It’s been four years since the Scout Regiment reached the shoreline, and the world looks different now. Things are heating up as the fate of the Scout Regiment—and the people of Paradis—are determined at last. However, Eren is missing. Will he reappear before age-old tensions between Marleyans and Eldians result in the war of all wars?",
+          "ids": {
+            "anilist": 110277,
+            "mal": 40028
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-05.jpg"
+        },
+        {
+          "title": "Attack on Titan Final Season Part 2",
+          "native": "進撃の巨人 The Final Season Part 2",
+          "year": 2022,
+          "episodes": 12,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2022-01-10",
+          "end": "2022-04-04",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "林祐一郎"
+          ],
+          "descriptionSource": "The war for Paradis zeroes in on Shiganshina just as Jaegerists have seized control. After taking a huge blow from a surprise attack led by Eren, Marley swiftly acts to return the favor. With Zeke’s true plan revealed and a military forced under new rule, this battle might be fought on two fronts. Does Eren intend on fulfilling his half-brother’s wishes or does he have a plan of his own?",
+          "ids": {
+            "anilist": 131681,
+            "mal": 48583
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-06.jpg"
+        },
+        {
+          "title": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+          "native": "進撃の巨人 The Final Season完結編 前編",
+          "year": 2023,
+          "episodes": 1,
+          "status": "FINISHED",
+          "format": "SPECIAL",
+          "start": "2023-03-04",
+          "end": "2023-03-04",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "林祐一郎"
+          ],
+          "descriptionSource": "The fate of the world hangs in the balance as Eren unleashes the ultimate power of the Titans. With a burning determination to eliminate all who threaten Eldia, he leads an unstoppable army of Colossal Titans towards Marley. Now a motley crew of his former comrades and enemies scramble to halt his deadly mission, the only question is, can they stop him?",
+          "ids": {
+            "anilist": 146984,
+            "mal": 51535
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-07.jpg"
+        },
+        {
+          "title": "Attack on Titan Final Season THE FINAL CHAPTERS Special 2",
+          "native": "進撃の巨人 The Final Season完結編 後編",
+          "year": 2023,
+          "episodes": 1,
+          "status": "FINISHED",
+          "format": "SPECIAL",
+          "start": "2023-11-05",
+          "end": "2023-11-05",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "林祐一郎"
+          ],
+          "descriptionSource": "Eren, as the Founding Titan, advances on Fort Salta with countless other Titans. Appearing before the refugees, who stand on the brink of despair, are Mikasa, Armin, Jean, Conny, Reiner, Pieck, and Levi, who narrowly escaped from the rumbling. The battle between former comrades and childhood friends with Eren concludes here.",
+          "ids": {
+            "anilist": 162314,
+            "mal": null
+          },
+          "cover": "/images/collection/seasons/attack-on-titan-08.jpg"
+        }
+      ],
+      "studios": [
+        "WIT STUDIO",
+        "MAPPA"
+      ],
+      "directors": [
+        {
+          "name": "荒木哲郎",
+          "role": "Chief Director",
+          "id": {
+            "anilist": 100088
+          }
+        },
+        {
+          "name": "肥塚正史",
+          "role": "Director",
+          "id": {
+            "anilist": 118905
+          }
+        },
+        {
+          "name": "林祐一郎",
+          "role": "Director",
+          "id": {
+            "anilist": 115016
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "梶裕貴",
+          "character": "エレン・イェーガー",
+          "characterRomaji": "Eren Yeager",
+          "order": 0,
+          "role": "MAIN",
+          "id": {
+            "anilist": 40882
+          },
+          "image": "/images/collection/people/attack-on-titan-01.jpg"
+        },
+        {
+          "name": "石川由依",
+          "character": "ミカサ・アッカーマン",
+          "characterRomaji": "Mikasa Ackerman",
+          "order": 1,
+          "role": "MAIN",
+          "id": {
+            "anilist": 40881
+          },
+          "image": "/images/collection/people/attack-on-titan-02.png"
+        },
+        {
+          "name": "井上麻里奈",
+          "character": "アルミン・アルレルト",
+          "characterRomaji": "Armin Arlert",
+          "order": 2,
+          "role": "MAIN",
+          "id": {
+            "anilist": 46494
+          },
+          "image": "/images/collection/people/attack-on-titan-03.png"
+        },
+        {
+          "name": "神谷浩史",
+          "character": "リヴァイ",
+          "characterRomaji": "Levi",
+          "order": 3,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 45627
+          },
+          "image": "/images/collection/people/attack-on-titan-04.png"
+        },
+        {
+          "name": "小林ゆう",
+          "character": "サシャ・ブラウス",
+          "characterRomaji": "Sasha Blouse",
+          "order": 4,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 45887
+          },
+          "image": "/images/collection/people/attack-on-titan-05.jpg"
+        },
+        {
+          "name": "細谷佳正",
+          "character": "ライナー・ブラウン",
+          "characterRomaji": "Reiner Braun",
+          "order": 5,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 46484
+          },
+          "image": "/images/collection/people/attack-on-titan-06.png"
+        },
+        {
+          "name": "下野紘",
+          "character": "コニー・スプリンガー",
+          "characterRomaji": "Connie Springer",
+          "order": 6,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 46486
+          },
+          "image": "/images/collection/people/attack-on-titan-07.png"
+        },
+        {
+          "name": "橋詰知久",
+          "character": "ベルトルト・フーバー",
+          "characterRomaji": "Bertolt Hoover",
+          "order": 7,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 46488
+          },
+          "image": "/images/collection/people/attack-on-titan-08.jpg"
+        }
+      ],
+      "themes": [
+        {
+          "type": "op",
+          "title": "Guren no Yumiya (紅蓮の弓矢)",
+          "artist": "Linked Horizon",
+          "episodes": "1-13",
+          "spotify": "https://open.spotify.com/track/7FzhSDmKqNyIOK3FcwiqHo",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Jiyuu no Tsubasa (自由の翼)",
+          "artist": "Linked Horizon",
+          "episodes": "14-25",
+          "spotify": "https://open.spotify.com/track/2VtK9Fj9OS11cYb0cCvLwK",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Utsukushiki Zankoku na Sekai (美しき残酷な世界)",
+          "artist": "Yoko Hikasa",
+          "episodes": "1-13",
+          "spotify": "https://open.spotify.com/track/1LmIptfyl5QZANQYxuwvhK",
+          "youtube": "hgQyXxkwlRM",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "great escape",
+          "artist": "Cinema Staff",
+          "episodes": "14-25",
+          "spotify": "https://open.spotify.com/track/0iXYLrcgvd9u6ATFMIHMpD",
+          "youtube": "mWIaFbHG44s",
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Shinzou wo Sasageyo! (心臓を捧げよ！)",
+          "artist": "Linked Horizon",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/5bIZNB6e83zaYYFHOe1YHz",
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "Yuugure no Tori (夕暮れの鳥)",
+          "artist": "Shinsei Kamattechan",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/79xW4zeNFlcp5VKyvWk3cC",
+          "youtube": "akKQ3N6Lk2I",
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "Red Swan",
+          "artist": "YOSHIKI feat. HYDE",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/4GNMgGyZcgnE4nEdYFWJGn",
+          "youtube": "oYQmw6axrdQ",
+          "season": 2
+        },
+        {
+          "type": "ed",
+          "title": "Akatsuki no Chinkonka (暁の鎮魂歌)",
+          "artist": "Linked Horizon",
+          "episodes": "2-12",
+          "spotify": "https://open.spotify.com/track/6CcVsaoKsG4WvkZWZBvyTn",
+          "youtube": null,
+          "season": 2
+        },
+        {
+          "type": "op",
+          "title": "Shoukei to Shikabane no Michi (憧憬と屍の道)",
+          "artist": "Linked Horizon",
+          "episodes": "1-5, 7, 9-10",
+          "spotify": "https://open.spotify.com/track/1rxLfrpsIR0x2wqI6vFNdP",
+          "youtube": null,
+          "season": 3
+        },
+        {
+          "type": "ed",
+          "title": "Name of Love",
+          "artist": "Cinema Staff",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/1h1E93CLB36dBweLtfeHpj",
+          "youtube": "Sj1xs2PH-9M",
+          "season": 3
+        },
+        {
+          "type": "ed",
+          "title": "T-KT",
+          "artist": "Hiroyuki Sawano",
+          "episodes": "10",
+          "spotify": null,
+          "youtube": null,
+          "season": 3
+        },
+        {
+          "type": "op",
+          "title": "Boku no Sensou (僕の戦争)",
+          "artist": "Shinsei Kamattechan (神聖かまってちゃん)",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 4
+        },
+        {
+          "type": "ed",
+          "title": "Shougeki (衝撃)",
+          "artist": "Yuuko Andou (安藤裕子)",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/2GeK108DTmnSEfwwCR85mp",
+          "youtube": "Ccidm4djKaM",
+          "season": 4
+        },
+        {
+          "type": "op",
+          "title": "The Rumbling",
+          "artist": "SiM",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/5JJKkuYGj99dfws5MiiJSR",
+          "youtube": "OBqw818mQ1E",
+          "season": 5
+        },
+        {
+          "type": "ed",
+          "title": "Akuma no Ko (悪魔の子)",
+          "artist": "Ai Higuchi (ヒグチアイ)",
+          "episodes": "eps 1-6",
+          "spotify": "https://open.spotify.com/track/2TVFbLCdzrX0RdhWNWJmdp",
+          "youtube": "WPl10ZrhCtk",
+          "season": 5
+        },
+        {
+          "type": "ed",
+          "title": "Akuma no Ko (Instrumental) (悪魔の子 (Instrumental))",
+          "artist": "Ai Higuchi (ヒグチアイ)",
+          "episodes": "ep 7",
+          "spotify": null,
+          "youtube": null,
+          "season": 5
+        },
+        {
+          "type": "op",
+          "title": "Saigo no Kyojin (最後の巨人)",
+          "artist": "Linked Horizon (Single episodes version: eps 1-7)",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 6
+        },
+        {
+          "type": "ed",
+          "title": "UNDER THE TREE",
+          "artist": "SiM",
+          "episodes": "1",
+          "spotify": null,
+          "youtube": null,
+          "season": 6
+        },
+        {
+          "type": "ed",
+          "title": "Nisennen... Moshiku wa... Nimannengo no Kimi e... (二千年... 若しくは... 二万年後の君へ・・・)",
+          "artist": "Linked Horizon",
+          "episodes": "2",
+          "spotify": null,
+          "youtube": null,
+          "season": 6
+        }
+      ]
+    },
+    "haikyu": {
+      "fetchedAt": "2026-12-01",
+      "source": {
+        "anilist": "https://anilist.co/anime/20464",
+        "mal": "https://myanimelist.net/anime/20583"
+      },
+      "ids": {
+        "anilist": 20464,
+        "mal": 20583
+      },
+      "backdrop": "/images/collection/haikyu-backdrop.jpg",
+      "tagline": null,
+      "runtime": 24,
+      "episodes": 85,
+      "seasons": 5,
+      "seasonList": [
+        {
+          "title": "HAIKYU!!",
+          "native": "ハイキュー!!",
+          "year": 2014,
+          "episodes": 25,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2014-04-06",
+          "end": "2014-09-21",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "満仲勧"
+          ],
+          "descriptionSource": "Ever since having witnessed the \"Little Giant\" and his astonishing skills on the volleyball court, Shouyou Hinata has been bewitched by the dynamic nature of the sport. Even though his attempt to make his debut as a volleyball regular during a middle school tournament went up in flames, he longs to prove that his less-than-impressive height ceases to be a hindrance in the face of his sheer will and perseverance. When Hinata enrolls in Karasuno High School, the Little Giant's alma mater, he believes that he is one step closer to his goal of becoming a professional volleyball player. Although the school only retains a shadow of its former glory, Hinata's conviction isn't shaken until he learns that Tobio Kageyama—the prodigy who humiliated Hinata's middle school volleyball team in a crushing defeat—is now his teammate. To fulfill his desire of leaving a mark on the realm of volleyball—so often regarded as the domain of the tall and the strong—Hinata must smooth out his differences with Kageyama. Only when Hinata learns what it takes to be a part of a team will he be able to join the race to the top in earnest.",
+          "ids": {
+            "anilist": 20464,
+            "mal": 20583
+          },
+          "cover": "/images/collection/seasons/haikyu-01.png"
+        },
+        {
+          "title": "HAIKYU!! 2nd Season",
+          "native": "ハイキュー!! セカンドシーズン",
+          "year": 2015,
+          "episodes": 25,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2015-10-04",
+          "end": "2016-03-26",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "満仲勧"
+          ],
+          "descriptionSource": "Following their participation at the Inter-High, the Karasuno High School volleyball team attempts to refocus their efforts, aiming to conquer the Spring tournament instead. When they receive an invitation from long-standing rival Nekoma High, Karasuno agrees to take part in a large training camp alongside many notable volleyball teams in Tokyo and even some national level players. By playing with some of the toughest teams in Japan, they hope not only to sharpen their skills, but also come up with new attacks that would strengthen them. Moreover, Hinata and Kageyama attempt to devise a more powerful weapon, one that could possibly break the sturdiest of blocks. Facing what may be their last chance at victory before the senior players graduate, the members of Karasuno's volleyball team must learn to settle their differences and train harder than ever if they hope to overcome formidable opponents old and new—including their archrival Aoba Jousai and its world-class setter Tooru Oikawa.",
+          "ids": {
+            "anilist": 20992,
+            "mal": 28891
+          },
+          "cover": "/images/collection/seasons/haikyu-02.png"
+        },
+        {
+          "title": "HAIKYU!! 3rd Season",
+          "native": "ハイキュー!! 烏野高校 VS 白鳥沢学園高校",
+          "year": 2016,
+          "episodes": 10,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2016-10-08",
+          "end": "2016-12-10",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "満仲勧"
+          ],
+          "descriptionSource": "After the victory against Aoba Jousai High, Karasuno High School, once called “a fallen powerhouse, a crow that can’t fly,” has finally reached the climax of the heated Spring tournament. Now, to advance to nationals, the Karasuno team has to defeat the powerhouse Shiratorizawa Academy. Karasuno’s greatest hurdle is their adversary’s ace, Wakatoshi Ushijima, the number one player in the Miyagi Prefecture, and one of the country’s top three aces. Only the strongest team will make it to the national tournament. Since this match is the third-year players’ last chance to qualify for nationals, Karasuno has to use everything they learned during the training camp and prior matches to attain victory. Filled with restlessness and excitement, both teams are determined to come out on top in the third season of Haikyuu!!.",
+          "ids": {
+            "anilist": 21698,
+            "mal": 32935
+          },
+          "cover": "/images/collection/seasons/haikyu-03.png"
+        },
+        {
+          "title": "HAIKYU!! TO THE TOP",
+          "native": "ハイキュー!! TO THE TOP",
+          "year": 2020,
+          "episodes": 13,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2020-01-11",
+          "end": "2020-04-04",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "佐藤雅子"
+          ],
+          "descriptionSource": "The Karasuno High School Volleyball Club finally won their way into the nationals after an intense battle for the Miyagi Prefecture Spring Tournament qualifiers. As they were preparing for the nationals, Kageyama is invited to go to All-Japan Youth Training Camp. At the same time, Tsukishima is invited to go to a special rookie select training camp for first-years in Miyagi Prefecture. Hinata feels panic that he’s being left behind as one of the first-years and then decides to show up at the Miyagi Prefecture rookie select training camp anyway...",
+          "ids": {
+            "anilist": 106625,
+            "mal": 38883
+          },
+          "cover": "/images/collection/seasons/haikyu-04.png"
+        },
+        {
+          "title": "HAIKYU!! TO THE TOP Part 2",
+          "native": "ハイキュー!! TO THE TOP 2",
+          "year": 2020,
+          "episodes": 12,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2020-10-03",
+          "end": "2020-12-19",
+          "studios": [
+            "Production I.G"
+          ],
+          "directors": [
+            "佐藤雅子"
+          ],
+          "descriptionSource": "The second half of Haikyuu!! 4th season kicks-off where the first part ended. Karasuno High won their first match of The Spring Nationals against Tsubakihara Academy. Karasuno High is excited to be back in the Spring Nationals after many years of not making it, so can they handle the pressure of playing against the best teams in Japan? Will they make it to the top?",
+          "ids": {
+            "anilist": 113538,
+            "mal": 40776
+          },
+          "cover": "/images/collection/seasons/haikyu-05.jpg"
+        }
+      ],
+      "studios": [
+        "Production I.G"
+      ],
+      "directors": [
+        {
+          "name": "満仲勧",
+          "role": "Director",
+          "id": {
+            "anilist": 113823
+          }
+        },
+        {
+          "name": "佐藤雅子",
+          "role": "Director",
+          "id": {
+            "anilist": 126654
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "村瀬歩",
+          "character": "日向翔陽",
+          "characterRomaji": "Shouyou Hinata",
+          "order": 0,
+          "role": "MAIN",
+          "id": {
+            "anilist": 64769
+          },
+          "image": "/images/collection/people/haikyu-01.png"
+        },
+        {
+          "name": "石川界人",
+          "character": "影山飛雄",
+          "characterRomaji": "Tobio Kageyama",
+          "order": 1,
+          "role": "MAIN",
+          "id": {
+            "anilist": 64771
+          },
+          "image": "/images/collection/people/haikyu-02.png"
+        },
+        {
+          "name": "入野自由",
+          "character": "菅原孝支",
+          "characterRomaji": "Koushi Sugawara",
+          "order": 2,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67321
+          },
+          "image": "/images/collection/people/haikyu-03.png"
+        },
+        {
+          "name": "日野聡",
+          "character": "澤村大地",
+          "characterRomaji": "Daichi Sawamura",
+          "order": 3,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67323
+          },
+          "image": "/images/collection/people/haikyu-04.png"
+        },
+        {
+          "name": "林勇",
+          "character": "田中龍之介",
+          "characterRomaji": "Ryuunosuke Tanaka",
+          "order": 4,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67325
+          },
+          "image": "/images/collection/people/haikyu-05.jpg"
+        },
+        {
+          "name": "岡本信彦",
+          "character": "西谷夕",
+          "characterRomaji": "Yuu Nishinoya",
+          "order": 5,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67327
+          },
+          "image": "/images/collection/people/haikyu-06.jpg"
+        },
+        {
+          "name": "内山昂輝",
+          "character": "月島蛍",
+          "characterRomaji": "Kei Tsukishima",
+          "order": 6,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67329
+          },
+          "image": "/images/collection/people/haikyu-07.png"
+        },
+        {
+          "name": "増田俊樹",
+          "character": "縁下力",
+          "characterRomaji": "Chikara Ennoshita",
+          "order": 7,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67331
+          },
+          "image": "/images/collection/people/haikyu-08.png"
+        }
+      ],
+      "themes": [
+        {
+          "type": "op",
+          "title": "Imagination (イマジネーション)",
+          "artist": "SPYAIR",
+          "episodes": "1-13",
+          "spotify": "https://open.spotify.com/track/0hIn8Jp4UDAwzTRlH31muj",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Ah Yeah!!",
+          "artist": "Sukima Switch",
+          "episodes": "15-25",
+          "spotify": "https://open.spotify.com/track/3LXpZ28ebxPHH1aUc9167L",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Tenchi Gaeshi (天地ガエシ)",
+          "artist": "NICO Touches the Walls",
+          "episodes": "1-13",
+          "spotify": "https://open.spotify.com/track/2BeBpYyKEcbk0EbZ1S5OhM",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Ah Yeah!!",
+          "artist": "Sukima Switch",
+          "episodes": "14",
+          "spotify": "https://open.spotify.com/track/3LXpZ28ebxPHH1aUc9167L",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "LEO",
+          "artist": "tacica",
+          "episodes": "15-25",
+          "spotify": "https://open.spotify.com/track/2LIG7ArCZBd3lySwBEGd0q",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "I'm A Believer (アイム・ア・ビリーバー)",
+          "artist": "SPYAIR",
+          "episodes": "1-13",
+          "spotify": "https://open.spotify.com/track/2gVEP5chQzs7pHEemZpMBO",
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "FLY HIGH!!",
+          "artist": "BURNOUT SYNDROMES",
+          "episodes": "14-25",
+          "spotify": "https://open.spotify.com/track/3YOZLPRiTuYgItSGO41gPT",
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "Climber (クライマー)",
+          "artist": "Galileo Galilei",
+          "episodes": "1-13",
+          "spotify": "https://open.spotify.com/track/0var06tEoXUqS76RScrCCP",
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "Hatsunetsu (発熱)",
+          "artist": "tacica",
+          "episodes": "14-25",
+          "spotify": "https://open.spotify.com/track/4Ud0x5ZkP50dWDDIXAKzLH",
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "Hikari Are (ヒカリアレ)",
+          "artist": "BURNOUT SYNDROMES",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/5WLaJoYalaASb9JB7Yk5U6",
+          "youtube": null,
+          "season": 2
+        },
+        {
+          "type": "ed",
+          "title": "Mashi Mashi (マシ・マシ)",
+          "artist": "NICO Touches the Walls",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/6c6WreivKNC4zXb00lUJtI",
+          "youtube": null,
+          "season": 2
+        },
+        {
+          "type": "op",
+          "title": "PHOENIX",
+          "artist": "BURNOUT SYNDROMES",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/7yMCljF3pdi6zn9Qz98L2m",
+          "youtube": null,
+          "season": 3
+        },
+        {
+          "type": "ed",
+          "title": "Kessen Spirit (決戦スピリット)",
+          "artist": "CHiCO with HoneyWorks",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/0ga108tnC9yVAWiH3mCsO0",
+          "youtube": null,
+          "season": 3
+        },
+        {
+          "type": "op",
+          "title": "Toppakou (突破口)",
+          "artist": "SUPER BEAVER",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/481beimUiUnMUzSbOAFcUT",
+          "youtube": "AT2tulhSprE",
+          "season": 4
+        },
+        {
+          "type": "ed",
+          "title": "One Day",
+          "artist": "SPYAIR",
+          "episodes": "1-11",
+          "spotify": "https://open.spotify.com/track/4VKImVpGSJ60yBqjiKDPvZ",
+          "youtube": "IdUUam2H1y0",
+          "season": 4
+        },
+        {
+          "type": "ed",
+          "title": "Imagination",
+          "artist": "SPYAIR",
+          "episodes": "12",
+          "spotify": "https://open.spotify.com/track/2myR1tzmscTcGc3gBGcSov",
+          "youtube": "wDIUyyQqQ_M",
+          "season": 4
+        }
+      ]
+    },
+    "ace-of-diamond": {
+      "fetchedAt": "2026-12-01",
+      "source": {
+        "anilist": "https://anilist.co/anime/18689",
+        "mal": "https://myanimelist.net/anime/18689"
+      },
+      "ids": {
+        "anilist": 18689,
+        "mal": 18689
+      },
+      "backdrop": "/images/collection/ace-of-diamond-backdrop.jpg",
+      "tagline": null,
+      "runtime": 24,
+      "episodes": 191,
+      "seasons": 5,
+      "seasonList": [
+        {
+          "title": "Ace of the Diamond",
+          "native": "ダイヤのA",
+          "year": 2013,
+          "episodes": 75,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2013-10-06",
+          "end": "2015-03-29",
+          "studios": [
+            "Production I.G",
+            "MADHOUSE"
+          ],
+          "directors": [
+            "増原光幸"
+          ],
+          "descriptionSource": "With a stray pitch that completely missed the batter, Eijun Sawamura loses his final middle school baseball game. Frustrated by this defeat, Eijun and his teammates vow to reach the national tournament once they are in high school. But everything changes when a scout unexpectedly invites him to Tokyo's prestigious Seidou High School after seeing the potential in his unusual pitching style. Encouraged by his teammates, Eijun accepts the offer, ready to improve his skills and play at a much more competitive level of baseball. However, now surrounded by a large number of skilled players, Eijun struggles to find his place on the team. He declares that he will one day become the team's ace, but that's only if fellow first year Satoru Furuya doesn't take the title first, with his breakneck fastballs that earn him a coveted spot on the starting roster. With the addition of these talented new players to an already powerful lineup, the Seidou baseball team aims to become the best in Japan, facing off against a number of formidable foes that stand in their way.",
+          "ids": {
+            "anilist": 18689,
+            "mal": 18689
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-01.jpg"
+        },
+        {
+          "title": "Ace of the Diamond Second Season",
+          "native": "ダイヤのA～Second Season～",
+          "year": 2015,
+          "episodes": 51,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2015-04-06",
+          "end": "2016-03-28",
+          "studios": [
+            "Production I.G",
+            "MADHOUSE"
+          ],
+          "directors": [
+            "増原光幸"
+          ],
+          "descriptionSource": "After the National Tournament, the Seidou High baseball team moves forward with uncertainty as the Fall season quickly approaches. In an attempt to build a stronger team centered around their new captain, fresh faces join the starting roster for the very first time. Previous losses weigh heavily on the minds of the veteran players as they continue their rigorous training, preparing for what will inevitably be their toughest season yet. Rivals both new and old stand in their path as Seidou once again climbs their way toward the top, one game at a time. Needed now more than ever before, Furuya and Eijun must be determined to pitch with all their skill and strength in order to lead their team to victory. And this time, one of these young pitchers may finally claim that coveted title: \"The Ace of Seidou.\"",
+          "ids": {
+            "anilist": 21085,
+            "mal": 30230
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-02.jpg"
+        },
+        {
+          "title": "Ace of the Diamond act II",
+          "native": "ダイヤのA actⅡ",
+          "year": 2019,
+          "episodes": 52,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2019-04-02",
+          "end": "2020-03-31",
+          "studios": [
+            "MADHOUSE"
+          ],
+          "directors": [
+            "増原光幸"
+          ],
+          "descriptionSource": "Picking up the next year after the end of the fall tournament, Seidou High School baseball team battle it out with new and old faces as they begin their tournament run at Koshien.",
+          "ids": {
+            "anilist": 105749,
+            "mal": 38731
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-03.jpg"
+        },
+        {
+          "title": "Ace of the Diamond act II -Second Season-",
+          "native": "ダイヤのA actII -Second Season-",
+          "year": 2026,
+          "episodes": 13,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2026-04-05",
+          "end": "2026-06-28",
+          "studios": [
+            "OLM"
+          ],
+          "directors": [
+            "大庭秀昭"
+          ],
+          "descriptionSource": "The Seido baseball club heads to the spring invitational for an ultimate, heated baseball game!",
+          "ids": {
+            "anilist": 177634,
+            "mal": 58877
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-04.png"
+        },
+        {
+          "title": "Diamond no Ace act II: Second Season Part 2",
+          "native": "ダイヤのA actⅡ -Second Season- 第2クール",
+          "year": 2026,
+          "episodes": null,
+          "status": "RELEASING",
+          "format": "TV",
+          "start": "2026-10-11",
+          "end": null,
+          "studios": [
+            "OLM"
+          ],
+          "directors": [
+            "大庭秀昭"
+          ],
+          "descriptionSource": "Sequel to Diamond no Ace act II: Second Season.",
+          "ids": {
+            "anilist": 213658,
+            "mal": 64505
+          },
+          "cover": "/images/collection/seasons/ace-of-diamond-05.png"
+        }
+      ],
+      "studios": [
+        "Production I.G",
+        "MADHOUSE",
+        "OLM"
+      ],
+      "directors": [
+        {
+          "name": "増原光幸",
+          "role": "Director",
+          "id": {
+            "anilist": 106017
+          }
+        },
+        {
+          "name": "大庭秀昭",
+          "role": "Director",
+          "id": {
+            "anilist": 119886
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "逢坂良太",
+          "character": "沢村栄純",
+          "characterRomaji": "Eijun Sawamura",
+          "order": 0,
+          "role": "MAIN",
+          "id": {
+            "anilist": 22998
+          },
+          "image": "/images/collection/people/ace-of-diamond-01.png"
+        },
+        {
+          "name": "島﨑信長",
+          "character": "降谷暁",
+          "characterRomaji": "Satoru Furuya",
+          "order": 1,
+          "role": "MAIN",
+          "id": {
+            "anilist": 30266
+          },
+          "image": "/images/collection/people/ace-of-diamond-02.png"
+        },
+        {
+          "name": "櫻井孝宏",
+          "character": "御幸一也",
+          "characterRomaji": "Kazuya Miyuki",
+          "order": 2,
+          "role": "MAIN",
+          "id": {
+            "anilist": 30267
+          },
+          "image": "/images/collection/people/ace-of-diamond-03.png"
+        },
+        {
+          "name": "花江夏樹",
+          "character": "小湊春市",
+          "characterRomaji": "Haruichi Kominato",
+          "order": 3,
+          "role": "MAIN",
+          "id": {
+            "anilist": 69295
+          },
+          "image": "/images/collection/people/ace-of-diamond-04.png"
+        },
+        {
+          "name": "森田成一",
+          "character": "丹波光一郎",
+          "characterRomaji": "Kouichirou Tanba",
+          "order": 4,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 30268
+          },
+          "image": "/images/collection/people/ace-of-diamond-05.png"
+        },
+        {
+          "name": "小野賢章",
+          "character": "轟雷市",
+          "characterRomaji": "Raichi Todoroki",
+          "order": 5,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 88303
+          },
+          "image": "/images/collection/people/ace-of-diamond-06.png"
+        },
+        {
+          "name": "梶裕貴",
+          "character": "成宮鳴",
+          "characterRomaji": "Mei Narumiya",
+          "order": 6,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 89310
+          },
+          "image": "/images/collection/people/ace-of-diamond-07.png"
+        },
+        {
+          "name": "竹内栄治",
+          "character": "太田一義",
+          "characterRomaji": "Kazuyoshi Oota",
+          "order": 7,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 89374
+          },
+          "image": "/images/collection/people/ace-of-diamond-08.jpg"
+        }
+      ],
+      "themes": [
+        {
+          "type": "op",
+          "title": "Go EXCEED!!",
+          "artist": "Tom-H@ck featuring Masayoshi Oishi",
+          "episodes": "1-25",
+          "spotify": "https://open.spotify.com/track/0BHMtxgh15XvgYi6yUyMxj",
+          "youtube": "Pf1rqYWhUB4",
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Perfect HERO",
+          "artist": "Tom-H@ck featuring Masayoshi Oishi",
+          "episodes": "26-51",
+          "spotify": "https://open.spotify.com/track/21B2FVTHzScbltxS8X5WcP",
+          "youtube": "eZdnlkdidVw",
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Hashire! Mirai (疾走れ！ミライ)",
+          "artist": "Glay",
+          "episodes": "52-75",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Seek Diamonds",
+          "artist": "Yoko Hikasa",
+          "episodes": "1-13",
+          "spotify": "https://open.spotify.com/track/1ozrX1wXY2tuRMYMxZ0mr5",
+          "youtube": "rSj5O5biEXw",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Glory! (グローリー！)",
+          "artist": "Suzuko Mimori",
+          "episodes": "14-25",
+          "spotify": "https://open.spotify.com/track/4kILeGyrrkWQPasxB9V99J",
+          "youtube": "sm5XG1oJ6dY",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Mirai e Tsunage (未来へつなげ)",
+          "artist": "DOP (Diamond no Ace Ouen Project: Wakaba, Haruno Yoshikawa, Takako Fujiwara, Sachiko Umemoto, Yui Natsukawa with AOP)",
+          "episodes": "26-37",
+          "spotify": "https://open.spotify.com/track/1b8UT60P96Td1KuY0FtiOt",
+          "youtube": "_eEvRYHZna0",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "CLOUD NINE",
+          "artist": "Seidou High School Basebal Club (Ryota Ohsaka, Nobunaga Shimazaki, Natsuki Hanae)",
+          "episodes": "38-51",
+          "spotify": "https://open.spotify.com/track/69XfcvQ6V6JqsHRyoTNa69",
+          "youtube": "1NOxz99IQqM",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "PROMISED FIELD",
+          "artist": "Seidou High School Basebal Club (Ryota Ohsaka, Nobunaga Shimazaki, Natsuki Hanae)",
+          "episodes": "52-63",
+          "spotify": "https://open.spotify.com/track/5SQgyy66JZ5npsXWTPuR84",
+          "youtube": "5hVAmQtoYIE",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "FINAL VICTORY",
+          "artist": "Seidou High Baseball Club (Ryota Ohsaka, Nobunaga Shimazaki, Natsuki Hanae)",
+          "episodes": "64-75",
+          "spotify": "https://open.spotify.com/track/5MkPJR3Y4mhkDByQZ3qXBb",
+          "youtube": "ah1Ui9XBvXc",
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Go EXCEED!!",
+          "artist": "Tom-H@ck featuring Masayoshi Oishi",
+          "episodes": "1",
+          "spotify": "https://open.spotify.com/track/0BHMtxgh15XvgYi6yUyMxj",
+          "youtube": "Pf1rqYWhUB4",
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "Perfect HERO",
+          "artist": "Tom-H@ck featuring Masayoshi Oishi",
+          "episodes": "2",
+          "spotify": "https://open.spotify.com/track/21B2FVTHzScbltxS8X5WcP",
+          "youtube": "eZdnlkdidVw",
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "Hashire! Mirai (疾走れ！ミライ)",
+          "artist": "Glay",
+          "episodes": "3",
+          "spotify": null,
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "HEROES",
+          "artist": "Glay",
+          "episodes": "4-26",
+          "spotify": "https://open.spotify.com/track/1unOFM2AvR2SWp9lwVeznF",
+          "youtube": "IfpgRh1Ov_E",
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "Sora ga Aozora de aru Tame ni (空が青空であるために)",
+          "artist": "Glay",
+          "episodes": "27-51",
+          "spotify": "https://open.spotify.com/track/6wfYng9wQprhKrpSJlvkqL",
+          "youtube": "agF2190uQjk",
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "Glory! (グローリー！)",
+          "artist": "Suzuko Mimori",
+          "episodes": "1",
+          "spotify": null,
+          "youtube": "sm5XG1oJ6dY",
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "CLOUD NINE",
+          "artist": "Seidou High School Basebal Club (Ryota Osaka, Nobunaga Shimazaki, Natsuki Hanae)",
+          "episodes": "2",
+          "spotify": "https://open.spotify.com/track/69XfcvQ6V6JqsHRyoTNa69",
+          "youtube": "1NOxz99IQqM",
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "FINAL VICTORY",
+          "artist": "Seidou High Baseball Club (Ryota Osaka, Nobunaga Shimazaki, Natsuki Hanae)",
+          "episodes": "3",
+          "spotify": "https://open.spotify.com/track/5MkPJR3Y4mhkDByQZ3qXBb",
+          "youtube": "ah1Ui9XBvXc",
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "KIMERO!!",
+          "artist": "OxT",
+          "episodes": "4-13",
+          "spotify": "https://open.spotify.com/track/1XzPqGEBJP6qFFa8HwtYdm",
+          "youtube": "XeY92DYug1c",
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "BLUE WINDING ROAD",
+          "artist": "Seidou High School Baseball Club (Ryota Osaka, Nobunaga Shimazaki, Natsuki Hanae, Yoshitsugu Matsuoka, Aoi Shouta)",
+          "episodes": "14-26",
+          "spotify": "https://open.spotify.com/track/02plkuviiNJOmu7gfZY8fu",
+          "youtube": "O_lJ6d2qedw",
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "BLOOM OF YOUTH",
+          "artist": "OxT",
+          "episodes": "27-39",
+          "spotify": "https://open.spotify.com/track/7utUlBXMC9kCYMPesIxRC2",
+          "youtube": "oYiQV2ua1CQ",
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "BRAND NEW BLUE",
+          "artist": "Eijun Sawamura (Ryota Osaka) featuring Masayoshi Oishi",
+          "episodes": "40-51",
+          "spotify": "https://open.spotify.com/track/2NyURsNegTGlzi618qS4l3",
+          "youtube": "gVBbjJxv23w",
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "Hajimari no Uta (はじまりのうた)",
+          "artist": "GLAY",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/2unAcJcDXtwB74bGM4p18F",
+          "youtube": "Ws2ElPz8Gk0",
+          "season": 2
+        },
+        {
+          "type": "op",
+          "title": "Ryuusei no Howl (流星のHOWL)",
+          "artist": "GLAY",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/43hEfWPDGwDS4YRy2lSLte",
+          "youtube": null,
+          "season": 2
+        },
+        {
+          "type": "ed",
+          "title": "Ryuusei no Howl (流星のHOWL)",
+          "artist": "GLAY",
+          "episodes": "45",
+          "spotify": null,
+          "youtube": null,
+          "season": 2
+        },
+        {
+          "type": "ed",
+          "title": "Golden After School (ゴールデンアフタースクール)",
+          "artist": "OxT",
+          "episodes": "1-13",
+          "spotify": "https://open.spotify.com/track/5CoX3aCqEvdgYGUWHoui00",
+          "youtube": "92jSNjGMX3E",
+          "season": 2
+        },
+        {
+          "type": "ed",
+          "title": "Kodou Escalation (鼓動エスカレーション)",
+          "artist": "Maaya Uchida",
+          "episodes": "14-29",
+          "spotify": "https://open.spotify.com/track/5eFquxdAzQMxxK1ZQDPeWe",
+          "youtube": "IMmaFnTT4V0",
+          "season": 2
+        },
+        {
+          "type": "ed",
+          "title": "Chance! (チャンス！)",
+          "artist": "Suzuko Mimori",
+          "episodes": "30-39",
+          "spotify": "https://open.spotify.com/track/7EBWdb33mVVGm5FcLRHWgU",
+          "youtube": "MNzIIZzqAVU",
+          "season": 2
+        },
+        {
+          "type": "ed",
+          "title": "Everlasting Dream",
+          "artist": "OxT",
+          "episodes": "40-44, 46-52",
+          "spotify": "https://open.spotify.com/track/471Z7XDFGSGEgq4Kz8yVIf",
+          "youtube": "N-Wg7IAzvE4",
+          "season": 2
+        },
+        {
+          "type": "op",
+          "title": "Let's Go Crazy",
+          "artist": "Baby Canta",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 3
+        },
+        {
+          "type": "ed",
+          "title": "NUMBER",
+          "artist": "SUPER★DRAGON",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 3
+        },
+        {
+          "type": "op",
+          "title": "NEVER SAY NEVER AGAIN",
+          "artist": "GLAY",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 4
+        },
+        {
+          "type": "ed",
+          "title": "ROAD TO BE BLUE",
+          "artist": "OxT",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 4
+        }
+      ]
+    },
+    "jujutsu-kaisen": {
+      "fetchedAt": "2026-12-01",
+      "source": {
+        "anilist": "https://anilist.co/anime/113415",
+        "mal": "https://myanimelist.net/anime/40748"
+      },
+      "ids": {
+        "anilist": 113415,
+        "mal": 40748
+      },
+      "backdrop": "/images/collection/jujutsu-kaisen-backdrop.jpg",
+      "tagline": null,
+      "runtime": 24,
+      "episodes": 59,
+      "seasons": 3,
+      "seasonList": [
+        {
+          "title": "JUJUTSU KAISEN",
+          "native": "呪術廻戦",
+          "year": 2020,
+          "episodes": 24,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2020-10-03",
+          "end": "2021-03-27",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "Seong-Hu Park"
+          ],
+          "descriptionSource": "A boy fights... for \"the right death.\" Hardship, regret, shame: the negative feelings that humans feel become Curses that lurk in our everyday lives. The Curses run rampant throughout the world, capable of leading people to terrible misfortune and even death. What's more, the Curses can only be exorcised by another Curse. Itadori Yuji is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a friend who has been attacked by Curses, he eats the finger of the Double-Faced Specter, taking the Curse into his own soul. From then on, he shares one body with the Double-Faced Specter. Guided by the most powerful of sorcerers, Gojou Satoru, Itadori is admitted to the Tokyo Metropolitan Technical High School of Sorcery, an organization that fights the Curses... and thus begins the heroic tale of a boy who became a Curse to exorcise a Curse, a life from which he could never turn back. (Source: Crunchyroll) Note: The first episode received an early web premiere on September 19th, 2020. The regular TV broadcast started on October 3rd, 2020.",
+          "ids": {
+            "anilist": 113415,
+            "mal": 40748
+          },
+          "cover": "/images/collection/seasons/jujutsu-kaisen-01.jpg"
+        },
+        {
+          "title": "JUJUTSU KAISEN Season 2",
+          "native": "呪術廻戦 第2期",
+          "year": 2023,
+          "episodes": 23,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2023-07-06",
+          "end": "2023-12-28",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "御所園翔太"
+          ],
+          "descriptionSource": "The past comes to light when second-year students Satoru Gojou and Suguru Getou are tasked with escorting young Riko Amanai to Master Tengen. But when a non-sorcerer user tries to kill them, their mission to protect the Star Plasma Vessel threatens to turn them into bitter enemies and cement their destinies—one as the world’s strongest sorcerer, and the other its most twisted curse user!",
+          "ids": {
+            "anilist": 145064,
+            "mal": 51009
+          },
+          "cover": "/images/collection/seasons/jujutsu-kaisen-02.jpg"
+        },
+        {
+          "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+          "native": "呪術廻戦 死滅回游 前編",
+          "year": 2026,
+          "episodes": 12,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2026-01-09",
+          "end": "2026-03-27",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [],
+          "descriptionSource": "After the Shibuya Incident, a deadly jujutsu battle known as the Culling Game orchestrated by Noritoshi Kamo erupts across ten colonies in Japan. Haunted by guilt over the mass killings in Shibuya and wary of Sukuna’s interest in Fushiguro, Itadori chooses not to return to Jujutsu High. Instead, he teams up with Choso to exorcise the countless cursed spirits unleashed by Noritoshi Kamo. Amid this chaos, the Jujutsu Headquarters revokes Yuji Itadori’s suspended death sentence and appoints special-grade sorcerer Yuta Okkotsu as his executioner. Newly awakened modern sorcerers and resurrected ancient ones, now fighting as players in the Culling Game, collide with conflicting motives, driving the world once more toward an age ruled by jujutsu.",
+          "ids": {
+            "anilist": 172463,
+            "mal": 57658
+          },
+          "cover": "/images/collection/seasons/jujutsu-kaisen-03.jpg"
+        }
+      ],
+      "studios": [
+        "MAPPA"
+      ],
+      "directors": [
+        {
+          "name": "Seong-Hu Park",
+          "role": "Director",
+          "id": {
+            "anilist": 123074
+          }
+        },
+        {
+          "name": "御所園翔太",
+          "role": "Director",
+          "id": {
+            "anilist": 131334
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "内田雄馬",
+          "character": "伏黒恵",
+          "characterRomaji": "Megumi Fushiguro",
+          "order": 0,
+          "role": "MAIN",
+          "id": {
+            "anilist": 126635
+          },
+          "image": "/images/collection/people/jujutsu-kaisen-01.png"
+        },
+        {
+          "name": "榎木淳弥",
+          "character": "虎杖悠仁",
+          "characterRomaji": "Yuuji Itadori",
+          "order": 1,
+          "role": "MAIN",
+          "id": {
+            "anilist": 127212
+          },
+          "image": "/images/collection/people/jujutsu-kaisen-02.png"
+        },
+        {
+          "name": "中村悠一",
+          "character": "五条悟",
+          "characterRomaji": "Satoru Gojou",
+          "order": 2,
+          "role": "MAIN",
+          "id": {
+            "anilist": 127691
+          },
+          "image": "/images/collection/people/jujutsu-kaisen-03.png"
+        },
+        {
+          "name": "瀬戸麻沙美",
+          "character": "釘崎野薔薇",
+          "characterRomaji": "Nobara Kugisaki",
+          "order": 3,
+          "role": "MAIN",
+          "id": {
+            "anilist": 133700
+          },
+          "image": "/images/collection/people/jujutsu-kaisen-04.png"
+        },
+        {
+          "name": "櫻井孝宏",
+          "character": "夏油傑",
+          "characterRomaji": "Suguru Getou",
+          "order": 4,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 133699
+          },
+          "image": "/images/collection/people/jujutsu-kaisen-05.png"
+        },
+        {
+          "name": "諏訪部順一",
+          "character": "宿儺",
+          "characterRomaji": "Sukuna",
+          "order": 5,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 133701
+          },
+          "image": "/images/collection/people/jujutsu-kaisen-06.png"
+        },
+        {
+          "name": "島﨑信長",
+          "character": "真人",
+          "characterRomaji": "Mahito",
+          "order": 6,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 133702
+          },
+          "image": "/images/collection/people/jujutsu-kaisen-07.png"
+        },
+        {
+          "name": "津田健次郎",
+          "character": "七海建人",
+          "characterRomaji": "Kento Nanami",
+          "order": 7,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 133704
+          },
+          "image": "/images/collection/people/jujutsu-kaisen-08.png"
+        }
+      ],
+      "themes": [
+        {
+          "type": "op",
+          "title": "KAIKAIKITAN (廻廻奇譚)",
+          "artist": "Eve",
+          "episodes": "1-13",
+          "spotify": "https://open.spotify.com/track/2gSkvrwfCXCgqeugzezn97",
+          "youtube": "1tk1pqwrOys",
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "VIVID VICE",
+          "artist": "Who-ya Extended",
+          "episodes": "14-",
+          "spotify": "https://open.spotify.com/track/4R6yPy83vDEZtwJsBavUfo",
+          "youtube": "EU6I8TxU6Z4",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "LOST IN PARADISE",
+          "artist": "ALI ft. AKLO",
+          "episodes": "2-13",
+          "spotify": "https://open.spotify.com/track/7kRKlFCFLAUwt43HWtauhX",
+          "youtube": "KnakQRoQRzk",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "give it back",
+          "artist": "Cö shu Nie",
+          "episodes": "14-",
+          "spotify": "https://open.spotify.com/track/6aHFdm58mPF4YPJX3FgI0z",
+          "youtube": "QJ8P-81gYA8",
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Ao no Sumika (青のすみか)",
+          "artist": "Tatsuya Kitani (キタニタツヤ)",
+          "episodes": "1-5",
+          "spotify": null,
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "SPECIALZ",
+          "artist": "King Gnu",
+          "episodes": "6-16,18-23",
+          "spotify": null,
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "Akari (燈)",
+          "artist": "Soushi Sakiyama (崎山蒼志)",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "ed",
+          "title": "more than words",
+          "artist": "Hitsujibungaku (羊文学)",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 1
+        },
+        {
+          "type": "op",
+          "title": "AIZO",
+          "artist": "King Gnu",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 2
+        },
+        {
+          "type": "ed",
+          "title": "Yoake no Uta (よあけのうた)",
+          "artist": "jo0ji",
+          "episodes": null,
+          "spotify": null,
+          "youtube": null,
+          "season": 2
+        }
+      ]
+    },
+    "chainsaw-man": {
+      "fetchedAt": "2026-12-01",
+      "source": {
+        "anilist": "https://anilist.co/anime/127230",
+        "mal": "https://myanimelist.net/anime/44511"
+      },
+      "ids": {
+        "anilist": 127230,
+        "mal": 44511
+      },
+      "backdrop": "/images/collection/chainsaw-man-backdrop.jpg",
+      "tagline": null,
+      "runtime": 25,
+      "episodes": 12,
+      "seasons": null,
+      "seasonList": [
+        {
+          "title": "Chainsaw Man",
+          "native": "チェンソーマン",
+          "year": 2022,
+          "episodes": 12,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2022-10-12",
+          "end": "2022-12-28",
+          "studios": [
+            "MAPPA"
+          ],
+          "directors": [
+            "中山竜"
+          ],
+          "descriptionSource": "Denji is a teenage boy living with a Chainsaw Devil named Pochita. Due to the debt his father left behind, he has been living a rock-bottom life while repaying his debt by harvesting devil corpses with Pochita. One day, Denji is betrayed and killed. As his consciousness fades, he makes a contract with Pochita and gets revived as \"Chainsaw Man\" — a man with a devil's heart.",
+          "ids": {
+            "anilist": 127230,
+            "mal": 44511
+          },
+          "cover": "/images/collection/seasons/chainsaw-man-01.png"
+        }
+      ],
+      "studios": [
+        "MAPPA"
+      ],
+      "directors": [
+        {
+          "name": "中山竜",
+          "role": "Director",
+          "id": {
+            "anilist": 133512
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "戸谷菊之介",
+          "character": "デンジ",
+          "characterRomaji": "Denji",
+          "order": 0,
+          "role": "MAIN",
+          "id": {
+            "anilist": 130102
+          },
+          "image": "/images/collection/people/chainsaw-man-01.png"
+        },
+        {
+          "name": "ファイルーズあい",
+          "character": "パワー",
+          "characterRomaji": "Power",
+          "order": 1,
+          "role": "MAIN",
+          "id": {
+            "anilist": 137079
+          },
+          "image": "/images/collection/people/chainsaw-man-02.png"
+        },
+        {
+          "name": "楠木ともり",
+          "character": "マキマ",
+          "characterRomaji": "Makima",
+          "order": 2,
+          "role": "MAIN",
+          "id": {
+            "anilist": 137080
+          },
+          "image": "/images/collection/people/chainsaw-man-03.png"
+        },
+        {
+          "name": "坂田将吾",
+          "character": "早川アキ",
+          "characterRomaji": "Aki Hayakawa",
+          "order": 3,
+          "role": "MAIN",
+          "id": {
+            "anilist": 137081
+          },
+          "image": "/images/collection/people/chainsaw-man-04.png"
+        },
+        {
+          "name": "井澤詩織",
+          "character": "ポチタ",
+          "characterRomaji": "Pochita",
+          "order": 4,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 170266
+          },
+          "image": "/images/collection/people/chainsaw-man-05.png"
+        },
+        {
+          "name": "伊瀬茉莉也",
+          "character": "姫野",
+          "characterRomaji": "Himeno",
+          "order": 5,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 144596
+          },
+          "image": "/images/collection/people/chainsaw-man-06.png"
+        },
+        {
+          "name": "津田健次郎",
+          "character": "岸辺",
+          "characterRomaji": "Kishibe",
+          "order": 6,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 144593
+          },
+          "image": "/images/collection/people/chainsaw-man-07.png"
+        },
+        {
+          "name": "高橋花林",
+          "character": "東山コベニ",
+          "characterRomaji": "Kobeni Higashiyama",
+          "order": 7,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 144594
+          },
+          "image": "/images/collection/people/chainsaw-man-08.png"
+        }
+      ],
+      "themes": [
+        {
+          "type": "op",
+          "title": "KICK BACK",
+          "artist": "Kenshi Yonezu (米津玄師)",
+          "episodes": null,
+          "spotify": "https://open.spotify.com/track/3khEEPRyBeOUabbmOPJzAG",
+          "youtube": "cl8QwcqTc6I",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "CHAINSAW BLOOD",
+          "artist": "Vaundy",
+          "episodes": "1",
+          "spotify": "https://open.spotify.com/track/3lUOzabhWYyRImRszpJGOU",
+          "youtube": "KzdlGdSqays",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Zanki (残機)",
+          "artist": "ZUTOMAYO (ずっと真夜中でいいのに。)",
+          "episodes": "2",
+          "spotify": "https://open.spotify.com/track/1XeOqgzh2fZhmgxnmyiIJ8",
+          "youtube": "OMhVQLBNyGs",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Hawatari 2-oku Centi (刃渡り2億センチ)",
+          "artist": "Maximum the Hormone (マキシマム ザ ホルモン)",
+          "episodes": "3",
+          "spotify": "https://open.spotify.com/track/2rTmZHTXWo9YfIRAxbdkpG",
+          "youtube": "bo8b5OkP_KM",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Jouzai (錠剤)",
+          "artist": "TOOBOE",
+          "episodes": "4",
+          "spotify": "https://open.spotify.com/track/04niDJQ3mzjkwzvid0Otoi",
+          "youtube": "jRK3iWhQOqE",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "In the Backroom (インザバックルーム)",
+          "artist": "syudou",
+          "episodes": "5",
+          "spotify": "https://open.spotify.com/track/1fmCImjjMs4pHmQGDmtCc9",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Dainou-teki na Rendez-vous (大脳的なランデブー)",
+          "artist": "Kanaria",
+          "episodes": "6",
+          "spotify": "https://open.spotify.com/track/2peXRsKoFZMyy30Zi3dhLH",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Chu, Tayousei (ちゅ、多様性。)",
+          "artist": "ano",
+          "episodes": "7",
+          "spotify": "https://open.spotify.com/track/5KLL3cZEyuSJRvyS84o4Df",
+          "youtube": "EXTXw2u5tMM",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "first death",
+          "artist": "TK from Ling tosite sigure (TK from 凛として時雨)",
+          "episodes": "8",
+          "spotify": "https://open.spotify.com/track/0ky07Oq85l9zx7e427XGgC",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Deep down",
+          "artist": "Aimer",
+          "episodes": "9",
+          "spotify": "https://open.spotify.com/track/42IF4VUNaIGc1oD74rHa8O",
+          "youtube": "TaGIqycpQzA",
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "DOGLAND",
+          "artist": "PEOPLE 1",
+          "episodes": "10",
+          "spotify": "https://open.spotify.com/track/6CMjaUiyl7WLPop2AoLbn6",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "VIOLENCE (バイオレンス)",
+          "artist": "Ziyoou-vachi (女王蜂)",
+          "episodes": "11",
+          "spotify": "https://open.spotify.com/track/5UIFfwovmONqXqzHmscIj5",
+          "youtube": null,
+          "season": 0
+        }
+      ]
+    },
+    "coach-carter": {
+      "fetchedAt": "2026-11-23",
+      "source": {
+        "tmdb": "https://www.themoviedb.org/movie/7214"
+      },
+      "backdrop": "/images/collection/coach-carter-backdrop.jpg",
+      "tagline": "It begins on the streets. It ends here.",
+      "runtime": 136,
+      "episodes": null,
+      "seasons": null,
+      "studios": [],
+      "directors": [
+        {
+          "name": "Thomas Carter",
+          "role": "Director",
+          "id": {
+            "tmdb": 52038
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "Samuel L. Jackson",
+          "character": "Ken Carter",
+          "order": 0,
+          "id": {
+            "tmdb": 2231
+          },
+          "image": "/images/collection/people/coach-carter-01.jpg"
+        },
+        {
+          "name": "Rob Brown",
+          "character": "Kenyon Stone",
+          "order": 1,
+          "id": {
+            "tmdb": 10689
+          },
+          "image": "/images/collection/people/coach-carter-02.jpg"
+        },
+        {
+          "name": "Robert Ri'chard",
+          "character": "Damien Carter",
+          "order": 2,
+          "id": {
+            "tmdb": 52037
+          },
+          "image": "/images/collection/people/coach-carter-03.jpg"
+        },
+        {
+          "name": "Rick Gonzalez",
+          "character": "Timo Cruz",
+          "order": 3,
+          "id": {
+            "tmdb": 53184
+          },
+          "image": "/images/collection/people/coach-carter-04.jpg"
+        },
+        {
+          "name": "Nana Gbewonyo",
+          "character": "Junior Battle",
+          "order": 4,
+          "id": {
+            "tmdb": 74307
+          },
+          "image": "/images/collection/people/coach-carter-05.jpg"
+        },
+        {
+          "name": "Antwon Tanner",
+          "character": "Worm",
+          "order": 5,
+          "id": {
+            "tmdb": 93602
+          },
+          "image": "/images/collection/people/coach-carter-06.jpg"
+        },
+        {
+          "name": "Channing Tatum",
+          "character": "Jason Lyle",
+          "order": 6,
+          "id": {
+            "tmdb": 38673
+          },
+          "image": "/images/collection/people/coach-carter-07.jpg"
+        },
+        {
+          "name": "Ashanti",
+          "character": "Kyra",
+          "order": 7,
+          "id": {
+            "tmdb": 57172
+          },
+          "image": "/images/collection/people/coach-carter-08.jpg"
+        }
+      ],
+      "themes": []
+    },
+    "pacific-rim": {
+      "fetchedAt": "2026-11-23",
+      "source": {
+        "tmdb": "https://www.themoviedb.org/movie/68726"
+      },
+      "backdrop": "/images/collection/pacific-rim-backdrop.jpg",
+      "tagline": "To fight monsters, we created monsters.",
+      "runtime": 131,
+      "episodes": null,
+      "seasons": null,
+      "studios": [],
+      "directors": [
+        {
+          "name": "Guillermo del Toro",
+          "role": "Director",
+          "id": {
+            "tmdb": 10828
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "Charlie Hunnam",
+          "character": "Raleigh Becket",
+          "order": 0,
+          "id": {
+            "tmdb": 56365
+          },
+          "image": "/images/collection/people/pacific-rim-01.jpg"
+        },
+        {
+          "name": "Rinko Kikuchi",
+          "character": "Mako Mori",
+          "order": 1,
+          "id": {
+            "tmdb": 18054
+          },
+          "image": "/images/collection/people/pacific-rim-02.jpg"
+        },
+        {
+          "name": "Idris Elba",
+          "character": "Stacker Pentecost",
+          "order": 2,
+          "id": {
+            "tmdb": 17605
+          },
+          "image": "/images/collection/people/pacific-rim-03.jpg"
+        },
+        {
+          "name": "Max Martini",
+          "character": "Herc Hansen",
+          "order": 3,
+          "id": {
+            "tmdb": 94864
+          },
+          "image": "/images/collection/people/pacific-rim-04.jpg"
+        },
+        {
+          "name": "Clifton Collins Jr.",
+          "character": "Tendo Choi",
+          "order": 4,
+          "id": {
+            "tmdb": 5365
+          },
+          "image": "/images/collection/people/pacific-rim-05.jpg"
+        },
+        {
+          "name": "Ron Perlman",
+          "character": "Hannibal Chau",
+          "order": 5,
+          "id": {
+            "tmdb": 2372
+          },
+          "image": "/images/collection/people/pacific-rim-06.jpg"
+        },
+        {
+          "name": "Charlie Day",
+          "character": "Dr. Newton Geiszler",
+          "order": 6,
+          "id": {
+            "tmdb": 95101
+          },
+          "image": "/images/collection/people/pacific-rim-07.jpg"
+        },
+        {
+          "name": "Burn Gorman",
+          "character": "Dr. Hermann Gottlieb",
+          "order": 7,
+          "id": {
+            "tmdb": 39659
+          },
+          "image": "/images/collection/people/pacific-rim-08.jpg"
+        }
+      ],
+      "themes": []
+    },
+    "let-the-bullets-fly": {
+      "fetchedAt": "2026-11-27",
+      "source": {
+        "tmdb": "https://www.themoviedb.org/movie/51533"
+      },
+      "backdrop": "/images/collection/let-the-bullets-fly-backdrop.jpg",
+      "tagline": "A comic western legend.",
+      "runtime": 132,
+      "episodes": null,
+      "seasons": null,
+      "studios": [],
+      "directors": [
+        {
+          "name": "Jiang Wen",
+          "role": "Director",
+          "id": {
+            "tmdb": 77301
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "Jiang Wen",
+          "character": "Pocky Zhang",
+          "order": 0,
+          "id": {
+            "tmdb": 77301
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-01.jpg"
+        },
+        {
+          "name": "Chow Yun-Fat",
+          "character": "Huang Silang",
+          "order": 1,
+          "id": {
+            "tmdb": 1619
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-02.jpg"
+        },
+        {
+          "name": "Ge You",
+          "character": "Old Tang",
+          "order": 2,
+          "id": {
+            "tmdb": 76913
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-03.jpg"
+        },
+        {
+          "name": "Carina Lau",
+          "character": "Magistrate's wife",
+          "order": 3,
+          "id": {
+            "tmdb": 12672
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-04.jpg"
+        },
+        {
+          "name": "Shao Bing",
+          "character": "The Second",
+          "order": 4,
+          "id": {
+            "tmdb": 131931
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-05.jpg"
+        },
+        {
+          "name": "Liao Fan",
+          "character": "The Third",
+          "order": 5,
+          "id": {
+            "tmdb": 99692
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-06.jpg"
+        },
+        {
+          "name": "Du Yiheng",
+          "character": "The Four",
+          "order": 6,
+          "id": {
+            "tmdb": 1174690
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-07.jpg"
+        },
+        {
+          "name": "Li Jing",
+          "character": "The Five",
+          "order": 7,
+          "id": {
+            "tmdb": 3548531
+          },
+          "image": "/images/collection/people/let-the-bullets-fly-08.jpg"
+        }
+      ],
+      "themes": []
+    },
+    "fullmetal-alchemist-brotherhood": {
+      "fetchedAt": "2026-12-01",
+      "source": {
+        "anilist": "https://anilist.co/anime/5114",
+        "mal": "https://myanimelist.net/anime/5114"
+      },
+      "ids": {
+        "anilist": 5114,
+        "mal": 5114
+      },
+      "backdrop": "/images/collection/fullmetal-alchemist-brotherhood-backdrop.jpg",
+      "tagline": null,
+      "runtime": 25,
+      "episodes": 64,
+      "seasons": null,
+      "seasonList": [
+        {
+          "title": "Fullmetal Alchemist: Brotherhood",
+          "native": "鋼の錬金術師 FULLMETAL ALCHEMIST",
+          "year": 2009,
+          "episodes": 64,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2009-04-05",
+          "end": "2010-07-04",
+          "studios": [
+            "bones"
+          ],
+          "directors": [
+            "入江泰浩"
+          ],
+          "descriptionSource": "\"In order for something to be obtained, something of equal value must be lost.\" Alchemy is bound by this Law of Equivalent Exchange—something the young brothers Edward and Alphonse Elric only realize after attempting human transmutation: the one forbidden act of alchemy. They pay a terrible price for their transgression—Edward loses his left leg, Alphonse his physical body. It is only by the desperate sacrifice of Edward's right arm that he is able to affix Alphonse's soul to a suit of armor. Devastated and alone, it is the hope that they would both eventually return to their original bodies that gives Edward the inspiration to obtain metal limbs called \"automail\" and become a state alchemist, the Fullmetal Alchemist. Three years of searching later, the brothers seek the Philosopher's Stone, a mythical relic that allows an alchemist to overcome the Law of Equivalent Exchange. Even with military allies Colonel Roy Mustang, Lieutenant Riza Hawkeye, and Lieutenant Colonel Maes Hughes on their side, the brothers find themselves caught up in a nationwide conspiracy that leads them not only to the true nature of the elusive Philosopher's Stone, but their country's murky history as well. In between finding a serial killer and racing against time, Edward and Alphonse must ask themselves if what they are doing will make them human again... or take away their humanity.",
+          "ids": {
+            "anilist": 5114,
+            "mal": 5114
+          },
+          "cover": "/images/collection/seasons/fullmetal-alchemist-brotherhood-01.jpg"
+        }
+      ],
+      "studios": [
+        "bones"
+      ],
+      "directors": [
+        {
+          "name": "入江泰浩",
+          "role": "Director",
+          "id": {
+            "anilist": 101232
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "朴璐美",
+          "character": "エドワード・エルリック",
+          "characterRomaji": "Edward Elric",
+          "order": 0,
+          "role": "MAIN",
+          "id": {
+            "anilist": 11
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-01.jpg"
+        },
+        {
+          "name": "釘宮理恵",
+          "character": "アルフォンス・エルリック",
+          "characterRomaji": "Alphonse Elric",
+          "order": 1,
+          "role": "MAIN",
+          "id": {
+            "anilist": 12
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-02.jpg"
+        },
+        {
+          "name": "高本めぐみ",
+          "character": "ウィンリィ・ロックベル",
+          "characterRomaji": "Winry Rockbell",
+          "order": 2,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 63
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-03.jpg"
+        },
+        {
+          "name": "小山茉美",
+          "character": "ピナコ・ロックベル",
+          "characterRomaji": "Pinako Rockbell",
+          "order": 3,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 65
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-04.png"
+        },
+        {
+          "name": "三宅健太",
+          "character": "スカー",
+          "characterRomaji": "Scar",
+          "order": 4,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 66
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-05.png"
+        },
+        {
+          "name": "津田匠子",
+          "character": "イズミ・カーティス",
+          "characterRomaji": "Izumi Curtis",
+          "order": 5,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-06.png"
+        },
+        {
+          "name": "三木眞一郎",
+          "character": "ロイ・マスタング",
+          "characterRomaji": "Roy Mustang",
+          "order": 6,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 68
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-07.png"
+        },
+        {
+          "name": "藤原啓治",
+          "character": "マース･ヒューズ",
+          "characterRomaji": "Maes Hughes",
+          "order": 7,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 69
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-brotherhood-08.png"
+        }
+      ],
+      "themes": [
+        {
+          "type": "op",
+          "title": "again",
+          "artist": "YUI",
+          "episodes": "1-14",
+          "spotify": "https://open.spotify.com/track/4OQq1bcP12GQQXJNupxqfR",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Hologram (ホログラム)",
+          "artist": "NICO Touches the Walls",
+          "episodes": "15-26",
+          "spotify": "https://open.spotify.com/track/3s067jTdOv8wnuUHeXdtjT",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Golden Time Lover (ゴールデンタイムラバー)",
+          "artist": "Sukima Switch",
+          "episodes": "27-38",
+          "spotify": "https://open.spotify.com/track/66DAA9F0AFPpDvezYunqm3",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Period",
+          "artist": "Chemistry",
+          "episodes": "39-50",
+          "spotify": "https://open.spotify.com/track/2Hv8CIxNzaCJoRPEzdvMTY",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Rain (レイン)",
+          "artist": "SID",
+          "episodes": "51-62",
+          "spotify": "https://open.spotify.com/track/2LZ9iobmtiQa52mZMIebuH",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Uso (嘘)",
+          "artist": "SID",
+          "episodes": "1-14",
+          "spotify": "https://open.spotify.com/track/0ODOmKxO0CKv4DzoP3HHIC",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "LET IT OUT",
+          "artist": "Miho Fukuhara",
+          "episodes": "15-26",
+          "spotify": "https://open.spotify.com/track/3O6uWEmwDlkT7EmucuRdvB",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Tsunaida Te (つないだ手)",
+          "artist": "Lil'B",
+          "episodes": "27-38",
+          "spotify": "https://open.spotify.com/track/7934ie1UyuInkuzQimJjjn",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Shunkan Sentimental (瞬間センチメンタル)",
+          "artist": "SCANDAL",
+          "episodes": "39-50",
+          "spotify": "https://open.spotify.com/track/2CFY24ovop3Ueel7ECzw0Y",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "RAY OF LIGHT",
+          "artist": "Nakagawa Shouko",
+          "episodes": "51-62",
+          "spotify": "https://open.spotify.com/track/18dGnO3Gc6dGTgLoQLwsVN",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Rain (レイン)",
+          "artist": "SID",
+          "episodes": "63",
+          "spotify": "https://open.spotify.com/track/2LZ9iobmtiQa52mZMIebuH",
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Hologram (ホログラム)",
+          "artist": "NICO Touches the Walls",
+          "episodes": "64",
+          "spotify": "https://open.spotify.com/track/3s067jTdOv8wnuUHeXdtjT",
+          "youtube": null,
+          "season": 0
+        }
+      ]
+    },
+    "fullmetal-alchemist": {
+      "fetchedAt": "2026-12-01",
+      "source": {
+        "anilist": "https://anilist.co/anime/121",
+        "mal": "https://myanimelist.net/anime/121"
+      },
+      "ids": {
+        "anilist": 121,
+        "mal": 121
+      },
+      "backdrop": "/images/collection/fullmetal-alchemist-backdrop.jpg",
+      "tagline": null,
+      "runtime": 25,
+      "episodes": 51,
+      "seasons": null,
+      "seasonList": [
+        {
+          "title": "Fullmetal Alchemist",
+          "native": "鋼の錬金術師",
+          "year": 2003,
+          "episodes": 51,
+          "status": "FINISHED",
+          "format": "TV",
+          "start": "2003-10-04",
+          "end": "2004-10-02",
+          "studios": [
+            "bones"
+          ],
+          "directors": [
+            "水島精二"
+          ],
+          "descriptionSource": "The rules of alchemy state that to gain something, one must lose something of equal value. Alchemy is the process of taking apart and reconstructing an object into a different entity, with the rules of alchemy to govern this procedure. However, there exists an object that can bring any alchemist above these rules, the object known as the Philosopher's Stone. The young Edward Elric is a particularly talented alchemist who through an accident years back lost his younger brother Alphonse and one of his legs. Sacrificing one of his arms as well, he used alchemy to bind his brother's soul to a suit of armor. This lead to the beginning of their journey to restore their bodies, in search for the legendary Philosopher's Stone. Note: Episodes 11, 12 and 37 were adapted from the light novel \"Fullmetal Alchemist: The Land of Sand.\"",
+          "ids": {
+            "anilist": 121,
+            "mal": 121
+          },
+          "cover": "/images/collection/seasons/fullmetal-alchemist-01.png"
+        }
+      ],
+      "studios": [
+        "bones"
+      ],
+      "directors": [
+        {
+          "name": "水島精二",
+          "role": "Director",
+          "id": {
+            "anilist": 100083
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "朴璐美",
+          "character": "エドワード・エルリック",
+          "characterRomaji": "Edward Elric",
+          "order": 0,
+          "role": "MAIN",
+          "id": {
+            "anilist": 11
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-01.jpg"
+        },
+        {
+          "name": "釘宮理恵",
+          "character": "アルフォンス・エルリック",
+          "characterRomaji": "Alphonse Elric",
+          "order": 1,
+          "role": "MAIN",
+          "id": {
+            "anilist": 12
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-02.jpg"
+        },
+        {
+          "name": "豊口めぐみ",
+          "character": "ウィンリィ・ロックベル",
+          "characterRomaji": "Winry Rockbell",
+          "order": 2,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 63
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-03.jpg"
+        },
+        {
+          "name": "麻生美代子",
+          "character": "ピナコ・ロックベル",
+          "characterRomaji": "Pinako Rockbell",
+          "order": 3,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 65
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-04.png"
+        },
+        {
+          "name": "置鮎龍太郎",
+          "character": "スカー",
+          "characterRomaji": "Scar",
+          "order": 4,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 66
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-05.png"
+        },
+        {
+          "name": "津田匠子",
+          "character": "イズミ・カーティス",
+          "characterRomaji": "Izumi Curtis",
+          "order": 5,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 67
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-06.png"
+        },
+        {
+          "name": "大川透",
+          "character": "ロイ・マスタング",
+          "characterRomaji": "Roy Mustang",
+          "order": 6,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 68
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-07.png"
+        },
+        {
+          "name": "藤原啓治",
+          "character": "マース･ヒューズ",
+          "characterRomaji": "Maes Hughes",
+          "order": 7,
+          "role": "SUPPORTING",
+          "id": {
+            "anilist": 69
+          },
+          "image": "/images/collection/people/fullmetal-alchemist-08.png"
+        }
+      ],
+      "themes": [
+        {
+          "type": "op",
+          "title": "Melissa (メリッサ)",
+          "artist": "Porno Graffitti",
+          "episodes": "2-13",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "READY STEADY GO",
+          "artist": "L'Arc~en~Ciel",
+          "episodes": "14-25",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "UNDO",
+          "artist": "Cool Joke",
+          "episodes": "26-41",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "op",
+          "title": "Rewrite (リライト)",
+          "artist": "Asian Kung-fu Generation",
+          "episodes": "42-51",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Melissa (メリッサ)",
+          "artist": "Porno Graffitti",
+          "episodes": "1",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Kesenai Tsumi (消せない罪)",
+          "artist": "Nana Kitade",
+          "episodes": "2-13",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Tobira no Mukou e (扉の向こうへ)",
+          "artist": "YeLLOW Generation",
+          "episodes": "14-24",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "Motherland",
+          "artist": "Crystal Kay",
+          "episodes": "26-41",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        },
+        {
+          "type": "ed",
+          "title": "I Will",
+          "artist": "Sowelu",
+          "episodes": "42-51",
+          "spotify": null,
+          "youtube": null,
+          "season": 0
+        }
+      ]
+    }
+  }
+}

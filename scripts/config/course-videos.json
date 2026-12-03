@@ -132,62 +132,62 @@
     "2026-10-21-cs2680-course-overview": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-lecture-01-agents-systems-problem": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-lecture-02-how-claude-code-works": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-assignment-1-mads-lens": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-lecture-03-scaling-yourself-multi-agent": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-lecture-04-tool-design-context-engineering": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-assignment-2-mads-loop": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-lecture-05-multi-agent-architecture": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-lecture-06-memory-reliability": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-lecture-07-agent-evaluation": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-lecture-08-cost-latency-harness": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-10-21-cs2680-assignment-3-mads-opt": {
       "video": null,
       "source": "https://cs2680.com/policy",
-      "checkedAt": "2026-11-19"
+      "checkedAt": "2026-12-03"
     },
     "2026-08-21-stanford-cs329z-engineering-ai-agents": {
       "video": "DGI4vucR71w",
@@ -243,6 +243,36 @@
       "video": "7GW-9ug2nvw",
       "source": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U",
       "checkedAt": "2026-11-19"
+    },
+    "2026-09-10-stanford-cs329z-lecture-11-data-for-agents": {
+      "video": "HbgZFwWj4vY",
+      "source": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U",
+      "checkedAt": "2026-11-28"
+    },
+    "2026-09-10-stanford-cs329z-lecture-12-data-selection": {
+      "video": "y2cwbmOy12U",
+      "source": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U",
+      "checkedAt": "2026-11-28"
+    },
+    "2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks": {
+      "video": "_iVIugwpiUI",
+      "source": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U",
+      "checkedAt": "2026-11-28"
+    },
+    "2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside": {
+      "video": "aDHf1r6ZZRA",
+      "source": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U",
+      "checkedAt": "2026-12-01"
+    },
+    "2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest": {
+      "video": "heiGKFgvJvk",
+      "source": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U",
+      "checkedAt": "2026-12-01"
+    },
+    "2026-09-10-stanford-cs329z-lecture-14-llm-as-judge": {
+      "video": "J61-q-mk9y0",
+      "source": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U",
+      "checkedAt": "2026-12-01"
     }
   }
 }

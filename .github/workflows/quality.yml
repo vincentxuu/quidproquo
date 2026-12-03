@@ -2,6 +2,12 @@ name: Quality
 
 on:
   workflow_call:
+    inputs:
+      ui_base_sha:
+        description: Commit to diff against for UI scope (deploy passes the last successful deploy)
+        required: false
+        type: string
+        default: ""
 
 jobs:
   ui-scope:
@@ -15,13 +21,13 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version-file: .nvmrc
       - name: Test UI scope detection
         run: node --test scripts/ui-change-scope.test.mjs
       - id: scope
         name: Detect affected UI
         env:
-          UI_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          UI_BASE_SHA: ${{ inputs.ui_base_sha || github.event.pull_request.base.sha || github.event.before }}
           UI_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: node scripts/ui-change-scope.mjs >> "$GITHUB_OUTPUT"
 
@@ -35,7 +41,7 @@ jobs:
           version: 10.33.3
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - name: Verify (lint + references + skills-sync + progress)
@@ -52,7 +58,7 @@ jobs:
           version: 10.33.3
       - uses: actions/setup-node@v7
         with:
-          node-version: 22.22.0
+          node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm --dir evals/rag install --frozen-lockfile
@@ -74,6 +80,10 @@ jobs:
     needs: ui-scope
     if: needs.ui-scope.outputs.required == 'true'
     runs-on: ubuntu-24.04
+    env:
+      # dev server 把全站渲染結果放在記憶體：7,309 篇時已用到約 3.8GB，貼著 Node 預設的 4GB 上限，
+      # 2026-11-20 多了文章內圖示就 OOM（webServer exit 134）。runner 有 16GB，給 6GB 留成長空間。
+      NODE_OPTIONS: --max-old-space-size=6144
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6
@@ -81,8 +91,7 @@ jobs:
           version: 10.33.3
       - uses: actions/setup-node@v7
         with:
-          # 22.23.4 的 V8 在 dev server 送大模組時偶發崩潰（exit 132，2026-11-12/13 兩次），換 24 驗證是否消失。
-          node-version: 24
+          node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: npx playwright install --with-deps chromium
@@ -104,6 +113,10 @@ jobs:
     if: needs.ui-scope.outputs.required == 'true'
     continue-on-error: true
     runs-on: ubuntu-24.04
+    env:
+      # dev server 把全站渲染結果放在記憶體：7,309 篇時已用到約 3.8GB，貼著 Node 預設的 4GB 上限，
+      # 2026-11-20 多了文章內圖示就 OOM（webServer exit 134）。runner 有 16GB，給 6GB 留成長空間。
+      NODE_OPTIONS: --max-old-space-size=6144
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6
@@ -111,8 +124,7 @@ jobs:
           version: 10.33.3
       - uses: actions/setup-node@v7
         with:
-          # 22.23.4 的 V8 在 dev server 送大模組時偶發崩潰（exit 132，2026-11-12/13 兩次），換 24 驗證是否消失。
-          node-version: 24
+          node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: npx playwright install --with-deps chromium

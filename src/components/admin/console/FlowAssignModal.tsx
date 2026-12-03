@@ -90,14 +90,14 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
-        background: 'rgba(0,0,0,0.45)',
+        background: 'var(--scrim)',
       }}
     >
       <div
         style={{
-          background: 'var(--color-surface, #fff)',
-          borderRadius: '0.5rem',
-          boxShadow: '0 8px 32px rgba(0,0,0,0.2)',
+          background: 'var(--bg-card)',
+          borderRadius: 'var(--corner-md)',
+          boxShadow: 'var(--shadow-modal)',
           width: 'min(560px, 95vw)',
           maxHeight: '80vh',
           display: 'flex',
@@ -109,13 +109,13 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
         <div
           style={{
             padding: '1rem 1.25rem',
-            borderBottom: '1px solid var(--color-border, #e5e7eb)',
+            borderBottom: '1px solid var(--border)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
           }}
         >
-          <h2 style={{ margin: 0, fontSize: '1rem', fontWeight: 600 }}>指派至工作流程</h2>
+          <h2 style={{ margin: 0, fontSize: 'var(--fs-md)', fontWeight: 600 }}>指派至工作流程</h2>
           <button
             onClick={onClose}
             aria-label="關閉視窗"
@@ -124,9 +124,9 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
               background: 'none',
               border: 'none',
               cursor: 'pointer',
-              fontSize: '1.25rem',
+              fontSize: 'var(--fs-h2)',
               lineHeight: 1,
-              color: 'var(--color-muted, #6b7280)',
+              color: 'var(--text-secondary)',
             }}
           >
             x
@@ -136,29 +136,29 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
         {/* Body */}
         <div style={{ overflowY: 'auto', flex: 1, padding: '0.75rem 1.25rem' }}>
           {loading && (
-            <p style={{ color: 'var(--color-muted, #6b7280)', fontSize: '0.875rem' }}>載入工作流程中…</p>
+            <p style={{ color: 'var(--text-secondary)', fontSize: 'var(--fs-sm)' }}>載入工作流程中…</p>
           )}
           {fetchError && (
-            <p style={{ color: 'var(--color-error, #dc2626)', fontSize: '0.875rem' }}>
+            <p style={{ color: 'var(--danger)', fontSize: 'var(--fs-sm)' }}>
               無法載入工作流程：{fetchError}
             </p>
           )}
           {!loading && !fetchError && flows.length === 0 && (
-            <p style={{ color: 'var(--color-muted, #6b7280)', fontSize: '0.875rem' }}>
+            <p style={{ color: 'var(--text-secondary)', fontSize: 'var(--fs-sm)' }}>
               尚無已登錄的工作流程。
             </p>
           )}
           {!loading && !fetchError && flows.length > 0 && (
-            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 'var(--fs-sm)' }}>
               <thead>
                 <tr>
-                  <th style={{ width: '2rem', padding: '0.4rem 0.5rem', textAlign: 'left', color: 'var(--color-muted, #6b7280)', fontWeight: 500, fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.04em', borderBottom: '1px solid var(--color-border, #e5e7eb)' }}>
+                  <th style={{ width: '2rem', padding: '0.4rem 0.5rem', textAlign: 'left', color: 'var(--text-secondary)', fontWeight: 500, fontSize: 'var(--fs-xs)', textTransform: 'uppercase', letterSpacing: '0.04em', borderBottom: '1px solid var(--border)' }}>
                     <span className="sr-only">選取</span>
                   </th>
-                  <th style={{ padding: '0.4rem 0.5rem', textAlign: 'left', color: 'var(--color-muted, #6b7280)', fontWeight: 500, fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.04em', borderBottom: '1px solid var(--color-border, #e5e7eb)' }}>
+                  <th style={{ padding: '0.4rem 0.5rem', textAlign: 'left', color: 'var(--text-secondary)', fontWeight: 500, fontSize: 'var(--fs-xs)', textTransform: 'uppercase', letterSpacing: '0.04em', borderBottom: '1px solid var(--border)' }}>
                     工作流程
                   </th>
-                  <th style={{ padding: '0.4rem 0.5rem', textAlign: 'left', color: 'var(--color-muted, #6b7280)', fontWeight: 500, fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.04em', borderBottom: '1px solid var(--color-border, #e5e7eb)' }}>
+                  <th style={{ padding: '0.4rem 0.5rem', textAlign: 'left', color: 'var(--text-secondary)', fontWeight: 500, fontSize: 'var(--fs-xs)', textTransform: 'uppercase', letterSpacing: '0.04em', borderBottom: '1px solid var(--border)' }}>
                     ID
                   </th>
                 </tr>
@@ -170,10 +170,10 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
                     onClick={() => toggleRow(flow.id)}
                     style={{
                       cursor: 'pointer',
-                      background: selected.has(flow.id) ? 'var(--color-surface-alt, #f0f9ff)' : 'transparent',
+                      background: selected.has(flow.id) ? 'var(--brand-50)' : 'transparent',
                     }}
                   >
-                    <td style={{ padding: '0.45rem 0.5rem', borderBottom: '1px solid var(--color-border, #e5e7eb)' }}>
+                    <td style={{ padding: '0.45rem 0.5rem', borderBottom: '1px solid var(--border)' }}>
                       <input
                         type="checkbox"
                         checked={selected.has(flow.id)}
@@ -182,11 +182,11 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
                         aria-label={`選取 ${flow.name}`}
                       />
                     </td>
-                    <td style={{ padding: '0.45rem 0.5rem', borderBottom: '1px solid var(--color-border, #e5e7eb)', fontWeight: 500 }}>
+                    <td style={{ padding: '0.45rem 0.5rem', borderBottom: '1px solid var(--border)', fontWeight: 500 }}>
                       {flow.name}
                     </td>
-                    <td style={{ padding: '0.45rem 0.5rem', borderBottom: '1px solid var(--color-border, #e5e7eb)' }}>
-                      <code style={{ fontSize: '0.78rem', color: 'var(--color-muted, #6b7280)' }}>{flow.id}</code>
+                    <td style={{ padding: '0.45rem 0.5rem', borderBottom: '1px solid var(--border)' }}>
+                      <code style={{ fontSize: 'var(--fs-xs)', color: 'var(--text-secondary)' }}>{flow.id}</code>
                     </td>
                   </tr>
                 ))}
@@ -194,7 +194,7 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
             </table>
           )}
           {submitError && (
-            <p style={{ color: 'var(--color-error, #dc2626)', fontSize: '0.8125rem', marginTop: '0.75rem' }}>
+            <p style={{ color: 'var(--danger)', fontSize: 'var(--fs-sm)', marginTop: '0.75rem' }}>
               {submitError}
             </p>
           )}
@@ -204,7 +204,7 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
         <div
           style={{
             padding: '0.75rem 1.25rem',
-            borderTop: '1px solid var(--color-border, #e5e7eb)',
+            borderTop: '1px solid var(--border)',
             display: 'flex',
             gap: '0.5rem',
             justifyContent: 'flex-end',
@@ -215,9 +215,9 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
             disabled={submitting}
             style={{
               padding: '0.4375rem 0.875rem',
-              fontSize: '0.875rem',
-              borderRadius: '0.375rem',
-              border: '1px solid var(--color-border, #e5e7eb)',
+              fontSize: 'var(--fs-sm)',
+              borderRadius: 'var(--corner-md)',
+              border: '1px solid var(--border)',
               background: 'transparent',
               cursor: submitting ? 'not-allowed' : 'pointer',
             }}
@@ -229,11 +229,11 @@ function FlowAssignModalInner({ policyId, onDone, onClose }: FlowAssignModalProp
             disabled={submitting || selected.size === 0}
             style={{
               padding: '0.4375rem 0.875rem',
-              fontSize: '0.875rem',
-              borderRadius: '0.375rem',
+              fontSize: 'var(--fs-sm)',
+              borderRadius: 'var(--corner-md)',
               border: 'none',
-              background: 'var(--color-accent, #2563eb)',
-              color: '#fff',
+              background: 'var(--brand-700)',
+              color: 'var(--text-on-solid)',
               cursor: submitting || selected.size === 0 ? 'not-allowed' : 'pointer',
               opacity: submitting || selected.size === 0 ? 0.5 : 1,
             }}
@@ -259,9 +259,9 @@ export function FlowAssignIsland({ policyId }: FlowAssignIslandProps) {
         onClick={() => setOpen(true)}
         style={{
           padding: '0.375rem 0.875rem',
-          fontSize: '0.8125rem',
-          borderRadius: '0.375rem',
-          border: '1px solid var(--admin-border, #e5e7eb)',
+          fontSize: 'var(--fs-sm)',
+          borderRadius: 'var(--corner-md)',
+          border: '1px solid var(--border)',
           background: 'transparent',
           cursor: 'pointer',
           fontWeight: 500,

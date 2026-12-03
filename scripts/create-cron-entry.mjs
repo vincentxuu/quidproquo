@@ -52,9 +52,12 @@ import { handleQueueBatch } from '../src/server/queue.ts';
 import { runConsoleRollupDaily } from '../src/lib/console/cost/rollup.ts';
 import { checkCostThresholds } from '../src/lib/console/cost/threshold.ts';
 import { detectToolDrift } from '../src/lib/mcp-proxy/drift-detector.ts';
+import { cleanupAgentBranches } from '../src/lib/github/agent-branch-cleanup.ts';
+import { runClarityDailySnapshot } from '../src/lib/analytics/clarity.ts';
 export { AgentFlowWorkflow } from '../src/server/agent-flow-workflow.ts';
 export { AgentSessionDO } from '../src/server/agents/session-do.ts';
-export { AgentSandbox } from '../src/server/agents/agent-sandbox.ts';
+export { AgentSandbox, ContainerProxy } from '../src/server/agents/agent-sandbox.ts';
+export { FrameworkAgent } from '../src/server/agents/framework-agent.ts';
 
 export default {
   // 保留 Astro 的所有 handlers
@@ -76,6 +79,9 @@ export default {
       ctx.waitUntil(checkKernelHealth(env))
       ctx.waitUntil(runConsoleRollupDaily(env))
       ctx.waitUntil(checkCostThresholds(env))
+      ctx.waitUntil(cleanupAgentBranches(env).catch((err) => console.error('[cron] agent branch cleanup failed:', err)))
+      // Clarity 每日快照：沒設 CLARITY_API_TOKEN 就跳過；一天只拉一次（API 每日 10 次上限）
+      ctx.waitUntil(runClarityDailySnapshot(env).then((r) => console.log('[cron] clarity snapshot:', r)).catch((err) => console.error('[cron] clarity snapshot failed:', err)))
     }
 
     const baseUrl = normalizeCronBaseUrl(env.APP_BASE_URL || env.CRAWL_BASE_URL || env.WORKER_URL || env.CF_PAGES_URL || 'https://quidproquo.cc')
@@ -85,6 +91,8 @@ export default {
     const agentScheduledUrl = baseUrl + '/api/admin/sessions/scheduled'
 
     const isWeeklyCrawl = event.cron === '0 2 * * SUN'
+    // 後台建立的 routine 存在 D1，每 15 分鐘檢查一次哪些到期
+    const isRoutineTick = event.cron === '*/15 * * * *'
     const scheduledPipelineTasks = {
       '0 4 * * SUN': [
         { pipelineId: 'series-suggestions' },
@@ -105,6 +113,9 @@ export default {
 
       if (isWeeklyCrawl) {
         tasks.push(postWithSecret(crawlUrl, secret))
+      }
+      if (isRoutineTick) {
+        tasks.push(postWithSecret(agentScheduledUrl, secret, { routinesOnly: true }))
       }
       for (const task of scheduledPipelines) {
         tasks.push(postWithSecret(pipelineUrl, secret, {
@@ -132,6 +143,7 @@ export default {
       cron: event.cron,
       retention: Boolean(secret),
       crawl: isWeeklyCrawl,
+      routines: isRoutineTick,
       pipelines: scheduledPipelines.map((pipeline) => pipeline.pipelineId),
       agents: scheduledAgents.map((entry) => entry.agentId),
       stages: stages.length,
@@ -225,8 +237,33 @@ if (existsSync(SERVER_WRANGLER)) {
       wranglerConfig.env = hydrateEnvConfig(wranglerConfig, sourceConfig.env)
     }
   }
+  // Inject the Sandbox container and its binding into the production config only:
+  // astro dev refuses to start when a container binding is present (escalation Q-026),
+  // and adding it after env hydration keeps the preview env without containers.
+  // The image path is relative to dist/server/wrangler.json.
+  wranglerConfig.containers = [
+    {
+      class_name: 'AgentSandbox',
+      image: '../../sandbox/Dockerfile',
+      instance_type: 'basic',
+      max_instances: 3,
+    },
+  ]
+  wranglerConfig.durable_objects = {
+    ...(wranglerConfig.durable_objects ?? {}),
+    bindings: [
+      ...((wranglerConfig.durable_objects?.bindings ?? []).filter((b) => b.name !== 'SANDBOX')),
+      { name: 'SANDBOX', class_name: 'AgentSandbox' },
+    ],
+  }
   wranglerConfig.main = '../cron-entry.js'
+  // Wrangler 4.150+ uploads source maps by default; this Worker's maps exceed the 60 MiB
+  // upload limit and fail the deploy (code 10021), so keep the pre-4.150 behaviour.
+  wranglerConfig.upload_source_maps = false
   wranglerConfig.no_bundle = false
+  // Worker 會把自己的原始碼留在 isolate 記憶體裡（128 MB 上限），壓縮後約小一半，留給請求的記憶體較多。
+  // keep_names 預設為 true，constructor.name 與錯誤名稱不受影響。
+  wranglerConfig.minify = true
   wranglerConfig.rules = [
     { type: 'ESModule', globs: ['**/*.js', '**/*.mjs', '**/*.ts'] },
   ]

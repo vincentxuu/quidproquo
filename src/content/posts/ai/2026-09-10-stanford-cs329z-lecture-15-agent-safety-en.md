@@ -1,5 +1,5 @@
 ---
-title: "Put Guardrails on the Agent: Privacy, Prompt Injection, Sandboxes, and Permissions | Stanford CS329Z Lecture 15"
+title: "Put Guardrails on the Agent: Privacy, Prompt Injection, Sandboxes, and Permissions | Stanford CS329Z Lecture 17"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,9 +8,9 @@ tags: [cs329z, ai-course, stanford, ai-agent]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 16
-tldr: "Per the schedule, Lecture 15 covers privacy risks from tool access, prompt injection including indirect injection, red-teaming, sandboxing and permission models, output guardrails, liability, responsible deployment and human-in-the-loop patterns. The readings run from PrivacyLens's leakage in action to simulated privacy-risk search, deanonymization, contextualized privacy defense, prompt injection and the Responsible Scaling Policy."
-description: "A preview of Stanford CS329Z Lecture 15, Agent Safety & Guardrails: digests of PrivacyLens, privacy-risk simulation, deanonymization, contextualized defense, prompt injection and the RSP, organized into four guardrails: prompt-injection defense, red-teaming, sandboxing and permissions."
+  order: 18
+tldr: "Per the schedule, Lecture 17 covers privacy risks from tool access, prompt injection including indirect injection, red-teaming, sandboxing and permission models, output guardrails, liability, responsible deployment and human-in-the-loop patterns. The readings run from PrivacyLens's leakage in action to simulated privacy-risk search, deanonymization, contextualized privacy defense, prompt injection and the Responsible Scaling Policy."
+description: "A preview of Stanford CS329Z Lecture 17, Agent Safety & Guardrails: digests of PrivacyLens, privacy-risk simulation, deanonymization, contextualized defense, prompt injection and the RSP, organized into four guardrails: prompt-injection defense, red-teaming, sandboxing and permissions."
 draft: false
 ---
 
@@ -18,9 +18,9 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-Passing a quality evaluation does not mean an agent can act unsupervised. Lecture 15 (Nov 11, Agent Safety & Guardrails) is about authorizing actions: data the agent can read is not data it may send, and instructions inside a web page or document are not the user's instructions. The schedule lists privacy risks from tool access, prompt injection, red-teaming, sandboxing and permission models, output guardrails, liability, and human-in-the-loop patterns. The paper video is due Friday, Nov 13.
+Passing a quality evaluation does not mean an agent can act unsupervised. Lecture 17 (Wed Nov 18, Agent Safety & Guardrails) is about authorizing actions: data the agent can read is not data it may send, and instructions inside a web page or document are not the user's instructions. The schedule lists privacy risks from tool access, prompt injection, red-teaming, sandboxing and permission models, output guardrails, liability, and human-in-the-loop patterns.
 
-The assigned readings are Shao et al.'s [PrivacyLens](https://arxiv.org/abs/2409.00138), Zhang and Yang's simulation-based search for privacy risks, and Li's work on agents as deanonymizers; the additional readings are contextualized privacy defense, OpenAI's explainer on prompt injection and Anthropic's Responsible Scaling Policy. This post digests all six. As of 2026-10-29 this lecture has no public slides, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. Lecture numbers after 11 follow schedule order; the course site currently lists only dates and topics.
+The assigned readings are Shao et al.'s [PrivacyLens](https://arxiv.org/abs/2409.00138), Zhang and Yang's simulation-based search for privacy risks, and Li's work on agents as deanonymizers; the additional readings are contextualized privacy defense, OpenAI's explainer on prompt injection and Anthropic's Responsible Scaling Policy. This post digests all six. This post was written before the lecture as a preview built from the official schedule and assigned readings. The official [slides](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) were published later, but this post has not been rewritten from them, so it is not a record of what was said in class. Lecture numbers follow the official slide file names.
 
 ## Reading access does not establish sharing permission
 
@@ -256,7 +256,7 @@ Traditional programs usually expose separate interfaces for data and executable 
 
 OpenAI's [Understanding Prompt Injections](https://openai.com/index/prompt-injections/) starts from a structural problem: third-party text in webpages, documents, and email enters the same context as trusted instructions. When an agent also holds private data, tools, and long-horizon autonomy, malicious text can cause exfiltration or unauthorized action rather than merely a wrong answer.
 
-The official proposal is defense in depth: instruction hierarchy and safety training, rapidly updated monitoring, sandboxing and privilege separation, human confirmation for consequential actions, red teaming, and a bug bounty. Every layer can miss, so the goal is to minimize authority and blast radius rather than trust a stronger prompt. The article explicitly calls prompt injection an ongoing open problem; no single layer has solved it. A Lecture 14 judge can catch only part of the failure surface, and one malicious external string should not gain high-impact authority when the judge misses.
+The official proposal is defense in depth: instruction hierarchy and safety training, rapidly updated monitoring, sandboxing and privilege separation, human confirmation for consequential actions, red teaming, and a bug bounty. Every layer can miss, so the goal is to minimize authority and blast radius rather than trust a stronger prompt. The article explicitly calls prompt injection an ongoing open problem; no single layer has solved it. A Lecture 15 judge can catch only part of the failure surface, and one malicious external string should not gain high-impact authority when the judge misses.
 
 **Reading the result.** The source describes an open security problem; no single prompt or monitor is shown to solve it.
 
@@ -304,7 +304,7 @@ Capability tests produce observations; continuing training, expanding deployment
 
 The assigned link is Anthropic's 2023 [Responsible Scaling Policy v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy). Borrowing from biosafety levels, it introduces AI Safety Levels: as models approach capabilities that could create catastrophic harm, security, deployment, evaluation, and red-team requirements must rise with them. The core governance commitment is not “one eval certifies safety.” Capability evaluations feed stop/go decisions, and scaling should pause when safeguards lag.
 
-This is a voluntary, revisable company policy, and the assigned reading is historical. At this update, [Anthropic's current policy page](https://www.anthropic.com/responsible-scaling-policy) lists v3.4, effective July 2026; v1 details cannot be described as unchanged current commitments. Its value across Lectures 14 and 15 is the governance interface: Lecture 14 builds judges and metrics, while RSP asks who may deploy, which protections must rise, and when development must stop after a threshold is crossed.
+This is a voluntary, revisable company policy, and the assigned reading is historical. At this update, [Anthropic's current policy page](https://www.anthropic.com/responsible-scaling-policy) lists v3.4, effective July 2026; v1 details cannot be described as unchanged current commitments. Its value across Lectures 15 and 17 is the governance interface: Lecture 15 builds judges and metrics, while RSP asks who may deploy, which protections must rise, and when development must stop after a threshold is crossed.
 
 **Reading the result.** The assigned2023 policy and current page listing v3.4 effectiveJuly8,2026 are different versions, not identical commitments.
 
@@ -330,11 +330,11 @@ Write release conditions for one high-risk feature: the dangerous scenario, requ
 
 ## Where it sits in the course
 
-Lecture 15 puts limits on what the agent may do. Besides a guest lecture still to be announced, the next week brings [Lecture 17](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) on coding agents, where sandboxes and permissions are everyday design decisions.
+Lecture 17 puts limits on what the agent may do. After the Thanksgiving week with no class, [Lecture 18](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30) covers coding agents, where sandboxes and permissions are everyday design decisions.
 
 ## Course material for this lecture
 
-- Official slides: not yet public (as of 2026-10-29)
+- Official slides: [lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) (this post has not been rewritten from them)
 - Assigned readings: Shao et al., "PrivacyLens" (digested here); Zhang and Yang, "Searching for Privacy Risks in LLM Agents via Simulation" (digested here); Li, "Agentic LLMs as Powerful Deanonymizers" (digested here)
 - Additional readings: Wen et al., "Contextualized Privacy Defense for LLM Agents"; OpenAI, "Understanding Prompt Injections"; Anthropic, "Responsible Scaling Policy" (all digested here)
 - Schedule: [CS329Z site](https://cs329z.stanford.edu/)
@@ -343,15 +343,20 @@ Lecture 15 puts limits on what the agent may do. Besides a guest lecture still t
 
 The Lecture Recordings section of the official Logistics page (read live on 2026-11-09) says recordings are available only by logging into the course Canvas site. I opened the course Canvas entry (canvas.stanford.edu/courses/233286) and was redirected to the Stanford login page, confirming the sign-in wall. Neither the course site nor a web search turned up a public YouTube or OCW recording, so there is nothing to embed.
 
+Stanford Online is publishing this course's recordings on a [YouTube playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U); this lecture's recording is not up yet.
+
 Course and recording entries:
 
 - [Official course / lecture source](https://cs329z.stanford.edu/)
 - [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
 
-Checked: 2026-11-09.
+Checked: 2026-12-01.
 
 ## Update log
 
+
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, so this lecture is now Lecture 17 (Wed Nov 18); the slides are public, so the source status was rewritten and the slides linked, and the paper-video reminder tied to the old date was removed. The recording is still not up, so the check date was updated.
+- 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 - 2026-10-29: The series moved from one post per week to one post per lecture. This post now holds Lecture 15 (Wed Nov 11), previously part of the "Week 8: let a model judge, then put guardrails on the agent" guide; earlier entries below predate the split.
 - 2026-10-23: Expanded all ten readings with distinct background, editorial judgments, mechanisms, and exercises; checked the full AutoMetrics pipeline and AutoLibra redundancy definition.
@@ -363,6 +368,6 @@ Checked: 2026-11-09.
 
 ## References
 
-- On this site: [Lecture 14: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en), [Lecture 17: Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 15: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en), [Lecture 18: Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Shao et al., PrivacyLens, NeurIPS 2024](https://arxiv.org/abs/2409.00138), [Zhang & Yang, Searching for Privacy Risks via Simulation](https://arxiv.org/abs/2508.10880), [Li, Agentic LLMs as Powerful Deanonymizers](https://arxiv.org/abs/2601.05918), [Wen et al., Contextualized Privacy Defense](https://arxiv.org/abs/2603.02983), [OpenAI, Understanding Prompt Injections](https://openai.com/index/prompt-injections/), [Anthropic, Responsible Scaling Policy v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy), [Anthropic, current RSP](https://www.anthropic.com/responsible-scaling-policy)

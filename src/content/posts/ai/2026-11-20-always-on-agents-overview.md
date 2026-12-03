@@ -95,6 +95,15 @@ caption: 只標出系列有專篇的主要個人與企業產品；開源的 Open
 
 11 月 17 日同一天又有三件事：Cognition 推出替工程團隊扛長期責任的 [Devin Bots](https://devin.ai/blog/introducing-devin-bots)，微軟的 [Autopilot](https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/) 開始對 Frontier 企業客戶推出，Google 則把 Spark 改名 [Tasks in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/)，在美、日、韓、加、澳、印六國免費開放。
 
+## 前身：只會提醒、不會動手的那十年
+
+「不等你開口」不是 2026 年才有的想法。
+
+- **Google Now（2012）**：[Google 在 2012 年 I/O 推出](https://android.googleblog.com/2012/)，說它「gets you just the right information at just the right time」。它用你的搜尋紀錄、位置紀錄和行事曆，推算你什麼時候需要什麼：出門前告訴你路況、航班延誤時通知你，以卡片的形式自己跳出來。2017 年 Google Now 這個名字收掉，改成 Google Feed，[2018 年再改名 Discover](https://blog.google/products-and-platforms/products/search/introducing-google-discover/)，變成一條個人化的內容動態。
+- **iOS 9 的主動建議（2015）**：[Apple 在 iOS 9 加入 proactive assistance](https://www.apple.com/newsroom/2015/06/08Apple-Previews-iOS-9/)。它依使用習慣建議要開的 app 和要聯絡的人，也依路況提醒你何時該出發去赴約。Apple 強調這些都在裝置上處理，不上雲端。
+
+拿四個條件來看，它們在背景跑、也記得你的習慣，但只做到「提醒」：最後一步一定是你自己按。2026 年這一批的差別在第四個條件：它們會代你對外做事，寄信、下單、改設定。這也是為什麼審批、憑證這些問題，到現在才變成主角。
+
 ## 四條路線：看它在哪台電腦上跑
 
 產品很多，但讀者真正要做的決定是：**這個 agent 跑在誰的電腦上，誰替它負責。** 依這點分成四條路線：
@@ -121,14 +130,14 @@ caption: 只標出系列有專篇的主要個人與企業產品；開源的 Open
 
 ## 台灣現在用得到哪些
 
-只寫能、不能、有條件；方案、價格與怎麼申請放在系列最後一篇〈從唯讀開始〉，那是會常變動的部分，只維護一處。
+只寫能、不能、有條件；方案、價格與怎麼申請放在系列最後一篇〈[從唯讀開始](/posts/ai/2026-11-20-start-read-only)〉，那是會常變動的部分，只維護一處。
 
 | 產品 | 台灣 | 條件 |
 |---|---|---|
 | Tasks in Gemini | 有條件 | 要 Google AI Pro 或 Ultra；[說明頁](https://support.google.com/gemini/answer/17094710?hl=en)只排除歐洲經濟區、奈及利亞、瑞士、英國，免費開放的六國不含台灣 |
 | OpenAI Dots | 有條件 | ChatGPT Pro，或逐步開放中的部分 Plus 帳號；排除歐洲經濟區、瑞士、英國 |
 | Grok Bot | 有條件 | X Subscription 的 Premium 以上；官方文件沒有列地區限制 |
-| Meta Muse | 不能 | 開放美國、加拿大、[日本](https://k-tai.watch.impress.co.jp/docs/news/2150682.html)、[新加坡](https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/)，台灣還沒有 |
+| Meta Muse | 不能 | 開放美國、加拿大、[日本](https://k-tai.watch.impress.co.jp/docs/news/2150682.html)、[新加坡](https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/)、[墨西哥](https://www.infobae.com/tecno/2026/11/05/muse-la-ia-de-meta-llega-a-mexico-para-hacer-tareas-del-trabajo-y-la-casa-es-el-primer-pais-latino-en-tenerla/)、[澳洲](https://www.mediaweek.com.au/meta-launches-muse-ai-agent-in-australia)，台灣還沒有 |
 | Hark Pro | 有條件 | [台灣 App Store 有上架](https://apps.apple.com/tw/app/hark-pro/id6772362941)、有新台幣方案；官方示範幾乎都是美國網站，沒有公布支援國家 |
 | Claude Duet | 不能 | 研究預覽只開放美國帳號，採候補名單 |
 | OpenClaw、Hermes Agent | 能 | 開源，自己裝；模型費用自付 |
@@ -146,13 +155,15 @@ caption: 只標出系列有專篇的主要個人與企業產品；開源的 Open
 ## 這個系列怎麼讀
 
 - **從頭讀**：先讀下一篇〈零件與三級階梯〉，它會讓後面每篇產品文都看得懂「它醒來做什麼」。
-- **只讀一條路線**：例如只想自架，讀第三條路線的兩篇加上〈從唯讀開始〉。
+- **只讀一條路線**：例如只想自架，讀第三條路線的兩篇加上〈[從唯讀開始](/posts/ai/2026-11-20-start-read-only)〉。
 - **只查一個產品**：每篇產品文開頭都有一張小表，標出它符合四個條件裡的哪幾條。
 
 已經寫好的安全專文〈[個人 AI 助理怎麼選：代管的 Duet、Muse、Dots、Grok Bot，對上自架的 OpenClaw、Hermes](/posts/ai/2026-10-24-personal-agents-hosted-vs-self-hosted)〉會收進系列，放在共通問題那一段：用一封釣魚信，看它在電腦、憑證、審批、資料、模型五層各會被誰擋下。
 
 ## 更新紀錄
 
+- 2026-11-24：Muse 的開放地區補上墨西哥（11 月 5 日）與澳洲（11 月 17 日）。
+- 2026-11-23：新增「前身」一節（Google Now、iOS 9 主動建議），說明它們跟 2026 年這批差在會不會代你動手。
 - 2026-11-20：修正 Muse 的開放地區（美、加、日、新加坡，原寫只在美國）；台灣可用性表補上 Hark Pro。
 
 ## 參考資料
@@ -171,3 +182,6 @@ caption: 只標出系列有專篇的主要個人與企業產品；開源的 Open
 - [科技巨擘掀代理式AI大戰　競逐全天候個人助理](https://www.cna.com.tw/news/ait/202609270039.aspx)（中央社，2026-09-27）
 - [LINE Taiwan "LINE CONVERGE 2026" Report](https://www.lycorp.co.jp/en/story/20261113/converge_2026.html)（LY Corporation，2026-11-13）
 - [openclaw/openclaw](https://github.com/openclaw/openclaw)、[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)（GitHub）
+- [Android @ I/O: the playground is open](https://android.googleblog.com/2012/)（Official Android Blog，2012-06-27）
+- [Apple Previews iOS 9](https://www.apple.com/newsroom/2015/06/08Apple-Previews-iOS-9/)（Apple，2015-06-08）
+- [Introducing Google Discover](https://blog.google/products-and-platforms/products/search/introducing-google-discover/)（Google，2018-09-24）

@@ -1,5 +1,5 @@
 ---
-title: "從等指令到先出手：proactive agent 與 General User Models｜Stanford CS329Z 第 18 堂"
+title: "從等指令到先出手：Personal Agents 與 General User Models｜Stanford CS329Z 第 19 堂"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,9 +8,9 @@ tags: [cs329z, ai-course, stanford, ai-agent]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 19
-tldr: "第 18 堂依課表談 agent 從被動回應轉為主動協助：General User Models、Next Action Prediction、開源的主動式個人助理、隱私與信任，以及何時該主動、何時該等待。讀物是 GUM、Next Action Predictors 與 OpenClaw。"
-description: "依課表與指定閱讀預習 Stanford CS329Z 第 18 堂 Proactive Agents：深讀 Shaikh 等人的 General User Models、Next Action Predictors 與 OpenClaw，拆解觀察、推測與介入三層。"
+  order: 20
+tldr: "第 19 堂（Personal Agents）依課表談個人 agent 從被動回應轉為主動協助：General User Models、Next Action Prediction、開源的主動式個人助理、隱私與信任，以及何時該主動、何時該等待。讀物是 GUM、Next Action Predictors 與 OpenClaw。"
+description: "依課表與指定閱讀預習 Stanford CS329Z 第 19 堂 Personal Agents：從 reactive 到 proactive，深讀 Shaikh 等人的 General User Models、Next Action Predictors 與 OpenClaw，拆解觀察、推測與介入三層。"
 draft: false
 ---
 
@@ -18,9 +18,9 @@ draft: false
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 
-想像兩種助理。第一種永遠等你開口，你沒說，它就不動。第二種會看：你收到朋友的婚禮邀請，它先查好租西裝的地點與預算，把結果放在你面前。第一種叫 reactive，第二種叫 [proactive agent](https://arxiv.org/abs/2505.10831)，第 18 堂（11/30，Proactive Agents）談的正是第二種。
+想像兩種助理。第一種永遠等你開口，你沒說，它就不動。第二種會看：你收到朋友的婚禮邀請，它先查好租西裝的地點與預算，把結果放在你面前。第一種叫 reactive，第二種叫 [proactive agent](https://arxiv.org/abs/2505.10831)，第 19 堂（12/2 週三，Personal Agents）課表描述的第一句「From reactive to proactive」談的正是第二種。
 
-差別不在模型大小，在誰先出手。reactive agent 的迴圈起點是你的指令，proactive agent 的迴圈起點是它對你的觀察。觀察需要一雙眼睛，推測需要一個使用者模型，出手需要一套何時該打斷的規矩。指定讀物是 Shaikh 等人的 [General User Models](https://arxiv.org/abs/2505.10831)，延伸閱讀是 Next Action Predictors 與 OpenClaw，本文三篇都深讀。paper video 的互評也在這天截止。截至 2026-10-29，這堂還沒有公開投影片，本文是依官方課表與指定閱讀寫的預習，不代表講師在課堂上說過的內容。第 11 堂以後的堂次編號依課表順序推算，官網目前只列日期與主題。
+差別不在模型大小，在誰先出手。reactive agent 的迴圈起點是你的指令，proactive agent 的迴圈起點是它對你的觀察。觀察需要一雙眼睛，推測需要一個使用者模型，出手需要一套何時該打斷的規矩。指定讀物是 Shaikh 等人的 [General User Models](https://arxiv.org/abs/2505.10831)，延伸閱讀是 Next Action Predictors 與 OpenClaw，本文三篇都深讀。截至 2026-12-01，官網還沒有掛上這堂的投影片，本文是依官方課表與指定閱讀寫的預習，不代表講師在課堂上說過的內容。本站堂次編號依官方投影片檔名，這堂的第 19 堂是依課表順序推算，投影片公開後再確認。
 
 | 比較 | Reactive | Proactive |
 |---|---|---|
@@ -31,7 +31,7 @@ draft: false
 
 ## 主動協助之前，先回答觀察、推測與介入
 
-[官方課表](https://cs329z.stanford.edu/)把 11/30 排為 Proactive Agents，12/2 排為 Frontiers & Open Problems；final demo 在 12/7–11 考試週，確切時間地點仍待公告。截至 2026-10-23 尚無這兩堂的公開投影片。以下分開讀 GUM、Next Action Prediction 與開放問題，避免把未來課堂或系統展示寫成已驗收產品。
+[官方課表](https://cs329z.stanford.edu/)把 12/2 排為 Personal Agents，涵蓋 General User Models、Next Action Prediction、開源的主動式個人 agent、隱私與信任，以及 mixed initiative；這是最後一堂正課，之後是 12/9 下午 3:30–6:30 的期末 Demo Day（地點待公告）。以下分開讀 GUM、Next Action Prediction 與開放問題，避免把未來課堂或系統展示寫成已驗收產品。
 
 ### 觀察不是使用者意圖的同義詞
 
@@ -92,7 +92,7 @@ caption: 依上文 Gumbo 機制簡化；圖中省略 GUM 內部模組與節流�
 <svg viewBox="0 0 440 544"><path class="dg-line" d="M220 88V128" marker-end="url(#arrow)"/><path class="dg-line" d="M220 192V232" marker-end="url(#arrow)"/><path class="dg-line" d="M220 328V372Q220 380 212 380H120Q112 380 112 388V448" marker-end="url(#arrow)"/><path class="dg-line" d="M380 280H400Q408 280 408 288V404Q408 412 400 412H340Q332 412 332 420V448" marker-end="url(#arrow)"/><rect class="dg-box" x="20" y="16" width="400" height="72" rx="6"/><text class="dg-label" x="220.0" y="52.0" text-anchor="middle" dominant-baseline="central">觀察與使用者模型</text><rect class="dg-box" x="40" y="128" width="360" height="64" rx="6"/><text class="dg-label" x="220.0" y="160.0" text-anchor="middle" dominant-baseline="central">產生候選建議</text><path class="dg-box" d="M220 232L380 280L220 328L60 280Z"/><text class="dg-label" x="220" y="280" text-anchor="middle" dominant-baseline="central">值得打斷？</text><rect class="dg-box dg-box--accent" x="16" y="452" width="192" height="72" rx="6"/><text class="dg-label" x="112.0" y="488.0" text-anchor="middle" dominant-baseline="central">呈現已準備協助</text><rect class="dg-box" x="240" y="452" width="184" height="72" rx="6"/><text class="dg-label" x="332.0" y="488.0" text-anchor="middle" dominant-baseline="central">暫不打斷</text><text class="dg-edge" x="164" y="356" text-anchor="middle" dominant-baseline="central">值得</text><text class="dg-edge" x="376" y="352" text-anchor="middle" dominant-baseline="central">否</text></svg>
 ```
 
-Audit 模組用[脈絡完整性](https://arxiv.org/abs/2505.10831)原則過濾觀察。白話問一句：這份資訊被記下來，符合它原本出現的場合嗎。評估結論很誠實：大致守規矩，但破例的時候都很嚴重。這正是第 18 堂把隱私與信任和 proactive 放在同一堂的原因。reactive agent 犯錯，你至少在場；proactive agent 犯錯，經常是你不在場的時候。
+Audit 模組用[脈絡完整性](https://arxiv.org/abs/2505.10831)原則過濾觀察。白話問一句：這份資訊被記下來，符合它原本出現的場合嗎。評估結論很誠實：大致守規矩，但破例的時候都很嚴重。這正是第 19 堂把隱私與信任和 proactive 放在同一堂的原因。reactive agent 犯錯，你至少在場；proactive agent 犯錯，經常是你不在場的時候。
 
 論文另闢一節談 privacy paradox。同一批參與者既想要記得夠多的助理，又對白紙黑字的命題感到不自在。看到自己的習慣被寫成命題，有人直說感覺怪怪的。這題沒有技術解，只有取捨：記得多，幫得多，也錯得多。
 
@@ -191,11 +191,11 @@ LongNAP 結合參數學習與上下文歷史，用連續手機操作紀錄預測
 
 ## 它在課程裡的位置
 
-第 18 堂把 agent 的起點從指令換成觀察，[第 19 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)收尾：multimodal、web 與 computer-use agent 的開放問題，以及期末 Demo Day。
+第 19 堂把 agent 的起點從指令換成觀察，也是最後一堂正課。課程在 12/9 以期末 Demo Day 收尾；[最終回導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)整理 Demo Day 安排，並把 multimodal、web 與 computer-use agent 的開放問題當成延伸閱讀。
 
 ## 本堂 Course Material 對照
 
-- 官方投影片：尚未公開（截至 2026-10-29）
+- 官方投影片：尚未公開（截至 2026-12-01）
 - 指定閱讀：Shaikh 等人〈Creating General User Models from Computer Use〉（本文深讀）
 - 延伸閱讀：Shaikh 等人〈Learning Next Action Predictors from Human-Computer Interaction〉、Steinberger〈OpenClaw〉（皆本文深讀）
 - 課表原文：[CS329Z 官網](https://cs329z.stanford.edu/)
@@ -209,10 +209,13 @@ LongNAP 結合參數學習與上下文歷史，用連續手機操作紀錄預測
 - [官方課程／講次來源](https://cs329z.stanford.edu/)
 - [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
 
-查核日期：2026-11-09。
+查核日期：2026-11-28。
 
 ## 更新紀錄
 
+
+- 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，本堂順延為 12/2（週三），堂次依順序推算為第 19 堂，官方名稱改為 Personal Agents；12/2 不再有前沿主題課，課程以 12/9 的期末 Demo Day 收尾。同步更新日期、講次與下一篇的指引，並刪去綁舊日期的互評截止提醒。
+- 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 - 2026-10-29：系列由一週一篇改為一堂一篇。本篇收錄 Lecture 18（11/30 週一）的內容，原屬「第 11 週：從等指令到先出手」導讀；以下保留拆分前的紀錄。
 - 2026-10-23：依第一堂模板重整材料狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。
@@ -223,6 +226,6 @@ LongNAP 結合參數學習與上下文歷史，用連續手機操作紀錄預測
 
 ## 參考資料
 
-- 站內：[第 17 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)、[第 19 堂：Frontiers & Open Problems](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)、[最終回：期末 Demo Day 與延伸前沿主題](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 原文：[Shaikh et al., Creating General User Models from Computer Use, UIST 2025](https://arxiv.org/abs/2505.10831)、[Shaikh et al., Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923)、[GUM 專案頁與開源套件](https://generalusermodels.github.io/)、[Horvitz, Principles of Mixed-Initiative User Interfaces, CHI 1999](https://dl.acm.org/doi/10.1145/302979.303030)

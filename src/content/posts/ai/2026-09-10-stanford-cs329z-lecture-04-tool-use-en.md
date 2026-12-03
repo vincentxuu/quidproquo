@@ -167,7 +167,7 @@ Map one read and one write tool, including identity, resource scope, confirmatio
 
 ## Where it sits in the course
 
-Tools are the first component of the HW1 harness. [Lecture 5](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks-en) then looks at what frameworks abstract away, although HW1 still requires a hand-built harness. MCP only grows in importance: Lecture 8's multi-agent collaboration and Lecture 17's coding agents both divide work over standard interfaces. Remember the specification's stance: MCP defines the format; consent and trust are the implementer's job.
+Tools are the first component of the HW1 harness. [Lecture 5](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks-en) then looks at what frameworks abstract away, although HW1 still requires a hand-built harness. MCP only grows in importance: Lecture 8's multi-agent collaboration and Lecture 18's coding agents both divide work over standard interfaces. Remember the specification's stance: MCP defines the format; consent and trust are the implementer's job.
 
 ## Course material for this lecture
 
@@ -184,6 +184,7 @@ Tools are the first component of the HW1 harness. [Lecture 5](/posts/ai/2026-09-
 
 ## Update log
 
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: the coding-agent lecture is now referred to as Lecture 18.
 - 2026-11-13: Stanford Online published this lecture's recording and opened the course playlist; embedded the video, switched the status to videos included, and rewrote the video sources section.
 - 2026-11-13: Checked section start times against a machine-generated transcript and added recording time links to each slides subsection.
 - 2026-10-29: The series moved from one post per week to one post per lecture. This post now holds Lecture 4 (Mon Oct 5), previously part of the "Week 3: plug tools in, take frameworks apart" guide; earlier entries below predate the split.

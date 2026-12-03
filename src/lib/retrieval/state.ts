@@ -12,6 +12,15 @@ export type RagMessage = BaseMessage<MessageStructure, any>
 import type { SearchMetrics } from './tools/hybrid-search'
 import type { RagProvider } from './providers'
 import { SUPPORTED_SEARCH_TOOL_PROVIDERS } from '../search-tools'
+import type { AgentFramework } from '../agent-runtime/types'
+
+/** Ask AI 的 pipeline 引擎；設定、後台下拉、/api/chat 的站主覆寫都只認這份清單。 */
+export const RAG_PIPELINE_ENGINES = ['langgraph', 'manual', 'agent'] as const
+export type RagPipelineEngineName = (typeof RAG_PIPELINE_ENGINES)[number]
+
+export function isRagPipelineEngine(value: unknown): value is RagPipelineEngineName {
+  return typeof value === 'string' && (RAG_PIPELINE_ENGINES as readonly string[]).includes(value)
+}
 
 export interface NativeTraceEvent {
   stage: string
@@ -48,7 +57,9 @@ export interface PageContextRef {
 }
 
 export interface RagRuntimeConfig {
-  pipelineEngine: 'langgraph' | 'manual' | 'agent'
+  pipelineEngine: RagPipelineEngineName
+  /** agent 引擎用哪個框架跑工具迴圈（全站設定 agent_framework）；沒給就是 native */
+  agentFramework?: AgentFramework
   defaultProvider: RagProvider
   defaultModel: string
   stageOverrides: Record<string, { provider?: RagProvider; model?: string }>
@@ -160,8 +171,8 @@ export function initialState(): GraphState {
     conversation_summary: undefined,
     config: {
       pipelineEngine: 'langgraph',
-      defaultProvider: 'groq',
-      defaultModel: 'openai/gpt-oss-120b',
+      defaultProvider: 'cloudflare',
+      defaultModel: '@cf/meta/llama-4-scout-17b-16e-instruct',
       stageOverrides: {},
       fallbackProvider: null,
       fallbackModel: null,

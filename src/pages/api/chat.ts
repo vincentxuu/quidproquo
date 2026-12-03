@@ -10,11 +10,12 @@ import { agentFromStage, getStepKind, getStepLabel } from '../../lib/conversatio
 import { createSpan, createTrace, scoreTrace, updateTrace } from '../../lib/langfuse'
 import { loadRagSettings, buildShadowBaselineConfig } from '../../lib/retrieval/settings'
 import { loadLatestCheckpoint, maybeSaveCheckpoint } from '../../lib/conversation/checkpoints'
-import { lookupSemanticCache, storeSemanticCache } from '../../lib/conversation/cache'
+import { embedSemanticCacheQuery, lookupSemanticCache, storeSemanticCache } from '../../lib/conversation/cache'
 import { pageCacheNamespace, resolvePageContext } from '../../lib/conversation/page-context'
 import { parseRecentTurns, recentTurnsCacheNamespace, renderRecentTurns } from '../../lib/conversation/recent-turns'
-import type { GraphState, RagRuntimeConfig } from '../../lib/retrieval/state'
-import { resolveProviderApiKeys } from '../../lib/retrieval/provider-key-store'
+import { isRagPipelineEngine, type GraphState, type RagRuntimeConfig } from '../../lib/retrieval/state'
+import { isAgentFramework } from '../../lib/agent-runtime/types'
+import { resolveProviderKeySets } from '../../lib/retrieval/provider-key-store'
 import type { Env } from '@/lib/config/env'
 import { getSetting } from '@/lib/db/settings-store'
 import { normalizeAnswerLanguage } from '../../lib/retrieval/language'
@@ -35,6 +36,8 @@ type ChatBody = {
   /** 最近幾輪對話（前端逐字稿）；伺服器一律重新驗證與裁切，見 conversation/recent-turns.ts */
   history?: unknown
   pipelineEngine?: PipelineEngineOverride
+  /** 站主專用：agent 引擎這次用哪個框架（比較框架用），值見 agent-runtime 的 AGENT_FRAMEWORKS */
+  agentFramework?: string
   traceScope?: TraceScope
   cacheMode?: ChatCacheMode
 }
@@ -126,10 +129,15 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   const traceId = crypto.randomUUID()
   const ip = clientAddress ?? request.headers.get('CF-Connecting-IP') ?? 'unknown'
   const ragConfig = await loadRagSettings()
-  const providerApiKeys = await resolveProviderApiKeys((env as unknown as Env).DB)
-  const requestedEngine = body.pipelineEngine
-  if (requestedEngine && ['langgraph', 'manual', 'agent'].includes(requestedEngine)) {
+  const { apiKeys: providerApiKeys, keyLists: providerKeyLists } = await resolveProviderKeySets((env as unknown as Env).DB)
+  // 指定引擎只給站主（離線評測、A/B）；訪客一律走設定值，避免挑較貴的引擎
+  const requestedEngine = isAdmin ? body.pipelineEngine : undefined
+  if (isRagPipelineEngine(requestedEngine)) {
     ragConfig.pipelineEngine = requestedEngine
+  }
+  const requestedFramework = isAdmin ? body.agentFramework : undefined
+  if (isAgentFramework(requestedFramework)) {
+    ragConfig.agentFramework = requestedFramework
   }
   const checkpointSummary = scope.ownerId ? await loadLatestCheckpoint(thread_id) : undefined
   // 最近幾輪由前端逐字稿帶上來；只驗證、裁切、渲染成純文字，內容不落 D1
@@ -146,12 +154,18 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   const pageContext = await resolvePageContext((env as unknown as Env).DB, body.page_context, ragConfig.pageContextEnabled)
     .catch(() => null)
   // agent 引擎的答案風格不同，快取分開放，避免 A/B 時互相污染；帶文章脈絡時再依文章分開
-  const cacheNamespace = await pageCacheNamespace(ragConfig.pipelineEngine === 'agent' ? 'agent' : undefined, pageContext)
-  // 同一句追問在不同上下文是不同問題（「那正2呢？」），再把最近的對話併進快取命名空間
-  const cacheScope = await recentTurnsCacheNamespace(`${cacheNamespace ?? 'public'}-${thread_id}`, recentTurns)
-  const cached = bypassSemanticCache
-    ? null
-    : await lookupSemanticCache(message, ragConfig.semanticCacheThreshold, cacheScope).catch(() => null)
+  // 非 native 框架的答案也分開放，比較框架時不會吃到別的框架的快取
+  const cacheNamespace = await pageCacheNamespace(agentCacheNamespace(ragConfig), pageContext)
+  // 同一句追問在不同上下文是不同問題（「那正2呢？」），再把最近的對話併進快取命名空間。
+  // 登入者的回答可能用到私人 checkpoint，快取綁在自己的 thread；訪客不讀 checkpoint，
+  // 回答只由問題、近期對話、文章脈絡與引擎決定（都已在命名空間裡），訪客之間共用才會命中。
+  const cacheBase = scope.ownerId ? `${cacheNamespace ?? 'public'}-${thread_id}` : cacheNamespace
+  const cacheScope = await recentTurnsCacheNamespace(cacheBase, recentTurns)
+  const cacheVector = bypassSemanticCache ? null : embedSemanticCacheQuery(message)
+  cacheVector?.catch(() => {})
+  const cached = cacheVector
+    ? await cacheVector.then(vector => lookupSemanticCache(message, ragConfig.semanticCacheThreshold, cacheScope, vector)).catch(() => null)
+    : null
   if (cached) {
     return new Response(new ReadableStream({
       start(controller) {
@@ -186,6 +200,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
       trace_scope: traceScope,
       cache_mode: cacheMode,
       pipeline_engine: ragConfig.pipelineEngine,
+      agent_framework: ragConfig.pipelineEngine === 'agent' ? (ragConfig.agentFramework ?? 'native') : undefined,
       thread_id,
       page_context_slug: pageContext?.slug ?? null,
       recent_turns: recentTurns.length,
@@ -288,7 +303,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
               sendStep({ id, kind: 'tool', label: getStepLabel('Research'), status: 'complete', output: { count: resultsData.length, results: resultsData } })
             },
           },
-          { providerApiKeys }
+          { providerApiKeys, providerKeyLists }
         )
 
         if (ragConfig.shadowModeEnabled) {
@@ -306,7 +321,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
               onToken: () => {},
               onRelated: () => {},
             },
-            { providerApiKeys }
+            { providerApiKeys, providerKeyLists }
           )
 
           const { DB } = env as unknown as Env
@@ -408,8 +423,9 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
         if (intentAlignmentScore !== null) {
           enqueueTraceOp(scoreTrace(traceId, 'intent_alignment', intentAlignmentScore))
         }
-        if (!bypassSemanticCache && state.final_response?.trim()) {
-          await storeSemanticCache(message, state.final_response ?? '', state.critique?.confidence ?? 0, cacheScope).catch(() => {})
+        if (cacheVector && state.final_response?.trim()) {
+          const response = state.final_response
+          await cacheVector.then(vector => storeSemanticCache(message, response, state.critique?.confidence ?? 0, cacheScope, vector)).catch(() => {})
         }
         if (scope.ownerId) await maybeSaveCheckpoint(state, ragConfig.checkpointThresholdRatio).catch(() => {})
         await persistTraceSteps(traceId, thread_id, state, traceScope, stepSpanMapping).catch(() => {})
@@ -647,4 +663,10 @@ function buildStepSpans({
       mappingMode: usedMapped ? 'mapped' : 'fallback',
     }]
   })
+}
+
+function agentCacheNamespace(config: RagRuntimeConfig): string | undefined {
+  if (config.pipelineEngine !== 'agent') return undefined
+  const framework = config.agentFramework ?? 'native'
+  return framework === 'native' ? 'agent' : `agent-${framework}`
 }

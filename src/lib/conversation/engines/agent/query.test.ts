@@ -5,8 +5,8 @@ import { initialState, type PipelineCallbacks, type SearchResult } from '../../.
 const invokeQueue: Array<(messages: unknown[], tools: boolean) => AIMessage> = []
 const bindToolsSpy = vi.fn()
 
-vi.mock('../../../retrieval/model', () => ({
-  createRawModel: () => {
+vi.mock('../../../retrieval/model', () => {
+  const createScriptedModel = () => {
     const make = (tools: boolean) => ({
       invoke: async (messages: unknown[]) => {
         const next = invokeQueue.shift()
@@ -15,10 +15,15 @@ vi.mock('../../../retrieval/model', () => ({
       },
     })
     return { ...make(false), bindTools: (schemas: unknown) => { bindToolsSpy(schemas); return make(true) } }
-  },
+  }
+  return {
+  createRawModel: createScriptedModel,
+  // agent runtime 的路由 chat model 用這個建每個項目的 client
+  createToolCallingChatModel: createScriptedModel,
   extractReasoningText: () => '',
-  resolveModelRoute: () => ({ provider: 'groq', model: 'test-model' }),
-}))
+  resolveModelRoute: () => ({ provider: 'openrouter', model: 'test-model' }),
+  }
+})
 const plannerMock = vi.fn(async () => ({ plan: { intent: 'factual', complexity: 'simple', needs_clarification: false, subtasks: [], search_keywords: ['RAG'], specialists: [] }, language: 'zh-TW', model_usage: [] }))
 vi.mock('../../../retrieval/agents/planner', () => ({ plannerNode: (...args: unknown[]) => plannerMock(...(args as [])) }))
 vi.mock('../../../retrieval/agents/critic', () => ({
@@ -60,7 +65,8 @@ function makeCallbacks() {
   }
   return { steps, callbacks }
 }
-const input = { message: 'RAG 成本怎麼降？', traceId: 't1', config: { ...initialState().config, pipelineEngine: 'agent' as const } }
+// 路由第一項是 Gemini；給它一把假金鑰，其餘沒有金鑰的項目會被跳過
+const input = { message: 'RAG 成本怎麼降？', traceId: 't1', config: { ...initialState().config, pipelineEngine: 'agent' as const }, providerApiKeys: { GOOGLE_API_KEY: 'test-key' } }
 const ai = (content: string, tool_calls: Array<{ id: string; name: string; args: Record<string, unknown> }> = []) =>
   new AIMessage({ content, tool_calls, usage_metadata: { input_tokens: 10, output_tokens: 5, total_tokens: 15 } })
 

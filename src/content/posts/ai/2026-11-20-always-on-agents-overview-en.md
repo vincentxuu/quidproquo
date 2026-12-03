@@ -95,6 +95,15 @@ Google was first. At [I/O on May 19, 2026](https://blog.google/innovation-and-ai
 
 November 17 brought three more on a single day. Cognition launched [Devin Bots](https://devin.ai/blog/introducing-devin-bots), which take on long-running responsibilities for engineering teams. Microsoft began rolling out [Autopilot](https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/) to Frontier enterprise customers. And Google renamed Spark to [Tasks in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/) and made it free in six countries: the US, Japan, Korea, Canada, Australia and India.
 
+## Predecessors: a decade of assistants that reminded but didn't act
+
+"Without waiting for you to ask" isn't a 2026 idea.
+
+- **Google Now (2012)**: [launched at Google I/O 2012](https://android.googleblog.com/2012/), billed as something that "gets you just the right information at just the right time." It used your search history, location history and calendar to work out what you'd need and when: traffic before you left, a flight delay as it happened, as cards that appeared on their own. In 2017 the Google Now name was retired in favor of the Google Feed, which [became Discover in 2018](https://blog.google/products-and-platforms/products/search/introducing-google-discover/), a personalized content feed.
+- **iOS 9 proactive assistance (2015)**: [Apple added proactive assistance in iOS 9](https://www.apple.com/newsroom/2015/06/08Apple-Previews-iOS-9/), suggesting apps to open and people to contact based on your habits, and telling you when to leave for appointments based on traffic. Apple stressed that this was processed on the device, not in the cloud.
+
+Against the four tests, these ran in the background and remembered your habits, but stopped at reminding: the last step was always yours. What sets the 2026 wave apart is the fourth test: these agents act for you, sending email, placing orders and changing settings. That's why approval and credentials have only now become the central questions.
+
 ## Four routes: whose computer does it run on?
 
 There are many products, but the decision a reader actually faces is this: **whose computer is the agent running on, and who answers for it?** That splits the field into four routes:
@@ -121,14 +130,14 @@ They aren't worse; they solve a different problem. If what you want is "every Mo
 
 ## What you can use in Taiwan right now
 
-This table only says yes, no or conditional. Plans, prices and how to sign up live in the final post, *Start read-only*, because that's the part that changes often and should be maintained in one place.
+This table only says yes, no or conditional. Plans, prices and how to sign up live in the final post, [*Start read-only*](/posts/ai/2026-11-20-start-read-only-en), because that's the part that changes often and should be maintained in one place.
 
 | Product | In Taiwan | Condition |
 |---|---|---|
 | Tasks in Gemini | Conditional | Requires Google AI Pro or Ultra; the [help page](https://support.google.com/gemini/answer/17094710?hl=en) excludes only the EEA, Nigeria, Switzerland and the UK, and Taiwan isn't one of the six free countries |
 | OpenAI Dots | Conditional | ChatGPT Pro, or some Plus accounts as the rollout continues; excludes the EEA, Switzerland and the UK |
 | Grok Bot | Conditional | Premium or higher on The X Subscription; the official docs list no regional restriction |
-| Meta Muse | No | Live in the US, Canada, [Japan](https://k-tai.watch.impress.co.jp/docs/news/2150682.html) (in Japanese) and [Singapore](https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/); not yet in Taiwan |
+| Meta Muse | No | Live in the US, Canada, [Japan](https://k-tai.watch.impress.co.jp/docs/news/2150682.html) (in Japanese), [Singapore](https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/), [Mexico](https://www.infobae.com/tecno/2026/11/05/muse-la-ia-de-meta-llega-a-mexico-para-hacer-tareas-del-trabajo-y-la-casa-es-el-primer-pais-latino-en-tenerla/) (in Spanish) and [Australia](https://www.mediaweek.com.au/meta-launches-muse-ai-agent-in-australia); not yet in Taiwan |
 | Hark Pro | Conditional | [Listed on the Taiwan App Store](https://apps.apple.com/tw/app/hark-pro/id6772362941) with NT$ plans; official demos are almost all US sites, and no supported-country list is published |
 | Claude Duet | No | The research preview is US-only, via a waitlist |
 | OpenClaw, Hermes Agent | Yes | Open source, install it yourself; you pay for the model |
@@ -146,13 +155,15 @@ Team and enterprise products (Devin Bots, Autopilot and so on) depend on your co
 ## How to read this series
 
 - **Front to back**: start with the next post, *Anatomy and the three-level ladder*. It makes every product post easier to read, because each one comes down to "what does it do when it wakes?"
-- **One route only**: if you only want to self-host, read the two route-3 posts plus *Start read-only*.
+- **One route only**: if you only want to self-host, read the two route-3 posts plus [*Start read-only*](/posts/ai/2026-11-20-start-read-only-en).
 - **One product only**: every product post opens with a small table showing which of the four tests it passes.
 
 The security post already published, *[Choosing a personal AI assistant: hosted Duet, Muse, Dots and Grok Bot versus self-hosted OpenClaw and Hermes](/posts/ai/2026-10-24-personal-agents-hosted-vs-self-hosted-en)*, joins the series in the shared-problems section. It follows one phishing email through five layers — computer, credentials, approval, data, model — and shows who stops it at each.
 
 ## Update log
 
+- 2026-11-24: Added Mexico (November 5) and Australia (November 17) to Muse's availability.
+- 2026-11-23: Added a "Predecessors" section (Google Now, iOS 9 proactive assistance) on how they differ from the 2026 wave in whether they act for you.
 - 2026-11-20: Corrected Muse availability (US, Canada, Japan, Singapore; previously said US-only); added Hark Pro to the Taiwan availability table.
 
 ## References
@@ -171,3 +182,6 @@ The security post already published, *[Choosing a personal AI assistant: hosted 
 - [Tech giants race for always-on personal AI agents](https://www.cna.com.tw/news/ait/202609270039.aspx) (CNA, 2026-09-27, in Chinese)
 - [LINE Taiwan "LINE CONVERGE 2026" Report](https://www.lycorp.co.jp/en/story/20261113/converge_2026.html) (LY Corporation, 2026-11-13)
 - [openclaw/openclaw](https://github.com/openclaw/openclaw), [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (GitHub)
+- [Android @ I/O: the playground is open](https://android.googleblog.com/2012/) (Official Android Blog, 2012-06-27)
+- [Apple Previews iOS 9](https://www.apple.com/newsroom/2015/06/08Apple-Previews-iOS-9/) (Apple, 2015-06-08)
+- [Introducing Google Discover](https://blog.google/products-and-platforms/products/search/introducing-google-discover/) (Google, 2018-09-24)

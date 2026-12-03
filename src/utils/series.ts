@@ -1074,6 +1074,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'understanding-benchmarks',
+    category: 'ai-agents',
+    names: { 'zh-TW': '認識 benchmark', en: 'Understanding AI Benchmarks' },
+    descriptions: {
+      'zh-TW': '模型發布表上的每個分數是怎麼量出來的、為什麼會失真、主要的 benchmark 各自在量什麼，以及怎麼自己建一個量得準的評測。',
+      en: 'How each score on a model release table is measured, why it gets distorted, what the major benchmarks actually measure, and how to build an evaluation of your own that measures what you mean.',
+    },
+  },
+  {
     slug: 'ai-native-sdlc-playbook',
     category: 'ai-agents',
     names: { 'zh-TW': 'AI-Native SDLC Playbook', en: 'AI-Native SDLC Playbook' },
@@ -1248,6 +1257,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'world-tv-drama-guide',
+    category: 'other',
+    names: { 'zh-TW': '各國影劇導讀', en: 'World TV Drama Guide' },
+    descriptions: {
+      'zh-TW': '想找下一部劇、但不知道從哪國劇開始時讀：先看美劇、韓劇、日劇、陸劇、台劇、英劇與歐洲拉美劇在集數、續訂、尺度上差在哪，再看每國的片單。片單由獎項、影評人投票、觀眾評分、收視數據、話題指標、劇迷口碑交叉比對，每部附推薦來源與台灣合法串流連結。',
+      en: 'For when you want your next show but do not know which country to start with: how American, Korean, Japanese, Chinese, Taiwanese, British and European or Latin American dramas differ in episode count, renewals and content, then a watchlist for each. Picks are cross-checked across awards, critics polls, audience ratings, viewing data, buzz metrics and fan communities, and each comes with its recommendation sources and legal streaming links in Taiwan.',
+    },
+  },
+  {
     slug: 'climbing-disciplines',
     category: 'climbing',
     names: { 'zh-TW': '其他攀登類型', en: 'Other Climbing Disciplines' },
@@ -1326,6 +1344,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     descriptions: {
       'zh-TW': '從 1841 年的金融狂熱敘事到 2024 年的錯誤資訊辯論，用十一本書搭一條解釋鏈：群體非理性在歷史上怎麼反覆出現、群眾心理與認知科學怎麼解釋它、文化與制度怎麼放大它、當代平台機制又怎麼讓它更難被糾正。每篇導讀一本書，並列後來研究修正了什麼。',
       en: 'Eleven books, one explanation chain: why collective delusions keep recurring in history, what crowd psychology and cognitive science say about why, how culture and institutions amplify them, and what contemporary platform mechanics change. Each post reads one book against later research, with the criticisms alongside.',
+    },
+  },
+  {
+    slug: 'human-body-basics',
+    category: 'learning',
+    names: { 'zh-TW': '認識人體', en: 'Understanding the Human Body' },
+    descriptions: {
+      'zh-TW': '從肌肉、骨骼、能量到疼痛與老化，用系統性回顧和教科書認識人體怎麼運作，並標明每個說法的證據確定性。不給訓練處方，只說哪些有證據、哪些只是關聯、哪些查不到。',
+      en: 'How the body works, from muscle, bone and energy to pain and ageing, read through systematic reviews and textbooks, with the certainty of evidence marked for each claim. No training prescriptions: what has evidence, what is only association, and what could not be found.',
     },
   },
 ];
@@ -1421,6 +1448,18 @@ export function getSeriesMeta(name: string) {
     },
     category: definition?.category,
   };
+}
+
+const SERIES_SLUG_CACHE = new Map<string, string>();
+
+/** getSeriesMeta(name).slug without allocating a fresh meta object on every call. */
+export function getSeriesSlug(name: string): string {
+  let slug = SERIES_SLUG_CACHE.get(name);
+  if (slug === undefined) {
+    slug = getSeriesMeta(name).slug;
+    SERIES_SLUG_CACHE.set(name, slug);
+  }
+  return slug;
 }
 
 export function getSeriesMetaBySlug(slug: string) {

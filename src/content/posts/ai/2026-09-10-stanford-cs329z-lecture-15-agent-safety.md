@@ -1,5 +1,5 @@
 ---
-title: "幫 agent 上護欄：隱私、提示注入、沙箱與許可｜Stanford CS329Z 第 15 堂"
+title: "幫 agent 上護欄：隱私、提示注入、沙箱與許可｜Stanford CS329Z 第 17 堂"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,9 +8,9 @@ tags: [cs329z, ai-course, stanford, ai-agent]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 16
-tldr: "第 15 堂依課表談工具存取的隱私風險、提示注入（含間接注入）、紅隊、沙箱與許可模型、輸出護欄、責任歸屬、負責任部署與人類把關。讀物從 PrivacyLens 的行動洩漏，讀到模擬搜尋隱私風險、去匿名化、情境化隱私防禦、提示注入與 Responsible Scaling Policy。"
-description: "依課表與指定閱讀預習 Stanford CS329Z 第 15 堂 Agent Safety & Guardrails：深讀 PrivacyLens、隱私風險模擬、去匿名化、情境化防禦、提示注入與 RSP，整理成提示注入、紅隊、沙箱、許可四件護欄。"
+  order: 18
+tldr: "第 17 堂依課表談工具存取的隱私風險、提示注入（含間接注入）、紅隊、沙箱與許可模型、輸出護欄、責任歸屬、負責任部署與人類把關。讀物從 PrivacyLens 的行動洩漏，讀到模擬搜尋隱私風險、去匿名化、情境化隱私防禦、提示注入與 Responsible Scaling Policy。"
+description: "依課表與指定閱讀預習 Stanford CS329Z 第 17 堂 Agent Safety & Guardrails：深讀 PrivacyLens、隱私風險模擬、去匿名化、情境化防禦、提示注入與 RSP，整理成提示注入、紅隊、沙箱、許可四件護欄。"
 draft: false
 ---
 
@@ -18,9 +18,9 @@ draft: false
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 
-品質評分過關，不代表 agent 可以放手去做。第 15 堂（11/11，Agent Safety & Guardrails）處理的是行動授權：agent 能讀到的資料，不表示能傳出去；網頁或文件裡的指令，不表示是使用者的指令。課表列出工具存取的隱私風險、提示注入、紅隊、沙箱與許可模型、輸出護欄、責任歸屬，以及人類把關的模式。週五（11/13）paper video 到期。
+品質評分過關，不代表 agent 可以放手去做。第 17 堂（11/18 週三，Agent Safety & Guardrails）處理的是行動授權：agent 能讀到的資料，不表示能傳出去；網頁或文件裡的指令，不表示是使用者的指令。課表列出工具存取的隱私風險、提示注入、紅隊、沙箱與許可模型、輸出護欄、責任歸屬，以及人類把關的模式。
 
-指定讀物是 Shao 等人的 [PrivacyLens](https://arxiv.org/abs/2409.00138)、Zhang 與 Yang 的隱私風險模擬搜尋，以及 Li 的 agent 去匿名化研究；延伸閱讀是情境化隱私防禦、OpenAI 的提示注入說明與 Anthropic 的 Responsible Scaling Policy。本文六篇都深讀。截至 2026-10-29，這堂還沒有公開投影片，本文是依官方課表與指定閱讀寫的預習，不代表講師在課堂上說過的內容。第 11 堂以後的堂次編號依課表順序推算，官網目前只列日期與主題。
+指定讀物是 Shao 等人的 [PrivacyLens](https://arxiv.org/abs/2409.00138)、Zhang 與 Yang 的隱私風險模擬搜尋，以及 Li 的 agent 去匿名化研究；延伸閱讀是情境化隱私防禦、OpenAI 的提示注入說明與 Anthropic 的 Responsible Scaling Policy。本文六篇都深讀。本文寫於這堂開課前，是依官方課表與指定閱讀寫的預習。官方[投影片](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf)後來已公開，本文尚未依投影片改寫，不代表講師在課堂上說過的內容。堂次編號依官方投影片檔名。
 
 ## 工具能讀到，不表示能傳出去
 
@@ -258,7 +258,7 @@ CDI 在行動形成時給情境化指導，並以經驗驅動優化改善隱私�
 
 OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-injections/) 把威脅講得很直接：網頁、文件或 email 裡的第三方文字，會跟可信指令一起進入模型的 context。當智慧體同時拿得到私人資料、工具與長時間自主權，惡意文字造成的就不只是答錯，而可能是資料外洩或未授權行動。
 
-官方提出的是多層防禦：instruction hierarchy 與安全訓練、可快速更新的監控、沙箱和權限隔離、高後果動作前的人類確認、red team 與 bug bounty。每一層都可能失手，設計目標因此是縮小權限與爆炸半徑，而不是相信一個更強的 prompt。文章也明說 prompt injection 仍是開放問題，沒有任何單一層已經根治它。第 14 堂的 judge 只能抓到一部分錯誤；就算判斷器漏掉，外部字串也不該直接取得高權限。
+官方提出的是多層防禦：instruction hierarchy 與安全訓練、可快速更新的監控、沙箱和權限隔離、高後果動作前的人類確認、red team 與 bug bounty。每一層都可能失手，設計目標因此是縮小權限與爆炸半徑，而不是相信一個更強的 prompt。文章也明說 prompt injection 仍是開放問題，沒有任何單一層已經根治它。第 15 堂的 judge 只能抓到一部分錯誤；就算判斷器漏掉，外部字串也不該直接取得高權限。
 
 **結果怎麼讀。** 來源明說這仍是開放安全問題；單一prompt或監控器沒有根治證據。
 
@@ -306,7 +306,7 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 課表連的是 Anthropic 2023 年發布的 [Responsible Scaling Policy v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)。它借用生物安全等級提出 AI Safety Levels：模型越接近可造成大規模災難的危險能力，資安、部署、評測與紅隊要求就要同步提高。核心承諾不是「跑過一次 eval 就安全」，而是安全能力追不上時應暫停擴展，把 capability evaluation 真的接到 stop/go 決策。
 
-這是一份自願、可修訂的公司政策，而且課表指定的是歷史版本。[Anthropic 現行政策頁](https://www.anthropic.com/responsible-scaling-policy)在本次更新時列出的最新版已是 2026 年 7 月生效的 v3.4，不能把 v1 細節當成今天原封不動的承諾。它在第 14、15 堂之間的價值是治理接口：第 14 堂把 judge 和 metric 做出來，RSP 追問分數越線後誰還能部署、要加什麼防護、何時必須停。
+這是一份自願、可修訂的公司政策，而且課表指定的是歷史版本。[Anthropic 現行政策頁](https://www.anthropic.com/responsible-scaling-policy)在本次更新時列出的最新版已是 2026 年 7 月生效的 v3.4，不能把 v1 細節當成今天原封不動的承諾。它在第 15、17 堂之間的價值是治理接口：第 15 堂把 judge 和 metric 做出來，RSP 追問分數越線後誰還能部署、要加什麼防護、何時必須停。
 
 **結果怎麼讀。** 課表指定 2023 版；現行頁列 2026-07-08 生效 v3.4，不應混為同一承諾。
 
@@ -332,11 +332,11 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 ## 它在課程裡的位置
 
-第 15 堂替 agent 的行動設下限制，下一週除了待公布的客座，[第 17 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)談 coding agent：沙箱與許可在那裡是每天都會碰到的設計。
+第 17 堂替 agent 的行動設下限制。感恩節週停課後，[第 18 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）談 coding agent：沙箱與許可在那裡是每天都會碰到的設計。
 
 ## 本堂 Course Material 對照
 
-- 官方投影片：尚未公開（截至 2026-10-29）
+- 官方投影片：[lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf)（本文尚未依投影片改寫）
 - 指定閱讀：Shao 等人〈PrivacyLens〉（本文深讀）、Zhang 與 Yang〈Searching for Privacy Risks in LLM Agents via Simulation〉（本文深讀）、Li〈Agentic LLMs as Powerful Deanonymizers〉（本文深讀）
 - 延伸閱讀：Wen 等人〈Contextualized Privacy Defense for LLM Agents〉、OpenAI〈Understanding Prompt Injections〉、Anthropic〈Responsible Scaling Policy〉（皆本文深讀）
 - 課表原文：[CS329Z 官網](https://cs329z.stanford.edu/)
@@ -345,15 +345,20 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 官方 Logistics 頁（2026-11-09 即時讀取）的 Lecture Recordings 一節寫明：講課錄影只能登入課程 Canvas 取得。我實際開啟課程 Canvas 入口（canvas.stanford.edu/courses/233286），被導向 Stanford 登入頁，確認有登入牆。課程官網與搜尋都沒有找到公開的 YouTube 或 OCW 錄影，所以沒有可嵌入的影片。
 
+Stanford Online 已在 [YouTube 播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)陸續公開本課程錄影，本堂的錄影尚未上架。
+
 課程與錄影入口：
 
 - [官方課程／講次來源](https://cs329z.stanford.edu/)
 - [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
 
-查核日期：2026-11-09。
+查核日期：2026-12-01。
 
 ## 更新紀錄
 
+
+- 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，本堂改為第 17 堂（11/18 週三）；投影片已公開，改寫材料狀態並連結投影片，刪去綁舊日期的 paper video 截止提醒。錄影仍未上架，更新查核日期。
+- 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 - 2026-10-29：系列由一週一篇改為一堂一篇。本篇收錄 Lecture 15（11/11 週三）的內容，原屬「第 8 週：請模型當裁判，再幫 agent 上護欄」導讀；以下保留拆分前的紀錄。
 - 2026-10-23：逐篇補齊十份讀物的背景、獨立編輯判斷與實作練習；依完整論文釐清 AutoMetrics 流程及 AutoLibra redundancy 定義。
@@ -365,6 +370,6 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 ## 參考資料
 
-- 站內：[第 14 堂：LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)、[第 17 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 15 堂：LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)、[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 原文：[Shao et al., PrivacyLens, NeurIPS 2024](https://arxiv.org/abs/2409.00138)、[Zhang & Yang, Searching for Privacy Risks via Simulation](https://arxiv.org/abs/2508.10880)、[Li, Agentic LLMs as Powerful Deanonymizers](https://arxiv.org/abs/2601.05918)、[Wen et al., Contextualized Privacy Defense](https://arxiv.org/abs/2603.02983)、[OpenAI, Understanding Prompt Injections](https://openai.com/index/prompt-injections/)、[Anthropic, Responsible Scaling Policy v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)、[Anthropic, current RSP](https://www.anthropic.com/responsible-scaling-policy)

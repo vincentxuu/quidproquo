@@ -14,16 +14,19 @@
 		}
 	],
 	"compatibility_flags": [
-		"nodejs_compat"
+		"nodejs_compat",
+		"durable_object_io_tasks_prevent_eviction"
 	],
 	"durable_objects": {
 		"bindings": [
-			{ "name": "AGENT_SESSION_DO", "class_name": "AgentSessionDO" }
+			{ "name": "AGENT_SESSION_DO", "class_name": "AgentSessionDO" },
+			{ "name": "FRAMEWORK_AGENT", "class_name": "FrameworkAgent" }
 		]
 	},
 	"migrations": [
 		{ "tag": "v1", "new_sqlite_classes": ["AgentSessionDO"] },
-		{ "tag": "v2", "new_sqlite_classes": ["AgentSandbox"] }
+		{ "tag": "v2", "new_sqlite_classes": ["AgentSandbox"] },
+		{ "tag": "v3", "new_sqlite_classes": ["FrameworkAgent"] }
 	],
 	"triggers": {
 		"crons": [
@@ -97,7 +100,7 @@
 		"ACCESS_ALLOWED_EMAILS": "vincent.xu.work@gmail.com",
 		"ACCESS_AUD": "846b1252c532e2a7b52fbb8097b40b65eaa0c34203fb1d8188d754b5fd44d0fa",
 		"ACCESS_TEAM_DOMAIN": "https://nobodyclimb.cloudflareaccess.com",
-		"LLM_PROVIDER": "groq",
+		"LLM_PROVIDER": "cloudflare",
 		"AGENT_OS_ENABLED": "true",
 		"AGENT_OS_PLANNER": "true",
 		"AGENT_OS_RESEARCH": "true",
@@ -122,7 +125,6 @@
 		"AGENT_PROVIDERS_LLM_OPENAI": "false",
 		"AGENT_PROVIDERS_LLM_ANTHROPIC": "false",
 		"AGENT_PROVIDERS_LLM_GEMINI": "false",
-		"AGENT_PROVIDERS_LLM_GROQ": "true",
 		"AGENT_PROVIDERS_LLM_OPENROUTER": "true",
 		"AGENT_PROVIDERS_LLM_OPENCODE": "true",
 		"AGENT_PROVIDERS_SEARCH_TAVILY": "false",
@@ -169,7 +171,20 @@
 		"PIPELINE_SERIES_SUGGESTIONS_USE_FLOW": "false",
 		"PIPELINE_KNOWLEDGE_GRAPH_PROTOTYPE_USE_FLOW": "false",
 		"PIPELINE_METADATA_SUGGESTIONS_USE_FLOW": "false",
-		"PIPELINE_INTERNAL_LINKS_USE_FLOW": "false"
+		"PIPELINE_INTERNAL_LINKS_USE_FLOW": "false",
+		"ANALYTICS_GA_ENABLED": "true",
+		"ANALYTICS_GA_MEASUREMENT_ID": "G-KS1YJWVZ48",
+		"ANALYTICS_GA_PROPERTY_ID": "",
+		"ANALYTICS_CLARITY_ENABLED": "true",
+		"ANALYTICS_CLARITY_PROJECT_ID": "zm5z66437s",
+		"ANALYTICS_POSTHOG_ENABLED": "true",
+		"ANALYTICS_POSTHOG_PROJECT_KEY": "phc_BnWPVvdwMVBhC82Yzfq2FhW42ds5gxofwpedDGPkyReE",
+		"ANALYTICS_POSTHOG_INGEST_HOST": "https://us.i.posthog.com",
+		"ANALYTICS_POSTHOG_SESSION_RECORDING": "false",
+		"ANALYTICS_POSTHOG_PROJECT_ID": "780833",
+		"ANALYTICS_POSTHOG_API_HOST": "https://us.posthog.com",
+		"ANALYTICS_CF_ACCOUNT_ID": "1ff43f0d4c3ad3bd98ce5ab767546a68",
+		"ANALYTICS_CF_SITE_TAG": "a18bfe3803f64cdf9850ca9e161ddcfe"
 	},
 	"r2_buckets": [
 		{
