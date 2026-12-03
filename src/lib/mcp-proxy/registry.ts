@@ -20,6 +20,11 @@ export async function loadServers(db: D1Database): Promise<McpServerConfig[]> {
   }))
 }
 
+/** A server's bearer token: the provider key named by `env.authKey`, else the key named like the server. */
+export function mcpServerCredential(server: McpServerConfig, credentials: Record<string, string>): string | undefined {
+  return credentials[server.env?.authKey ?? server.name]
+}
+
 export async function discoverTools(
   servers: McpServerConfig[],
   credentials: Record<string, string>,
@@ -35,7 +40,7 @@ export async function discoverTools(
     if (!tools) {
       try {
         const headers: Record<string, string> = {}
-        const cred = credentials[server.name]
+        const cred = mcpServerCredential(server, credentials)
         if (cred) headers['Authorization'] = `Bearer ${cred}`
         tools = await listTools({ url: server.url, headers })
         toolCache.set(cacheKey, tools)

@@ -21,7 +21,7 @@ import { listDefaultSyscalls } from '../../lib/agent/tools/register-defaults'
 import { SandboxProvider } from '../../lib/agent/runner/sandbox'
 import type { RunnerHandle } from '../../lib/agent/runner/types'
 import { resolveCloneUrl } from '../../lib/github/app'
-import { loadServers, discoverTools } from '../../lib/mcp-proxy/registry'
+import { loadServers, discoverTools, mcpServerCredential } from '../../lib/mcp-proxy/registry'
 import { callTool as mcpCallTool } from '../../lib/mcp-proxy/client'
 import type { McpServerConfig, McpToolDefinition } from '../../lib/mcp-proxy/types'
 import { dispatchRoutineNotification } from '../../lib/notification/routine-hook'
@@ -793,7 +793,7 @@ export class AgentSessionDO extends DurableObject<Env> {
             const mcpEntry = mcpTools.get(name)
             if (mcpEntry && mcpEntry.server.url) {
               const headers: Record<string, string> = {}
-              const cred = (apiKeys as Record<string, string>)[mcpEntry.server.name]
+              const cred = mcpServerCredential(mcpEntry.server, apiKeys as Record<string, string>)
               if (cred) headers['Authorization'] = `Bearer ${cred}`
               const result = await mcpCallTool(
                 { url: mcpEntry.server.url, headers },
@@ -926,7 +926,7 @@ export class AgentSessionDO extends DurableObject<Env> {
             const mcpEntry = mcpTools.get(name)
             if (mcpEntry && mcpEntry.server.url) {
               const headers: Record<string, string> = {}
-              const cred = (apiKeys as Record<string, string>)[mcpEntry.server.name]
+              const cred = mcpServerCredential(mcpEntry.server, apiKeys as Record<string, string>)
               if (cred) headers['Authorization'] = `Bearer ${cred}`
               const result = await mcpCallTool(
                 { url: mcpEntry.server.url, headers },

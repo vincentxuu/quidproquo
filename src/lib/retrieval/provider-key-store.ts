@@ -38,6 +38,7 @@ export const PROVIDER_SECRET_FIELDS: ProviderSecretField[] = [
   { provider: 'brightdata', envKey: 'BRIGHTDATA_API_KEY', label: 'BRIGHTDATA_API_KEY', required: false, sensitive: true },
   { provider: 'serper', envKey: 'SERPER_API_KEY', label: 'SERPER_API_KEY', required: false, sensitive: true },
   { provider: 'serpapi', envKey: 'SERPAPI_API_KEY', label: 'SERPAPI_API_KEY', required: false, sensitive: true },
+  { provider: 'groundlane', envKey: 'GROUNDLANE_AUTH_TOKEN', label: 'GROUNDLANE_AUTH_TOKEN', required: false, sensitive: true },
 ]
 
 export const UNIQUE_PROVIDER_KEYS = Array.from(new Set(PROVIDER_SECRET_FIELDS.map((item) => item.envKey)))
