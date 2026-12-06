@@ -42,6 +42,7 @@ The answer to "where do climbers get hurt" depends on where the data come from.
 - **Emergency departments**: at [a Level 1 trauma centre in Munich](https://pubmed.ncbi.nlm.nih.gov/35144805/), 430 bouldering patients over 10 years, the most commonly injured region was the ankle, at 36.7%. The authors say finger injuries were barely seen in the emergency department.
 - **Major trauma**: among bouldering patients at [a UK major trauma centre](https://pubmed.ncbi.nlm.nih.gov/42155532/), the most common diagnosis was ankle fracture, at 40%.
 - **Gym accident reports**: the [German Alpine Club (DAV) 2025 climbing gym accident statistics](https://www.alpenverein.de/verband/bergsport/sicherheitsforschung/kletterhallen-unfallstatistik/kletterhallenunfallstatistik-2025) received 174 bouldering accidents, 55% of them leg injuries. Among 21- to 40-year-olds, the dominant pattern was rolling an ankle on landing.
+- **Chinese accident report**: the [2025 China Climbing Accident Report](https://www.sport.gov.cn/dszx/n5414/c30018668/part/30033418.pdf) (in Chinese), compiled by the Mountaineering Administrative Center of China's General Administration of Sport, the Chinese Mountaineering Association, and China University of Geosciences (Beijing), lists the ankle and foot as the most commonly injured area, at 50.7%, and indoor bouldering on artificial walls as the activity with the most accidents. The report does not say how many cases it counted or how the data were collected, so treat it as supporting evidence pointing the same way.
 
 Finger injuries tend to go to outpatient clinics; broken ankles go straight to the emergency department. Both datasets are right; they just see different people.
 
@@ -96,7 +97,7 @@ These are association guidelines and practitioner advice, and no study has shown
 
 ## Pad gaps and spotting
 
-[Schöffl and Küpper's 2013 review of foot injuries](https://pmc.ncbi.nlm.nih.gov/articles/PMC3801241/) describes a typical indoor bouldering injury: falling onto the mats and the foot getting stuck between two of them. The review notes that the International Federation of Sport Climbing (IFSC) now requires these intersections to be closed in competitions.
+[Schöffl and Küpper's 2013 review of foot injuries](https://pmc.ncbi.nlm.nih.gov/articles/PMC3801241/) describes a typical indoor bouldering injury: falling onto the mats and the foot getting stuck between two of them. The review notes that the International Federation of Sport Climbing (IFSC) now requires these intersections to be closed in competitions. The 2025 China Climbing Accident Report includes a case of exactly this: a climber fell in a gym bouldering area, landed with the left foot in the seam between two mats, and suffered an avulsion fracture that needed surgical fixation. The report faults the gym for leaving the seam untreated and for having no one watch the landing zone.
 
 Outdoors the gap problem is more obvious. Climbing magazine says cracks between crash pads are by far the bigger problem, because a foot can go through to hard ground. A thin pad laid over them helps, but it can slide when landed on and can also hide the gaps.
 
@@ -193,6 +194,10 @@ The next stop in the legs is the knee. [The Knee and the Heel Hook](/posts/climb
 
 If you are new to bouldering and still learning gym etiquette, start with the [Beginner's Guide to Climbing](/posts/climbing/2026-10-08-climbing-beginner-guide-en).
 
+## Update log
+
+- 2026-12-06: Added the injury-location figure and the mat-seam case from the 2025 China Climbing Accident Report
+
 ## References
 
 - [Auer J et al. Indoor Bouldering—A Prospective Injury Evaluation. Wilderness Environ Med 2021;32(2):160–167](https://pubmed.ncbi.nlm.nih.gov/33966976/)
@@ -209,3 +214,4 @@ If you are new to bouldering and still learning gym etiquette, start with the [B
 - [Ottawa ankle rules (adult) (NSW Agency for Clinical Innovation, ECAT)](https://aci.health.nsw.gov.au/ecat/appendices/ottawa-ankle-adult)
 - [Vuurberg G et al. Diagnosis, treatment and prevention of ankle sprains: update of an evidence-based clinical guideline. Br J Sports Med 2018;52(15):956](https://bjsm.bmj.com/content/52/15/956)
 - [Lum ZC, Park L. Rock climbing injuries and time to return to sport in the recreational climber. J Orthop 2019;16(4):361–363](https://pubmed.ncbi.nlm.nih.gov/31024194/)
+- [Mountaineering Administrative Center of the General Administration of Sport of China, Chinese Mountaineering Association, China University of Geosciences (Beijing). 2025 China Climbing Accident Report (in Chinese, PDF)](https://www.sport.gov.cn/dszx/n5414/c30018668/part/30033418.pdf): does not state the number of cases or how data were collected; most case studies are drawn from social media posts and news reports

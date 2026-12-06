@@ -74,7 +74,7 @@ Alice Latimier、Hugo Peyre 與 Franck Ramus [2021 年的統合分析](https://d
 
 Rhys Mawson 與 Sean Kang [2025 年的統合分析](https://doi.org/10.3390/bs15060771)（MDPI 開放取用刊出版，讀的是 [PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12189222/)）的納入條件很嚴：在教室裡做、教材與課程有關、間隔至少 1 天、對照組是同樣學習時間的集中練習。實驗室與模擬教室都排除。最後 22 份報告、31 個效果量，多數在美國的中小學，大學只有 4 個效果量。
 
-合併效果是 d = 0.54，達到顯著。作者引 Donoghue 與 Hattie 2021 年的 0.85 當對照，並說差距很可能是因為那份分析把實驗室與應用研究混在一起（這是 Mawson 與 Kang 轉引的數字，那份分析我沒有讀）。
+合併效果是 d = 0.54，達到顯著。作者拿 [Donoghue 與 Hattie 2021 年的統合分析](https://doi.org/10.3389/feduc.2021.581216)當對照：那份分析的結果表裡，分散練習是 d = 0.85。Mawson 與 Kang 認為差距很可能是因為那份分析把實驗室與應用研究混在一起。這是他們的解釋，Donoghue 與 Hattie 原文沒有把研究場域當調節變項，所以無法從原文直接驗證；原文自己寫的限制是，收錄的研究全部來自 Dunlosky 等人那篇學習技巧回顧引用的文獻，而且多數量的是表層、事實性的學習，作者提醒不要外推到深層理解與遠遷移。
 
 這個 0.54 要和幾個條件一起讀：
 
@@ -248,7 +248,7 @@ Kerfoot 等人 2007 年的醫學生間隔教育實驗，這篇研究存在，我
 - **兩份課堂統合分析的品質控管有限**。Mawson 與 Kang 沒有偏誤風險評估、只有一人抽取；Murray 等人多數篩選與抽取也是一人，內文有幾處數字前後不一（例如整體效果在結果與討論各寫 0.28 與 0.26）。Latimier 等人的編碼只有一人。
 - **小樣本**。Franzoi 等人每個比較 25–27 人、兩班互比；Greving 與 Richter 每格 26–45 人；Bego 等人的心理學研究方法只有 30 人，作者承認多數課的檢定力有限。
 - **只讀到摘要或沒有合法全文、所以沒有用的**：Kerfoot 等（2007）的醫學生間隔教育實驗；醫學教育間隔重複的 2026 年統合分析；Lyle 等（2020）的跨學期結果（Lyle 等 2022 只在前言轉述一句，本篇沒有用）。
-- **轉引**：Donoghue 與 Hattie（2021）的 0.85 是 Mawson 與 Kang 轉引的；Cepeda 等人的最適間隔是 Greving 與 Richter 轉述的。這些原研究本篇都沒有另讀。
+- **轉引**：Cepeda 等人的最適間隔是 Greving 與 Richter 轉述的，原研究本篇沒有另讀。
 - **從研究延伸與依圖表判讀的部分**：研究結果搬到文章讀者；「回頭題放在後一篇」的做法，以及它依據的跨研究比較；「讀者不會自己回來」對本站讀者成立；Lindsey 等人的百分比是相對增幅（依圖判讀）；Lyle 等人與 Bego 等人的分散條件最後一次練習離測驗近 4 週（依排程表）；Franzoi 等人的期末題和填空題重疊（依補充材料）；Martinengo 等人回顧裡有的「集中」對照組其實是照常上課（依研究特徵表）。
 - **沒有找到的**：讀者自己選擇要不要隔天再做題的隨機實驗；成人讀技術文章時隔週重讀的效果；網頁文章之間的回頭題。
 
@@ -336,6 +336,10 @@ Kerfoot 等人 2007 年的醫學生間隔教育實驗，這篇研究存在，我
 - 放進活動完成數後：節數 β = 0.03（p = .070）、活動數 β = 0.26（p < .001）；正文只報交互作用。
 - 「低能力者受益較多」用的能力是同一門課的期末考，作者承認有混淆；同一張補充表裡前測對節數是負向（β = −0.07），和摘要說的「能力高的人節數較多」方向相反。
 
+## 更新紀錄
+
+- 2026-12-06：Donoghue 與 Hattie（2021）的分散練習效果量改為直接引用原文 Table 1（d = 0.85、150 個效果量），拿掉「轉引、沒讀原研究」的但書；補上原文沒有分析研究場域、研究以表層學習為主的限制。
+
 ## 參考資料
 
 每一條都從頭讀到尾並留有抽取紀錄；讀不到的部分寫在括號裡。
@@ -349,5 +353,6 @@ Kerfoot 等人 2007 年的醫學生間隔教育實驗，這篇研究存在，我
 - [Bego et al. (2024), Single-paper meta-analyses of the effects of spaced retrieval practice in nine introductory STEM courses: is the glass half full or half empty?](https://doi.org/10.1186/s40594-024-00468-5)（SpringerOpen 開放取用刊出版的網頁與表格頁；PDF、圖與補充資料沒有取得）。
 - [Lindsey, Shroyer, Pashler & Mozer (2014), Improving Students' Long-Term Knowledge Retention Through Personalized Review](https://doi.org/10.1177/0956797613504302)（[作者 Mozer 個人頁上的刊出版與補充材料](https://home.cs.colorado.edu/~mozer/Research/Selected%20Publications/reprints/LindseyShroyerPashlerMozer2014Published.pdf)）。
 - [Martinengo et al. (2024), Spaced Digital Education for Health Professionals: Systematic Review and Meta-Analysis](https://doi.org/10.2196/57760)（[PMC 開放取用刊出版](https://pmc.ncbi.nlm.nih.gov/articles/PMC11502984/)與出版者補充檔；檢索式與排除研究清單沒有讀）。
+- [Donoghue & Hattie (2021), A Meta-Analysis of Ten Learning Techniques](https://doi.org/10.3389/feduc.2021.581216)（[Frontiers in Education 開放取用全文](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full)；Table 1 分散練習一列：d = 0.85，150 個效果量，I² = 83%；本篇只用這一列與方法、討論、限制段）。
 - [Carvalho, Sana & Yan (2020), Self-regulated spacing in a massive open online course is related to better learning](https://doi.org/10.1038/s41539-020-0061-1)（[PMC 開放取用刊出版](https://pmc.ncbi.nlm.nih.gov/articles/PMC7076029/)與補充表）。
 - 本站文章：[Learning How to Learn](/posts/learning/2026-08-04-learning-how-to-learn)、[讀者知不知道自己懂了](/posts/learning/2026-10-14-metacomprehension-in-teaching-articles)。

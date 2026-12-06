@@ -36,6 +36,7 @@ You may have heard "climbing mostly hurts your fingers" and also "climbing mostl
 
 - **Sports-medicine clinic**: Schöffl's group in Germany [followed 911 climbing injuries at one specialist clinic](https://pubmed.ncbi.nlm.nih.gov/25712297/). Fingers made up 52%, with the shoulder second. The most common finger injury was a pulley injury.
 - **Emergency department**: an [analysis of US emergency-department data from 2014–2023](https://pubmed.ncbi.nlm.nih.gov/41550581/) shows the opposite picture. The lower limb made up 50.6%, falls were the main cause, and fractures were the most common type.
+- **Accident report**: the [2025 China Climbing Accident Report](https://www.sport.gov.cn/dszx/n5414/c30018668/part/30033418.pdf) (in Chinese), compiled by the Mountaineering Administrative Center of China's General Administration of Sport, the Chinese Mountaineering Association, and China University of Geosciences (Beijing), counts only accidents such as falls, sprains, and impacts, and its picture looks like the emergency one: the ankle and foot were the most commonly injured area, at 50.7%. The report does not say how many cases it counted or how the data were collected, so treat it as supporting evidence pointing the same way.
 - **Why**: a [2026 scoping review of 45 studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC12911722/) notes that only severe acute injuries reach emergency or surgical care, so hospital data rank fractures first. Minor injuries that don't stop people climbing tend to go unrecorded in any kind of study.
 
 Overall, the most common injuries are ligament sprains and muscle or tendon strains, mainly in the fingers, hands, ankles and shoulders. Finger and shoulder problems are mostly overuse injuries that build up slowly; ankle injuries and fractures are mostly acute injuries from falls. Bouldering has both. A [study that followed 507 indoor boulderers for a year](https://pubmed.ncbi.nlm.nih.gov/33966976/) found more upper-limb injuries, but lower-limb injuries were more often rated as more severe and more often happened when falling or jumping off the wall.
@@ -216,6 +217,7 @@ Research says warming up is unrelated to injury risk, yet nearly every coach tel
 
 ## Update log
 
+- 2026-12-06: Added the injury-location figure from the 2025 China Climbing Accident Report to the "where climbers get hurt" section
 - 2026-11-29: Added a body map showing the most commonly injured areas
 
 ## References
@@ -242,3 +244,4 @@ Research says warming up is unrelated to injury risk, yet nearly every coach tel
 - [Kaohsiung Chang Gung Memorial Hospital, Sports Medicine (in Chinese)](https://www.cgmh.org.tw/tw/Systems/BranchInfo/8/82700/82740)
 - [Physical Therapists Act (Laws & Regulations Database of the ROC, in Chinese)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020044)
 - [Outpatient and emergency co-payments (National Health Insurance Administration, in Chinese)](https://www.nhi.gov.tw/ch/cp-5163-9803c-2737-1.html)
+- [Mountaineering Administrative Center of the General Administration of Sport of China, Chinese Mountaineering Association, China University of Geosciences (Beijing). 2025 China Climbing Accident Report (in Chinese, PDF)](https://www.sport.gov.cn/dszx/n5414/c30018668/part/30033418.pdf): does not state the number of cases or how data were collected

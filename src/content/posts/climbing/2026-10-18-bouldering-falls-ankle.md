@@ -42,6 +42,7 @@ glossary:
 - **看急診**：[慕尼黑一家一級創傷中心](https://pubmed.ncbi.nlm.nih.gov/35144805/) 10 年間收治 430 名抱石傷患，最常受傷的部位是腳踝，占 36.7%。作者說手指傷在急診幾乎看不到。
 - **看嚴重創傷**：[英國一家創傷中心](https://pubmed.ncbi.nlm.nih.gov/42155532/)的抱石傷患中，最常見的診斷是腳踝骨折，占 40%。
 - **看岩館事故**：[德國山岳協會（DAV）2025 年岩館事故統計](https://www.alpenverein.de/verband/bergsport/sicherheitsforschung/kletterhallen-unfallstatistik/kletterhallenunfallstatistik-2025)收到 174 件抱石事故，傷在腿的占 55%。21 到 40 歲這群人最常見的是落地時「拐到」腳。
+- **看中國的事故報告**：[《2025 年中國攀岩運動事故報告》](https://www.sport.gov.cn/dszx/n5414/c30018668/part/30033418.pdf)由中國國家體育總局登山運動管理中心等三個單位合編。最常受傷的部位是腳踝和腳部，占 50.7%；事故最多的項目是人工岩壁抱石。報告沒有交代統計了多少件、資料怎麼收集，只能當成方向一致的旁證。
 
 手指傷多半去門診慢慢看，腳踝骨折會直接進急診。兩種資料都對，只是看到的人不同。
 
@@ -96,7 +97,7 @@ DAV 2025 年的事故統計也這樣建議：盡量降低跳下的高度，能�
 
 ## 墊子縫隙與 spot
 
-[Schöffl 與 Küpper 2013 年的足部傷害綜述](https://pmc.ncbi.nlm.nih.gov/articles/PMC3801241/)點出一種室內抱石的典型受傷方式：掉到墊子上，腳卡進兩塊墊子中間的縫隙。這篇綜述提到，國際運動攀登總會（IFSC）現在規定比賽時墊子之間的接縫必須封起來。
+[Schöffl 與 Küpper 2013 年的足部傷害綜述](https://pmc.ncbi.nlm.nih.gov/articles/PMC3801241/)點出一種室內抱石的典型受傷方式：掉到墊子上，腳卡進兩塊墊子中間的縫隙。這篇綜述提到，國際運動攀登總會（IFSC）現在規定比賽時墊子之間的接縫必須封起來。中國的《2025 年中國攀岩運動事故報告》也收了一件這樣的案例。攀爬者在岩館抱石區掉下來，左腳正好踩進兩塊墊子的接縫，造成撕裂性骨折，需要手術固定。報告認為岩館沒有處理接縫，也沒有安排人提醒落點。
 
 戶外抱石的縫隙問題更明顯。Climbing 雜誌說，攜帶式抱石墊之間的縫隙才是大問題，腳可能穿過縫隙直接踩到硬地。拿薄墊蓋在上面雖然能補縫，但薄墊被踩到會滑動，也可能把縫隙藏起來。
 
@@ -193,6 +194,10 @@ Beurienne 的調查裡 85% 的受傷墜落是非自願的，來不及擺出落�
 
 剛開始抱石，還不熟岩館規矩的話，先看〈[攀岩入門](/posts/climbing/2026-10-08-climbing-beginner-guide)〉。
 
+## 更新紀錄
+
+- 2026-12-06：加入《2025 年中國攀岩運動事故報告》的受傷部位統計與墊子接縫案例
+
 ## 參考資料
 
 - [Auer J et al. Indoor Bouldering—A Prospective Injury Evaluation. Wilderness Environ Med 2021;32(2):160–167](https://pubmed.ncbi.nlm.nih.gov/33966976/)
@@ -209,3 +214,4 @@ Beurienne 的調查裡 85% 的受傷墜落是非自願的，來不及擺出落�
 - [Ottawa ankle rules (adult)（NSW Agency for Clinical Innovation, ECAT）](https://aci.health.nsw.gov.au/ecat/appendices/ottawa-ankle-adult)
 - [Vuurberg G et al. Diagnosis, treatment and prevention of ankle sprains: update of an evidence-based clinical guideline. Br J Sports Med 2018;52(15):956](https://bjsm.bmj.com/content/52/15/956)
 - [Lum ZC, Park L. Rock climbing injuries and time to return to sport in the recreational climber. J Orthop 2019;16(4):361–363](https://pubmed.ncbi.nlm.nih.gov/31024194/)
+- [國家體育總局登山運動管理中心、中國登山協會、中國地質大學（北京）. 2025 年中國攀岩運動事故報告（簡體中文 PDF）](https://www.sport.gov.cn/dszx/n5414/c30018668/part/30033418.pdf)：未說明統計件數與資料收集方法，典型案例多取自社群平台與新聞報導

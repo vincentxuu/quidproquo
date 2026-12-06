@@ -5,7 +5,7 @@ category: climbing
 tags: [climbing, indoor-climbing, taiwan, belay]
 lang: en
 type: guide
-description: "For climbers who want to read a coach's credentials or become a coach: first separate four things (gym belay card / CBT, coaching certificate, mountain guide licence, competition coach pass); then the Chinese Taipei Alpine Association's Level C/B/A sport climbing coach eligibility, course, fees and climbing standard; the Chinese Taipei Climbing Association's recreational climbing coach; what Taiwan's laws and Taipei's inspection form require of gym coaches; comparisons with AMGA, PCIA and USA Climbing in the US and Mountain Training in the UK; and what gym coaches in Taiwan are paid."
+description: "For climbers who want to read a coach's credentials or become a coach: first separate four things (gym belay card / CBT, coaching certificate, mountain guide licence, competition coach pass); then the Chinese Taipei Alpine Association's Level C/B/A sport climbing coach eligibility, course, fees and climbing standard; the Chinese Taipei Climbing Association's recreational climbing coach; what Taiwan's laws and Taipei's inspection form require of gym coaches; comparisons with AMGA, PCIA and USA Climbing in the US, Mountain Training in the UK and the Hong Kong climbing union; and what gym coaches in Taiwan are paid."
 tldr: "A coaching certificate is not a belay card. The CBT shows you can belay; a Level C coaching certificate adds at least 24 hours of course time on top, plus a written exam, a climbing test and a teaching demonstration. The CTAA's Level C requires you to be 20, hold a valid CBT and a police record certificate, and climb 5.10a/b in the test. No national rule we could find says you need a certificate to teach in a commercial gym, but Taipei's 2026 inspection form requires coaches, judges and route setters working in gyms to hold a Level C or higher certificate valid within four years."
 draft: false
 series:
@@ -36,10 +36,10 @@ In the previous post, [Kids and Adaptive Climbing](/posts/climbing/2026-10-19-ki
 
 Climbers call all sorts of cards "certificates", but they prove very different things:
 
-| Type | What it proves | Taiwan example | Overseas example |
+| Type | What it proves | Taiwan example | Elsewhere |
 |---|---|---|---|
 | Belay card | You can belay someone safely | Each gym's belay card, CTAA CBT | A gym belay test |
-| Coaching certificate | You can teach and manage a group | CTAA Level C/B/A coach, CTCA recreational climbing coach | AMGA CWI, UK CWI, Foundation Coach |
+| Coaching certificate | You can teach and manage a group | CTAA Level C/B/A coach, CTCA recreational climbing coach | AMGA CWI, UK CWI, Foundation Coach, Hong Kong Level 1 Rock Climbing Coach |
 | Mountain guide licence | You can lead clients in high mountains, on glaciers, on multi-pitch | Taiwan has no IFMGA member association | IFMGA guide |
 | Competition coach pass | You can enter the athlete area at events | The legal purpose of the CTAA coaching certificate | USA Climbing L1/L2 |
 
@@ -90,7 +90,9 @@ The other route is the [Chinese Taipei Climbing Association](https://pa.org.tw/C
 
 This is the question people ask most, and the hardest to answer. Look at it in three layers:
 
-**National law**: the Level C/B/A in the coach qualification rules are defined by competition role, for example Level C as a coach at government- or association-run events and Level B as an assistant national team coach. Neither the Sports Act nor the related rules contain anything saying you must be certified to teach in a commercial gym. A lawyer's 2026 [column](https://www.legis-pedia.com/columns/7/articles/1458) (in Mandarin) also notes that no regulation sets uniform specifications for climbing gyms, and that, judging from past rulings, courts mostly refer to the CTAA's *Sport Climbing Safety Manual*.
+**National law**: the Level C/B/A in the coach qualification rules are defined by competition role, for example Level C as a coach at government- or association-run events and Level B as an assistant national team coach. Neither the Sports Act nor the related rules contain anything saying you must be certified to teach in a commercial gym. A lawyer's 2026 [column](https://www.legis-pedia.com/columns/7/articles/1458) (in Mandarin) also notes that no regulation sets uniform specifications for climbing gyms, and that, judging from past rulings, courts mostly refer to the CTAA's [*Sport Climbing Safety Manual*](https://itsrcowebs.com/Files/archives/article/100015/b2f09cc29f304a139a3d89cff711798d_113-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%B1%B1%E5%B2%B3%E5%8D%94%E6%9C%83%E9%81%8B%E5%8B%95%E6%94%80%E7%99%BB%E5%AE%89%E5%85%A8%E6%89%8B%E5%86%8A.pdf) (in Mandarin). The manual's July 2024 revision states that only holders of a Level C sport climbing coach certificate may teach climbing, and that belayers need a CBT. It is an association standard, not law, but if something goes wrong a court may treat it as the benchmark.
+
+Mainland China puts this in a national standard instead. Its mandatory standard for climbing venues, GB 19079.4—2025, [requires](https://www.sport.gov.cn/n20001280/n20067608/n20067635/c29850312/content.html) (in Mandarin) climbing instructors at climbing venues to hold a national vocational qualification or skills-level certificate before they can work.
 
 **Local inspections**: [Taipei's Department of Sports notice of 11 February 2026](https://industry.sports.gov.taipei/announcement/?K=286) (in Mandarin) added climbing and bouldering gyms to its inspection form for private sports venues. Two items concern coaches:
 
@@ -103,9 +105,9 @@ These are Taipei's inspection items; other cities and counties may not have the 
 
 The system may change. The [draft National Sports Act](https://www.ey.gov.tw/Page/9277F759E41CCD91/d0eb8192-299e-4522-a74d-23435408aed2) (in Mandarin) approved by the Executive Yuan in September 2026 adds a chapter on coaches and a lookup system for coaches found unfit. It's still before the Legislative Yuan; whether it affects commercial teaching won't be clear until the text passes.
 
-## How other countries divide it: the US and the UK
+## How other places divide it: the US, the UK and Hong Kong
 
-Looking abroad shows how finely "coaching certificate" can be sliced.
+Looking elsewhere shows how finely "coaching certificate" can be sliced.
 
 ### The US: AMGA, PCIA and USA Climbing
 
@@ -121,7 +123,19 @@ The UK's [Mountain Training](https://www.mountain-training.org/qualifications/cl
 - **Instructor track**: Indoor Climbing Assistant (16+, assists only under supervision) → Climbing Wall Instructor (indoor top-rope) → Climbing Wall Development Instructor (indoor lead) → Rock Climbing Instructor (outdoor single-pitch) → Rock Climbing Development Instructor (outdoor lead).
 - **Coach track**: Foundation Coach → Development Coach → Performance Coach. Coaches who run top-rope sessions still need the matching instructor qualification.
 
-Taiwan's coaching certificate combines both jobs in one card; the UK tests them separately.
+### Hong Kong: student, then assistant, then coach
+
+The [Hong Kong, China Mountaineering and Climbing Union](https://hkcmcu.org.hk/hk/sports-events/rock-climbing/climbing-training-manual) (HKCMCU) keeps separate coach lists for sport climbing and for rock climbing; this section covers rock climbing. Its [*Rock Climbing Training Manual*, 2023 edition](https://hkcmcu.org.hk/images/handbook/2023.pdf) (in Chinese) stacks the coaching scheme on top of the student courses:
+
+- **Student courses**: Level 1 covers top-rope belaying and basic movement, open from age 12; Level 2 covers leading and building anchors from nuts and natural protection; Level 3 covers multi-pitch climbing and self-rescue.
+- **Assistant**: hold the Level 2 certificate and have led at least 4 trad routes yourself, or hold the Level 3 certificate, then take the assistant course. Registration requires a valid adult first-aid certificate.
+- **Level 1 coach**: you must already be a registered assistant with the Level 3 certificate, log 33 hours assisting on courses while registered, and pass an interview and a lead-climbing test. After the theory and practical course and the written and teaching exams, you also have to run a Level 1 course yourself within a year, assessed by the union. You also need the Hong Kong Coaching Committee's introductory sports coaching theory certificate.
+- **Level 2 and Level 3 coaches**: Level 2 can teach all three student levels, and applicants must lead multi-pitch at 5.8; Level 3 is a consultant grade that runs coach training and assessment.
+- **Registration every two years**: in each period you must issue at least 10 Level 1 certificates, or put in 10 or more hours on union training or promotion work, to renew.
+
+This rock climbing scheme leans towards outdoor trad climbing; sport climbing has its own coach list and training manual.
+
+Taiwan's coaching certificate combines instructing and coaching in one card; the UK tests them separately; Hong Kong puts the coach at the top of the student ladder, so you have to have been a student and an assistant before you can apply. Renewal differs too: Taiwan's extension depends on hours of further training, Hong Kong's on whether you actually ran courses or helped the union in the past two years.
 
 ## Becoming a coach: one possible order
 
@@ -177,8 +191,17 @@ Certificates are valid for four years; renewal needs 48 hours of professional de
 
 Coaches teach you by talking. Another group teaches you through routes, and you've probably never seen them at work. The next post is about route setters: what it takes to get a route from bare wall to open, how to become a setter in Taiwan, and the physical cost of the job. That's [Part 3: The Route Setter's Job](/posts/climbing/2026-10-19-route-setter-career-en).
 
+## Update log
+
+- 2026-12-06: Added a comparison with the Hong Kong climbing union's rock climbing coach scheme; now cites the teaching and belaying rules in the CTAA *Sport Climbing Safety Manual* (July 2024 revision) directly; added mainland China's national standard on instructor qualifications at climbing venues
+
 ## References
 
+- [CTAA Sport Climbing Safety Manual (revised 2024-07-04, PDF, in Mandarin)](https://itsrcowebs.com/Files/archives/article/100015/b2f09cc29f304a139a3d89cff711798d_113-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%B1%B1%E5%B2%B3%E5%8D%94%E6%9C%83%E9%81%8B%E5%8B%95%E6%94%80%E7%99%BB%E5%AE%89%E5%85%A8%E6%89%8B%E5%86%8A.pdf)
+- [CTAA: sport climbing safety rules page (manual download, in Mandarin)](https://www.mountaineering.org.tw/Article/Index/367)
+- [New national standard builds a safety line for climbing (General Administration of Sport of China, reprinted from China Sports Daily, 2025-08-13, in Mandarin)](https://www.sport.gov.cn/n20001280/n20067608/n20067635/c29850312/content.html)
+- [Rock Climbing Training Manual (Hong Kong, China Mountaineering and Climbing Union, updated November 2023, in Chinese)](https://hkcmcu.org.hk/hk/sports-events/rock-climbing/climbing-training-manual)
+- [Rock Climbing Training Manual, 2023 edition, PDF (HKCMCU, in Chinese)](https://hkcmcu.org.hk/images/handbook/2023.pdf)
 - [Chinese Taipei member federation page (World Climbing)](https://www.worldclimbing.com/national-federations/nf-tpe/tpe-info)
 - [CTAA 2025 coach qualification and management plan (in Mandarin)](https://itsrcowebs.com/Files/archives/article/100015/c30784764e984a3288a4ca0fe4d60cad_043-114-%E6%95%99%E7%B7%B4-%E8%B3%87%E6%A0%BC%E6%AA%A2%E5%AE%9A%E5%8F%8A%E7%AE%A1%E7%90%86%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB-0313.pdf)
 - [CTAA 2026 Level C sport climbing coach course notice (in Mandarin)](https://itsrcowebs.com/Files/archives/article/100015/18f674967bcc4b66ba7d4c93392c0961_202603227-29-C%E6%95%99-%E5%85%A7%E6%B9%96-%E7%B0%A1%E7%AB%A0.pdf)

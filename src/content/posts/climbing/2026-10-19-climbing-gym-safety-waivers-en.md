@@ -77,6 +77,8 @@ The case shows two things:
 
 Not clipping in is the most common auto-belay accident. In the [DAV's 2025 gym accident statistics](https://www.alpenverein.de/verband/bergsport/sicherheitsforschung/kletterhallen-unfallstatistik/kletterhallenunfallstatistik-2025) (in German), all five ground-fall accidents on auto belays happened because the climber wasn't clipped in, and three of those climbers had more than ten years' experience.
 
+Mainland China's official [annual climbing accident report](https://www.sport.gov.cn/dszx/n5414/c30018668/part/30033418.pdf) (in Mandarin) includes a gym case of the same kind. A climber started up a top-rope route without clipping into the auto belay and fell from five or six metres. Besides the climber's own failure to clip in, the report puts part of the blame on the gym: no one was supervising the floor, and no one stopped the climber in time. The report doesn't say how its cases were collected, so treat them as examples, not as a measure of how often this happens.
+
 Abroad there's another kind of case: in 2019 at Vertical World in Seattle, a climber on an auto belay fell about 30 feet. The two sides disputed what happened, and in 2023 the case [settled for US$6 million](https://www.climbing.com/news/gym-and-auto-belay-manufacturer-to-pay-6m-in-settlement-for-auto-belay-accident/), with the device maker paying US$5 million and the gym US$1 million.
 
 **Something you can do tonight**: build one habit. Every time you use an auto belay, clip in, then tug the carabiner by hand to confirm it's on your harness belay loop before you leave the ground.
@@ -110,7 +112,9 @@ So whether a Taipei climbing gym counts as a "sports venue" or "fitness centre" 
 
 ## How to judge whether a gym is safe
 
-Taiwan has no law specifically on climbing gym facility specifications. The same [lawyer's observation](https://www.legis-pedia.com/columns/7/articles/1458) is that courts mostly refer to the Chinese Taipei Alpine Association's *Sport Climbing Safety Manual* to decide whether a facility meets the standard.
+Taiwan has no law specifically on climbing gym facility specifications. The same [lawyer's observation](https://www.legis-pedia.com/columns/7/articles/1458) is that courts mostly refer to the Chinese Taipei Alpine Association's [*Sport Climbing Safety Manual*](https://itsrcowebs.com/Files/archives/article/100015/b2f09cc29f304a139a3d89cff711798d_113-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%B1%B1%E5%B2%B3%E5%8D%94%E6%9C%83%E9%81%8B%E5%8B%95%E6%94%80%E7%99%BB%E5%AE%89%E5%85%A8%E6%89%8B%E5%86%8A.pdf) (in Mandarin) to decide whether a facility meets the standard. The manual was last revised in July 2024 and is mostly about competition venues. The parts that apply directly to an ordinary gym are a few operating rules: belayers need a CBT, only Level C coaches may teach climbing, auto belays must be sent for regular inspection as the manufacturer specifies, and gaps between bouldering mats must be fully covered. It is an association standard, not law.
+
+Mainland China writes these things into a mandatory national standard. Its national standard for climbing venues, GB 19079.4—2025, is now in force and [requires](https://www.sport.gov.cn/n20001280/n20067608/n20067635/c29850312/content.html) (in Mandarin) top-rope anchor systems to hold at least 8 kN. It also requires climbing instructors to be certified before they can work, gyms to carry public liability insurance, and at least one emergency drill a year. Taiwan has no national equivalent; the closest thing is Taipei's inspection list.
 
 The most concrete, usable checklist is the [climbing gym inspection items Taipei's Department of Sports published on 11 February 2026](https://industry.sports.gov.taipei/announcement/?K=286). The most useful ones for climbers:
 
@@ -146,7 +150,7 @@ The answer is under each one. Think first, then look.
 
 <details><summary>Answer</summary>
 
-Under Article 10-1 of the Consumer Protection Act, the business's liability for damages can't be limited or waived in advance, so that clause is void. A gap between mats is a facility safety problem; both the CTAA's *Sport Climbing Safety Manual* and Taipei's inspection items require level mats without gaps. You can still assert your rights. This is not legal advice; for an actual dispute, talk to a lawyer or a consumer service centre.
+Under Article 10-1 of the Consumer Protection Act, the business's liability for damages can't be limited or waived in advance, so that clause is void. A gap between mats is a facility safety problem: the CTAA's *Sport Climbing Safety Manual* requires gaps between mats to be fully covered, and Taipei's inspection items require level mats without gaps. You can still assert your rights. This is not legal advice; for an actual dispute, talk to a lawyer or a consumer service centre.
 
 </details>
 
@@ -185,8 +189,16 @@ This is the last post in The Climbing Community and Industry. It started with th
 
 To review belaying itself, see [Learning to Top-Rope Belay in the Gym](/posts/climbing/2026-10-17-gym-top-rope-belay-en); if you've been hurt at the gym, see the [climbing injury overview](/posts/climbing/2026-10-18-climbing-injury-overview-en).
 
+## Update log
+
+- 2026-12-06: Now cites the CTAA *Sport Climbing Safety Manual* (July 2024 revision) directly and corrects what the practice answer says about its mat rule; adds a comparison with mainland China's climbing venue standard GB 19079.4—2025 and an auto-belay case from the 2025 China Climbing Accident Report
+
 ## References
 
+- [CTAA Sport Climbing Safety Manual (revised 2024-07-04, PDF, in Mandarin)](https://itsrcowebs.com/Files/archives/article/100015/b2f09cc29f304a139a3d89cff711798d_113-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%B1%B1%E5%B2%B3%E5%8D%94%E6%9C%83%E9%81%8B%E5%8B%95%E6%94%80%E7%99%BB%E5%AE%89%E5%85%A8%E6%89%8B%E5%86%8A.pdf)
+- [CTAA: sport climbing safety rules page (manual download, in Mandarin)](https://www.mountaineering.org.tw/Article/Index/367)
+- [New national standard builds a safety line for climbing (General Administration of Sport of China, reprinted from China Sports Daily, 2025-08-13, in Mandarin)](https://www.sport.gov.cn/n20001280/n20067608/n20067635/c29850312/content.html)
+- [2025 China Climbing Accident Report (China Mountaineering Administration Center, Chinese Mountaineering Association, China University of Geosciences (Beijing), PDF, in Mandarin)](https://www.sport.gov.cn/dszx/n5414/c30018668/part/30033418.pdf)
 - [Consumer Protection Act, Article 10-1 (Laws & Regulations Database of the ROC, in Mandarin)](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0170001&flno=10-1)
 - [Sports Act (Laws & Regulations Database of the ROC, amended 2026-07-15, in Mandarin)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0120001)
 - [Taipei City Regulations on Mandatory Public Liability Insurance for Consumer Venues (Taipei City laws database, amended 2025-01-07, in Mandarin)](https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL025415)
