@@ -69,7 +69,8 @@ async function probe(url) {
       });
       if (res.ok) return { ok: true, status: res.status };
       if (method === 'GET') return { ok: false, status: res.status };
-      if (![403, 405, 429, 501].includes(res.status)) return { ok: false, status: res.status };
+      // 有些站（如 Google 說明中心 support.google.com）對 HEAD 一律回 404，GET 才回 200，所以 404 也要改用 GET 再確認一次。
+      if (![403, 404, 405, 429, 501].includes(res.status)) return { ok: false, status: res.status };
     } catch (error) {
       if (method === 'GET') return { ok: false, status: 0, reason: error.name ?? String(error) };
     }
