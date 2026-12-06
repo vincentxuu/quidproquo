@@ -7,7 +7,7 @@ tags: ["ai-agent", "agent-skills", "software-engineering"]
 lang: "en"
 description: "A real homepage check-in feature shows how skills connect issue creation, implementation, review, deployment, PM handoff and acceptance."
 tldr: "Each skill defines what to check, what evidence to produce and how to hand work to the next stage. PM handoff is part of engineering delivery."
-draft: true
+draft: false
 ---
 
 > :globe: [中文版](/posts/ai/2026-12-02-daodao-skills-development-workflow)

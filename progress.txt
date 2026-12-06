@@ -1,6 +1,6 @@
 # quidproquo progress
-Last updated: 2026-12-02
-- **島島 Skills 開發流程介紹（12/05 已修訂）**：ai/2026-12-02-daodao-skills-development-workflow 中英草稿已補 #569 正式 PM PASS／關卡、Skills交付表、人／AI分工及有效pstack來源；獨立覆核無實質問題，28連結／文章檢查通過。12/02 pull 後全站verify已全綠（emoji來自本機未推送的無程式碼系列commit，已移除）；未commit／發布，差異與報告見 .work/daodao-skills-development/、.work/reviews/。
+Last updated: 2026-12-06
+- **島島 Skills 開發流程介紹 2026-12-06 上線**：ai/2026-12-02-daodao-skills-development-workflow 中英 draft 改 false；審稿紀錄 .work/reviews/2026-12-02-daodao-skills-development-workflow.md（含 12/05 修訂覆核與 12/06 上線註記）。
 - **各國影劇導讀（world-tv-drama-guide，2026-11-30）**：0–21 全部寫完，中英都已提交（只在分支、未部署；總覽地圖 0–21 已連結）。部署屬 Tier 2，等使用者明確要求。
 - **讀者分析（feat/site-analytics PR，2026-12-01）**：GA4、Clarity、PostHog 前台腳本＋後台 `/admin/settings/site/analytics`（CF／GA／PostHog 摘要、Clarity 每日快照、每篇文章合併表）。全部 flag 預設關、帳號未建；站主決定不放同意橫幅。開法見 `docs/product/analytics/analytics-setup.md`。未本機驗證（build／頁面／API 呼叫），以 CI 與上線後實測為準。
 - **全站 UI 統一＋設計規範頁 2026-11-27**：後台改吃 tokens.css（admin-tokens.css 只留版面尺寸）、後台深色模式、`/design/`（token 表、元件範例、元件清單、規範全文，皆由正本產生）、check:chat-style 規則 7 擋後台／ui／設計頁字面色。待辦見 design-system.md §5.2（兩份 shadcn 對應、flow 分類色、後台元件規格）。worktree 下 React 浮層沒 hydrate（Vite fs allow），上線後再點一次 Dialog／Popover。`/handbook/`（feat/handbook 分支，依 ADR 0005 走 PR）：治理、ADR、規格、開發規範、46 skills（含 token 粗估）、verify 檢查與用途、目前進度；8 支檢查腳本已補用途說明，手冊「待補」清空（#243 已上線）。

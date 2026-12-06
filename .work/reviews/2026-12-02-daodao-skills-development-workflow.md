@@ -81,3 +81,7 @@
 - 更新差異：.work/daodao-skills-development/update-20261205.diff 與 update-20261205-en.diff。
 
 修訂稿已完成；全站閘門尚未全綠，未 commit／發布。原始審稿保留供追蹤，不把舊 findings 當成仍未修正。
+
+## 2026-12-06 上線
+
+12/02 pull 後確認全站閘門的 emoji 失敗來自本機未推送的無程式碼系列 commit（已移除），course-videos 僅為警告；Node 24 下完整 pnpm verify 全綠。使用者 2026-12-06 同意上線，中英兩稿 draft 改 false，其餘內容未動。

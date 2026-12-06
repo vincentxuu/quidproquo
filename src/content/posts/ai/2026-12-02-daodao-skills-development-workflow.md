@@ -7,7 +7,7 @@ tags: ["ai-agent", "agent-skills", "software-engineering"]
 lang: "zh-TW"
 description: "用首頁直接打卡的真實案例，介紹 Skills 如何串起需求開卡、隔離開發、審查、部署、PM 交接、正式驗收與回顧。"
 tldr: "每個 Skill 定義這一階段該查什麼、交出什麼，以及如何接到下一階段。工程交付也包含準備好 PM 能重播的驗收情境。"
-draft: true
+draft: false
 ---
 
 > :globe: [English version](/posts/ai/2026-12-02-daodao-skills-development-workflow-en)
