@@ -1,6 +1,7 @@
 ---
 title: "Core Training, Stretching, Foam Rolling: How Much Evidence Does Each Have"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [stretching, foam-rolling, core-training, flexibility]
 lang: en

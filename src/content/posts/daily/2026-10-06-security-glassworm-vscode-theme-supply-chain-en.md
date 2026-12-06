@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | GlassWorm Returns: Fake VS Code Themes on Marketplace and Open VSX Turn Dev Machines into AI Agent Credential Leaks"
 date: 2026-10-06
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

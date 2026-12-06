@@ -1,6 +1,7 @@
 ---
 title: "Flying with Climbing Gear: Security Rules, Checked Allowances, and Cabin Bag Weight"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, climbing-gear, travel, outdoor-climbing, sport-climbing]
 lang: en

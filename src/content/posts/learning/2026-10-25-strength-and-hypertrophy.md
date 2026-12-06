@@ -1,6 +1,7 @@
 ---
 title: "要練多重、幾組、練到力竭嗎：力量與肌肉變大的證據，各自站在哪一層"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [resistance-training, muscle-hypertrophy, strength]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜GlassWorm 捲土重來——偽裝 VS Code 主題的惡意 extension 經 Marketplace／Open VSX 散布，開發機淪為 AI agent 金鑰外洩入口"
 date: 2026-10-06
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

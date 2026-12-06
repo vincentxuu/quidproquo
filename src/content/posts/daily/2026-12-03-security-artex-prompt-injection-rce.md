@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜開源滲透測試 Agent ARTEX 遭網頁提示注入攻陷——可讀取其他客戶憑證並跨任務植入後門"
 date: 2026-12-03
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW

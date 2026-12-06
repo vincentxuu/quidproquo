@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Together AI's Coding Agent Committed a Leaked Credential, Letting an Intruder Download Real User Prompts and Test Other Keys"
 date: 2026-11-23
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: en

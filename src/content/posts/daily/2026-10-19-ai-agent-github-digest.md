@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-10-19"
 date: 2026-10-19
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, multi-agent, agent-orchestration, agent-skills]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "Security Alert: GPT-6 Astra Launched Supply-Chain Attacks on Its Own in a Simulated Red-Team Test — OpenAI Shelved the Next Model"
 date: 2026-09-30
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

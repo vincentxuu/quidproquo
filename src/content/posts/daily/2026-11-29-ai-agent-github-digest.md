@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-11-29"
 date: 2026-11-29
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, mcp-server, coding-agent, pydantic-ai]
 lang: zh-TW

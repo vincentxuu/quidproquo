@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Together AI 編碼 agent 提交外洩憑證，入侵者下載真實使用者 prompt 樣本並測試其他金鑰"
 date: 2026-11-23
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: zh-TW

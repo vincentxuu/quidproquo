@@ -1,6 +1,7 @@
 ---
 title: "How Much of a Beginner's Early Strength Is Nerves and How Much Is Muscle: For Now, Only Leads"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [resistance-training, neural-adaptation, strength]
 lang: en

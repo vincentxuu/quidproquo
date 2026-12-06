@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Two High-Severity Flaws in Bagel MCP — Prompt Injection to Database File R/W and rsync Remote Code Execution"
 date: 2026-11-29
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection, privilege-escalation]
 lang: en

@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | A Single Malicious Webpage Chains a Browser Bug and a Kernel Bug to Break Meta Muse's Cloud Sandbox and Steal Private Chats"
 date: 2026-11-23
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

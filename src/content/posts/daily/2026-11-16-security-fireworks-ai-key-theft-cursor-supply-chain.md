@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Cursor 揭露：Fireworks AI 金鑰外流是擴充套件後門事件根因"
 date: 2026-11-16
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

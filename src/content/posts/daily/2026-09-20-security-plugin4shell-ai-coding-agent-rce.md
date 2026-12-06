@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Plugin4Shell——Claude Code、Codex、Copilot、Gemini CLI 全數中鏢的零點擊外掛供應鏈 RCE"
 date: 2026-09-20
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "Does the Menstrual Cycle Affect Training? Any Effect Is Small, and Study Quality Is Low"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [menstrual-cycle, resistance-training, evidence-quality]
 lang: en

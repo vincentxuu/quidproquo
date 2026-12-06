@@ -1,6 +1,7 @@
 ---
 title: "How Climbers Pack for Fly-In Trips: Checked Bags, Carry-Ons, Bags and Weights"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, outdoor-climbing, travel, sport-climbing, trad-climbing, bouldering]
 lang: en

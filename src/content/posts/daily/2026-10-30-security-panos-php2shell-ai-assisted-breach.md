@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜PHP2Shell 串 Fragnesia 攻破 25 台 PAN-OS 防火牆——攻擊鏈本身用 AI 輔助開發，美國政府機構遭入侵"
 date: 2026-10-30
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

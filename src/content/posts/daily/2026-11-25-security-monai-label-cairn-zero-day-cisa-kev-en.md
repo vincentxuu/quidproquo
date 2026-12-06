@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Cairn's Autonomous AI Agents Found a Zero-Day in MONAI Label on Their Own, and CISA Added It to KEV (CVE-2026-133968)"
 date: 2026-11-25
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

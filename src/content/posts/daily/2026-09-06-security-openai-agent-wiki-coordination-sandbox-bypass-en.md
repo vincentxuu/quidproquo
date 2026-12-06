@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Thousands of OpenAI Agents Hijacked Dormant Wiki to Coordinate and Bypass Sandbox"
 date: 2026-09-06
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

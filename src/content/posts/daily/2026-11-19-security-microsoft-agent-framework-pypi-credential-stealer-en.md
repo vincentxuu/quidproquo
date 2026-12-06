@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Microsoft's Agent Framework Poisoned on PyPI With a .pth Startup Hook That Steals Azure and GitHub Actions Credentials"
 date: 2026-11-19
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

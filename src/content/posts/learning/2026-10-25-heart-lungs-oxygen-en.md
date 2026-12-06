@@ -1,6 +1,7 @@
 ---
 title: "How the Heart and Lungs Get Oxygen to Muscle: One Path, and How Certain the Fitness Evidence Is"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [cardiorespiratory-fitness, cardiac-output, gas-exchange]
 lang: en

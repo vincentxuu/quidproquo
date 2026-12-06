@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Open-Source Pentest Agent ARTEX Hijacked via Web Page Prompt Injection — Reads Other Clients' Credentials and Plants a Cross-Task Backdoor"
 date: 2026-12-03
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en

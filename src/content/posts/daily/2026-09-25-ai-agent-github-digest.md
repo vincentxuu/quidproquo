@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-25"
 date: 2026-09-25
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-orchestration, agent-memory, agent-sdk]
 lang: zh-TW

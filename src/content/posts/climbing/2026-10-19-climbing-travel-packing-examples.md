@@ -1,6 +1,7 @@
 ---
 title: "攀岩者怎麼打包出國：托運、登機、裝備袋與總重的實例"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, outdoor-climbing, travel, sport-climbing, trad-climbing, bouldering]
 lang: zh-TW

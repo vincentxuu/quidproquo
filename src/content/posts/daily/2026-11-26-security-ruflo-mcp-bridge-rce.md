@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Ruflo MCP Bridge 零認證遠端程式碼執行，攻擊者可竊取金鑰並長期操控 Agent 輸出（CVE-2026-59726）"
 date: 2026-11-26
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

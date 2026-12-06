@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜AGENTS.md 挾持 Downloads 資料夾——網頁不用你點一下就能控制 Codex 和 Claude Code"
 date: 2026-10-27
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW

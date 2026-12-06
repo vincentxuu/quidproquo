@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | The Official MCP Git Server's Read-Only Tools Let a Repo's Own .git/config Trigger RCE (GHSA-6hqx-gqrx-c5r2)"
 date: 2026-11-15
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation, mcp]
 lang: en

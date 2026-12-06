@@ -1,6 +1,7 @@
 ---
 title: "AI Daily — 2026-11-24"
 date: 2026-11-24
+type: digest
 category: daily
 tags: [ai-agent, daily]
 lang: en
@@ -47,8 +48,9 @@ caption: GE Appliances and BMW are the positive deployment cases; Cairn and the 
   <text class="dg-sub" x="350" y="67" text-anchor="middle" dominant-baseline="central">Cairn: zero-day in 11 min</text>
 
   <rect class="dg-box" x="490" y="20" width="200" height="70" rx="6"/>
-  <text class="dg-label" x="590" y="45" text-anchor="middle" dominant-baseline="central">Governance moves first</text>
-  <text class="dg-sub" x="590" y="67" text-anchor="middle" dominant-baseline="central">BMW / HYPR AgentPass / Keycard</text>
+  <text class="dg-label" x="590" y="32" text-anchor="middle" dominant-baseline="central">Governance moves first</text>
+  <text class="dg-sub" x="590" y="54" text-anchor="middle" dominant-baseline="central">BMW / HYPR AgentPass</text>
+  <text class="dg-sub" x="590" y="78" text-anchor="middle" dominant-baseline="central">Keycard</text>
 
   <rect class="dg-box dg-box--warn" x="200" y="170" width="300" height="70" rx="6"/>
   <text class="dg-label" x="350" y="196" text-anchor="middle" dominant-baseline="central">Moat shifts to identity/governance</text>

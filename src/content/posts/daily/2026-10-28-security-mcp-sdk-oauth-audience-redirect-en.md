@@ -1,6 +1,7 @@
 ---
 title: "Security Alert: Four MCP SDK Advisories Land the Same Day — Upgrading Doesn't Close the Token Bug"
 date: 2026-10-28
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

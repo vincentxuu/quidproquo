@@ -1,6 +1,7 @@
 ---
 title: "Turning Paper and Chat-App Workflows Into Apps Without Code: Five Task Types With AppSheet, Power Apps, Glide, and Airtable"
 date: 2026-11-12
+type: project
 category: product
 tags: [low-code, appsheet, power-apps, glide, airtable, workflow-automation]
 lang: en

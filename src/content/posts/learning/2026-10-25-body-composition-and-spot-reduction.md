@@ -1,6 +1,7 @@
 ---
 title: "練哪裡，哪裡的脂肪就減得比較多嗎：局部減脂的證據，與三份研究的限制"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [body-composition, spot-reduction, subcutaneous-fat]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Docker Sandboxes Symlink Escape Lets AI Coding Agents Reach Your SSH Keys and Cloud Credentials (CVE-2026-103916)"
 date: 2026-11-05
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

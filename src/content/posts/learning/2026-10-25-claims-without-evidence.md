@@ -1,6 +1,7 @@
 ---
 title: "zone 2 與單槓懸吊：兩個常聽到的說法，在我查的範圍內卡在哪"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [exercise-evidence, zone-2, dead-hang]
 lang: zh-TW

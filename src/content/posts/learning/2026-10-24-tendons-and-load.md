@@ -1,6 +1,7 @@
 ---
 title: "肌腱怎麼對負荷反應：下肢研究量到什麼，手指目前還是空白"
 date: 2026-10-24
+type: deep-dive
 category: learning
 tags: [tendon, tendon-adaptation, climbing-injury]
 lang: zh-TW

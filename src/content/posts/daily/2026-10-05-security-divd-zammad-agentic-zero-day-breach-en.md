@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Dutch Vulnerability Research Non-Profit DIVD Breached by an Autonomous AI Agent — Two Zammad Zero-Days Chained to Root in Seconds"
 date: 2026-10-05
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation, data-exfiltration]
 lang: en

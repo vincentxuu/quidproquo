@@ -1,6 +1,7 @@
 ---
 title: "少睡與痠痛恢復：實驗室看到的差異，與恢復方法還沒被證明的部分"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [sleep, recovery, muscle-soreness]
 lang: zh-TW

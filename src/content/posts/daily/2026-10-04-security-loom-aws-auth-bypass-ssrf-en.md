@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Loom for AWS Auth Bypass + Double SSRF — an Agent Control Plane with No Identity Provider Is Wide Open"
 date: 2026-10-04
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

@@ -1,6 +1,7 @@
 ---
 title: "平衡練得起來嗎：平衡測驗進步，和真的比較少跌倒，是兩種證據"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [balance, fall-prevention, older-adults]
 lang: zh-TW

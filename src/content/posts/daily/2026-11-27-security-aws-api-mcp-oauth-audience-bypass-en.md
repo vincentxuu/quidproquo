@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | AWS API MCP Server's OAuth Bug Let Tokens Issued to Other Apps Borrow Your AWS Credentials"
 date: 2026-11-27
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

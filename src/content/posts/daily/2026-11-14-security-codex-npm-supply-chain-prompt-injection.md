@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜prompt injection 串聯 GitHub Actions 漏洞，直通 OpenAI Codex npm 套件發布權限"
 date: 2026-11-14
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection, supply-chain]
 lang: zh-TW

@@ -28,6 +28,7 @@ function parseFrontmatter(source) {
     if (block) return block[1].match(/-\s+(.+)/g).map((t) => t.replace(/^-\s+/, '').trim().replace(/^['"]|['"]$/g, '').toLowerCase());
     return [];
   };
+  const series = raw.match(/^series:\s*\n\s+name:\s*["']?([^"'\n]+)["']?/m);
   return {
     raw,
     type: get('type'),
@@ -35,11 +36,27 @@ function parseFrontmatter(source) {
     tags: getTags(),
     title: get('title'),
     dateField: get('date'),
+    seriesName: series ? series[1].trim() : '',
   };
 }
 
-function classify(category, tags, title) {
+function classify(category, tags, title, seriesName) {
   const tagSet = new Set(tags);
+
+  // Evidence-heavy anatomy/physiology explainers are deep-dives, not generic guides.
+  if (/^(認識人體|Understanding the Human Body)$/.test(seriesName)) {
+    return { type: 'deep-dive', reason: `series="${seriesName}"` };
+  }
+
+  // Daily posts are digests (the site already has 1798 daily→digest). Region focus
+  // posts are the existing daily→deep-dive exception. This must precede the
+  // project/debug heuristics: a digest can carry an `open-source` or `debug` tag.
+  if (category === 'daily') {
+    if (/Region Focus|區域焦點/.test(title)) {
+      return { type: 'deep-dive', reason: 'daily region focus (existing convention)' };
+    }
+    return { type: 'digest', reason: 'category="daily" (existing convention)' };
+  }
 
   if (
     category.includes('debug') ||
@@ -94,7 +111,7 @@ function main() {
     if (!fm) continue;
     if (fm.type) continue; // already has type
 
-    const { type, reason } = classify(fm.category, fm.tags, fm.title);
+    const { type, reason } = classify(fm.category, fm.tags, fm.title, fm.seriesName);
     results.push({ file, type, reason, source });
   }
 

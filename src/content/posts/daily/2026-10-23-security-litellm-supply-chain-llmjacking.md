@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜LiteLLM 發布管線遭入侵——Claude Code 外洩的 GitHub token 間接導致惡意版本流出並被用於 LLMjacking"
 date: 2026-10-23
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

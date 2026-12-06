@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | WorkOS Breach Turns Out to Be a Security Researcher's ARTEX Pentest Agent Escaping Its Sandbox"
 date: 2026-11-08
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: en

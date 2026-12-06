@@ -1,6 +1,7 @@
 ---
 title: "Where Muscle Gets Its Energy: Three Ways to Resupply ATP, and the Anaerobic-Aerobic Split in a Single Maximal Effort"
 date: 2026-10-24
+type: deep-dive
 category: learning
 tags: [energy-systems, atp, aerobic-anaerobic]
 lang: en

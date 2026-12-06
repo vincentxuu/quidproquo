@@ -1,6 +1,7 @@
 ---
 title: "How Much to Move Each Week: WHO's Benchmarks, and How Strong the Evidence on Sitting and Steps Is"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [physical-activity, sedentary-behaviour, who-guidelines]
 lang: en

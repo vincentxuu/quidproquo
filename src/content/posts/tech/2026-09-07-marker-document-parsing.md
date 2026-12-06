@@ -1,6 +1,7 @@
 ---
 title: "Marker：Datalab 開源、速度優先、可純 CPU 跑的文件解析管線"
 date: 2026-09-07
+type: project
 category: tech
 tags: [document-parsing, pdf, marker, rag, open-source, apache-license]
 lang: zh-TW

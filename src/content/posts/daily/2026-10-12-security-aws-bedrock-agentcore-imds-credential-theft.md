@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜一句提示劫持整區 AI Agent 艦隊——AWS Bedrock AgentCore「AgentCorruption」揭露 IMDS 竊權鏈"
 date: 2026-10-12
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW

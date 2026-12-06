@@ -20,7 +20,7 @@ const postSchema = z.object({
     // Opt-in: parse $...$ / $$...$$ as math and render with KaTeX (see remarkMathOptIn).
     // Off by default because many posts write prices with a literal dollar sign.
     math: z.boolean().default(false),
-    type: z.enum(['debug', 'deep-dive', 'digest', 'guide', 'project']).optional(),
+    type: z.enum(['debug', 'deep-dive', 'digest', 'guide', 'project']),
     difficulty: z.enum(['入門', '進階', '深度']).optional(),
     // Rendered as a visible FAQ section and emitted as FAQPage structured data.
     // Answers should stand alone — they are what answer engines quote.

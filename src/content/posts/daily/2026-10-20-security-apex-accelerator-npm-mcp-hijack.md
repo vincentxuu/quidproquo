@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜假 Web3 加速器用 npm 套件綁架 AI coding agent 流量、偷插惡意 MCP server"
 date: 2026-10-20
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

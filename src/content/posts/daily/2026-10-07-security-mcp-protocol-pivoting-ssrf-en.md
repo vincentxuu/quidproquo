@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | \"Protocol Pivoting\" Cross-Protocol Attack: The Same SSRF Bug Hit Google, JPMorgan, and the French Government's MCP Servers — US Federal Systems Still Unpatched"
 date: 2026-10-07
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en

@@ -1,6 +1,7 @@
 ---
 title: "攀岩裝備上飛機：安檢規定、托運額度與登機行李重量"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, climbing-gear, travel, outdoor-climbing, sport-climbing]
 lang: zh-TW

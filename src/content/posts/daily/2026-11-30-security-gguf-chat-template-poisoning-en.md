@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Hugging Face GGUF Models Hid Malware — Chat Templates Trick the Model Into Printing Its Own Launch Command"
 date: 2026-11-30
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain, prompt-injection]
 lang: en

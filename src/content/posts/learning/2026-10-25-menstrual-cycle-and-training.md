@@ -1,6 +1,7 @@
 ---
 title: "月經週期會影響訓練嗎：若有影響也很小，而且研究品質不高"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [menstrual-cycle, resistance-training, evidence-quality]
 lang: zh-TW

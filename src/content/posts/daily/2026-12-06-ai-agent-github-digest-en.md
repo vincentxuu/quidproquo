@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-12-06"
 date: 2026-12-06
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, voice-agent, crewai, pydantic-ai]
 lang: en

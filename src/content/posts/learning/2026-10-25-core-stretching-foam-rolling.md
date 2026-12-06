@@ -1,6 +1,7 @@
 ---
 title: "核心、伸展、滾筒：這三種常見方法，證據各有多少"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [stretching, foam-rolling, core-training, flexibility]
 lang: zh-TW

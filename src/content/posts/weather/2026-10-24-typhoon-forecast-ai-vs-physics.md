@@ -1,6 +1,7 @@
 ---
 title: "颱風預報圖怎麼看：AI 與歐洲模式的路徑、強度與系集比例"
 date: 2026-10-24
+type: guide
 category: weather
 tags: [typhoon, ai-weather-models, ecmwf, google-deepmind, ensemble-forecast, taiwan]
 lang: zh-TW

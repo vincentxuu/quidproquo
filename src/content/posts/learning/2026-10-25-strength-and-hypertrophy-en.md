@@ -1,6 +1,7 @@
 ---
 title: "How Heavy, How Many Sets, To Failure or Not: Which Layer of Evidence Each Answer Stands On"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [resistance-training, muscle-hypertrophy, strength]
 lang: en

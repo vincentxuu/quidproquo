@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Claude Code's \"Don't Ask Again\" Feature Writes Passwords and Keys Straight to Public GitHub Repos"
 date: 2026-11-09
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: en

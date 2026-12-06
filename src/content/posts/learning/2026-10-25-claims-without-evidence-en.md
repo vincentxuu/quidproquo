@@ -1,6 +1,7 @@
 ---
 title: "Zone 2 and Dead Hangs: Two Familiar Claims, and Where They Get Stuck in What I Searched"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [exercise-evidence, zone-2, dead-hang]
 lang: en

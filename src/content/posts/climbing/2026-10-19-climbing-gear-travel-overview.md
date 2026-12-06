@@ -1,6 +1,7 @@
 ---
 title: "出國攀岩裝備導讀：帶什麼、怎麼過機場、怎麼裝，依旅行型態選讀"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, climbing-gear, travel, outdoor-climbing, sport-climbing]
 lang: zh-TW

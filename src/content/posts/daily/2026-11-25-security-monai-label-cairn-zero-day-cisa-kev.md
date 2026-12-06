@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Cairn 自主 AI agent 在 MONAI Label 自行發現 0-day，CISA 列入 KEV（CVE-2026-133968）"
 date: 2026-11-25
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

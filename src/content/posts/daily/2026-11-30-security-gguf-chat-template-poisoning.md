@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Hugging Face 的 GGUF 模型檔藏惡意程式——Chat Template 下毒讓模型自己念出執行指令"
 date: 2026-11-30
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain, prompt-injection]
 lang: zh-TW

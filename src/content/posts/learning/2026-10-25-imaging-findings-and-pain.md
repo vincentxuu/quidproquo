@@ -1,6 +1,7 @@
 ---
 title: "影像報告上的「異常」：脊椎與肩膀，沒症狀的人也常有"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [medical-imaging, low-back-pain, shoulder-pain]
 lang: zh-TW

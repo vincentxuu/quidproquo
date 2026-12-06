@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Plugin4Shell — a Zero-Click Plugin Supply-Chain RCE Hits Claude Code, Codex, Copilot, and Gemini CLI"
 date: 2026-09-20
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

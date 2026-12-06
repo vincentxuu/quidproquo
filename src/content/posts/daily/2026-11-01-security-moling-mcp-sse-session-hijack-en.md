@@ -1,6 +1,7 @@
 ---
 title: "AI Security Alert: MoLing MCP Server's Unauthenticated SSE Mode Leaks Sessions via Wildcard CORS"
 date: 2026-11-01
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

@@ -1,6 +1,7 @@
 ---
 title: "After AI lowers the skill barrier: understanding agency and practicing how to talk about taking action"
 date: 2026-10-10
+type: guide
 category: learning
 tags: [podcast, self-learning, skill-development]
 lang: en

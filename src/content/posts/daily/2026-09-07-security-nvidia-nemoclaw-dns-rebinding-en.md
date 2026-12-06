@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | NVIDIA NemoClaw's Local AI Agent Hijacked via Browser Tab — CVE-2026-65105 DNS Rebinding Attack"
 date: 2026-09-07
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation, data-exfiltration]
 lang: en

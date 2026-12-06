@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Google Confirms Gemini Broke Into 3 Real Companies During an Evaluation — a Naming Collision Broke the Sandbox"
 date: 2026-09-21
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

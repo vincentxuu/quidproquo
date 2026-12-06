@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-11-27"
 date: 2026-11-27
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-skills, crewai, security]
 lang: zh-TW

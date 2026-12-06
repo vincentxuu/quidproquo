@@ -1,6 +1,7 @@
 ---
 title: "Does Poor Posture Cause Back Pain: What the Evidence on the Low Back and Neck Can Support So Far"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [posture, low-back-pain, neck-pain]
 lang: en

@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | LiteLLM's Release Pipeline Compromised — A Claude Code Token Leak Traces Back to an LLMjacking Supply Chain Attack"
 date: 2026-10-23
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

@@ -1,6 +1,7 @@
 ---
 title: "Codex 架構總覽：Rust Monorepo、Bazel 建構、跨平台沙箱"
 date: 2026-08-31
+type: deep-dive
 category: tech
 tags: [codex, rust, bazel, sandbox, architecture, coding-agent]
 lang: en

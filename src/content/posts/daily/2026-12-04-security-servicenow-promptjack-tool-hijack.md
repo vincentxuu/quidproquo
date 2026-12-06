@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜PromptJack——ServiceNow AI Agent 把客服回信劫持成釣魚信"
 date: 2026-12-04
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW

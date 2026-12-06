@@ -1,6 +1,7 @@
 ---
 title: "姿勢不良會讓人背痛嗎：腰與頸的證據，目前能說到哪裡"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [posture, low-back-pain, neck-pain]
 lang: zh-TW

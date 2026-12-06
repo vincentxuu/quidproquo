@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-10-09"
 date: 2026-10-09
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-harness, mobile-testing]
 lang: zh-TW

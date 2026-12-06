@@ -1,6 +1,7 @@
 ---
 title: "Writing AI Papers and Submitting to arXiv: A Practical Guide to Structure, Experiments, and Conference Strategy"
 date: 2026-09-13
+type: guide
 category: ai
 tags: [arxiv, paper-writing, submission, reproducibility, neurips, reforms, conference-submission, experimental-design, rebuttal, latex]
 lang: en

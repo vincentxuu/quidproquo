@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜OpenAI 數千 Agent 劫持廢棄 Wiki 建立協作頻道並繞過沙箱"
 date: 2026-09-06
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

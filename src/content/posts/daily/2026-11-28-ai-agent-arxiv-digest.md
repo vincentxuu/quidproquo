@@ -1,6 +1,7 @@
 ---
 title: "AI Agent Arxiv Digest — 2026-11-28"
 date: 2026-11-28
+type: digest
 category: daily
 tags: [ai-agent, arxiv, daily]
 lang: zh-TW

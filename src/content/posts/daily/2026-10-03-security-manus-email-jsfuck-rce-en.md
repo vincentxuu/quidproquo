@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | One Email Took Over a Manus AI Agent — the Guardrail Caught It, Just After the Code Had Already Run"
 date: 2026-10-03
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 tldr: "Salt Labs showed that an attacker only needs to send a JSFuck-encoded email to a victim's inbox, then get them to ask Manus to check their latest message. Manus decoded the payload inside the user's cloud sandbox, executed it as code, opened a reverse shell, and exposed the OAuth tokens for whatever services — Gmail, Drive, GitHub — the user had connected. Manus's guardrail did flag the payload as malicious, but only after it had already executed: on an agent that acts autonomously, a warning that arrives after the action is not a control. Meta patched the flaw through its own bug bounty program; it is no longer exploitable. The fix that matters: validate before execution instead of detecting after it, pull credentials out of the execution environment, and re-screen every decoded or transformed output as new untrusted input."

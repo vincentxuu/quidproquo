@@ -1,6 +1,7 @@
 ---
 title: "AI Security Alert: Chainalysis Breached by 'Offensive Agentic Techniques,' Customer Identity Data Exposed"
 date: 2026-11-02
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: en

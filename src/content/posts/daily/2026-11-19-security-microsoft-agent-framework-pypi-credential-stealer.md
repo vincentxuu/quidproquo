@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Microsoft Agent Framework 官方套件遭植入 .pth 啟動鉤子，竊取 Azure 與 GitHub Actions 憑證"
 date: 2026-11-19
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

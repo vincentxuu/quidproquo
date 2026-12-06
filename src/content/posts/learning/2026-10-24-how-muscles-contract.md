@@ -1,6 +1,7 @@
 ---
 title: "肌肉怎麼收縮：神經訊號、鈣離子與 ATP"
 date: 2026-10-24
+type: deep-dive
 category: learning
 tags: [muscle, muscle-contraction, atp]
 lang: zh-TW

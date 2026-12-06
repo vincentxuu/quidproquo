@@ -1,6 +1,7 @@
 ---
 title: "Climbing Travel Gear, a Reading Guide: What to Bring, Getting Through the Airport, Packing, and Where to Start"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, climbing-gear, travel, outdoor-climbing, sport-climbing]
 lang: en

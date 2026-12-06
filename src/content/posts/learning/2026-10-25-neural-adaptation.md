@@ -1,6 +1,7 @@
 ---
 title: "新手前幾週變強，神經和肌肉各出多少力：目前只能看到線索"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [resistance-training, neural-adaptation, strength]
 lang: zh-TW

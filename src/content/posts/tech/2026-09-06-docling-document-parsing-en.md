@@ -1,6 +1,7 @@
 ---
 title: "Docling: IBM's Open-Source, MIT-Licensed Document Parsing Standard Library Built on Structured JSON"
 date: 2026-09-06
+type: project
 category: tech
 tags: [document-parsing, pdf, docling, rag, open-source, mit-license]
 lang: en

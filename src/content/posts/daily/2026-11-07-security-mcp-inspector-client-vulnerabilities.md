@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜官方 MCP Inspector 三個用戶端漏洞曝光——惡意伺服器可讓沙箱逃逸、繞過 CSP、ReDoS 卡死介面（v2.14.0 修復）"
 date: 2026-11-07
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

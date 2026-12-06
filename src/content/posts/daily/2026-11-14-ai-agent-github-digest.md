@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-11-14"
 date: 2026-11-14
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, mcp, code-execution, mastra]
 lang: zh-TW

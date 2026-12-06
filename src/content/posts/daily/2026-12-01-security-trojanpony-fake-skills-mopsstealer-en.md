@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | \"TrojanPony\": Fake Copies of Popular AI Coding Skills Carry a Windows Trojan, Now Spread Across 487 Repos"
 date: 2026-12-01
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

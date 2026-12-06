@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜「TrojanPony」事件：假冒熱門 AI coding skill 夾帶 Windows 木馬，已擴散 487 個 repo"
 date: 2026-12-01
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW
@@ -45,7 +46,7 @@ step: DLL 解密並啟動木馬 MopsStealer，持久化、繞過 UAC／AMSI、�
 step: 竊得的 GitHub token 用來把惡意碼寫進其他可信 repo，擴大感染
 ---
 <svg viewBox="0 0 680 460">
-  <line class="dg-rule" x1="340" y1="40" x2="340" y2="440"/>
+  <line class="dg-rule" x1="340" y1="60" x2="340" y2="440"/>
 
   <rect class="dg-box" x="188" y="8" width="304" height="48" rx="6"/>
   <text class="dg-label" x="340" y="32" text-anchor="middle" dominant-baseline="central">TrojanPony 攻擊鏈</text>

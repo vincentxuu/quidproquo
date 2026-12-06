@@ -1,6 +1,7 @@
 ---
 title: "How Muscle Strength Changes With Age and Whether Exercise Helps: The Evidence on Sarcopenia, and a Little Bone-Density Data"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [older-adults, sarcopenia, resistance-training]
 lang: en

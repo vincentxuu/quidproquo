@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Weight2Shell — A Model Backdoor Hidden in Hardware's Floating-Point Rounding, Invisible to the Auditor's Machine"
 date: 2026-12-05
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

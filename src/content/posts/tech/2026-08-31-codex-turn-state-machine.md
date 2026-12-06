@@ -1,6 +1,7 @@
 ---
 title: "Codex Turn 狀態機：TurnContext、StepActivation、Context Manager 與壓縮觸發"
 date: 2026-08-31
+type: guide
 category: tech
 tags: [codex, rust, turn-context, step-activation, context-manager, compaction, token-budget, agent-loop]
 lang: zh-TW

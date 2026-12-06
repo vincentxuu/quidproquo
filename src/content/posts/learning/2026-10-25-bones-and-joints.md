@@ -1,6 +1,7 @@
 ---
 title: "骨頭和關節的構造，與「負荷讓骨頭變強」目前說得到哪裡"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [bone, joints, bone-adaptation]
 lang: zh-TW

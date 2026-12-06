@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜INC／Gentlemen 勒索軟體曝光 AI 共同操作全紀錄——8,257 則訊息、32 個 MCP 伺服器、62 家受害組織"
 date: 2026-10-27
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW
@@ -46,7 +47,7 @@ caption: 時間以 2026-09-25（曝露被 STRU 發現）為 T+0；報告另指�
     <line class="dg-rule" x1="64" y1="76" x2="64" y2="118"/>
     <circle class="dg-dot" cx="64" cy="124" r="4"/>
     <text class="dg-label" x="64" y="40" text-anchor="middle" dominant-baseline="central">OPSEC 失誤曝光</text>
-    <text class="dg-sub" x="64" y="62" text-anchor="middle" dominant-baseline="central">09-25・7 台伺服器全露</text>
+    <text class="dg-sub" x="24" y="62" text-anchor="start" dominant-baseline="central">09-25・7 台伺服器全露</text>
   </g>
   <g>
     <line class="dg-rule" x1="158" y1="130" x2="158" y2="172"/>

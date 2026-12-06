@@ -1,6 +1,7 @@
 ---
 title: "AI Security Alert: PHP2Shell chained with Fragnesia roots 25 PAN-OS firewalls — the exploit chain itself was built with AI assistance, three US government servers breached"
 date: 2026-10-30
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

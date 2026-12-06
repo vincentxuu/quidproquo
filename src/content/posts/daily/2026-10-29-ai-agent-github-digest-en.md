@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-10-29"
 date: 2026-10-29
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-skills, multi-agent, security]
 lang: en

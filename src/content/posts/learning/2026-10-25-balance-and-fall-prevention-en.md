@@ -1,6 +1,7 @@
 ---
 title: "Can Balance Be Trained? Better Balance Scores and Fewer Falls Are Two Different Kinds of Evidence"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [balance, fall-prevention, older-adults]
 lang: en

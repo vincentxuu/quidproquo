@@ -1,6 +1,7 @@
 ---
 title: "AI Security Alert: Two Unauthenticated Critical Flaws in Langflow's MCP Endpoint — IBM Says the Same Path Reaches RCE"
 date: 2026-11-03
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

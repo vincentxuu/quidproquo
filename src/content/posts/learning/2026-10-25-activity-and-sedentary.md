@@ -1,6 +1,7 @@
 ---
 title: "一週要動多少：WHO 的基準，與久坐、步數背後證據的強弱"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [physical-activity, sedentary-behaviour, who-guidelines]
 lang: zh-TW

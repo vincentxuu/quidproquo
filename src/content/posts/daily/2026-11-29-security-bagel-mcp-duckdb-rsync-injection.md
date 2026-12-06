@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜機器人 MCP Server Bagel 雙漏洞——Prompt Injection 直通資料庫任意讀寫與 rsync 遠端代碼執行"
 date: 2026-11-29
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection, privilege-escalation]
 lang: zh-TW

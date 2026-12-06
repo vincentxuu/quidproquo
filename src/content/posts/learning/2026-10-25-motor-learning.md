@@ -1,6 +1,7 @@
 ---
 title: "練習怎麼排：隨機穿插比分區塊學得好嗎"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [motor-learning, practice, skill-acquisition]
 lang: zh-TW

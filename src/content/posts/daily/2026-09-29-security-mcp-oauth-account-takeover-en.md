@@ -1,6 +1,7 @@
 ---
 title: "Security Alert: MCP Python SDK OAuth Account Takeover — a Check That Never Ran Is Harder to Catch Than a Check That's Wrong"
 date: 2026-09-29
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

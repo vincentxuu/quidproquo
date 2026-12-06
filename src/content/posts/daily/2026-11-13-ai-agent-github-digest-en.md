@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-11-13"
 date: 2026-11-13
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agno, pydantic-ai, human-in-the-loop, mcp]
 lang: en

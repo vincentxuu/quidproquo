@@ -1,6 +1,7 @@
 ---
 title: "出國攀岩的托運主袋與登機包怎麼挑：裝備袋、大背包、旅行背包與 158 cm"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, climbing-gear, travel, outdoor-climbing, sport-climbing]
 lang: zh-TW

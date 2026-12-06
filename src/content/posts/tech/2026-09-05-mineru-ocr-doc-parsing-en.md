@@ -1,6 +1,7 @@
 ---
 title: "MinerU: An Open-Source Engine from PDF to Structured Markdown"
 date: 2026-09-05
+type: project
 category: tech
 tags: [ocr, pdf, mineru, document-parsing, rag, open-source]
 lang: en

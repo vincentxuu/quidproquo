@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜瑞士官方首次證實 AI agent 自主滲透工具入侵關鍵基礎設施，5 起攻擊 4 起得手"
 date: 2026-11-28
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

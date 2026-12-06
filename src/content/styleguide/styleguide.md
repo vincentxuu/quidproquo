@@ -1,6 +1,7 @@
 ---
 title: 文章元件樣式總覽
 date: 2026-11-19
+type: guide
 category: tech
 tags: [styleguide]
 lang: zh-TW

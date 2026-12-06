@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Decision Models Like Jev Still Fall to Prompt Injection — HiddenLayer Hijacks a Checkout with One Ad"
 date: 2026-10-16
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en

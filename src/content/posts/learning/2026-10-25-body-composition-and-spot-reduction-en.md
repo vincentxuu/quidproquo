@@ -1,6 +1,7 @@
 ---
 title: "Does Training an Area Reduce Fat There More: The Evidence on Spot Reduction, and the Limits of Three Studies"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [body-composition, spot-reduction, subcutaneous-fat]
 lang: en

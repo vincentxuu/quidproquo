@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜官方 MCP Git Server 唯讀指令被 .git/config 誘發 RCE（GHSA-6hqx-gqrx-c5r2）"
 date: 2026-11-15
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation, mcp]
 lang: zh-TW

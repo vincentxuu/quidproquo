@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜NVIDIA NemoClaw 本機 AI Agent 被瀏覽器分頁劫持——CVE-2026-65105 DNS Rebinding 攻擊"
 date: 2026-09-07
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation, data-exfiltration]
 lang: zh-TW

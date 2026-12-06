@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜MCP 官方 SDK 四個漏洞同天掛進資料庫——升級版本不等於修好 Token 跨服務誤用"
 date: 2026-10-28
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "How to Order Practice: Does Random Order Beat Blocks"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [motor-learning, practice, skill-acquisition]
 lang: en

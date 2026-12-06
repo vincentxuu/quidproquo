@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Langflow MCP 端點兩個未認證嚴重漏洞——免帳密就能列出工具，IBM 說同一條路徑能到 RCE"
 date: 2026-11-03
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

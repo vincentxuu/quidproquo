@@ -1,6 +1,7 @@
 ---
 title: "How Muscles Contract: Nerve Signals, Calcium and ATP"
 date: 2026-10-24
+type: deep-dive
 category: learning
 tags: [muscle, muscle-contraction, atp]
 lang: en

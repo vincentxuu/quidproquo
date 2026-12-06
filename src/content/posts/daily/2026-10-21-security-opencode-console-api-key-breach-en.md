@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | OpenCode's Console Service Breached, Linked AI Provider Keys May Have Leaked"
 date: 2026-10-21
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: en

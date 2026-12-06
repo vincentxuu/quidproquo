@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-12-05"
 date: 2026-12-05
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-security, mcp-server, claude-code]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "How Tendons Respond to Load: What Lower-Limb Studies Measured, and the Gap for Fingers"
 date: 2026-10-24
+type: deep-dive
 category: learning
 tags: [tendon, tendon-adaptation, climbing-injury]
 lang: en

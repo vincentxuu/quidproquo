@@ -1,6 +1,7 @@
 ---
 title: "紙本與 LINE 上的流程怎麼用無程式碼工具做成 App：五種任務類型與 AppSheet、Power Apps、Glide、Airtable"
 date: 2026-11-12
+type: project
 category: product
 tags: [low-code, appsheet, power-apps, glide, airtable, workflow-automation]
 lang: zh-TW

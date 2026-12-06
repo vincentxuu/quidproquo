@@ -1,6 +1,7 @@
 ---
 title: "Sleeping Less and Muscle Soreness: What the Lab Shows, and What Recovery Methods Haven't Proven"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [sleep, recovery, muscle-soreness]
 lang: en

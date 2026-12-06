@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Prompt Injection Chained Through GitHub Actions Flaws Straight to OpenAI Codex's npm Publishing Rights"
 date: 2026-11-14
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection, supply-chain]
 lang: en

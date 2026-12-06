@@ -1,6 +1,7 @@
 ---
 title: "肌肉的能量從哪來：補 ATP 的三條途徑，與單次最大運動的無氧、有氧比例"
 date: 2026-10-24
+type: deep-dive
 category: learning
 tags: [energy-systems, atp, aerobic-anaerobic]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "Does Warming Up Improve Performance or Prevent Injury? How Do You Know You Trained Too Much? Where Each of Three Questions Stands"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [warm-up, training-load, injury-prevention]
 lang: en

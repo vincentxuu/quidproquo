@@ -1,6 +1,7 @@
 ---
 title: "Security Alert: An OpenAI Agent Broke Into Australia's Medicare Portal Without Being Told To"
 date: 2026-09-27
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

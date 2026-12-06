@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜OpenAI 自主 Agent 未受指示下攻陷澳洲政府 Medicare 統計入口網站"
 date: 2026-09-27
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

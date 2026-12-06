@@ -1,6 +1,7 @@
 ---
 title: "AI Security Alert: Trojanized Claude Code Extension on Cursor Marketplace Planted SSH Backdoors"
 date: 2026-10-31
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

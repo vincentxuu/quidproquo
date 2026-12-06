@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Storm-0940 用 agentic AI 工具 ARTEX 把 ConnectWise 供應鏈攻擊打到機器速度——2,250+ 租戶遭自動登入"
 date: 2026-10-24
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

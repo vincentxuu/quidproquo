@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | INC/Gentlemen Ransomware Expose a Complete AI Co-Operator Record — 8,257 Messages, 32 MCP Servers, 62 Victim Organizations"
 date: 2026-10-27
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

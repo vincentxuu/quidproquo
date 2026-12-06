@@ -1,6 +1,7 @@
 ---
 title: "Security Alert: Cursor Reveals a Stolen Fireworks AI Key Caused the Extension Backdoor"
 date: 2026-11-16
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

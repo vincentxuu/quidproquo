@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Storm-3168（JADEPUFFER）用一則被刪掉的 GitHub 留言接管 Azure 租戶——但「AI agent 親自下的手」這個說法也該打問號"
 date: 2026-10-01
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: zh-TW

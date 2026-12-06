@@ -1,6 +1,7 @@
 ---
 title: "心肺怎麼把氧送到肌肉：一條路徑，與「心肺適能」的證據有多確定"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [cardiorespiratory-fitness, cardiac-output, gas-exchange]
 lang: zh-TW

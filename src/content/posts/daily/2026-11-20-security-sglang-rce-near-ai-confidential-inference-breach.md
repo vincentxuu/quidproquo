@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜SGLang RCE 攻破 NEAR AI 機密推理環境，波及 18 個 Agent 與約 100 名使用者"
 date: 2026-11-20
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: zh-TW

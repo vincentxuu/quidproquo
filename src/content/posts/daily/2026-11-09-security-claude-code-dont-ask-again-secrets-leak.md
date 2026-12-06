@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Claude Code「不再詢問」功能把密碼和金鑰原樣存進 GitHub 公開 repo"
 date: 2026-11-09
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "MinerU：從 PDF 到結構化 Markdown 的文件解析引擎"
 date: 2026-09-05
+type: project
 category: tech
 tags: [ocr, pdf, mineru, document-parsing, rag, open-source]
 lang: zh-TW

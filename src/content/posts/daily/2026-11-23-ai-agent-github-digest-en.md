@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-11-23"
 date: 2026-11-23
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-skills, mcp, firecrawl]
 lang: en

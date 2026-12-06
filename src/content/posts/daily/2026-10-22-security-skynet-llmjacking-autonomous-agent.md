@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Symantec 捕獲「Skynet」自主攻擊 agent——劫持裸露 LLM／MCP 端點打全網滲透與挖礦"
 date: 2026-10-22
+type: digest
 category: daily
 tags: [ai-agent, security, daily, jailbreak, data-exfiltration]
 lang: zh-TW

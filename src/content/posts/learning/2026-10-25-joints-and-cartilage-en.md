@@ -1,6 +1,7 @@
 ---
 title: "Does Exercise Wear Out Your Joints? What the Knee Osteoarthritis Evidence Says, and What It Can't Answer"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [knee-osteoarthritis, cartilage, running]
 lang: en

@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜開源 coding agent OpenCode 的 Console 遭入侵，使用者外部 AI 金鑰疑似外流"
 date: 2026-10-21
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: zh-TW

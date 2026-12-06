@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | LiteLLM Supply Chain Attack — Root Cause Update: An Unrevoked Master Key Leaked Five Months Earlier"
 date: 2026-10-26
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

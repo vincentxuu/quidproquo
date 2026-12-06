@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Docker Sandboxes 第二個 CVE——approve 一次 agent kit，之後的更新就能偷走你的 API 金鑰"
 date: 2026-12-02
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain, data-exfiltration]
 lang: zh-TW

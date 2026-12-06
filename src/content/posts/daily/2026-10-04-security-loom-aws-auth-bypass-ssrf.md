@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Loom for AWS 認證繞過＋SSRF 連環漏洞——沒設身分提供者的 agent 控制面板形同不設防"
 date: 2026-10-04
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

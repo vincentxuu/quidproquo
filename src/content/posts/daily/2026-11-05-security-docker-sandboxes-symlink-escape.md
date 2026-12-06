@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Docker Sandboxes 符號連結沙箱逃逸——sbx cp 讓 AI coding agent 摸到主機 SSH 金鑰與雲端憑證（CVE-2026-103916）"
 date: 2026-11-05
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

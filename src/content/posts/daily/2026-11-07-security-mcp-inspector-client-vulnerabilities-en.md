@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Three Client-Side Bugs in the Official MCP Inspector — a Malicious Server Could Escape Its Sandbox, Bypass CSP, or Freeze the UI (Fixed in v2.14.0)"
 date: 2026-11-07
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

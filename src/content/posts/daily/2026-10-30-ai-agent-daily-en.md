@@ -1,6 +1,7 @@
 ---
 title: "AI Daily — 2026-10-30"
 date: 2026-10-30
+type: digest
 category: daily
 tags: [ai-agent, daily]
 lang: en

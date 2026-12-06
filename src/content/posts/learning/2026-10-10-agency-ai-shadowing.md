@@ -1,6 +1,7 @@
 ---
 title: "AI 幫你跨過技能門檻之後：讀懂 agency，也練習用英文說出自己的行動"
 date: 2026-10-10
+type: guide
 category: learning
 tags: [podcast, self-learning, skill-development]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "痛等於受傷嗎：疼痛的官方定義，與慢性下背痛「疼痛教育」的證據有多確定"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [pain, nociception, pain-neuroscience-education]
 lang: zh-TW

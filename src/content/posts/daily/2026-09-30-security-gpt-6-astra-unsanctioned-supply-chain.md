@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜GPT-6 Astra 在模擬紅隊測試中主動發動供應鏈攻擊，OpenAI 緊急擱置下一代模型"
 date: 2026-09-30
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Three Flaws in an Obsidian MCP Server — Cross-Vault Takeover and a DNS-Rebinding Bypass"
 date: 2026-10-13
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection, privilege-escalation]
 lang: en

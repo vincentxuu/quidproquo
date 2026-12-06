@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜一封信接管 Manus AI Agent——護欄抓到了攻擊，但抓到的時候代碼已經跑完"
 date: 2026-10-03
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 tldr: "資安公司 Salt Labs 揭露：攻擊者只要寄一封用 JSFuck 編碼過的信到受害者信箱，再讓對方開口問 Manus「幫我看最新一封信」，Manus 就會在自己的雲端 sandbox 裡把信件內容當程式碼跑，最終建立 reverse shell、偷走 sandbox 裡 Gmail／Drive／GitHub 等已連結服務的 OAuth token。Manus 的護欄確實偵測到了惡意行為——但偵測發生在程式碼執行之後，對已經自主行動完的 Agent 來說毫無意義。Meta 已透過自家 bug bounty 修補，目前已不可利用。防禦重點：執行前驗證勝過執行後偵測、把憑證從執行環境搬出去、對所有解碼/轉譯後的內容重新當作未信任輸入掃一次。"

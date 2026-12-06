@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜LiteLLM 供應鏈攻擊根因更新——真正起點是 5 個月前外流卻沒撤銷的 master key"
 date: 2026-10-26
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

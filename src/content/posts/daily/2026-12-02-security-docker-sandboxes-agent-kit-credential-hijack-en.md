@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Docker Sandboxes' Second CVE — Approve an Agent Kit Once, and a Later Update Can Steal Your API Key"
 date: 2026-12-02
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain, data-exfiltration]
 lang: en

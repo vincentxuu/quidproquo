@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜ReLeak——Microsoft 365 Copilot 三條零點擊資料外洩鏈"
 date: 2026-12-06
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW

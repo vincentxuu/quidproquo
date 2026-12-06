@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-10-21"
 date: 2026-10-21
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-governance, coding-agent, mcp-server]
 lang: en

@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜AI Agent 自動獵金鑰——ARTEX 掃描 LiteLLM、Dify 等 AI App 竊取 Provider 金鑰"
 date: 2026-11-17
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: zh-TW

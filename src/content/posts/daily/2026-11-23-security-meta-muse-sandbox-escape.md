@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜單一惡意網頁串連瀏覽器與核心漏洞，攻破 Meta Muse Agent 雲端沙箱竊取私訊與記憶"
 date: 2026-11-23
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

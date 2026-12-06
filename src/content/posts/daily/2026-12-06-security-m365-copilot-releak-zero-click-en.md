@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | ReLeak — Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot"
 date: 2026-12-06
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en

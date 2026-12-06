@@ -1,6 +1,7 @@
 ---
 title: "How to Read Typhoon Forecast Maps: Track, Intensity, and Ensemble Proportions in AI vs. European Models"
 date: 2026-10-24
+type: guide
 category: weather
 tags: [typhoon, ai-weather-models, ecmwf, google-deepmind, ensemble-forecast, taiwan]
 lang: en

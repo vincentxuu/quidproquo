@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | AI Agent Sandbox SDK Tensorlake Hit by Shai-Hulud Worm Supply Chain Attack"
 date: 2026-10-10
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

@@ -1,6 +1,7 @@
 ---
 title: "AI 日報 — 2026-10-11"
 date: 2026-10-11
+type: digest
 category: daily
 tags: [ai-agent, daily]
 lang: zh-TW

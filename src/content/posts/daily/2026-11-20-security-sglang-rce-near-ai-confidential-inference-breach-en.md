@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | SGLang RCE Breaches NEAR AI's Confidential Inference Environment, Hits 18 Agents and About 100 Users"
 date: 2026-11-20
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: en

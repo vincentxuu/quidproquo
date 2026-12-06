@@ -1,6 +1,7 @@
 ---
 title: "Does Pain Mean Injury? The Official Definition of Pain, and How Certain the Evidence for Pain Education in Chronic Low Back Pain Is"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [pain, nociception, pain-neuroscience-education]
 lang: en

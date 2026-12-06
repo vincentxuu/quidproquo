@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | AI Agents Hunt Keys Automatically — ARTEX Scans LiteLLM, Dify and Other AI Apps for Provider Keys"
 date: 2026-11-17
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: en

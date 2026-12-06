@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | PromptJack — ServiceNow's AI Agent Can Be Tricked Into Mailing a Phishing Reply"
 date: 2026-12-04
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en

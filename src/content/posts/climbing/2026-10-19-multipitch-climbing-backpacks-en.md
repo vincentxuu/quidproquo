@@ -1,6 +1,7 @@
 ---
 title: "Choosing a Multipitch Climbing Pack: Criteria, 31 Current Models from 20 Brands, and a Fitting Checklist"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, multi-pitch, climbing-gear, travel, outdoor-climbing]
 lang: en

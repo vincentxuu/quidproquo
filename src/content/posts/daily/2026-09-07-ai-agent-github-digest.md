@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-07"
 date: 2026-09-07
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-harness, prompt-engineering, mcp, local-inference]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-26"
 date: 2026-09-26
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, decision-model, agent-orchestration, agent-tools]
 lang: en

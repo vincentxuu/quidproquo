@@ -1,6 +1,7 @@
 ---
 title: "多繩距攀登包怎麼挑：判準、20 個品牌 31 款現行款與試背清單"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, multi-pitch, climbing-gear, travel, outdoor-climbing]
 lang: zh-TW

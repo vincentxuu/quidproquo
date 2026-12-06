@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Switzerland Confirms First AI-Agent Attacks on Critical Infrastructure — 4 of 5 Breaches Succeeded"
 date: 2026-11-28
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

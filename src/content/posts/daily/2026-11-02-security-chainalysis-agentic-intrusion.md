@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜區塊鏈分析公司 Chainalysis 遭「攻勢性 agentic 技術」入侵，客戶身分資料外洩"
 date: 2026-11-02
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: zh-TW

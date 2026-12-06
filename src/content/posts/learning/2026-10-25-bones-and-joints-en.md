@@ -1,6 +1,7 @@
 ---
 title: "Bones and Joints: How They Are Built, and How Far 'Load Makes Bone Stronger' Can Be Taken"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [bone, joints, bone-adaptation]
 lang: en

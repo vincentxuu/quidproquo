@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜荷蘭漏洞揭露機構 DIVD 遭自主 AI Agent 入侵——Zammad 雙 0-day 鏈結數秒衝到 root"
 date: 2026-10-05
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation, data-exfiltration]
 lang: zh-TW

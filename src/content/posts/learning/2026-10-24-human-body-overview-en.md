@@ -1,6 +1,7 @@
 ---
 title: "Understanding the Human Body: A Map of How It Works, and Four Questions for Judging Fitness Claims"
 date: 2026-10-24
+type: deep-dive
 category: learning
 tags: [human-body, systematic-review, who-guidelines]
 lang: en

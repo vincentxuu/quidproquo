@@ -1,6 +1,7 @@
 ---
 title: "Security Alert: Storm-3168 (JADEPUFFER) Took Over an Azure Tenant With a Deleted GitHub Comment — But the 'AI Agent Did It' Framing Deserves Scrutiny Too"
 date: 2026-10-01
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: en

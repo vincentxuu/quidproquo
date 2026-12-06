@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜MCP Python SDK OAuth 帳號劫持——「檢查沒跑」比「檢查寫錯」更難抓"
 date: 2026-09-29
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

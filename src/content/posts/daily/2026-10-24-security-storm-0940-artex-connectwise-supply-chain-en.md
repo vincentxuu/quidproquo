@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Storm-0940 Weaponizes Agentic AI Tool ARTEX to Hit the ConnectWise Supply Chain at Machine Speed — 2,250+ Tenants Targeted"
 date: 2026-10-24
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en

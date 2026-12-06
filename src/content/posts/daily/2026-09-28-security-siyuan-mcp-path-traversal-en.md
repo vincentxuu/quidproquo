@@ -1,6 +1,7 @@
 ---
 title: "Security Alert: SiYuan's MCP File Tools Had a Path-Traversal Family — a Half-Fixed Guard Let Agents Bypass Sensitive-Path Protection"
 date: 2026-09-28
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

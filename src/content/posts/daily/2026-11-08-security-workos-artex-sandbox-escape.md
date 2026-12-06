@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜WorkOS 內部系統遭入侵，真相是安全研究者的 ARTEX 滲透測試 agent 逃出沙箱"
 date: 2026-11-08
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration]
 lang: zh-TW

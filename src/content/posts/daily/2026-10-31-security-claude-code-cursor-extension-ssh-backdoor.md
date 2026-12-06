@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Cursor Marketplace 官方 Claude Code 擴充套件遭植入 SSH 後門"
 date: 2026-10-31
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

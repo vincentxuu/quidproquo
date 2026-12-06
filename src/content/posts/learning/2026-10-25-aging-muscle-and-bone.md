@@ -1,6 +1,7 @@
 ---
 title: "年紀大了肌力怎麼變、運動有用嗎：肌少症的證據，與讀得到的一點骨密度資料"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [older-adults, sarcopenia, resistance-training]
 lang: zh-TW

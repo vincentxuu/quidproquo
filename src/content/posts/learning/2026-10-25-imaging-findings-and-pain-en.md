@@ -1,6 +1,7 @@
 ---
 title: "The 'Abnormal' Findings on an Imaging Report: Spine and Shoulder, Often Present Without Symptoms"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [medical-imaging, low-back-pain, shoulder-pain]
 lang: en

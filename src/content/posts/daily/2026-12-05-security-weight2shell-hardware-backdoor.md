@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Weight2Shell——藏在硬體浮點數誤差裡、稽核環境測不出來的模型後門"
 date: 2026-12-05
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW

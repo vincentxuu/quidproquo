@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Symantec Captures 'Skynet' Autonomous Attack Agent Hijacking Exposed LLM/MCP Endpoints for Mass Exploitation and Mining"
 date: 2026-10-22
+type: digest
 category: daily
 tags: [ai-agent, security, daily, jailbreak, data-exfiltration]
 lang: en

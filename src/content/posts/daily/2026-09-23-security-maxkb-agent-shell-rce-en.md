@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | MaxKB AI Agents Get a Root Shell Bundled In for Free — CVSS 10.0 Turns Prompt Injection Straight Into RCE"
 date: 2026-09-23
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en

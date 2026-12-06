@@ -1,6 +1,7 @@
 ---
 title: "AI 論文從寫到投：結構、實驗設計、arXiv 投稿與會議抉擇的實戰指南"
 date: 2026-09-13
+type: guide
 category: ai
 tags: [arxiv, paper-writing, submission, reproducibility, neurips, reforms, conference-submission, experimental-design, rebuttal, latex]
 lang: zh-TW

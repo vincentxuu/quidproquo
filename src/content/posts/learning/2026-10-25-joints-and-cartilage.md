@@ -1,6 +1,7 @@
 ---
 title: "運動會磨損關節嗎：膝關節炎的證據怎麼說，以及它回答不了什麼"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [knee-osteoarthritis, cartilage, running]
 lang: zh-TW

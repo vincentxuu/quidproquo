@@ -1,6 +1,7 @@
 ---
 title: "Security Alert: A Downloads-Folder AGENTS.md File Hijacks Codex and Claude Code — No Click Required"
 date: 2026-10-27
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en

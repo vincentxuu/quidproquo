@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-12-01"
 date: 2026-12-01
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-ui-protocol, mcp-server, human-in-the-loop]
 lang: en

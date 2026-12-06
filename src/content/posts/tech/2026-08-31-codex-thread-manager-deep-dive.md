@@ -1,6 +1,7 @@
 ---
 title: "Codex ThreadManager：核心協調者的生命週期、分叉語義與 Subagent 圖譜"
 date: 2026-08-31
+type: deep-dive
 category: tech
 tags: [codex, rust, thread-manager, agent-loop, fork, resume, subagent, architecture]
 lang: zh-TW

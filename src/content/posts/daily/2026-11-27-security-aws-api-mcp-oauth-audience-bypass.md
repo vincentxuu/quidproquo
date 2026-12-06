@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜AWS API MCP Server OAuth 權杖稽核漏洞——跨應用借用他人憑證呼叫 AWS API"
 date: 2026-11-27
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-11-03"
 date: 2026-11-03
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-memory, mcp, model-serving]
 lang: en

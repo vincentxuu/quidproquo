@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Ruflo's MCP Bridge Had Zero-Auth RCE, Letting Attackers Steal Keys and Steer Agent Output Long-Term (CVE-2026-59726)"
 date: 2026-11-26
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en

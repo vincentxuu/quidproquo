@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Langflow 任何登入帳號都能全伺服器淪陷——CVE-2026-105740 正被野外大量攻擊"
 date: 2026-10-15
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

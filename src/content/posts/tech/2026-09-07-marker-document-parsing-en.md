@@ -1,6 +1,7 @@
 ---
 title: "Marker: Datalab's Open-Source, Speed-First Parsing Pipeline That Runs on CPU"
 date: 2026-09-07
+type: project
 category: tech
 tags: [document-parsing, pdf, marker, rag, open-source, apache-license]
 lang: en

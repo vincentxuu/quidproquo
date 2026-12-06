@@ -1,6 +1,7 @@
 ---
 title: "認識人體總覽：一張身體運作的地圖，與判斷健身說法的四個問題"
 date: 2026-10-24
+type: deep-dive
 category: learning
 tags: [human-body, systematic-review, who-guidelines]
 lang: zh-TW

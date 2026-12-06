@@ -1,6 +1,7 @@
 ---
 title: "Docling：IBM 開源、MIT 授權、結構化 JSON 為核心的文件解析標準庫"
 date: 2026-09-06
+type: project
 category: tech
 tags: [document-parsing, pdf, docling, rag, open-source, mit-license]
 lang: zh-TW

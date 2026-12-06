@@ -1,6 +1,7 @@
 ---
 title: "Choosing a Checked Bag and Carry-On for a Climbing Trip: Duffels, Big Packs, Travel Packs and the 158 cm Limit"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, climbing-gear, travel, outdoor-climbing, sport-climbing]
 lang: en

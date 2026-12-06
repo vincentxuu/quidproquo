@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-11-21"
 date: 2026-11-21
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-skills, claude-code, crewai]
 lang: en

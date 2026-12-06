@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜MoLing MCP Server SSE 模式無驗證+CORS 萬用字元，瀏覽器就能偷到 session 下指令"
 date: 2026-11-01
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW

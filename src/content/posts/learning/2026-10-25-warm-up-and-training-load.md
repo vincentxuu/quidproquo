@@ -1,6 +1,7 @@
 ---
 title: "暖身能讓表現更好、少受傷嗎？練太多怎麼知道？三個問題各站在哪一層證據"
 date: 2026-10-25
+type: deep-dive
 category: learning
 tags: [warm-up, training-load, injury-prevention]
 lang: zh-TW

@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | AWS AgentCore's Default Shell Tool Lets Prompt Injection Read Plaintext Credentials Out of the Identity Vault"
 date: 2026-09-22
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en
