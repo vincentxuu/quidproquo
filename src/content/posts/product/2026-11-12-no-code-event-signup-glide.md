@@ -5,7 +5,7 @@ category: product
 type: guide
 tags: [low-code, glide, mobile, workflow-automation]
 lang: zh-TW
-tldr: "上傳一份活動與報名名單的 Excel，用中文寫四點需求，Glide 約 1.5 分鐘產出有活動、報名、簽到、統計四頁的手機 App：剩餘名額自動扣、額滿不能選、勾選簽到就算出席率。免費方案不能發布，正式上線最低每月 25 美元。"
+tldr: "上傳一份活動與報名名單的 Excel，用中文寫四點需求，Glide 約 1.5 分鐘產出有活動、報名、簽到、統計四頁的手機 App：剩餘名額自動扣、額滿不能選、勾選簽到就算出席率。免費方案不能發布，公開報名表要 Plus 方案，每月 50 美元起。"
 description: "「無程式碼工具實戰」第 4 篇：報名與名單管理類任務。用新版 Glide 實作社群活動的報名、名額控管、現場簽到與出席統計，記錄 AI 產生 App 的過程、資料存放方式與免費方案的限制。"
 series:
   name: "無程式碼工具實戰"
@@ -63,14 +63,14 @@ draft: false
 
 上傳的 Excel 會被**複製**進 Glide 的內建資料表 Events 和 Registrations，欄名改成英文（`event_date`、`capacity`…）。之後在 App 裡報名、簽到，只會寫進 Glide 的表，**不會回寫原本的 Excel**。
 
-右上角的 Connect 可以產生唯讀或可讀寫的連線，讓外部工具讀這些資料。如果團隊習慣在試算表裡看名單，要另外處理同步，或改從 Google Sheets 起手（官方說明連 Google Sheets 的 App 上限是 25,000 列，同步功能從付費方案起才有，見[整合頁](https://www.glideapps.com/data-sources/google-sheets)）。
+右上角的 Connect 可以產生唯讀或可讀寫的連線，讓外部工具讀這些資料。如果團隊習慣在試算表裡看名單，要另外處理同步。GlideOS 也能在 Connect 的整合裡選 Google Sheets 接上試算表（見[整合頁](https://www.glideapps.com/data-sources/google-sheets)），這次沒有實測。
 
 ## 卡在哪
 
 | 狀況 | 影響 | 做法 |
 |---|---|---|
 | 免費方案按 Publish 出現「Upgrade to publish」 | 只能在編輯器裡預覽，報名者拿不到連結 | 正式使用要升級 |
-| Excel 只匯入一次，不回寫 | 試算表和 App 的資料會分家 | 從 Google Sheets 起手，或用 Connect 讓外部工具讀 |
+| Excel 只匯入一次，不回寫 | 試算表和 App 的資料會分家 | 用 Connect 接 Google Sheets（未實測），或讓外部工具讀 Glide 的表 |
 | 欄名被改成英文 | 之後要改資料表時，要對照中英欄名 | 在資料表頁面手動改回中文欄名 |
 | 自動提醒、候補名單沒做 | AI 有建議，但我沒有實作 | 下一步可以直接用中文請 AI 加 |
 
@@ -78,20 +78,20 @@ draft: false
 
 ## 成本
 
-點 Publish 跳出的方案表（2026-11-12 介面顯示，每月固定價，不是每人計價）：
+點 Publish 跳出的方案表（2026-11-12 介面顯示，2026-12-06 對過定價頁）。App 使用者不另計費，但 AI 建置與工作流程會用掉 credits，用完要加購：
 
 | 方案 | 每月 | 重點 |
 |---|---|---|
 | Free | 免費 | 可建 App 和預覽，不能發布 |
 | Basic | 25 美元 | 100 credits、2 個已發布 App、10 個專案、1 個 workflow |
-| Plus | 50 美元 | 250 credits、可發布公開 App、5 個 App、5 個 workflow、版本歷史 |
+| Plus | 50 美元 | 250 credits、可發布公開 App、5 個 App、5 個 workflow |
 | Pro | 125 美元 | 500 credits、5 位成員、無限 App 與 workflow、每日備份 |
 
 最新價格以 [Glide 定價頁](https://www.glideapps.com/pricing)為準。報名表要讓不特定的人填，需要「公開 App」，從 Plus 方案開始。一個社群一年辦十幾場活動，每月 50 美元要跟「繼續用 Google 表單加紙本簽到」比較划不划算。
 
 ## 公開案例
 
-Glide 的[客戶故事](https://www.glideapps.com/customers/tedx-lisboa)提到，全由志工組成的 TEDxLisboa 用 Glide 做活動 App，報到時掃 QR code 安裝，裡面有議程、講者介紹、場地地圖，還能直接傳訊息給志工。官方寫 620 位參加者登入，App 約 3 天做好。這是廠商撰寫的案例，數字是自述。
+Glide 的[客戶故事](https://www.glideapps.com/customers/tedx-lisboa)提到，全由志工組成的 TEDxLisboa 在 2023 年用當時的 Glide（現在的 Glide Classic）做活動 App。參加者報到時掃 QR code 安裝，裡面有議程、講者介紹、場地地圖，還能直接傳訊息給志工。官方寫 620 位參加者登入，App 約 3 天做好。這是廠商撰寫的案例，數字是自述。
 
 這個案例做的是「給參加者看的資訊 App」，跟本篇的「報名與簽到」是同一場活動的前後兩段。
 
@@ -101,11 +101,16 @@ Glide 的[客戶故事](https://www.glideapps.com/customers/tedx-lisboa)提到�
 - **不適合**：資料一定要留在自己的試算表、或不打算付費的團隊；免費方案只能自己預覽。
 - 對照系列的三個原則：「系統先算」做得很好，剩餘名額、出席率都自動算；「結論先給」只做一半，統計頁有數字，但沒有像「哪場出席率偏低」這種提示。
 
+## 更新紀錄
+
+- 2026-12-06：重新核對方案與案例。tldr 改成公開報名表要 Plus 方案；成本段補 AI credits 用量、刪掉定價頁已沒有的「版本歷史」；Google Sheets 一句改成 GlideOS 的 Connect 整合，刪掉屬於 Glide Classic 的列數上限；TEDxLisboa 案例註明是 2023 年的 Glide Classic。
+
 ## 參考資料
 
 - [Glide](https://www.glideapps.com/)
 - [Glide Pricing](https://www.glideapps.com/pricing)
 - [Glide Google Sheets Integration](https://www.glideapps.com/data-sources/google-sheets)
+- [Introducing GlideOS - Glide Community](https://community.glideapps.com/t/introducing-glideos/87253)
 - [TEDxLisboa Customer Story - Glide](https://www.glideapps.com/customers/tedx-lisboa)
 - [How to build a custom event attendee app using no-code - Glide Blog](https://www.glideapps.com/blog/event-attendee-app)
 - [無程式碼工具實戰：系列導讀](/posts/product/2026-11-12-no-code-tools-series-intro)

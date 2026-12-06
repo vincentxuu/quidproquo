@@ -75,13 +75,13 @@ Its report was also candid. It said it "hasn't tested barcode scanning with a re
 
 ## Cost
 
-The plans are the same as in the [previous post](/posts/product/2026-11-12-no-code-event-signup-glide-en) (as shown in the interface on 2026-11-12; flat monthly prices): Basic US$25, Plus US$50, Pro US$125. See the [Glide pricing page](https://www.glideapps.com/pricing) for current prices.
+The plans are the same as in the [previous post](/posts/product/2026-11-12-no-code-event-signup-glide-en): Basic from US$25, Plus from US$50, Pro from US$125; app users aren't billed, and AI building and workflows consume credits on top. See the [Glide pricing page](https://www.glideapps.com/pricing) (checked 2026-12-06) for current prices.
 
 Equipment checkout is only for internal staff, so it doesn't need a public app, and Basic's "personal and team apps" are enough. US$25 a month for a loan log that doesn't miss entries and shows what's overdue at any time isn't expensive for a group that lends out equipment often.
 
 ## Public case study
 
-A Glide [customer story](https://www.glideapps.com/customers/shelf-engine) describes how Shelf Engine, which does order forecasting for grocery stores, used Glide and Google Sheets to build an internal app for its 25-person field sales team to record store inventory. The app also served as a check-in tool for store visits and a route map. Glide says it saves about US$50,000 a year in labor and software costs. This is a vendor-written case study, and the figures are self-reported.
+A Glide [customer story](https://www.glideapps.com/customers/shelf-engine) describes how Shelf Engine, which does order forecasting for grocery stores, used the Glide of the time (now Glide Classic) and Google Sheets to build an internal app for its 25-person field sales team to record store inventory. The app also served as a check-in tool for store visits and a route map. Glide says it saves about US$50,000 a year in labor and software costs. This is a vendor-written case study, and the figures are self-reported.
 
 Shelf Engine tracks products on store shelves and this post tracks equipment, but the structure is the same: an items table, a transactions table, and a screen for updating them on a phone in the field.
 
@@ -90,6 +90,10 @@ Shelf Engine tracks products on store shelves and this post tracks equipment, bu
 - **Glide**: teams with anywhere from dozens to a few hundred pieces of equipment, frequent loans, and a need to log them on a phone on the spot, such as clubs, university departments, and photography or event companies.
 - **Check these first**: whether phone scanning can read your barcode labels, and whether the data needs to end up back in a spreadsheet (Glide doesn't write back to Excel after import; see the [previous post](/posts/product/2026-11-12-no-code-event-signup-glide-en)).
 - Against the series' three principles: "let the system calculate first" is done, with days overdue and available counts calculated automatically. "Give the conclusion first" is partly done too: the first thing on the admin page is "5 items overdue" and the list of names, so you know who to chase.
+
+## Update Log
+
+- 2026-12-06: Rechecked plans and the case study. The cost section drops "flat monthly prices" and adds AI credit usage; the Shelf Engine case is now marked as a Glide Classic build.
 
 ## References
 

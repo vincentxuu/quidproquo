@@ -75,13 +75,13 @@ Glide 產出 App「器材借用」，有四個頁籤：器材、借出、歸還�
 
 ## 成本
 
-方案與[上一篇](/posts/product/2026-11-12-no-code-event-signup-glide)相同（2026-11-12 介面顯示，每月固定價）：Basic 25 美元、Plus 50 美元、Pro 125 美元，最新價格以 [Glide 定價頁](https://www.glideapps.com/pricing)為準。
+方案與[上一篇](/posts/product/2026-11-12-no-code-event-signup-glide)相同：Basic 25 美元、Plus 50 美元、Pro 125 美元起，App 使用者不另計費，AI 建置與工作流程另耗 credits。最新價格以 [Glide 定價頁](https://www.glideapps.com/pricing)為準（2026-12-06 核對）。
 
 器材借用只給內部人員用，不需要公開 App，Basic 的「個人與團隊 App」就夠。每月 25 美元換一本不會漏記、隨時查得到逾期的借用簿，對經常出借器材的單位不算貴。
 
 ## 公開案例
 
-Glide 的[客戶故事](https://www.glideapps.com/customers/shelf-engine)提到，幫超市做訂貨預測的 Shelf Engine 用 Glide 和 Google Sheets 做了內部 App，給 25 人的外勤業務團隊記錄門市庫存，同時當作進出門市的打卡工具和路線圖。官方寫每年省下約 5 萬美元的人力與軟體成本。這是廠商撰寫的案例，數字是自述。
+Glide 的[客戶故事](https://www.glideapps.com/customers/shelf-engine)提到，幫超市做訂貨預測的 Shelf Engine 用當時的 Glide（現在的 Glide Classic）和 Google Sheets 做了內部 App。這個 App 給 25 人的外勤業務團隊記錄門市庫存，同時當作進出門市的打卡工具和路線圖。官方寫每年省下約 5 萬美元的人力與軟體成本。這是廠商撰寫的案例，數字是自述。
 
 Shelf Engine 追的是門市貨架上的商品，本篇追的是器材，但結構相同：一張品項表、一張異動紀錄表，加上一個在現場用手機更新的畫面。
 
@@ -90,6 +90,10 @@ Shelf Engine 追的是門市貨架上的商品，本篇追的是器材，但結�
 - **Glide**：器材數量從幾十到幾百件、借用頻繁、需要在現場用手機登記的團隊，例如社團、學校系所、攝影或活動公司。
 - **要先確認的事**：手機掃碼在你的條碼標籤上讀不讀得到；資料要不要回到試算表（Glide 匯入後不回寫 Excel，見[上一篇](/posts/product/2026-11-12-no-code-event-signup-glide)）。
 - 對照系列的三個原則：「系統先算」做到了，逾期天數、可借數量都自動算；「結論先給」也做到一部分，管理頁第一眼就是「逾期未還 5 件」和名單，知道該去追誰。
+
+## 更新紀錄
+
+- 2026-12-06：重新核對方案與案例。成本段刪掉「每月固定價」，補 AI credits 用量；Shelf Engine 案例註明用的是 Glide Classic。
 
 ## 參考資料
 

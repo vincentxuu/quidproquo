@@ -5,7 +5,7 @@ category: product
 type: guide
 tags: [low-code, glide, mobile, workflow-automation]
 lang: en
-tldr: "Upload an Excel file of events and registrations, write a four-point brief in Chinese, and in about 1.5 minutes Glide produces a mobile app with four pages (events, sign-up, check-in, stats): remaining spots count down automatically, full events can't be selected, and ticking attendees off calculates the attendance rate. The free plan can't publish; going live starts at US$25 per month."
+tldr: "Upload an Excel file of events and registrations, write a four-point brief in Chinese, and in about 1.5 minutes Glide produces a mobile app with four pages (events, sign-up, check-in, stats): remaining spots count down automatically, full events can't be selected, and ticking attendees off calculates the attendance rate. The free plan can't publish; a public sign-up form needs the Plus plan, from US$50 per month."
 description: "Part 4 of the No-Code Tools in Practice series covers sign-up and attendee-list tasks. It uses the new Glide to build sign-ups, capacity limits, on-site check-in, and attendance stats for community events, and notes how the AI generated the app, where the data lives, and the limits of the free plan."
 series:
   name: "No-Code Tools in Practice"
@@ -63,14 +63,14 @@ The mobile preview has a bottom navigation bar, so all four tabs are within thum
 
 The uploaded Excel file is **copied** into Glide's built-in tables, Events and Registrations, and the column names are changed to English (`event_date`, `capacity`, and so on). Sign-ups and check-ins made in the app after that are written only to Glide's tables. They are **not written back to the original Excel file**.
 
-Connect, in the top right, can generate a read-only or read-write connection so external tools can read this data. If your team is used to looking at the list in a spreadsheet, you'll need to handle syncing separately, or start from Google Sheets instead (according to the official docs, apps connected to Google Sheets are limited to 25,000 rows, and sync is only available on paid plans; see the [integration page](https://www.glideapps.com/data-sources/google-sheets)).
+Connect, in the top right, can generate a read-only or read-write connection so external tools can read this data. If your team is used to looking at the list in a spreadsheet, you'll need to handle syncing separately. GlideOS can also connect a Google Sheet through the integrations under Connect (see the [integration page](https://www.glideapps.com/data-sources/google-sheets)); I didn't test that this time.
 
 ## Where I got stuck
 
 | Issue | Impact | Workaround |
 |---|---|---|
 | On the free plan, clicking Publish shows "Upgrade to publish" | You can only preview in the editor; registrants never get a link | Upgrade for real use |
-| The Excel file is imported once and never written back | The spreadsheet and the app drift apart | Start from Google Sheets, or use Connect so external tools can read the data |
+| The Excel file is imported once and never written back | The spreadsheet and the app drift apart | Connect Google Sheets through Connect (not tested), or let external tools read Glide's tables |
 | Column names are changed to English | When editing the tables later, you have to map Chinese and English column names | Rename the columns back to Chinese on the data page |
 | Automatic reminders and the waitlist weren't built | The AI suggested them, but I didn't implement them | A next step could be asking the AI to add them, in Chinese |
 
@@ -78,20 +78,20 @@ I didn't hit any case where the AI misunderstood the brief. All four points were
 
 ## Cost
 
-The plan table that pops up when you click Publish (as shown in the interface on 2026-11-12; flat monthly prices, not per user):
+The plan table that pops up when you click Publish (as shown in the interface on 2026-11-12, checked against the pricing page on 2026-12-06). App users aren't billed, but AI building and workflows use up credits, which must be topped up when they run out:
 
 | Plan | Per month | Highlights |
 |---|---|---|
 | Free | Free | Build and preview apps, but can't publish |
 | Basic | US$25 | 100 credits, 2 published apps, 10 projects, 1 workflow |
-| Plus | US$50 | 250 credits, can publish public apps, 5 apps, 5 workflows, version history |
+| Plus | US$50 | 250 credits, can publish public apps, 5 apps, 5 workflows |
 | Pro | US$125 | 500 credits, 5 members, unlimited apps and workflows, daily backups |
 
 See the [Glide pricing page](https://www.glideapps.com/pricing) for current prices. A sign-up form that anyone can fill in needs a "public app", which starts at the Plus plan. For a community that runs a dozen or so events a year, US$50 a month has to be weighed against sticking with Google Forms and paper sign-in sheets.
 
 ## Public case study
 
-A Glide [customer story](https://www.glideapps.com/customers/tedx-lisboa) describes how TEDxLisboa, run entirely by volunteers, used Glide to build an event app. Attendees installed it by scanning a QR code at check-in, and it included the agenda, speaker bios, a venue map, and a way to message volunteers directly. Glide says 620 attendees logged in and the app took about 3 days to build. This is a vendor-written case study, and the figures are self-reported.
+A Glide [customer story](https://www.glideapps.com/customers/tedx-lisboa) describes how TEDxLisboa, run entirely by volunteers, used the Glide of the time (now Glide Classic) to build an event app in 2023. Attendees installed it by scanning a QR code at check-in, and it included the agenda, speaker bios, a venue map, and a way to message volunteers directly. Glide says 620 attendees logged in and the app took about 3 days to build. This is a vendor-written case study, and the figures are self-reported.
 
 That case is an "information app for attendees", while this post covers "sign-up and check-in". They are the before and after of the same event.
 
@@ -101,11 +101,16 @@ That case is an "information app for attendees", while this post covers "sign-up
 - **Not a fit**: teams whose data has to stay in their own spreadsheet, or who don't plan to pay; on the free plan only you can preview the app.
 - Against the series' three principles: "let the system calculate first" is done well, with remaining spots and attendance rates calculated automatically. "Give the conclusion first" is only half done: the stats page has numbers, but no prompts like "which event has low attendance".
 
+## Update Log
+
+- 2026-12-06: Rechecked plans and the case study. The tldr now says a public sign-up form needs the Plus plan; the cost section adds AI credit usage and drops "version history," which the pricing page no longer lists; the Google Sheets sentence now describes GlideOS's Connect integration and drops the row limit that belongs to Glide Classic; the TEDxLisboa case is now marked as a 2023 Glide Classic build.
+
 ## References
 
 - [Glide](https://www.glideapps.com/)
 - [Glide Pricing](https://www.glideapps.com/pricing)
 - [Glide Google Sheets Integration](https://www.glideapps.com/data-sources/google-sheets)
+- [Introducing GlideOS - Glide Community](https://community.glideapps.com/t/introducing-glideos/87253)
 - [TEDxLisboa Customer Story - Glide](https://www.glideapps.com/customers/tedx-lisboa)
 - [How to build a custom event attendee app using no-code - Glide Blog](https://www.glideapps.com/blog/event-attendee-app)
 - [No-Code Tools in Practice: Series Intro](/posts/product/2026-11-12-no-code-tools-series-intro-en)

@@ -100,12 +100,12 @@ Airtable 首頁左下的 Import 可以直接選 Microsoft Excel。上傳後會�
 
 ## 成本
 
-- **Glide**：免費方案能建、能預覽，不能發布；Basic 每月 25 美元起（2026-11-12 介面顯示），見 [Glide 定價頁](https://www.glideapps.com/pricing)。
+- **Glide**：免費方案能建、能預覽，不能發布；Basic 每月 25 美元起，AI 建置與工作流程另耗 credits，見 [Glide 定價頁](https://www.glideapps.com/pricing)（2026-12-06 核對）。
 - **Airtable**：免費方案每個 base 1,000 筆、每人每月 500 AI credits。這次用 Omni 建完整個介面，AI credits 面板仍顯示 500 available，看起來沒有扣，或還沒反映。點檢紀錄每週 24 筆，一年約 1,250 筆，會超過免費方案的 1,000 筆上限；正式用要升級或定期封存舊紀錄，見 [Airtable 定價頁](https://airtable.com/pricing)。
 
 ## 公開案例
 
-Glide 的[客戶故事](https://www.glideapps.com/customers/champion-industries)提到，在美國北卡羅來納州提供與維修商用洗碗機的 Champion Industries，用 Glide 取代手寫的出廠測試檢查表：每台機器依序號逐項檢查，結果都存起來，之後技師維修時可以查。官方寫已測試 370 台以上機器，比傳統開發省下 12 萬美元。這是廠商撰寫的案例，數字是自述。
+Glide 的[客戶故事](https://www.glideapps.com/customers/champion-industries)提到，在美國北卡羅來納州提供與維修商用洗碗機的 Champion Industries，用當時的 Glide（現在的 Glide Classic）取代手寫的出廠測試檢查表。每台機器依序號逐項檢查，結果都存起來，之後技師維修時可以查。官方寫已測試 370 台以上機器，比傳統開發省下 12 萬美元。這是廠商撰寫的案例，數字是自述。
 
 這個案例是「出廠品質檢查」，本篇是「門市定期點檢」，結構相同：一張檢查項目表、一張逐次紀錄表，加上一個在現場逐項勾選的畫面。
 
@@ -115,6 +115,10 @@ Glide 的[客戶故事](https://www.glideapps.com/customers/champion-industries)
 - **Airtable + Omni**：點檢資料還要跟其他表（設備清單、報修單）串在一起，或需要總覽頁直接給結論的團隊。
 - **不論選哪個**：先把資料表想清楚，尤其是「一次點檢」怎麼識別，再交給 AI。
 - 對照系列的三個原則：「系統先算」兩邊都做到；「結論先給」Airtable 這次做得比較完整，總覽頁第一眼就看得到哪家店要優先處理。
+
+## 更新紀錄
+
+- 2026-12-06：重新核對方案與案例。Glide 成本補 AI credits 用量；Champion Industries 案例註明用的是 Glide Classic。
 
 ## 參考資料
 

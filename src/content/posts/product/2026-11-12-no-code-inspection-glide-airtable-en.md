@@ -100,12 +100,12 @@ This is the first time in the series that two tools made the same mistake, and i
 
 ## Cost
 
-- **Glide**: the free plan lets you build and preview but not publish; Basic starts at US$25 per month (as shown in the interface on 2026-11-12). See the [Glide pricing page](https://www.glideapps.com/pricing).
+- **Glide**: the free plan lets you build and preview but not publish; Basic starts at US$25 per month, and AI building and workflows consume credits on top. See the [Glide pricing page](https://www.glideapps.com/pricing) (checked 2026-12-06).
 - **Airtable**: the free plan allows 1,000 records per base and 500 AI credits per person per month. After building the entire interface with Omni, the AI credits panel still showed 500 available, so it looks like nothing was deducted, or the deduction hadn't shown up yet. Inspection records run 24 a week, about 1,250 a year, which exceeds the free plan's 1,000-record limit; for real use you'd need to upgrade or archive old records regularly. See the [Airtable pricing page](https://airtable.com/pricing).
 
 ## Public case study
 
-A Glide [customer story](https://www.glideapps.com/customers/champion-industries) describes how Champion Industries, which supplies and services commercial dishwashers in North Carolina, used Glide to replace handwritten factory test checklists: each machine is checked item by item against its serial number, and the results are stored so technicians can look them up later during repairs. Glide says more than 370 machines have been tested and that it saved US$120,000 compared with traditional development. This is a vendor-written case study, and the figures are self-reported.
+A Glide [customer story](https://www.glideapps.com/customers/champion-industries) describes how Champion Industries, which supplies and services commercial dishwashers in North Carolina, used the Glide of the time (now Glide Classic) to replace handwritten factory test checklists. Each machine is checked item by item against its serial number, and the results are stored so technicians can look them up later during repairs. Glide says more than 370 machines have been tested and that it saved US$120,000 compared with traditional development. This is a vendor-written case study, and the figures are self-reported.
 
 That case is a "factory quality check", while this post covers "routine store inspections", but the structure is the same: a table of check items, a table of records for each inspection, and a screen for ticking items off one by one on site.
 
@@ -115,6 +115,10 @@ That case is a "factory quality check", while this post covers "routine store in
 - **Airtable + Omni**: teams whose inspection data also needs to connect to other tables (equipment lists, repair requests), or who want an overview page that gives the conclusion directly.
 - **Whichever you pick**: think the tables through before handing them to the AI, especially how a single inspection is identified.
 - Against the series' three principles: both tools manage "let the system calculate first". Airtable did "give the conclusion first" more fully this time: the overview page shows at first glance which store to deal with first.
+
+## Update Log
+
+- 2026-12-06: Rechecked plans and the case study. Glide's cost now notes AI credit usage; the Champion Industries case is now marked as a Glide Classic build.
 
 ## References
 
