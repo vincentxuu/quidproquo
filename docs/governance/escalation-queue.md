@@ -188,7 +188,8 @@
 - 為什麼現在不能做：Tier 2（deploy、`sync:prod`、production embedding 都會改正式環境並可能產生 Workers AI 費用），需要使用者明確同意。
 - 接手第一步：讀 `.work/rag-enterprise-p0-plan.md` 與 `src/pages/admin/rag.astro`，先記錄 production index counts，再依序 deploy → sync:prod → embed-sync → live eval；任一步失敗就停止，不翻其他 feature flag。
 
-## Q-010 本機 main 分支發現 8 個未推送的 commit（RAG 修復），與 origin/main 分歧
+## Q-010 ✅ 已結案（2026-12-06）：本機 main 分支發現 8 個未推送的 commit（RAG 修復），與 origin/main 分歧
+- 結案（2026-12-06）：`origin/backup/local-main-962d87c`（tip `962d87c`，含 4 個 `fix(rag)` commit）現在是 `origin/main` 的祖先——`git rev-list --left-right --count origin/main...origin/backup/local-main-962d87c` 回 `3468 0`，0 commit 只存在備份分支，等效 RAG 修復已在 main，不需 cherry-pick 或手動搬移。本機 `main` 已與 `origin/main` 對齊、工作區乾淨。
 - 登錄：2026-08-17（來源：daily-digest-report routine 執行時的環境檢查）
 - 做什麼：這次自動化 session 啟動時，本機 `main` 分支停在 `962d87c`，比 `origin/main`（`d724cc9`）少 61 個 commit、但多出 8 個從未出現在 origin 歷史裡的本機 commit（`d1d709 2` 之後分岔）。其中 4 個是 `fix(rag)` 系列（統一繁中輸出、embedding batch 自動拆分、可抽換多語 embedding provider、知識庫檢索可靠性），時間戳記 2026-08-16 16:33,內容看起來正是 Q-009（RAG P0 production rollout）提到的那批程式碼；另外 4 個是較早的 Daily Digest 系統建置、post-update skill 調整、搜尋/相關文章修復 commit。這些內容目前只存在於本 session 建立的備份分支 `backup/local-main-962d87c`（未推送到 origin），origin 上的 main 已經被其他 session 用不同的 commit 走完全平行的 61 步（含目前線上的 Daily Digest pipeline），且看起來從未 merge 回這 8 個 commit。
 - 為什麼現在不能做：Tier 2/3 邊界——不確定這 4 個 RAG commit 是否已經用別的方式（不同 commit hash、其他 session）重做過並存在於 origin，也不確定这批程式碼現在 apply 到當前 origin/main 樹上是否還乾淨（畢竟已經過了 61 個 commit）。貿然 cherry-pick 或強推有蓋掉他人工作或造成衝突的風險，需要人確認這批 RAG 修復是否還需要、以及要 rebase 還是重寫。
@@ -223,7 +224,9 @@
 - 為什麼現在不能做：這批檔案沒有經過 `post-review` / `post-verify`，也不知道是不是另一個並行 session 還在寫的半成品（mtime 集中在同一分鐘，像是一次性寫入而非逐步累積）。daily-digest-tool routine 的職責只是產出當日工具推薦文，沒有 mandate 去審查、發布或刪除別的 category 的草稿。測試日報那篇更不該直接 commit（會把測試內容發布上站）。
 - 接手第一步：先確認有沒有其他 session 正在處理這 4 篇非測試草稿（問使用者，或查有沒有對應的 `.work/` 計畫檔）；若確認是完成品且無人在寫，對 Claude Certified Architect 與 Hermes Agent 兩組稿跑 `post-review` + `post-verify` 再決定是否收錄；`2026-08-16-ai-agent-daily.md` 測試檔案建議直接刪除或移出 `src/content/posts/`，不要 commit。
 
-## Q-014 GitHub `main` 疑似被 force-push 改寫，遺失 105 個 commit（72 篇文章 + 3 個已合併 PR）
+## Q-014 ✅ 已結案（2026-12-06）：GitHub `main` 疑似被 force-push 改寫，遺失 105 個 commit（72 篇文章 + 3 個已合併 PR）
+- 結案（2026-12-06）：備份分支上的內容已全部回流。`git merge-base origin/main origin/backup/main-pre-rewrite-20260825` 就是備份 tip `3773ce7`，`git rev-list --left-right --count` 為 `3060 0`（0 commit 只存在備份分支）；`origin/backup/local-main-962d87c` 同樣是 `origin/main` 祖先（`3468 0`）。PR #147／#148／#154 的 merge commit（`2d14a75`／`2505065`／`4f288bb`）逐一用 `git merge-base --is-ancestor` 驗證全部回傳 0，不再是「已合併但不在 main 歷史裡」。72 篇文章與 4 個 RAG 修復都已在 main，不需 cherry-pick；本機 `main` 與 `origin/main` 同步、工作區乾淨。
+- 剩餘風險：main 仍未設 branch protection（`gh api repos/vincentxuu/quidproquo/branches/main/protection` 回 404 `Branch not protected`），force-push 仍可能再發生。repo 內沒有任何 force push 腳本，因此「只擋 force push／刪除、不要求 PR」不會影響 daily-digest 直推流程；使用者 2026-12-06 決定先不改 GitHub 設定，此風險另案處理。
 - 登錄：2026-08-25（來源：daily-digest-ai-interview routine 執行前 `git pull` 發現 `main -> origin/main` 為 forced update）
 - 做什麼：本 session container 本地 `main` 分支（tip `3773ce7`）與目前 GitHub `origin/main`（tip 已推進到 `611c16c`）在 commit `2aebd010`（約 2026-08-21）之後完全分岔：
   - 本地獨有 105 個 commit（2026-08-21 12:21 ～ 2026-08-24 01:52），其中 72 個是 `post(...)` 文章 commit，含三個已合併 PR 的 merge commit：**#147**、**#148**（`feature/ai-degree-programs-followup-research`）、**#154**（`bugfix/global-course-series-order`，10 commits、587 檔、+171431/-7737）。

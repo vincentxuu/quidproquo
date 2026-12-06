@@ -1,6 +1,7 @@
 # quidproquo progress
 Last updated: 2026-12-06
 - **島島 Skills 開發流程介紹 2026-12-06 上線**：ai/2026-12-02-daodao-skills-development-workflow 中英 draft 改 false；審稿紀錄 .work/reviews/2026-12-02-daodao-skills-development-workflow.md（含 12/05 修訂覆核與 12/06 上線註記）。
+- **main 歷史事故結案 2026-12-06**：Q-010／Q-014 查證完畢，兩個 backup 分支（`main-pre-rewrite-20260825`、`local-main-962d87c`）與 PR #147／#148／#154 merge commit 全是 origin/main 祖先，72 篇文章與 4 個 RAG commit 已回流，本機 main 與 origin 同步、工作區乾淨；main 仍無 branch protection，使用者決定先不改 GitHub 設定，另案。CI workflow `OUTCOME_FILE` 修正（`6b2918a24`）已推送，完整 verify 全綠（僅 course-videos 既有 WARN）。
 - **無程式碼工具實戰系列 2026-12-06 上線**：post/no-code-tools-series 分支 7 篇中英（product/2026-11-12-no-code-*）合進 main，emoji 改 shortcode。待辦：系列未登錄 series.ts（走 fallback slug，系列頁中英切換接不起來）；登錄需先跑 series-curriculum-design 產規劃表並由使用者確認。
 - **各國影劇導讀（world-tv-drama-guide，2026-11-30）**：0–21 全部寫完，中英都已提交（只在分支、未部署；總覽地圖 0–21 已連結）。部署屬 Tier 2，等使用者明確要求。
 - **讀者分析（feat/site-analytics PR，2026-12-01）**：GA4、Clarity、PostHog 前台腳本＋後台 `/admin/settings/site/analytics`（CF／GA／PostHog 摘要、Clarity 每日快照、每篇文章合併表）。全部 flag 預設關、帳號未建；站主決定不放同意橫幅。開法見 `docs/product/analytics/analytics-setup.md`。未本機驗證（build／頁面／API 呼叫），以 CI 與上線後實測為準。
