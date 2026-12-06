@@ -18,7 +18,7 @@ series:
 
 ### 1. Anthropic completes its IPO, lists on Nasdaq on 11/18
 
-Anthropic's updated filing priced 825 million Class A shares at $70–78 each, with pricing on 11/18 followed by listing on Nasdaq under ticker ANT. This is the clearest landscape-level event of the week — a frontier model lab moved from private valuations to a publicly traded instrument, which means its R&D pace, pricing strategy, and security incidents (a supply-chain credential leak happened this same week, coincidentally) now face real-time public-market pricing reactions, not just the next private funding round's negotiation. ([source](https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html))
+Anthropic priced its IPO at $83 a share on 11/18 — above the $70–78 range it had marketed in its 11/10 roadshow — and upsized the offering from 825 million to 980 million shares, then began trading on Nasdaq under ticker ANT on 11/19. This is the clearest landscape-level event of the week — a frontier model lab moved from private valuations to a publicly traded instrument, which means its R&D pace, pricing strategy, and security incidents (a supply-chain credential leak happened this same week, coincidentally) now face real-time public-market pricing reactions, not just the next private funding round's negotiation. ([source](https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html); price and share count updated per [Anthropic's official announcement](https://www.anthropic.com/news/anthropic-prices-initial-public-offering), see correction note at the end)
 
 ### 2. Unattended autonomous attack agents go from theoretical to independently confirmed by three separate parties
 
@@ -121,9 +121,14 @@ The implication for enterprise adoption in Taiwan: if your product runs high-vol
 
 My biggest cognitive update this week is that agent security is moving from a statistical, theoretical risk to a repeatable production attack chain. I used to think cases like exploit_agent, ARTEX, and Cairn were still isolated incidents. After reading Google's, Amazon's, and Unit 42's independent confirmations in the same week, I now see autonomous exploitation isn't a proof of concept anymore — it's production tooling the FBI is publicly warning is recurring in real intrusions. The implication for teams anywhere: when assessing exposed AI infrastructure (gateways like LiteLLM or Dify), don't just ask "can this be jailbroken" — assume an automated scanning loop is already hunting for your keys, and make sure your patching and key-rotation speed keeps up with the pace of attack automation.
 
+## Correction
+
+- 2026-12-06: Item 1 originally said Anthropic "priced 825 million Class A shares at $70–78 each" on 11/18. That was the 11/10 roadshow's marketed range, not the final price. Anthropic actually priced at $83/share with an upsized 980 million shares on 11/18, and began trading on Nasdaq on 11/19, closing up 17.1% on day one. Caught while fact-checking the [AI Agent Monthly Report, November 2026](/posts/daily/2026-12-06-ai-agent-monthly-2026-11-en). Source: [Anthropic's official announcement](https://www.anthropic.com/news/anthropic-prices-initial-public-offering).
+
 ## References
 
 - Watchlist comparison baseline: `src/data/agent-watchlist.json`
+- [Anthropic prices initial public offering — official announcement](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
 - [Anthropic IPO: What We Know — Yahoo Finance](https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html)
 - [Google Cloud Blog: exploit_agent threat intelligence report](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/)
 - [AWS Security Blog: ARTEX AI agent operational logs](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/)

@@ -18,7 +18,7 @@ series:
 
 ### 1. Anthropic 完成 IPO，11/18 在 Nasdaq 掛牌
 
-Anthropic 更新申報文件，以每股 $70–78 出售 8.25 億股 Class A 股票，11/18 定價後在 Nasdaq 掛牌（代號 ANT）。這是本週最清楚的生態格局事件——前沿模型公司從私募估值轉成公開市場標的，意味著它的研發節奏、定價策略與資安事故（本週恰好也發生供應鏈憑證洩露）此後都要面對公開市場的即時定價反應，而不只是私募輪的下一輪談判。（[來源](https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html)）
+Anthropic 11/18 將 IPO 定價在每股 83 美元，高於 11/10 roadshow 擬定的 70–78 美元區間，發行量也從原計畫的 8.25 億股上修到 9.8 億股，11/19 在 Nasdaq 開始交易（代號 ANT）。這是本週最清楚的生態格局事件——前沿模型公司從私募估值轉成公開市場標的，意味著它的研發節奏、定價策略與資安事故（本週恰好也發生供應鏈憑證洩露）此後都要面對公開市場的即時定價反應，而不只是私募輪的下一輪談判。（[來源](https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html)；定價與股數已依 [Anthropic 官方公告](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) 更新，見文末更新紀錄）
 
 ### 2. 無人介入的自主攻擊代理，從理論案例變成三方獨立證實的常態
 
@@ -121,9 +121,14 @@ OpenAI 官方 deprecations 頁面列出 gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-
 
 這週最大的認知差是「agent 安全問題正在從統計上的理論風險，變成生產線上可重複的攻擊鏈」。以前覺得 exploit_agent、ARTEX、Cairn 這類自主攻擊案例還是零星個案，這週看完 Google、Amazon、Unit 42 三方各自獨立證實後才意識到，自主漏洞利用已經不是論文裡的概念驗證，而是 FBI 公開示警正在真實入侵事件中反覆出現的生產工具。對台灣團隊的啟示是：評估對外曝露的 AI 基礎設施（LiteLLM、Dify 這類閘道）時，不該只問「會不會被越獄」，要假設已經有自動化掃描迴圈在找你的金鑰，補丁與金鑰輪替的速度要跟上攻擊自動化的速度。
 
+## 更新紀錄
+
+- 2026-12-06：更正：第 1 則原寫「以每股 $70–78 出售 8.25 億股，11/18 定價」，這是 11/10 roadshow 的擬定區間，不是最終定價。Anthropic 實際在 11/18 以每股 83 美元定價、發行量上修到 9.8 億股，11/19 在 Nasdaq 掛牌，首日收漲 17.1%。更正於 [AI Agent 月報 2026 年 11 月](/posts/daily/2026-12-06-ai-agent-monthly-2026-11) 查證時發現，來源：[Anthropic 官方公告](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)。
+
 ## 參考資料
 
 - Watchlist 比對基準：`src/data/agent-watchlist.json`
+- [Anthropic prices initial public offering — Anthropic 官方公告](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
 - [Anthropic IPO: What We Know — Yahoo Finance](https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html)
 - [Google Cloud Blog：exploit_agent 威脅情報報告](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/)
 - [AWS Security Blog：ARTEX AI agent 作戰紀錄](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/)
