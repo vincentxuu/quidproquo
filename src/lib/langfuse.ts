@@ -5,6 +5,8 @@ interface LangfuseEnv {
   LANGFUSE_SECRET_KEY?: string
   LANGFUSE_HOST?: string
   LANGFUSE_BASE_URL?: string
+  /** production | preview: tells the two apart inside one gatelane project. */
+  LANGFUSE_TRACING_ENVIRONMENT?: string
 }
 
 const DEFAULT_HOST = 'https://cloud.langfuse.com'
@@ -22,6 +24,7 @@ function getConfig() {
     publicKey: e.LANGFUSE_PUBLIC_KEY ?? '',
     secretKey: e.LANGFUSE_SECRET_KEY ?? '',
     host: normalizeHost(e.LANGFUSE_HOST ?? e.LANGFUSE_BASE_URL ?? DEFAULT_HOST),
+    environment: e.LANGFUSE_TRACING_ENVIRONMENT || undefined,
   }
 }
 
@@ -32,7 +35,9 @@ export function getLangfuseHost(): string {
 export function buildLangfuseTraceUrl(traceId: string): string {
   if (!traceId.trim()) return ''
   const base = getLangfuseHost().replace(/\/$/, '')
-  return `${base}/traces/${encodeURIComponent(traceId)}`
+  // Langfuse serves /traces/<id>; the gatelane dashboard uses hash routes.
+  if (new URL(base).hostname.endsWith('langfuse.com')) return `${base}/traces/${encodeURIComponent(traceId)}`
+  return `${base}/#trace/${encodeURIComponent(traceId)}`
 }
 
 function sleep(ms: number): Promise<void> {
@@ -112,6 +117,7 @@ export async function createTrace(opts: TraceOptions): Promise<void> {
     userId: opts.userId,
     input: opts.input,
     metadata: opts.metadata,
+    environment: getConfig().environment,
     timestamp: new Date().toISOString(),
   })
 }
@@ -137,11 +143,12 @@ export async function createSpan(opts: SpanOptions): Promise<void> {
     startTime: opts.startTime ?? new Date().toISOString(),
     endTime: opts.endTime,
     metadata: opts.metadata,
+    environment: getConfig().environment,
   })
 }
 
 export async function updateTrace(id: string, updates: { output?: unknown; metadata?: Record<string, unknown> }): Promise<void> {
-  await post('/api/public/traces', { id, ...updates })
+  await post('/api/public/traces', { id, ...updates, environment: getConfig().environment })
 }
 
 export async function scoreTrace(traceId: string, name: string, value: number): Promise<void> {

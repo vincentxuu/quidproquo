@@ -15,7 +15,8 @@
 	],
 	"compatibility_flags": [
 		"nodejs_compat",
-		"durable_object_io_tasks_prevent_eviction"
+		"durable_object_io_tasks_prevent_eviction",
+		"global_fetch_strictly_public"
 	],
 	"durable_objects": {
 		"bindings": [
@@ -101,6 +102,7 @@
 		"ACCESS_AUD": "846b1252c532e2a7b52fbb8097b40b65eaa0c34203fb1d8188d754b5fd44d0fa",
 		"ACCESS_TEAM_DOMAIN": "https://nobodyclimb.cloudflareaccess.com",
 		"LLM_PROVIDER": "cloudflare",
+		"LANGFUSE_TRACING_ENVIRONMENT": "production",
 		"AGENT_OS_ENABLED": "true",
 		"AGENT_OS_PLANNER": "true",
 		"AGENT_OS_RESEARCH": "true",
@@ -205,6 +207,9 @@
 		"preview": {
 			"name": "quidproquo-preview",
 			"routes": [],
+			"vars": {
+				"LANGFUSE_TRACING_ENVIRONMENT": "preview"
+			},
 			"triggers": {
 				"crons": []
 			},
