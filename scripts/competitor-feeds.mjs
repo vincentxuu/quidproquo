@@ -228,6 +228,16 @@ export function tierOf(source, tiers) {
   return '';
 }
 
+/** 發佈類 signals 提到、但 official-domains.json 沒列的公司（不算問題，只提示要補表）。 */
+export function unlistedReleaseCompanies(signals, tiers) {
+  const out = new Set();
+  for (const s of signals) {
+    if (!OFFICIAL_SOURCE_CATEGORIES.has(s.category)) continue;
+    for (const c of s.companies ?? []) if (!tiers.official?.has(c)) out.add(c);
+  }
+  return [...out].sort();
+}
+
 export function checkSources(signals, tiers) {
   const problems = [];
   for (const s of signals) {
@@ -427,7 +437,10 @@ function checkSourcesCmd(args) {
   const tiers = loadTiers();
   let total = 0;
   for (const date of dates) {
-    const problems = checkSources(readSignals(date), tiers);
+    const signals = readSignals(date);
+    const problems = checkSources(signals, tiers);
+    const unlisted = unlistedReleaseCompanies(signals, tiers);
+    if (unlisted.length && !since) console.log(`check-sources ${date}: 官方網域待補（不擋）：${unlisted.join('、')}`);
     total += problems.length;
     if (!problems.length) { if (!since) console.log(`check-sources ${date}: ✅ 無問題`); continue; }
     console.log(`check-sources ${date}: ${problems.length} 個問題`);

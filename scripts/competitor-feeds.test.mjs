@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { checkSources, clusterUnmatched, isOfficialUrl, matchSignal, normalizeUrl, parseFeed, parseOpenTrends, similarity, splitLinks, tierOf } from './competitor-feeds.mjs';
+import { checkSources, clusterUnmatched, isOfficialUrl, unlistedReleaseCompanies, matchSignal, normalizeUrl, parseFeed, parseOpenTrends, similarity, splitLinks, tierOf } from './competitor-feeds.mjs';
 
 test('parseFeed reads RSS items and the first external link in description', () => {
   const xml = `<rss><channel>
@@ -99,4 +99,13 @@ test('checkSources requires official domains for release categories only', () =>
     { id: 'd', title: 't', source: 'the-decoder', sourceUrl: 'https://the-decoder.com/x', category: 'model-release', companies: ['unknown-co'] },
   ], t);
   assert.deepEqual(p.map(x => `${x.id}:${x.kind}`), ['a:non-official-release']);
+});
+
+test('unlistedReleaseCompanies lists release-category companies missing from the domain table', () => {
+  const t = { ...tiers, official: new Map([['openai', ['openai.com']]]) };
+  assert.deepEqual(unlistedReleaseCompanies([
+    { category: 'model-release', companies: ['openai', 'zeta-lab'] },
+    { category: 'vendor-update', companies: ['other-co'] },
+    { category: 'pricing-change', companies: ['alpha-co'] },
+  ], t), ['alpha-co', 'zeta-lab']);
 });
