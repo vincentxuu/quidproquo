@@ -29,6 +29,10 @@ cat src/data/agent-watchlist.json | jq '.companies | length'
 # Step 4: 讀 schema（確認 JSON 結構和 category 枚舉）
 cat src/data/daily-signals/schema.ts
 
+# Step 4.5: 收集參考源快照（17 個競品／參考源的 RSS 與 API，約 30 秒）
+#   寫 .work/competitor-feeds/${TODAY}.jsonl 與 .status.json；有 ✗ 的來源照常繼續，記進 Step 9 daily-log
+node scripts/competitor-feeds.mjs collect --date "${TODAY}"
+
 # Step 5: 執行「搜尋方法」逐個來源掃描（第二層開始前先讀 references/official-blog-urls.md）
 # Step 6: 執行「信號處理」過濾、分類、交叉驗證
 # Step 7: 寫入 JSON（動筆前先讀 references/output-example.md）
@@ -38,6 +42,7 @@ echo "${TODAY}: $(jq -r '[.signals[].sourceUrl] | join(", ")' src/data/daily-sig
 # Step 9: 有例外（toolDegradation、來源掛掉）才寫 .work/daily-log/${TODAY}/daily-digest-signals.md；不碰 progress.txt（見 daily-digest-common E3）
 # Step 10: 提交（含 push 失敗 retry）
 git add src/data/daily-signals/${TODAY}.json src/data/daily-signals/seen-signal-urls.txt
+git add .work/competitor-feeds/${TODAY}.jsonl .work/competitor-feeds/${TODAY}.status.json .work/competitor-feeds/${TODAY}.compare.md 2>/dev/null || true
 [ -f ".work/daily-log/${TODAY}/daily-digest-signals.md" ] && git add ".work/daily-log/${TODAY}/daily-digest-signals.md"
 git commit -m "chore(daily): signals ${TODAY}"
 git push origin main || { git pull --rebase origin main && git push origin main; }
@@ -228,10 +233,37 @@ max_results: 5 each
 
 ### Step 6e：交叉驗證
 
-掃描所有信號，找出描述**同一事件**的信號（不同來源報導同一件事）：
-- 若 2+ 個獨立來源報導同一事件 → `crossValidated: true`，`crossValidationSources: ["source2", "source3"]`
-- 若只有 1 個來源 → `crossValidated: false`
-- **社群來源（Reddit/HN）不算獨立來源**——即使 HN 和 Reddit 都在討論，也只算 1 個社群來源
+**先找一手來源。** 每則信號都要追到發出這件事的源頭：官方 blog、新聞稿、模型卡、監管文件、論文。找到就把 `source`／`sourceUrl` 換成一手來源，原本搜到的報導可放進 `crossValidationSources`。發佈、募資、價格這類本來就該有官方公告的事件，找不到一手來源就不收，或 relevance 降到 0.7 以下並在 summary 寫「據 X 報導，未見官方公告」。外洩、訴訟、內部消息這類靠報導的事件，至少要一家有編輯台的媒體原始報導。
+
+**來源分級**（名單在 `scripts/config/news-source-tiers.json`）：
+
+| 級 | 是什麼 | 能當主來源 | 能當佐證 |
+|---|---|---|---|
+| A | 官方、監管機關、論文、模型卡 | 是 | 是 |
+| B | 有自己編輯台、會自己採訪或查證的媒體 | 是 | 是 |
+| C | 聚合站、SEO 站、轉載站、廠商行銷頁 | 否 | 否 |
+| community | X、Reddit、HN、LinkedIn、Instagram、YouTube、Medium | 否（官方帳號本人發的公告除外，算 A） | 否 |
+
+- `crossValidated: true` 的條件：除了主來源之外，至少 1 個 A 或 B 級來源，且這個來源不是轉述主來源（同一篇新聞稿的轉載不算）。
+- `crossValidationSources` 只放 A／B 級。C 級、社群一律不放。
+- 名單沒列到的來源由你判斷，判不出來就當 C。看到新的 C 級來源，加進 `news-source-tiers.json` 的 `c` 陣列，同一個 commit 送出。
+
+**比對參考源**（Step 7 寫完 JSON 之後跑）：
+
+```bash
+node scripts/competitor-feeds.mjs compare --date "${TODAY}"        # 寫 .work/competitor-feeds/${TODAY}.compare.md
+node scripts/competitor-feeds.mjs check-sources --date "${TODAY}"  # 列出 C 級主來源與假佐證
+```
+
+讀 `compare.md`，依序處理：
+
+1. **「先重查」節**：主來源是 C 級或社群、而且沒有任何參考源提到的訊號。逐則找一手來源；找不到就移除。
+2. **「漏報候選」節**：2 個以上參考源都提到、我們當天與前兩天都沒收的事件。逐條判斷是真的漏了（照 Step 6a–6d 評估後補進來，來源用一手，不要用參考源的頁面）還是刻意不收（不符範圍、舊聞），兩種都不用寫理由進 JSON。
+3. **數字或日期和參考源對不上**：回一手來源確認，不要以多數決改數字。
+
+參考源只用來發現漏報和觸發重查，**永遠不當事實來源，也不算佐證**：它們彼此轉載，十家都寫一樣也不代表是真的。比對只看網址和標題用詞，跨語言同一事件常比不到，「無命中」不代表錯。
+
+改完 JSON 重跑 `check-sources`，要 0 問題才進 Step 8。快照若因網路全失敗（`.status.json` 全部 `ok: false`），跳過比對、照舊做來源分級，並在 daily-log 記 `toolDegradation: competitor-feeds 全部無法連線`。
 
 ### Step 6f：篩選最終 30-50 則
 
@@ -315,6 +347,8 @@ node -e "const cats=new Set(['vendor-update','model-release','pricing-change','b
 任何一項失敗就修改 JSON 後重跑，不可跳過。
 
 額外人工檢查：
+- [ ] `node scripts/competitor-feeds.mjs check-sources --date "${TODAY}"` 0 問題
+- [ ] `compare.md` 的「先重查」逐則處理過，「漏報候選」逐條看過
 - [ ] 社群來源（HN/Reddit）不算獨立來源做交叉驗證
 - [ ] 中文來源涉及具體數字的信號，已嘗試用英文來源交叉驗證
 - [ ] `companies` slug 與 watchlist 一致（不是自己編的 slug）
@@ -322,5 +356,5 @@ node -e "const cats=new Set(['vendor-update','model-release','pricing-change','b
 - [ ] `seen-signal-urls.txt` 已追加本次所有 URL
 - [ ] 全球區域矩陣 8 組皆已實際查詢；以色列歸中東、澳洲／紐西蘭歸大洋洲，0 筆區域是查無合格事件而非漏搜
 - [ ] `region-news` 沒有只集中在東亞；若最終仍只有 1-2 個宏觀區域，已重新檢查其他區域候選的日期、來源與排除理由
-- [ ] commit 包含 JSON + seen-signal-urls.txt 兩個檔案
+- [ ] commit 包含 JSON + seen-signal-urls.txt，以及 `.work/competitor-feeds/${TODAY}.*` 三個快照檔
 - [ ] commit message 是 `chore(daily): signals ${TODAY}`（不是 `post(daily)`）

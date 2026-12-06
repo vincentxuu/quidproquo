@@ -1,0 +1,177 @@
+{
+  "$comment": "AI 日報參考源。用途是漏報偵測、事實不一致警示、選題分布對照，不當事實來源。選源依據見 .work/research/ai-daily-digest-competitors/matrix.md。role: fact = 會標或連回一手來源，可用來觸發重查；coverage = 只拿來比選題。",
+  "feeds": [
+    {
+      "id": "opentrends",
+      "name": "OpenTrends",
+      "region": "global",
+      "lang": "en",
+      "role": "fact",
+      "kind": "opentrends",
+      "url": "https://api.opentrends.io/api/stories/top?topics=ai&window=24h&limit=50"
+    },
+    {
+      "id": "opentrends-cn",
+      "name": "OpenTrends（cn）",
+      "region": "china",
+      "lang": "en",
+      "role": "fact",
+      "kind": "opentrends",
+      "url": "https://api.opentrends.io/api/stories/top?topics=cn&window=24h&limit=30"
+    },
+    {
+      "id": "techmeme",
+      "name": "Techmeme",
+      "region": "us",
+      "lang": "en",
+      "role": "fact",
+      "kind": "rss",
+      "url": "https://www.techmeme.com/feed.xml",
+      "keyword": "\\b(AI|A\\.I\\.|LLM|GPT|OpenAI|Anthropic|Claude|Gemini|DeepMind|Nvidia|agent|chatbot|model|Mistral|xAI|Grok|Llama|Meta AI|Copilot|Perplexity)\\b"
+    },
+    {
+      "id": "tldr-ai",
+      "name": "TLDR AI",
+      "region": "us",
+      "lang": "en",
+      "role": "coverage",
+      "kind": "rss",
+      "url": "https://tldr.tech/api/rss/ai",
+      "split": "page-links",
+      "selfHosts": [
+        "tldr.tech"
+      ]
+    },
+    {
+      "id": "the-neuron",
+      "name": "The Neuron",
+      "region": "us",
+      "lang": "en",
+      "role": "coverage",
+      "kind": "rss",
+      "url": "https://rss.beehiiv.com/feeds/N4eCstxvgX.xml",
+      "split": "links",
+      "selfHosts": [
+        "theneuron.ai",
+        "theneurondaily.com",
+        "av.vc"
+      ]
+    },
+    {
+      "id": "latent-ainews",
+      "name": "Latent Space AINews",
+      "region": "us",
+      "lang": "en",
+      "role": "coverage",
+      "kind": "rss",
+      "url": "https://www.latent.space/feed",
+      "keyword": "\\[AINews\\]"
+    },
+    {
+      "id": "juya",
+      "name": "橘鴉 AI 早報",
+      "region": "china",
+      "lang": "zh-CN",
+      "role": "fact",
+      "kind": "rss",
+      "url": "https://daily.juya.uk/rss.xml",
+      "split": "links",
+      "selfHosts": [
+        "juya.uk",
+        "decohack.com"
+      ]
+    },
+    {
+      "id": "luojinping",
+      "name": "AI 行業簡報（luojinping）",
+      "region": "china",
+      "lang": "zh-CN",
+      "role": "fact",
+      "kind": "rss",
+      "url": "https://luojinping.com/ai-daily/feed.xml"
+    },
+    {
+      "id": "ithome-ai",
+      "name": "iThome AI",
+      "region": "taiwan",
+      "lang": "zh-TW",
+      "role": "fact",
+      "kind": "rss",
+      "url": "https://www.ithome.com.tw/rss/ai"
+    },
+    {
+      "id": "itmedia-aiplus",
+      "name": "ITmedia AI+",
+      "region": "japan",
+      "lang": "ja",
+      "role": "coverage",
+      "kind": "rss",
+      "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+    },
+    {
+      "id": "zenn-sugawara",
+      "name": "Zenn sugawara_ai 每日 AI 新聞",
+      "region": "japan",
+      "lang": "ja",
+      "role": "coverage",
+      "kind": "rss",
+      "url": "https://zenn.dev/sugawara_ai/feed"
+    },
+    {
+      "id": "geeknews",
+      "name": "GeekNews",
+      "region": "korea",
+      "lang": "ko",
+      "role": "fact",
+      "kind": "rss",
+      "url": "https://news.hada.io/rss/news",
+      "keyword": "(AI|LLM|GPT|에이전트|인공지능|모델|Claude|Gemini|OpenAI|Anthropic)"
+    },
+    {
+      "id": "heise-ki",
+      "name": "heise KI",
+      "region": "europe",
+      "lang": "de",
+      "role": "fact",
+      "kind": "rss",
+      "url": "https://www.heise.de/thema/Kuenstliche-Intelligenz.xml"
+    },
+    {
+      "id": "the-decoder",
+      "name": "The Decoder",
+      "region": "europe",
+      "lang": "en",
+      "role": "fact",
+      "kind": "rss",
+      "url": "https://the-decoder.com/feed/"
+    },
+    {
+      "id": "middle-east-ai",
+      "name": "Middle East AI News",
+      "region": "middle-east",
+      "lang": "en",
+      "role": "coverage",
+      "kind": "rss",
+      "url": "https://middleeastainews.substack.com/feed"
+    },
+    {
+      "id": "africa-ai",
+      "name": "Africa AI News",
+      "region": "africa",
+      "lang": "en",
+      "role": "coverage",
+      "kind": "rss",
+      "url": "https://africaainews.com/feed"
+    },
+    {
+      "id": "the-ai-daily-in",
+      "name": "The AI Daily（India）",
+      "region": "india",
+      "lang": "en",
+      "role": "coverage",
+      "kind": "rss",
+      "url": "https://theaidaily.in/feed.xml",
+      "split": "links"
+    }
+  ]
+}

@@ -25,7 +25,7 @@
       "summary": "Anthropic 發佈 Agent SDK 2.0，原生支援 MCP 編排，可跨多個 MCP server 做 tool routing，並內建 session 記憶管理。",
       "relevance": 0.98,
       "crossValidated": true,
-      "crossValidationSources": ["techcrunch", "hn"]
+      "crossValidationSources": ["techcrunch", "the-verge"]
     },
     {
       "id": "sig-002",
