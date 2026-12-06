@@ -203,6 +203,7 @@ const FULL_STEPS = [
   // 原始稿不放 emoji（網站用 koboyo 圖示；寫 :globe: 這類 shortcode 或 ✓ ✗ ★）。code 區塊裡的不算。修法：pnpm emoji:fix <檔案>。
   ['no-emoji regression tests', 'pnpm exec tsx scripts/check-no-emoji.ts --self-test'],
   ['check:no-emoji', 'pnpm check:no-emoji'],
+  ['course-videos regression tests', 'node scripts/check-course-videos.mjs --self-test'],
   ['check:course-videos', 'pnpm check:course-videos'],
   ['check:seo-smoke', 'pnpm check:seo-smoke'],
   // 截圖比對不擋部署，但每個 compareScreenshot() 至少要有 -linux 基線，否則那組比對永遠紅、等於沒在審。
