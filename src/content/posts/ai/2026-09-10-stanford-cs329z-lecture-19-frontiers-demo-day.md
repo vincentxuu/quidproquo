@@ -149,7 +149,7 @@ Demo Day 是整門課的收尾：從第 1 堂的複合式系統，走到工具�
 - [官方課程／講次來源](https://cs329z.stanford.edu/)
 - [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
 
-查核日期：2026-11-28。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

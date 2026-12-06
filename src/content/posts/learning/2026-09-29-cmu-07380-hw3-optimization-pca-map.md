@@ -135,7 +135,7 @@ python3 autograder.py -q q1 --no-graphics
 
 - [CMU 07-380 Fall 2026 官方課表與教材](https://www.cs.cmu.edu/~07380/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 官方材料與讀取範圍
 

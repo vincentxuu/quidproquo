@@ -128,7 +128,7 @@ This article covers the Fall 2026 syllabus and assigned readings. A public lectu
 
 Neither the official site (the themodernsoftware.dev home page and its fall2025 page) nor the course GitHub assignments repo lists a lecture recording or YouTube link. The YouTube videos titled "Wk01-Wk07 - Stanford CS146S" appear to be two-host discussion-style summary episodes rather than lecture recordings, so they are not used here.
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Course and recording entries:
 

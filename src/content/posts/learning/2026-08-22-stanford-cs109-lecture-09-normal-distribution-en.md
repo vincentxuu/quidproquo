@@ -187,7 +187,7 @@ Official sources:
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 public playlist (different offering, supplementary)](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read the transcript of 2022 Lecture 10, "Normal Distribution" (about 75 minutes): it covers the Normal (Gaussian), standard deviation, Φ and the CDF, the Normal approximation to the binomial and continuity correction, matching this lecture. The transcript does not contain worksheet problems such as the submarine panel, which are not video content.
 

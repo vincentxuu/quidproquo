@@ -172,7 +172,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://stanford-cs161.github.io/winter2026/lectures/#lecture-4-median-and-selection)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

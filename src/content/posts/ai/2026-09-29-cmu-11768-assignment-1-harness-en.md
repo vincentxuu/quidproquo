@@ -224,7 +224,7 @@ Official sources:
 - [cmu-11-768-ai-agents — official course materials and recording index](https://www.cmu-agents.com/#/schedule)
 - [CMU AI Agents (Fall 2026) lecture playlist (CS Learn at Carnegie Mellon)](https://www.youtube.com/playlist?list=PLf0BEPn2BGr0)
 
-Checked on 2026-12-06.
+Checked on {{course-check}}.
 
 ## Update Log
 

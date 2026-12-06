@@ -64,7 +64,7 @@ title: Stanford CS109 I Random Variables and Expectation I 2022 I Lecture 6
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 公開播放清單（不同學期，補充教材）](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了 2022 Lecture 6「Random Variables and Expectation」字幕（約 68 分鐘）：影片講隨機變數、probability mass function、骰子與硬幣例子和期望值，對應官方題名；但字幕中沒有出現 binomial，而本文 worksheet agenda 與 binomial 式子段落以 binomial PMF 為主，影片未涵蓋這部分，已在說明中改為「部分對應」。
 

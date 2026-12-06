@@ -191,7 +191,7 @@ The paper's abstract lists two main findings: self-supervised ViT features expli
 
 ## Course video sources
 
-This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: 2026-12-06.
+This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): the video is Spring 2025 Lecture 12 (length 1:14:41; speaker Ehsan Adeli per the video description). The transcript covers pretext tasks (rotation, jigsaw, colorization), MAE, linear probing, contrastive learning, MoCo, CPC and DINO, matching the article's topic. It has no inpainting, no InfoNCE or SimCLR as spelled, and no multisensory/audio section, the last consistent with the article saying the slides have no dedicated multisensory section. The article's slide details follow the 2026 deck and were not compared item by item with this earlier-term recording.
 

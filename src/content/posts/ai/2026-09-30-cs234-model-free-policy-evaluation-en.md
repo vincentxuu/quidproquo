@@ -219,7 +219,7 @@ Course and recording entries:
 - [Stanford CS234 Spring 2024 YouTube playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [Official course / lecture source](https://web.stanford.edu/class/cs234/)
 
-The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: 2026-12-06.
+The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read the transcript of Spring 2024 Lecture 3, "Policy Evaluation" (about 62K characters): it covers Monte Carlo (first-visit) and TD policy evaluation, bias and variance, certainty equivalence, batch methods and the Mars rover/AB examples, matching this post. The quiz and page-level details here come from the 2026 slides and were not compared with the video.
 

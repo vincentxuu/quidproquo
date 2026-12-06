@@ -49,7 +49,7 @@ Course and recording entries:
 
 - [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/2026/index.html)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

@@ -203,7 +203,7 @@ TAICA 讓各校獨立評分，所以同一份作業在不同學校的份量不�
 - [官方課程與錄影入口](https://yangchihyuan.github.io/courses/GenerativeAI2025)
 - [YouTube 課程播放清單（Iveai - I've AI）](https://www.youtube.com/playlist?list=PL-eaXJVCzwbukEFU2k5vu_BlUqgVLsEnv)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

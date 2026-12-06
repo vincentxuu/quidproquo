@@ -289,7 +289,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://web.stanford.edu/class/cs234/)
 
-The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: 2026-12-06.
+The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read the transcript of Spring 2024 Lecture 2, "Tabular MDP Planning" (about 65K characters): it covers Markov reward processes, policy evaluation, policy iteration and monotonic improvement, value iteration and contraction, finite horizons and the Mars rover example, matching this post. The quiz-by-quiz and proof details here come from the 2026 slides and were not compared one by one with the video.
 

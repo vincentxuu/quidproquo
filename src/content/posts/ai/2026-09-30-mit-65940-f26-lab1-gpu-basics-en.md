@@ -146,7 +146,7 @@ Course and recording entries:
 
 - [mit-6-5940 Fall 2026 — official course page](https://hanlab.mit.edu/courses/2026-fall-65940)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

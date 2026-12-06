@@ -189,7 +189,7 @@ h ≤ 2 log₂(n + 1)
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-7-binary-search-trees-and-red-black-trees)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

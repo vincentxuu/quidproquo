@@ -107,7 +107,7 @@ MLE 只在候選 model family 裡找最能解釋資料的參數。若 coin flips
 
 - [CMU 07-280 Spring 2026 官方課表與教材](https://www.cs.cmu.edu/~07280-s26/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 官方材料與讀取範圍
 

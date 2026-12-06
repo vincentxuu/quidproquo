@@ -217,7 +217,7 @@ patch_size=1 代表 4×4 的 latent 切成 16 個 token，每個 token 是一個
 
 - [mit-6s184 — official course materials and recording index](https://diffusion.csail.mit.edu/2026/index.html)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

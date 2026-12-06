@@ -133,7 +133,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://web.stanford.edu/class/cs124/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

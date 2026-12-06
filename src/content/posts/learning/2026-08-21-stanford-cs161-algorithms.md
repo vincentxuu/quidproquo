@@ -183,7 +183,7 @@ Winter 2026 由 [Moses Charikar](https://profiles.stanford.edu/moses-charikar) �
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

@@ -199,7 +199,7 @@ Course and recording entries:
 - [Stanford CS234 Spring 2024 YouTube playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [Official course / lecture source](https://web.stanford.edu/class/cs234/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

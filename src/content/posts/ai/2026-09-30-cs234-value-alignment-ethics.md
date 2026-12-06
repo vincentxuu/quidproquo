@@ -198,7 +198,7 @@ title: 影片 16〈Value Alignment〉
 
 - [官方課程／講次來源](https://web.stanford.edu/class/cs234/)
 
-Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：2026-12-06。
+Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了兩支字幕：Lecture 15（約 74 分鐘，Emma Brunskill 與 Dan Webber）一開始是 DPO／RLHF 小測回顧與 AlphaZero 收尾，約 22% 之後 Dan Webber 講 value alignment（paperclip、意圖、偏好、最佳利益、道德與倫理），與本文主題大致相同，字幕裡沒有 sycophancy 這個詞；Lecture 16（約 70 分鐘）是最後一講，內容為課程回顧、小考討論與 RL 應用，不是 value alignment。已把 mm:ss 時間碼改成「約」值並移除 &t= 連結、「YouTube 章節」改為「字幕」，並更正「sycophancy 章節看不出來」的說法。
 

@@ -65,7 +65,7 @@ Course and recording entries:
 - [Official course and recording entry](https://cal-cs288.github.io/sp26/course_info/)
 - [CS288 Spring 2026 lecture recordings playlist (Berkeley sign-in required)](https://www.youtube.com/playlist?list=PLnocShPlK-Fv9YZIX7qdOyc2GJqnT3D-8)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

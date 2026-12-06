@@ -234,7 +234,7 @@ One thing you can do tonight: draw the computational graph for f(x, y, z) = (x +
 
 ## Course video sources
 
-This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: 2026-12-06.
+This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): the video is Spring 2025 Lecture 4 (length 1:16:46). The transcript covers sigmoid/ReLU activations, the neuron-and-brain analogy, a numpy example, computational graphs and local gradients, and Jacobians and matrix gradients, matching the article's topic. The article's slide details follow the 2026 deck and were not compared item by item with this earlier-term recording.
 

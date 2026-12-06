@@ -184,7 +184,7 @@ Each part marks what isn't available: the Canvas quizzes, classroom recordings, 
 
 ## Course video sources
 
-Official course and existing recording entries are linked below. A single public video matching this article has not been verified for embedding. Rechecked live on 2026-11-12: the official course page and the 50-video Spring 2023 playlist list per-lecture recordings; this article is a course-level guide that does not map to a single lecture, so only the entries are listed. See the per-lecture guides for the individual recordings. Checked: 2026-12-06.
+Official course and existing recording entries are linked below. A single public video matching this article has not been verified for embedding. Rechecked live on 2026-11-12: the official course page and the 50-video Spring 2023 playlist list per-lecture recordings; this article is a course-level guide that does not map to a single lecture, so only the entries are listed. See the per-lecture guides for the individual recordings. Checked: {{course-check}}.
 
 Course and recording entries:
 

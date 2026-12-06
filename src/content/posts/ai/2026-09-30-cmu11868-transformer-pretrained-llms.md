@@ -159,7 +159,7 @@ T5-11B 的 d_model 只有 1024，參數幾乎都堆在 FFN 的 65536 維。這�
 
 - [CMU 11-868 Spring 2026 官方課表與教材](https://llmsystem.github.io/llmsystem2026spring/docs/Syllabus/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

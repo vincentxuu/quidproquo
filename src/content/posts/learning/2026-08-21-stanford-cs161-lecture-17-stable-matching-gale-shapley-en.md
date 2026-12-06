@@ -87,7 +87,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://stanford-cs161.github.io/winter2026/lectures/#lecture-17-stable-matchings-and-gale-shapley)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

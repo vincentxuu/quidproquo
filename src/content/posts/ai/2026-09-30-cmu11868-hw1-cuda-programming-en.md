@@ -121,7 +121,7 @@ Official sources:
 
 - [CMU 11-868 Spring 2026 官方課表與教材](https://llmsystem.github.io/llmsystem2026spring/docs/Syllabus/)
 
-Checked on 2026-12-06.
+Checked on {{course-check}}.
 
 ## Update Log
 

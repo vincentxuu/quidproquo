@@ -112,7 +112,7 @@ title: Program in C — The Memory Unsafety Anthem
 
 Original videos: [Program in C — The Memory Unsafety Anthem](https://www.youtube.com/watch?v=G7LJC9vJluU)
 
-Rechecked live on 2026-11-09: the official Winter 2026 calendar says recordings are on Canvas / Panopto for enrolled students only, and opening the Canvas entry redirects to the Stanford sign-in page; no public YouTube, Stanford Online or OCW recording of the same term's lectures was found. The public slide text also does not let us confirm the video link, so the earlier description is kept as is. Checked: 2026-12-06.
+Rechecked live on 2026-11-09: the official Winter 2026 calendar says recordings are on Canvas / Panopto for enrolled students only, and opening the Canvas entry redirects to the Stanford sign-in page; no public YouTube, Stanford Online or OCW recording of the same term's lectures was found. The public slide text also does not let us confirm the video link, so the earlier description is kept as is. Checked: {{course-check}}.
 
 Video content not verified: this is a song-style video; I tried to get its transcript or lyrics but could not, so only the page title and uploader were confirmed. Nothing about the lyrics or content was checked, and this article draws no conclusion about the video content.
 

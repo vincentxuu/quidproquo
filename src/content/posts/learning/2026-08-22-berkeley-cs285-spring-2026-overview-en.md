@@ -66,7 +66,7 @@ Course and recording entries:
 - [Official course and recording entry](https://rail.eecs.berkeley.edu/deeprlcourse/)
 - [CS 185/285: Deep Reinforcement Learning (Spring 2026) — official RAIL YouTube playlist (27 videos)](https://www.youtube.com/playlist?list=PLKq1TCpsv3Y4)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): the transcript obtained reaches only the middle of the lecture (up to the learning-and-search part of the Bitter Lesson discussion); it covers the opening robot-grasping example, course logistics (prerequisites, homework, exam, final project), what RL is, how it differs from supervised learning on the IID assumption, applications, and Sutton's The Bitter Lesson, matching its role as an introductory supplement for this overview.
 

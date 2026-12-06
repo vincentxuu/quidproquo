@@ -205,7 +205,7 @@ Problem 2 和 Problem 3 是兩種不同的解法：一個讓模型能表達多�
 
 - [官方課程／講次來源](https://cs224r.stanford.edu/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

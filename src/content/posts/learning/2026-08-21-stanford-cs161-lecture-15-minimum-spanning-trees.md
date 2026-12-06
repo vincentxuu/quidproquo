@@ -142,7 +142,7 @@ Lecture 14 說 greedy choice 需要 exchange proof；Lecture 15 把它封裝成 
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-15-minimum-spanning-trees)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

@@ -132,6 +132,9 @@ node .agents/skills/post/scripts/check-course-titles.mjs src/content/posts/<cate
    - 狀態「已附影片」必須有 `youtube` 嵌入；有嵌入就必須標「已附影片」（「補充影片」例外）。
    - 中英版狀態與嵌入的影片必須一致。
    - 否定類狀態（未列、待確認、查核）若寫了查核日期，30 天內有效，過期就失敗，逼你回原始來源重查。
+   - **查核日期以課為單位。** 已登錄系列的課程文章，「課程影片來源」段落寫 `查核日期：{{course-check}}。`（英文 `Checked: {{course-check}}.`），建置時換成 `scripts/config/course-video-checks.json` 裡那門課的 `checkedAt`；檢查器也以這個日期判斷 30 天期限，過期一門課回報一次。新增課程文章照這樣寫；新課程先在登錄表加一筆（`names` 與 `series.ts` 的中英系列名稱一致，`sources` 列官方來源）。
+   - **重查一門課**：回登錄表 `sources` 與該課文章引用的來源即時重查，只改登錄表的 `checkedAt`。狀態真的改變的文章（錄影上架、支數變了、連結換了）才改內文並在 `## 更新紀錄` 記一行；狀態不變的文章不動，不寫「只更新查核日期」的紀錄。逐課結果寫進 `.work/research/course-videos-recheck-<日期>.md`。
+   - 已附影片的文章，查核日期記的是那支影片核對的日期，不受 30 天期限管，維持寫死的日期，不換成佔位符；不屬於已登錄系列的文章也維持寫死的日期。
    - `ai-course` 標籤的文章一定要有狀態行。
 3. **已逐講查證的系列，另登錄在 `scripts/config/course-videos.json`**（嚴格模式）：查到錄影填 11 碼 video ID，查過確定還沒有填 `null`，兩種都要更新 `checkedAt`；`null` 的查核 7 天內有效。新增課程文章時同步加一筆。
 4. **「對得上標題」不等於「內容核對過」。** 重查只比對影片 ID、標題、講次，並沒有看內容；文章若對影片內容下了判斷（影片講了什麼、講者說了什麼、時間碼表、`start:` 深連結），必須讀字幕核對，並在 `## 課程影片來源` 段落寫一行 `內容核對：已依字幕核對（日期）：<核對了什麼>。`（英文 `Content check: verified against the video transcript (date): …`）。`check:course-videos` 對含時間戳章節、時間碼表或 `start:` 深連結的文章強制要求這一行。

@@ -94,7 +94,7 @@ Backprop 計算 `∇θJ`；gradient descent 決定怎麼用它更新 `θ`。前�
 
 - [CMU 07-280 Spring 2026 官方課表與教材](https://www.cs.cmu.edu/~07280-s26/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 官方材料與讀取範圍
 

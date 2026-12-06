@@ -324,7 +324,7 @@ Course and recording entries:
 - [Official course / lecture source](https://cs329z.stanford.edu/)
 - [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
 
-Checked: 2026-11-28.
+Checked: {{course-check}}.
 
 ## References
 

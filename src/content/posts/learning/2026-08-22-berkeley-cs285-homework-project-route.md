@@ -56,7 +56,7 @@ series:
 - [官方課程與錄影入口](https://rail.eecs.berkeley.edu/deeprlcourse/)
 - [CS 185/285: Deep Reinforcement Learning (Spring 2026) — official RAIL YouTube playlist (27 videos)](https://www.youtube.com/playlist?list=PLKq1TCpsv3Y4)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

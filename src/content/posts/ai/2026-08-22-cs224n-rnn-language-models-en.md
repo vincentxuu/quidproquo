@@ -106,7 +106,7 @@ Course and recording entries:
 - [CS224N Spring 2024 public recordings (supplementary)](https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D)
 - [Official course / lecture source](https://web.stanford.edu/class/cs224n/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): what was checked is how the video topic relates to this article. This is Spring 2024 Lecture 5: the transcript covers neural-network add-ons, language models (including n-grams), RNNs and backpropagation through time (summing gradients over the repeated weight), and ends by promising to continue next time. It does not cover vanishing/exploding gradients, LSTM/GRU or machine translation (those come in later lectures), so the article's sections on those cannot be found in this video.
 

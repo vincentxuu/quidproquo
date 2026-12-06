@@ -89,7 +89,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://stanford-cs161.github.io/winter2026/lectures/#lecture-16-max-flow-and-the-ford-fulkerson-algorithm)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

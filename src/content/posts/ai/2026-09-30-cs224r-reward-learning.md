@@ -213,7 +213,7 @@ title: Spring 2025 Lecture 8: Reward Learning（YouTube，補充）
 
 - [官方課程／講次來源](https://cs224r.stanford.edu/)
 
-Spring 2026 當季講次錄影放在需 Stanford 登入的 Canvas／Panopto；公開 YouTube 播放清單是 Spring 2025。 查核日期：2026-12-06。
+Spring 2026 當季講次錄影放在需 Stanford 登入的 Canvas／Panopto；公開 YouTube 播放清單是 Spring 2025。 查核日期：{{course-check}}。
 
 ## 更新紀錄
 

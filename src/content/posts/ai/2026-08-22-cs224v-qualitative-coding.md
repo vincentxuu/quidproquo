@@ -145,7 +145,7 @@ title: CS224V Fall 2024 Lecture 14: Qualitative Coding 11 06 2024
 - [CS224V Fall 2024 公開播放清單（StanfordCSVideos，19 支）](https://www.youtube.com/playlist?list=PLYxk7xb0yXslcWlWqnNF5yx4Z8z10p6Zl)
 - [官方課程首頁（錄影在 Canvas）](https://cs224v.stanford.edu/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

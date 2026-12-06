@@ -65,7 +65,7 @@ A2 的 Transformer 與 A3 的 RAG 都可能產生費用。先用小資料、小�
 - [官方課程與錄影入口](https://cal-cs288.github.io/sp26/course_info/)
 - [CS288 Spring 2026 錄影播放清單（需 Berkeley 登入）](https://www.youtube.com/playlist?list=PLnocShPlK-Fv9YZIX7qdOyc2GJqnT3D-8)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

@@ -129,7 +129,7 @@ Schedule 上的下一講 Lec11（9/30）是 Approximate Inference：Likelihood w
 
 - [CMU 07-380 Fall 2026 官方課表與教材](https://www.cs.cmu.edu/~07380/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

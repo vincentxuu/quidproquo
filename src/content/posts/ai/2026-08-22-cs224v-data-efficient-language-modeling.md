@@ -176,7 +176,7 @@ Synthetic continued pretraining 的方向是學習「一份文件的 neighbor」
 - [官方課程首頁（錄影在 Canvas）](https://cs224v.stanford.edu/)
 - [CS224V Fall 2024 公開播放清單（StanfordCSVideos，19 支，非本文學期）](https://www.youtube.com/playlist?list=PLYxk7xb0yXslcWlWqnNF5yx4Z8z10p6Zl)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

@@ -155,7 +155,7 @@ Course and recording entries:
 - [CS224N Spring 2024 public recording playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D)
 - [Official course / lecture source](https://web.stanford.edu/class/cs224n/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

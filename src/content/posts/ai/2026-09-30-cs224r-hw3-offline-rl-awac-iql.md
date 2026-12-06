@@ -171,7 +171,7 @@ actor 的更新跟 AWAC 類似，都是 advantage 加權。PDF 也點出 IQL 的
 
 - [官方課程／講次來源](https://cs224r.stanford.edu/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

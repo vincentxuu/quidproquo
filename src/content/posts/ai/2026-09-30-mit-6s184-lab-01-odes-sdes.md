@@ -140,7 +140,7 @@ dX_t = ½ σ² ∇log p(X_t) dt + σ dW_t
 
 - [mit-6s184 — official course materials and recording index](https://diffusion.csail.mit.edu/2026/index.html)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

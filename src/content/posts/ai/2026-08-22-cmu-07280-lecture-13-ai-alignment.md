@@ -80,7 +80,7 @@ Deck 的 actionable takeaway 是：不能只審最終 paper，還要提交 trace
 
 - [CMU 07-280 Spring 2026 官方課表與教材](https://www.cs.cmu.edu/~07280-s26/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 官方材料與讀取範圍
 

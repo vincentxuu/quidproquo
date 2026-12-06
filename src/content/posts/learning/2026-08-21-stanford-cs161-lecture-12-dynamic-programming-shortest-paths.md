@@ -169,7 +169,7 @@ Slides 也提到 APSP 存在漸進上更快的研究結果。那不是本講 req
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-12-dynamic-programming-bellman-ford-and-floyd-warshall)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

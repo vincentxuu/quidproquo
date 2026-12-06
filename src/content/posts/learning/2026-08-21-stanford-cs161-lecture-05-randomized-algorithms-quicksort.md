@@ -167,7 +167,7 @@ Lecture 4 與 Lecture 5 共用 pivot、partition、recursion，卻展示兩種�
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-5-randomized-algorithms-and-quicksort)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

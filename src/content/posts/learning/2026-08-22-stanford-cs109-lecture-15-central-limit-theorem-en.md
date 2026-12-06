@@ -185,7 +185,7 @@ Official sources:
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 public playlist (different offering, supplementary)](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read the transcript of 2022 Lecture 18, "Central Limit Theorem" (about 49 minutes): it starts with a convolution review, then covers sums of IID variables, the sample mean, variance and sample-size estimation with the CLT, matching this lecture. Worksheet problems in this post such as the ELO and truncation-error items are not video content.
 

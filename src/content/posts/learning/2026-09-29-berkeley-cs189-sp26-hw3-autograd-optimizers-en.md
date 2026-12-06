@@ -157,7 +157,7 @@ Course and recording entries:
 - [Official course and recording entry](https://eecs189.org/sp26/)
 - [CS189 Spring 2026 Lectures — official YouTube playlist (25 videos)](https://www.youtube.com/playlist?list=PLuHtd0SzXhx4B8oOmp9PBEroMuV5n0MWE)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

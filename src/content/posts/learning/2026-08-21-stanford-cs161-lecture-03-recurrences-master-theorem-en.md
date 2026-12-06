@@ -237,7 +237,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://stanford-cs161.github.io/winter2026/lectures/#lecture-3-solving-recurrences-and-the-master-theorem)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

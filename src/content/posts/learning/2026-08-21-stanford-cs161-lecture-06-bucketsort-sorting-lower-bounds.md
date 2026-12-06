@@ -182,7 +182,7 @@ Randomized comparison lower bound 的正式證明通常要處理「對 determini
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-6-bucketsort-and-lower-bounds-for-sorting)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

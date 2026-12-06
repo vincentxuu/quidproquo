@@ -137,7 +137,7 @@ Q_bias   = q_bias − Linear[Z_input, q_weight]
 
 - [mit-6-5940 — official course materials and recording index](https://hanlab.mit.edu/courses/2024-fall-65940)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

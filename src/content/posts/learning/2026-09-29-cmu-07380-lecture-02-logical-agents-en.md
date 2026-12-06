@@ -172,7 +172,7 @@ Official sources:
 
 - [CMU 07-380 Fall 2026 官方課表與教材](https://www.cs.cmu.edu/~07380/)
 
-Checked on 2026-12-06.
+Checked on {{course-check}}.
 
 ## Official materials and what I read
 

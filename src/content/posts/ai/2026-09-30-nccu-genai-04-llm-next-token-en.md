@@ -200,7 +200,7 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-nccu-genai-course-over
 
 ## Course video sources
 
-Video sources were checked against the official course page (Checked: 2026-12-06) and the lecture-to-link mapping matches, but this video's YouTube player response marks it as not embeddable (playableInEmbed is false, and oEmbed returned 401 earlier), so the embed block below will not play; open the original video link instead (it is publicly viewable). The video has no obtainable captions: the recording chapters and times this post cites come from the video description, were checked only against that description, and were not listened to, so there is no "verified against the transcript" mark. No timestamp is supplied.
+Video sources were checked against the official course page (Checked: {{course-check}}) and the lecture-to-link mapping matches, but this video's YouTube player response marks it as not embeddable (playableInEmbed is false, and oEmbed returned 401 earlier), so the embed block below will not play; open the original video link instead (it is publicly viewable). The video has no obtainable captions: the recording chapters and times this post cites come from the video description, were checked only against that description, and were not listened to, so there is no "verified against the transcript" mark. No timestamp is supplied.
 
 Original videos: [Lecture 04: LLMs are simpler than you think (YouTube recording, 2025-03-11) (in Mandarin)](https://www.youtube.com/watch?v=LcSTLXCJrzA)
 

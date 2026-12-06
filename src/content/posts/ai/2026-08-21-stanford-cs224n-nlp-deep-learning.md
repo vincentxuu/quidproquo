@@ -155,7 +155,7 @@ CS224N 是 NLP 分支的樞紐，這件事在 ExploreCourses 的先修欄位裡�
 - [CS224N Spring 2024 公開錄影播放清單](https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D)
 - [官方課程／講次來源](https://web.stanford.edu/class/cs224n/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

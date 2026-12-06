@@ -222,7 +222,7 @@ Course and recording entries:
 - [Spring 2024 offering](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [Official course / lecture source](https://web.stanford.edu/class/cs234/)
 
-The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: 2026-12-06.
+The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read the transcript of Spring 2024 Lecture 11, "Exploration 1" (Emma Brunskill, about 75 minutes): it covers the bandit setting, the fracture-treatment example, regret, greedy and ε-greedy, the lower bound, optimism and UCB built on confidence bounds, matching this post. The transcript has no COVID border-testing case and never says "sub-Gaussian"; those parts come from the 2026 slides, not the video.
 

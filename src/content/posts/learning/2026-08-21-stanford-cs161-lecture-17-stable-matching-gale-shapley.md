@@ -108,7 +108,7 @@ Naive greedy 容易錯在把 hospital 首次接受永久化。Deferred Acceptanc
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-17-stable-matchings-and-gale-shapley)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

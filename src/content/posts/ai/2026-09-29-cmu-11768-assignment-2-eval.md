@@ -184,7 +184,7 @@ Part 1 和 Part 3 代表兩種找評分器弱點的方法：一種是讀真實�
 - [cmu-11-768-ai-agents — official course materials and recording index](https://www.cmu-agents.com/#/schedule)
 - [CMU AI Agents (Fall 2026) 講課播放清單（CS Learn at Carnegie Mellon）](https://www.youtube.com/playlist?list=PLf0BEPn2BGr0)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

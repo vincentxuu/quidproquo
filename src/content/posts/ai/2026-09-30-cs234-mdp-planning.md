@@ -290,7 +290,7 @@ title: Spring 2024 Lecture 2: Tabular MDP Planning（YouTube，補充）
 
 - [官方課程／講次來源](https://web.stanford.edu/class/cs234/)
 
-Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：2026-12-06。
+Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了 Spring 2024 Lecture 2「Tabular MDP Planning」字幕（約 65K 字元）：確認影片講 Markov reward process、policy evaluation、policy iteration 與單調改進、value iteration 與 contraction、finite horizon 與 Mars rover 例子，主題與本文一致；本文逐題的小測與證明細節來自 2026 投影片，未逐項對照影片。
 

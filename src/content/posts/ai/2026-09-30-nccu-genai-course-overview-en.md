@@ -201,7 +201,7 @@ Course and recording entries:
 - [Official course and recording entry](https://yangchihyuan.github.io/courses/GenerativeAI2025)
 - [YouTube course playlist (Iveai - I've AI)](https://www.youtube.com/playlist?list=PL-eaXJVCzwbukEFU2k5vu_BlUqgVLsEnv)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

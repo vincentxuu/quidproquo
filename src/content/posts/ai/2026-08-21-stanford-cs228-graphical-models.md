@@ -175,7 +175,7 @@ CS228 和 [CS236: Deep Generative Models](https://deepgenerativemodels.github.io
 
 - [官方課程／講次來源](https://cs228.stanford.edu/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

@@ -239,7 +239,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://stanford-cs161.github.io/winter2026/lectures/#lecture-13-more-dynamic-programming-lcs-knapsack-independent-set)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

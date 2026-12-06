@@ -142,7 +142,7 @@ flowchart LR
 - [2025 版 YouTube 播放清單](https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy)
 - [官方課程／講次來源](https://cme295.stanford.edu/syllabus/2025/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

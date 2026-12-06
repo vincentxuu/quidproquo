@@ -213,7 +213,7 @@ notebook 點出這條路徑跟高斯路徑的兩個差別：
 
 - [mit-6s184 — official course materials and recording index](https://diffusion.csail.mit.edu/2026/index.html)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

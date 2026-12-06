@@ -49,7 +49,7 @@ draft: false
 
 - [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/2026/index.html)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

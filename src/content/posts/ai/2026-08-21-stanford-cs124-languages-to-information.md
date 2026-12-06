@@ -266,7 +266,7 @@ YouTube 上有一個 [From Languages to Information 頻道](https://www.youtube.
 - [From Languages to Information YouTube 頻道](https://www.youtube.com/channel/UC_48v322owNVtORXuMeRmpA)
 - [官方課程／講次來源](https://web.stanford.edu/class/cs124/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

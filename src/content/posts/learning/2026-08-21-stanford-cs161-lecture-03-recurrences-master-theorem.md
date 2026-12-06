@@ -237,7 +237,7 @@ Master Theorem 也不是遞迴分析的終點。Akra–Bazzi 等工具能處理�
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-3-solving-recurrences-and-the-master-theorem)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

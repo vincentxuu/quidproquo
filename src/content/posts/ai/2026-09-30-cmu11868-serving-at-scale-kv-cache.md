@@ -179,7 +179,7 @@ L30 是 Lei Li 自己的講義，比較像地圖。前半用 [a16z 的 LLM 應�
 
 - [CMU 11-868 Spring 2026 官方課表與教材](https://llmsystem.github.io/llmsystem2026spring/docs/Syllabus/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

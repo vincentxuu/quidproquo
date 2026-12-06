@@ -156,7 +156,7 @@ Course and recording entries:
 - [Stanford CS230 Autumn 2025 YouTube playlist (Stanford Online)](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X)
 - [Official course / lecture source](https://cs230.stanford.edu/syllabus/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

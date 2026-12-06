@@ -294,7 +294,7 @@ Patch是否有效，由行為與測試決定。
 - [官方課程／講次來源](https://cs329z.stanford.edu/)
 - [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
 
-查核日期：2026-11-28。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

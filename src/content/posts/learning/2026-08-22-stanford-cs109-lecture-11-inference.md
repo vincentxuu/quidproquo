@@ -179,7 +179,7 @@ title: Stanford CS109 Probability for Computer Scientists I Inference II I 2022 
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 公開播放清單（不同學期，補充教材）](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了兩支影片字幕：2022 Lecture 12「Inference」（約 75K 字元）講用 Bayes 更新 belief，結尾預告 Stanford Acuity Test；2022 Lecture 13「Inference II」講 belief 更新迴圈、Acuity Test、normalization、離散化與 due-date（baby）例子，與本講一致。字幕沒有 carbon dating 與 mutation clock，本文 P5、P6 不是影片內容。
 

@@ -284,7 +284,7 @@ https://explorecourses.stanford.edu/search?view=xml-20200810&academicYear=202520
 
 - [官方課程／講次來源](https://www.cs.stanford.edu/bs-degree-requirements)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

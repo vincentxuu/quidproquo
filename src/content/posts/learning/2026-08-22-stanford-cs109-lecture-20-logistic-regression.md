@@ -162,7 +162,7 @@ title: Stanford CS109 Probability for Computer Scientists I Logistic Regression 
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 公開播放清單（不同學期，補充教材）](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了 2022 Lecture 24「Logistic Regression」字幕（約 75K 字元）：影片講 Naive Bayes 與 logistic regression 的關係、sigmoid、log-likelihood 與 gradient ascent，與本講一致；字幕沒有 decision boundary 與 Gaussian prior／MAP，本文對應段落不是影片內容。
 

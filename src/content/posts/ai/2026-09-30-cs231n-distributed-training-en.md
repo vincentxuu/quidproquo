@@ -183,7 +183,7 @@ Finally, use TP, CP, PP, and DP at once. Arrange the GPUs in a 4D grid, and each
 
 ## Course video sources
 
-This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: 2026-12-06.
+This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): the video is Spring 2025 Lecture 11 (length 1:12:53). The transcript covers H100/B200 and GPU compute growth, the Llama 3 cluster, all-reduce, FSDP/HSDP, activation checkpointing, context/tensor/pipeline parallelism, microbatches and MFU/HFU (the 30% and 40% thresholds), matching the article's topic. Figures such as 1.875 PB do not appear in the transcript; they come from the slides. The article's slide details follow the 2026 deck and were not compared item by item with this earlier-term recording.
 

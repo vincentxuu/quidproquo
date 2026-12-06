@@ -190,7 +190,7 @@ title: 影片 04〈Q learning and Function Approximation〉
 - [Stanford CS234 Spring 2024 YouTube 播放清單](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [官方課程／講次來源](https://web.stanford.edu/class/cs234/)
 
-Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：2026-12-06。
+Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了 Spring 2024 Lecture 4「Q learning and Function Approximation」字幕（約 68K 字元）：確認影片依序講 GLIE／SARSA／Q-learning、函數近似、deadly triad，最後約 20% 是 DQN（experience replay 與 fixed target）；時間點改為依字幕位置估算的「約」值。Lecture 5「Policy Search 1」字幕只在開頭複習題與比較時順帶提到 DQN，沒有講解，已照實改寫。
 

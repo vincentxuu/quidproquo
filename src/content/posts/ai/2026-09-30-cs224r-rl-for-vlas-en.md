@@ -250,7 +250,7 @@ Course and recording entries:
 - [2025 playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rPwxE0ONYRa_itZFdaKCylL)
 - [Official course / lecture source](https://cs224r.stanford.edu/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

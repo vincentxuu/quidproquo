@@ -187,7 +187,7 @@ Survey 的日期來自 custom project 規格和首頁課表；其他日期和配
 
 - [官方課程／講次來源](https://cs224r.stanford.edu/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

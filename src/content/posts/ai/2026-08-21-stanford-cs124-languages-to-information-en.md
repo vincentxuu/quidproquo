@@ -266,7 +266,7 @@ Course and recording entries:
 - [From Languages to Information YouTube channel](https://www.youtube.com/channel/UC_48v322owNVtORXuMeRmpA)
 - [Official course / lecture source](https://web.stanford.edu/class/cs124/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

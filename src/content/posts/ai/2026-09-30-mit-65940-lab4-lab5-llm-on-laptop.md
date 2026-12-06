@@ -192,7 +192,7 @@ docx 附了 `./evaluate.sh reference` 的範例輸出：reference 跑 100 次、
 
 - [mit-6-5940 — official course materials and recording index](https://hanlab.mit.edu/courses/2024-fall-65940)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

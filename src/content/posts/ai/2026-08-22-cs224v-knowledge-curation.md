@@ -157,7 +157,7 @@ title: CS224V Fall 2024 Lecture 2: Knowledge Curation on 9 25 2024 Wed
 - [CS224V Fall 2024 公開播放清單（StanfordCSVideos，19 支）](https://www.youtube.com/playlist?list=PLYxk7xb0yXslcWlWqnNF5yx4Z8z10p6Zl)
 - [官方課程首頁（錄影在 Canvas）](https://cs224v.stanford.edu/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

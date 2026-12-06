@@ -92,7 +92,7 @@ Official sources:
 
 - [CMU 07-280 Spring 2026 官方課表與教材](https://www.cs.cmu.edu/~07280-s26/)
 
-Checked on 2026-12-06.
+Checked on {{course-check}}.
 
 ## Update Log
 

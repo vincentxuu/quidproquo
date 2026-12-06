@@ -189,7 +189,7 @@ OCW 的 [Readings 頁](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-202
 
 - [mit-6-7960-fall-2024-ocw — official course materials and recording index](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/video_galleries/lecture-videos/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：本篇沒有嵌入影片，只核對文中關於影片的說法：讀了 Lec 01–18 共 18 支講課影片的字幕與影片說明（Lec 19 以後未讀），確認 Fall 2024 的講者是 Isola、Bernstein、Beery 三位（Beery 並非 2025 才加入），原「Fall 2024 由 Isola 與 Bernstein 合授」漏了 Beery，已更正。
 

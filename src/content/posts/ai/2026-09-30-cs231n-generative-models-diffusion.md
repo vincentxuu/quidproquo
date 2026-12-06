@@ -208,7 +208,7 @@ $$x_t = a(t)\,x + b(t)\,z,\qquad y_{gt} = c(t)\,x + d(t)\,z,\qquad \mathcal{L} =
 
 ## 課程影片來源
 
-本文以 Spring 2026 教材為準。官方 Spring 2026 課表（2026-11-09 即時查證）沒有列出錄影連結，也沒有找到 Spring 2026 的公開播放清單；下列 Spring 2025 錄影來自 Stanford Online 的公開播放清單，是講次標題相同的相關補充影片，內容可能與 2026 版不同，原講次錄影未確認。查核日期：2026-12-06。
+本文以 Spring 2026 教材為準。官方 Spring 2026 課表（2026-11-09 即時查證）沒有列出錄影連結，也沒有找到 Spring 2026 的公開播放清單；下列 Spring 2025 錄影來自 Stanford Online 的公開播放清單，是講次標題相同的相關補充影片，內容可能與 2026 版不同，原講次錄影未確認。查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Spring 2025 第 14 講（長度 1:12:08，講者依影片說明欄為 Justin Johnson），字幕有 GAN 與 discriminator、StyleGAN、rectified flow／flow matching、classifier-free guidance、latent diffusion、影片 diffusion 模型（Sora、Veo），與本文主題相符；字幕沒有 DDPM、DC-GAN 等名稱，那些細節來自投影片與作業。本文的投影片細節以 2026 投影片為準，未逐項對照這支上一屆的錄影。
 

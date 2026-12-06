@@ -234,7 +234,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://web.stanford.edu/class/cs234/)
 
-The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: 2026-12-06.
+The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read the transcript of Spring 2024 Lecture 1, "Introduction to Reinforcement Learning" (about 72K characters): it covers where RL stands and its applications (AlphaGo, fusion, COVID, ChatGPT, AlphaTensor), exploration versus exploitation, the AI-tutor addition/subtraction reward example, the Markov assumption, the Mars rover and discounting, matching this post. OpenAI o1 never appears in the transcript (the 2024 video predates it), so the mention of o1 here comes from the 2026 slides, not the video.
 

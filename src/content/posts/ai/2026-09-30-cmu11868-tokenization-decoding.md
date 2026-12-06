@@ -159,7 +159,7 @@ L09 第 4 頁先說明，窮舉所有序列找最大機率是 O(V^N)，不可能
 
 - [CMU 11-868 Spring 2026 官方課表與教材](https://llmsystem.github.io/llmsystem2026spring/docs/Syllabus/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

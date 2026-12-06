@@ -227,7 +227,7 @@ title: Lecture 6: Policy Search 2（Spring 2024，YouTube）
 - [Stanford CS234 Spring 2024 YouTube 播放清單](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [官方課程／講次來源](https://web.stanford.edu/class/cs234/)
 
-Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：2026-12-06。
+Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了兩支字幕：Spring 2024 Lecture 5「Policy Search 1」（約 61K 字元）依序是策略梯度、likelihood ratio／score function、REINFORCE 與 baseline，開頭附近也提到 ChatGPT 與 PPO；Lecture 6「Policy Search 2」（約 66K 字元）前段接著講 baseline 與 actor-critic，後段轉到單調改進與 PPO。與本文主題一致；「YouTube 章節」改為「字幕」。
 

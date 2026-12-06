@@ -199,7 +199,7 @@ title: 影片 15 的前 15 分鐘
 - [2024 公開播放清單](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [官方課程／講次來源](https://web.stanford.edu/class/cs234/)
 
-Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：2026-12-06。
+Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了兩支字幕：Spring 2024 Lecture 14「Multi-Agent Game Playing」（約 73 分鐘）依序是 simulation-based search 與 expectimax、MCTS、UCT、AlphaGo／AlphaZero 與 self-play、神經網路；Lecture 15（約 74 分鐘）一開始先回顧 DPO／RLHF 小測，接著是 AlphaZero 收尾，約 22% 之後換 Dan Webber 客座。分鐘數改為依字幕位置估算的「約」值並移除 &t= 連結，「YouTube 章節」改為「字幕」，影片 15 的描述補上開頭的 DPO／RLHF 小測。
 

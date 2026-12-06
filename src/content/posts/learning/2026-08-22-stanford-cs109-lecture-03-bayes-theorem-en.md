@@ -60,7 +60,7 @@ Official sources:
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 public playlist (different offering, supplementary)](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read the transcript of 2022 Lecture 4, "Conditional Probability and Bayes" (about 75 minutes): the video matches the schedule title Bayes Theorem (conditional probability, the law of total probability, Bayes), but its transcript barely discusses independence and never covers inclusion-exclusion, which are the core of this post's worksheet agenda. It therefore only supplies Bayes prerequisites, not the main worksheet content below. The same video is also embedded in Lecture 2.
 

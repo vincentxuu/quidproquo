@@ -169,7 +169,7 @@ Under the grading in the [global AI/CS course map](/posts/learning/2026-08-21-gl
 
 ## Course video sources
 
-This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: 2026-12-06.
+This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): the video is Spring 2025 Lecture 16 (length 1:09:53, guest speaker Ranjay Krishna, confirmed by the spoken introduction). The transcript covers CLIP and contrastive pretraining, a long Segment Anything section, Flamingo, Winoground/ARO-style benchmarks and foundation models, matching the article's topic. It has no LLaVA, SigLIP, Qwen3-VL or omni models, consistent with the article saying the 2026 slides add those and the 2025 recording has a large Segment Anything part. The article's slide details follow the 2026 deck and were not compared item by item with this earlier-term recording.
 

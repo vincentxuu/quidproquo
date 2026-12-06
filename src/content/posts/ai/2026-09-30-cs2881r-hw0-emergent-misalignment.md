@@ -195,7 +195,7 @@ README 的「Variants」段落給了兩個選做方向：
 - [harvard-cs2881r — official course materials and recording index](https://boazbk.github.io/mltheoryseminar/fall2025/)
 - [CS2881R Fall 2025 official YouTube playlist (AI Safety; includes Fall 2026 lectures added later)](https://www.youtube.com/playlist?list=PL_b4B2IWlal3j01Rbj5ebT663E7x4bl_W)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

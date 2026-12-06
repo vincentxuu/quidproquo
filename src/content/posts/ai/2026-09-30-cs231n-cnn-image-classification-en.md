@@ -177,7 +177,7 @@ Series navigation: previous [A1 guide: kNN, Softmax, Two-Layer Net, and Fully-Co
 
 ## Course video sources
 
-This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: 2026-12-06.
+This article uses Spring 2026 materials. The official Spring 2026 schedule (checked live on 2026-11-09) lists no recording links, and no public Spring 2026 playlist was found. The Spring 2025 recordings below come from the public Stanford Online playlist and share the lecture title, but their content may differ from the 2026 lecture, and the original recording has not been verified. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): the video is Spring 2025 Lecture 5 (length 1:08:04). Justin Johnson introduces himself at the start as this lecture's speaker, and the transcript covers hand-crafted features and HOG, AlexNet, convolution-layer padding/stride/parameter counts, receptive fields, pooling and translation equivariance, matching the article's topic. It does not mention Bag of Words or LeNet (the article says the Bag of Words page is in the 2025 slides, so the recording may have skipped it). The article's slide details follow the 2026 deck and were not compared item by item with this earlier-term recording.
 

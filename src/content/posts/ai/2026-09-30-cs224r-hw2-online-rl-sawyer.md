@@ -201,7 +201,7 @@ UTD（update-to-data ratio）是每走一步環境，做幾次 critic 梯度更�
 
 - [官方課程／講次來源](https://cs224r.stanford.edu/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

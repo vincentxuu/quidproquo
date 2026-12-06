@@ -169,7 +169,7 @@ Official sources:
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 public playlist (different offering, supplementary)](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): what was checked is how the video topic relates to this lecture. This is 2022 Lecture 20 (Algorithmic Analysis); the transcript covers expectation and the law of total expectation, conditional expectation, indicator variables, expected collisions in hashing, the coupon collector problem and expected-value analysis of recursive code, which fits this lecture. The speaker is that year's head TA, not this article's Summer 2026 lecturer.
 

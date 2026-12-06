@@ -169,7 +169,7 @@ title: Stanford CS109 Probability for Computer Scientists I Beta I 2022 I Lectur
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 公開播放清單（不同學期，補充教材）](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了 2022 Lecture 16「Beta」字幕（約 64K 字元）：影片講 Beta 作為成功率的 prior、posterior 更新、mode 與 Laplace 的「一正一反」平滑，與本講一致；Thompson sampling 在字幕裡只在結尾被簡短提到，並未講解，本文 P7 的 Thompson sampling 與 Multinomial 開場不是影片內容。
 

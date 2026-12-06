@@ -225,7 +225,7 @@ Course and recording entries:
 
 On 2026-11-09 the official MOOC page and both playlists were checked live: the playlists hold lecture videos only, with no walkthrough video for the homework this post covers (the problems are PDFs on the NTU course pages).
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

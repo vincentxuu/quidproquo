@@ -133,7 +133,7 @@ PA1 到 PA5 都沿用這裡建立的 `cs124` conda 環境，流程也一樣：cl
 
 - [官方課程／講次來源](https://web.stanford.edu/class/cs124/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

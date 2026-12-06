@@ -183,7 +183,7 @@ One thing you can do tonight: copy down the `myFlag` example, write one sentence
 
 ## Course video sources
 
-This article uses Fall 2025 materials. The official Fall 2025 course page states that this year's lecture videos cannot be distributed to the public and points to a 2023 YouTube playlist instead. The Fall 2023 recording below covers a closely related topic but its content may differ from the 2025 lecture, and the original recording has not been verified. Checked: 2026-12-06.
+This article uses Fall 2025 materials. The official Fall 2025 course page states that this year's lecture videos cannot be distributed to the public and points to a 2023 YouTube playlist instead. The Fall 2023 recording below covers a closely related topic but its content may differ from the 2025 lecture, and the original recording has not been verified. Checked: {{course-check}}.
 
 Its embedded player reports an owner restriction, so this page now links to YouTube instead. Playback on YouTube has not been tested. Checked: 2026-10-11.
 

@@ -156,7 +156,7 @@ AI 工具分兩種情況寫。作業可以把生成式 AI 當協作者，但不�
 - [Stanford CS230 Autumn 2025 YouTube 播放清單（Stanford Online）](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X)
 - [官方課程／講次來源](https://cs230.stanford.edu/syllabus/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

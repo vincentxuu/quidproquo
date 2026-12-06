@@ -169,7 +169,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://cs228.stanford.edu/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

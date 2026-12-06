@@ -175,7 +175,7 @@ Lecture 2 把 CS161 的證明語法定下來：迭代算法找迴圈不變量，
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-2-asymptotics-worst-case-analysis-and-mergesort)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

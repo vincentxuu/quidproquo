@@ -214,7 +214,7 @@ thread block cluster 最多 16 個 thread block，保證每個在不同的 SM �
 
 ## 課程影片來源
 
-本文以 Fall 2025 教材為準。官方 Fall 2025 課程頁寫明今年的講課錄影不對外公開，只提供 2023 年版本的 YouTube 播放清單；下列 Fall 2023 錄影是主題相近的相關補充影片，內容可能與 2025 版不同，原講次錄影未確認。查核日期：2026-12-06。
+本文以 Fall 2025 教材為準。官方 Fall 2025 課程頁寫明今年的講課錄影不對外公開，只提供 2023 年版本的 YouTube 播放清單；下列 Fall 2023 錄影是主題相近的相關補充影片，內容可能與 2025 版不同，原講次錄影未確認。查核日期：{{course-check}}。
 
 ```youtube
 url: https://www.youtube.com/watch?v=2tAb3EgyjNw

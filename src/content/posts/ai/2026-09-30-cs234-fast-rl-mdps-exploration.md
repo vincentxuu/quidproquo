@@ -243,7 +243,7 @@ title: Stanford CS234 Spring 2024 影片 13〈Exploration 3〉
 - [2024 公開播放清單](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [官方課程／講次來源](https://web.stanford.edu/class/cs234/)
 
-Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：2026-12-06。
+Winter 2026 官方課程頁的 Lecture Materials 只列投影片，沒有列錄影；公開 YouTube 播放清單是 Spring 2024。 查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了 Spring 2024 Lecture 13「Exploration 3」字幕（約 70 分鐘）：確認影片涵蓋 optimism 與 MBIE-EB、PAC 與 simulation lemma、Bayesian MDP 與 PSRL、concurrent RL 與 seed sampling，後段有 contextual／linear bandit、Montezuma's Revenge 與 Decision-Pretrained Transformer 的簡短提及，與本文主題一致；「YouTube 章節」改為「字幕」。
 

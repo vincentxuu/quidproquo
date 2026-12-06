@@ -82,7 +82,7 @@ Course and recording entries:
 
 - [cmu-11785-deep-learning — official course materials and recording index](https://deeplearning.cs.cmu.edu/S26/pages/tables/lectures_table.html)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

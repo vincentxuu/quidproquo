@@ -187,7 +187,7 @@ Lecture 9 的 BFS 是「所有 edge cost 都是 1」的 shortest-path algorithm�
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-11-dijkstra-and-bellman-ford)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

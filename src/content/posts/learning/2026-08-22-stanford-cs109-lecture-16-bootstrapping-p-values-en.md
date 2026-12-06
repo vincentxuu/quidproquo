@@ -169,7 +169,7 @@ Official sources:
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 public playlist (different offering, supplementary)](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read the transcript of 2022 Lecture 19, "Bootstrapping and P-Values" (about 70K characters): it starts with sample variance and standard error, then bootstrapping, and introduces the null hypothesis and p-values near the end, matching this lecture. The transcript has no median or compiler-flag examples, so P4 and P5 in this post are not video content.
 

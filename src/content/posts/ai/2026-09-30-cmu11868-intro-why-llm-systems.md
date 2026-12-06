@@ -134,7 +134,7 @@ L01 沒有真的算出 100B 模型要多少資源，它只把問題丟出來。�
 
 - [CMU 11-868 Spring 2026 官方課表與教材](https://llmsystem.github.io/llmsystem2026spring/docs/Syllabus/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

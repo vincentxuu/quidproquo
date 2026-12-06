@@ -385,7 +385,7 @@ Course and recording entries:
 
 - [Official 2026 syllabus](https://cme295.stanford.edu/syllabus/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

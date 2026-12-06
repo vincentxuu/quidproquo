@@ -132,7 +132,7 @@ title: Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 10 - Post
 - [CS224N Spring 2024 公開錄影（補充教材）](https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D)
 - [官方課程／講次來源](https://web.stanford.edu/class/cs224n/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：核對的是 2024 年春季 Lecture 10（約 80 分鐘，YouTube 標題署名 Archit Sharma，字幕本身沒有出現講者姓名）與本文（以 Winter 2026 投影片為準）的主題關係，不是 2026 課堂錄影。字幕依序涵蓋 prompting、instruction fine-tuning（SFT）、以摘要為例的偏好資料與 reward model（含 Bradley-Terry）、為何要加與初始模型的 KL 懲罰，再到 DPO 的推導（約 70% 之後），與本文主線相符。講者明說課程不假設強化學習背景，PPO／REINFORCE 不展開（字幕沒有 proximal 或 policy gradient 的推導），所以本文 PPO objective 一節只依 Winter 2026 投影片；字幕也沒有 AI feedback、Constitutional AI 或 LLM-as-judge 的討論，本文「人類與 AI feedback」與品質控制兩節同樣不是影片內容。
 

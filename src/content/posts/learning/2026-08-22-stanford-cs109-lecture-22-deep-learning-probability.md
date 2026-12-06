@@ -103,7 +103,7 @@ title: Stanford CS109 I Deep Learning I 2022 I Lecture 25
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 公開播放清單（不同學期，補充教材）](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：讀了 2022 Lecture 25「Deep Learning」字幕（約 80K 字元）：影片把神經網路講成堆疊的 logistic regression，用 sigmoid、MLE 與 chain rule 訓練，與本講主題一致；softmax 在字幕裡只在結尾簡短提到（改用 softmax 與 multinomial 的 loss），字幕沒有出現 backpropagation 這個詞，本文 P2 softmax 與 P5、P6 的逐層 backprop 手算不是影片內容，也沒有 calibration 題。
 

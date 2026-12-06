@@ -385,7 +385,7 @@ Fast-dLLM 的解法是不固定每步解幾格，改設一個**信心門檻**：
 
 - [官方 2026 課表](https://cme295.stanford.edu/syllabus/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

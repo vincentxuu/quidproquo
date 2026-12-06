@@ -166,7 +166,7 @@ Lecture 9 先建立 DFS forest 與 finish-time intervals；Lecture 10 沒有另�
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-10-strongly-connected-components)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

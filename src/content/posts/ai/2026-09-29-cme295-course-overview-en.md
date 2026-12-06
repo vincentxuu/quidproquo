@@ -142,7 +142,7 @@ Course and recording entries:
 - [2025 YouTube playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy)
 - [Official course / lecture source](https://cme295.stanford.edu/syllabus/2025/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

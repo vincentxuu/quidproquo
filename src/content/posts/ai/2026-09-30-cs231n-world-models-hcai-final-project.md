@@ -158,7 +158,7 @@ imitation learning 就是從示範資料做監督學習，投影片列出 behavi
 
 ## 課程影片來源
 
-本文以 Spring 2026 教材為準。官方 Spring 2026 課表（2026-11-09 即時查證）沒有列出錄影連結，也沒有找到 Spring 2026 的公開播放清單；下列 Spring 2025 錄影來自 Stanford Online 的公開播放清單，是講次標題相同的相關補充影片，內容可能與 2026 版不同，原講次錄影未確認。查核日期：2026-12-06。
+本文以 Spring 2026 教材為準。官方 Spring 2026 課表（2026-11-09 即時查證）沒有列出錄影連結，也沒有找到 Spring 2026 的公開播放清單；下列 Spring 2025 錄影來自 Stanford Online 的公開播放清單，是講次標題相同的相關補充影片，內容可能與 2026 版不同，原講次錄影未確認。查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：兩支影片都讀了字幕。第一支是 Spring 2025 第 17 講 Robot Learning（長度 1:18:32，客座講者 Yunzhu Li，字幕開場介紹確認），字幕有 Atari 與 AlphaGo、credit assignment、粒子動態模型與彈塑性麵團做餃子、behavior cloning、inverse RL、diffusion policy、RT-1 到 Pi-Zero 的時間線、真實世界評估與 sim-to-real 挑戰，與本文敘述相符；字幕沒有 world model 的定義，也沒有 1X World Models、DayDreamer、NVIDIA Cosmos，已更正（原文寫成講者給的定義與例子）。第二支是第 18 講 Human-Centered AI（長度 1:05:15，Fei-Fei Li），本文依字幕整理的內容（540 百萬年前、summer vision project、物件辨識三波與 2012 年 ImageNet 匯流、Visual Genome、手部衛生與 ICU、約 1,400 人調查、BEHAVIOR 任務表現為零、增強而非取代）抽樣都在字幕出現。期末專題段與影片無關，未核對。
 

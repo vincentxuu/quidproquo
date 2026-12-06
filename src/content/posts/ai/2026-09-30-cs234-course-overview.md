@@ -236,7 +236,7 @@ Tutorials 是 2026 版的新設計。[第一講投影片](https://web.stanford.e
 - [Stanford CS234 Spring 2024 YouTube 播放清單（Stanford Online）](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [官方課程／講次來源](https://web.stanford.edu/class/cs234/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

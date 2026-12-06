@@ -179,7 +179,7 @@ Official sources:
 - [CS109 Summer 2026 — archived syllabus and recording policy](https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/handouts/syllabus.html)
 - [Stanford Online CS109 2022 public playlist (different offering, supplementary)](https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read both transcripts: 2022 Lecture 12, "Inference", covers updating beliefs with Bayes and ends by previewing the Stanford Acuity Test; 2022 Lecture 13, "Inference II", covers the belief-update loop, the Acuity Test, normalization, discretization and the due-date (baby) example, matching this lecture. Neither transcript contains carbon dating or the mutation clock, so P5 and P6 in this post are not video content.
 

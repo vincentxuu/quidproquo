@@ -98,7 +98,7 @@ draft: false
 
 官網（themodernsoftware.dev 首頁與 fall2025 頁）、課程 GitHub 作業倉庫都沒有列出課堂錄影或 YouTube 連結；搜尋到的 YouTube「Wk01–Wk07 - Stanford CS146S」影片看起來是兩位主持人對談式的摘要節目，不是課堂錄影，因此沒有採用。
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 課程與錄影入口：
 

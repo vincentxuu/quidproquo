@@ -82,7 +82,7 @@ Fall 2025 仍可作歷史備援；Fall 2026 在本文查證時是新學期入口
 
 - [cmu-11785-deep-learning — official course materials and recording index](https://deeplearning.cs.cmu.edu/S26/pages/tables/lectures_table.html)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

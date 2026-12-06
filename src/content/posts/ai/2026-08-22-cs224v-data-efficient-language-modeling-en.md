@@ -124,7 +124,7 @@ Course and recording entries:
 - [Official course home page (recordings on Canvas)](https://cs224v.stanford.edu/)
 - [CS224V Fall 2024 public playlist (StanfordCSVideos, 19 videos; a different term)](https://www.youtube.com/playlist?list=PLYxk7xb0yXslcWlWqnNF5yx4Z8z10p6Zl)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

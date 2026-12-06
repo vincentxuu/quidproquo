@@ -239,7 +239,7 @@ LCS 若只要長度，可用兩列；若還要重建而不想保留完整 `mn` t
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-13-more-dynamic-programming-lcs-knapsack-independent-set)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

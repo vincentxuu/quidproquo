@@ -140,7 +140,7 @@ title: Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 5 - Recur
 - [CS224N Spring 2024 公開錄影（補充教材）](https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D)
 - [官方課程／講次來源](https://web.stanford.edu/class/cs224n/)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 內容核對：已依字幕核對（2026-10-10）：核對的是影片主題與本文的關係。這支是 Spring 2024 Lecture 5：字幕內容為神經網路補充、語言模型（含 n-gram）、RNN 與 backpropagation through time（重複權重的梯度相加），結尾預告下次繼續；字幕中沒有出現 vanishing／exploding gradient、LSTM／GRU 與機器翻譯的內容（這些在後續講次），所以本文對應的「梯度消失或爆炸」「LSTM 與 GRU」「機器翻譯」幾節在這支影片裡找不到。
 

@@ -58,7 +58,7 @@ Course and recording entries:
 - [Official course and recording entry](https://inst.eecs.berkeley.edu/~cs188/sp26/)
 - [CS188 Spring 2026 Recordings](https://www.youtube.com/playlist?list=PLp8QV47qJEg5tSxKiwcZt4LVwN_ek2Kxy)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 ## Update Log
 

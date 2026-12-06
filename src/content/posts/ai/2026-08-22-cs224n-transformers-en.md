@@ -99,7 +99,7 @@ Course and recording entries:
 - [CS224N Spring 2024 public recordings (supplementary)](https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D)
 - [Official course / lecture source](https://web.stanford.edu/class/cs224n/)
 
-Checked: 2026-12-06.
+Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): what was checked is how the video topic relates to this article. This is 2023 Lecture 8; the transcript covers self-attention, position representations, multi-head attention, residual connections and layer norm, encoder/decoder architectures and the quadratic cost of attention, which fits this article. It is a 2023 lecture, so details need not match the Winter 2026 slides.
 

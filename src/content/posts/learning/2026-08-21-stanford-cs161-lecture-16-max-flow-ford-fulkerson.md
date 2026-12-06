@@ -129,7 +129,7 @@ Residual graph 同時承擔執行與證明：過程中列出 forward 增流及 r
 
 - [官方課程／講次來源](https://stanford-cs161.github.io/winter2026/lectures/#lecture-16-max-flow-and-the-ford-fulkerson-algorithm)
 
-查核日期：2026-12-06。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 

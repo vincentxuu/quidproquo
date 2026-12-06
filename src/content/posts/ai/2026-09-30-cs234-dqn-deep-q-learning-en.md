@@ -189,7 +189,7 @@ Course and recording entries:
 - [Stanford CS234 Spring 2024 YouTube playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [Official course / lecture source](https://web.stanford.edu/class/cs234/)
 
-The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: 2026-12-06.
+The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: {{course-check}}.
 
 Content check: verified against the video transcript (2026-10-10): Read the transcript of Spring 2024 Lecture 4, "Q learning and Function Approximation" (about 68K characters): the video goes through GLIE/SARSA/Q-learning, function approximation and the deadly triad, with DQN (experience replay and fixed targets) in roughly the last 20%. Minute marks are now approximate values estimated from the transcript. The Lecture 5 "Policy Search 1" transcript only mentions DQN in passing in an opening review question and a comparison, and does not teach it; the text now says so.
 
