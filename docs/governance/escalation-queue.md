@@ -30,7 +30,7 @@
 | Q-009 | RAG production sync／embed／20 題 live eval 仍待授權 |
 | Q-017 根因 | 日報實例已解決，但 Stage 3 排程早於 Stage 1/2 的順序問題未修 |
 | Q-023 | benchmark 官方榜單抓不到已 28 天，資料來源策略未拍板 |
-| Q-028 | 通知端已接線，剩 behavior auto-fix 的執行端零讀取 |
+| Q-057 | behavior auto-PR 引擎不存在（Q-028 拆出），需設計觸發點／權限／branch prefix／失敗處理 |
 | Q-029 | daily-digest 用量上限靜默失敗，屬外部帳號額度層 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
 | Q-034 | 課程標題 85 個既有問題（`--audit` 實測，原 138） |
@@ -40,7 +40,7 @@
 
 ### 已結案
 
-Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-036、Q-037、Q-038、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
+Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
 
 ---
 
@@ -587,7 +587,8 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 - 為什麼現在不能做：55 篇 × 中英兩個檔案，屬於 >20 檔批次改動（Tier 2），且真正該修的地方可能是**產文的 pipeline skill 本身**（否則以後新產出的 daily 文章會繼續漏）——只補歷史文章治標不治本，需要人決定要不要一起查 pipeline skill 的產文步驟。
 - 接手第一步：先用上面的迴圈重新產生最新的缺漏清單（不要用本條目裡的數字，可能已經隨新文章變動）；找出負責產 daily 系列的 skill（`.agents/skills/daily-digest-report/` 或個別 routine 的 SKILL.md，Stage 3 組裝日報的那支)，確認它的模板有沒有這個跨語言連結步驟，沒有就先補上（skill 改完要 `pnpm skills:sync` + `pnpm verify`），這樣才能擋住未來繼續漏；歷史缺漏的 55 篇要不要一起批次補回去，問使用者。
 
-## Q-028 通知傳送端與 Behavior 執行端尚未接線（UI 已上線，值有存但無作用）
+## Q-028 ✅ 已結案（2026-12-06）：通知傳送端與 Behavior 執行端尚未接線（UI 已上線，值有存但無作用）
+- 結案（2026-12-06）：拆成兩部分。通知端已完整接線：`session-do.ts:585/716` 呼叫 `dispatchRoutineNotification`，有 `dispatch.test.ts` 測試，08-18 更新所述即可。Behavior 執行端不是「未接線」而是**引擎不存在**——全 repo 只有 UI／API 寫入 `behavior_auto_fix_pr`／`behavior_auto_create_pr`，runner 零讀取、找不到任何 `createPullRequest`／auto-fix PR 實作，屬全新功能，移到 Q-057 另立設計。本條通知端部分結案。
 - 2026-12-06 體檢：仍開著 — 通知端已接線（c0ebe9ee9），剩 `behavior_auto_fix_pr`／`create_pr` 只有寫入、零讀取。
 - 登錄：2026-09-18（來源：admin 後台 shadcn 化 session，後台盤點後的使用者需求）
 - 做什麼：
@@ -597,6 +598,18 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 - 為什麼現在不能做：Tier 2（牽涉 secret 存放位置、runtime 外部副作用發送通知、runner 行為改變）。secret 放 D1 vs env、預設開或關，都需要人拍板。
 - 接手第一步：讀 `src/lib/notification/router.ts`、`registry.ts`、`routine-hook.ts`、`src/lib/agent/routine-trigger.ts`，確認 session 完成事件從哪發出（找 session-manager 的完成回呼），再問使用者 secret 存放與預設政策。
 - 更新 2026-09-18（使用者已拍板）：secret 走 **A（env）**，behavior **預設關**。傳送端已接線：`bootstrap.ts`（`ensureGlobalChannels`，讀 `NOTIFICATION_DISCORD_WEBHOOK_URL`／`NOTIFICATION_NTFY_TOPIC`，未設定=不發送）＋`routine-hook.ts`（`dispatchRoutineNotification`，best-effort 不拋錯）＋`session-do.ts` 兩處 `transition(done)` 後呼叫；`Env` 加兩個 optional 欄位，未動 `wrangler.jsonc`。啟用方式（使用者自行操作）：`wrangler secret put NOTIFICATION_DISCORD_WEBHOOK_URL`／`NOTIFICATION_NTFY_TOPIC`。剩餘缺口：slack／email／telegram 通道無註冊、per-routine channel ID 無管理 API、behavior 開關仍無執行端消費（auto-PR 引擎本身不存在，屬新功能需另立設計）。
+
+## Q-057 ⏳ 待拍板：behavior auto-PR 引擎（Q-028 拆出的新功能）
+
+- 登錄：2026-12-06（來源：Q-028 體檢，查證 `behavior_auto_fix_pr`／`behavior_auto_create_pr` 全 repo 零讀取）
+- 現況：UI（`RoutineForm.tsx:224-225`、`BehaviorManager.tsx:137/146`）與 API（`api/admin/routines/[id].ts:54-55`、`index.ts:60-61`）只寫入兩個開關；runner／pipeline 沒有任何讀取點，也找不到 `createPullRequest` 或 auto-fix PR 引擎。也就是說開關存了不會改變任何行為，而且**不是少接一條線，是功能根本不存在**。
+- 需要設計（都要人拍板）：
+  1. runner 在哪裡消費開關（routine 跑完後？session 完成 hook 旁邊？）
+  2. 觸發 GitHub PR 的權限邊界（用哪個 token、能寫哪些 repo、branch prefix 從哪來——頁面自述的 branch prefix 欄位目前連 DB 欄位都沒有）
+  3. 預設值（Q-028 09-18 已拍板 behavior 預設關，沿用）
+  4. 失敗處理：PR 建立失敗時 routine 狀態怎麼記、要不要通知（通知端已可用）
+- 為什麼現在不能做：Tier 2／3 新功能，需完整設計與使用者拍板，不該在體檢 session 順手實作。
+- 接手第一步：先讀 `src/lib/agent/runner/`、`src/server/agents/session-do.ts` 的完成鏈路與 `src/lib/notification/routine-hook.ts`，畫出 auto-PR 的觸發點與資料流，再向使用者確認上面四題；設計定案後另立實作 change。
 
 ## Q-029 daily-digest routine 撞帳號 5 小時用量上限會靜默失敗——session 顯示 success、repo 側零痕跡，日報在缺 Stage 1 素材下照常組稿
 - 2026-12-06 體檢：仍開著 — daily-digest-* SKILL.md 仍無心跳／rate_limit 失敗可見邏輯；屬外部帳號額度層，repo 內無解。
