@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag, compound-ai-systems]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 23
+  order: 24
 tldr: "Lecture 04 從工具學習、API 檢索走到 function calling、MCP 與可靠度評估；Lecture 05 比較 DSPy、LangGraph、harness、Temporal 與觀測。指定讀物再拆 MCP 協議及 DSPy 優化機制，HW1 則維持手刻 harness 的要求。"
 description: "帶讀 Stanford CS329Z Week 3 兩篇主讀物：MCP 規範的主從架構與安全原則，DSPy 把 prompt 模板變成可編譯管線的設計，以及它們和不准用框架的 HW1 各自怎麼對上。"
 draft: false

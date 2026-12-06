@@ -15,9 +15,15 @@ export async function loadServers(db: D1Database): Promise<McpServerConfig[]> {
     url: row.url as string | null,
     command: row.command as string | null,
     env: parseJson(row.env as string | null, {}),
+    tools: parseJson<string[] | null>(row.tools as string | null, null),
     toolPermissions: parseJson(row.tool_permissions as string | null, {}),
     enabled: true,
   }))
+}
+
+/** A server's bearer token: the provider key named by `env.authKey`, else the key named like the server. */
+export function mcpServerCredential(server: McpServerConfig, credentials: Record<string, string>): string | undefined {
+  return credentials[server.env?.authKey ?? server.name]
 }
 
 export async function discoverTools(
@@ -35,7 +41,7 @@ export async function discoverTools(
     if (!tools) {
       try {
         const headers: Record<string, string> = {}
-        const cred = credentials[server.name]
+        const cred = mcpServerCredential(server, credentials)
         if (cred) headers['Authorization'] = `Bearer ${cred}`
         tools = await listTools({ url: server.url, headers })
         toolCache.set(cacheKey, tools)
@@ -44,7 +50,10 @@ export async function discoverTools(
       }
     }
 
+    // `tools` is an allowlist: a server exposing dozens of tools would otherwise fill every session's tool list.
+    const allowed = server.tools?.length ? new Set(server.tools) : null
     for (const tool of tools) {
+      if (allowed && !allowed.has(tool.name)) continue
       const key = `mcp__${server.name}__${tool.name}`
       all.set(key, { server, tool })
     }

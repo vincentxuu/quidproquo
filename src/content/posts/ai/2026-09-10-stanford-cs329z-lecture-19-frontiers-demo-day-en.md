@@ -1,5 +1,5 @@
 ---
-title: "(Finale) Open Problems and Demo Day: Computer Use, Web Agents, and Pre-Launch Checks | Stanford CS329Z Lecture 19"
+title: "(Finale) Final Project Demo Day and Extended Frontier Topics: Computer Use, Web Agents, and Pre-Launch Checks | Stanford CS329Z Topic Guide"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,9 +8,9 @@ tags: [cs329z, ai-course, stanford, ai-agent]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 20
-tldr: "Per the schedule, Lecture 19 closes the course with multimodal agents, web and computer-use agents, science agents, long-running architectures, production and observability (tracing, monitoring, cost management), and open problems in reliability, scalability and interpretability. The additional readings are OSWorld and WebShop; the final Demo Day falls in exam week, Dec 7–11."
-description: "A preview of Stanford CS329Z Lecture 19, Frontiers & Open Problems: digests of OSWorld and WebShop, a pre-Demo Day checklist, and a retrospective of every lecture in the series."
+  order: 21
+tldr: "The frontiers lecture once planned for Dec 2 was removed from the schedule, and the course ends with the Final Project Demo Day on Wed Dec 9, 3:30–6:30 p.m. This post keeps the original frontier topics as extended reading: multimodal, web and computer-use agents, production and observability, and digests of OSWorld and WebShop, plus a pre-Demo Day checklist and a series retrospective."
+description: "The close of Stanford CS329Z: the Final Project Demo Day arrangements, extended frontier topics (digests of OSWorld and WebShop), a pre-Demo Day checklist, and a retrospective of every lecture in the series."
 draft: false
 ---
 
@@ -18,9 +18,11 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-The last lecture (Dec 2, Frontiers & Open Problems) has no assigned main reading. The schedule lays out multimodal agents, web and computer-use agents, science agents, long-running architectures, and production tracing, monitoring and cost management, then closes with open problems in reliability, scalability and interpretability. The final report and system demo fall in exam week, Dec 7–11, with time and place still to be announced; project topics are self-chosen under the current official requirements and tie back to the course's core themes.
+This post began as a preview of the Dec 2 "Frontiers & Open Problems" lecture, which has since been removed from the schedule: the course site added two guest sessions on Nov 9 and Nov 16, later lectures moved back, and Dec 2 now covers [Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en). The course ends with the Final Project Demo Day during the end-quarter exam period, on Wed Dec 9, 3:30–6:30 p.m., location TBA; project topics are self-chosen under the current official requirements and tie back to the course's core themes.
 
-The additional readings are Xie et al.'s [OSWorld](https://arxiv.org/abs/2404.07972) and Yao et al.'s [WebShop](https://arxiv.org/abs/2207.01206). This post digests both, followed by a pre-Demo Day checklist and a retrospective of the whole series. As of 2026-10-29 this lecture has no public slides, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. Lecture numbers after 11 follow schedule order; the course site currently lists only dates and topics.
+The frontier topics below are no longer the content of any lecture; they are extended reading. The original schedule listed multimodal agents, web and computer-use agents, science agents, long-running architectures, production tracing, monitoring and cost management, and open problems in reliability, scalability and interpretability, all still useful for final projects.
+
+The original schedule's additional readings for this topic are Xie et al.'s [OSWorld](https://arxiv.org/abs/2404.07972) and Yao et al.'s [WebShop](https://arxiv.org/abs/2207.01206). This post digests both, followed by a pre-Demo Day checklist and a retrospective of the whole series. This material follows the original schedule and readings and is not a record of what was said in class.
 
 ## Reading 1 | OSWorld
 
@@ -118,23 +120,24 @@ Verify product attributes and user constraints instead of equating clicks or flu
 - [Lecture 11: Data for Agentic Systems](/posts/ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents-en): What Data Do Agents Need? Traces, Demonstrations, Feedback, and the Data Flywheel
 - [Lecture 12: Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection-en): More Data Is Not Always Better: Selection, Validation, and Quality
 - [Lecture 13: Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks-en): Don't Let the Score Fool You: Write the Full Evaluation as a 4-Tuple
-- [Lecture 14: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en): Let a Model Judge: Grader Choice, Judge Bias, and Calibration
-- [Lecture 15: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en): Put Guardrails on the Agent: Privacy, Prompt Injection, Sandboxes, and Permissions
-- Lecture 16 (Nov 16): guest lecture, topic to be announced; added once published.
-- [Lecture 17: Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en): For a Coding Agent, Build a Good IDE First
-- [Lecture 18: Proactive Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en): From Waiting for Instructions to Acting First: Proactive Agents and General User Models
-- [Lecture 19: Frontiers & Open Problems](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en): (Finale) Open Problems and Demo Day: Computer Use, Web Agents, and Pre-Launch Checks
+- [Lecture 14: Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) (Nov 9): hosted by Diyi Yang, on error analysis, judgment tasks, and code review
+- [Lecture 15: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en): Let a Model Judge: Grader Choice, Judge Bias, and Calibration
+- [Lecture 16 (Nov 16): SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) by Carlos Jimenez and Alexander Wettig
+- [Lecture 17: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en): Put Guardrails on the Agent: Privacy, Prompt Injection, Sandboxes, and Permissions
 - Nov 23 and Nov 25: Thanksgiving recess, no class.
+- [Lecture 18 (inferred): Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en): For a Coding Agent, Build a Good IDE First
+- [Lecture 19 (inferred): Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en): From Waiting for Instructions to Acting First: Personal Agents and General User Models
+- Dec 9: Final Project Demo Day (this post)
 
 ## Where it sits in the course
 
-Lecture 19 closes the course: from Lecture 1's compound systems through tools, loops, memory, division of labor, optimization, data, evaluation and safety, back to how far agents get on real computers and websites. The series retrospective below doubles as a map for final review.
+Demo Day closes the course: from Lecture 1's compound systems through tools, loops, memory, division of labor, optimization, data, evaluation and safety, ending with each team's project showing how far its agent gets on a real task. The frontier topics here add where agents stand on real computers and websites, and the series retrospective above doubles as a map for final review.
 
 ## Course material for this lecture
 
-- Official slides: not yet public (as of 2026-10-29)
+- Official slides: none (the frontiers lecture was removed from the schedule)
 - Additional readings: Xie et al., "OSWorld: Benchmarking Multimodal Agents in Real Computer Environments" (digested here); Yao et al., "WebShop" (digested here)
-- Finals: Final Report Due & Final System Demo, Dec 7–11, time TBA
+- Finals: Final Project Demo Day, Wed Dec 9, 3:30–6:30 p.m., location TBA, held in the end-quarter exam period
 - Schedule: [CS329Z site](https://cs329z.stanford.edu/)
 
 ## Course video sources
@@ -151,6 +154,9 @@ Checked: 2026-11-28.
 ## Update log
 
 
+- 2026-12-01: The guide to the Lecture 16 SWE-bench guest lecture is up; the series retrospective now links to it.
+- 2026-12-01: The guide to the Lecture 14 Andrew Ng fireside chat is up; the series retrospective now links to it.
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, removed the frontiers lecture once planned for Dec 2, and ends the course with the Final Project Demo Day on Dec 9, 3:30–6:30 p.m.; rewrote the title and opening, reframed the frontier topics as extended reading, and updated the lecture numbers and dates in the series retrospective.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 - 2026-10-29: The series moved from one post per week to one post per lecture. This post now holds Lecture 19 (Wed Dec 2), previously part of the "Week 11: from waiting for instructions to acting first" guide; earlier entries below predate the split.
@@ -162,5 +168,5 @@ Checked: 2026-11-28.
 
 ## References
 
-- On this site: [Lecture 18: Proactive Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 19: Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)

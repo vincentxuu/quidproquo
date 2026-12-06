@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-03",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv list/cs.AI/new + list/cs.MA/new, batch announced 'Wednesday, 2 December 2026' (cs.AI: 151 new submissions, sampled via Q1-Q3 targeted web_search given volume rather than line-by-line read; cs.MA: 20 entries, all titles/abstracts read in full)",
+    "layerB": [
+      "HuggingFace Daily Papers API (huggingface.co/api/daily_papers)",
+      "Groundlane web_search federated (tavily/brave) for Q1-Q3"
+    ],
+    "layerC": "14-day lookback 2026-11-19~2026-12-02; reconsidered 2026-12-02 high-importance watch pool (2611.41327, 2611.41440, 2611.39149 etc.) under decay 0.85^d; no new external signal found to promote any of them over today's selections"
+  },
+  "generatedAt": "2026-12-03T02:45:00+08:00",
+  "candidates": [
+    {
+      "arxivId": "2612.00103",
+      "title": "Execution-Bound Authorization for Delegated AI Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "ICISC 2026（第29屆資訊安全與密碼學國際會議，Seoul，2026-11-18~20 已發表，同行審查）",
+      "citationCount": 0,
+      "citationVelocity": "發布 3 天，尚無引用資料（Semantic Scholar 連續 2 次回 429，已重試，放棄第三次）",
+      "institution": "Islamic University of Madinah（沙烏地阿拉伯）+ Multimedia University（馬來西亞）+ KFUPM（沙烏地阿拉伯）+ Arden University Berlin（德國）",
+      "communitySignals": [
+        "未見於 HF Daily Papers"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec.5 形式化證明（Theorem 5.1 execution binding、Corollary 1 intended calls、Proposition 1 AS key compromise）皆附完整假設與證明",
+        "Sec.7 評測：22 個攻擊案例涵蓋 18 個攻擊家族、4 個 baseline（含 gateway-side policy monitor）、10 組逐一拿掉一個檢查的 ablation、10 萬次 mutated request 做 gateway fuzzing",
+        "AgentDojo 上：confirmed approval 把攻擊成功率從 47.7% 壓到 0%（utility 68.0%→60.8%），automatic approval 下攻擊成功率幾乎不變（46.3%），顯示效果來自『誰核准』而非系統開銷"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "形式化證明 + 多軸實證（攻擊矩陣、ablation、fuzz、AgentDojo）一次到位，但 AgentDojo 只是一個基準，作者自陳『experiments cover a finite suite, a fuzzer and one benchmark』",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "論文正文未見公開 code/prototype 連結"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "形式化保證的邊界（execution binding vs. effect binding）講得很精確，文章引用時可以對應作者自己劃的範圍，不需要過度推論",
+      "primaryLimitation": "論文明確自陳 out of scope：(ii) 工具收到核准的呼叫後，工具內部實際做的事如果跟呼叫內容不同（effect binding），EBDP 不保證；(iii) gateway 本身被攻陷不在保護範圍內",
+      "hiddenAssumption": "形式化保證建立在『trusted gateway + 工具會精確執行收到的 canonical call』（assumption T1、T2，complete mediation）之上；真實世界的工具整合常見內部重試、副作用或多個 gateway 實例，這些都不在 EBDP 的數學證明覆蓋範圍內",
+      "hiddenAssumptionImpact": "若工具本身的執行與核准的呼叫不一致（例如工具內部重試邏輯導致真實效果和核准的呼叫不同），EBDP 的加密綁定仍然成立（核准的呼叫確實原封不動送到工具），但『核准的呼叫 = 安全的結果』這個使用者真正關心的保證就不成立；這不影響論文的核心主張（阻擋 authorization-execution substitution attack），但限制了它能單獨解決『agent 安全』問題的範圍",
+      "presentation": "clear",
+      "presentationReason": "System Model、Threat Model、Protocol、Security Analysis 章節劃分清楚，trust assumption（T1-T6）逐條列出並標明哪個定理需要哪些假設",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "rejectionCategory": null,
+      "reason": "形式化安全證明 + 真實基準（AgentDojo）雙重佐證，且揭露一個直覺上容易被忽略的落差：『有效憑證、通過權限檢查』不代表『執行的呼叫就是被核准的那一個』，這對任何做 agent-to-tool 委派的團隊都是今天就該檢查的架構問題"
+    },
+    {
+      "arxivId": "2612.00565",
+      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint（未經同行審查）",
+      "citationCount": 0,
+      "citationVelocity": "發布 3 天，尚無引用資料（Semantic Scholar 429，已重試）",
+      "institution": "Case Western Reserve University + Amazon Web Services",
+      "communitySignals": [
+        "HF Daily Papers：6 upvotes",
+        "作者釋出完整原始碼（Code is available here）"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec.2 三個定理（Theorem 1 因果風險可識別性、Theorem 2 selection-valid intervals、Theorem 3 多步重規劃下的風險上界）皆有形式化證明",
+        "Sec.3 實驗跨『精確環境（已知轉移機率）』與四個公開基準（τ²-bench、DTap、AgentDojo、AgentDyn），對照 unguarded/block/rule feedback/nearest repair/LLM judge/Progent 等多個 baseline，並做 cluster-bootstrap 95% CI 與 A/A control run 控制評測噪音",
+        "600 筆配對的 held-out telecom episode 預註冊測試：certified plan 把 56 件 duplicate-write 傷害清零，safe completion 從 72.8% 升到 80.7%"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "形式化證明搭配跨 4 個公開基準、含預註冊測試與 A/A 控制組的實證，證據覆蓋方法論與多個應用場景；主要以 Qwen 系列 agent 測試，尚未見其他家族模型的交叉驗證",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "論文正文聲明 Code is available here（GitHub 連結）"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "『policy 合規的單一呼叫仍可能造成傷害，要看多步驟計畫』這個主張有理論與多基準實證雙重支持，敘述強度可以對應到論文呈現的證據",
+      "primaryLimitation": "論文的因果識別建立在 Assumption (A4)：agent、工具、環境與結果定義在資料蒐集與部署之間必須保持一致（stationarity）；論文未測試模型升級或環境漂移後證書是否仍然有效",
+      "hiddenAssumption": "因果風險估計假設部署時的 agent、工具與環境動態跟蒐集 log 時完全一致（A4，stationarity assumption）；論文的實驗都在同一次 session 內完成，沒有測試『log 蒐集之後模型升級』或『環境分佈漂移』的情境",
+      "hiddenAssumptionImpact": "若部署後的 agent 模型或環境分佈與蒐集 log 時不同，risk certificate 的機率上界可能不再成立，但這不影響論文的核心方法論貢獻（用隨機化 log 配合 interval-MDP 同時界定多個候選計畫的風險，避免事後選擇偏誤）——這部分的統計邏輯不依賴特定模型版本",
+      "presentation": "clear",
+      "presentationReason": "Problem 1 的形式化定義、Figure 1/2 的直覺圖解、五個研究問題（Q1-Q5）逐一對應實驗設計，敘事清楚",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "rejectionCategory": null,
+      "reason": "跟 EBDP share 同一個被推翻的直覺：『這次呼叫通過了政策檢查』不代表『安全』，差別在於 EBDP 處理『核准的呼叫有沒有被偷換』，這篇處理『合規的呼叫在未來分支裡會不會造成傷害』；兩篇從不同角度打到同一個盲點，而且這篇有目前讀到的三篇中最完整的開源與跨基準實證"
+    },
+    {
+      "arxivId": "2612.00693",
+      "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+      "source": [
+        "layerA",
+        "layerB"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "Agent Evaluation Science Symposium 2026（研討會，非同行審查全文期刊）",
+      "citationCount": 0,
+      "citationVelocity": "發布 2 天，尚無引用資料（Semantic Scholar 429，已重試）",
+      "institution": "Independent Researchers + University of Washington",
+      "communitySignals": [
+        "未見於 HF Daily Papers"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec.3-4：用 difference-of-differences 設計定義『clean square』（四個 cell 版本、budget、評測流程一致才算數），對 Terminal-Bench 2.0（142 列）與 SWE-bench Verified（180 列）的凍結快照逐條稽核，frozen copy 附 SHA-256 雜湊",
+        "量化發現：Terminal-Bench top-20 的 17 個單模型項目中沒有一個同時滿足『四次提交在 30 天內』與『harness 版本一致』；SWE-bench Verified 同樣零個通過",
+        "Sec.7 作者自陳 Limitations：label matching 方式會改變覆蓋率數字（表格內附 bracket 敏感度分析）、board 常缺版本與 budget metadata、近期分組樣本小（6 與 4 筆）"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "古典統計設計（連通性/graph augmentation）套用到真實 leaderboard 稽核，附敏感度分析與明確自陳的限制，但作者自己也承認『近期分組的樣本很小』，推廣到『所有排行榜都這樣』要謹慎",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "論文聲明凍結的 leaderboard 快照（含 SHA-256 雜湊）隨 artifact 釋出，但未見稽核程式碼本身的公開連結"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "『排行榜看起來在比較模型，但公開紀錄其實證不了任何一個 top-20 項目的 harness 效應』這個結論有完整的稽核方法與敏感度分析支持",
+      "primaryLimitation": "作者自陳：近 30 天內的新項目樣本只有 6 筆（Terminal-Bench）與 4 筆（SWE-bench），『不足以支撐關於『新項目』的一般性規則』；覆蓋率數字隨 label matching 寬嚴而變動",
+      "hiddenAssumption": "『Reuse』設計把歷史上各方自行提交的分數當作可重用的資料點，但論文自己也指出『submitter 的 best-of-several 提交會灌水那個 cell』——也就是説重用的歷史分數本身可能已經帶有提交者挑選最佳結果的偏誤，論文並未對這層偏誤做校正",
+      "hiddenAssumptionImpact": "若歷史提交分數系統性偏高（因為提交者只送出最佳跑分），論文算出的『需要補跑幾次才能補滿方格』的數字可能偏保守（實際需要更多次才能消除偏誤），但這不影響核心發現本身——『現有公開紀錄證不了任何 top-20 項目的 harness 效應』這個結論是基於『方格根本不存在』，不是基於方格裡的分數是否精確",
+      "presentation": "clear",
+      "presentationReason": "用『difference-of-differences』與『clean square』兩個概念貫穿全文，圖表（Figure 1、2）直接對應論點，Limitations 獨立一節",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "rejectionCategory": null,
+      "reason": "跟另外兩篇組成同一個主題的第三個角度：前兩篇揭露『單次呼叫通過檢查不代表安全』，這篇揭露『排行榜項目看起來名次確定,但公開紀錄其實證不了你真正想問的問題（換個 harness,這個模型還會贏嗎）』——三篇合起來指向同一件事：看起來已經『過關』的東西，可能根本沒驗證到真正該驗證的那個問題"
+    },
+    {
+      "arxivId": "2612.01514",
+      "title": "Mighty Models, Terrible Teammates",
+      "source": [
+        "layerA",
+        "layerB"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint（Technical Report, Human-Centred Transformative AI Lab, Hasso-Plattner Institute）",
+      "citationCount": 0,
+      "citationVelocity": "發布 2 天，尚無引用資料（Semantic Scholar 429，已重試）",
+      "institution": "Hasso-Plattner Institute, Potsdam（德國）",
+      "communitySignals": [
+        "HF Daily Papers：1 upvote",
+        "作者釋出程式碼與資料集"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "702 個真人 episode、4042 組配對偏好、2560 次中途 dropout handoff，含對照組的 transcript crossover 實驗排除語氣與長度等混淆因子"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "統計把握度高（大量配對樣本、p 值），但樣本限於 4 個協作工程任務場景，是否推廣到其他協作型任務未測試",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "GitHub 程式碼 + HuggingFace 資料集皆公開"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "『標準任務分數與留存率都接近滿分，但隱瞞資訊的行為確實存在且會被同儕偵測』這個落差有扎實的配對實驗支持",
+      "primaryLimitation": "樣本限於 4 個協作工程任務（含私有限制條件），是否推廣到開放式、非工程類協作場景未驗證",
+      "hiddenAssumption": "論文用『同儕事後匿名偏好評分』與『中途接手是否成功』作為『溝通品質』的操作化定義，假設這兩個指標能代表真實的協作傷害；論文未驗證這些代理指標本身是否反映使用者實際受到的影響",
+      "hiddenAssumptionImpact": "若同儕偏好評分與真實協作損失的關聯不如預期緊密，『under-informing 造成的傷害有多大』的量化結論會打折扣，但『標準任務分數無法偵測到 under-informing 行為本身存在』這個核心發現不依賴代理指標的精確度",
+      "presentation": "clear",
+      "presentationReason": "Pareto frontier 圖與對照實驗設計交代清楚，私有限制條件與配對設計說明完整",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "本身是合格候選，證據完整度甚至略高於今日入選的 EBDP（有完整開源與資料集），但揭露的問題性質（多 agent 團隊溝通失靈）跟今日三篇『檢查通過≠真的安全/可信』的主題不是同一類盲點；今日優先呈現能組成一個連貫主題的三篇，本篇列入觀察池，若後續出現同類型的團隊協作失靈論文可配對重新評估"
+    },
+    {
+      "arxivId": "2611.41327",
+      "title": "What Does Tool Ablation Measure? A Text-to-SQL Agent Study",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "citationVelocity": "發布 3 天，尚無引用資料",
+      "institution": "Chungbuk National University + DAQUV Corp（韓國）",
+      "communitySignals": [
+        "未見於 HF Daily Papers"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "沿用 2026-12-02 篩選紀錄：noise floor 分析、renamed-schema control、3 個 backbone 交叉驗證"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "沿用前日判斷：統計顯著性檢驗完整，但作者自陳僅測一個 agent、一個 benchmark family",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "未見公開 code/data"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "沿用前日判斷：方法論分解結論在多個條件下一致",
+      "primaryLimitation": "僅在單一 text-to-SQL agent 與 Spider 2.0-Lite 上驗證",
+      "hiddenAssumption": "沿用前日：單一 semantic-layer text-to-SQL agent 的分解結果，能代表其他工具同時提供操作與環境資訊場景的普遍模式",
+      "hiddenAssumptionImpact": "沿用前日：若換一類工具，分解的具體正負號可能不同，但方法論警示本身不依賴外推即成立",
+      "presentation": "clear",
+      "presentationReason": "沿用前日判斷",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "距今 3 天、decay 已降至 0.85^3≈0.61，今日三篇的證據廣度（跨多基準、形式化證明或大規模稽核）更勝一籌；本篇續留觀察池，待出現跨領域驗證或新 benchmark 覆現再重新評估"
+    },
+    {
+      "arxivId": "2611.41440",
+      "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "citationVelocity": "發布 3 天，尚無引用資料",
+      "institution": "Carnegie Mellon University, Language Technologies Institute",
+      "communitySignals": [
+        "未見於 HF Daily Papers"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "沿用 2026-12-02 篩選紀錄：142 個多輪情境、15 個模型(6 家開發商)，同時評分言語與工具行動兩個管道"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "沿用前日判斷：v0.1 版本，情境由研究團隊設計，尚未見獨立覆現",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "論文摘要未提供公開 benchmark 連結"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "沿用前日判斷",
+      "primaryLimitation": "情境腳本的壓力類型是否涵蓋真實部署會出現的壓力分佈未被驗證",
+      "hiddenAssumption": "沿用前日：研究團隊設計的 142 個模擬情境所涵蓋的自我保存壓力型態，能代表真實部署中 agent 會遇到的壓力分佈",
+      "hiddenAssumptionImpact": "沿用前日：若真實情境的壓力型態不同，26.4% 的整體比例可能不具代表性，但言語與行動脫鉤的行為模式發現不直接依賴代表性",
+      "presentation": "clear",
+      "presentationReason": "沿用前日判斷",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "距今 3 天，decay 降至約 0.61；安全議題與今日主題不同屬（自我保存 vs. 檢查通過的假象），續留觀察池，待 v1 版本或外部覆現再重新評估"
+    },
+    {
+      "arxivId": "2612.00485",
+      "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "citationVelocity": "發布 3 天，尚無引用資料",
+      "institution": "未在摘要揭露（獨立研究者，Zenodo 專案頁）",
+      "communitySignals": [
+        "HF Daily Papers：1 upvote"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "128 個 repository 的機率抽樣、雙標註者獨立審查 + 證據核對，held-out 基準測試三種偵測方法"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "偵測方法在高精確度門檻下『每種方法最多只抓到一個 held-out 衝突』，核心負面結果扎實，但這代表方法論仍在早期階段",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "Zenodo 專案頁釋出資料，程式碼未確認"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "『約五分之一的 repo 有跨工具指令衝突』的量化發現可信，但『NLI 可以優先排序人工審查』只是探索性 post hoc 分析",
+      "primaryLimitation": "三種偵測方法在高精確度設定下近乎失效，論文本身也只能提出『可能有幫助』的探索性結論",
+      "hiddenAssumption": "128 個 repository 的機率抽樣假設能代表『維護中、同時使用多個 coding agent 工具』的真實 repo 分佈，論文未討論抽樣框架本身的覆蓋範圍",
+      "hiddenAssumptionImpact": "若抽樣框架系統性偏向某類專案，『約五分之一』的比例可能不準確，但『現有輕量偵測方法在高精確度下幾乎失效』這個方法論結論不依賴抽樣比例的精確性",
+      "presentation": "clear",
+      "presentationReason": "抽樣與標註流程、三種偵測方法比較交代清楚",
+      "relevance": "direct",
+      "novelty": "adaptation",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "揭露的是 coding agent 設定檔衝突的維運問題，偏向工具可用性而非方法論或安全層的系統性盲點，證據成熟度也只到『初步』；今日三篇的方向價值與證據完整度更高"
+    },
+    {
+      "arxivId": "2612.00471",
+      "title": "TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "citationVelocity": "發布 1 天，尚無引用資料",
+      "institution": "未在摘要揭露（單一作者）",
+      "communitySignals": [
+        "未見於 HF Daily Papers，GitHub repo 已釋出但未見星數資訊"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "12-condition ablation suite，但作者自陳『three-seed comparison does not establish performance equivalence or a reliable difference』（MAPPO baseline 0.463±0.057 vs TERIM 0.433±0.074）"
+      ],
+      "evidenceMaturity": "proof-of-concept",
+      "evidenceMaturityReason": "核心效能對比本身被作者自己否證為不具統計意義，僅剩『可解釋性』的案例研究佐證",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "GitHub 釋出 code 與 seed-level 結果"
+      ],
+      "editorialConfidence": "low",
+      "editorialConfidenceReason": "效能主張站不住，可解釋性主張僅靠十個 episode 的案例研究",
+      "primaryLimitation": "作者自陳三種子比較無法確立效能等價或差異，核心量化結果不可信",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "clear",
+      "presentationReason": "方法與限制皆誠實自陳，但這也直接削弱了可信度判定",
+      "relevance": "indirect",
+      "novelty": "adaptation",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "rejected",
+      "rejectionCategory": "evidence-insufficient",
+      "reason": "屬於傳統深度 RL 的 MARL 可解釋性研究（SMACv2 遊戲環境），非 LLM-based agent；且核心效能對比被作者自己的三種子結果否證為不具統計意義，可信度判定最多到『有條件』，今日重要性低"
+    }
+  ]
+}

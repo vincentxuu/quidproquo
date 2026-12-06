@@ -15,6 +15,8 @@ export interface Env {
   VOCABULARY_ACCESS_AUD?: string
   SESSION: KVNamespace
   AGENT_SESSION_DO: DurableObjectNamespace
+  /** agent runtime 的 cf-agents 框架（src/server/agents/framework-agent.ts） */
+  FRAMEWORK_AGENT?: DurableObjectNamespace
   SANDBOX?: unknown
   RATE: KVNamespace
   DEEP_RESEARCH_KV?: KVNamespace
@@ -116,6 +118,10 @@ export interface Env {
   PIPELINE_KNOWLEDGE_GRAPH_PROTOTYPE_USE_FLOW?: string
   PIPELINE_METADATA_SUGGESTIONS_USE_FLOW?: string
   PIPELINE_INTERNAL_LINKS_USE_FLOW?: string
+  // routine runner on GitHub Actions (ADR 0009): flag in vars, the two credentials are secrets
+  AGENT_ROUTINE_RUNNER_ACTIONS?: string
+  ROUTINE_RUNNER_GITHUB_TOKEN?: string
+  ROUTINE_RUNNER_SECRET?: string
   // GitHub App integration for admin repo access
   GITHUB_APP_ID?: string
   GITHUB_APP_SLUG?: string
@@ -123,6 +129,24 @@ export interface Env {
   // routine notifications (option A: secrets live in env; unset = no global channels = no-op)
   NOTIFICATION_DISCORD_WEBHOOK_URL?: string
   NOTIFICATION_NTFY_TOPIC?: string
+  // site analytics（docs/product/analytics/analytics-setup.md）：公開 ID 在 vars，憑證是 secret
+  ANALYTICS_GA_ENABLED?: string
+  ANALYTICS_GA_MEASUREMENT_ID?: string
+  ANALYTICS_GA_PROPERTY_ID?: string
+  ANALYTICS_CLARITY_ENABLED?: string
+  ANALYTICS_CLARITY_PROJECT_ID?: string
+  ANALYTICS_POSTHOG_ENABLED?: string
+  ANALYTICS_POSTHOG_PROJECT_KEY?: string
+  ANALYTICS_POSTHOG_INGEST_HOST?: string
+  ANALYTICS_POSTHOG_SESSION_RECORDING?: string
+  ANALYTICS_POSTHOG_PROJECT_ID?: string
+  ANALYTICS_POSTHOG_API_HOST?: string
+  ANALYTICS_CF_ACCOUNT_ID?: string
+  ANALYTICS_CF_SITE_TAG?: string
+  CF_ANALYTICS_API_TOKEN?: string
+  GA_SERVICE_ACCOUNT_JSON?: string
+  CLARITY_API_TOKEN?: string
+  POSTHOG_PERSONAL_API_KEY?: string
 }
 
 export function getEnv(): Env {

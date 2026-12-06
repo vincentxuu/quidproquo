@@ -159,6 +159,10 @@ const ANILIST_QUERY = `query ($id: Int, $search: String, $year: Int) {
   Media(id: $id, search: $search, seasonYear: $year, type: ANIME) {
     id idMal episodes duration bannerImage seasonYear status format
     title { romaji english native }
+    description(asHtml: false)
+    coverImage { large }
+    startDate { year month day }
+    endDate { year month day }
     relations { edges { relationType node { id type format status } } }
     studios(isMain: true) { nodes { name } }
     staff(perPage: 50, sort: RELEVANCE) { edges { role node { id name { full native } } } }
@@ -215,9 +219,24 @@ async function anilist(variables) {
   return { media: json?.data?.Media, json };
 }
 
-// 一季算進系列的條件：TV 本篇（含短篇、網路動畫），或多集的特別篇（如進擊的巨人完結篇）
+// 一季算進系列的條件：TV 本篇（含短篇、網路動畫），或份量等同一季的特別篇：
+// 多集，或單集但是電影長度的完結篇（AniList 把進擊的巨人完結篇拆成前後篇兩個單集 SPECIAL）
 const isSeason = (n) =>
-  ['TV', 'TV_SHORT', 'ONA'].includes(n.format) || (n.format === 'SPECIAL' && (n.episodes ?? 0) >= 2);
+  ['TV', 'TV_SHORT', 'ONA'].includes(n.format) ||
+  (n.format === 'SPECIAL' && ((n.episodes ?? 0) >= 2 || (n.duration ?? 0) >= 45));
+
+/** AniList 的 FuzzyDate → YYYY-MM-DD／YYYY-MM／YYYY；沒有年份回 null */
+const fuzzyDate = (d) =>
+  d?.year ? [d.year, d.month, d.day].filter(Boolean).map((n, i) => (i ? String(n).padStart(2, '0') : n)).join('-') : null;
+
+/** AniList 簡介是純文字但夾 <br>、<i> 與結尾的「(Source: …)」註記；只留正文 */
+const cleanDescription = (s) =>
+  s
+    ? decode(s.replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ''))
+        .replace(/\(Source:[^)]*\)\s*$/i, '')
+        .replace(/\n{3,}/g, '\n\n')
+        .trim() || null
+    : null;
 const SEASON_LIMIT = 10;
 
 /** 從登記的那一季沿 SEQUEL 往後走，收集同系列已播出的各季（電影只穿過、不收） */
@@ -290,9 +309,17 @@ async function fromAniList(work, knownId) {
           ? s.title.english
           : s.title.romaji,
       native: s.title.native,
-      year: s.seasonYear,
+      year: s.seasonYear ?? s.startDate?.year ?? null,
       episodes: s.episodes ?? null,
       status: s.status,
+      format: s.format,
+      start: fuzzyDate(s.startDate),
+      end: fuzzyDate(s.endDate),
+      studios: s.studios.nodes.map((n) => n.name),
+      directors: uniqBy(directorsOf(s), (d) => d.id.anilist).map((d) => d.name),
+      // 英文原文只當站主寫中文各季簡介的出處，頁面不直接顯示
+      descriptionSource: cleanDescription(s.description),
+      coverUrl: s.coverImage?.large ?? null,
       ids: { anilist: s.id, mal: s.idMal },
     })),
     studios: uniqBy(seasons.flatMap((s) => s.studios.nodes.map((n) => n.name)), (x) => x),
@@ -328,6 +355,11 @@ for (const work of works) {
     : await fromTmdb(work);
 
   const backdrop = await download(raw.backdropUrl, `${work.slug}-backdrop`);
+  const seasonList = [];
+  for (const [i, s] of (raw.seasonList ?? []).entries()) {
+    const { coverUrl, ...rest } = s;
+    seasonList.push({ ...rest, cover: await download(coverUrl, `seasons/${work.slug}-${String(i + 1).padStart(2, '0')}`) });
+  }
   const cast = [];
   for (const [i, c] of raw.cast.entries()) {
     const { imageUrl, ...rest } = c;
@@ -343,7 +375,7 @@ for (const work of works) {
     runtime: raw.runtime,
     episodes: raw.episodes,
     seasons: raw.seasons,
-    ...(raw.seasonList ? { seasonList: raw.seasonList } : {}),
+    ...(raw.seasonList ? { seasonList } : {}),
     studios: raw.studios,
     directors: raw.directors,
     cast,

@@ -47,17 +47,24 @@ export function findTokenRedefinitions(text, names) {
   return hits;
 }
 
-// 規則 7：後台、通用元件、設計頁與專案手冊不准寫字面色（2026-11-27 後台統一到 tokens.css）。
+// 規則 7：全站（src/ 下的頁面、元件、樣式）不准寫字面色（2026-11-27 後台統一到 tokens.css，11-30 擴及前台）。
 // 後台曾在 3000 行 CSS 裡累積上百個寫死的 hex、不存在的 var(--color-*) fallback 與 Tailwind 色盤 class，
 // 深色模式全壞、跟前台不同色。顏色只能是 var(--token) 或 globals.css 接好的語意 class。
 // 唯一例外：flow builder 的節點分類色盤（step-fields.ts，理由寫在檔內）。
 const LITERAL_SCOPE = [
-  'src/styles/admin-tokens.css', 'src/styles/globals.css', 'src/layouts/AdminV2Layout.astro',
+  'src/styles/admin-tokens.css', 'src/styles/globals.css', 'src/styles/ui-recipes.css', 'src/styles/shadcn-theme.css', 'src/layouts/AdminV2Layout.astro',
   'src/components/admin/', 'src/components/ui/', 'src/components/design/', 'src/pages/admin/', 'src/pages/design/',
   'src/pages/handbook/', 'src/layouts/DocsShell.astro',
   'src/components/assistant-ui/', 'src/components/ai-elements/',
 ];
-const LITERAL_ALLOW = new Set(['src/components/admin/console/flow-builder/step-fields.ts']);
+const LITERAL_ALLOW = new Set(['src/components/admin/console/flow-builder/step-fields.ts', 'src/styles/tokens.css']);
+// 字面色在這些情境是機制需要，不是設計選擇：遮罩只看透明度、列印永遠是白紙黑字、
+// ::backdrop 在舊瀏覽器不繼承自訂屬性所以要留備用值。整行含這些字樣就不檢查。
+const LITERAL_LINE_EXEMPT = /mask-image|-webkit-mask|@media print|::backdrop/;
+// 規則 7 的全站範圍；規則 8（字級、圓角）仍只管 LITERAL_SCOPE。
+// 只管畫面：頁面、元件、版型、樣式。src/lib（例如 email HTML 不支援 CSS 變數）與測試不在範圍。
+const COLOR_SCOPE = ['src/pages/', 'src/components/', 'src/layouts/', 'src/styles/'];
+const COLOR_SCOPE_SKIP = ['src/pages/dev/'];
 const PALETTE = 'slate|gray|zinc|neutral|stone|red|green|emerald|blue|amber|yellow|orange|sky|indigo|violet|purple|pink|rose|teal|lime|cyan';
 const LITERAL_PATTERNS = [
   [/(?:^|[^&\w])#[0-9a-fA-F]{3,8}\b/, '字面 hex 色'],
@@ -71,6 +78,7 @@ export function findColorLiterals(text) {
   const hits = [];
   text.split('\n').forEach((line, i) => {
     const code = line.replace(/\/\/.*$|\/\*.*?\*\/|^\s*\*.*$/g, '');
+    if (LITERAL_LINE_EXEMPT.test(code)) return;
     const hit = LITERAL_PATTERNS.find(([re]) => re.test(code));
     if (hit) hits.push({ line: i + 1, label: hit[1] });
   });
@@ -194,20 +202,30 @@ for (const file of walk(CHAT_ROOT, ['.tsx'])) {
 
 for (const file of walk(SRC_ROOT, ['.astro', '.css', '.tsx', '.ts'])) {
   const rel = path.relative(process.cwd(), file).split(path.sep).join('/');
-  if (LITERAL_ALLOW.has(rel) || !LITERAL_SCOPE.some((s) => rel === s || (s.endsWith('/') && rel.startsWith(s)))) continue;
+  if (LITERAL_ALLOW.has(rel)) continue;
   const text = fs.readFileSync(file, 'utf8');
-  for (const { line, label } of findColorLiterals(text)) {
-    add(file, line, `${label}——後台／通用元件／設計頁的顏色只能用 var(--token) 或語意 class（bg-primary、text-muted-foreground），值在 src/styles/tokens.css`);
+  if (COLOR_SCOPE.some((s) => rel.startsWith(s)) && !COLOR_SCOPE_SKIP.some((s) => rel.startsWith(s)) && !/\.test\.[jt]sx?$/.test(rel)) {
+    for (const { line, label } of findColorLiterals(text)) {
+      add(file, line, `${label}——顏色只能用 var(--token) 或語意 class（bg-primary、text-muted-foreground），值在 src/styles/tokens.css`);
+    }
   }
+  if (!LITERAL_SCOPE.some((s) => rel === s || (s.endsWith('/') && rel.startsWith(s)))) continue;
   for (const { line, label } of findScaleLiterals(text)) {
     add(file, line, `${label}——字級用 var(--fs-*)（Tailwind 寫 text-(length:--fs-sm)），圓角用 var(--corner-*)；相對單位 em、50% 可以`);
   }
 }
 
 // 規則 6：dark: 哨兵——刪掉這行，深色下所有 dark: 規則靜默失效（2026-09-18 事故）。
-const chatCss = path.resolve('src/styles/chat.css');
-if (!fs.readFileSync(chatCss, 'utf8').includes('@custom-variant dark')) {
-  add(chatCss, 1, '缺少 @custom-variant dark——本站用 [data-theme] 切換，沒這行 dark: 全死');
+// shadcn 語意色與 dark: variant 全站一份（shadcn-theme.css），Chat 與後台兩個 Tailwind 入口都要引入它。
+const themeCss = path.resolve('src/styles/shadcn-theme.css');
+if (!fs.existsSync(themeCss) || !fs.readFileSync(themeCss, 'utf8').includes('@custom-variant dark')) {
+  add(themeCss, 1, '缺少 @custom-variant dark——本站用 [data-theme] 切換，沒這行 dark: 全死');
+}
+for (const entry of ['src/styles/chat.css', 'src/styles/globals.css']) {
+  const file = path.resolve(entry);
+  const text = fs.readFileSync(file, 'utf8');
+  if (!text.includes('shadcn-theme.css')) add(file, 1, '沒有 @import "./shadcn-theme.css"——shadcn 色彩對應只准有一份，不要在這裡另寫 @theme');
+  if (/@theme\s+inline/.test(text)) add(file, 1, '另寫了 @theme inline——shadcn 色彩對應只在 shadcn-theme.css');
 }
 
 if (errors.length > 0) {

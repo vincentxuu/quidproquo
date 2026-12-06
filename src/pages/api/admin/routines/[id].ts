@@ -1,7 +1,7 @@
 export const prerender = false
 import type { APIRoute } from 'astro'
 import { requireAdmin } from '@/lib/auth/admin'
-import { json, badRequest } from '@/lib/api/response'
+import { json, badRequest, serverError } from '@/lib/api/response'
 import { env } from 'cloudflare:workers'
 import type { Env } from '@/lib/config/env'
 import { getWaitUntil, startRoutineRun } from '@/lib/agent/routine-run'
@@ -38,8 +38,14 @@ export const PUT: APIRoute = async ({ cookies, params, request }) => {
   const body = (await request.json().catch(() => ({}))) as Record<string, unknown>
   const fields: string[] = []
   const vals: unknown[] = []
-  for (const k of ['name', 'instructions', 'trigger_type', 'cron', 'repo', 'model']) {
+  for (const k of ['name', 'instructions', 'trigger_type']) {
     if (body[k] !== undefined) { fields.push(`${k} = ?`); vals.push(String(body[k])) }
+  }
+  // NULL means "none" (cron, repo) or "default model": null or a blank string must not be stored as the text "null".
+  for (const k of ['cron', 'repo', 'model']) {
+    if (body[k] === undefined) continue
+    const value = body[k] === null ? '' : String(body[k]).trim()
+    fields.push(`${k} = ?`); vals.push(value || null)
   }
   if (body.enabled !== undefined) { fields.push('enabled = ?'); vals.push(body.enabled ? 1 : 0) }
   if (body.connectors !== undefined) { fields.push('connectors = ?'); vals.push(JSON.stringify(body.connectors)) }
@@ -47,7 +53,8 @@ export const PUT: APIRoute = async ({ cookies, params, request }) => {
   if (body.notification_channels !== undefined) { fields.push('notification_channels = ?'); vals.push(JSON.stringify(body.notification_channels)) }
   if (body.behavior_auto_fix_pr !== undefined) { fields.push('behavior_auto_fix_pr = ?'); vals.push(body.behavior_auto_fix_pr ? 1 : 0) }
   if (body.behavior_auto_create_pr !== undefined) { fields.push('behavior_auto_create_pr = ?'); vals.push(body.behavior_auto_create_pr ? 1 : 0) }
-  if (body.cron !== undefined && body.cron !== null && body.cron !== '' && !parseCron(String(body.cron))) {
+  const newCron = body.cron === undefined || body.cron === null ? null : String(body.cron).trim() || null
+  if (newCron && !parseCron(newCron)) {
     return badRequest('invalid cron expression (5 fields, UTC)')
   }
   if (!fields.length) return badRequest('no fields')
@@ -55,12 +62,13 @@ export const PUT: APIRoute = async ({ cookies, params, request }) => {
   if (body.cron !== undefined || body.enabled) {
     const current = await e.DB.prepare('SELECT cron, stagger_seconds FROM routines WHERE id = ?').bind(params.id)
       .first<{ cron: string | null; stagger_seconds: number }>()
-    const cron = body.cron !== undefined ? (body.cron ? String(body.cron) : null) : current?.cron ?? null
+    const cron = body.cron !== undefined ? newCron : current?.cron ?? null
     fields.push('next_run_at = ?'); vals.push(cron ? nextRoutineRunAt(cron, current?.stagger_seconds ?? 0) : null)
   }
   fields.push('updated_at = ?'); vals.push(Date.now()); vals.push(params.id)
   await e.DB.prepare(`UPDATE routines SET ${fields.join(', ')} WHERE id = ?`).bind(...(vals as unknown[])).run()
   const row = await e.DB.prepare('SELECT * FROM routines WHERE id = ?').bind(params.id).first()
+  if (!row) return json({ error: 'not found' }, 404)
   return json({ routine: row })
 }
 
@@ -81,13 +89,17 @@ export const POST: APIRoute = async ({ cookies, params, request, locals }) => {
   const routine = await e.DB.prepare('SELECT * FROM routines WHERE id = ?').bind(params.id).first() as Record<string, unknown> | null
   if (!routine) return json({ error: 'not found' }, 404)
 
-  const { sessionId, run } = await startRoutineRun(e, {
-    id: String(params.id),
-    instructions: String(routine.instructions ?? ''),
-    model: routine.model ? String(routine.model) : null,
-    repo: routine.repo ? String(routine.repo) : null,
-  }, { trigger: 'manual' })
-  getWaitUntil(locals)?.(run)
-
-  return json({ sessionId, routineId: params.id })
+  try {
+    const { sessionId, run } = await startRoutineRun(e, {
+      id: String(params.id),
+      instructions: String(routine.instructions ?? ''),
+      model: routine.model ? String(routine.model) : null,
+      repo: routine.repo ? String(routine.repo) : null,
+    }, { trigger: 'manual' })
+    getWaitUntil(locals)?.(run)
+    return json({ sessionId, routineId: params.id })
+  } catch (error) {
+    // Creating the session failed before any run started; report it instead of an empty 500 page.
+    return serverError(error instanceof Error ? error.message : 'failed to start run')
+  }
 }

@@ -1,0 +1,2581 @@
+{
+  "date": "2026-12-05",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv list/cs.AI/new + list/cs.MA/new batch announced 2026-12-04（Friday；2026-12-05 週六無新公告，沿用同一批次）；cs.AI 113 篇新投稿 + 172 篇跨領域 cross-list，cs.MA 1 篇新投稿 + 12 篇 cross-list，並以 Q1-Q3 site:arxiv.org 查詢補充發現",
+    "layerB": [
+      "HuggingFace Daily Papers API (huggingface.co/api/daily_papers)",
+      "site:huggingface.co/papers 與 site:paperswithcode.com 查詢",
+      "Semantic Scholar API（本輪持續 429 rate limited，已依 fallback 鏈記錄 toolDegradation，未阻斷篩選）"
+    ],
+    "layerC": "lookback from 2026-11-21 to 2026-12-04，讀取 .research/daily-arxiv-screening/ 過去 14 天記錄，57 篇候選重新進入回溯池（50 篇 stronger-competitor carried forward 未重新深讀全文，2 篇今日重新深讀後晉升為 selected：2612.03206 DoG 原為 2026-12-04 watch）"
+  },
+  "toolDegradation": [
+    "Semantic Scholar API 多次回 429 Too Many Requests（已重試 3 次以上），改以 HF Daily Papers / 第三方技術部落格轉述與 NeurIPS 官方 poster 頁佐證背景信號，未使用已退役工具",
+    "Groundlane web_search 的 Exa provider 在部分查詢回 'exa unavailable'，已自動改用 Tavily/Brave，不影響結果完整性"
+  ],
+  "generatedAt": "2026-12-05T06:00:00Z",
+  "candidates": [
+    {
+      "arxivId": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint（未經同行審查）",
+      "citationCount": 1,
+      "citationVelocity": "1 citation in 3 days (Semantic Scholar)",
+      "institution": "Microsoft Research",
+      "communitySignals": [
+        "HF Daily Papers 當日 #2",
+        "84 upvotes",
+        "GitHub microsoft/FreeHand 已有公開 repo"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Section 'Experiments': 11 個 model-benchmark settings（5 個 benchmark × 3 個前沿模型家族）",
+        "Figure 3/Table 2: 平均分數 63.2% vs 第一方 harness 58.4%，成本 $3.23 vs $6.70",
+        "Appendix G: task-level paired permutation test 與 two-level cluster bootstrap，p<0.001",
+        "Figure 4 Ablation: 拆解 A1(策略)/A2(工具)/A3(記憶) 三個決策軸的個別貢獻"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "跨 5 個 benchmark、3 個模型家族、11 個 settings，含統計顯著性檢定與消融實驗；但僅在非對抗性任務（coding/science/GUI/enterprise workflow）驗證",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "GitHub: github.com/microsoft/FreeHand（已公開程式碼）"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "「前沿模型在非對抗性任務上，拿掉預設流程/工具/記憶規則後更好更快更省」此限縮主張有跨 benchmark 的統計檢定支持",
+      "primaryLimitation": "只在不含惡意／不可信輸入的任務上測試；拿掉的是流程、工具、記憶的『預設』，不是權限與沙箱邊界，但論文完全沒有測試對抗情境下『少管』是否仍然安全",
+      "hiddenAssumption": "拿掉人工預設規則後，前沿模型會用新獲得的自主權做出對任務有利的決定，而不會在沒有護欄時做出有害或失控的動作——論文完全沒有在有惡意/不可信輸入的情境下測試這個假設",
+      "hiddenAssumptionImpact": "若情境換成有惡意注入的輸入，這個前提可能不成立；但論文的核心主張（非對抗性任務下更好更快更省）本身不依賴這個前提成立與否，影響範圍是『這個結論能否外推到安全攸關場景』，不影響已驗證範圍內的結論",
+      "presentation": "clear",
+      "presentationReason": "方法、三個決策軸（A1/A2/A3）、實驗設定與限制邊界都說明清楚，附完整 appendix 統計方法",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "Microsoft Research 出品，HF Daily Papers 當日 #2／84 upvotes，11 個 model-benchmark settings 的統計顯著結果，直接挑戰『agent harness 該不該幫模型做決定』這個業界正在做的事"
+    },
+    {
+      "arxivId": "2612.03206",
+      "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+      "source": [
+        "layerA",
+        "layerC"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "NeurIPS 2026 accepted（已同行審查）",
+      "citationCount": 0,
+      "citationVelocity": "發布 3 天，Semantic Scholar API 429 無法取得精確數字；以發布天數推估接近 0",
+      "institution": "KAIST (Korea Advanced Institute of Science and Technology)",
+      "communitySignals": [
+        "NeurIPS 2026 官方 poster（neurips.cc/virtual/2026/poster/152263）",
+        "未見於 HF Daily Papers 榜單"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Table 1: 三個 benchmark（GAIA/GPQA/HLE）× ECE/Brier/AUROC 三指標，DoG 在每個 cell 排名第一或第二",
+        "Section 4: 跨 7 個 base LLM、3 種工具設定驗證仍保持校準，且不重新 fit 也能跨 benchmark 保持排序",
+        "Appendix F: DAG 無環比例 98.2%（結構有效性檢查）",
+        "Section 4.4: confidence 分數用於 test-time scaling 投票加權，優於單純多數投票"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "三個不同性質的 benchmark、7 個 backbone、5 次重跑標準差，並有特徵消融（Table 2）支持每個設計決策，NeurIPS 同行審查通過",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "論文稱釋出互動式診斷工具（open-source interactive diagnostic tool），但校準器訓練資料/程式碼釋出範圍未在摘要層級確認"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "『用 DAG 重構軌跡可以比線性序列方法更準確抓出 agent 的過度自信』這個限縮主張有三個 benchmark 的校準指標直接支持",
+      "primaryLimitation": "DAG 是由 agent 自己的模型對完成的軌跡做『事後』單次重構，論文只驗證了圖是否無環（98.2%），沒有獨立驗證這個重構的依賴關係是否真的反映原始推理過程，還是模型編造的合理敘事",
+      "hiddenAssumption": "agent 自己事後重構的 DAG（哪個步驟支持了最終答案）忠實反映了原本的推理依賴關係，而不是模型事後編造的一套『看起來合理』的因果故事",
+      "hiddenAssumptionImpact": "即使 DAG 的內部結構只是『有用的虛構』而非真實因果，論文的校準指標（ECE/Brier/AUROC）是直接對照 ground-truth 正確性評估的，所以核心的『校準效果更好』結論仍然站得住；影響的是『為什麼有效』的機制解釋，不是『是否有效』的結論",
+      "presentation": "clear",
+      "presentationReason": "方法分成兩階段（DAG 構建、特徵校準）說明清楚，節點/邊的分類定義明確，實驗設定、baseline 選取邏輯都交代完整",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 同行審查通過，三個 benchmark 的校準指標一致勝出，直接回答『怎麼知道 agent 自己說的信心能不能信』——這正好是 Freehand『放手讓模型自己決定』之後，讀者下一個該問的問題"
+    },
+    {
+      "arxivId": "2611.35150",
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 4,
+      "topicGate": "pass",
+      "venue": "arXiv preprint（未經同行審查）",
+      "citationCount": 0,
+      "citationVelocity": "發布 10 天，Semantic Scholar API 429 無法取得精確數字；以發布天數推估接近 0",
+      "institution": "Pennsylvania State University + Robert Bosch LLC (Research and Technology Center)",
+      "communitySignals": [
+        "未見於 HF Daily Papers 榜單",
+        "未找到公開 GitHub repo",
+        "已被多個第三方技術部落格/摘要站（AIDB、VibeLeaderboard 等）轉述介紹"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Section IV + 安全定理：影響力預算 β／回饋預算 σ 的證明，並在 Lean 做機器驗證的形式化證明",
+        "Section 評估：4 個模型在 AgentDojo（已有 914 star 的既有 benchmark）與自建 ReplanInject（45 個任務）上測試",
+        "與 CaMeL、Progent、FIDES 三個既有防禦方法比較，並測試 adaptive attack（刻意針對 Trident 設計的攻擊）",
+        "ReplanInject 完成率 54%–74%，有人在 loop 覆核時無攻擊成功"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "形式化證明＋機器驗證＋既有與自建兩個 benchmark＋adaptive attack 測試，證據形式與主張（『可證明地』限制未信任資料的影響力）相稱，但 ReplanInject 是作者自建、尚未見外部複現",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "論文描述 Lean 形式化與評估協定，但摘要/HTML 可讀部分未找到公開程式碼或 ReplanInject 資料集連結"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "形式保證（2^(β+σ) 條可觀察路徑上限）本身證明紮實，但這不等於『零洩漏』，實際任務完成率 54–74% 仍有相當比例在攻擊下失敗，且三模型架構的延遲/成本未在可讀部分量化",
+      "primaryLimitation": "威脅模型明確排除直接提示注入，並假設工具『依規格誠實執行』、受信任來源的宣告（例如信件寄件者欄位）正確無誤；若這些宣告本身可被偽造，防線會比論文描述的更脆弱",
+      "hiddenAssumption": "威脅模型假設工具執行完全依照規格，且管理者宣告為『受信任』的來源（如使用者自己的日曆、內部目錄）在執行時真的無法被攻擊者寫入或偽造",
+      "hiddenAssumptionImpact": "若『受信任來源』的宣告本身可被繞過（例如假造寄件人或入侵一個被標記為受信任的系統），Trident 的核心防護會被繞過一個入口；但形式化保證對『明確標示為不受信任』的資料仍然成立，核心機制沒有被推翻，只是信任邊界的實務維護變得更重要",
+      "presentation": "clear",
+      "presentationReason": "三個 LLM 的角色分工、威脅模型、三個挑戰與對應機制都講得清楚，並用具體情境（幫 Jane 處理餐飲信件）示範攻擊與防禦",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "形式化證明＋機器驗證＋既有 benchmark 複合評估，在 14 天回溯池中持續被記錄為合格候選但輸給更貼題的候選；今日與 Freehand／DoG 形成『放手自主 → 驗證信心 → 架構性限制風險』的完整論述，角度互補而非重疊"
+    },
+    {
+      "arxivId": "2612.04420",
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint（未經同行審查）",
+      "citationCount": 0,
+      "citationVelocity": "發布 4 天（cs.AI/cs.MA 交叉公告於今日批次），尚無引用資料",
+      "institution": "University of Massachusetts Amherst",
+      "communitySignals": [
+        "未見於 HF Daily Papers 榜單"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "正文『Six Cracks』一節整理既有文獻中的觀察與已知的 impossibility results（社會選擇理論、repeated-training models），屬於綜合既有結果並映射到新框架，而非自行推導新的形式證明",
+        "第 4 節提出五個研究挑戰，性質偏向議程設定（research agenda）"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "核心論證是把已發表的 impossibility 結果映射到『alignment-as-process』框架並提出研究挑戰，屬於立場/綜論性質，沒有本篇原創的新形式證明或實證資料",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "概念性論文，無程式碼或資料可供重跑"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "引用的既有 impossibility 結果本身可信，但本篇『新』貢獻主要是框架整理與議程提出，主張強度需相應降低",
+      "primaryLimitation": "純粹的立場／綜論論文，依選案標準『除非事件本身具有重大影響，不作為 daily 主選論文』；沒有新的實證或原創形式結果可供讀者驗證",
+      "hiddenAssumption": "映射既有的社會選擇 impossibility 結果到『多 agent 對齊』場景時，原始定理的假設條件在新場景下仍然適用——論文沒有逐一檢驗這個映射是否忠實",
+      "hiddenAssumptionImpact": "若映射不夠精確，『沒有對齊流程能同時滿足所有期望性質』這個結論的具體適用範圍會縮小，但大方向（對齊無法只靠訓練單一目標達成，需要系統層防線）仍能從既有文獻獨立成立",
+      "presentation": "clear",
+      "presentationReason": "六個 crack 的框架與五個研究挑戰陳述清楚，論證脈絡容易跟隨",
+      "relevance": "direct",
+      "novelty": "repackaging",
+      "todayImportance": "medium",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "evidence-insufficient",
+      "reason": "本質是立場/綜論論文（整理既有 impossibility 結果＋提出研究議程），依選案標準『純 position paper 除非有重大影響不作為主選』；今日三篇入選者皆有原創實證或形式化證明，證據形式更紮實，留進回溯池觀察後續是否有具體後續研究或引用熱度"
+    },
+    {
+      "arxivId": "2612.04801",
+      "title": "NLtoInsight: A Multi-Agent Framework for Large Scale Scientific Data Exploration",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "Submitted to IEEE TVCG（未經同行審查，正在投稿中）",
+      "citationCount": 0,
+      "citationVelocity": "發布 2 天，尚無引用資料",
+      "institution": "未標註（摘要層級未見機構資訊）",
+      "communitySignals": [
+        "未見於 HF Daily Papers 榜單",
+        "cs.MA 今日唯一一篇新投稿"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "摘要：在 4 個科學資料集（GB 到 PB 規模）、88 個自然語言查詢上評測，並有使用者研究",
+        "量化結果：關鍵洞見有效率 76.2% vs 單一 agent ReAct baseline 的 56.4%"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "只讀到摘要層級，76.2% vs 56.4% 的比較基準單一（只對比一個 ReAct baseline），且是投稿中未經同行審查的版本",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [
+        "未讀正文，無法確認程式碼/資料釋出狀況"
+      ],
+      "editorialConfidence": "low",
+      "editorialConfidenceReason": "僅摘要層級評估，未核對正文的任務設計與使用者研究方法",
+      "primaryLimitation": "科學視覺化這個垂直應用場景較窄，且比較基準只有一個 baseline，今日優先呈現對讀者更直接可執行的三篇",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "未深讀正文",
+      "relevance": "indirect",
+      "novelty": "adaptation",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "今日 cs.MA 唯一新投稿，多 agent 架構用於科學資料探索有具體數字，但應用場景窄（科學視覺化）、比較基準單一，今日重要性低於三篇入選者；留進回溯池"
+    },
+    {
+      "arxivId": "2611.26007",
+      "title": "System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），與今日三篇選定主題不同，證據廣度不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.25705",
+      "title": "STARK: Moving towards Personalized Agents That Truly Learn and Remember",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），記憶管理方向扎實，但今日選定的三篇聚焦『自主權如何驗證與限制』，與記憶管理是不同切角，證據廣度也不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.25855",
+      "title": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），記憶管理方向扎實，但今日選定的三篇聚焦『自主權如何驗證與限制』，與記憶管理是不同切角，證據廣度也不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.25407",
+      "title": "ChronoDossier: Long-Form Personas as Temporal Memory Representations",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），記憶管理方向扎實，但今日選定的三篇聚焦『自主權如何驗證與限制』，與記憶管理是不同切角，證據廣度也不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.25363",
+      "title": "Stop Going in Circles: Loop-Triggered Routing for System 1 Decision Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），路由/委派方向扎實，但與今日『自主、驗證、限制風險』主題不同，且多輪觀察後證據仍未明顯超越今日入選者；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.25380",
+      "title": "Beyond Weight Updates: Evolving Agent Harnesses for Domain Specialization",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），與今日選定的 Freehand（harness 是否該幫 agent 做決定）主題相鄰，但證據廣度（單一 harness／單一場景）不如 Freehand 的 5 benchmark、3 模型家族、統計檢定；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.26423",
+      "title": "Seer: Guiding Small Deep-Research Agents with Shared Decision Models",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），深度研究 agent 方向扎實，但與今日主題不同，今日優先呈現自主權/驗證/安全三個角度；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.26248",
+      "title": "TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.25360",
+      "title": "AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.25773",
+      "title": "Duopra: From Full-Duplex Conversation to Full-Duplex Agency",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "indirect",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），全雙工語音互動場景較窄，與今日主題不同；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.26346",
+      "title": "Context as a Resource",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 12,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 12 天（decay(0.85^12)≈0.142），記憶管理方向扎實，但今日選定的三篇聚焦『自主權如何驗證與限制』，與記憶管理是不同切角，證據廣度也不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.26910",
+      "title": "AstronautBench: Measuring Agent Self-Improvement Across Episodes Through Knowledge, Evidence, and Progress",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 11,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 11 天（decay(0.85^11)≈0.167），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.27116",
+      "title": "CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 11,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 11 天（decay(0.85^11)≈0.167），與今日選定的 Freehand（harness 是否該幫 agent 做決定）主題相鄰，但證據廣度（單一 harness／單一場景）不如 Freehand 的 5 benchmark、3 模型家族、統計檢定；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.26980",
+      "title": "Contexture: Runtime Context Eviction for High-Throughput Agent Serving",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 11,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 11 天（decay(0.85^11)≈0.167），記憶服務基礎設施優化，偏工程面而非今日讀者決策面向；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.27095",
+      "title": "Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 11,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 11 天（decay(0.85^11)≈0.167），與今日選定的 Trident（untrusted data 如何影響 agent 決策）主題相關，但證據完整度（形式化證明＋既有與自建 benchmark＋adaptive attack）不如 Trident；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.27443",
+      "title": "Learning When to Ask: Advisor-Aware Post-Training for SLM Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 11,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 11 天（decay(0.85^11)≈0.167），路由/委派方向扎實，但與今日『自主、驗證、限制風險』主題不同，且多輪觀察後證據仍未明顯超越今日入選者；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.27107",
+      "title": "Omo: Giving Continuing AI-Agent Work a Place to Return To",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 11,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 11 天（decay(0.85^11)≈0.167），與今日選定的 Freehand（harness 是否該幫 agent 做決定）主題相鄰，但證據廣度（單一 harness／單一場景）不如 Freehand 的 5 benchmark、3 模型家族、統計檢定；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34624",
+      "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），與今日選定的 Freehand 同屬『harness 該不該幫 agent 做決定』的問題，但本篇只在作者自家單一 harness 上驗證，尚無第三方複現，證據廣度不如 Freehand；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33612",
+      "title": "Failure Broadens, Success Sharpens: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），記憶管理方向扎實，但今日選定的三篇聚焦『自主權如何驗證與限制』，與記憶管理是不同切角，證據廣度也不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34576",
+      "title": "Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），與今日三篇選定主題不同，證據廣度不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34147",
+      "title": "Letting Models Manage Their Own Context: Where We Stand",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），與 Freehand 處理同一個問題（context/memory 該由 harness 控管還是模型自主管理），但只在單一 harness 上驗證，Freehand 的證據廣度（5 benchmark、統計顯著檢定）更完整，依選案標準屬 stronger-competitor；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34466",
+      "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34852",
+      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33242",
+      "title": "CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），多 agent 協作/評測方向有價值，但與今日三篇聚焦的『單一 agent 自主權與可信度』主題不同，留待後續聚類；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34327",
+      "title": "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），路由/委派方向扎實，但與今日『自主、驗證、限制風險』主題不同，且多輪觀察後證據仍未明顯超越今日入選者；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33193",
+      "title": "Formalization, Transparency, and Collusion in Open-Source Game Theory",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），理論貢獻紮實但偏賽局論／機制設計，與今日三篇的實證/系統/形式化安全主題不同切角；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34112",
+      "title": "Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 7 天（decay(0.85^7)≈0.321），系統性文獻綜合，屬趨勢背景類型而非今天的新實證發現，依選案標準不作為 daily 主選；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.27112",
+      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 6,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 6 天（decay(0.85^6)≈0.377），與今日選定的 Trident（untrusted data 如何影響 agent 決策）主題相關，但證據完整度（形式化證明＋既有與自建 benchmark＋adaptive attack）不如 Trident；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.32238",
+      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 6,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "indirect",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 6 天（decay(0.85^6)≈0.377），機器人操作場景，與今日聚焦的 LLM agent 軟體層自主權主題距離較遠；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2609.38270",
+      "title": "VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），與今日三篇選定主題不同，證據廣度不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.30895",
+      "title": "Speak When You See It: Proactive Task Assistants Should Wait for Evidence, Not the Clock",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），與今日選定的 Freehand（harness 是否該幫 agent 做決定）主題相鄰，但證據廣度（單一 harness／單一場景）不如 Freehand 的 5 benchmark、3 模型家族、統計檢定；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33318",
+      "title": "What Must LLM Agents Communicate? From Information Loss to Communication Failures",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），多 agent 協作/評測方向有價值，但與今日三篇聚焦的『單一 agent 自主權與可信度』主題不同，留待後續聚類；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33402",
+      "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），路由/委派方向扎實，但與今日『自主、驗證、限制風險』主題不同，且多輪觀察後證據仍未明顯超越今日入選者；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33457",
+      "title": "Playfulness as Feedback for Agentic Game Development",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "indirect",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），應用展示型，缺乏與今日三篇同等級的量化評測佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33497",
+      "title": "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），RAG/檢索方向與今日『自主權驗證』主題不同；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33563",
+      "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），多 agent 協作/評測方向有價值，但與今日三篇聚焦的『單一 agent 自主權與可信度』主題不同，留待後續聚類；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33627",
+      "title": "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），理論貢獻紮實但偏賽局論／機制設計，與今日三篇的實證/系統/形式化安全主題不同切角；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33676",
+      "title": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33700",
+      "title": "Sports Agent: A Self-Evolving System for Conversational Data Analytics",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "indirect",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），應用展示型，缺乏與今日三篇同等級的量化評測佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33706",
+      "title": "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），多模態視覺 agent 方向與今日文字/工具型 agent 主題不同；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33822",
+      "title": "MetaDecomp: Adaptive Task Decomposition via Meta-Learned Procedural Memory",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），記憶管理方向扎實，但今日選定的三篇聚焦『自主權如何驗證與限制』，與記憶管理是不同切角，證據廣度也不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.33897",
+      "title": "EATS: Scaling Tool-Use Experience for Medical Reasoning Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "indirect",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），特定垂直場景的應用案例，與今日三篇的通用性主題相比範圍較窄；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34044",
+      "title": "Reliable User Simulation in Complex Multi-Step Workflows",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34120",
+      "title": "From Data Room to Report: End-to-End AI Support for M&A Legal Due Diligence",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "indirect",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），特定垂直場景的應用案例，與今日三篇的通用性主題相比範圍較窄；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.34603",
+      "title": "VisualMontage: Manipulating the Beliefs of Vision-Language Agents with Authentic Image Sequences",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 5,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 5 天（decay(0.85^5)≈0.444），與今日三篇選定主題不同，證據廣度不如入選論文；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.35673",
+      "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 4,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 4 天（decay(0.85^4)≈0.522），與今日選定的 Trident（untrusted data 如何影響 agent 決策）主題相關，但證據完整度（形式化證明＋既有與自建 benchmark＋adaptive attack）不如 Trident；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.35455",
+      "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 4,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 4 天（decay(0.85^4)≈0.522），深度研究 agent 方向扎實，但與今日主題不同，今日優先呈現自主權/驗證/安全三個角度；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.36814",
+      "title": "Can LLM Agents Coordinate Without Negotiation? Evidence from Decentralized Goal Assignment",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 4,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 4 天（decay(0.85^4)≈0.522），多 agent 協作/評測方向有價值，但與今日三篇聚焦的『單一 agent 自主權與可信度』主題不同，留待後續聚類；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.41327",
+      "title": "What Does Tool Ablation Measure? A Text-to-SQL Agent Study",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 3,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 3 天（decay(0.85^3)≈0.614），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.41440",
+      "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 3,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 3 天（decay(0.85^3)≈0.614），自我保存等安全議題重要，但與今日『自主權如何被驗證與限制』切角不同，已持續觀察數輪；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.41869",
+      "title": "MExAS: Measuring Exhaustive Agentic Search",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 3,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 3 天（decay(0.85^3)≈0.614），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.41784",
+      "title": "Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 3,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 3 天（decay(0.85^3)≈0.614），可觀測性基礎設施方向嚴謹，但與今日讀者決策面向的三個主題不同；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.41691",
+      "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 3,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "indirect",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 3 天（decay(0.85^3)≈0.614），特定垂直場景的應用案例，與今日三篇的通用性主題相比範圍較窄；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.41659",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 3,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 3 天（decay(0.85^3)≈0.614），GUI grounding 效率評測與今日主題不同切角；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.39149",
+      "title": "When Local Guarantees Do Not Compose: Orchestrating Agentic Workflows under Shared Resource Constraints",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 3,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 3 天（decay(0.85^3)≈0.614），多 agent 編排方向扎實，但與今日聚焦單一 agent 自主權/信心/安全主題不同；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2611.39246",
+      "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 3,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 3 天（decay(0.85^3)≈0.614），與今日選定的 DoG（agent 信心/能力的評測方法）主題相關，但未見同等級的跨 benchmark 校準指標或同行審查佐證；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2612.01514",
+      "title": "Mighty Models, Terrible Teammates",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 2,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 2 天（decay(0.85^2)≈0.722），多 agent 協作/評測方向有價值，但與今日三篇聚焦的『單一 agent 自主權與可信度』主題不同，留待後續聚類；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2612.03504",
+      "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 1 天（decay(0.85^1)≈0.85），多 agent 編排方向扎實，但與今日聚焦單一 agent 自主權/信心/安全主題不同；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2612.02821",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 1 天（decay(0.85^1)≈0.85），深度研究 agent 方向扎實，但與今日主題不同，今日優先呈現自主權/驗證/安全三個角度；14 天硬上限內持續觀察"
+    },
+    {
+      "arxivId": "2612.03298",
+      "title": "ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "not-assessed（延續先前輪次評估，本輪未重新深讀全文）",
+      "citationCount": null,
+      "citationVelocity": "not-assessed",
+      "institution": "not-assessed",
+      "communitySignals": [
+        "延續先前輪次記錄，本輪未重新查證"
+      ],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "延續先前輪次評估，本輪聚焦今日三篇入選論文的深度核查，未重新深讀本篇全文"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "carried forward from earlier round",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "carried forward from earlier round",
+      "primaryLimitation": "not-assessed（延續先前輪次）",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "carried forward from earlier round",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Layer C 回溯池第 1 天（decay(0.85^1)≈0.85），多 agent 協作/評測方向有價值，但與今日三篇聚焦的『單一 agent 自主權與可信度』主題不同，留待後續聚類；14 天硬上限內持續觀察"
+    }
+  ]
+}

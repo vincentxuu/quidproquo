@@ -90,7 +90,7 @@
 
 .hero-link--primary {
   background: var(--brand-500);
-  color: #fff !important;
+  color: var(--text-on-solid) !important;
   padding: 0.45rem 1rem;
   border-radius: 6px;
   transition: background 0.15s;
@@ -98,11 +98,11 @@
 
 .hero-link--primary:hover {
   background: var(--brand-700);
-  color: #fff !important;
+  color: var(--text-on-solid) !important;
 }
 
 .hero-link--primary svg {
-  fill: #fff;
+  fill: var(--text-on-solid);
 }
 
 /* ── Highlights ── */
@@ -161,7 +161,7 @@
   width: 100%;
   border-radius: 10px;
   border: 1px solid var(--border);
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-card-hover);
 }
 
 /* ── Content ── */

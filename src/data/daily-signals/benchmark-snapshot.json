@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "swebench_verified_top5": [
     { "rank": 1, "model": "Sonar Foundation Agent + Claude 4.5 Opus", "org": "Sonar", "score": 79.20 },
     { "rank": 2, "model": "live-SWE-agent + Claude 4.5 Opus medium", "org": "UIUC", "score": 79.20 },
@@ -8,16 +8,16 @@
     { "rank": 5, "model": "EPAM AI/Run Developer Agent + Atlassian Rovo Dev + Claude 4.5 Opus（三方並列 76.80）", "org": "EPAM／Atlassian／Anthropic", "score": 76.80 }
   ],
   "lmsys_agent_top5": [
-    { "rank": 1, "model": "Claude Fable 5.2 (Max)", "score": 27.44, "ci": "[24.44%, 30.44%]" },
-    { "rank": 2, "model": "Claude Opus 5.5 (Max)", "score": 19.12, "ci": "[17.05%, 21.18%]" },
-    { "rank": 3, "model": "Gemini 4 Neon (High)", "score": 18.29, "ci": "[15.78%, 20.79%]" },
-    { "rank": 4, "model": "Gemini 4 Carbon (High)", "score": 16.13, "ci": "[15.44%, 16.82%]" },
-    { "rank": 5, "model": "Claude Sonnet 5.5 (Max)", "score": 15.21, "ci": "[12.31%, 18.11%]" }
+    { "rank": 1, "model": "Claude Fable 5.2 (Max)", "score": 1435, "scale": "Elo" },
+    { "rank": 2, "model": "Claude Opus 5.5 (Max)", "score": 1351, "scale": "Elo" },
+    { "rank": 3, "model": "Gemini 4 Neon (xHigh)", "score": 1313, "scale": "Elo" },
+    { "rank": 4, "model": "Gemini 4 Carbon (High)", "score": 1305, "scale": "Elo" },
+    { "rank": 5, "model": "GPT-6 Astra (Max)", "score": 1283, "scale": "Elo" }
   ],
   "aa_agentic_index_top3": [
-    { "rank": 1, "model": "Gemini 4 Neon (Antigravity CLI, xhigh)", "org": "Google", "score": 59 },
-    { "rank": 2, "model": "Claude Code + Fable 5.2 (xhigh) ／ Claude Code + Opus 5.5 (max)（並列）", "org": "Anthropic", "score": 58 },
-    { "rank": 3, "model": "Muse Code + Wonder Full (max)", "org": "Meta", "score": 54 }
+    { "rank": 1, "model": "Antigravity CLI + Gemini 4 Neon (xhigh)", "org": "Google", "score": 58.6 },
+    { "rank": 2, "model": "Claude Code + Claude Fable 5.2 (xhigh, default fallback)", "org": "Anthropic", "score": 58.5 },
+    { "rank": 3, "model": "Devin Fusion CLI + Claude Opus 5.5 (max) + GPT-6 Luna (high)", "org": "Cognition", "score": 58.4 }
   ],
   "cursorbench_top5": [
     { "rank": 1, "model": "Gemini 4 Neon (Extra High)", "org": "Google", "score": 65.4, "version": "4.1" },
@@ -27,5 +27,5 @@
     { "rank": 5, "model": "Claude Opus 5.5 (Max)", "org": "Anthropic", "score": 58.1, "version": "4.1" }
   ],
   "morphllm_top3": null,
-  "notes": "2026-11-29：Groundlane MCP web_fetch／web_search 可用，但 lmarena.ai／cursor.com 直連 web_fetch 本次分別遇 browser-challenge 與 Bad Gateway，改用 web_search 交叉比對二次引用來源，toolDegradation 記錄於此。SWE-bench Verified（Bash curl 直連 raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json，4,091,442 bytes，與昨日同一位元數，python3 -I 解析 180 筆 Verified 結果）：前 5 名 79.20／79.20／78.80／77.40／76.80，與 2026-11-28 快照逐位元相同，無異動。LMSYS Agent Arena Index：web_search 命中 lmarena.ai／benchleader.com 官方與二次引用，前 5 名順位 Fable 5.2(Max)／Opus 5.5(Max)／Gemini 4 Neon(High)／Gemini 4 Carbon(High)／Sonnet 5.5(Max) 與昨日快照順位一致（benchleader.com 顯示的 Elo 式分數 1448.5／1342.1／1331.4／1304.1／1291.8 與快照原記的勝率% 格式為不同量表，但排名順序不變，不構成異動）。CursorBench 4.1（web_search 命中 benchlm.ai／ridgebench.com／aibenchindex.com 多方二次引用）：前 5 名 65.4／61.5／61.4／61.3／58.1 與昨日快照逐項相同；aibenchindex.com 明確標註「CursorBench 4.1 currently shows the 2026-11-19 53-row table」，changelog 仍停在 Nov 18，無新版本。Artificial Analysis Coding Agent Index：web_search 僅命中 2026-11-14 的 ArtificialAnalysis 官方 X 貼文（「Claude Fable 5.2 and Claude Opus 5.5 share the lead at 58」）與 benchlm.ai 的另一份小數點版本（58.6／58.5／58.4...），後者疑為過期或不同快照、與快照記錄的整數版（59／58／58）量表不同，但兩者都指向 Antigravity+Neon 與 Fable/Opus 並列前段的同一格局，無法找到比 2026-11-14 更新且互相牴觸的官方公告，判定無新異動。Q1/Q2 補充 web_search（day 範圍）發現 Sber GigaChat 4 自測 SWE-bench Verified 80.89%（非 swebench.com 官方榜、Sber 不在 watchlist）、ornith-ai/Ornith-1.5-397B 於 HuggingFace 社群表自報 86 分（非 swebench.com 官方榜、ornith-ai 不在 watchlist）、WarpGrep v2（YC Launch）SWE-bench Pro 加成（非本 routine P1/P2 追蹤榜單），均不構成觸發條件。morphllm.com/leaderboard 本次重新嘗試仍 404（與昨日相同），維持既有 Q-023 阻塞，無新進展。"
+  "notes": "2026-12-06：Groundlane MCP web_fetch／web_search 正常。SWE-bench Verified：Bash curl 直連 raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json（4,091,442 bytes，與前日同一位元數），python3 -I 解析出 Verified 180 筆結果：前 5 名 79.20／79.20／78.80／77.40／76.80，與 2026-12-05 快照逐項相同，無異動。LMSYS Agent Arena：web_fetch 直連 benchlm.ai/benchmarks/arena-agent 鏡像，仍是 December 3, 2026 board（與前日同一份快照，Arena 尚未發新 board）：前 5 名 1435／1351／1313／1305／1283 逐項相同，無異動。Artificial Analysis Coding Agent Index：web_fetch 直連 benchlm.ai/benchmarks/aacodingagents，仍是 source captured 2026-12-03 的快照，前 3 名 Antigravity CLI+Gemini 4 Neon(xhigh) 58.6／Claude Code+Fable 5.2(xhigh) 58.5／Devin Fusion CLI+Opus 5.5(max)+GPT-6 Luna(high) 58.4，與前日快照逐項相同，無異動。CursorBench 4.1：benchlm.ai/benchmarks/cursorbench 鏡像，仍是 data verified December 4, 2026 的快照，前 5 名 65.4／61.5／61.4／61.3／58.1 與前日快照逐項相同，版本仍是 4.1（2026-11-18 發布），無新版本。Q1/Q2 補充 web_search（week 範圍）：結果多為第三方聚合站（lmmarketcap、benchleader、llm-stats、metatext、openlm.ai 等）對既有榜單的鏡像或舊資料，無 watchlist 追蹤榜單（SWE-bench／LMSYS Agent Arena／MorphLLM／Open LLM Leaderboard／Terminal-Bench）的新排名或分數異動；SWE-Bench Pro V2（benchleader.com）、FantasticML、Harness Leaderboard 等均非 watchlist 既有榜單。均不構成觸發條件。morphllm.com/leaderboard 本次重新嘗試仍回 429（Vercel Security Checkpoint），維持既有 Q-023 阻塞，無新進展。整體結論：今日無 Benchmark 異動，未產出文章。"
 }

@@ -1,5 +1,6 @@
 ---
 import { requireAdmin, adminReturnTo } from '../lib/auth/admin'
+import '../styles/tokens.css'
 import { accessConfigured } from '../lib/auth/access'
 const next = adminReturnTo(Astro.url.searchParams.get('next'))
 if (accessConfigured()) {
@@ -16,12 +17,20 @@ const error = Astro.url.searchParams.get('error')
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Login — quidproquo</title>
+  <script is:inline>
+    const stored = localStorage.getItem('theme');
+    if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
   <style>
-    body { font-family: sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; background: #f5f5f5; }
-    form { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.1); display: flex; flex-direction: column; gap: 1rem; min-width: 280px; }
-    input[type=password] { padding: .5rem; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; }
-    button { padding: .5rem 1rem; background: #333; color: white; border: none; border-radius: 4px; cursor: pointer; }
-    .error { color: red; font-size: .875rem; }
+    body { font-family: 'Noto Sans TC Local', 'PingFang TC', ui-sans-serif, system-ui, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; background: var(--bg-subtle); color: var(--text-primary); }
+    form { background: var(--bg-card); border: 1px solid var(--border); padding: var(--space-8); border-radius: var(--corner-md); box-shadow: var(--shadow-card-hover); display: flex; flex-direction: column; gap: var(--space-4); min-width: 280px; }
+    input[type=password] { padding: var(--space-2); border: 1px solid var(--border-strong); border-radius: var(--corner-sm); background: var(--bg-page); color: var(--text-primary); font-size: var(--fs-md); }
+    input[type=password]:focus { outline: none; box-shadow: var(--focus-ring); border-color: var(--brand-500); }
+    button { padding: var(--space-2) var(--space-4); background: var(--brand-700); color: var(--text-on-solid); border: none; border-radius: var(--corner-sm); cursor: pointer; font-weight: 600; }
+    button:hover { background: var(--brand-900); }
+    .error { color: var(--danger); font-size: var(--fs-sm); }
   </style>
 </head>
 <body>

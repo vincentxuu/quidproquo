@@ -1,0 +1,393 @@
+---
+export const prerender = false;
+import { env } from 'cloudflare:workers';
+import AdminV2Layout from '@/layouts/AdminV2Layout.astro';
+import AdminPanel from '@/components/admin/AdminPanel.astro';
+import AdminButton from '@/components/admin/AdminButton.astro';
+import AdminBadge from '@/components/admin/AdminBadge.astro';
+import AdminState from '@/components/admin/AdminState.astro';
+import AdminTable from '@/components/admin/AdminTable.astro';
+import { requireAdmin } from '@/lib/auth/admin';
+import { analyticsToolStatus, type AnalyticsVars } from '@/lib/analytics/config';
+import '@/styles/globals.css';
+
+// middleware 已用 Access 擋 /admin/*；這裡再驗一次，沒設 Access 的環境也不會外流設定狀態。
+const auth = await requireAdmin(Astro.cookies, Astro.request);
+if (!auth.ok) return auth.response;
+
+const status = analyticsToolStatus(env as unknown as AnalyticsVars);
+const tools = [status.cloudflare, status.ga, status.posthog, status.clarity];
+const breadcrumb = [
+  { label: 'Settings', href: '/admin/settings' },
+  { label: 'Site', href: '/admin/settings/site' },
+];
+const sectionTitle: Record<string, string> = {
+  cloudflare: 'Cloudflare Web Analytics',
+  ga: 'Google Analytics 4',
+  posthog: 'PostHog',
+  clarity: 'Microsoft Clarity',
+};
+const sectionDesc: Record<string, string> = {
+  cloudflare: '邊緣注入，不設 cookie；瀏覽數與造訪數、來源、國家、裝置。',
+  ga: '使用者、工作階段、參與率與平均參與時間。',
+  posthog: '頁面瀏覽與不重複使用者（autocapture）。',
+  clarity: '最新一天快照：捲動深度、參與時間、狂點與無效點擊。熱圖與錄影請到 Clarity。',
+};
+---
+
+<AdminV2Layout section="settings" title="讀者分析" breadcrumb={breadcrumb}>
+  <div class="ana-header">
+    <p class="page-desc">四個分析工具的摘要與每篇文章的數字。結果快取 1 小時；Clarity 只讀每日快照。設定步驟見 docs/product/analytics/analytics-setup.md。</p>
+    <label class="ana-range">
+      <span class="admin-section-desc">期間</span>
+      <select id="ana-days" class="select">
+        <option value="7">最近 7 天</option>
+        <option value="30" selected>最近 30 天</option>
+        <option value="90">最近 90 天</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="ana-grid">
+    {tools.map((t) => (
+      <AdminPanel title={sectionTitle[t.id]} description={sectionDesc[t.id]} class="ana-tool">
+        <AdminButton slot="actions" href={t.dashboardUrl} icon="arrow-up-right" variant="ghost">開啟儀表板</AdminButton>
+        <div class="ana-badges">
+          <AdminBadge tone={t.collecting ? 'success' : 'neutral'}>{t.collecting ? '收集中' : '前台未載入'}</AdminBadge>
+          <AdminBadge tone={t.pullReady ? 'success' : 'warning'}>{t.pullReady ? '後台已連線' : '未設定'}</AdminBadge>
+        </div>
+        {t.missing.length > 0 && (
+          <p class="admin-section-desc ana-missing">
+            缺少：{t.missing.map((m, i) => <>{i > 0 && '、'}<code>{m}</code></>)}
+          </p>
+        )}
+        <div id={`ana-${t.id}`} data-tool={t.id} class="ana-body">
+          {t.pullReady ? <AdminState tone="loading">載入中…</AdminState> : <AdminState tone="empty">未設定，補上上面列出的 var／secret 後才會顯示數字。</AdminState>}
+        </div>
+      </AdminPanel>
+    ))}
+  </div>
+
+  <AdminPanel title="每篇文章" description="合併各工具的文章路徑（/posts/…）。點欄名排序；標題來自 D1 posts 表，對不到時只顯示路徑。">
+    <AdminTable minWidth="880px" flush>
+      <thead>
+        <tr>
+          <th><button type="button" class="ana-sort" data-sort="title">文章</button></th>
+          <th><button type="button" class="ana-sort" data-sort="cfViews">CF 瀏覽</button></th>
+          <th><button type="button" class="ana-sort" data-sort="gaViews">GA 瀏覽</button></th>
+          <th><button type="button" class="ana-sort" data-sort="gaAvgEngagementSeconds">GA 平均參與</button></th>
+          <th><button type="button" class="ana-sort" data-sort="posthogViews">PostHog 瀏覽</button></th>
+          <th><button type="button" class="ana-sort" data-sort="clarityScrollDepth">Clarity 捲動深度</button></th>
+        </tr>
+      </thead>
+      <tbody id="ana-posts">
+        <tr><td colspan="6"><AdminState tone="loading">載入中…</AdminState></td></tr>
+      </tbody>
+    </AdminTable>
+  </AdminPanel>
+</AdminV2Layout>
+
+<style>
+  .ana-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+  .ana-range {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .ana-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+    gap: var(--space-4);
+    margin-bottom: var(--space-4);
+  }
+  .ana-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    padding: 0 var(--space-4);
+  }
+  .ana-missing {
+    padding: var(--space-2) var(--space-4) 0;
+    overflow-wrap: anywhere;
+  }
+  .ana-body {
+    padding: var(--space-3) var(--space-4) var(--space-4);
+  }
+  .ana-sort {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    cursor: pointer;
+    padding: 0;
+  }
+  .ana-sort[aria-sort] {
+    color: var(--text-primary);
+  }
+  .ana-body :global(.ana-metrics) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+    gap: var(--space-2);
+    margin-bottom: var(--space-3);
+  }
+  .ana-body :global(.ana-sub) {
+    margin: var(--space-3) 0 var(--space-1);
+    color: var(--text-secondary);
+    font-size: var(--fs-xs);
+    font-weight: 750;
+  }
+  .ana-body :global(.ana-bars) {
+    display: grid;
+    gap: var(--space-1);
+  }
+  .ana-body :global(.ana-bar) {
+    display: grid;
+    grid-template-columns: minmax(0, 9rem) minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--fs-xs);
+  }
+  .ana-body :global(.ana-bar-label) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--text-secondary);
+  }
+  .ana-body :global(.ana-bar-track) {
+    height: 0.5rem;
+    border-radius: var(--corner-pill);
+    background: var(--bg-subtle);
+    overflow: hidden;
+  }
+  .ana-body :global(.ana-bar-fill) {
+    display: block;
+    height: 100%;
+    background: var(--brand-500);
+  }
+  .ana-body :global(.ana-note) {
+    margin-top: var(--space-2);
+    color: var(--text-muted);
+    font-size: var(--fs-xs);
+  }
+  :global(#ana-posts .ana-path) {
+    display: block;
+    color: var(--text-muted);
+    font-size: var(--fs-xs);
+    overflow-wrap: anywhere;
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    var daysEl = document.getElementById('ana-days');
+    var postsEl = document.getElementById('ana-posts');
+    var posts = [];
+    var sortKey = 'cfViews';
+    var sortDesc = true;
+
+    function el(tag, cls, text) {
+      var n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text !== undefined) n.textContent = text;
+      return n;
+    }
+    function fmtNum(n) {
+      return typeof n === 'number' && isFinite(n) ? Math.round(n).toLocaleString('zh-TW') : '—';
+    }
+    function fmtSec(n) {
+      if (typeof n !== 'number' || !isFinite(n)) return '—';
+      var s = Math.round(n);
+      return s >= 60 ? Math.floor(s / 60) + ' 分 ' + (s % 60) + ' 秒' : s + ' 秒';
+    }
+    function fmtPct(n, already) {
+      if (typeof n !== 'number' || !isFinite(n)) return '—';
+      return (already ? n : n * 100).toFixed(1) + '%';
+    }
+    function state(tone, text) {
+      return el('p', 'admin-state ' + tone, text);
+    }
+    function metrics(items) {
+      var grid = el('div', 'ana-metrics');
+      items.forEach(function (it) {
+        var m = el('div', 'admin-metric');
+        m.append(el('span', 'admin-metric-value', it[1]), el('span', 'admin-metric-label', it[0]));
+        grid.append(m);
+      });
+      return grid;
+    }
+    function bars(title, rows, valueOf, labelOf) {
+      var frag = document.createDocumentFragment();
+      if (!rows || !rows.length) return frag;
+      frag.append(el('h3', 'ana-sub', title));
+      var list = el('div', 'ana-bars');
+      var max = Math.max.apply(null, rows.map(valueOf).concat([1]));
+      rows.forEach(function (r) {
+        var row = el('div', 'ana-bar');
+        var track = el('span', 'ana-bar-track');
+        var fill = el('span', 'ana-bar-fill');
+        fill.style.width = Math.max(2, (valueOf(r) / max) * 100) + '%';
+        track.append(fill);
+        var label = el('span', 'ana-bar-label', labelOf(r));
+        label.title = labelOf(r);
+        row.append(label, track, el('span', '', fmtNum(valueOf(r))));
+        list.append(row);
+      });
+      frag.append(list);
+      return frag;
+    }
+
+    var render = {
+      cloudflare: function (d) {
+        var f = document.createDocumentFragment();
+        f.append(metrics([['瀏覽數', fmtNum(d.totals.pageViews)], ['造訪數', fmtNum(d.totals.visits)]]));
+        f.append(bars('每日瀏覽', d.trend, function (r) { return r.pageViews; }, function (r) { return r.date; }));
+        f.append(bars('來源', d.referrers.slice(0, 10), function (r) { return r.count; }, function (r) { return r.key; }));
+        f.append(bars('國家', d.countries.slice(0, 10), function (r) { return r.count; }, function (r) { return r.key; }));
+        f.append(bars('裝置', d.devices, function (r) { return r.count; }, function (r) { return r.key; }));
+        return f;
+      },
+      ga: function (d) {
+        var f = document.createDocumentFragment();
+        f.append(metrics([
+          ['使用者', fmtNum(d.totals.users)],
+          ['工作階段', fmtNum(d.totals.sessions)],
+          ['瀏覽數', fmtNum(d.totals.pageViews)],
+          ['參與率', fmtPct(d.totals.engagementRate)],
+          ['平均參與時間', fmtSec(d.totals.avgEngagementSeconds)],
+        ]));
+        f.append(bars('每日使用者', d.trend, function (r) { return r.users; }, function (r) { return r.date; }));
+        return f;
+      },
+      posthog: function (d) {
+        var f = document.createDocumentFragment();
+        f.append(metrics([['頁面瀏覽', fmtNum(d.totals.pageViews)], ['不重複使用者', fmtNum(d.totals.users)]]));
+        f.append(bars('每日瀏覽', d.trend, function (r) { return r.pageViews; }, function (r) { return r.date; }));
+        return f;
+      },
+      clarity: function (d) {
+        var f = document.createDocumentFragment();
+        if (!d.latest) {
+          f.append(state('empty', '還沒有快照。每日 03:00（UTC）排程會拉前一天的資料，設定 token 後隔天才會出現。'));
+          return f;
+        }
+        var s = d.latest.summary;
+        f.append(metrics([
+          ['捲動深度', fmtPct(s.scrollDepth, true)],
+          ['活躍參與時間', fmtSec(s.activeTimeSeconds)],
+          ['狂點工作階段', fmtPct(s.rageClickSessionsPct, true)],
+          ['無效點擊工作階段', fmtPct(s.deadClickSessionsPct, true)],
+          ['工作階段', fmtNum(s.sessions)],
+        ]));
+        f.append(el('p', 'ana-note', '快照日期 ' + d.latest.date + '；期間內共 ' + d.snapshotDays + ' 天快照。'));
+        return f;
+      },
+    };
+
+    function renderSection(id, sec) {
+      var box = document.getElementById('ana-' + id);
+      if (!box || !sec) return;
+      if (sec.state === 'unconfigured') return;
+      if (sec.state === 'error') {
+        box.replaceChildren(state('error', '讀取失敗：' + (sec.error || '未知錯誤')));
+        return;
+      }
+      var frag = render[id](sec.data);
+      if (sec.cachedAt) frag.append(el('p', 'ana-note', '資料時間 ' + new Date(sec.cachedAt).toLocaleString('zh-TW')));
+      box.replaceChildren(frag);
+    }
+
+    function renderPosts() {
+      var rows = posts.slice().sort(function (a, b) {
+        var av = a[sortKey];
+        var bv = b[sortKey];
+        if (sortKey === 'title') {
+          av = a.title || a.path;
+          bv = b.title || b.path;
+          return sortDesc ? String(bv).localeCompare(String(av)) : String(av).localeCompare(String(bv));
+        }
+        av = typeof av === 'number' ? av : -1;
+        bv = typeof bv === 'number' ? bv : -1;
+        return sortDesc ? bv - av : av - bv;
+      });
+      document.querySelectorAll('.ana-sort').forEach(function (b) {
+        if (b.dataset.sort === sortKey) b.setAttribute('aria-sort', sortDesc ? 'descending' : 'ascending');
+        else b.removeAttribute('aria-sort');
+      });
+      if (!rows.length) {
+        var tr = el('tr');
+        var td = el('td');
+        td.colSpan = 6;
+        td.append(state('empty', '沒有文章數字：至少要有一個工具已連線，且期間內有讀者。'));
+        tr.append(td);
+        postsEl.replaceChildren(tr);
+        return;
+      }
+      var frag = document.createDocumentFragment();
+      rows.forEach(function (r) {
+        var tr = el('tr');
+        var titleTd = el('td');
+        var a = el('a', '', r.title || r.path);
+        a.href = r.path;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        titleTd.append(a);
+        if (r.title) titleTd.append(el('span', 'ana-path', r.path));
+        tr.append(
+          titleTd,
+          el('td', '', fmtNum(r.cfViews)),
+          el('td', '', fmtNum(r.gaViews)),
+          el('td', '', fmtSec(r.gaAvgEngagementSeconds)),
+          el('td', '', fmtNum(r.posthogViews)),
+          el('td', '', fmtPct(r.clarityScrollDepth, true)),
+        );
+        frag.append(tr);
+      });
+      postsEl.replaceChildren(frag);
+    }
+
+    async function load() {
+      document.querySelectorAll('.ana-body').forEach(function (box) {
+        if (box.querySelector('.admin-state.empty') && !box.querySelector('.ana-metrics')) return;
+        box.replaceChildren(state('loading', '載入中…'));
+      });
+      try {
+        var res = await fetch('/api/admin/site/analytics?days=' + encodeURIComponent(daysEl.value), { credentials: 'same-origin' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        var data = await res.json();
+        Object.keys(data.sections).forEach(function (id) { renderSection(id, data.sections[id]); });
+        posts = data.posts || [];
+        renderPosts();
+      } catch (err) {
+        var tr = el('tr');
+        var td = el('td');
+        td.colSpan = 6;
+        td.append(state('error', '讀取失敗：' + (err && err.message ? err.message : err)));
+        tr.append(td);
+        postsEl.replaceChildren(tr);
+      }
+    }
+
+    document.querySelectorAll('.ana-sort').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (sortKey === b.dataset.sort) sortDesc = !sortDesc;
+        else {
+          sortKey = b.dataset.sort;
+          sortDesc = sortKey !== 'title';
+        }
+        renderPosts();
+      });
+    });
+    daysEl.addEventListener('change', load);
+    load();
+  })();
+</script>

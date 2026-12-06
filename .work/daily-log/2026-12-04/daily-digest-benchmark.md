@@ -1,0 +1,1 @@
+今日無 Benchmark 異動，未產出文章。SWE-bench Verified／LMSYS Agent Arena／AA Coding Agent Index／CursorBench 4.1 前 5（或前 3）名與 2026-12-03 快照逐項相同，無排名或分數異動；morphllm.com/leaderboard 仍 429（Vercel Security Checkpoint，Q-023 既有阻塞）。已更新 benchmark-snapshot.json 的 date 與 notes。

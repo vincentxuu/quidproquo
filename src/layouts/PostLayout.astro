@@ -2,6 +2,7 @@
 // src/layouts/PostLayout.astro
 import { getLangFromUrl, useTranslations, type Lang } from '../i18n/utils';
 import Icons from '../components/Icons.astro';
+import SiteAnalytics from '../components/SiteAnalytics.astro';
 import { ChatSidebar } from '../components/Chat/ChatSidebar';
 import { ChatFloating } from '../components/Chat/ChatFloating';
 import '../styles/tokens.css';
@@ -11,6 +12,7 @@ import '../styles/videoGallery.css';
 import '../styles/videoChapters.css';
 import '../styles/flowDiagram.css';
 import '../styles/diagram.css';
+import '../styles/bodyMap.css';
 import '../styles/slideReader.css';
 import 'katex/dist/katex.min.css';
 
@@ -111,6 +113,7 @@ const pageTitle =
       document.documentElement.setAttribute('data-theme', 'dark');
     }
   </script>
+  <SiteAnalytics />
 </head>
 <body class:list={{ "is-article": isArticle, ...(bodyClass ? { [bodyClass]: true } : {}) }}>
   <div class="progress-bar" id="progress-bar"></div>

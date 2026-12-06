@@ -1,5 +1,5 @@
 ---
-title: "For a Coding Agent, Build a Good IDE First | Stanford CS329Z Lecture 17"
+title: "For a Coding Agent, Build a Good IDE First | Stanford CS329Z Lecture 18"
 date: 2026-09-10
 updated: 2026-10-29
 category: ai
@@ -8,9 +8,9 @@ tags: [cs329z, ai-course, stanford, ai-agent, rag]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 18
-tldr: "Per the schedule, Lecture 17 covers how coding agents work end to end: the SWE-agent, Claude Code and OpenHands architectures, scaffolds as design decisions, SWE-bench and the 4-tuple framework in practice, and the future of software development. The readings cover SWE-agent's ACI, OpenHands's event-stream sandbox, Claude Code practice, long-running harnesses and SWE-bench."
-description: "A preview of Stanford CS329Z Lecture 17, Coding & Software Agents: digests of SWE-agent's ACI design, OpenHands's event-stream sandbox, Claude Code practice, long-running harnesses and SWE-bench's task structure."
+  order: 19
+tldr: "Per the schedule, Lecture 18 covers how coding agents work end to end: the SWE-agent, Claude Code and OpenHands architectures, scaffolds as design decisions, SWE-bench and the 4-tuple framework in practice, and the future of software development. The readings cover SWE-agent's ACI, OpenHands's event-stream sandbox, Claude Code practice, long-running harnesses and SWE-bench."
+description: "A preview of Stanford CS329Z Lecture 18, Coding & Software Agents: digests of SWE-agent's ACI design, OpenHands's event-stream sandbox, Claude Code practice, long-running harnesses and SWE-bench's task structure."
 draft: false
 ---
 
@@ -18,13 +18,13 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-Give an agent a GitHub issue: can it fix it on its own? That is where Lecture 17 (Nov 18, Coding & Software Agents) begins. The end-to-end flow has five steps: understand the request, find the relevant code, write a reproduction script, change the code, and run the tests. The deliverable is a patch plus a passing test suite. HW2 is due Friday, Nov 20.
+Give an agent a GitHub issue: can it fix it on its own? That is where Lecture 18 (Mon Nov 30, Coding & Software Agents) begins. The end-to-end flow has five steps: understand the request, find the relevant code, write a reproduction script, change the code, and run the tests. The deliverable is a patch plus a passing test suite.
 
-Think of it as an apprentice engineer who can use a computer: give it a task and tools, and it makes progress by trial and error in a sandbox. The assigned [SWE-agent](https://arxiv.org/abs/2405.15793) answers the interface question, what tools an agent needs to edit code effectively; [OpenHands](https://arxiv.org/abs/2407.16741) answers the platform question, how sandboxes, tool libraries and evaluation combine into a general base. The additional readings are Claude Code best practices, long-running harnesses and SWE-bench, all digested here. The Monday (Nov 16) guest lecture of the same week has no announced topic or readings; this series will add it once the course site does. As of 2026-10-29 this lecture has no public slides, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. Lecture numbers after 11 follow schedule order; the course site currently lists only dates and topics.
+Think of it as an apprentice engineer who can use a computer: give it a task and tools, and it makes progress by trial and error in a sandbox. The assigned [SWE-agent](https://arxiv.org/abs/2405.15793) answers the interface question, what tools an agent needs to edit code effectively; [OpenHands](https://arxiv.org/abs/2407.16741) answers the platform question, how sandboxes, tool libraries and evaluation combine into a general base. The additional readings are Claude Code best practices, long-running harnesses and SWE-bench, all digested here. The Nov 16 guest lecture was on SWE-bench, given by its authors Carlos Jimenez and Alexander Wettig (Anthropic), and its assigned reading is the same paper listed here as an additional reading; watching that session (see the [Lecture 16 guide](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en)) before this post's SWE-bench section makes the task construction and grading more concrete. As of 2026-12-01 the course site has not linked slides for this lecture, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. This series numbers lectures by the official slide file names; Lecture 18 is inferred from schedule order and will be confirmed once the slides are posted.
 
 ## Follow one repair through interface, environment, patch, and verification
 
-The [official schedule](https://cs329z.stanford.edu/) still marks November 16's guest lecture TBA and places Coding & Software Agents on November 18. As of October 23, 2026, no public slides are linked. This preparation path follows SWE-agent, OpenHands, and the assigned long-running harness article; it does not fill the unknown guest session with invented content.
+The [official schedule](https://cs329z.stanford.edu/) places Coding & Software Agents on November 30, after the Thanksgiving recess, and no slides are linked for it yet. This preparation path follows SWE-agent, OpenHands, and the assigned long-running harness article; it does not fill in unpublished lecture content.
 
 ### Interfaces determine what evidence the next decision receives
 
@@ -268,11 +268,11 @@ Fix the base commit and clean environment and separately test the repair and beh
 
 ## Where it sits in the course
 
-Coding agents tie the earlier lectures together: tools (Lecture 4), loops and context (Lecture 6), the evaluation 4-tuple (Lecture 13), and sandboxes and permissions (Lecture 15). The following week is the Thanksgiving recess, and then [Lecture 18](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en) asks when an agent should act first.
+Coding agents tie the earlier lectures together: tools (Lecture 4), loops and context (Lecture 6), the evaluation 4-tuple (Lecture 13), and sandboxes and permissions (Lecture 17). On Wednesday of the same week (Dec 2), [Lecture 19](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en) asks when a personal agent should act first.
 
 ## Course material for this lecture
 
-- Official slides: not yet public (as of 2026-10-29)
+- Official slides: not yet public (as of 2026-12-01)
 - Assigned readings: Yang et al., "SWE-agent" (digested here); Wang et al., "OpenHands" (digested here)
 - Additional readings: Anthropic, "Claude Code: Best Practices for Agentic Coding"; Young, "Effective Harnesses for Long-Running Agents"; Jimenez et al., "SWE-bench" (all digested here)
 - Schedule: [CS329Z site](https://cs329z.stanford.edu/)
@@ -291,6 +291,8 @@ Checked: 2026-11-28.
 ## Update log
 
 
+- 2026-12-01: The guide to the Lecture 16 SWE-bench guest lecture is up; the mention of that session in the introduction now links to it.
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, so this lecture moved to Mon Nov 30 and is inferred to be Lecture 18; added that Nov 16 was the SWE-bench guest lecture tied to this post's readings, and removed the HW2 reminder tied to the old date.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 - 2026-10-29: The series moved from one post per week to one post per lecture. This post now holds Lecture 17 (Wed Nov 18), previously part of the "Week 9: build the coding agent a good IDE first" guide; earlier entries below predate the split.
@@ -301,7 +303,7 @@ Checked: 2026-11-28.
 
 ## References
 
-- On this site: [Lecture 15: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en), [Lecture 18: Proactive Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 17: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en), [Lecture 19: Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Yang et al., SWE-agent](https://arxiv.org/abs/2405.15793), [Wang et al., OpenHands, ICLR 2025](https://arxiv.org/abs/2407.16741), [Jimenez et al., SWE-bench, ICLR 2024](https://arxiv.org/abs/2310.06770), [Wang et al., CodeAct, ICML 2024](https://arxiv.org/abs/2402.01030), [Muennighoff et al., OctoPack and HumanEvalPack](https://arxiv.org/abs/2308.07124)
 - Tools: [OpenHands](https://github.com/OpenHands/openhands)

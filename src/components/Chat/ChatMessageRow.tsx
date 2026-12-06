@@ -204,7 +204,7 @@ const styles: Record<string, CSSProperties> = {
   codeBlock: {
     display: 'block',
     padding: '0.9rem',
-    color: '#f8fafc',
+    color: 'var(--code-text)',
     fontSize: '0.82rem',
     fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace',
     whiteSpace: 'pre' as const,

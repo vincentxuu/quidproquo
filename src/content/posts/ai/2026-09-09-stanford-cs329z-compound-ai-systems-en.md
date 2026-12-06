@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag, compound-ai-systems]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 21
+  order: 22
 tldr: "Start with the opening slides on the agent loop, components, and engineering challenges, then examine BAIR's compound systems, Ng's work patterns, and Si's execution-feedback experiments. Distinguish the lecture, required reading, and additional readings."
 description: "A page-linked guide to all 71 CS329Z opening slides, from agent history and the action loop to reasoning, memory, tools, reliability, and safety, followed by independent reading digests of BAIR, Ng, and Si."
 draft: false

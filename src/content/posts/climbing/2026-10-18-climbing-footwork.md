@@ -145,6 +145,14 @@ DAV 用爬樓梯來比喻：爬樓梯時，你會先把膝蓋推過腳尖，讓�
 - **掛腳**：用腳跟掛在點上。Gresham 和客座教練 Louis Parkinson 在 [UKClimbing 的掛腳教學](https://ukclimbing.com/articles/skills/technique_-_heel_hooking-11327)說，最常見的錯誤是把腳跟往點上一放就期待它掛得住。腳的角度要對，而且要用大腿後側的肌肉持續往回拉。
 - **勾腳**：用腳背勾住點的下緣。[UKClimbing 的勾腳教學](https://ukclimbing.com/articles/skills/toe-hooking_and_clamping-11552)說它主要用來防止腳在前傾壁上甩出去，靠的是小腿前側的肌肉。要勾就全力勾，猶豫的勾腳一旦突然滑掉，處境比不勾還糟。
 
+```body
+title: 掛腳和勾腳各用哪裡出力
+desc: 正背面人體圖：大腿後側的膕旁肌和小腿前側的脛前肌標為出力。
+view: both
+work: hamstring, tibialis
+caption: 掛腳用大腿後側把腳跟往回拉；勾腳用小腿前側把腳背勾住點的下緣。
+```
+
 Parkinson 的一句話值得記下來：不要把四肢想成「手負責拉、腳負責推」，而是四個可以互換的肢體，你一樣可能要用腳拉、用手推。
 
 這篇只做入門。前傾壁和屋簷上怎麼搭配掛腳、勾腳，在第 8 篇[牆角度](/posts/climbing/2026-10-18-climbing-wall-angles)講。
@@ -216,6 +224,10 @@ Parkinson 的一句話值得記下來：不要把四肢想成「手負責拉、�
 腳能站穩之後，下一個問題是重心。腳放好了，身體要怎麼移過去？什麼時候該守「三點不動一點動」，什麼時候該放掉？這是[第 2 篇：重心、平衡與「三點不動」](/posts/climbing/2026-10-18-climbing-balance)。
 
 想回頭看整個系列的地圖和自我診斷表，回到[系列總覽](/posts/climbing/2026-10-18-climbing-movement-overview)。
+
+## 更新紀錄
+
+- 2026-11-29：加一張人體圖，標出掛腳和勾腳各用哪裡出力
 
 ## 參考資料
 

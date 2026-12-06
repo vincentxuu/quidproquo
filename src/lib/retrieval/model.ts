@@ -6,6 +6,7 @@ import { env } from 'cloudflare:workers'
 import type { RagRuntimeConfig } from './state'
 import type { BaseMessageLike } from '@langchain/core/messages'
 import { gatelaneCapture } from '../gatelane'
+import { OPENAI_COMPATIBLE_BASE_URLS, workersAiOpenAiBaseUrl } from '../model-routes/providers'
 
 /**
  * Structural response type for chat model invocations.
@@ -158,28 +159,28 @@ export function createRawModel(
 
   if (route.provider === 'openrouter') {
     const apiKey = apiKeys.openrouter || apiKeys.OPENROUTER_API_KEY || e.OPENROUTER_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://openrouter.ai/api/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.openrouter)
   }
 
   if (route.provider === 'opencode') {
     // The deployed secret is OPENCODE_ZEN_API_KEY (shared with the agent-flow workflow).
     const apiKey = apiKeys.opencode || apiKeys.OPENCODE_API_KEY || e.OPENCODE_API_KEY || e.OPENCODE_ZEN_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://opencode.ai/zen/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.opencode)
   }
 
   if (route.provider === 'nvidia') {
     const apiKey = apiKeys.nvidia || apiKeys.NVIDIA_API_KEY || e.NVIDIA_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://integrate.api.nvidia.com/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.nvidia)
   }
 
   if (route.provider === 'runcrate') {
     const apiKey = apiKeys.runcrate || apiKeys.RUNCRATE_API_KEY || e.RUNCRATE_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://api.runcrate.ai/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.runcrate)
   }
 
   if (route.provider === 'zai') {
     const apiKey = apiKeys.zai || apiKeys.ZAI_API_KEY || e.ZAI_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://api.z.ai/api/paas/v4')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.zai)
   }
 
   if (route.provider === 'cloudflare') {
@@ -189,7 +190,7 @@ export function createRawModel(
 
   if (route.provider === 'anthropic') {
     const apiKey = apiKeys.anthropic || apiKeys.ANTHROPIC_API_KEY || e.ANTHROPIC_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://api.anthropic.com/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.anthropic)
   }
 
   throw new Error(`Unsupported provider: ${route.provider}`)
@@ -317,7 +318,10 @@ function createRawCloudflareAiModel(
         messages: toCloudflareMessages(messages),
         max_tokens: maxTokens,
       })
-      return new AIMessage(extractCloudflareText(result))
+      const usage = extractCloudflareUsage(result)
+      return new AIMessage(usage
+        ? { content: extractCloudflareText(result), usage_metadata: usage }
+        : extractCloudflareText(result))
     },
   } as InvokableModel
 
@@ -325,15 +329,26 @@ function createRawCloudflareAiModel(
   const accountId = apiKeys.CLOUDFLARE_ACCOUNT_ID
   if (!token || !accountId) return textModel
 
-  const toolModel = createRawOpenAiCompatibleModel(
-    model,
-    token,
-    maxTokens,
-    `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(accountId)}/ai/v1`,
-  )
+  const toolModel = createRawOpenAiCompatibleModel(model, token, maxTokens, workersAiOpenAiBaseUrl(accountId))
   return Object.assign(textModel, {
     bindTools: (...args: Parameters<NonNullable<InvokableModel['bindTools']>>) => (toolModel.bindTools as NonNullable<InvokableModel["bindTools"]>)(...args),
   })
+}
+
+/**
+ * 給需要完整 LangChain chat model 物件的框架（LangChain createAgent、LangGraph）：
+ * 其他 provider 與 createRawModel 相同；Workers AI 的工具呼叫走 OpenAI 相容 REST 端點，
+ * 與 createRawModel 的 bindTools 是同一條路，需要後台的 CLOUDFLARE_API_TOKEN／CLOUDFLARE_ACCOUNT_ID。
+ */
+export function createToolCallingChatModel(maxTokens: number, options: { route: ModelRoute; apiKeys?: ProviderApiKeys }): InvokableModel {
+  const apiKeys = options.apiKeys ?? {}
+  if (options.route.provider === 'cloudflare') {
+    const token = apiKeys.CLOUDFLARE_API_TOKEN
+    const accountId = apiKeys.CLOUDFLARE_ACCOUNT_ID
+    if (!token || !accountId) throw new Error('Workers AI tool calling needs the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID provider keys')
+    return createRawOpenAiCompatibleModel(options.route.model, token, maxTokens, workersAiOpenAiBaseUrl(accountId))
+  }
+  return createRawModel(maxTokens, { route: options.route, apiKeys })
 }
 
 function createRawOpenAiCompatibleModel(model: string, apiKey: string | undefined, maxTokens: number, baseURL: string): InvokableModel {
@@ -371,6 +386,16 @@ function stringifyMessageContent(content: unknown): string {
     }).filter(Boolean).join('\n')
   }
   return content == null ? '' : String(content)
+}
+
+/** Workers AI 文字模型回傳 `usage.prompt_tokens／completion_tokens`；沒有時回 undefined，呼叫端照舊記 0 */
+function extractCloudflareUsage(result: unknown): { input_tokens: number; output_tokens: number; total_tokens: number } | undefined {
+  if (!result || typeof result !== 'object') return undefined
+  const usage = (result as Record<string, unknown>).usage as Record<string, unknown> | undefined
+  const input = Number(usage?.prompt_tokens)
+  const output = Number(usage?.completion_tokens)
+  if (!Number.isFinite(input) || !Number.isFinite(output)) return undefined
+  return { input_tokens: input, output_tokens: output, total_tokens: input + output }
 }
 
 function extractCloudflareText(result: unknown): string {

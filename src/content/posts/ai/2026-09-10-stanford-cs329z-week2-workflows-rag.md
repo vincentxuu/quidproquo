@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, rag, compound-ai-systems]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 22
+  order: 23
 tldr: "Week 2 把模型內部接到檢索工程：Lecture 02 拆解解碼、注意力、訓練、推論與 context 預算；Lecture 03 從 chunk、索引、稀疏／稠密檢索講到 reranking 與 agentic RAG。另以指定讀物補足 workflow 選型、RAG 與 ColBERT 實驗。"
 description: "逐段對照 CS329Z Lecture 02／03 實體頁碼，解釋模型與 RAG 的工程取捨，再深入讀 Anthropic 的 agent 與 context 指南、RAG 和 ColBERT 論文。"
 draft: false

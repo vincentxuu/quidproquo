@@ -12,6 +12,7 @@ import { getSetting, getSettingRows, setSetting } from '@/lib/db/settings-store'
 
 const DEFAULT_SETTINGS: Record<string, string> = {
   rag_pipeline_engine: 'langgraph',
+  agent_framework: 'native',
   rag_default_provider: 'cloudflare',
   rag_default_model: '@cf/meta/llama-4-scout-17b-16e-instruct',
   rag_stage_overrides: '{}',

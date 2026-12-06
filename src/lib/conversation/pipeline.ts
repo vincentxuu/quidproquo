@@ -2,6 +2,7 @@ import { initialState, type GraphState, type PipelineCallbacks, type RagRuntimeC
 import { normalizeRagLifecycleOutput } from './engines/normalizers'
 import { resolveRagEngine } from './engines/registry'
 import type { ProviderApiKeys } from '../retrieval/model'
+import type { ProviderApiKeyLists } from '../retrieval/provider-key-store'
 
 export async function runPipeline(
   input: {
@@ -18,6 +19,7 @@ export async function runPipeline(
 ,
   options?: {
     providerApiKeys?: ProviderApiKeys
+    providerKeyLists?: ProviderApiKeyLists
   }
 ): Promise<GraphState> {
   const engine = input.config?.pipelineEngine ?? 'langgraph'
@@ -34,6 +36,7 @@ export async function runPipeline(
       pageContext: input.pageContext,
       config: effectiveConfig,
       providerApiKeys: options?.providerApiKeys,
+      providerKeyLists: options?.providerKeyLists,
     },
     { ...callbacks, onToken: () => {} }
   )

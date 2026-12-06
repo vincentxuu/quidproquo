@@ -22,6 +22,12 @@ export interface CollectionWork {
   /** 站主手填一句話 */
   oneLiner: string;
   favoriteScenes: string[];
+  /** 金句：文本、說話者、出處與來源連結 */
+  quotes?: CollectionQuote[];
+  /** 名場面：客觀代表性場景，可附出處與來源連結 */
+  famousScenes?: CollectionFamousScene[];
+  /** 電影／戲劇手填配樂曲目；動漫的 OP/ED 仍由 meta.themes 提供 */
+  soundtrack?: SoundtrackTrack[];
   audience: string;
   review: string;
   tier: 'favorite' | 'loved' | 'watched';
@@ -29,12 +35,26 @@ export interface CollectionWork {
   postSlugs: string[];
   /** 站主手填：每看一次一筆，重看次數＝筆數（不另存） */
   watches?: WatchRecord[];
+  /** 多季動漫的各季內容，以 anilist 對上 meta.seasonList[].ids.anilist */
+  seasons?: SeasonNote[];
   deep: {
     /** 站主挑的角色；name 對得上 meta.cast 的 character 時，演員牆會標出來 */
     characters: DeepCharacter[];
     scenes: DeepScene[];
     meaning: string;
   };
+}
+
+export interface SeasonNote {
+  anilist: number;
+  /** AI 依來源草擬、人工確認；後面的季會帶到前季劇情，頁面預設收合 */
+  synopsis?: string;
+  /** 沒填時頁面連到該季的 AniList 頁 */
+  source?: CollectionSource;
+  /** 站主手填 1~10，AI 不代勞 */
+  rating?: number;
+  /** 站主手填一句話，AI 不代勞 */
+  oneLiner?: string;
 }
 
 export interface WatchRecord {
@@ -59,6 +79,38 @@ export interface DeepScene {
   image?: string;
   take: string;
   spoiler?: boolean;
+}
+
+/** 可點的外部來源；流程見 PRD 的「資料來源」 */
+export interface CollectionSource {
+  label: string;
+  url: string;
+}
+
+export interface CollectionQuote {
+  text: string;
+  speaker: string;
+  /** 場景或時間點 */
+  ref?: string;
+  source?: CollectionSource;
+  spoiler?: boolean;
+}
+
+export interface CollectionFamousScene {
+  title: string;
+  ref?: string;
+  take?: string;
+  source?: CollectionSource;
+  spoiler?: boolean;
+}
+
+export interface SoundtrackTrack {
+  title: string;
+  artist?: string | null;
+  /** 配樂／主題曲／插曲；頁面上取代 anime 的 OP／ED 標籤 */
+  kind?: 'score' | 'theme' | 'insert';
+  spotify?: string | null;
+  source?: CollectionSource;
 }
 
 /** scripts/collection-meta.mjs 產生的客觀資料（media-collection.meta.json），站主不手改 */
@@ -96,11 +148,23 @@ export interface SeasonInfo {
   year: number | null;
   episodes: number | null;
   status: string;
+  format?: string;
+  /** YYYY-MM-DD（AniList 缺日時只到月或年） */
+  start?: string | null;
+  end?: string | null;
+  studios?: string[];
+  directors?: string[];
+  /** AniList 英文簡介，只當中文各季簡介的出處，頁面不顯示 */
+  descriptionSource?: string | null;
+  cover?: string | null;
+  ids?: { anilist: number; mal: number | null };
 }
 
 export interface ThemeSong {
   type: 'op' | 'ed';
   title: string;
+  /** 電影配樂手填時取代 OP／ED 標籤（配樂／主題曲／插曲） */
+  label?: string;
   artist: string | null;
   episodes: string | null;
   spotify: string | null;
@@ -126,6 +190,16 @@ const videos = mediaCollectionYoutube as unknown as { works: Record<string, Reco
 
 export function getWorkMeta(slug: string): WorkMeta | null {
   return meta.works[slug] ?? null;
+}
+
+/** 卡片上的年份：多季作品寫播出年份範圍與季數（「2013–2023 · 8 季」，播出中「2013 至今 · 5 季」），單季只寫年份 */
+export function getYearLabel(work: CollectionWork): string {
+  const list = meta.works[work.slug]?.seasonList ?? [];
+  if (list.length < 2) return String(work.year);
+  const airing = list.some((s) => s.status === 'RELEASING');
+  const last = Math.max(...list.map((s) => s.year ?? work.year));
+  const span = airing ? `${work.year} 至今` : last > work.year ? `${work.year}–${last}` : String(work.year);
+  return `${span} · ${list.length} 季`;
 }
 
 /** 自動挑選或站主確認過的官方影片；沒有或被站主拒絕就回 null（頁面只顯示 Spotify） */

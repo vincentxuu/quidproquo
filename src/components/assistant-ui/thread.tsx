@@ -109,7 +109,7 @@ function ResumeComposer({ inputId, placeholder, onSend }: { inputId?: string; pl
   }, [handleSubmit])
 
   return (
-    <div className="mx-auto flex w-full max-w-[760px] items-end gap-2 border-t border-border bg-background px-4 py-3 sm:px-6">
+    <div className="mx-auto flex w-full max-w-[760px] items-end gap-2 border-t border-border bg-card px-4 py-3 sm:px-6">
       <textarea
         ref={inputRef}
         id={inputId}

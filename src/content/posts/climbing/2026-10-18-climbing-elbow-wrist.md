@@ -57,6 +57,15 @@ glossary:
 
 手肘內側那顆骨突，是手腕和手指屈肌群的起點。這裡痛，最常被叫做高爾夫球肘，醫學上是內上髁炎（medial epicondylitis）。台灣的物理治療師[李鑌在安健維康的文章](https://www.ajwkptc.com/news/details.php?id=57515)把它歸因於長時間抓握、引體向上，或抓握時手腕過度彎曲。
 
+```body
+title: 肘和腕痛在哪裡
+desc: 正面人體圖：前臂標為出力，手肘和手腕標為常見疼痛位置。
+view: front
+work: forearm
+injury: elbow, wrist
+caption: 手腕和手指的屈肌群起點在手肘內側、伸肌群在外側，所以抓握過多會痛在手肘。手腕痛則多半在小指側。
+```
+
 但物理治療師 Jason Hooper 在 [Hooper's Beta 第 162 集](https://hoopersbeta.com/library/fix-stubborn-medial-elbow-pain)提醒：肘內側痛有兩種常見原因，**肌腱**和**神經受壓**，後者最常被漏掉。神經受壓的症狀不只是麻，也可能是悶痛或刺痛，所以很難自己分辨。他給的線索（**物理治療師經驗**）：
 
 - **麻、刺**：只有神經會造成。以麻為主，就是神經。
@@ -198,6 +207,10 @@ glossary:
 ## 下一步
 
 手肘的問題常常牽到肩：Esther Smith 的處理從肩和核心開始，UIAA 也點名旋轉肌。下一篇〈[肩](/posts/climbing/2026-10-18-climbing-shoulder)〉講攀岩者肩痛的常見原因、為什麼 MRI 上有東西不等於受傷，以及肩胛的自我檢查。
+
+## 更新紀錄
+
+- 2026-11-29：加一張人體圖，標出前臂肌群和肘、腕的疼痛位置
 
 ## 參考資料
 

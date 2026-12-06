@@ -9,13 +9,14 @@
  */
 
 import type { SessionEvent } from './events'
-import { fromSessionEvent } from './events'
+import { appendSessionEvent } from './session-log'
 import type { RunnerHandle } from './runner/types'
 import type { SessionMode, ToolPermissionPolicy } from './mode'
 import { shouldRequestApproval, decisionReason } from './mode'
 import { buildToolControlRequest, buildControlRequestEvent } from './control-protocol'
 import { waitForApproval } from './approval-queue'
 import { isPlanModeExitRequest } from './plan-mode'
+import { limitToolResult } from './tool-result-limit'
 
 export type LoopMessage = {
   role: 'user' | 'assistant' | 'tool_result'
@@ -31,9 +32,12 @@ export type LoopState = {
   messages: LoopMessage[]
   turnCount: number
   pendingApprovals: Map<string, unknown>
+  /** 輪數用完時模型還在呼叫工具：工作沒做完，不能記成完成 */
+  hitMaxTurns?: boolean
 }
 
-const SANDBOX_TOOLS = new Set(['Bash', 'Read', 'Write', 'Edit', 'Glob', 'Grep'])
+// 與 session-do.ts 的 SANDBOX_TOOL_DEFS 對齊：只執行有提供給模型的工具，模型自己編出的名字走 syscall 回報未知工具
+const SANDBOX_TOOLS = new Set(['Bash', 'Read', 'Write', 'Glob', 'Grep'])
 
 export type HookDecision = 'allow' | 'deny'
 
@@ -82,39 +86,19 @@ export type LoopDeps = {
   hooks?: ToolHook[]
 }
 
-const MAX_TURNS = 30
+// 一支 daily-digest 要讀 skill、抓多個來源、寫中英兩篇、跑檢查再 commit，30 輪連讀完規則都不夠。
+const MAX_TURNS = 150
 
 async function writeEventToD1(
   deps: LoopDeps,
   event: SessionEvent,
 ): Promise<void> {
-  if (!deps.db) return
-
-  const seqRow = await deps.db
-    .prepare('SELECT COALESCE(MAX(seq), -1) + 1 AS n FROM agent_events WHERE session_id = ?')
-    .bind(deps.sessionId)
-    .first<{ n: number }>()
-  const seq = seqRow?.n ?? 0
-  const row = fromSessionEvent(deps.sessionId, seq, event)
-
-  const result = await deps.db
-    .prepare(
-      'INSERT INTO agent_events (session_id, seq, type, payload_json, created_at, event_id) VALUES (?, ?, ?, ?, ?, NULL)',
-    )
-    .bind(row.session_id, row.seq, row.type, row.payload_json, row.created_at)
-    .run()
-
-  const eventId = result.meta?.last_row_id
-  if (eventId) {
-    await deps.db
-      .prepare('UPDATE agent_events SET event_id = ? WHERE session_id = ? AND seq = ?')
-      .bind(eventId, deps.sessionId, seq)
-      .run()
-
-    if (deps.kv) {
-      await deps.kv.put(`session:${deps.sessionId}:last_event`, String(eventId))
-    }
+  // Executors without D1 (the GitHub Actions runner) forward events through emitSessionEvent.
+  if (!deps.db) {
+    await deps.emitSessionEvent?.(event)
+    return
   }
+  await appendSessionEvent(deps.db, deps.sessionId, event, deps.kv)
 }
 
 async function evaluateHooks(
@@ -156,12 +140,6 @@ async function executeTool(
         await deps.runner.writeFile(
           String(inp.file_path ?? inp.path ?? ''),
           String(inp.content ?? ''),
-        )
-        return { ok: true }
-      case 'Edit':
-        await deps.runner.writeFile(
-          String(inp.file_path ?? inp.path ?? ''),
-          String(inp.content ?? inp.new_content ?? ''),
         )
         return { ok: true }
       case 'Glob':
@@ -310,7 +288,7 @@ export async function runLoop(
         const durationMs = Date.now() - toolUseStart
         const toolMsg: LoopMessage = {
           role: 'tool_result',
-          content: typeof result === 'string' ? result : JSON.stringify(result),
+          content: limitToolResult(typeof result === 'string' ? result : (JSON.stringify(result) ?? ''), tc.name),
           toolCallId: tc.id,
           toolName: tc.name,
         }
@@ -332,7 +310,7 @@ export async function runLoop(
         const durationMs = Date.now() - toolUseStart
         const toolMsg: LoopMessage = {
           role: 'tool_result',
-          content: `Error: ${err}`,
+          content: limitToolResult(`Error: ${err}`, tc.name),
           toolCallId: tc.id,
           toolName: tc.name,
         }
@@ -355,6 +333,7 @@ export async function runLoop(
   }
 
   if (state.turnCount >= MAX_TURNS) {
+    state.hitMaxTurns = true
     const resultEvent: SessionEvent = {
       type: 'result',
       content: `Max turns reached (${state.turnCount})`,

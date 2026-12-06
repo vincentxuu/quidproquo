@@ -19,7 +19,7 @@ body.is-collection {
 
 [data-theme="dark"] body.is-collection {
   --coll-panel: var(--bg-card);
-  --coll-poster-fg: #fff;
+  --coll-poster-fg: var(--on-video);
 }
 
 body.is-collection header nav {
@@ -930,6 +930,86 @@ body.is-collection #main-content {
   margin-top: var(--space-12);
 }
 
+/* 各季：封面＋播出資料＋簡介的直列清單 */
+.season-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.season {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  gap: var(--space-5);
+  padding: var(--space-5) 0;
+  border-bottom: 1px solid var(--coll-border);
+}
+
+.season-cover {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border-radius: var(--corner-md);
+  color: var(--coll-poster-fg);
+}
+
+.season-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.season-body {
+  min-width: 0;
+}
+
+.season-no {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--coll-accent);
+}
+
+.season-title {
+  margin: var(--space-1) 0 0;
+  font-size: var(--fs-md);
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--coll-text);
+}
+
+.season-alt,
+.season-facts {
+  margin: var(--space-1) 0 0;
+  font-size: var(--fs-xs);
+  color: var(--coll-soft);
+}
+
+.season-verdict {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  margin: var(--space-3) 0 0;
+  color: var(--coll-text);
+}
+
+.season-synopsis {
+  margin: var(--space-3) 0 0;
+  max-width: 40rem;
+  color: var(--coll-soft);
+  line-height: 1.85;
+}
+
+.season-spoiler {
+  margin-top: var(--space-3);
+}
+
+.season-spoiler summary {
+  font-size: var(--fs-sm);
+}
+
 /* 4. 角色與演員：底色帶＋直式頭像卡 */
 .work-band--cast {
   background: var(--coll-panel);
@@ -1073,7 +1153,71 @@ body.is-collection #main-content {
   color: var(--coll-text);
 }
 
-/* 6. 主題曲：唱片封套＋曲目表 */
+/* 6. 名場面：與最愛場景同一套橫列，編號改採弱化色以區隔 */
+.work-scenes--famous .work-scene-no {
+  color: var(--coll-soft);
+}
+
+/* 7. 金句：引言牆 */
+.work-quotes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.work-quote {
+  margin: 0;
+  padding: var(--space-6);
+  border-radius: var(--corner-lg);
+  background: var(--coll-panel);
+}
+
+.work-quote-text {
+  margin: 0;
+}
+
+.work-quote-text p {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: 700;
+  line-height: 1.8;
+  color: var(--coll-text);
+}
+
+.work-quote-text footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-4);
+  font-size: var(--fs-xs);
+  color: var(--coll-soft);
+}
+
+.work-quote-text cite {
+  font-style: normal;
+  color: var(--coll-accent);
+}
+
+.work-quote-ref {
+  letter-spacing: 0.1em;
+}
+
+.work-source {
+  margin: var(--space-3) 0 0;
+  font-size: var(--fs-xs);
+  color: var(--coll-muted);
+}
+
+.work-source a {
+  color: var(--coll-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* 8. 主題曲：唱片封套＋曲目表 */
 .soundtrack {
   display: grid;
   grid-template-columns: 15rem minmax(0, 1fr);
@@ -1517,6 +1661,11 @@ body.is-collection #main-content {
     padding-top: var(--space-8);
   }
 
+  .season {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: var(--space-4);
+  }
+
   .collection-mosaic {
     grid-template-columns: repeat(4, 1fr);
   }
@@ -1568,6 +1717,15 @@ body.is-collection #main-content {
 
   .work-scene-no {
     font-size: 2.25rem;
+  }
+
+  .work-quotes {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .work-quote {
+    padding: var(--space-4);
   }
 
   .soundtrack {

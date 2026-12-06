@@ -111,7 +111,7 @@ const failedCase = Astro.url.searchParams.get('case') === 'failed';
           initialSession={failedCase ? { name: '這是 routine 多輪工具呼叫的回歸測試', status: 'failed' } : { name: 'Thread smoke session', status: 'done' }}
           initialEvents={failedCase ? failedEvents : fixtureEvents}
           disableLiveUpdates
-          client:load
+          client:only="react"
         />
       </div>
     </main>

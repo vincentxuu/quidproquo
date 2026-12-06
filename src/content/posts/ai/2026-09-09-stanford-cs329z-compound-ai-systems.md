@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag, compound-ai-systems]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 21
+  order: 22
 tldr: "先從第一堂投影片理解 agent 迴圈、元件與工程問題，再分別深讀 BAIR 的複合系統觀點、Ng 的工作模式，以及 Si 的執行回饋實驗；清楚區分課堂主線、指定閱讀與延伸閱讀。"
 description: "逐頁核對 CS329Z 第一堂 71 頁投影片，以十段導讀解釋 agent 架構、推理、記憶、工具與安全，附頁內投影片對照；另以三份獨立 Digest 深讀 BAIR、Ng 與 Si 的文章。"
 draft: false

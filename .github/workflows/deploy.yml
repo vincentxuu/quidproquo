@@ -9,20 +9,47 @@ on:
 
 jobs:
   detect-content-index:
-    name: Detect content index changes
+    name: Detect changes since last deploy
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
     outputs:
       should_sync: ${{ steps.content-index.outputs.should_sync }}
       reason: ${{ steps.content-index.outputs.reason }}
+      base_sha: ${{ steps.base.outputs.base_sha }}
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+      # Diff against the commit the last successful deploy shipped, not just this
+      # push (github.event.before). Superseded pushes are cancelled (see build
+      # concurrency) and failed runs deploy nothing; diffing only this push would
+      # drop their changes from the content sync and the UI visual gate.
+      # Empty output = unknown base, and both consumers then fail safe.
+      - id: base
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          base=""
+          if [[ "$EVENT_NAME" == "push" ]]; then
+            base="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow deploy.yml --branch main \
+              --status success --limit 1 --json headSha --jq '.[0].headSha // ""' || true)"
+            if [[ -n "$base" ]] && ! git cat-file -e "${base}^{commit}" 2>/dev/null; then
+              echo "last deployed commit $base is not in history; ignoring it"
+              base=""
+            fi
+          fi
+          echo "diff base: ${base:-<unknown>}"
+          echo "base_sha=$base" >> "$GITHUB_OUTPUT"
       - id: content-index
         shell: bash
         env:
           EVENT_NAME: ${{ github.event_name }}
-          BEFORE_SHA: ${{ github.event.before }}
+          BEFORE_SHA: ${{ steps.base.outputs.base_sha }}
           AFTER_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
@@ -33,7 +60,7 @@ jobs:
           fi
           if [[ -z "$BEFORE_SHA" || "$BEFORE_SHA" == "0000000000000000000000000000000000000000" ]]; then
             echo "should_sync=true" >> "$GITHUB_OUTPUT"
-            echo "reason=missing-before-sha" >> "$GITHUB_OUTPUT"
+            echo "reason=missing-deploy-base" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           changed_files="$(git diff --name-only "$BEFORE_SHA" "$AFTER_SHA" -- \
@@ -58,7 +85,10 @@ jobs:
 
   quality:
     name: Quality gate
+    needs: [detect-content-index]
     uses: ./.github/workflows/quality.yml
+    with:
+      ui_base_sha: ${{ needs.detect-content-index.outputs.base_sha }}
 
   seo-observability:
     name: SEO observability
@@ -73,6 +103,14 @@ jobs:
   build:
     name: Build
     runs-on: ubuntu-latest
+    # A newer push supersedes an older one still building: cancel the old build so
+    # its deploy is skipped. Only push runs share a group (schedule/dispatch keep
+    # running), and deploy-worker has its own non-cancelling group, so a deploy
+    # already in progress is never interrupted. The next run's diff base is the
+    # last successful deploy, so cancelled changes are still checked and synced.
+    concurrency:
+      group: production-build-${{ github.event_name == 'push' && github.ref || github.run_id }}
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6
@@ -92,9 +130,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: node_modules/.astro
-          key: ${{ runner.os }}-astro-v2-${{ hashFiles('astro.config.mjs', 'pnpm-lock.yaml', 'src/plugins/**', 'src/data/climbing-videos.ts') }}-${{ hashFiles('src/content/**/*.md') }}
+          key: ${{ runner.os }}-astro-v2-${{ hashFiles('astro.config.mjs', 'pnpm-lock.yaml', 'src/plugins/**', 'src/data/climbing-videos.ts', 'src/data/bodyMap.ts') }}-${{ hashFiles('src/content/**/*.md') }}
           restore-keys: |
-            ${{ runner.os }}-astro-v2-${{ hashFiles('astro.config.mjs', 'pnpm-lock.yaml', 'src/plugins/**', 'src/data/climbing-videos.ts') }}-
+            ${{ runner.os }}-astro-v2-${{ hashFiles('astro.config.mjs', 'pnpm-lock.yaml', 'src/plugins/**', 'src/data/climbing-videos.ts', 'src/data/bodyMap.ts') }}-
       - name: Restore OG image cache
         uses: actions/cache@v6
         with:
@@ -108,18 +146,26 @@ jobs:
         run: pnpm build
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      # dist has ~15k small files; uploading them one by one took ~70s. A single
+      # zstd tarball uploads and downloads much faster (already compressed, so
+      # the artifact zip step is skipped with compression-level 0).
+      - name: Pack build output
+        run: tar -I 'zstd -T0 -3' -cf dist.tar.zst dist
       - name: Upload build output
         uses: actions/upload-artifact@v7
         with:
           name: dist
-          path: dist/
+          path: dist.tar.zst
           retention-days: 1
+          compression-level: 0
 
   # `wrangler deploy` rebuilds the sandbox image from sandbox/Dockerfile on
   # every deploy (~2.3 min). Build/push it here in parallel and give the deploy
   # step a registry reference instead, so the image work is off the critical
   # path. The tag is derived from the Dockerfile hash so each deploy uses the
-  # image that matches the source being deployed.
+  # image that matches the source being deployed. sandbox/ holds only the
+  # Dockerfile, so an existing tag is the same image and the build is skipped.
+  # Unpinned apt/pip packages therefore only refresh when the Dockerfile changes.
   sandbox-image:
     name: Build sandbox image
     runs-on: ubuntu-latest
@@ -142,7 +188,17 @@ jobs:
         run: |
           set -euo pipefail
           dockerfile_hash="${{ hashFiles('sandbox/Dockerfile') }}"
-          image_tag="quidproquo-sandbox:${dockerfile_hash:0:12}"
+          tag="${dockerfile_hash:0:12}"
+          image_tag="quidproquo-sandbox:${tag}"
+          account_id="$(grep -oE '"account_id"[[:space:]]*:[[:space:]]*"[a-f0-9]+"' wrangler.jsonc | grep -oE '[a-f0-9]{32}' | head -1)"
+          # Any lookup or parse failure falls through to a normal build.
+          if npx wrangler containers images list --json --filter 'quidproquo-sandbox' 2>/dev/null \
+            | node -e 'const a = JSON.parse(require("fs").readFileSync(0, "utf8")); process.exit(a.some((i) => i.name === "quidproquo-sandbox" && i.tags.includes(process.argv[1])) ? 0 : 1)' "$tag"; then
+            image_ref="registry.cloudflare.com/${account_id}/${image_tag}"
+            echo "image ${image_tag} already in registry; skipping build"
+            echo "image_ref=$image_ref" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           output_file="$(mktemp)"
           npx wrangler containers build ./sandbox --tag "$image_tag" --push 2>&1 | tee "$output_file"
           # wrangler prints both a tagged ref ("pushing: ...:tag") and an
@@ -152,7 +208,6 @@ jobs:
           # the ref from the same tag/account instead of failing the deploy.
           image_ref="$(grep -oE 'registry\.cloudflare\.com/[A-Za-z0-9_./:@-]+' "$output_file" | grep ':' | head -1 || true)"
           if [[ -z "$image_ref" ]]; then
-            account_id="$(grep -oE '"account_id"[[:space:]]*:[[:space:]]*"[a-f0-9]+"' wrangler.jsonc | grep -oE '[a-f0-9]{32}' | head -1)"
             image_ref="registry.cloudflare.com/${account_id}/${image_tag}"
             echo "tagged ref not found in output; using ${image_ref}"
           fi
@@ -182,7 +237,8 @@ jobs:
       - uses: actions/download-artifact@v7
         with:
           name: dist
-          path: dist
+      - name: Unpack build output
+        run: tar -I zstd -xf dist.tar.zst && rm dist.tar.zst
       - name: Use pre-built sandbox image
         env:
           SANDBOX_IMAGE_REF: ${{ needs.sandbox-image.outputs.image_ref }}

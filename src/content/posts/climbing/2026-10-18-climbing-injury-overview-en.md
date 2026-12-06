@@ -40,6 +40,14 @@ You may have heard "climbing mostly hurts your fingers" and also "climbing mostl
 
 Overall, the most common injuries are ligament sprains and muscle or tendon strains, mainly in the fingers, hands, ankles and shoulders. Finger and shoulder problems are mostly overuse injuries that build up slowly; ankle injuries and fractures are mostly acute injuries from falls. Bouldering has both. A [study that followed 507 indoor boulderers for a year](https://pubmed.ncbi.nlm.nih.gov/33966976/) found more upper-limb injuries, but lower-limb injuries were more often rated as more severe and more often happened when falling or jumping off the wall.
 
+```body
+title: Where climbers get hurt most
+desc: Front body map: fingers, hands, shoulder joint and ankle are marked as common injury sites.
+view: front
+injury: fingers, hands, shoulder, ankle
+caption: Finger and shoulder injuries mostly build up from overuse; ankle injuries mostly come from falls.
+```
+
 <details><summary>Why injury rates differ tenfold</summary>
 
 - [Five years and over 515,000 visits at a Stuttgart gym](https://pubmed.ncbi.nlm.nih.gov/23877045/): 0.02 acute injuries per 1,000 hours.
@@ -205,6 +213,10 @@ Don't climb again, and have someone stay with you. The NHS head-injury page says
 ## Next
 
 Research says warming up is unrelated to injury risk, yet nearly every coach tells you to warm up. The next post, [Warm-up](/posts/climbing/2026-10-18-climbing-warm-up-en), covers what research found, what a warm-up actually does for you, and a 15-minute climbing warm-up.
+
+## Update log
+
+- 2026-11-29: Added a body map showing the most commonly injured areas
 
 ## References
 

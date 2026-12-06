@@ -8,9 +8,9 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag, compound-ai-systems]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 30
-tldr: "The finale reads Week 11: Monday upgrades instruction-waiting reactive assistants into proactive agents that observe, infer, and act first via the GUM paper, while Wednesday folds multimodal systems, long-running agents, and production observability into three open problems. Ends with a pre-Demo-Day checklist and a one-line map of all 11 posts."
-description: "A guided reading of Stanford CS329Z Week 11 headliner General User Models by Shaikh et al.: the proposition architecture, the Gumbo assistant, the privacy-trust dilemma, plus the December 2 open-problems framing and Demo Day preparation."
+  order: 31
+tldr: "The finale reads Week 11: it first upgrades instruction-waiting reactive assistants into proactive agents that observe, infer, and act first via the GUM paper, then folds multimodal systems, long-running agents, and production observability into three open problems. Ends with a pre-Demo-Day checklist and a one-line map of all 11 posts."
+description: "A guided reading of Stanford CS329Z Week 11 headliner General User Models by Shaikh et al.: the proposition architecture, the Gumbo assistant, the privacy-trust dilemma, plus the open-problems framing and Demo Day preparation."
 draft: false
 ---
 
@@ -18,7 +18,9 @@ draft: false
 
 **Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
 
-Picture two assistants. The first waits for your orders and never moves until told. The second watches: you receive a wedding invitation from a friend, and it already has suit-rental options and a budget waiting for you. The first is reactive, the second is a [proactive agent](https://arxiv.org/abs/2505.10831), and Week 11 Monday is about the second kind.
+This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) was added on Nov 9, a [SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 18, Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30), [Lecture 19, Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en) (Dec 2), and [the finale on the Final Project Demo Day](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en) (Dec 9).
+
+Picture two assistants. The first waits for your orders and never moves until told. The second watches: you receive a wedding invitation from a friend, and it already has suit-rental options and a budget waiting for you. The first is reactive, the second is a [proactive agent](https://arxiv.org/abs/2505.10831), and Week 11's Personal Agents lecture (Wed Dec 2) is about the second kind.
 
 The difference is not model size but who moves first. A reactive agent's loop starts with your instruction; a proactive agent's loop starts with its observations of you. Observation takes a pair of eyes, inference takes a user model, and acting takes rules for when to interrupt. Those three are exactly the three protagonists of this week's main reading.
 
@@ -29,11 +31,11 @@ The difference is not model size but who moves first. A reactive agent's loop st
 | When assistance appears | Response to a request | Usefulness weighed against interruption cost |
 | Question in this guide | Can it complete the task? | Are observation, memory and interruption appropriate? |
 
-Week 11 is arranged like a closing act. Monday (Proactive Agents) assigns Shaikh et al.'s [General User Models](https://arxiv.org/abs/2505.10831), with a follow-up paper on Next Action Prediction plus privacy-and-trust discussion. Wednesday (Open Problems & Final Demos) has no single assigned reading: the course lays out multimodal agents, web and computer use, science agents, long-running architectures, and production observability, converging on three open directions. My Wednesday write-up below is framed as the course's view, not any one paper's claim. Paper-video peer reviews are also due Monday, and Demo Day lands in finals week; the current project guide permits student-selected topics connected to course themes.
+Week 11 is arranged like a closing act. Dec 2 (Wednesday, Personal Agents) assigns Shaikh et al.'s [General User Models](https://arxiv.org/abs/2505.10831), with a follow-up paper on Next Action Prediction plus privacy-and-trust discussion. The original schedule's Open Problems & Final Demos had no single assigned reading; it laid out multimodal agents, web and computer use, science agents, long-running architectures, and production observability, converging on three open directions. That lecture was later removed, and the course now ends with the final Demo Day. My write-up of this part below is framed as the original schedule's view, not any one paper's claim. Paper-video peer reviews are also due Monday, and Demo Day lands in finals week, on Wed Dec 9, 3:30–6:30 p.m., location TBA; the current project guide permits student-selected topics connected to course themes.
 
 ## Before proactive assistance: observation, inference, and intervention
 
-The [official schedule](https://cs329z.stanford.edu/) places Proactive Agents on November 30 and Frontiers & Open Problems on December 2. Final demonstrations belong to the December 7–11 examination period, with exact time and location still TBA. As of October 23, 2026, these classes have no public slide links. This guide separates GUM, next-action prediction, and open questions without treating future lectures or research demonstrations as validated products.
+The [official schedule](https://cs329z.stanford.edu/) places Personal Agents on December 2 and no longer lists Frontiers & Open Problems; the Final Project Demo Day falls in the examination period on December 9, 3:30–6:30 p.m., location TBA. No slides are linked yet for Personal Agents. This guide separates GUM, next-action prediction, and open questions without treating future lectures or research demonstrations as validated products.
 
 ### Observations do not establish intent
 
@@ -291,14 +293,16 @@ Verify product attributes and user constraints instead of equating clicks or flu
 
 ## Course Material box
 
-- Monday 11/30 Proactive Agents: main reading GUM (covered above); further reading [Shaikh et al., Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923). It formalizes predicting the next action from multimodal computer-use traces and introduces LongNAP, a model combining parametric and in-context learning. The data comes from continuous phone use by 20 users. Vision-language models labeled over 360K actions. An LLM-as-judge scores predicted versus actual next actions for similarity, and LongNAP clearly beats supervised-finetuning and prompted baselines.
-- Wednesday 12/2 Open Problems & Final Demos: no single main reading; further reading [OSWorld](https://arxiv.org/abs/2404.07972) (open-ended computer tasks in real operating systems) and [WebShop](https://arxiv.org/abs/2207.01206) (language grounding in a simulated store) — concrete numbers in the Wednesday section above.
+- Wednesday 12/2 Personal Agents: main reading GUM (covered above); further reading [Shaikh et al., Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923). It formalizes predicting the next action from multimodal computer-use traces and introduces LongNAP, a model combining parametric and in-context learning. The data comes from continuous phone use by 20 users. Vision-language models labeled over 360K actions. An LLM-as-judge scores predicted versus actual next actions for similarity, and LongNAP clearly beats supervised-finetuning and prompted baselines.
+- Open Problems & Final Demos: originally Dec 2 and since removed from the schedule, so the course ends with the Final Project Demo Day on Dec 9, 3:30–6:30 p.m.; it never had a single main reading; further reading [OSWorld](https://arxiv.org/abs/2404.07972) (open-ended computer tasks in real operating systems) and [WebShop](https://arxiv.org/abs/2207.01206) (language grounding in a simulated store) — concrete numbers in Readings 4 and 5 above.
 - Week 10 (Nov 23 and Nov 25): the official schedule marks both meetings `No Class — Thanksgiving Recess`, with empty required and additional reading lists.
 - Schedule source: [CS329Z schedule, Week 11](https://cs329z.stanford.edu/)
 
 ## Update log
 
 
+- 2026-12-01: Linked the Nov 9 and Nov 16 guest sessions mentioned at the top to their guides.
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: corrected this post's lecture dates, noted that the frontiers lecture was removed and the Demo Day is set for Dec 9, 3:30–6:30 p.m., and added a pointer at the top to the per-lecture guides with the current dates.
 - 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-10-23: Rebuilt the guide around source status, mechanisms, a worked scenario, and answer criteria; separated detailed assigned readings from lecture preparation.
 

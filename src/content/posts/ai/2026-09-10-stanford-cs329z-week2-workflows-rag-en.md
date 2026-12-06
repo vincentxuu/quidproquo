@@ -8,7 +8,7 @@ tags: [cs329z, ai-course, stanford, ai-agent, rag, compound-ai-systems]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 22
+  order: 23
 tldr: "Week 2 connects model internals to retrieval engineering: decoding, attention, training, inference and context budgets in Lecture 02; chunking, indexes, sparse/dense retrieval, reranking and agentic RAG in Lecture 03. Separate reading digests examine workflow selection and the RAG and ColBERT experiments."
 description: "Page-grounded guides to CS329Z Lectures 02 and 03, followed by detailed readings of Building Effective Agents, context engineering, RAG and ColBERT, with mechanisms and diagnostic exercises."
 draft: false

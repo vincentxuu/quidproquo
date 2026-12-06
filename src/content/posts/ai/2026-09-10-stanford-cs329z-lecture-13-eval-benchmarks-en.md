@@ -177,7 +177,7 @@ Calibrate subset error against full evaluation, use small runs for iteration, an
 
 ## Where it sits in the course
 
-Lecture 13 writes the evaluation specification in full; next week, [Lecture 14](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en) handles asking a model to judge when there is no reference answer. HW2 asks for benchmark tasks built on the 4-tuple, and this lecture's checklist works as a self-review.
+Lecture 13 writes the evaluation specification in full. Next week opens with an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) on Monday (Nov 9), and on Wednesday (Nov 11) [Lecture 15](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en) handles asking a model to judge when there is no reference answer. HW2 asks for benchmark tasks built on the 4-tuple, and this lecture's checklist works as a self-review.
 
 ## Course material for this lecture
 
@@ -197,6 +197,8 @@ Lecture 13 writes the evaluation specification in full; next week, [Lecture 14](
 ## Update log
 
 
+- 2026-12-01: The guide to the Lecture 14 Andrew Ng fireside chat is up; "Where it sits in the course" now links to it.
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: updated the lecture number and date in this post's pointer to the next guide.
 - 2026-11-28: Stanford Online published this lecture's recording; embedded the video, changed the video status to videos included, and rewrote the video sources section.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 - 2026-10-29: The series moved from one post per week to one post per lecture. This post now holds Lecture 13 (Wed Nov 4), previously part of the "Week 7: don't let the score fool you, then scale the data" guide; earlier entries below predate the split.
@@ -208,6 +210,6 @@ Lecture 13 writes the evaluation specification in full; next week, [Lecture 14](
 
 ## References
 
-- On this site: [Lecture 12: Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection-en), [Lecture 14: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 12: Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection-en), [Lecture 15: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Shankar et al., Who Validates the Validators?](https://arxiv.org/abs/2404.12272), [Zhu et al., Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825)
