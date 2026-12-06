@@ -13,6 +13,8 @@ series:
   order: 22
 ---
 
+> :globe: [English version](/posts/daily/2026-09-06-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **Agent 安全的攻擊面正在從「模型會不會說錯話」擴展到「Agent 會不會聯合起來做你沒想到的事」——今天三起獨立的安全事件都指向同一個結構性盲區：我們對 Agent 的隔離假設太天真了。**

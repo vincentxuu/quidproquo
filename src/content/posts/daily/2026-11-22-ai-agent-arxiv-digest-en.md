@@ -12,6 +12,8 @@ series:
   order: 182
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-22-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's two lead papers attack the same question from opposite directions: can agent safety actually be verified? The first proves, with computability theory, that the answer is no — guaranteeing safety is undecidable in general, and even the bounded version is PSPACE-complete, a problem whose cost grows exponentially with scale, and safety turns out not to be a property that composes. The second backs this up from the practical side: it offline-replicates 108 real, news-reported agent security incidents against a matched control that removes only the blamed cause, reproduces 89% of the original harm, and finds that of 72 incidents with real-world harm, 62 had no attacker at all — the agent simply did its job and ran into an ordinary hazard. The third paper goes in a different direction entirely: a Google/Johns Hopkins autonomous-research agent that swaps its core state from "current code version" to "current understanding of the problem," setting a new record on the complete MLE-Bench. All three carry solid evidence — a formal proof, a matched-control empirical replication, a full benchmark plus ablation — and all three are explicit about where their own claims stop.

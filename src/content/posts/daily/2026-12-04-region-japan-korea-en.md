@@ -12,6 +12,8 @@ series:
   order: 29
 ---
 
+> :globe: [中文版](/posts/daily/2026-12-04-region-japan-korea)
+
 ## Region: Japan & Korea
 
 This series last covered Japan & Korea on October 23 — a six-week gap, the second-largest coverage gap globally this week after Europe. In that window, Korea's consumer AI agent ecosystem exploded: a six-person startup climbed to fourth place in the national free app chart within forty days, forcing several of Korea's largest platforms to block it simultaneously — just as the government's own "national team" agent program announced its launch date.

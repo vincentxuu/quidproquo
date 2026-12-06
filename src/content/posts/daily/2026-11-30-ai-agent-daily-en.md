@@ -13,6 +13,8 @@ series:
   order: 107
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-30-ai-agent-daily)
+
 ## The One-Line Verdict
 
 **At least five independent incidents today hit the same pattern — agent tooling "declared" a boundary (terminal permissions, subagent delegation authorization, tool input validation, a model file's trust boundary) that no code actually checked. This isn't one vendor's oversight; it's a systemic weakness across the agent ecosystem right now.**

@@ -15,6 +15,8 @@ glossary:
     def: "OpenBMB（模力方舟）開發的端側輕量模型家族，主打手機、PC、車機等資源受限場景的本地部署"
 ---
 
+> :globe: [English version](/posts/daily/2026-09-08-model-openbmb-minicpm5-2b-en)
+
 ## 模型資訊
 
 | 項目 | 值 |

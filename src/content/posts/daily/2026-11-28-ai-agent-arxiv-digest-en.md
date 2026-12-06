@@ -12,6 +12,8 @@ series:
   order: 188
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-28-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers split "agent memory management" into three distinct problems that usually get lumped together. TASK Memory points at an easy-to-miss blind spot: even when a retrieval system puts the correct memory into the prompt, the model's own internal knowledge can still override it, producing a "retrieved right, answered wrong" hallucination — and this comes in three mechanically different flavors that need different fixes. MGMem starts from the opposite end, questioning the assumption that memory indexing has to go through a generative LLM call at all — it replaces generative indexing with a fully deterministic parser and still beats three generative memory systems on a standard dialogue-memory benchmark. Contexture pulls the problem down to the GPU-serving infrastructure itself: an agent's execution history keeps growing, and the KV cache it occupies directly caps how many agent sessions a server can handle at once — and evicting history that's "already been superseded" is not a free lunch. All three have reasonably solid evidence (cross-model statistical tests, rerun baselines, production-grade evaluation matrices), and all three are honest about their own boundaries — which is exactly why today's batch is worth reading closely.

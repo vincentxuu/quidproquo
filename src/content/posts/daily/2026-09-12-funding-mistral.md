@@ -12,6 +12,8 @@ series:
   order: 31
 ---
 
+> :globe: [English version](/posts/daily/2026-09-12-funding-mistral-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

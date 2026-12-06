@@ -12,6 +12,8 @@ series:
   order: 26
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-10-ai-agent-github-digest)
+
 ## Today's Highlights
 
 None of today's fastest-climbing GitHub projects is a new model or framework — superpowers defines a development methodology, ECC is a performance-optimization system, teamai-cli handles team-wide distribution, and even the fastest riser, diagram-design, is fundamentally a skill. The agent ecosystem feels like it's shifting from "how many skills did you install" to "how do you systematize skills, memory, and process."

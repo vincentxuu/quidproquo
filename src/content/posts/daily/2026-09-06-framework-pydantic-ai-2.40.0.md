@@ -12,6 +12,8 @@ series:
   order: 16
 ---
 
+> :globe: [English version](/posts/daily/2026-09-06-framework-pydantic-ai-2.40.0-en)
+
 ## 版本資訊
 
 | 項目 | 值 |

@@ -12,6 +12,8 @@ series:
   order: 25
 ---
 
+> :globe: [English version](/posts/daily/2026-09-07-funding-atira-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

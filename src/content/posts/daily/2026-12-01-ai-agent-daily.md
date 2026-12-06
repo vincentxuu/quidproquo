@@ -13,6 +13,8 @@ series:
   order: 108
 ---
 
+> :globe: [English version](/posts/daily/2026-12-01-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **當 OpenAI 和 Anthropic 同一天都在喊話收斂前沿模型的步調，市場真正在加碼的，是能讓人相信 agent 做對了的治理層，不是更聰明的模型。**

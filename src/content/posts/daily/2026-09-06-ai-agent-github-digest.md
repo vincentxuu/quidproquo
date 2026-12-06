@@ -12,6 +12,8 @@ series:
   order: 22
 ---
 
+> :globe: [English version](/posts/daily/2026-09-06-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天 trending 的幾個專案看似領域各異——安全掃描、context 壓縮、語音克隆——但背後共通的主題是「信任邊界」：skill 裝之前要不要掃？工具輸出該不該全塞進 context？語音克隆的資料要不要送雲端？這三個問題的答案都在往「預設不信任，本地先處理」的方向收斂。

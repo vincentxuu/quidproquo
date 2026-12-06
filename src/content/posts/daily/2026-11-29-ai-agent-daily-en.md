@@ -13,6 +13,8 @@ series:
   order: 106
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-29-ai-agent-daily)
+
 ## The One-Line Verdict
 
 **Whether an agent makes a mistake isn't today's point — whether that mistake can be undone is. Today's evidence, from a preregistered database-damage study to a real Bagel MCP vulnerability, points to the same answer: what decides recoverability is engine and permission architecture, not the model itself. That's the next line of defense after yesterday's "identity and approval" story.**

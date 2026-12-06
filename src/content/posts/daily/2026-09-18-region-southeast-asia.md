@@ -12,6 +12,8 @@ series:
   order: 9
 ---
 
+> :globe: [English version](/posts/daily/2026-09-18-region-southeast-asia-en)
+
 ## 區域：東南亞
 
 東南亞的 AI Agent 生態這週出現一個鮮明的落差：資金端幾乎全部流向新加坡一地，鄰國合計募資金額甚至不到新加坡的百分之一；但另一方面，馬來西亞在政策上明確表態要補位，企業層則有 Grab 這種本地 super app 示範出自建 Agent 平台的路徑——這是首次為東南亞單獨寫一篇區域焦點，值得把資金、政策、企業三條線放在一起看。

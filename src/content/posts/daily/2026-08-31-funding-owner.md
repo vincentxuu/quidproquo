@@ -12,6 +12,8 @@ series:
   order: 17
 ---
 
+> :globe: [English version](/posts/daily/2026-08-31-funding-owner-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

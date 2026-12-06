@@ -12,6 +12,8 @@ series:
   order: 24
 ---
 
+> :globe: [English version](/posts/daily/2026-09-05-funding-gimlet-labs-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

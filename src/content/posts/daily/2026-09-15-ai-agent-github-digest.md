@@ -12,6 +12,8 @@ series:
   order: 31
 ---
 
+> :globe: [English version](/posts/daily/2026-09-15-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天上榜的五個專案沒有一個在比「agent 更聰明」，比的都是「一大群 agent 怎麼被管好」：OpenBot 管的是 agent 能不能做某個動作，teamai-cli 管的是 agent 手上該有哪些 skill 和規則，agent-launcher 管的是該用哪個 CLI 開哪個 agent，AgentVerse-OS 管的是 agent 該在哪個隔離工作區裡跑，YourDesk 則是反過來把「agent 能碰到的範圍」擴大到一整台遠端桌面。coding agent 生態走到現在，新的基礎建設不是模型本身，是圍著模型長出來的治理層。

@@ -12,6 +12,8 @@ series:
   order: 23
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-13-region-latin-america)
+
 ## Region: Latin America
 
 This series last covered Latin America on September 25 — a seven-week gap that happens to straddle three clear storylines this week: Chile producing both a "policy in force" milestone and a still-pending "law under review" at the same time, AWS putting real money on the ground in Chile, and Argentina grabbing headlines with tax incentives and legal innovation. Lined up together, the gap between "who's talking" and "who's building" in Latin America's AI landscape comes into sharp focus.

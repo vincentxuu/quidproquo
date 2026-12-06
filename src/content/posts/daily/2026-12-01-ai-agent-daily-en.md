@@ -13,6 +13,8 @@ series:
   order: 108
 ---
 
+> :globe: [中文版](/posts/daily/2026-12-01-ai-agent-daily)
+
 ## The One-Line Verdict
 
 **When OpenAI and Anthropic both call for slowing down frontier-model pacing on the same day, what the market is actually paying for is the layer that lets people trust what an agent did — not a smarter model.**

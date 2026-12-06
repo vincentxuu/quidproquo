@@ -12,6 +12,8 @@ series:
   order: 30
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-14-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending runs on two parallel tracks: on one side, agents are pushing into increasingly specialized verticals — OpenMontage wraps an entire video post-production pipeline into agent skills, Alibaba puts its "rule engine + LLM agent" hybrid code review system on GitHub, and OpenResearch turns coding agents like Claude Code and Codex into experiment-running researchers. On the other side, there's the infrastructure work that makes all of this cheaper and safer to run — colibri uses pure C to squeeze 2.8T-parameter MoE models onto consumer GPUs, and tech-leads-club wants to establish supply-chain verification for agent skills before the trust problem becomes unmanageable.

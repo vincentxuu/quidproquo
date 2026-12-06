@@ -12,6 +12,8 @@ series:
   order: 179
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-19-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers examine the same question from different angles: when an agent's shared memory system "cleans up" evidence for it, is that actually helping? RAG in a Trenchcoat (accepted at NeurIPS 2026) uses a deliberately minimal memory system to match complex industry designs on standard benchmarks, exposing that current benchmarks simply can't tell memory architectures apart — the real differences only show up under adversarial probes. Multi-Agent Memory Inconsistency uses a real legal document review task to show that delegating investigation to multiple workers surfaces more raw evidence, yet conflict detection actually drops from 16.2% to 13.2%, because the evidence gets stuck at the worker-to-lead handoff. Surfacing Disagreement Beats Resolving It overturns a common design assumption with a careful ablation study: filtering contradictory evidence down to a single "correct" answer before handing it to agents makes the system easier to poison, not safer. The shared lesson: agent memory problems usually aren't about remembering too little — they're about who gets to see what evidence, and when that handoff design breaks down.

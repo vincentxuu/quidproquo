@@ -12,6 +12,8 @@ series:
   order: 183
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-23-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers together answer the same question: how should an agent's memory be managed so it doesn't cause problems? The first, CompAct-Bench, lays out the problem: the "have an LLM write a summary" approach that agent harnesses commonly use to compact accumulated context only preserves 56.7% of downstream task completion on average across 12 frontier models, and even the strongest, Claude Opus 5, only reaches 68.5% — and the failures are often not missing information but turning an unresolved guess into a stated conclusion, sending later execution in the wrong direction. The second, MemFolder, takes a different approach: instead of letting an LLM summarize freely, it uses structural signals like entity relations and temporal ordering to decide which records can merge and how, and ends up retaining 99.0% of original performance after cutting record count in half, with the code public on GitHub. The third, DriftGuard, tackles a different but related problem: no matter how well memory is managed, how do you know that this particular memory item is steering the agent in the wrong direction right now? The answer is to build causal training signals from paired counterfactual replay, then train an online risk model that flags suspicious memories in real time — far more effective than simply asking an LLM "does this memory look suspicious?" All three carry solid evidence — multiple benchmarks, baselines and ablations each — and all three are explicit about where their own claims stop.

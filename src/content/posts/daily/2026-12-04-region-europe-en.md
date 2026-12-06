@@ -12,6 +12,8 @@ series:
   order: 28
 ---
 
+> :globe: [中文版](/posts/daily/2026-12-04-region-europe)
+
 ## Region: Europe
 
 This series last covered Europe on October 16 — a seven-week gap, the largest coverage gap globally this week. That window happened to span a dense run of regulatory deadlines and industry mobilization. Lining them up this week reveals two tracks moving at once: tighter regulation and bigger investment, both justified by the same argument — catching up with the US and China.

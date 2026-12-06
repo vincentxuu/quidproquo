@@ -12,6 +12,8 @@ series:
   order: 26
 ---
 
+> :globe: [English version](/posts/daily/2026-09-10-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天 GitHub trending 上衝最快的幾個專案，沒有一個是新模型或新框架——superpowers 定義開發方法論、ECC 做效能優化系統、teamai-cli 做團隊分發，連漲最快的 diagram-design 本質上也是一個「skill」。感覺 agent 生態系正在從「裝了幾個 skill」轉向「怎麼把 skill、記憶、流程系統化管理」。

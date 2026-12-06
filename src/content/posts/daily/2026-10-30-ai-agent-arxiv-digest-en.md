@@ -12,6 +12,8 @@ series:
   order: 159
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-30-ai-agent-arxiv-digest)
+
 ## Today's overview
 
 Three papers today respond, with method rather than critique, to a problem yesterday's digest diagnosed: agent memory can quietly hurt more than it helps. TrawMem argues that relying on semantic relevance alone drops memories that are weakly related but necessary for the task, and proposes reframing retrieval around the role a memory plays. DiscernMem splits memory repair into two independent mechanisms — first catch defects in the rule itself, then learn the boundary of where it applies — so a multi-agent team doesn't have to discard an otherwise-useful experience rule just because it misfired once. EMMA goes further, treating an entire multi-agent system's configuration (the controller's routing memory, each role's inherited prompt, and per-step procedural skills) as memory that needs maintenance, using backbone-independent scope guards to fix the problem of self-improvement frameworks behaving differently every time you swap the underlying model. All three are unreviewed preprints with their own evidentiary limits, but together they sketch the next step for memory systems: not storing more, but giving every stored memory a clear role, a trust level, and an owner responsible for it.

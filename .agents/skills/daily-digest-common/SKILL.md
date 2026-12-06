@@ -74,6 +74,13 @@ Commit Epilogue：所有 daily-digest skill（除 `daily-digest-signals` 只產 
 
 invoke `post-translate` skill，傳入剛寫好的中文版路徑。若 skill 本身已同時產出中英雙版（如 daily-digest-report、daily-digest-arxiv），跳過此步。
 
+**中英兩版都要在內文開頭（frontmatter 後第一段）放跨語言引言**，這是 `post` skill 的硬性規格、不是版型自動產生：
+
+- 中文版：`> :globe: [English version](/posts/daily/<slug>-en)`
+- 英文版：`> :globe: [中文版](/posts/daily/<slug>)`
+
+`post-translate` 只翻正文，不會自動補這行；若它沒帶上，手動補。`check:lang-parity` 只驗兩檔都存在，不會檢查這行，所以要自己確認。路径用实际 slug（英文版档案 id 带 `-en` 后缀，不是 `/en/posts/...`）。
+
 ### E2：修 check:references WARN
 
 ```bash

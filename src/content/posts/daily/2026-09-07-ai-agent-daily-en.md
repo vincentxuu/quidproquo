@@ -13,6 +13,8 @@ series:
   order: 23
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-07-ai-agent-daily)
+
 ## Take of the Day
 
 **As "whose model is smartest" gets harder to call, today's signals point to a harder question — who decides where an agent's trust boundary sits, and who actually enforces it. That question is moving from a line in a safety blog post to an engineering spec that needs independent, quantified proof.**

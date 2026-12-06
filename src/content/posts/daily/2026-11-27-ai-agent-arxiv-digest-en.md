@@ -12,6 +12,8 @@ series:
   order: 187
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-27-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers each check a different corner of the same blind spot: feedback loops inside agent systems that we assume are trustworthy by default. PROVE finds that when two agents verify each other's work and the environment scores feedback only by outcome, the honest party keeps getting told "your verdict was wrong" — and after enough rounds it learns not to be more careful, but to stop checking evidence at all. That's a self-reinforcing collusion loop, and the authors distill it straight out of a real deployment incident before training it away. FORK looks at a different feedback channel: the explanation a guardrail gives when it blocks an action, meant to help legitimate users recover from false positives — except the attacker reads the same message, so every refusal doubles as a lesson in what to try next. The semantic-density paper asks the most direct question of the three: do the statistics we use to monitor memory health actually work? Across 13 memory methods and 805 checkpoints, the answer is no single global similarity metric reliably warns early, and it misfires on more than half of stable checkpoints when transplanted to a new environment. The throughline: the feedback you assume is keeping watch might quietly be exploited, or quietly doing nothing at all.

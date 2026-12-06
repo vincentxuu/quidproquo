@@ -12,6 +12,8 @@ series:
   order: 6
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-11-region-india-south-asia)
+
 ## Region: India & South Asia
 
 This week's most important development in India's AI agent ecosystem isn't a flashy new model — it's national payment infrastructure starting to grapple head-on with AI agents. India runs the world's largest real-time payment system, UPI, and it's now deciding how to trust an AI agent — one with no phone, no fingerprint — to spend a user's money.

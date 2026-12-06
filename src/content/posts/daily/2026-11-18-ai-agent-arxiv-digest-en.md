@@ -12,6 +12,8 @@ series:
   order: 178
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-18-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Three papers today puncture three assumptions treated as common sense in agent systems, each from a different angle. The first runs a preregistered, six-model experiment showing that once a tool interface silently changes, agents carrying prior experience fail *more* often than novices with no background knowledge at all — and still confidently report success. The second demonstrates a self-improvement loop that needs zero downstream task evaluation, pushing a coding agent from 60.0% to 85.6% on SWE-bench Pro while running 3-9x faster than competitors that depend on heavy evaluation. The third runs 12 experiments mapped to the OWASP Top 10 for Agentic Applications across four production orchestration frameworks — LangChain, LangGraph, AutoGen and OpenClaw — and finds every single one vulnerable. Together, they say the same thing: where agent systems actually get stuck today has shifted from "is the model smart enough" to "does it remember, evolve, and authorize correctly" — and right now, mainstream practice isn't getting any of those three right.

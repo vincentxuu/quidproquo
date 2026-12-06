@@ -12,6 +12,8 @@ series:
   order: 185
 ---
 
+> :globe: [English version](/posts/daily/2026-11-25-ai-agent-arxiv-digest-en)
+
 ## 今日總覽
 
 今天三篇論文的共同點是：模型本身都沒有動，被改動的是包在模型外面的鷹架。AutoPILOT 改的是「模型輸出怎麼變成動作」，同一個模型在會倒數的即時遊戲裡，成功率從 38.3% 升到 68.6%。Demystifying the Autoresearch Harness 改的是「Agent 留下哪些過去的嘗試與教訓」，在固定的鷹架裡一次只換一個記憶機制，把各自的貢獻拆開來看。When Tools Fail, Agents Fabricate 看的是反面：工具出錯時，Agent 如何失敗，主要由故障的內容決定，而不是由模型決定，加一層以程式碼驗證為主的監督者，能降低一部分捏造答案的比率。三篇都是 arXiv 預印本，基準也都是作者自建或自選，所以數字適合拿來決定「該先驗證什麼」，不適合直接當成上線後的預期值。

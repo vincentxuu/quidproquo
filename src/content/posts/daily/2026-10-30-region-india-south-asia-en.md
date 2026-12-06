@@ -12,6 +12,8 @@ series:
   order: 19
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-30-region-india-south-asia)
+
 ## Region: India & South Asia
 
 This region last appeared in Region Focus on 9/11 — a 7-week gap, the longest of any region we track. Three threads converged this week: an extreme concentration of capital, a sovereignty concern from a regulator, and a bloc-alignment choice in foreign policy. Read together, they say more about where this region stands than any one of them alone.

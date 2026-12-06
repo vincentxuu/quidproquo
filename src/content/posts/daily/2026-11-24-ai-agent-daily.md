@@ -13,6 +13,8 @@ series:
   order: 101
 ---
 
+> :globe: [English version](/posts/daily/2026-11-24-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **企業 agent 部署正式進入「效益可量化、責任要說清楚」的階段——GE Appliances 靠 800 個 agent 把缺貨訂單砍 25%、BMW 另外部署治理型 agent 盯著自己的 agent，而 Cairn 用 11 分鐘自主找到醫療零日漏洞、歐盟同步對 OpenAI 的 agent 展開安全審查，說明護城河正從「模型多強」移向「身分與治理層扎不扎實」。**

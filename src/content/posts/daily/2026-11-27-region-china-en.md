@@ -12,6 +12,8 @@ series:
   order: 26
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-27-region-china)
+
 ## Region: China
 
 This series last covered China on October 9 — a seven-week gap, the largest coverage gap globally this week. That gap happened to span a dense run of model releases, and lining them up this week reveals something other than a simple score race: three separate curves — architectural efficiency, price efficiency, and trust verification — moving at different speeds.

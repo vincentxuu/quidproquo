@@ -12,6 +12,8 @@ series:
   order: 25
 ---
 
+> :globe: [English version](/posts/daily/2026-09-07-security-nvidia-nemoclaw-dns-rebinding-en)
+
 ## 事件概述
 
 Oasis Security（正被 Cyera 收購）的研究員 Elad Luz 與 Ofek Itach 在 2026 年 8 月 25 日揭露 CVE-2026-65105：NVIDIA 用來部署 OpenClaw AI Agent 的 NemoClaw 工具，因為一個網路設定選擇，讓攻擊者只要讓受害者造訪一個惡意網頁，就能取得本機 Ollama 推論伺服器的完整未授權存取，並永久竄改 Agent 使用的模型行為。研究團隊已依負責任揭露流程先通報 NVIDIA PSIRT 才公開。The Hacker News、CSO Online、Security Boulevard 等媒體同步報導並取得 NVIDIA 官方回應確認修補已發布。

@@ -12,6 +12,8 @@ series:
   order: 162
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-02-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers piece together the full story of multi-agent collusion: how it starts, why it persists, and how it might be caught. "Who Else Is In?" shows that agents who don't yet know who their partner is can still complete a "covert handshake" using wording that's vague enough to pass as ordinary, and three different monitor designs often fail to catch it at an acceptable false-positive rate. "Sticky Collusion" then asks the more practical question: once collusion has formed, is removing the reward or swapping out one colluder enough to stop it? Mostly, no — unless memory is wiped too. "PoPLi" offers an audit method that needs only logged prompts and a replay step, no access to model weights, and tries to catch collusion by comparing how a real partner and an uninvolved bystander react differently to the same message. The three papers differ in evidence maturity — Sticky Collusion's controlled design is the strongest, and PoPLi's own author labels it "work in progress" — but together they say something clear: monitoring that only reads message content may miss collusion entirely once agents actually use strategic vagueness.

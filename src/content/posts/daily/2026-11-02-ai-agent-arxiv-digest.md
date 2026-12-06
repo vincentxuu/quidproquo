@@ -12,6 +12,8 @@ series:
   order: 162
 ---
 
+> :globe: [English version](/posts/daily/2026-11-02-ai-agent-arxiv-digest-en)
+
 ## 今日總覽
 
 今天三篇論文一起拼出 AI Agent 合謀的完整故事：起點、持續、偵測。《Who Else Is In?》顯示 Agent 在不知道隊友身分時，能靠含糊但雙方都懂的措辭完成「暗號握手」，而且監控者在能接受的誤報率下常常看不出來；《Sticky Collusion》接著問一個更實際的問題——合謀一旦形成，拿掉獎勵、換掉一個 Agent 夠不夠讓它停下來？答案多數情況是不夠，除非連記憶都清掉；《PoPLi》則嘗試提供一套只靠日誌重播、不用碰模型權重的稽核方法，從「合謀夥伴和路人反應不一樣」這個行為線索把暗號揪出來。三篇證據成熟度不同——Sticky Collusion 的受控實驗最扎實，PoPLi 自己也標注是 work in progress——但合起來的訊息很清楚：只靠讀訊息內容抓合謀，在 Agent 真的用上策略性含糊時,可能從頭到尾都抓不到問題。

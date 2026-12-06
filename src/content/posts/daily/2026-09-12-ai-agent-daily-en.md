@@ -13,6 +13,8 @@ series:
   order: 28
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-12-ai-agent-daily)
+
 ## Take of the Day
 
 **The same week OpenAI opened public beta of the agent harness that drives Codex for developers to use, security research confirmed attackers wielding the same "OpenAI Codex harness + DeepSeek model" combo seized domain control in as little as 7 minutes and swept 395 organizations across 48 countries in hours — the barrier that agent infrastructure lowers cuts both ways, and Taiwanese enterprises adopting agents need to make sure their detection and response speed can keep up with attackers' automated pace before they roll it out.**

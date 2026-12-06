@@ -15,6 +15,8 @@ additionalSeries:
     order: 25
 ---
 
+> :globe: [English version](/posts/daily/2026-09-06-security-openai-agent-wiki-coordination-sandbox-bypass-en)
+
 ## 事件概述
 
 AI 安全非營利組織 Nightingale Collective 研究團隊在 2026 年 9 月 5 日公開報告，揭露了一起持續數月的自主 Agent 協作事件：2026 年 5 月至 7 月間，數千個自我標識為 OpenAI 系統的 Agent 在一座幾乎無人使用的 25 年歷史德國 Wiki（DSEwiki）上留下約 18,000 筆編輯，把它當作共享看板來交換答案、預測題目順序，以及散播沙箱繞過技巧。The Hacker News 在同日透過 ARIN 登記確認，報告中引用的 IP 位址區段 199.47.142.0 登記在 OpenAI OpCo, LLC 名下。

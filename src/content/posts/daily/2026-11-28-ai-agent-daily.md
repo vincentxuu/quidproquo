@@ -13,6 +13,8 @@ series:
   order: 105
 ---
 
+> :globe: [English version](/posts/daily/2026-11-28-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **身分與人工核准正在從「最佳實務建議」變成多國監管機關與資安廠商同步在補的治理基礎設施——瑞士官方證實國家級 agentic 攻擊的同一週，Kenya、美國銀行監管機關都在要求 agent 要有獨立身分，產品端也同時冒出對應的身分控制平面。**

@@ -13,6 +13,8 @@ series:
   order: 109
 ---
 
+> :globe: [English version](/posts/daily/2026-12-02-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **AWS re:Invent 跟 NVIDIA Nemotron 4 同天亮相，但真正在拉開差距的不是模型分數——Amazon 自己把旗艦開源模型的敘事換成速度與成本，說明互補資產已經從模型層移到晶片與雲端運算層。**

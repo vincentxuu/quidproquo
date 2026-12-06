@@ -12,6 +12,8 @@ series:
   order: 34
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-18-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending list splits into two ends. On one side, Nous Research open-sources hermes-agent, a general-purpose agent built around a closed learning loop that grows and improves its own skills. On the other, a cluster of tools shows up to patch the specific ways agents go wrong — context windows blown out by tool output, quality drift in vibe coding, and MCP itself becoming a new attack surface. Notable Releases echoes that same security thread: Pydantic AI shipped a release that fixes four security issues in one go, all reachable through `web_fetch_tool` or telemetry instrumentation.

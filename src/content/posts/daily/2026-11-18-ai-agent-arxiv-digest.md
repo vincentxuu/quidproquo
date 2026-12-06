@@ -12,6 +12,8 @@ series:
   order: 178
 ---
 
+> :globe: [English version](/posts/daily/2026-11-18-ai-agent-arxiv-digest-en)
+
 ## 今日總覽
 
 今天三篇從不同角落戳破 Agent 系統裡被當成常識的三個預設。第一篇用六個模型做預註冊實驗證明：當工具介面被悄悄改動，帶著舊經驗的 agent 反而比什麼都不懂的新手更容易失敗，還會誤判自己任務成功。第二篇示範一套完全不靠下游評測的自我改進迴圈，讓 coding agent 在 SWE-bench Pro 上從 60.0% 衝到 85.6%，而且比需要大量評測的對手快了 3 到 9 倍。第三篇在 LangChain、LangGraph、AutoGen、OpenClaw 四個正式上線的編排框架裡，逐一驗證 OWASP 列出的十大 Agent 風險，四個框架全部中獎。三篇合起來說的是同一件事：Agent 系統現在卡關的地方，已經從「模型夠不夠聰明」轉移到「怎麼記住、怎麼進化、怎麼授權」這些系統工程細節，而這些細節目前都還沒做對。

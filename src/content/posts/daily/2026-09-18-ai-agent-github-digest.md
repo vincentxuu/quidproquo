@@ -12,6 +12,8 @@ series:
   order: 34
 ---
 
+> :globe: [English version](/posts/daily/2026-09-18-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天的 trending 分成兩端：一端是 Nous Research 開源的 hermes-agent，一個主打「自己會長技能、自己會改進技能」的通用 agent；另一端是一整群專門補「agent 失控」的開發工具（developer tools）——context 被工具輸出塞爆、品質在 vibe coding 裡悄悄流失、MCP 又是新的資安攻擊面。而 Notable Releases 這邊也呼應了資安這條線：Pydantic AI 這次一口氣修了四個安全漏洞，全部經 `web_fetch_tool` 或 telemetry 埋點觸發。

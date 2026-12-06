@@ -13,6 +13,8 @@ series:
   order: 101
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-24-ai-agent-daily)
+
 ## The One-Line Verdict
 
 **Enterprise agent deployment has entered a "measurable ROI, accountable risk" phase: GE Appliances cut backorders 25% with 800 agents, BMW deployed a governance agent to watch its own agents, and the same day Cairn autonomously found a medical zero-day in 11 minutes while the EU opened a safety review of OpenAI's agents -- the moat is shifting from "how strong is the model" to "how solid is your identity and governance layer."**

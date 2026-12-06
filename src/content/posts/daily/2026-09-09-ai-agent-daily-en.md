@@ -13,6 +13,8 @@ series:
   order: 25
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-09-ai-agent-daily)
+
 ## Take of the Day
 
 **When "will the AI touch your money and your identity" becomes a product's core selling point instead of model capability, three unrelated events today — Meta's personal agent, GitHub's bank MCP, and Taiwan Mobile's enterprise governance layer — all prove the same thing: capability is no longer the moat. Whether a system can be verified, audited, and scoped is.**

@@ -12,6 +12,8 @@ series:
   order: 181
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-21-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers converge on one point: agents maintaining their own accumulated knowledge — skill documents or long-term memory — is riskier than it looks. The first paper shows, systematically, that rewriting a skill file with zero feedback degrades it round after round, with every tested model scoring worse than the original skill after 30 rounds. The second changes exactly one condition — adding fine-grained, instruction-level feedback to the same kind of self-evolution — and self-evolution not only stops degrading, it beats two published baselines. The third is IBM's deployment record for a memory system running in real production (the CUGA agent and watsonx Orchestrate), honestly listing seven lessons learned the hard way, the sharpest being: how much memory to keep is a property of the model's own capability, not of how well the memory system is designed. All three carry substantial evidence — causal tests, cross-baseline comparisons, real deployment data — and all three are explicit about where their own claims stop.

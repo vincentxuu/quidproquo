@@ -12,6 +12,8 @@ series:
   order: 37
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-21-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending list points to a fairly consistent division of labor: general-purpose agent platforms (openclaw/openclaw) keep racking up stars, but the cost of that growth is surfacing in today's new release too — failed upgrades, lost sessions, memory leaks. Meanwhile three narrower components are each going deep on one thing: OpenViking pulls "memory" out into its own context database, cua's CUA-S1 hands off small decisions like "check this box or skip it" to a 2.8MB specialist model, and pydantic-ai has written the same idea into its core API. General-purpose agents look increasingly like coordinators rather than do-everything black boxes.

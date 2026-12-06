@@ -12,6 +12,8 @@ series:
   order: 32
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-16-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending projects share a shift in focus, from "how smart is the agent" to "how do you manage what an agent leaves behind." Open Code Review bets that a purely language-model-driven review process is unreliable, and answers by hard-coding whatever can be hard-coded and leaving only judgment calls to the model. Atlas bets that when multiple coding agents take turns on the same codebase, what actually gets lost isn't the code but the reasoning behind each change. OpenResearch takes that same "leave an auditable trail" logic and moves it from code review to running experiments. Three different angles, one shared anxiety: the faster agents move, the harder it gets for a human to reconstruct what happened afterward.

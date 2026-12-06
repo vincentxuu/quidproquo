@@ -13,6 +13,8 @@ series:
   order: 104
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-27-ai-agent-daily)
+
 ## The One-Line Verdict
 
 **Every layer of the agent trust chain — package provenance, OAuth tokens, guardrail explanations, peer review — was assumed trustworthy by default, and today every one of them turned out to have a gap; accountability is shifting from "industry self-policing" to "legal liability," and developers are now the ones who have to actually pay for verification.**

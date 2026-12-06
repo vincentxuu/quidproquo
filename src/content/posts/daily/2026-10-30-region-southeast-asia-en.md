@@ -12,6 +12,8 @@ series:
   order: 20
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-30-region-southeast-asia)
+
 ## Region: Southeast Asia
 
 This region last appeared in Region Focus on 9/18 — a 6-week gap. Two clear threads converged this week: governments are trying to keep AI capability in-house through a three-pronged push, while platforms are simultaneously buying more AI capability from outside and cutting their own R&D spend. Read together, they say more about where this region stands than either thread alone.

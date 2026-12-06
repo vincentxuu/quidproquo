@@ -12,6 +12,8 @@ series:
   order: 160
 ---
 
+> :globe: [English version](/posts/daily/2026-10-31-ai-agent-arxiv-digest-en)
+
 ## 今日總覽
 
 今天三篇論文從三個不同層面問同一個問題：Agent 收到的東西,憑什麼相信?CoSA 指出,個別安全檢查過關的 Agent 技能,組合起來可以繞過審查;Trust Region Effect 系統性證明,Agent 對不同檔案位置的信任程度天差地遠,放在 README 裡的惡意指令比放在程式碼裡高出 2.6 倍的服從率;PCM 則從根本處理「Agent 之間互相信任」這件事——提出一套密碼學協定,讓 Agent 不能再單靠一句自我陳述騙過另一個 Agent。三篇合起來的訊息很清楚:Agent 系統裡到處都有隱性的信任邊界,而且這些邊界目前幾乎沒有防護。

@@ -12,6 +12,8 @@ series:
   order: 179
 ---
 
+> :globe: [English version](/posts/daily/2026-11-19-ai-agent-arxiv-digest-en)
+
 ## 今日總覽
 
 今天三篇論文從不同角度檢視同一件事：Agent 的共享記憶系統，在「整理證據」這一步到底是在幫忙還是在藏禍。RAG in a Trenchcoat（NeurIPS 2026 正式收錄）用一個刻意做到極簡的記憶系統打平業界複雜設計，證明現有基準根本測不出記憶架構的差異，真正的差異要用對抗式探針才能看到；Multi-Agent Memory Inconsistency 用真實的法律文件審查任務顯示，委派多個 worker 分頭調查雖然讓更多證據被讀到，但衝突偵測率反而從 16.2% 掉到 13.2%，因為證據卡在 worker 回報給 lead 的那一步；Surfacing Disagreement Beats Resolving It 則用嚴謹的消融實驗推翻一個業界常見假設——幫 Agent 把矛盾證據過濾乾淨、只留一個「正確答案」,反而讓系統更容易被下毒攻擊。三篇合起來的教訓：Agent 記憶系統出問題的地方，往往不是記得不夠多，而是在「誰該看到什麼證據」這個交接設計上。

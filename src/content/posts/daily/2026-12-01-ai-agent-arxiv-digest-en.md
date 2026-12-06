@@ -12,6 +12,8 @@ series:
   order: 191
 ---
 
+> :globe: [中文版](/posts/daily/2026-12-01-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Three papers today test the trust foundations of AI agent systems from different angles, and they converge on the same lesson: assumptions that sound reasonable fall apart the moment you actually check them. Tsinghua University, the Shanghai Innovation Institute, and ByteDance formally prove something counterintuitive — remembering a conclusion's complete lineage and actually repairing it once it goes stale are two different things; two lineage graphs with identical precision and recall can differ by a third in repair quality. Nanjing University and Alibaba's Tongyi Lab, testing memory-augmented agents in year-long simulated mobile worlds, find that the bottleneck usually isn't whether memory stores enough — it's whether the agent can retrieve it: the strongest memory backends store over 90% of the records a task needs, yet agents recover only about half. CoordX, meanwhile, ran four pre-registered real experiments to test whether its own protocol solves the problem of cross-organization agents with no shared referee to trust: writing rules into a prompt asking agents to report each other barely helped, while refusing the action the instant it happens worked every time. All three papers reach "substantial" evidence maturity, and together they point to the same thing: you can't design agent trustworthiness on the intuition that "adding a mechanism should make things better."

@@ -12,6 +12,8 @@ series:
   order: 7
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-11-region-oceania)
+
 ## Region: Oceania
 
 Oceania rarely generates a high volume of AI news, but three stories converged this week to fill in a piece of each of the region's three main gaps — compute infrastructure, government governance, and startup capital. Notably, New Zealand's governance move is explicitly copying Australia's framework, making this a rare case of cross-national policy alignment in the region.

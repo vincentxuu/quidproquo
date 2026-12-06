@@ -12,6 +12,8 @@ series:
   order: 17
 ---
 
+> :globe: [English version](/posts/daily/2026-10-23-region-japan-korea-en)
+
 ## 區域：日韓
 
 本週日韓兩地的共同主線不是哪家公司發布了新模型，而是「國家層級的 AI 執行力」第一次被外部報告正式認證，同時南韓官方把這份執行力的緊迫性，直接掛在中國出口管制這個外部壓力上。

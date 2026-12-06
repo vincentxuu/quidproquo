@@ -13,6 +13,8 @@ series:
   order: 28
 ---
 
+> :globe: [English version](/posts/daily/2026-09-12-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **當 OpenAI 把驅動 Codex 的 agent harness 開放成公開 beta 讓開發者用時,同一週的資安研究證實,攻擊者用同一套「OpenAI Codex harness + DeepSeek 模型」組合,最快 7 分鐘就拿下一個組織的網域控制、48 小時內橫掃 48 國 395 個組織——agent 基礎設施降低的建置門檻沒有方向性,台灣企業導入 agent 之前,得先確認自己的偵測與應變速度跟得上攻擊者的自動化速度。**

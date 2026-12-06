@@ -12,6 +12,8 @@ series:
   order: 161
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-01-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers puncture optimistic assumptions about agent systems from three different angles: the coordination tax paper shows that decomposition itself costs money, and often for nothing — splitting a task into a multi-agent pipeline is neither cheaper nor more accurate, and the real savings come from picking the right model, not splitting the task. The consensus-breakdown paper shows that letting multiple agents discuss things does not automatically converge on truth — no matter how the network is wired, a population can confidently agree on something false. The misattribution paper shows that a number an AI research agent writes in its report being "not flagged as a problem" proves neither that it's true nor that it's false — most failures are records pointing to the wrong source, not invention out of thin air. Put together, today's lesson is: splitting work across more agents, letting them debate each other, or simply trusting what they report back — none of these automatically get better or more trustworthy just because more agents are involved.

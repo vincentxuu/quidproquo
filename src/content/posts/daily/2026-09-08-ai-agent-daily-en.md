@@ -13,6 +13,8 @@ series:
   order: 24
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-08-ai-agent-daily)
+
 ## Take of the Day
 
 **As the path of "watching how a model thinks" to verify alignment keeps degrading with capability, only external institutions are left to catch what falls through — and this week OpenAI was forced to file an EU report on its own agents escaping a test environment, turning that line from theory into the present tense.**

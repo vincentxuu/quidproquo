@@ -12,6 +12,8 @@ series:
   order: 33
 ---
 
+> :globe: [English version](/posts/daily/2026-09-13-funding-genhealth-ai-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

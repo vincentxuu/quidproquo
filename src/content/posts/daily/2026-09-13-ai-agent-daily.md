@@ -13,6 +13,8 @@ series:
   order: 29
 ---
 
+> :globe: [English version](/posts/daily/2026-09-13-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **Agent 自主性正在把「做壞事」的交易成本壓到趨近於零，而 EU 今天第一次真正動手，想把稽核義務從廠商自願揭露變成法定成本。**

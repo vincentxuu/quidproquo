@@ -12,6 +12,8 @@ series:
   order: 186
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-26-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers close in on the same question from three different angles: how much should we trust the context and memory an agent accumulates and shares? RECAP is the rare positive result — with the right learning signal, context compaction can fit long tasks into a much smaller window with almost no cost in accuracy. But an Adobe team's study of their own deployed system, run 7,390 times, shows that a single-run score for agentic RAG means almost nothing: the same question run ten times gives a retrieval hit rate that drifts between 50.9% and 69.4%, and most of that divergence originates in retrieval planning, not generation. MIMPA pushes this same fragility into security: once a multi-agent system stores "successful collaboration" in shared memory for reuse, an insider agent with nothing more than normal participation rights can make misleading content keep influencing the team under the credibility of "what the team already got right." The three papers differ in how mature their evidence is, but they point at the same thing: letting an agent remember and share context is both the most worthwhile capability to invest in today and the least honestly examined risk surface.

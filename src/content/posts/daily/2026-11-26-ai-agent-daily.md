@@ -13,6 +13,8 @@ series:
   order: 103
 ---
 
+> :globe: [English version](/posts/daily/2026-11-26-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **agent 的信任邊界正從「事後補漏洞」變成「框架內建設計」——Pydantic AI 與 Mastra 同一天分別收緊指令與身分邊界，但同時曝光的 Ruflo 零認證 RCE 與 11 分鐘自主找到零日漏洞說明，沒跟上這套設計的團隊，正在被攻擊自動化的速度用分鐘級拋在後面。**

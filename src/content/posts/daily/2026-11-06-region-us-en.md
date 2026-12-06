@@ -12,6 +12,8 @@ series:
   order: 21
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-06-region-us)
+
 ## Region: United States
 
 The individual moves of big US labs — Anthropic, OpenAI, Google and the rest — already show up daily in this site's regular coverage. What's worth a region-level write-up this week is something different: three completely separate rule-making channels moving at once. A federal agency is systematizing existing law, OpenAI is trying to define what "speed limits" mean before Congress reconvenes, and Microsoft is using contract leverage to make a standard take effect in public schools without waiting for any legislature. What ties the three together isn't a debate over whether to regulate AI — it's a contest over who gets to write the rules, and through which channel.

@@ -12,6 +12,8 @@ series:
   order: 33
 ---
 
+> :globe: [English version](/posts/daily/2026-09-17-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天上榜的專案分成兩條線：一條是幫 agent 擴充「感官」與「記憶」——讀懂整個網路的 CLI、統一知識/記憶/技能的虛擬檔案系統；另一條是幫 agent 補上「自我懷疑」的機制——Cloudflare 把資安稽核拆成六個階段，硬性規定找到問題的 agent 不能自己判定問題成立，必須換一個從頭嘗試推翻它的 agent。能力在往外擴張的同時，驗證機制也在往內收緊。

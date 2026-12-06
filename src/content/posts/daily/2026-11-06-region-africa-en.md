@@ -12,6 +12,8 @@ series:
   order: 22
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-06-region-africa)
+
 ## Region: Africa
 
 The most striking thing about this week's African AI story is a mismatch in scale between two numbers. An international initiative announced at $10 billion is formally moving into its deployment phase — but deal-level data shows the actual tracked, AI-tagged venture funding is a tiny fraction of that pledge. In the same week, a Nigerian payments company started talking about an AI-agent roadmap with none of that institutional money behind it at all. The top-down capital commitment and the bottom-up product experiment aren't running on the same timeline.

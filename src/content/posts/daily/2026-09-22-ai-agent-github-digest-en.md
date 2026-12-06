@@ -12,6 +12,8 @@ series:
   order: 38
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-22-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Nothing on today's candidate list is a new framework. All five trending projects are backfilling the same gap: agents are already capable enough to be given real permissions, so the open question has shifted to who answers for what they do — Microsoft moves prompt-level safety into code-enforced policy, Coder puts agents inside Terraform-defined controlled environments, the official MCP debugging tool hits v2, ai-memory frees memory from a single vendor, and Anthropic itself ships a full finance-vertical agent suite as both a Cowork plugin and a Managed Agent API template. The capability race is converging toward infrastructure.

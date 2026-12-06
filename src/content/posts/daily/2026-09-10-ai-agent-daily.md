@@ -13,6 +13,8 @@ series:
   order: 26
 ---
 
+> :globe: [English version](/posts/daily/2026-09-10-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **「可問責性」正從治理框架裡的一句口號，變成必須拆開來驗證的機制細節——台灣數發部本週把它列進 AI Agent 治理六層架構的同一天，今天的 Arxiv 論文證明多數稽核機制其實只是在轉述 Agent 自己的結論，連隨機猜測都比不上。**

@@ -12,6 +12,8 @@ series:
   order: 24
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-20-region-taiwan)
+
 ## Region: Taiwan
 
 This series last covered Taiwan on October 2 — a seven-week gap, the largest coverage gap of any region this week. That window happens to straddle a consequential shift in export controls affecting Taiwanese semiconductor firms. Three storylines this week, read together: who the US drew inside its "trusted" line, who's putting real capital behind Taiwan's supply chain, and whether agentic AI adoption is actually showing up in the numbers.

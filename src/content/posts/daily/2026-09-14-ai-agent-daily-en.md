@@ -13,6 +13,8 @@ series:
   order: 30
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-14-ai-agent-daily)
+
 ## Take of the Day
 
 **The same week Altman, Musk, and Hassabis publicly backed Anthropic CEO Dario Amodei's call for AI deceleration and independent oversight, Nvidia was reported in talks to pour $10B into Anthropic's IPO at a valuation up to $2T — capital is voting with its feet that "slowing down" is currently a posture, not something actually happening, and teams betting on a real pause may be misreading the moment.**

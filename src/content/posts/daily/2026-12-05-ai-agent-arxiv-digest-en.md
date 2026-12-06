@@ -12,6 +12,8 @@ series:
   order: 195
 ---
 
+> :globe: [中文版](/posts/daily/2026-12-05-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers sit at three points of the same story. Freehand goes first: on non-adversarial tasks, handing the three decisions — workflow, tools, and memory — back to the frontier model scores higher, costs 49% less, and runs fastest. In short: less preset control is better. But less control alone isn't enough. DoG points out next that an agent's own self-reported confidence is often overconfident, and you need to restructure its whole execution trajectory into a directed acyclic graph before you can catch where that confidence is fake. Finally, Trident moves to the genuinely dangerous case — an agent that reads external email or web pages that might be malicious. It splits planning, data-reading, and policy-writing into three LLMs that never see each other's full context, and uses a formal proof to cap exactly how much damage untrusted data can do. Read together, "should you let an agent decide for itself" is never a single switch — it depends on whether the task has adversarial input, and whether you've built the matching verification and containment mechanisms.

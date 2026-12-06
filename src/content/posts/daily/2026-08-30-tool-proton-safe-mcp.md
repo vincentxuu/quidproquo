@@ -12,6 +12,8 @@ series:
   order: 15
 ---
 
+> :globe: [English version](/posts/daily/2026-08-30-tool-proton-safe-mcp-en)
+
 ## 工具資訊
 
 | 項目 | 值 |

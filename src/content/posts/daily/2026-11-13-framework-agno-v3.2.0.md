@@ -12,6 +12,8 @@ series:
   order: 65
 ---
 
+> :globe: [English version](/posts/daily/2026-11-13-framework-agno-v3.2.0-en)
+
 ## 版本資訊
 
 | 項目 | 值 |

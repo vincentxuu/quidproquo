@@ -12,6 +12,8 @@ series:
   order: 160
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-31-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers ask the same question from three different angles: what should an agent actually trust? CoSA shows that agent skills which each pass individual safety review can be composed to bypass review altogether. The Trust Region Effect paper systematically demonstrates that agents place wildly different levels of trust on different file locations — the same injected instruction gets obeyed 2.6x more often when it's sitting in a README than when it's sitting in code. And PCM goes after the root problem of agent-to-agent trust directly, proposing a cryptographic protocol so an agent can no longer talk another agent into believing a bare claim. Put together, the message is clear: agent systems are full of implicit trust boundaries, and right now almost none of them are guarded.

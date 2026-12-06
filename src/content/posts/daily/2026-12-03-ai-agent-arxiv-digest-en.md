@@ -12,6 +12,8 @@ series:
   order: 193
 ---
 
+> :globe: [中文版](/posts/daily/2026-12-03-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers attack the same intuition from three different angles: that passing a check means a system is safe or trustworthy. Execution-Bound Authorization shows that an agent injected with malicious instructions — even one holding a valid credential and clearing every permission check — can still get a tool to execute a call nobody approved; a formal proof plus an AgentDojo evaluation cuts this attack's success rate from 47.7% to 0%. Policy-Constrained Causal Repair tackles the other half of the problem: a call can be fully policy-compliant and still cause harm down the line, and the authors use causal inference plus four public benchmarks to show that checking only the single call systematically underestimates risk. Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? audits two major coding-agent leaderboards and finds that not a single top-20 entry's public record can answer "would this model still win under a different harness?" All three reach "substantial" evidence maturity, but each is also honest about its own boundary — EBDP doesn't guarantee the tool itself does what the call says, PCCR assumes the deployment environment won't drift, and the leaderboard audit's newest-entry sample sizes are in the single digits.

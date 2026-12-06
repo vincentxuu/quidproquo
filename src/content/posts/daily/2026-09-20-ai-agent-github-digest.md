@@ -12,6 +12,8 @@ series:
   order: 36
 ---
 
+> :globe: [English version](/posts/daily/2026-09-20-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天的 trending 榜可以分成兩條線：一邊是把 agent 本身武裝起來——affaan-m/ECC 做 harness 效能優化、Graphify-Labs/graphify 把 codebase 轉成知識圖譜、tinyhumansai/openhuman 主打「先認識你再幹活」的記憶層；另一邊是把 agent 的觸角伸進過去搆不到的地方——cactus-compute/needle 把工具呼叫模型塞進 8-29MB 塞進手機和機器人，IvanMurzak/Godot-MCP 讓 agent 直接操作遊戲引擎編輯器。比起單純「多一個框架」，這更像是 agent 生態往「更深」和「更廣」兩個方向同時擴張。

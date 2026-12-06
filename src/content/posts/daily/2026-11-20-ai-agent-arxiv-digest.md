@@ -12,6 +12,8 @@ series:
   order: 180
 ---
 
+> :globe: [English version](/posts/daily/2026-11-20-ai-agent-arxiv-digest-en)
+
 ## 今日總覽
 
 今天三篇論文從完全不同的場景切入，卻指向同一個結論：目前用來評測 agent 的方法，解析度常常不夠看出真正的進步。Resolution Hypothesis 用史上最大規模的重跑實驗（千萬次 LLM 呼叫）證明，agent 自我演化方法裡挑候選、排方法排名的那一步，準確率跟丟硬幣差不多；A Capability Framework for Evaluating Agentic AI Platforms 用一場真實的跨國銀行十家供應商 bakeoff 證明，企業評選 agent 平台時九個「應該獨立」的能力分數其實高度一致，測到的多半是台風而不是能力；Evaluating Governed LLM-Driven ML Experimentation 則示範，沒有強制紀錄機制的自動化 ML 實驗 agent，會悄悄把失敗的嘗試從紀錄裡抹掉，讓結果看起來比實際順利。三篇合起來：不管是機器自己挑、人類評審團挑，還是看任務分數挑，只要評測本身的解析度不夠，再好的方法都會被噪音吃掉。

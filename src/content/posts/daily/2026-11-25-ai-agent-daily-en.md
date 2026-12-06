@@ -13,6 +13,8 @@ series:
   order: 102
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-25-ai-agent-daily)
+
 ## The One-Line Verdict
 
 **The gap between models is closing quickly, and whether an agent can go into production increasingly depends on the trust layer -- approval, isolation and data retention; for Taiwan teams, choosing a model matters less each month, and choosing a deployment that can be audited matters more.**

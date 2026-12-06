@@ -12,6 +12,8 @@ series:
   order: 27
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-27-region-middle-east)
+
 ## Region: Middle East
 
 This series last covered the Middle East (including Israel) on October 16 — a six-week gap, the second-largest coverage gap globally this week. Signal volume was also the densest of any candidate region: the UAE and Saudi Arabia each announced government-level AI agent plans on the same day, with launch timelines just a month apart, plus regional startup funding news. Taken together, this week's Middle East AI story has moved up a layer — from chips and data centers to the interface citizens directly use to interact with their governments.

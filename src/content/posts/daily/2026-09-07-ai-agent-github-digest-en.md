@@ -12,6 +12,8 @@ series:
   order: 23
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-07-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's biggest signal is DeepSeek stepping into agent harness territory itself — not the model, but the execution layer wrapped around it, going head to head with Claude Code and OpenCode. Meanwhile the community is working the opposite direction: ponytail turns "tell the agent to write less code" into something you can actually verify with data, while wigolo and Magnitude package "search the web" and "run a local model" into drop-in plugins. Big labs are building platforms; the community is building parts. Both sides are converging on the same idea: the harness is the new battleground.

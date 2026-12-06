@@ -13,6 +13,8 @@ series:
   order: 31
 ---
 
+> :globe: [English version](/posts/daily/2026-09-15-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **Agent 能力正在快速商品化,今天真正稀缺的是治理層——Anthropic 自揭的資安事件證明沒有治理層的 Agent 授權是災難放大器,而同一天 GitHub trending 五個專案與 Salesforce 的新產品線,全都在補這一層,台灣團隊評估導入 Agent 產品時,判準該從「多聰明」換成「治理補了多少」。**

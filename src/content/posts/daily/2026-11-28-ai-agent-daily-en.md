@@ -13,6 +13,8 @@ series:
   order: 105
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-28-ai-agent-daily)
+
 ## The One-Line Verdict
 
 **Identity and human approval are turning from best-practice advice into governance infrastructure that multiple regulators and security vendors are building in parallel — the same week Switzerland's government confirmed a nation-level agentic attack, Kenya and US banking regulators both demanded independent agent identities, and product vendors shipped matching identity control planes.**

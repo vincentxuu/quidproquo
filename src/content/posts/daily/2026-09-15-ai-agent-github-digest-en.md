@@ -12,6 +12,8 @@ series:
   order: 31
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-15-ai-agent-github-digest)
+
 ## Today's Highlights
 
 None of today's five trending projects are competing on "which agent is smarter." They're all competing on "how do you keep a growing fleet of agents under control": OpenBot governs what an agent is allowed to do, teamai-cli governs which skills and rules an agent carries, agent-launcher governs which CLI opens which agent, AgentVerse-OS governs which isolated workspace an agent runs in, and YourDesk goes the other way — expanding what an agent can reach, to an entire remote desktop. At this point in the coding-agent ecosystem, the new infrastructure isn't the model itself — it's the governance layer growing up around it.

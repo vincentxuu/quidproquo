@@ -12,6 +12,8 @@ series:
   order: 25
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-20-region-canada)
+
 ## Region: Canada
 
 This series last covered Canada on October 9 — a six-week gap, tied with China for the second-largest coverage gap globally this week. But this week's signal points to a line this series hasn't covered before: the Canadian government directly using taxpayer money to buy equity in a private AI company. This isn't a subsidy or a tax break — it's a sovereign-fund-level equity investment, worth pulling out on its own.

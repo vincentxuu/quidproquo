@@ -12,6 +12,8 @@ series:
   order: 33
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-17-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending projects split into two threads. One extends what agents can sense and remember — a CLI that reads the whole internet, a virtual filesystem that unifies knowledge, memory, and skills. The other adds a mechanism for agents to doubt themselves: Cloudflare splits security auditing into six phases and hard-codes a rule that the agent that finds a vulnerability can never be the one that confirms it — a different agent has to try to disprove it first. Capability is expanding outward at the same time verification is tightening inward.

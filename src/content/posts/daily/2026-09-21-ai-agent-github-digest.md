@@ -12,6 +12,8 @@ series:
   order: 37
 ---
 
+> :globe: [English version](/posts/daily/2026-09-21-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天的 trending 榜有個蠻一致的分工訊號：通用 agent 平台（openclaw/openclaw）持續狂衝星數，但成長的代價也在今天的新版本裡浮出來——升級失敗、session 遺失、記憶體洩漏；與此同時，三個更窄的元件各自把一件事做深——OpenViking 把「記憶」整個拆成一個獨立的 context database，cua 的 CUA-S1 把「填表格該打勾還是跳過」這種小決策交給一個 2.8MB 的專門模型，pydantic-ai 甚至把同樣的想法寫進框架核心 API。通用 agent 越來越像協調者，而不是什麼都自己扛的黑箱。

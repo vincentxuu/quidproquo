@@ -12,6 +12,8 @@ series:
   order: 41
 ---
 
+> :globe: [English version](/posts/daily/2026-09-25-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天四個成長最快的專案剛好卡在 agent 生命週期的四個不同層——google/ax 決定 agent「跑在哪裡」，strands-agents/harness-sdk 決定 agent「怎麼跑」，HKUDS/CLI-Anything 決定 agent「能操作什麼」，vectorize-io/hindsight 決定 agent「記得什麼」。基礎設施層一次補到這個密度，代表這波不只是模型能力在進步，是整條 agent 供應鏈都在補位。

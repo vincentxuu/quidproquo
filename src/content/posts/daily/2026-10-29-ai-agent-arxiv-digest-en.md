@@ -12,6 +12,8 @@ series:
   order: 158
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-29-ai-agent-arxiv-digest)
+
 ## Today's overview
 
 Three papers today examine the same question at three different grain sizes: what is agent memory actually doing for us? Memory Tax benchmarks 12 mainstream memory systems against plain RAG and finds most have negative net value — elaborate memory designs often lose to simply retrieving from raw history. Obsolete Facts drills into a specific mechanism: why does accuracy drop as retrieval budgets grow? The answer is that a stale competing fact is more harmful than unrelated noise, by a wider margin than intuition suggests. Rare, Relevant, and Still Wrong pulls the lens out to multi-agent group decisions: what should a compressed memory keep? Both "keep the rarest claims" and "keep the most relevant claims" fail systematically, and even a complete discussion transcript can mislead the decision-maker, because the model gives extra weight to claims tagged as held by many agents — regardless of whether those agents judged independently. The throughline across all three: memory isn't a free win. Without deliberate design against these specific failure modes, a memory layer can be worse than having none at all.

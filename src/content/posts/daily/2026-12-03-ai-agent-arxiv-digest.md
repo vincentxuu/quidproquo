@@ -12,6 +12,8 @@ series:
   order: 193
 ---
 
+> :globe: [English version](/posts/daily/2026-12-03-ai-agent-arxiv-digest-en)
+
 ## 今日總覽
 
 今天三篇從三個不同角度戳破同一個直覺：只要「通過了檢查」，系統就該算安全或可信。Execution-Bound Authorization 證明一個被注入指令的 agent，即使握有合法憑證、通過每一道權限檢查，執行的呼叫仍可能偷偷被換掉——論文用形式化證明加上 AgentDojo 實測，把這種攻擊的成功率從 47.7% 壓到 0%。Policy-Constrained Causal Repair 處理的是另一半問題：呼叫本身完全合規，但合規的呼叫在未來分支裡仍可能造成傷害，作者用因果推論加上四個公開基準證明，只看單次呼叫的政策檢查會系統性低估風險。Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? 稽核了兩個主流 coding agent 排行榜，發現沒有一個 top-20 項目的公開紀錄，足以回答「換一個 harness，這個模型還會贏嗎」。三篇的證據成熟度都到了「較完整」，但也都誠實標出邊界——EBDP 不保證工具本身真的照做、PCCR 假設部署環境不會漂移、排行榜稽核的新項目樣本只有個位數。

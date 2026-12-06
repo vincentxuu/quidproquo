@@ -12,6 +12,8 @@ series:
   order: 20
 ---
 
+> :globe: [English version](/posts/daily/2026-09-03-funding-wonderful-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

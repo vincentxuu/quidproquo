@@ -13,6 +13,8 @@ series:
   order: 103
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-26-ai-agent-daily)
+
 ## The One-Line Verdict
 
 **Agent trust boundaries are shifting from "patch after the fact" to "built into the framework" -- Pydantic AI and Mastra both tightened instruction and identity boundaries the same day, but the same-day exposure of Ruflo's unauthenticated RCE and an 11-minute autonomous zero-day discovery show that teams who haven't caught up are being left behind by attack automation operating on minute-scale clocks.**

@@ -12,6 +12,8 @@ series:
   order: 23
 ---
 
+> :globe: [English version](/posts/daily/2026-09-07-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天最大的訊號是 DeepSeek 親自下場做 agent harness——不是模型，是包在模型外面的那層執行環境，跟 Claude Code、OpenCode 正面對打。同一天，社群端則在做相反方向的事：ponytail 用實測數據把「叫 agent 少寫程式」這件事變成可驗證的 skill，wigolo 和 Magnitude 則分別把「上網搜尋」和「跑本地模型」做成隨插即用的外掛。大廠在蓋平台，社群在蓋零件，兩邊都往「harness 是新戰場」這個方向收斂。

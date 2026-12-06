@@ -13,6 +13,8 @@ series:
   order: 26
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-10-ai-agent-daily)
+
 ## Take of the Day
 
 **"Accountability" is moving from a line in a governance framework to a mechanism that has to be verified in detail — the same week Taiwan's Ministry of Digital Affairs put it into a six-layer AI agent governance framework, today's arxiv paper proved that most audit mechanisms just relay an agent's own conclusions instead of checking them, and score worse than a coin flip.**

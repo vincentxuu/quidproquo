@@ -12,6 +12,8 @@ series:
   order: 35
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-19-ai-agent-github-digest)
+
 ## Today's Highlights
 
 An interesting coincidence today: Alibaba, Cloudflare, and Microsoft all open-sourced internal AI tools they'd already run at scale — and none of them is a new framework. What the three cases share is that they add guardrails to a general-purpose agent rather than building a new one: Open Code Review locks down the steps in code review that can't afford to go wrong with deterministic engineering, security-audit-skill hard-codes Cloudflare's own vulnerability-hunting process into six fixed phases, and microsoft/skills packages SDK domain knowledge into skills you can plug straight in. Rather than "switch to a new framework," this looks more like taking guardrails that already proved themselves in production and dropping them directly into the agent you're already running.

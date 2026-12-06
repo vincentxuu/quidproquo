@@ -12,6 +12,8 @@ series:
   order: 18
 ---
 
+> :globe: [English version](/posts/daily/2026-10-23-region-oceania-en)
+
 ## 區域：大洋洲
 
 本週大洋洲的主線是「採用很廣，整合很淺」——CPA Australia 的數據把這個落差量化出來，而紐西蘭和澳洲同週的政治與法律討論，剛好都指向同一個原因：監管環境的不確定性，讓企業不敢把 AI 往核心流程裡推。

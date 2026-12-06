@@ -12,6 +12,8 @@ series:
   order: 36
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-20-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending repos split into two directions. One arms the agent itself: affaan-m/ECC optimizes harness performance, Graphify-Labs/graphify turns a codebase into a knowledge graph, and tinyhumansai/openhuman makes "get to know you first" its memory layer's core pitch. The other pushes the agent's reach into places it couldn't go before: cactus-compute/needle squeezes a tool-calling model into 8-29MB for phones and robots, and IvanMurzak/Godot-MCP lets agents drive a game engine's editor directly. Rather than "one more framework," this looks like the agent ecosystem expanding deeper and wider at the same time.

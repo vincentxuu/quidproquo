@@ -12,6 +12,8 @@ series:
   order: 185
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-25-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 What the three papers share is that none of them touches the model. What changes is the harness around it. AutoPILOT changes how model output becomes actions: with the same model, success in real-time games where the clock keeps running rises from 38.3% to 68.6%. Demystifying the Autoresearch Harness changes which past attempts and lessons an agent keeps, swapping one memory mechanism at a time inside a fixed harness so each contribution can be separated. When Tools Fail, Agents Fabricate looks at the flip side: when a tool fails, how the agent fails is determined mostly by what the fault returns rather than by the model, and a verifier that leans on code checks removes part of the fabricated answers. All three are arXiv preprints, and the benchmarks are built or chosen by the authors, so the numbers help decide what to verify first, not what to expect in production.

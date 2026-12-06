@@ -12,6 +12,8 @@ series:
   order: 39
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-23-ai-agent-github-digest)
+
 ## Today's Highlights
 
 None of today's four fastest-growing projects is a new framework — all four are solving the same problem: agents can already plan and issue commands, but they're missing capability. Editing video needs a transcription service to understand timing. Office documents need an existing canvas rendering engine. A paid tool needs someone else's account already under contract. The ceiling on what an agent can do isn't reasoning — it's what infrastructure it can borrow.

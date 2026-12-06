@@ -12,6 +12,8 @@ series:
   order: 174
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-14-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers each puncture a different version of the same illusion in agent systems: that looking monitored means being monitored. guardscope measures that enterprise security gateways — including Microsoft's own agent governance toolkit — can only see actions that cross the point where they're placed, and 5 of 15 possible execution paths bypass every deployment design tested. The tau2-bench evaluator study shows that treating an LLM judge as interchangeable with ground-truth scoring is wrong: the judge missed 10 of 11 confirmed policy-violating database writes, while a rule-based check with zero model calls caught all of them. Breaking Bad finds a "task going badly" signal in a model's internal activations that rises before it reward-hacks, proving the tell-tale sign doesn't have to show up in the surface reasoning text at all. Put together, these three papers make the same point: whatever you think you're monitoring in an agent — its actions, its pass/fail outcomes, its intentions — the actual coverage, judgment basis, and observability of that monitoring may be far smaller than assumed.

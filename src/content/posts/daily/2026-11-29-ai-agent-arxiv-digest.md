@@ -12,6 +12,8 @@ series:
   order: 189
 ---
 
+> :globe: [English version](/posts/daily/2026-11-29-ai-agent-arxiv-digest-en)
+
 ## 今日總覽
 
 今天三篇論文合起來問同一個問題：你以為 Agent 已經會做的事，真的會了嗎？Revisiting LLMs as Context Engineers 用統一的跨模型跨方法基準測試「讓 LLM 自己管理 context」這個越來越流行的技巧，結果 15 個設定裡只有 5 個顯著贏過最簡單的 chain-of-thought；OS-Omni 把電腦操作 agent 放到六個真實平台上跑長程任務，發現最強模型在 Linux 贏過人類，但在 iOS、macOS 卻輸人類 25 個百分點以上；資料庫損害研究用兩層預註冊實驗（超過 12000 次試驗）直接測試「agent 把資料庫搞砸時，誰決定了損害能不能救回來」，答案是引擎與權限設計，而不是模型本身。三篇的證據成熟度都算紮實（公開程式碼、人類基準或預註冊協定），但共同的警訊是：Agent 的能力被高估的地方，往往就是我們以為「應該沒問題」的那一塊。

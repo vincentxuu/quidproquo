@@ -12,6 +12,8 @@ series:
   order: 189
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-29-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers converge on one question: do the things you think an Agent can already do, actually work? Revisiting LLMs as Context Engineers runs a unified cross-model, cross-method benchmark on the increasingly popular technique of letting an LLM manage its own context, and finds that only 5 of 15 settings beat a simple chain-of-thought baseline with statistical significance. OS-Omni puts computer-using agents through long-horizon tasks on six real platforms and finds the strongest model beats humans on Linux but trails them by more than 25 points on iOS and macOS. A database-damage study runs a two-layer preregistered experiment (over 12,000 trials) to directly test who decides whether damage from an agent's mistake can be recovered — the answer is the database engine and its permission design, not the model itself. All three papers clear a reasonably high evidence bar (public code, human baselines, or preregistered protocols), but the shared warning is: the places where Agent capability is overestimated tend to be exactly the places we assumed were "obviously fine."

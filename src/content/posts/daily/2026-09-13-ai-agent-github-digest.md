@@ -12,6 +12,8 @@ series:
   order: 29
 ---
 
+> :globe: [English version](/posts/daily/2026-09-13-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天 trending 上的專案有個共同方向：agent 不再只是「幫你寫程式」，而是開始處理需要自主決策的真實事務——worktrunk 解決的是同時管理多個 agent 平行工作的基礎設施問題，DeskcommCRM 讓 agent 直接經營客戶關係，CloddsBot 用 x402 協定讓 agent 之間可以互相付錢辦事不用人核准每一筆，pentagi 則讓 agent 自己規劃並執行滲透測試。自主性的邊界，正從「寫程式」往「花錢」「動手」推進。

@@ -12,6 +12,8 @@ series:
   order: 192
 ---
 
+> :globe: [English version](/posts/daily/2026-12-02-ai-agent-arxiv-digest-en)
+
 ## 今日總覽
 
 今天三篇論文從三個不同角度，檢驗我們拿來判斷「Agent 到底有多行」的工具本身夠不夠可靠。Sabi AI Lab 的 PhoneBench 示範了最直接的一種漏洞：手機 agent 在 AndroidWorld、MobileWorld 上逼近滿分，換成日常生活裡「跨 app 找對值、分辨新舊版本」的任務只能解開一成，稽核更發現既有基準的判題程式本身會把三成以上的錯誤結束狀態判成正確。University of Alberta 的 Model or Scaffold? 用心理計量學的統計方法拆解 SWE-bench Verified 與 Terminal-Bench 2.0 的跑分，發現在真正能拆分的資料子集裡，模型本身占了八到九成的能力差異，鷹架只占一到一成多——跟今年流行的「鷹架才是關鍵」說法正好相反。LaunderBench 則揪出更隱蔽的一層：研究型 agent 常把「同一個薄弱來源被轉述三次」誤判成「三個獨立佐證」，就算把完整的引用關係圖攤開給它看也救不回來，唯一有效的是把判定結論明確寫成一個欄位往下傳。三篇證據成熟度都到了「較完整」，共同的教訓是：看到任何 agent 的分數或歸因說法之前，先問那個量測方法本身有沒有被驗證過。

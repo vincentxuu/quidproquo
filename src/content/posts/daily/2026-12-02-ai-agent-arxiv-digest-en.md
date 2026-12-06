@@ -12,6 +12,8 @@ series:
   order: 192
 ---
 
+> :globe: [中文版](/posts/daily/2026-12-02-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers examine, from three different angles, whether the tools we use to judge "how good an agent really is" are themselves reliable. Sabi AI Lab's PhoneBench demonstrates the most direct kind of flaw: phone agents are near-saturated on AndroidWorld and MobileWorld, yet the best model solves only one in ten everyday multi-app tasks, and an audit finds that over 30% of existing-benchmark end states are graded as success when they're actually wrong. University of Alberta's Model or Scaffold? uses psychometric statistics to decompose SWE-bench Verified and Terminal-Bench 2.0 scores, finding that in the subset of data where this can actually be separated, the model itself accounts for 81–91% of ability variance while the scaffold accounts for only 5–14% — the opposite of this year's popular narrative that "the harness is what really matters." LaunderBench uncovers an even more subtle layer: research agents often mistake a single weak source repeated three times for three independent pieces of corroboration, and handing the model the full citation graph doesn't fix it — only explicitly carrying the verdict downstream does. All three papers reach "substantial" evidence maturity, and the shared lesson is: before trusting any agent's score or attribution claim, ask whether the measurement method itself has been validated.

@@ -13,6 +13,8 @@ series:
   order: 110
 ---
 
+> :globe: [English version](/posts/daily/2026-12-03-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **今天兩個真實 CVE（Docker Sandboxes、Gemini CLI）跟 Arxiv digest 論文一的證明剛好對上同一個漏洞——核准的呼叫跟實際執行的呼叫不是同一回事，而這正是 Agno v3.3 收緊授權、Ora 募資重建網站可達性想補的同一個缺口。**

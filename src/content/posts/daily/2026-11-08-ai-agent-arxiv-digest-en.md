@@ -12,6 +12,8 @@ series:
   order: 168
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-08-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers answer the same question from three different angles: can an agent's efficiency and judgment improve without retraining the backbone LLM at all? Coca-Cola compresses tool returns into continuous latent tokens that don't take up text-token space, cutting token use by seventy to ninety percent outright. "How Do AI Agents Waste Your Money?" doesn't stop at measuring waste — it actually removes the flagged content and reruns the agent, using the outcome to validate that what got removed really was removable. DPDM shows that "learning to decide from past experience" can itself be outsourced to a frozen small predictor, with no update to the language model's parameters at all. The message across all three is consistent: the next round of agent progress is less likely to come from a pricier model than from bolting on small components that manage resources and learn from history better. All three are preprints that just landed on arXiv in early November 2026, not yet peer-reviewed, but all release either code or the underlying model weights so readers can check the claims themselves.

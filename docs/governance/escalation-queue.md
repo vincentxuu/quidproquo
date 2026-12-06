@@ -30,7 +30,6 @@
 | Q-009 | RAG production sync／embed／20 題 live eval 仍待授權 |
 | Q-017 根因 | 日報實例已解決，但 Stage 3 排程早於 Stage 1/2 的順序問題未修 |
 | Q-023 | benchmark 官方榜單抓不到已 28 天，資料來源策略未拍板 |
-| Q-027 | 1250 篇中文 daily 中 136 篇缺「English version」引言 |
 | Q-028 | 通知端已接線，剩 behavior auto-fix 的執行端零讀取 |
 | Q-029 | daily-digest 用量上限靜默失敗，屬外部帳號額度層 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
@@ -567,7 +566,8 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 - 為什麼現在不能做：這是完全獨立於 Q-025（astro/cloudflare 入口設定）之外的問題，屬於 `AgentSandbox`／Sandbox SDK 這個功能本身有沒有正確實作的問題，需要懂這個 container 實際上被拿來做什麼（程式碼執行？文件產生？）的人來判斷要怎麼補上 entrypoint／EXPOSE，還是要整個改成基於官方 base image 重寫。範圍與風險都超出「讓 pnpm dev 能跑」這件事。
 - 接手第一步：先確認 `AgentSandbox`／`SANDBOX` binding 目前有沒有被任何 production 程式碼路徑實際呼叫過（`grep -rn "env.SANDBOX\|getSandbox" src/`），以及 production 上這個功能是否真的能用（如果從沒測過，這可能是個尚未發現的 production bug，不只是 dev 的麻煩）。若確認暫時用不到，最快讓 `pnpm dev` 恢復可用的做法是本機臨時把 `wrangler.jsonc` 的 `SANDBOX` binding／`containers` 區塊註解掉（**不要 commit**，因為 `create-cron-entry.mjs` 會把 `durable_objects` 原封不動複製進 production 設定，拿掉會連 production 部署也失去這個 binding，屬 Tier 2 需要先問）；若要動手修 Dockerfile，先讀 `node_modules/@cloudflare/sandbox` 的 README 與參考 Dockerfile，比對本 repo `sandbox/Dockerfile` 少了哪些必要的 stage（entrypoint script、`EXPOSE`、control-plane server）。
 
-## Q-027 55/376 篇 daily 系列文章內文缺少「🌏 English version」跨語言連結引言，daily-digest pipeline 系統性漏掉這一步
+## Q-027 ✅ 已結案（2026-12-06）：55/376 篇 daily 系列文章內文缺少「🌏 English version」跨語言連結引言，daily-digest pipeline 系統性漏掉這一步
+- 結案（2026-12-06）：中文 136 篇＋英文 96 篇補上 `> :globe: [English version](<slug>-en)`／`> :globe: [中文版](<slug>)`（純 frontmatter 後的 blockquote，內文與連結目標不動）；補完後中英各 1250 篇配對全部有引言。根因同步修掉：`.agents/skills/daily-digest-common/SKILL.md` E1 步驟明確列為必做並提醒 `post-translate` 不會自動帶，`pnpm skills:sync` 已同步 `.claude` 鏡像。另 6 篇舊格式（引言缺 `:globe:` shortcode 但連結正確）不在本次範圍。
 - 2026-12-06 體檢：仍開著 — 1250 篇中文 daily 中仍有 136 篇缺「English version」引言（原 55/376，未修且增加）。
 - 登錄：2026-09-16（來源：文章版型優化 session，使用者直接在頁面上發現不一致）
 - 做什麼：`post` skill（`SKILL.md` 表格）規定雙語文章的中文版內文開頭要有 `> 🌏 [English version](/posts/<category>/<slug>-en)` 這行引言（英文版則是 `> 🌏 [中文版](...)`）——**這是手動寫進文章內文的一段 blockquote，不是版型自動產生的功能**。`PostLayout.astro` 裡唯一跟語言切換有關的自動機制是 nav bar 右上角那個「EN／中文」小徽章（靠 `getTranslation()` 配對，`pnpm check:lang-parity` 驗的是「兩個檔案都存在」，不會檢查內文有沒有這行）。

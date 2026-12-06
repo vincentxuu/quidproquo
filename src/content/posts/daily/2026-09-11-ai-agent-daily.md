@@ -13,6 +13,8 @@ series:
   order: 27
 ---
 
+> :globe: [English version](/posts/daily/2026-09-11-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **當 Harvey、Cognition、Clay 的估值在數個月內接連翻倍,真正撐住這些天價的不是模型能力——同一週被踢爆摻水兩成分數的 benchmark 已經證明這點——而是資料與工作流這種抄不走的護城河;台灣團隊與其追逐模型排行榜,不如盤點自己手上有沒有類似的複合資產。**

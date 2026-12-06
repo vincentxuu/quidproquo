@@ -12,6 +12,8 @@ series:
   order: 22
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-06-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending projects span agent security scanning, context compression, and voice cloning — seemingly unrelated, but they share a common thread: trust boundaries. Should you scan a skill before installing it? Should tool output go straight into your context? Should voice data be sent to the cloud? All three are converging on "default to distrust, process locally first."

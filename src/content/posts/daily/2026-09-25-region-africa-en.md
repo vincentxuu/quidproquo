@@ -12,6 +12,8 @@ series:
   order: 10
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-25-region-africa)
+
 ## Region: Africa
 
 This week surfaces a gap worth examining together in Africa's AI ecosystem: global capital and international bodies are formally committing resources, but on-the-ground deployment keeps running into infrastructure and data-representation problems. This is the first time this series covers Africa, and the timing follows three concrete threads landing in the same week — a funding-side commitment, a government-side deployment snag, and a quiet supply-side shift.

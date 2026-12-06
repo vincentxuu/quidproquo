@@ -12,6 +12,8 @@ series:
   order: 4
 ---
 
+> :globe: [English version](/posts/daily/2026-09-04-region-europe-en)
+
 ## 區域：歐洲
 
 本週歐洲 AI 生態有兩條主線交織：監管端的 EU AI Act 透明義務正式上路，以及產品端的 Mistral 持續以開源策略擴張版圖。這兩條線的交會點——歐洲能否同時當「規則制定者」和「技術輸出者」——是本週最值得關注的結構性問題。

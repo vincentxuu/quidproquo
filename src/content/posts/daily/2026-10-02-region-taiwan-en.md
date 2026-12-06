@@ -12,6 +12,8 @@ series:
   order: 12
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-02-region-taiwan)
+
 ## Region: Taiwan
 
 This is the first time this series covers Taiwan as a region — not because this is the first week Taiwan has had anything going on, but because three threads landed in the same week: a Taiwanese company's foundational research reaching a top global venue, a government policy pivot becoming official, and a security report quantifying Taiwan's exposure in the region. Offense, defense, and policy all showing up in the same week makes this a natural entry point for the series.

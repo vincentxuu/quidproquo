@@ -12,6 +12,8 @@ series:
   order: 176
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-16-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers attack the same sticking point from three different angles: agent memory already has plenty of systems competing to solve "remembering," but all three point out that remembering alone isn't nearly enough. MAPE searches the entire agent-memory design space with program evolution and finds that the gains which actually transplant across systems come from two specific design choices — keeping raw conversation as evidence and reorganizing evidence by query intent — not fancier retrieval algorithms. DISCERN shows that in enterprise settings, retrieval is effectively solved already (four near-saturated recall metrics prove it); what's actually stuck is resolution — which entity a query refers to, which time-state of a fact currently holds, and whether to answer at all. WikiTrace exposes memory's dark side: memory doesn't just fail to help — it can make an agent fail tasks it would otherwise solve, because a wrong "lesson" has no way of being checked. Put together, agent memory's maturity is shifting from "how to store more and search more precisely" toward "how to know which version to trust right now, and when to stay quiet."

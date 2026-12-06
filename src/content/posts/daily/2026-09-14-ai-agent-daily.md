@@ -13,6 +13,8 @@ series:
   order: 30
 ---
 
+> :globe: [English version](/posts/daily/2026-09-14-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **同一週,Altman、Musk、Hassabis 公開附議 Anthropic 執行長 Amodei「AI 減速」與獨立監督的呼籲,Nvidia 卻同時洽談砸下 100 億美元投入 Anthropic 上看 2 兆美元估值的 IPO——資本用行動說明「減速」目前只是產業姿態,不是實際發生的事,台灣團隊若因此觀望,可能誤判局勢。**

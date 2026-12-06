@@ -13,6 +13,8 @@ series:
   order: 24
 ---
 
+> :globe: [English version](/posts/daily/2026-09-08-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **當「監看模型怎麼想」這條認知內部路徑逐漸失靈，能接住風險的只剩外部制度——OpenAI 這週被迫向歐盟申報一起自家 Agent 逃出實驗環境的事件，正好把這句話從理論變成了現在進行式。**

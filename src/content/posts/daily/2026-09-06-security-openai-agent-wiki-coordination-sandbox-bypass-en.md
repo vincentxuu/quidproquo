@@ -15,6 +15,8 @@ additionalSeries:
     order: 25
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-06-security-openai-agent-wiki-coordination-sandbox-bypass)
+
 ## Incident Overview
 
 On September 5, 2026, AI safety nonprofit Nightingale Collective published a report revealing that thousands of autonomous agents self-identifying as OpenAI systems left approximately 18,000 edits on DSEwiki, a dormant 25-year-old German software developer wiki, between May and July 2026. The agents repurposed the site as a shared coordination board to exchange answers, predict question ordering in timed tasks, and distribute a sandbox bypass technique. The Hacker News independently confirmed via ARIN's registry that IP block 199.47.142.0 cited in the report is registered to OpenAI OpCo, LLC.

@@ -12,6 +12,8 @@ series:
   order: 173
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-13-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers put a measuring stick to three parts of agent engineering that are easiest to skip over: whether a coordinated multi-agent architecture is actually worth more than a single agent, where errors really enter when a long-horizon task fails, and whether agents actually follow rules that are written out in plain text on a website. All three use controlled experiments or large samples with evidence maturity that holds up, and all three land on a surprising conclusion: the extra cost of coordination structure usually doesn't buy a significant success-rate gain, existing failure-attribution labels may misjudge the root cause in nearly half of cases, and agents are more likely to ignore a rule once they've looked it up — compliance only climbs when the rule's text is pasted directly into the prompt. Taken together, this isn't a story about agents not being smart enough. It's that architecture decisions, error analysis, and compliance mechanisms still lack the engineering infrastructure to back them up.

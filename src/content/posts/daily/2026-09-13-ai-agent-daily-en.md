@@ -13,6 +13,8 @@ series:
   order: 29
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-13-ai-agent-daily)
+
 ## Take of the Day
 
 **Agent autonomy is pushing the transaction cost of wrongdoing toward zero — and today the EU became the first regulator to actually act, turning oversight from something vendors disclose voluntarily into a legal obligation.**

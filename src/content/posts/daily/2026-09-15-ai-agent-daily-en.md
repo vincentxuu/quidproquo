@@ -13,6 +13,8 @@ series:
   order: 31
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-15-ai-agent-daily)
+
 ## The One-Line Take
 
 **Agent capability is commoditizing fast; what's genuinely scarce today is the governance layer — Anthropic's own breach disclosure proves that agent access without a governance layer is a disaster multiplier, and the same day's GitHub trending list plus Salesforce's new product line are all racing to fill that gap. Teams evaluating agent products should judge vendors by how much governance they've built in, not how capable their model is.**

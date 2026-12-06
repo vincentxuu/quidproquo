@@ -12,6 +12,8 @@ series:
   order: 41
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-25-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's four fastest-growing projects happen to sit at four different layers of the agent lifecycle — google/ax decides where an agent runs, strands-agents/harness-sdk decides how it runs, HKUDS/CLI-Anything decides what it can operate, and vectorize-io/hindsight decides what it remembers. When the infrastructure layer fills in this densely all at once, it's not just model capability improving — the whole agent supply chain is catching up.

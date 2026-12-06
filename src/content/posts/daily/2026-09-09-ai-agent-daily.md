@@ -13,6 +13,8 @@ series:
   order: 25
 ---
 
+> :globe: [English version](/posts/daily/2026-09-09-ai-agent-daily-en)
+
 ## 一句話判斷
 
 **當「AI 敢不敢碰你的錢和身分」變成產品的核心賣點而不是模型能力，今天從 Meta 個人 agent、GitHub 銀行 MCP 到台灣大 MyAgent 的治理中台，三個獨立場景同時證明：能力已經不是護城河，能不能被驗證、被稽核、被限縮權限才是。**

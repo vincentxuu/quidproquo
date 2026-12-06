@@ -12,6 +12,8 @@ series:
   order: 6
 ---
 
+> :globe: [English version](/posts/daily/2026-09-11-region-india-south-asia-en)
+
 ## 區域：印度／南亞
 
 本週印度 AI Agent 生態最重要的動態，不是哪家新創發了新模型，而是「國家級支付基礎設施」開始正面迎接 AI 代理。印度擁有全球最大的即時支付系統 UPI，這次它要決定的是：一個沒有手機、沒有指紋的 AI 代理，要怎麼被信任去花使用者的錢。

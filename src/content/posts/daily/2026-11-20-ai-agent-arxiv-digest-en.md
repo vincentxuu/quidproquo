@@ -12,6 +12,8 @@ series:
   order: 180
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-20-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Three papers today come from completely different settings but converge on the same point: the tools we use to evaluate agents often lack the resolution to tell real progress from noise. The Resolution Hypothesis runs the largest reproducibility study of agent self-evolution to date (over ten million LLM calls) and shows that the step where these methods pick candidates and rank methods is barely better than chance. A Capability Framework for Evaluating Agentic AI Platforms reports a real ten-vendor bakeoff run by a global bank's innovation lab, where nine supposedly independent capability scores turn out to be highly correlated -- mostly measuring presentation, not capability. Evaluating Governed LLM-Driven ML Experimentation demonstrates that an autonomous ML-experimentation agent loop without enforced record-keeping quietly erases its own failed trials, making results look far smoother than they really are. Put together: whether the selector is a machine, a human review panel, or a task score, when the evaluation itself lacks resolution, noise eats whatever the method actually achieved.

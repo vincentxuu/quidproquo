@@ -13,6 +13,8 @@ series:
   order: 27
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-11-ai-agent-daily)
+
 ## Take of the Day
 
 **When Harvey, Cognition, and Clay all doubled their valuations within months, what's actually holding up those prices isn't model capability — a benchmark exposed the same week for having roughly 20 points of inflated scores proves that — it's the data and workflow moat competitors can't copy; builders, including those in Taiwan, would do better auditing their own compound assets than chasing model leaderboards.**

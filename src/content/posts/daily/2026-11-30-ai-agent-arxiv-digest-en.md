@@ -12,6 +12,8 @@ series:
   order: 190
 ---
 
+> :globe: [中文版](/posts/daily/2026-11-30-ai-agent-arxiv-digest)
+
 ## Today's Overview
 
 Today's three papers all open up the agent harness and ask the same kind of question: for the design choices we take for granted inside the harness — who manages context, whether to spin up subagents, what to keep in memory — where exactly are the limits of their payoff? NVIDIA's study lets the model itself decide when and how to compact its own conversation history; under a tight context budget, some models gain accuracy substantially, but the effect varies sharply by model and was only validated on the authors' own harness. UIUC uses intervention experiments to show that the small gain from parallel subagents can largely be recovered by telling a single agent to double-check its work, or by periodically restarting it with a clean conversation — without paying several times the cost for multiple agents. Microsoft's dual-polarity memory study fills in another piece: should failed trajectories be kept as memory at all? The answer is yes — it broadens task coverage — but the authors themselves admit that the judgment of what counts as a "failure" has an untested assumption built in. All three papers sit between preliminary and fairly substantial evidence, but they point to the same thing: every harness mechanism that's "supposed to help" is worth checking against what it actually costs.
