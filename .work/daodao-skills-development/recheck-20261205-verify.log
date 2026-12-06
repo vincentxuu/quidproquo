@@ -1,0 +1,85 @@
+
+> quidproquo@0.0.1 verify /Users/xiaoxu/Projects/quidproquo
+> node scripts/verify.mjs
+
+
+=== pnpm verify ===
+✅ astro check (types)
+✅ lint (oxlint)
+✅ check:references
+✅ check:post-quality
+✅ check:tw (台灣用語 A 級)
+✅ chat-style regression tests
+✅ check:chat-style
+✅ check:glossary
+✅ check:series-order
+✅ course title regression tests
+✅ course title gate
+✅ course layout regression tests
+✅ course source layout gate
+✅ process-leak regression tests
+✅ dev wrapper regression tests
+✅ session-start git status regression tests
+✅ process-leak (全站計數)
+✅ series-plan regression tests
+✅ check:series-plan
+✅ check:lang-parity
+✅ grade conversion regression tests
+✅ check:grades
+✅ crag coverage regression tests
+✅ check:crag-coverage
+✅ route-video-fences regression tests
+✅ check:route-video-fences
+✅ rendered-posts regression tests
+✅ diagram geometry regression tests
+✅ check:diagram-geometry
+✅ diagram text regression tests
+✅ check:diagram-text
+✅ no-emoji regression tests
+🔴 check:no-emoji
+     > quidproquo@0.0.1 check:no-emoji /Users/xiaoxu/Projects/quidproquo
+     > tsx scripts/check-no-emoji.ts
+     
+      ELIFECYCLE  Command failed with exit code 1.
+     src/content/posts/product/2026-11-12-no-code-food-waste-appsheet-looker-en.md
+       26:3  🌏  > 🌏 [中文版](/posts/prod
+     src/content/posts/product/2026-11-12-no-code-food-waste-appsheet-looker.md
+       27:3  🌏  > 🌏 [English version]
+     src/content/posts/product/2026-11-12-no-code-tools-series-intro-en.md
+       15:3  🌏  > 🌏 [中文版](/posts/prod
+     src/content/posts/product/2026-11-12-no-code-tools-series-intro.md
+       15:3  🌏  > 🌏 [English version]
+     
+     check-no-emoji: 4 file(s) contain emoji outside code. Write a shortcode (:globe:, :warning:) or ✓ ✗ ★ instead; to convert: pnpm emoji:fix <files>
+🔴 check:course-videos
+     > quidproquo@0.0.1 check:course-videos /Users/xiaoxu/Projects/quidproquo
+     > node scripts/check-course-videos.mjs
+     
+     WARN check:course-videos: 872 篇查核日期 7 天內過期，先回原始來源重查（post-update skill「課程影片狀態」）
+      ELIFECYCLE  Command failed with exit code 1.
+     check:course-videos: 14 problem(s)
+       - src/content/posts/ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents-en.md: 影片來源查核日期 2026-10-29 已超過 30 天，回原始來源即時重查後更新日期（或嵌入新找到的影片）
+       - src/content/posts/ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents.md: 影片來源查核日期 2026-10-29 已超過 30 天，回原始來源即時重查後更新日期（或嵌入新找到的影片）
+       - 2026-10-21-cs2680-course-overview: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-lecture-01-agents-systems-problem: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-lecture-02-how-claude-code-works: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-assignment-1-mads-lens: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-lecture-03-scaling-yourself-multi-agent: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-lecture-04-tool-design-context-engineering: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-assignment-2-mads-loop: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-lecture-05-multi-agent-architecture: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-lecture-06-memory-reliability: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-lecture-07-agent-evaluation: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-lecture-08-cost-latency-harness: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+       - 2026-10-21-cs2680-assignment-3-mads-opt: 「尚無錄影」的查核已超過 7 天（checkedAt 2026-11-19）。回 https://cs2680.com/policy 即時重查，再更新 checkedAt 或填入 video ID
+✅ check:seo-smoke
+✅ visual baselines regression tests
+✅ visual baselines (-linux)
+✅ skills-sync (.agents ↔ .claude)
+✅ skill-anchors (章節連結)
+✅ daily-skill timezones
+✅ progress.txt protocol
+✅ durable_objects export
+✅ cron-entry imports
+=== verify: 2 check(s) failed — fix before commit ===
+ ELIFECYCLE  Command failed with exit code 1.

@@ -943,3 +943,11 @@
 - 做什麼：（1）決定本站是否可以改寫 OpenStax《Anatomy and Physiology 2e》這類 CC BY-NC-SA 4.0 教科書內容：NC（非商業）對本站有廣告、聯盟連結或付費內容時是否適用，SA（相同方式分享）是否要求衍生作品標同授權，以及頁面是否要附 "Access for free at …"。（2）核准在 `src/utils/series.ts` 登錄「認識人體」（slug `human-body-basics`）。
 - 為什麼現在不能做：（1）是授權與法務判斷，不是 agent 能下的結論；目前草稿用「改寫」並附授權說明，`draft: true`。（2）登錄系列會改動全站系列清單與 `check:series-plan` 閘門，且 order 0／1 尚未寫，先登錄會讓系列導覽成孤兒。
 - 接手第一步：讀 `.work/series-plans/human-body-basics.md` 與 `.work/how-muscles-contract/review-reports/post-verify.md`（§5 授權）。使用者決定後：授權若不適用，改用自己的例子或換成 CC BY／公領域來源；若適用，補衍生作品授權聲明；再登錄系列並把 `draft` 改 false。
+
+### 2026-12-02：Skills 開發流程文章的全站驗證受阻（已解除）
+
+- 解除：2026-12-02 pull 後查明，四篇含地球 emoji 的 product 文章來自本機未推送的 commit（無程式碼系列，正本在 `origin/post/no-code-tools-series`），已從本機 main 移除；`check:course-videos` 在新 main 上僅為警告。Node 24 下完整 `pnpm verify` 全綠。無程式碼系列分支 14 篇仍有原始 emoji，合併前要先修。
+
+- 工作：`src/content/posts/ai/2026-12-02-daodao-skills-development-workflow{,-en}.md`，中英草稿，未 commit／發布。
+- 阻擋：完整 `pnpm verify` 的 `check:no-emoji` 指出四篇 2026-11-12 product 文章使用原始地球 emoji；`check:course-videos` 指出 14 個課程影片來源紀錄過期。本次文章、Astro 型別及其他檢查通過，沒有修改無關文章或放寬檢查。
+- 接手第一步：讀 `.work/daodao-skills-development/verify.log`；依 post-update 流程修正原始 emoji，回到課程原始來源重新查證影片後更新登錄，再跑完整 verify。課程內容維護超出本次單篇草稿範圍，待另行指定。
