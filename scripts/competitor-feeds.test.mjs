@@ -67,13 +67,16 @@ test('clusterUnmatched groups the same story from different feeds', () => {
   assert.equal(cs[0].feeds.size, 2);
 });
 
-const tiers = { community: new Set(['reddit', 'instagram', 'linkedin.com']), c: new Set(['explainx.ai', 'chatmaxima']) };
+const tiers = { community: new Set(['reddit', 'instagram', 'linkedin']), c: new Set(['explainx', 'chatmaxima', 'benchlm', 'investing']) };
 
 test('tierOf recognises slugs, domains and URLs', () => {
   assert.equal(tierOf('instagram', tiers), 'community');
   assert.equal(tierOf('https://www.linkedin.com/posts/x', tiers), 'community');
   assert.equal(tierOf('explainx.ai', tiers), 'C');
   assert.equal(tierOf('techcrunch', tiers), '');
+  assert.equal(tierOf('benchlm', tiers), 'C');
+  assert.equal(tierOf('investing-com', tiers), 'C');
+  assert.equal(tierOf('instagram-guilleflorvc', tiers), 'community');
 });
 
 test('checkSources flags C-tier main source and all-C corroboration', () => {

@@ -190,18 +190,21 @@ export function clusterUnmatched(items) {
 
 // ---------- 來源分級 ----------
 
+const bare = x => String(x ?? '').toLowerCase().replace(/^www\./, '').replace(/(\.|-)(com|net|org|io|ai|co|info|news|app)(\.[a-z]{2})?$/, '');
+
 export function loadTiers(path = TIERS_CONFIG) {
   const t = JSON.parse(readFileSync(path, 'utf8'));
-  const norm = x => String(x).toLowerCase().replace(/^www\./, '');
-  return { community: new Set(t.community.map(norm)), c: new Set(t.c.map(norm)) };
+  return { community: new Set(t.community.map(bare)), c: new Set(t.c.map(bare)) };
 }
 
+/** 來源簡稱或網址 → 'community' | 'C' | ''。容許 benchlm／benchlm.ai／investing-com，以及 instagram-帳號 這類「平台-帳號」寫法。 */
 export function tierOf(source, tiers) {
-  const s = String(source ?? '').toLowerCase().replace(/^www\./, '');
-  const host = safeHost(s) || s;
-  const keys = [s, host, host.replace(/\.[a-z.]+$/, '')];
-  if (keys.some(k => tiers.community.has(k))) return 'community';
-  if (keys.some(k => tiers.c.has(k))) return 'C';
+  const raw = String(source ?? '').trim();
+  const host = safeHost(raw);
+  const key = bare(host || raw);
+  const platform = key.split(/[-_]/)[0];
+  if (tiers.community.has(key) || tiers.community.has(platform)) return 'community';
+  if (tiers.c.has(key)) return 'C';
   return '';
 }
 
