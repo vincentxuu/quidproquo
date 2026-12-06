@@ -207,7 +207,8 @@
 - 為什麼現在不能做：Tier 2（改已發佈文章的 slug）。
 - 接手第一步：確認 `2026-08-20-product-interview-daily` 這個 URL 有沒有外部連入或已被索引；沒有的話改名成本最低，同時要檢查 `src/content/posts/` 內是否有交叉引用。
 
-## Q-012 CCR 雲端環境的 WebFetch 被 egress proxy 全面封鎖，daily-digest 系列 skill 的第二層失效
+## Q-012 ✅ 已結案（2026-12-06）：CCR 雲端環境的 WebFetch 被 egress proxy 全面封鎖，daily-digest 系列 skill 的第二層失效
+- 結案（2026-12-06）：兩項實測都顯示不再阻塞。(1) 2026-12-05 UTC 的 daily-digest-signals run（session `cse_011PJzaNFsxJmiwPQNRjUA3i`）第二層官方 blog 直讀改走 Groundlane `web_fetch`，seed.bytedance.com、deepseek.com、kimi.com、the-decoder.com、a16z.com 等皆回 200；個別失敗是逾時或 JS 渲染空白，不是 `EGRESS_BLOCKED`。(2) 2026-12-06 在同一個 Default 環境（`env_011CULZ3E2stUFWvidbThDMN`）跑一次性測試：`node scripts/competitor-feeds.mjs collect` 17/17 個參考源成功（316 條），curl 逐一測也都是 200/301/302、沒有錯誤；環境仍有 egress proxy（`HTTPS_PROXY=127.0.0.1:*`、`CCR_AGENT_PROXY_ENABLED=1`），但未擋這些網域。未重測的部分：內建 `WebFetch` 工具本身對 anthropic.com 等原清單網域是否仍回 `EGRESS_BLOCKED`；skill 已改用 Groundlane，不依賴它。若之後再出現同類封鎖，另開新條號。
 - 登錄：2026-08-21（來源：daily-digest-signals routine 執行時發現）
 - 做什麼：這次 routine 執行時，所有 `WebFetch` 呼叫都回 `EGRESS_BLOCKED`（`www.anthropic.com`、`openai.com`、`deepmind.google`、`ai.meta.com`、`blogs.nvidia.com`、`x.ai`、`blog.cloudflare.com`、`huggingface.co`、`devblogs.microsoft.com`、`techcrunch.com` 全數被擋），`curl $HTTPS_PROXY/__agentproxy/status` 顯示 proxy 正常運作、`selective: false`，代表是組織層級的 egress policy 不允許這些網域，不是設定錯誤。後果：`daily-digest-signals` SKILL.md 的「第二層：官方 blog 直讀」（67 個 WebFetch/firecrawl 目標，佔全部 86 個來源的 78%，且是唯一 0 搜尋配額的來源）整層失效，只剩第一層 Tivily 廣域查詢與第三層社群/區域來源可用。同樣的封鎖也會影響 `daily-digest-arxiv`、`daily-digest-github`、`daily-digest-model-card` 等所有依賴直讀官方頁面的 routine。今天以額外 14 個 Tavily/Exa 定向查詢補齊到 34 則信號通過品質閘門，但覆蓋面與時效性都比 skill 設計的路徑差（unverified 日期比例 38%，接近 50% 上限）。另外 skill 列為優先的 `stealth_fetch` 與 firecrawl MCP tool 在此環境中也不存在（`ToolSearch` 查無）。
 - 為什麼現在不能做：Tier 2/3 邊界——要嘛改環境的 network policy（改權限，Tier 2，且是 Claude Code on the web 的 environment 設定，不在 repo 內），要嘛改 skill 的來源策略（等於重寫 daily-digest 系列多支 skill 的核心蒐集流程，屬 >20 檔批次改動）。兩條路都需要人拍板。
