@@ -1,10 +1,13 @@
-// 把 YouTube 影片轉成帶時間戳的原語逐字稿，給 media-to-post 用。
-// 先找 YouTube 人工字幕；沒有就下載音訊，用 Workers AI whisper-large-v3-turbo 轉錄。
+// 把 YouTube 影片或本機音檔轉成帶時間戳的原語逐字稿，給 media-to-post 與聽力練習用。
+// YouTube：先找人工字幕；沒有就下載音訊，用 Workers AI whisper-large-v3-turbo 轉錄。
+// 本機音檔（例如 NotebookLM 下載的 m4a）：直接轉錄，另外輸出好讀的 transcript.txt。
 //
 //   node scripts/transcribe.mjs <youtube-url|video-id> [--lang en] [--out dir] [--prompt "專有名詞…"] [--whisper]
+//   node scripts/transcribe.mjs <本機音檔路徑> [--lang en] [--out dir] [--prompt "專有名詞…"]
 //
-// 輸出到 --out（預設 .work/media-to-post/<id>/）：
+// 輸出到 --out（YouTube 預設 .work/media-to-post/<id>/；本機音檔預設音檔旁的 <檔名>-transcript/）：
 //   transcript.raw.vtt    原始字幕或轉錄結果（VTT）
+//   transcript.txt        只有本機音檔：[mm:ss] 一行一句，練聽力時對照用
 //   transcript.meta.json  來源類型（youtube-manual / whisper）、模型、語言、分段長度
 // Workers AI 呼叫方式：有 CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN 就打 REST（雲端 session 用這條）；
 // 否則用 wrangler getPlatformProxy 的 AI 綁定（本機已 wrangler login）。
@@ -27,12 +30,15 @@ if (!input) {
   console.error('用法：node scripts/transcribe.mjs <youtube-url|video-id> [--lang en] [--out dir] [--prompt "…"] [--whisper]');
   process.exit(1);
 }
-const id = input.match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)?.[1] ?? input;
-const url = `https://www.youtube.com/watch?v=${id}`;
+const localFile = fs.existsSync(input) && fs.statSync(input).isFile() ? path.resolve(input) : null;
+const id = localFile
+  ? path.basename(localFile, path.extname(localFile))
+  : (input.match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)?.[1] ?? input);
+const url = localFile ? null : `https://www.youtube.com/watch?v=${id}`;
 const lang = opt('lang', 'en');
 const prompt = opt('prompt', undefined);
-const outDir = opt('out', `.work/media-to-post/${id}`);
-const forceWhisper = args.includes('--whisper');
+const outDir = opt('out', localFile ? path.join(path.dirname(localFile), `${id}-transcript`) : `.work/media-to-post/${id}`);
+const forceWhisper = localFile !== null || args.includes('--whisper');
 fs.mkdirSync(outDir, { recursive: true });
 
 const has = (cmd) => {
@@ -54,7 +60,7 @@ const vttTime = (x) => {
   return `${p(Math.floor(ms / 3600000))}:${p(Math.floor(ms / 60000) % 60)}:${p(Math.floor(ms / 1000) % 60)}.${p(ms % 1000, 3)}`;
 };
 const writeMeta = (meta) =>
-  fs.writeFileSync(path.join(outDir, 'transcript.meta.json'), JSON.stringify({ videoId: id, url, lang, fetchedAt: new Date().toISOString(), ...meta }, null, 2));
+  fs.writeFileSync(path.join(outDir, 'transcript.meta.json'), JSON.stringify({ ...(localFile ? { file: path.basename(localFile) } : { videoId: id, url }), lang, fetchedAt: new Date().toISOString(), ...meta }, null, 2));
 
 // 1. YouTube 人工字幕（不取自動字幕：自動字幕品質不如 Whisper，也常拿不到）
 if (!forceWhisper) {
@@ -74,9 +80,9 @@ if (!forceWhisper) {
 
 // 2. 下載音訊 → 切 5 分鐘段 → Whisper。音訊放系統暫存區，跑完刪掉，不留在 .work/（會被 commit）
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `transcribe-${id}-`));
-const audio = path.join(tmp, 'audio.m4a');
+const audio = localFile ?? path.join(tmp, 'audio.m4a');
 try {
-  ytdlp(['-q', '-f', 'bestaudio[ext=m4a]/bestaudio', '-o', audio]);
+  if (!localFile) ytdlp(['-q', '-f', 'bestaudio[ext=m4a]/bestaudio', '-o', audio]);
 } catch (e) {
   console.error('音訊下載失敗（雲端常見原因：網域不在白名單，或 YouTube 要求登入驗證機器人）：');
   console.error(String(e.stderr ?? e).slice(0, 500));
@@ -140,6 +146,10 @@ try {
   const flat = segs.flat().filter((s) => s.t);
   const vtt = 'WEBVTT\n\n' + flat.map((s) => `${vttTime(s.s)} --> ${vttTime(s.e)}\n${s.t}\n`).join('\n');
   fs.writeFileSync(path.join(outDir, 'transcript.raw.vtt'), vtt);
+  if (localFile) {
+    const mmss = (x) => `${String(Math.floor(x / 60)).padStart(2, '0')}:${String(Math.floor(x % 60)).padStart(2, '0')}`;
+    fs.writeFileSync(path.join(outDir, 'transcript.txt'), flat.map((s) => `[${mmss(s.s)}] ${s.t}`).join('\n') + '\n');
+  }
   writeMeta({
     source: 'whisper',
     model: MODEL,
@@ -148,7 +158,7 @@ try {
     lastCueSeconds: flat.at(-1)?.e ?? null,
     note: `機器轉錄，未經人工校對；每 ${CHUNK / 60} 分鐘一段分開轉錄，段落交界可能斷句`,
   });
-  console.log(`whisper ${files.length} chunks → ${outDir}/transcript.raw.vtt`);
+  console.log(`whisper ${files.length} chunks → ${outDir}/transcript.${localFile ? 'txt' : 'raw.vtt'}`);
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });
   await dispose();
