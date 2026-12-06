@@ -23,7 +23,7 @@ glossary:
 draft: false
 ---
 
-> 🌏 [中文版](/posts/product/2026-11-12-no-code-food-waste-appsheet-looker)
+> :globe: [中文版](/posts/product/2026-11-12-no-code-food-waste-appsheet-looker)
 
 Convenience stores pull fresh food off the shelf when it expires unsold. Many stores still report this waste on paper or over LINE, and headquarters gets a summary at the end of the month. This post builds a small system out of three Google tools: store staff confirm waste in a phone app, the data lands in a spreadsheet, and HQ opens a dashboard that shows which store to investigate and which items to order less of.
 

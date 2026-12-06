@@ -13,7 +13,7 @@ series:
 draft: false
 ---
 
-> 🌏 [English version](/posts/product/2026-11-12-no-code-approval-airtable-power-apps-en)
+> :globe: [English version](/posts/product/2026-11-12-no-code-approval-airtable-power-apps-en)
 
 設備壞了要報修，是每個有實體據點的組織都會碰到的流程：門市的冷藏櫃、學校的冷氣、辦公室的印表機。常見做法是傳 LINE 給主管，主管再打電話叫廠商，過幾天沒人記得修好了沒。
 
@@ -111,7 +111,7 @@ Automation 這次沒有做，免費方案每月有 100 次執行額度（見下�
 
 | 功能 | 狀態 |
 |---|---|
-| Create formula with AI | ✅ 實測成功，中文描述可用 |
+| Create formula with AI | ✓ 實測成功，中文描述可用 |
 | Link 欄位「Use AI to show top matches」 | 看到選項，沒測 |
 | Field agents（Analyze attachment、Generate content、Deep match 等） | 看到選項，沒測；會消耗 AI credits |
 | Omni（用 AI 建 App、產生報表） | 看到入口，沒測 |

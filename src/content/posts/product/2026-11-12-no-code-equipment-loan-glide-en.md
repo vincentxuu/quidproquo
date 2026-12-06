@@ -13,7 +13,7 @@ series:
 draft: false
 ---
 
-> 🌏 [中文版](/posts/product/2026-11-12-no-code-equipment-loan-glide)
+> :globe: [中文版](/posts/product/2026-11-12-no-code-equipment-loan-glide)
 
 A club's projector, a school's laptops, a company's cameras: once they're lent out, people often forget who has them and when they're due back. A paper loan log is only as good as whoever remembered to fill it in, and finding out "what's overdue right now" means flipping through it page by page.
 
@@ -51,10 +51,10 @@ Glide produced an app called "器材借用" (Equipment Checkout) with four tabs:
 
 | Page | What's there | Test |
 |---|---|---|
-| Equipment | Search (name, ID, barcode), filters for status and category; items on loan show the borrower and due date | Status matches the source data ✅ |
-| Check out | A barcode input box with "確認" (confirm) and a "相機掃描" (camera scan) button; available equipment is listed below and fills in with one tap; borrowers can be picked from a list of frequent names | Checked out the DSLR camera, due 11/19 → "借出完成" (checkout complete), and the available list went from 6 to 5 ✅ |
-| Return | Barcode input, camera scan, a list of items on loan, with overdue due dates marked in red | Entered a barcode → it showed the borrower, checkout date, and due date → pressed return → "已歸還，已改為可借" (returned, now available), and on-loan items went from 7 to 6 ✅ |
-| Admin | Four cards: overdue, available equipment, total equipment, and today's date; the overdue list shows "逾期 N 天" (N days overdue); available counts by category | 5 overdue items, as expected ✅ |
+| Equipment | Search (name, ID, barcode), filters for status and category; items on loan show the borrower and due date | Status matches the source data ✓ |
+| Check out | A barcode input box with "確認" (confirm) and a "相機掃描" (camera scan) button; available equipment is listed below and fills in with one tap; borrowers can be picked from a list of frequent names | Checked out the DSLR camera, due 11/19 → "借出完成" (checkout complete), and the available list went from 6 to 5 ✓ |
+| Return | Barcode input, camera scan, a list of items on loan, with overdue due dates marked in red | Entered a barcode → it showed the borrower, checkout date, and due date → pressed return → "已歸還，已改為可借" (returned, now available), and on-loan items went from 7 to 6 ✓ |
+| Admin | Four cards: overdue, available equipment, total equipment, and today's date; the overdue list shows "逾期 N 天" (N days overdue); available counts by category | 5 overdue items, as expected ✓ |
 
 ### 3. The AI ran its own round of tests
 

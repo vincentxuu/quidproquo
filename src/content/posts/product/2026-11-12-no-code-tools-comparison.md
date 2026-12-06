@@ -13,7 +13,7 @@ series:
 draft: false
 ---
 
-> 🌏 [English version](/posts/product/2026-11-12-no-code-tools-comparison-en)
+> :globe: [English version](/posts/product/2026-11-12-no-code-tools-comparison-en)
 
 這是「無程式碼工具實戰」系列的最後一篇。前面五篇各挑一種任務實際做一次，這篇把結果並排，回答[導讀](/posts/product/2026-11-12-no-code-tools-series-intro)開頭的問題：手上有一個還在用紙本或 LINE 跑的流程，該選哪個工具？
 

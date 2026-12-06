@@ -13,7 +13,7 @@ series:
 draft: false
 ---
 
-> 🌏 [中文版](/posts/product/2026-11-12-no-code-event-signup-glide)
+> :globe: [中文版](/posts/product/2026-11-12-no-code-event-signup-glide)
 
 The usual toolkit for running events is a Google Form for sign-ups, a spreadsheet for the attendee list, and a printed sign-in sheet on the day. The form doesn't know how many spots are left, so people keep signing up after the event is full. After check-in, someone has to type the names back into the spreadsheet one by one before anyone can work out the attendance rate.
 
@@ -52,10 +52,10 @@ About 1.5 minutes later, Glide produced an app called "社群活動報名" (Comm
 
 | Page | What's there | Test |
 |---|---|---|
-| Events | Three events with remaining spots (6/30, 0/15, 21/40), a red label for full events and a green label for open ones, plus search | Numbers match the source data ✅ |
-| Sign up | Name, email, event picker (the dropdown shows remaining spots), ticket type | The full workshop is grayed out in the dropdown and can't be selected ✅; after submitting, it shows "報名成功" (sign-up successful) and the book club's remaining spots go from 6 to 5 ✅ |
-| Check-in | After choosing an event, four cards appear (checked in, registrations, capacity, attendance rate), and each name on the list has a circle to tick | Ticked 3 people for the book club: checked in 3, attendance rate 13% (3/24) ✅ |
-| Stats | 3 events, 58 total registrations, overall attendance rate; capacity usage per event of 48%/100%/80% | Usage matches the source data ✅ |
+| Events | Three events with remaining spots (6/30, 0/15, 21/40), a red label for full events and a green label for open ones, plus search | Numbers match the source data ✓ |
+| Sign up | Name, email, event picker (the dropdown shows remaining spots), ticket type | The full workshop is grayed out in the dropdown and can't be selected ✓; after submitting, it shows "報名成功" (sign-up successful) and the book club's remaining spots go from 6 to 5 ✓ |
+| Check-in | After choosing an event, four cards appear (checked in, registrations, capacity, attendance rate), and each name on the list has a circle to tick | Ticked 3 people for the book club: checked in 3, attendance rate 13% (3/24) ✓ |
+| Stats | 3 events, 58 total registrations, overall attendance rate; capacity usage per event of 48%/100%/80% | Usage matches the source data ✓ |
 
 The mobile preview has a bottom navigation bar, so all four tabs are within thumb reach.
 

@@ -12,7 +12,7 @@ series:
 draft: false
 ---
 
-> 🌏 [English version](/posts/product/2026-11-12-no-code-tools-series-intro-en)
+> :globe: [English version](/posts/product/2026-11-12-no-code-tools-series-intro-en)
 
 不管是超商、餐廳、工廠、學校還是社群組織，都有一堆流程還在用紙本、LINE 或 Excel 跑：報廢回報、請假申請、活動報名、器材借用、設備點檢。這些流程量小、變化快，排進 IT 的開發排程往往要等很久；無程式碼工具讓第一線或營運端自己把試算表變成手機 App，半天就能做出第一版。
 

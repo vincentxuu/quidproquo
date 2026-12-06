@@ -24,7 +24,7 @@ glossary:
 draft: false
 ---
 
-> 🌏 [English version](/posts/product/2026-11-12-no-code-food-waste-appsheet-looker-en)
+> :globe: [English version](/posts/product/2026-11-12-no-code-food-waste-appsheet-looker-en)
 
 便利商店的鮮食到期沒賣完就要下架報廢，很多門市到現在還是用紙本或 LINE 回報，總部月底才拿到一份彙整。這篇用三個 Google 工具做出一套小系統：店員在手機 App 確認報廢，資料寫進試算表，總部打開儀表板就知道哪間店該查、哪個品項該少訂。
 

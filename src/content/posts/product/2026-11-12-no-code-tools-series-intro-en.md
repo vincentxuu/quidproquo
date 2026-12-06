@@ -12,7 +12,7 @@ series:
 draft: false
 ---
 
-> 🌏 [中文版](/posts/product/2026-11-12-no-code-tools-series-intro)
+> :globe: [中文版](/posts/product/2026-11-12-no-code-tools-series-intro)
 
 Convenience stores, restaurants, factories, schools, community groups: all of them still run plenty of workflows on paper, LINE messages, or Excel. Waste reports, leave requests, event sign-ups, equipment loans, machine inspections. These workflows are small and change often, so getting them onto IT's roadmap can take a long time. No-code tools let frontline or operations staff turn a spreadsheet into a phone app themselves, with a first version in half a day.
 

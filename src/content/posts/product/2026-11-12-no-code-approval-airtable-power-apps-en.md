@@ -13,7 +13,7 @@ series:
 draft: false
 ---
 
-> 🌏 [中文版](/posts/product/2026-11-12-no-code-approval-airtable-power-apps)
+> :globe: [中文版](/posts/product/2026-11-12-no-code-approval-airtable-power-apps)
 
 Reporting broken equipment is a process every organization with physical locations runs into: the fridge at a store, the air conditioner at a school, the printer at the office. A common approach is to message a manager on LINE, the manager calls a vendor, and a few days later nobody remembers whether it got fixed.
 
@@ -113,7 +113,7 @@ For 3 locations and a few dozen repair requests a month, the free plan's record 
 
 | Feature | Status |
 |---|---|
-| Create formula with AI | ✅ Tested and worked; Chinese prompts are fine |
+| Create formula with AI | ✓ Tested and worked; Chinese prompts are fine |
 | Link field "Use AI to show top matches" | Saw the option, didn't test |
 | Field agents (Analyze attachment, Generate content, Deep match, etc.) | Saw the options, didn't test; they consume AI credits |
 | Omni (build apps and generate reports with AI) | Saw the entry point, didn't test |

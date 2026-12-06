@@ -13,7 +13,7 @@ series:
 draft: false
 ---
 
-> 🌏 [中文版](/posts/product/2026-11-12-no-code-tools-comparison)
+> :globe: [中文版](/posts/product/2026-11-12-no-code-tools-comparison)
 
 This is the last post in the No-Code Tools in Practice series. Each of the previous five posts picked one task type and actually built it. This one puts the results side by side to answer the question from the start of the [series intro](/posts/product/2026-11-12-no-code-tools-series-intro-en): if you have a workflow that still runs on paper or LINE messages, which tool should you choose?
 

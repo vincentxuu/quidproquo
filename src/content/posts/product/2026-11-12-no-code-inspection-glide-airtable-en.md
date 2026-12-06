@@ -13,7 +13,7 @@ series:
 draft: false
 ---
 
-> 🌏 [中文版](/posts/product/2026-11-12-no-code-inspection-glide-airtable)
+> :globe: [中文版](/posts/product/2026-11-12-no-code-inspection-glide-airtable)
 
 Every week, stores have to check refrigerator temperatures, fire extinguishers, and emergency exits. The usual approach is a paper form hanging in the back room that the manager flips through on a store visit. Paper can record a "fail", but it struggles to answer two questions: which store has been getting worse lately, and has the problem found last time been fixed?
 
@@ -68,13 +68,13 @@ The result was "門市設備點檢系統" (Store Equipment Inspection System) wi
 
 | Test | Glide | Airtable Omni |
 |---|---|---|
-| Overview: C 75%, B 87.5%, A 100%, C listed first | ✅ with "比上次 ±12.5" (vs. last time ±12.5) | ✅ with "比上次 ±12.5%", and C labeled "優先改善" (fix first) |
+| Overview: C 75%, B 87.5%, A 100%, C listed first | ✓ with "比上次 ±12.5" (vs. last time ±12.5) | ✓ with "比上次 ±12.5%", and C labeled "優先改善" (fix first) |
 | Overview: summary cards | Today's date, number of items needing fixes | Overall average 87.5%, 3 items needing fixes, lowest location, best location |
 | Inspect: note required on fail | Choosing fail shows a required note field; the submit button stays gray until all 8 items are filled in | Choosing fail shows a red outline; submitting without a note is blocked with a prompt |
 | Inspect: photos | A "拍照上傳" (take photo and upload) button | A "拍照或上傳照片" (take or upload a photo) section |
 | Inspect: mark all as pass in one tap | No | Yes |
-| Submit an inspection for location A (emergency lighting fails) | ✅ Items needing fixes 3→4 | ✅ Items needing fixes 3→4, with auto-numbering continuing at C049 |
-| Follow-up: mark as fixed | ✅ 4→3 | ✅ 4→3, plus a "已改善記錄" (fixed items) view |
+| Submit an inspection for location A (emergency lighting fails) | ✓ Items needing fixes 3→4 | ✓ Items needing fixes 3→4, with auto-numbering continuing at C049 |
+| Follow-up: mark as fixed | ✓ 4→3 | ✓ 4→3, plus a "已改善記錄" (fixed items) view |
 | Mobile | Built-in mobile preview in the editor | Not tested this time |
 
 Both tools delivered everything in the brief. The differences are in the details: Airtable's overview page adds "conclusion first" cards and a "fix first" label, and its inspection page adds "mark all as pass"; Glide's interface is leaner, and the mobile preview is ready out of the box.
