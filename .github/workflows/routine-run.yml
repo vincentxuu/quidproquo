@@ -40,7 +40,7 @@ jobs:
       EXPIRES_AT: ${{ inputs.expires_at }}
       ROUTINE_RUNNER_API_BASE: https://quidproquo.cc
       ROUTINE_WORKSPACE: /workspace
-      OUTCOME_FILE: ${{ runner.temp }}/routine-outcome.json
+      # OUTCOME_FILE is set in "Check inputs" via $GITHUB_ENV: the runner context is not allowed in job-level env.
     steps:
       - name: Check inputs
         shell: bash
@@ -48,6 +48,7 @@ jobs:
           set -euo pipefail
           [[ "$SESSION_ID" =~ ^[A-Za-z0-9_-]{1,100}$ ]] || { echo "invalid session_id"; exit 1; }
           [[ "$EXPIRES_AT" =~ ^[0-9]{1,16}$ ]] || { echo "invalid expires_at"; exit 1; }
+          echo "OUTCOME_FILE=$RUNNER_TEMP/routine-outcome.json" >> "$GITHUB_ENV"
 
       # No stored credentials: the agent's shell cannot push; the save step pushes with its own token.
       - uses: actions/checkout@v7
