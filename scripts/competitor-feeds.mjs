@@ -5,14 +5,15 @@
  *
  *   node scripts/competitor-feeds.mjs collect [--date YYYY-MM-DD] [--hours 48]
  *   node scripts/competitor-feeds.mjs compare [--date YYYY-MM-DD]
- *   node scripts/competitor-feeds.mjs check-sources [--date YYYY-MM-DD] [--strict]
+ *   node scripts/competitor-feeds.mjs check-sources [--date YYYY-MM-DD | --since YYYY-MM-DD] [--strict]
  *   node scripts/competitor-feeds.mjs weekly [--end YYYY-MM-DD]
  *
  * collect 寫 .work/competitor-feeds/<date>.jsonl 與 <date>.status.json；
  * compare 寫 .work/competitor-feeds/<date>.compare.md 與 .compare.json；weekly 把最近 7 天的 compare.json 彙整印出；
- * check-sources 印出問題，--strict 時有問題 exit 1。
+ * check-sources 印出問題，--strict 時有問題 exit 1；--since 檢查該日起每一份 signals（verify 用，擋主來源只有 C 級／社群、
+ * 佐證算進 C 級或社群、只有 C 級佐證卻標 crossValidated 的 signals 進 main）。
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import * as OpenCC from 'opencc-js';
@@ -396,12 +397,21 @@ function weekly(args) {
 }
 
 function checkSourcesCmd(args) {
-  const date = argVal(args, '--date', taipeiToday());
-  const problems = checkSources(readSignals(date), loadTiers());
-  if (!problems.length) { console.log(`check-sources ${date}: ✅ 無問題`); return; }
-  console.log(`check-sources ${date}: ${problems.length} 個問題`);
-  for (const p of problems) console.log(`  ✗ ${p.id} [${p.kind}] ${p.detail} — ${p.title}`);
-  if (args.includes('--strict')) process.exitCode = 1;
+  const since = argVal(args, '--since', '');
+  const dates = since
+    ? readdirSync(SIGNALS_DIR).map(f => f.match(/^(\d{4}-\d{2}-\d{2})\.json$/)?.[1]).filter(d => d && d >= since).sort()
+    : [argVal(args, '--date', taipeiToday())];
+  const tiers = loadTiers();
+  let total = 0;
+  for (const date of dates) {
+    const problems = checkSources(readSignals(date), tiers);
+    total += problems.length;
+    if (!problems.length) { if (!since) console.log(`check-sources ${date}: ✅ 無問題`); continue; }
+    console.log(`check-sources ${date}: ${problems.length} 個問題`);
+    for (const p of problems) console.log(`  ✗ ${p.id} [${p.kind}] ${p.detail} — ${p.title}`);
+  }
+  if (since) console.log(`check-sources since ${since}: ${dates.length} 份 signals，${total ? `${total} 個問題` : '✅ 無問題'}`);
+  if (total && args.includes('--strict')) process.exitCode = 1;
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {

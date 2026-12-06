@@ -210,6 +210,9 @@ const FULL_STEPS = [
   ['visual baselines (-linux)', 'node scripts/check-visual-baselines.mjs'],
   ['skills-sync (.agents ↔ .claude)', 'node scripts/check-skills-sync.mjs'],
   ['skill-anchors (章節連結)', 'node scripts/check-skill-anchors.mjs'],
+  // 日報 signals 的來源分級（daily-digest-signals Step 6e）：主來源只有 C 級／社群、佐證算進 C 級或社群就擋。
+  // 從 2026-12-07 起的 signals 才檢查；之前的照舊規則產出，不回溯。
+  ['check:signal-sources', 'node scripts/competitor-feeds.mjs check-sources --since 2026-12-07 --strict'],
 ];
 
 // --staged（pre-commit 用）：只檢查這次暫存的檔案；完整 verify 由 CI 跑（quality.yml，deploy 前必過）。
