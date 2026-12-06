@@ -9,6 +9,7 @@
   "google": [
     "blog.google",
     "research.google",
+    "gemini.google",
     "google.com",
     "deepmind.google",
     "ai.google.dev",
@@ -160,5 +161,96 @@
     "vercel.com",
     "v0.dev",
     "v0.app"
+  ],
+  "deepseek": [
+    "deepseek.com",
+    "github.com/deepseek-ai",
+    "huggingface.co/deepseek-ai"
+  ],
+  "pydantic-ai": [
+    "pydantic.dev",
+    "github.com/pydantic"
+  ],
+  "bytedance-coze": [
+    "bytedance.com",
+    "coze.com",
+    "coze.cn",
+    "volcengine.com",
+    "byteplus.com",
+    "github.com/bytedance",
+    "huggingface.co/bytedance-seed"
+  ],
+  "sensetime": [
+    "sensetime.com",
+    "sensenova.cn",
+    "github.com/opensensenova"
+  ],
+  "tencent-hunyuan": [
+    "tencent.com",
+    "github.com/tencent",
+    "github.com/tencent-hunyuan",
+    "huggingface.co/tencent"
+  ],
+  "databricks": [
+    "databricks.com",
+    "github.com/databricks"
+  ],
+  "sourcegraph": [
+    "sourcegraph.com",
+    "ampcode.com",
+    "github.com/sourcegraph"
+  ],
+  "moonshot-kimi": [
+    "moonshot.ai",
+    "moonshot.cn",
+    "kimi.com",
+    "github.com/moonshotai",
+    "huggingface.co/moonshotai"
+  ],
+  "aleph-alpha": [
+    "aleph-alpha.com",
+    "github.com/aleph-alpha"
+  ],
+  "reka-ai": [
+    "reka.ai"
+  ],
+  "black-forest-labs": [
+    "bfl.ai",
+    "github.com/black-forest-labs",
+    "huggingface.co/black-forest-labs"
+  ],
+  "factory-ai": [
+    "factory.ai",
+    "factory.com"
+  ],
+  "temporal": [
+    "temporal.io",
+    "github.com/temporalio"
+  ],
+  "sarvam-ai": [
+    "sarvam.ai",
+    "huggingface.co/sarvamai"
+  ],
+  "docling": [
+    "github.com/docling-project"
+  ],
+  "sora": [
+    "openai.com",
+    "chatgpt.com",
+    "github.com/openai",
+    "huggingface.co/openai"
+  ],
+  "veo": [
+    "blog.google",
+    "research.google",
+    "gemini.google",
+    "google.com",
+    "deepmind.google",
+    "ai.google.dev",
+    "googleblog.com",
+    "github.com/google",
+    "github.com/google-deepmind",
+    "huggingface.co/google",
+    "android.com"
   ]
 }
