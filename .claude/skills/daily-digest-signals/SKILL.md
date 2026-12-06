@@ -5,7 +5,7 @@ description: "Routine J (Stage 2): daily news scan producing intermediate signal
 
 # daily-digest-signals
 
-Stage 2 routine。掃描所有新聞來源，篩出 30-50 則與 AI 生態相關的信號，存入中繼檔 JSON 供 Stage 3 日報組裝使用。**輸出是 JSON，不是文章。**
+Stage 2 routine。掃描所有新聞來源，篩出當天所有通過門檻的 AI 生態信號（上限 50 則，沒有下限），存入中繼檔 JSON 供 Stage 3 日報組裝使用。**輸出是 JSON，不是文章。**
 
 **⚠️ 重要：不要使用 Agent tool / subagent 來平行搜尋。** CCR 雲端環境的 session 不會等 background agent 完成，會導致主 session 提前結束、無產出。所有搜尋查詢都在主 session 中執行——可以在同一個 message 裡同時發出多個 Groundlane tool call（平行 tool call），但不可以派 subagent。
 
@@ -265,9 +265,11 @@ node scripts/competitor-feeds.mjs check-sources --date "${TODAY}"  # 列出 C �
 
 改完 JSON 重跑 `check-sources`，要 0 問題才進 Step 8。快照若因網路全失敗（`.status.json` 全部 `ok: false`），跳過比對、照舊做來源分級，並在 daily-log 記 `toolDegradation: competitor-feeds 全部無法連線`。
 
-### Step 6f：篩選最終 30-50 則
+### Step 6f：決定最終數量
 
-按 relevance 排序，取 top 30-50。若不足 30 則，放寬到 relevance ≥ 0.4。
+按 relevance 排序，超過 50 則取前 50。**沒有下限**：合格幾則就收幾則，不為了湊數多搜、不放寬 relevance 門檻、不收來源只有 C 級的訊號。數量下限會逼人在品質不夠時降低品質，2026-12-06 的 run 就是為了「reach the 30-50 range」補進只有 SEO 站來源的訊號。
+
+少於 10 則時，在 daily-log 寫一句當天數量和原因，分清楚是「搜尋工具降級或來源掛掉」還是「查過了，今天合格的就這些」。前者是要修的問題，後者是正常的淡日。
 
 ---
 
@@ -328,8 +330,8 @@ FILE="src/data/daily-signals/${TODAY}.json"
 # 1. JSON 可解析 + signalCount 正確
 node -e "const d=require('./${FILE}'); console.assert(d.signalCount===d.signals.length, 'count mismatch'); console.log('✅ count:', d.signalCount)"
 
-# 2. 數量在 30-50
-node -e "const d=require('./${FILE}'); const n=d.signals.length; console.assert(n>=30&&n<=50, 'count out of range: '+n); console.log('✅ range:', n)"
+# 2. 數量不超過 50（沒有下限；少於 10 則要在 daily-log 寫原因）
+node -e "const d=require('./${FILE}'); const n=d.signals.length; console.assert(n<=50, 'count over 50: '+n); console.log(n<10 ? '⚠ only '+n+' signals: write the reason in daily-log' : '✅ count: '+n)"
 
 # 3. relevance >= 0.5（硬門檻，不可放寬）
 node -e "const d=require('./${FILE}'); const bad=d.signals.filter(s=>s.relevance<0.5); console.assert(bad.length===0, 'low relevance: '+bad.map(s=>s.id+':'+s.relevance).join(',')); console.log('✅ relevance all >= 0.5')"
@@ -338,7 +340,7 @@ node -e "const d=require('./${FILE}'); const bad=d.signals.filter(s=>s.relevance
 node -e "const d=require('./${FILE}'); const missing=d.signals.filter(s=>!s.publishedDate||!s.dateConfidence); console.assert(missing.length===0, 'missing date fields: '+missing.length); console.log('✅ date fields complete')"
 
 # 5. unverified 比例 < 50%
-node -e "const d=require('./${FILE}'); const uv=d.signals.filter(s=>s.dateConfidence==='unverified').length; const pct=Math.round(uv/d.signals.length*100); console.assert(pct<50, 'unverified too high: '+pct+'%'); console.log('✅ unverified:', pct+'%')"
+node -e "const d=require('./${FILE}'); const uv=d.signals.filter(s=>s.dateConfidence==='unverified').length; const pct=d.signals.length?Math.round(uv/d.signals.length*100):0; console.assert(pct<50, 'unverified too high: '+pct+'%'); console.log('✅ unverified:', pct+'%')"
 
 # 6. category 合法
 node -e "const cats=new Set(['vendor-update','model-release','pricing-change','benchmark-shift','framework-release','funding','acquisition','security-incident','regulation','tool-launch','open-source','enterprise-deployment','region-news','community-signal']); const d=require('./${FILE}'); const bad=d.signals.filter(s=>!cats.has(s.category)); console.assert(bad.length===0, 'bad category: '+bad.map(s=>s.category)); console.log('✅ categories valid')"
