@@ -105,3 +105,7 @@ order 1 是系列導讀（沒有 order 0）：為什麼按任務類型分篇、�
 ## 審稿
 
 7 篇各補 `.work/reviews/<slug>.md`，含 `## post-verify`、`## post-review`、`## post-polish` 三節。依「研究補強」需要改文的，走 post-update，中英同步，`## 更新紀錄` 寫明改了什麼。全部審稿紀錄齊備後，才把系列登錄進 `src/utils/series.ts`（slug `no-code-tools-in-practice`），同時在 `astro.config.mjs` 加 `/series/無程式碼工具實戰` → `/series/no-code-tools-in-practice` 的 301。
+
+## 狀態
+
+- 2026-12-06：7 篇審稿紀錄齊全（`.work/reviews/2026-11-12-no-code-*.md`），依查證結果逐篇 post-update；登錄 `src/utils/series.ts`（category business），`astro.config.mjs` 加 `/series/無程式碼工具實戰` → `/series/no-code-tools-in-practice` 301。

@@ -389,6 +389,8 @@ export default defineConfig({
     '/en/series/how-intelligence-becomes-an-enterprise-business': '/en/series/enterprise-intelligence-business',
     '/en/series/who-controls-the-creator-reader-relationship': '/en/series/creator-reader-relationship',
     '/en/series/how-free-content-acquires-customers-for-another-business': '/en/series/free-content-acquisition',
+    // 無程式碼工具實戰登錄前的中文 fallback slug（英文 fallback 剛好等於登錄 slug，不用轉）
+    '/series/無程式碼工具實戰': '/series/no-code-tools-in-practice',
     // Stanford CME295 入口文改名為課程總覽（2026-10-13），檔名與其他課的總覽對齊
     '/posts/ai/2026-09-29-stanford-cme295-transformers-llms': '/posts/ai/2026-09-29-cme295-course-overview',
     '/posts/ai/2026-09-29-stanford-cme295-transformers-llms-en': '/posts/ai/2026-09-29-cme295-course-overview-en',

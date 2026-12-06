@@ -1139,6 +1139,16 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
       en: 'How free content leads to ads, tool subscriptions, brokerage partnerships, and affiliate revenue, using cases such as cnYES, CMoney, BigGo Finance, and Fugle to map conversion paths, unit economics, and AI-search risk.',
     },
   },
+  // 2026-11-12 上線時未登錄，中英各走 fallback slug；2026-12-06 補規劃表與審稿紀錄後登錄。
+  {
+    slug: 'no-code-tools-in-practice',
+    category: 'business',
+    names: { 'zh-TW': '無程式碼工具實戰', en: 'No-Code Tools in Practice' },
+    descriptions: {
+      'zh-TW': '把還在用紙本、LINE 或 Excel 跑的流程做成 App：按現場確認、申請審核、報名名單、庫存資產、巡檢稽核五種任務各實作一次，比較 AppSheet、Power Apps、Glide、Airtable 的資料來源、手機體驗、權限、AI 功能、授權成本與系統整合。',
+      en: 'Turning workflows that still run on paper, LINE messages, or Excel into apps: one hands-on build for each of five task types—on-site confirmation, requests and approvals, sign-up lists, inventory and assets, inspections and audits—comparing AppSheet, Power Apps, Glide, and Airtable on data sources, mobile experience, permissions, AI features, licensing cost, and integration.',
+    },
+  },
   {
     slug: 'ai-agent-memory',
     category: 'ai-agents',
