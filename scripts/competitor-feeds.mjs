@@ -426,6 +426,13 @@ function weekly(args) {
     L.push('', '## 被最多參考源提到的漏報候選', '', '| 日期 | 參考源數 | 標題 | 原始來源 |', '|---|---|---|---|');
     for (const m of top) L.push(`| ${m.date} | ${m.feeds.length} | ${String(m.title).replace(/\|/g, '\\|').slice(0, 100)} | ${m.url} |`);
   }
+  const tiers = loadTiers();
+  const unlisted = new Map();
+  for (const d of days) if (existsSync(join(SIGNALS_DIR, `${d}.json`))) for (const c of unlistedReleaseCompanies(readSignals(d), tiers)) unlisted.set(c, [...(unlisted.get(c) ?? []), d]);
+  if (unlisted.size) {
+    L.push('', '## 官方網域待補', '', '發佈類 signals 提到、`scripts/config/official-domains.json` 沒列的公司。只供補表，不寫進週報。', '', '| 公司 | 出現日期 |', '|---|---|');
+    for (const [c, ds] of [...unlisted].sort()) L.push(`| ${c} | ${ds.join('、')} |`);
+  }
   console.log(L.join('\n'));
 }
 

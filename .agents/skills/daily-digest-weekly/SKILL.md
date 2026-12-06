@@ -110,6 +110,7 @@ node scripts/competitor-feeds.mjs weekly --end "${TODAY}"
 - 「被最多參考源提到的漏報候選」逐條確認本週 signals 或日報是否真的沒收。真的漏了而且重要，可以放進「本週最重要的 5 件事」，來源用一手，不用參考源頁面。
 - 某地區命中率明顯低於其他地區，寫進「本週選題對照」。
 - 這段只講我們的選題，不評論參考源本身。缺幾天紀錄就照實寫。
+- 輸出最後若有「官方網域待補」表，整張原樣抄進本週的 daily-log，不寫進週報。要補表就逐家實際打開網域確認是該公司所有（看頁面標題、GitHub 組織名稱），改 `scripts/config/official-domains.json` 跟週報同一個 commit 送出；沒把握的留在 daily-log 給人處理。
 
 ### Step 4b-4：signals 抽查結果
 
