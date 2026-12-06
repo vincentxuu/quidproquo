@@ -1,5 +1,5 @@
 ---
-title: "價值對齊——對齊誰、對齊什麼｜Stanford CS234 主題單元"
+title: "價值對齊——對齊誰、對齊什麼｜Stanford CS234 第 10 堂"
 date: 2026-09-30
 category: ai
 type: guide

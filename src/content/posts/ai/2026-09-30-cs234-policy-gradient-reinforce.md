@@ -1,5 +1,5 @@
 ---
-title: "策略梯度——score function、REINFORCE、baseline 與 actor-critic｜Stanford CS234 主題單元"
+title: "策略梯度——score function、REINFORCE、baseline 與 actor-critic｜Stanford CS234 第 5 堂"
 date: 2026-09-30
 category: ai
 type: guide

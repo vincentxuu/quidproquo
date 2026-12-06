@@ -1,5 +1,5 @@
 ---
-title: "台大李宏毅 ML 2026 導讀：Positional Embedding——模型怎麼知道順序、怎麼吃超長輸入｜台大李宏毅 機器學習 主題單元"
+title: "Positional Embedding——模型怎麼知道順序、怎麼吃超長輸入｜台大李宏毅 機器學習 主題單元"
 date: 2026-09-30
 category: ai
 type: guide

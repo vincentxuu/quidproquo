@@ -1,5 +1,5 @@
 ---
-title: "（選修）導讀：生物自監督 InfoNCE、diffusion 理論、LLM fine-tuning + Kaggle｜Berkeley CS189 作業 5"
+title: "生物自監督 InfoNCE、diffusion 理論、LLM fine-tuning + Kaggle｜Berkeley CS189 作業 5"
 date: 2026-09-29
 category: learning
 tags: [berkeley, cs189, course-guide, self-supervised-learning, diffusion-models, fine-tuning, homework]

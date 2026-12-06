@@ -1,5 +1,5 @@
 ---
-title: "Policy Gradients — Score Functions, REINFORCE, Baselines, and Actor-Critic | Stanford CS234 Topic Guide"
+title: "Policy Gradients — Score Functions, REINFORCE, Baselines, and Actor-Critic | Stanford CS234 Lecture 5"
 date: 2026-09-30
 category: ai
 type: guide

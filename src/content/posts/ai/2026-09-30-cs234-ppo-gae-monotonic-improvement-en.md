@@ -1,5 +1,5 @@
 ---
-title: "Advanced Policy Gradients — Performance Bounds, KL, PPO, and GAE | Stanford CS234 Topic Guide"
+title: "Advanced Policy Gradients — Performance Bounds, KL, PPO, and GAE | Stanford CS234 Lecture 6"
 date: 2026-09-30
 category: ai
 type: guide

@@ -1,5 +1,5 @@
 ---
-title: "沒模型時怎麼控制——ε-greedy、GLIE、Q-learning 與函數近似｜Stanford CS234 主題單元"
+title: "沒模型時怎麼控制——ε-greedy、GLIE、Q-learning 與函數近似｜Stanford CS234 第 4 堂"
 date: 2026-09-30
 category: ai
 type: guide

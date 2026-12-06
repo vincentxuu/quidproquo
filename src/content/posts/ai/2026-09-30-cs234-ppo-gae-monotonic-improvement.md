@@ -1,5 +1,5 @@
 ---
-title: "進階策略梯度——performance bound、KL、PPO 與 GAE｜Stanford CS234 主題單元"
+title: "進階策略梯度——performance bound、KL、PPO 與 GAE｜Stanford CS234 第 6 堂"
 date: 2026-09-30
 category: ai
 type: guide

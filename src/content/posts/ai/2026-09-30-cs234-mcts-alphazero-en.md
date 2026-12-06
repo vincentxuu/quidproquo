@@ -1,5 +1,5 @@
 ---
-title: "Planning Plus Learning: MCTS, UCT, and AlphaGo/AlphaZero | Stanford CS234 Topic Guide"
+title: "Planning Plus Learning: MCTS, UCT, and AlphaGo/AlphaZero | Stanford CS234 Lecture 13–14"
 date: 2026-09-30
 category: ai
 type: guide

@@ -1,5 +1,5 @@
 ---
-title: "Reading MIT 6.S184: Flow Matching and Diffusion Through ODEs and SDEs | MIT 6.S184 Course Overview"
+title: "Flow Matching and Diffusion Through ODEs and SDEs | MIT 6.S184 Course Overview"
 date: 2026-09-30
 category: ai
 type: guide

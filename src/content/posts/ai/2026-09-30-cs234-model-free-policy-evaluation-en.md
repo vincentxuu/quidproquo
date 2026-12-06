@@ -1,5 +1,5 @@
 ---
-title: "Evaluating a Policy Without a Model — MC, TD(0), and Certainty Equivalence | Stanford CS234 Topic Guide"
+title: "Evaluating a Policy Without a Model — MC, TD(0), and Certainty Equivalence | Stanford CS234 Lecture 3"
 date: 2026-09-30
 category: ai
 type: guide

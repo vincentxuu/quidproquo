@@ -1,5 +1,5 @@
 ---
-title: "Reading NTU ML 2026: HW9 Flow Matching — From VAE to MeanFlow, Then Counting Inference Steps on a Swiss Roll | NTU Hung-yi Lee Machine Learning Topic Guide"
+title: "HW9 Flow Matching — From VAE to MeanFlow, Then Counting Inference Steps on a Swiss Roll | NTU Hung-yi Lee Machine Learning Assignment 9"
 date: 2026-09-30
 category: ai
 type: guide

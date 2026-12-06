@@ -1,5 +1,5 @@
 ---
-title: "沒模型時怎麼評估策略——MC、TD(0) 與 certainty equivalence｜Stanford CS234 主題單元"
+title: "沒模型時怎麼評估策略——MC、TD(0) 與 certainty equivalence｜Stanford CS234 第 3 堂"
 date: 2026-09-30
 category: ai
 type: guide

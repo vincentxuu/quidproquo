@@ -1,5 +1,5 @@
 ---
-title: "Control Without a Model — ε-greedy, GLIE, Q-learning, and Function Approximation | Stanford CS234 Topic Guide"
+title: "Control Without a Model — ε-greedy, GLIE, Q-learning, and Function Approximation | Stanford CS234 Lecture 4"
 date: 2026-09-30
 category: ai
 type: guide

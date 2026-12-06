@@ -1,5 +1,5 @@
 ---
-title: "台大李宏毅 ML 2026 導讀：Harness Engineering——不改參數，也能讓模型變強｜台大李宏毅 機器學習 主題單元"
+title: "Harness Engineering——不改參數，也能讓模型變強｜台大李宏毅 機器學習 主題單元"
 date: 2026-09-30
 category: ai
 type: guide

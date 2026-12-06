@@ -1,5 +1,5 @@
 ---
-title: "Stanford CS 課程導讀：按先修關係排一次，從 CS106A 到 CS336｜Stanford CS 主線課程 課程地圖"
+title: "按先修關係排一次，從 CS106A 到 CS336｜Stanford CS 主線課程 課程地圖"
 date: 2026-08-20
 category: learning
 tags:

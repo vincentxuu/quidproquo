@@ -1,5 +1,5 @@
 ---
-title: "資料效率 III——MDP 的 PAC、MBIE-EB、PSRL 與策略性探索｜Stanford CS234 主題單元"
+title: "資料效率 III——MDP 的 PAC、MBIE-EB、PSRL 與策略性探索｜Stanford CS234 第 12 堂"
 date: 2026-09-30
 category: ai
 type: guide

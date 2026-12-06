@@ -1,5 +1,5 @@
 ---
-title: "DQN — the Deadly Triad, Experience Replay, and Fixed Q-Targets | Stanford CS234 Topic Guide"
+title: "DQN — the Deadly Triad, Experience Replay, and Fixed Q-Targets | Stanford CS234 Lecture 5"
 date: 2026-09-30
 category: ai
 type: guide

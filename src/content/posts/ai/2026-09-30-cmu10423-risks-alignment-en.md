@@ -1,5 +1,5 @@
 ---
-title: "Operational Risks and Alignment Theory: Tests and Assumptions | CMU 10-423 Topic Guide"
+title: "Operational Risks and Alignment Theory: Tests and Assumptions | CMU 10-423 Lecture 22"
 date: 2026-09-30
 category: ai
 type: guide

@@ -1,5 +1,5 @@
 ---
-title: "台大李宏毅 ML 2026 導讀：AI Agent 之間的互動與對工作的衝擊——協作拓撲、狼人殺、Moltbook，以及 AI 寫論文與審論文｜台大李宏毅 機器學習 主題單元"
+title: "AI Agent 之間的互動與對工作的衝擊——協作拓撲、狼人殺、Moltbook，以及 AI 寫論文與審論文｜台大李宏毅 機器學習 主題單元"
 date: 2026-09-30
 category: ai
 type: guide

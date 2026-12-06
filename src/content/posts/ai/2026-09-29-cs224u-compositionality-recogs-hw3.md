@@ -1,5 +1,5 @@
 ---
-title: "COGS、ReCOGS 與作業三｜Stanford CS224U 主題單元"
+title: "COGS、ReCOGS 與作業三｜Stanford CS224U 作業 3"
 date: 2026-09-29
 category: ai
 type: guide

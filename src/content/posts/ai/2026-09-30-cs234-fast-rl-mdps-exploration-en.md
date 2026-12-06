@@ -1,5 +1,5 @@
 ---
-title: "Data Efficiency III: PAC for MDPs, MBIE-EB, PSRL, and Strategic Exploration | Stanford CS234 Topic Guide"
+title: "Data Efficiency III: PAC for MDPs, MBIE-EB, PSRL, and Strategic Exploration | Stanford CS234 Lecture 12"
 date: 2026-09-30
 category: ai
 type: guide

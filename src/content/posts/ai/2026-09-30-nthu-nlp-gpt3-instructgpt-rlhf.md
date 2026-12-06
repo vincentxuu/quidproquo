@@ -1,5 +1,5 @@
 ---
-title: "清大高宏宇 NLP 導讀：GPT-3、InstructGPT 與 RLHF——會接話的模型怎麼變成聽話的助理｜清大高宏宇 自然語言處理 主題單元"
+title: "GPT-3、InstructGPT 與 RLHF——會接話的模型怎麼變成聽話的助理｜清大高宏宇 自然語言處理 主題單元"
 date: 2026-09-30
 category: ai
 type: guide

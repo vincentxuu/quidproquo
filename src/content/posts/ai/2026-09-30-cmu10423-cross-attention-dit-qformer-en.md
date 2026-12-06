@@ -1,5 +1,5 @@
 ---
-title: "Condition Injection: The Roles of Attention, DiT, and Q-Former | CMU 10-423 Topic Guide"
+title: "Condition Injection: The Roles of Attention, DiT, and Q-Former | CMU 10-423 Lecture 14"
 date: 2026-09-30
 category: ai
 type: guide

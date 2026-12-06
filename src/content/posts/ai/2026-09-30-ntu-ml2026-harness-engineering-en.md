@@ -1,5 +1,5 @@
 ---
-title: "Reading NTU ML 2026: Harness Engineering — Making Models Stronger Without Touching the Weights | NTU Hung-yi Lee Machine Learning Topic Guide"
+title: "Harness Engineering — Making Models Stronger Without Touching the Weights | NTU Hung-yi Lee Machine Learning Topic Guide"
 date: 2026-09-30
 category: ai
 type: guide

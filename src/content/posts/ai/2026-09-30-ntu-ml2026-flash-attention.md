@@ -1,5 +1,5 @@
 ---
-title: "台大李宏毅 ML 2026 導讀：加快生成（上）——Flash Attention 為什麼卡在搬資料，而不是計算｜台大李宏毅 機器學習 主題單元"
+title: "加快生成（上）——Flash Attention 為什麼卡在搬資料，而不是計算｜台大李宏毅 機器學習 主題單元"
 date: 2026-09-30
 category: ai
 type: guide

@@ -1,5 +1,5 @@
 ---
-title: "Reading NCCU Yen-Lung Tsai's Generative AI: Overview and Self-Study Route | NCCU Yen-Lung Tsai Generative AI Course Overview"
+title: "Overview and Self-Study Route | NCCU Yen-Lung Tsai Generative AI Course Overview"
 date: 2026-09-30
 category: ai
 type: guide

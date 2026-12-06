@@ -1,5 +1,5 @@
 ---
-title: "PEFT and ICL: Change Parameters or Change the Input | CMU 10-423 Topic Guide"
+title: "PEFT and ICL: Change Parameters or Change the Input | CMU 10-423 Lecture 9"
 date: 2026-09-30
 category: ai
 type: guide

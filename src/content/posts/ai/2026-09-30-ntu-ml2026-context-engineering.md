@@ -1,5 +1,5 @@
 ---
-title: "台大李宏毅 ML 2026 導讀：Context Engineering——壓縮、過濾、按需載入，以及要不要把 context 整個交給 LLM｜台大李宏毅 機器學習 主題單元"
+title: "Context Engineering——壓縮、過濾、按需載入，以及要不要把 context 整個交給 LLM｜台大李宏毅 機器學習 主題單元"
 date: 2026-09-30
 category: ai
 type: guide

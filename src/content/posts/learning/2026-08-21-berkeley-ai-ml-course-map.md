@@ -1,5 +1,5 @@
 ---
-title: "Berkeley AI／ML 課程導讀：從 CS61A 到 CS288，最新公開教材怎麼排｜世界名校 AI／CS 課程地圖"
+title: "從 CS61A 到 CS288，最新公開教材怎麼排｜世界名校 AI／CS 課程地圖"
 date: 2026-08-21
 category: learning
 tags: [berkeley, ai-course, machine-learning, learning-path, open-course]

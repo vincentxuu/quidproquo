@@ -1,5 +1,5 @@
 ---
-title: "規劃＋學習——MCTS、UCT 與 AlphaGo／AlphaZero｜Stanford CS234 主題單元"
+title: "規劃＋學習——MCTS、UCT 與 AlphaGo／AlphaZero｜Stanford CS234 第 13–14 堂"
 date: 2026-09-30
 category: ai
 type: guide

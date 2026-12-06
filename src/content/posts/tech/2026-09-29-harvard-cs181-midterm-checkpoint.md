@@ -1,5 +1,5 @@
 ---
-title: "用官方 checklist 盤點 HW0–HW3｜Harvard CS181 主題單元"
+title: "用官方 checklist 盤點 HW0–HW3｜Harvard CS181 作業 0–3"
 date: 2026-09-29
 category: tech
 tags: [cs181, harvard, exam-prep, machine-learning, course-guide]

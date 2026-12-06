@@ -1,5 +1,5 @@
 ---
-title: "COGS, ReCOGS, and Assignment 3 | Stanford CS224U Topic Guide"
+title: "COGS, ReCOGS, and Assignment 3 | Stanford CS224U Assignment 3"
 date: 2026-09-29
 category: ai
 type: guide

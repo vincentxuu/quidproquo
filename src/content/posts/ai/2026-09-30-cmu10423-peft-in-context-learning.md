@@ -1,5 +1,5 @@
 ---
-title: "PEFT與ICL：改參數，還是改輸入｜CMU 10-423 主題單元"
+title: "PEFT與ICL：改參數，還是改輸入｜CMU 10-423 第 9 堂"
 date: 2026-09-30
 category: ai
 type: guide

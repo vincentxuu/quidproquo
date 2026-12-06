@@ -1,5 +1,5 @@
 ---
-title: "Auditing HW0–HW3 With the Official Checklist | Harvard CS181 Topic Guide"
+title: "Auditing HW0–HW3 With the Official Checklist | Harvard CS181 Assignments 0–3"
 date: 2026-09-29
 category: tech
 tags: [cs181, harvard, exam-prep, machine-learning, course-guide]

@@ -1,5 +1,5 @@
 ---
-title: "條件注入：attention、DiT與Q-Former怎麼分工｜CMU 10-423 主題單元"
+title: "條件注入：attention、DiT與Q-Former怎麼分工｜CMU 10-423 第 14 堂"
 date: 2026-09-30
 category: ai
 type: guide

@@ -1,5 +1,5 @@
 ---
-title: "CMU AI／ML 課程導讀：07-280 新主幹與校外可走的公開路線｜世界名校 AI／CS 課程地圖"
+title: "07-280 新主幹與校外可走的公開路線｜世界名校 AI／CS 課程地圖"
 date: 2026-08-21
 category: learning
 tags: [cmu, ai-course, machine-learning, learning-path, open-course]

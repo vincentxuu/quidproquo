@@ -1,5 +1,5 @@
 ---
-title: "Audio, Video, and World Models: A Reading Map | CMU 10-423 Topic Guide"
+title: "Audio, Video, and World Models: A Reading Map | CMU 10-423 Lecture 24–26"
 date: 2026-09-30
 category: ai
 type: guide

@@ -1,0 +1,86 @@
+src/content/posts/ai/2026-09-30-mit-65940-lab1-pruning-en.md: Scope overlaps src/content/posts/ai/2026-09-30-mit-65940-f26-lab1-gpu-basics-en.md under "MIT 6.5940"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/ai/2026-09-30-mit-65940-lab1-pruning.md: Scope overlaps src/content/posts/ai/2026-09-30-mit-65940-f26-lab1-gpu-basics.md under "MIT 6.5940"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/ai/2026-09-30-mit-6s184-lecture-03b-classifier-free-guidance-en.md: Scope overlaps src/content/posts/ai/2026-09-30-mit-6s184-lecture-03a-score-matching-en.md under "MIT 6.S184"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/ai/2026-09-30-mit-6s184-lecture-03b-classifier-free-guidance.md: Scope overlaps src/content/posts/ai/2026-09-30-mit-6s184-lecture-03a-score-matching.md under "MIT 6.S184"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-07-10-linear-regression-en.md: Scope overlaps src/content/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-04-07-clustering-mle-gmm-en.md under "Berkeley CS189"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-07-10-linear-regression.md: Scope overlaps src/content/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-04-07-clustering-mle-gmm.md under "Berkeley CS189"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw4-transformer-en.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw4-autoencoder-vae-en.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw4-transformer.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw4-autoencoder-vae.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw4-trees-forests-moe-en.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw4-autoencoder-vae-en.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw4-trees-forests-moe.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw4-autoencoder-vae.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw5-clustering-pca-en.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw4-transformer-en.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw5-clustering-pca.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw4-transformer.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw5-contrastive-gans-en.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw5-clustering-pca-en.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw5-contrastive-gans-en.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw4-trees-forests-moe-en.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw5-contrastive-gans.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw5-clustering-pca.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw5-contrastive-gans.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw4-trees-forests-moe.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw6-hmm-kalman-en.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw6-autoregressive-decoding-en.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw6-hmm-kalman.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw6-autoregressive-decoding.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw6-mdp-planning-en.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw6-autoregressive-decoding-en.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw6-mdp-planning.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw6-autoregressive-decoding.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw6-q-learning-ethics-en.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw6-autoregressive-decoding-en.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/tech/2026-09-29-harvard-cs181-hw6-q-learning-ethics.md: Scope overlaps src/content/posts/tech/2026-09-29-harvard-cs181-hw6-autoregressive-decoding.md under "Harvard CS181"; one lecture one post, and sub-courses that restart numbering need their own course name
+src/content/posts/ai/2026-09-29-cs224u-compositionality-recogs-hw3-en.md: Homework guide must use 作業 N / Assignment N scope, not 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-29-cs224u-compositionality-recogs-hw3.md: Homework guide must use 作業 N / Assignment N scope, not 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cmu10423-audio-video-world-models-en.md: Description says this post covers Lectures 24–26; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cmu10423-audio-video-world-models.md: Description says this post covers 第 24–26 堂; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cmu10423-cross-attention-dit-qformer-en.md: Description says this post covers Lecture 14; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cmu10423-peft-in-context-learning-en.md: Description says this post covers Lecture 9; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cmu10423-risks-alignment-en.md: Description says this post covers Lectures 22; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-dqn-deep-q-learning-en.md: Description says this post covers Lecture 5; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-dqn-deep-q-learning.md: Description says this post covers 第 5 講; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-fast-rl-mdps-exploration-en.md: Description says this post covers Lecture 12; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-fast-rl-mdps-exploration.md: Description says this post covers 第 12 講; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-mcts-alphazero-en.md: Description says this post covers Lectures 13–14; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-mcts-alphazero.md: Description says this post covers 第 13–14 講; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-model-free-control-function-approx-en.md: Description says this post covers Lecture 4; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-model-free-control-function-approx.md: Description says this post covers 第 4 講; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-model-free-policy-evaluation-en.md: Description says this post covers Lecture 3; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-model-free-policy-evaluation.md: Description says this post covers 第 3 講; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-policy-gradient-reinforce-en.md: Description says this post covers Lecture 5; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-policy-gradient-reinforce.md: Description says this post covers 第 5 講; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-ppo-gae-monotonic-improvement-en.md: Description says this post covers Lecture 6; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-ppo-gae-monotonic-improvement.md: Description says this post covers 第 6 講; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-rlhf-dpo-en.md: Description says this post covers Lecture 8; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-rlhf-dpo.md: Description says this post covers Lecture 8; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-value-alignment-ethics-en.md: Description says this post covers Lecture 10; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-cs234-value-alignment-ethics.md: Description says this post covers 第 10 講; use that lecture scope instead of 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-mit-6s184-flow-matching-diffusion-overview-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-nccu-genai-course-overview-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-nthu-nlp-gpt3-instructgpt-rlhf-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-nthu-nlp-gpt3-instructgpt-rlhf.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-nthu-nlp-huggingface-bert-hw3-en.md: Homework guide must use 作業 N / Assignment N scope, not 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-nthu-nlp-huggingface-bert-hw3.md: Homework guide must use 作業 N / Assignment N scope, not 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-nthu-nlp-peft-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-nthu-nlp-peft.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-nthu-nlp-rag-retrievers-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-nthu-nlp-rag-retrievers.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-agent-interaction-and-work-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-agent-interaction-and-work.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-context-engineering-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-context-engineering.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-flash-attention.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-harness-engineering-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-harness-engineering.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-hw10-spoken-language-model-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-hw10-spoken-language-model.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-hw2-agent-as-ai-engineer-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-hw2-agent-as-ai-engineer.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference-en.md: Homework guide must use 作業 N / Assignment N scope, not 主題單元 / Topic Guide
+src/content/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-hw9-flow-matching-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-hw9-flow-matching.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-kv-cache.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-positional-embedding-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-positional-embedding.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-self-improving-part1-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-self-improving-part1.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-self-improving-part2-en.md: Topic repeats the series label "Reading ..."; start with the topic itself
+src/content/posts/ai/2026-09-30-ntu-ml2026-self-improving-part2.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/learning/2026-08-20-stanford-cs-course-map.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/learning/2026-08-21-berkeley-ai-ml-course-map.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/learning/2026-08-21-cmu-ai-ml-course-map.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/learning/2026-09-29-berkeley-cs189-sp26-hw5-ssl-diffusion-finetuning.md: Topic repeats the series label 導讀; start with the topic itself
+src/content/posts/tech/2026-09-29-harvard-cs181-midterm-checkpoint-en.md: Homework guide must use 作業 N / Assignment N scope, not 主題單元 / Topic Guide
+src/content/posts/tech/2026-09-29-harvard-cs181-midterm-checkpoint.md: Homework guide must use 作業 N / Assignment N scope, not 主題單元 / Topic Guide
+AUDIT (legacy included): 85 issue(s)

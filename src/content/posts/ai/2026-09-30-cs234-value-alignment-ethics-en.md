@@ -1,5 +1,5 @@
 ---
-title: "Value Alignment: Aligned to Whom, Aligned to What | Stanford CS234 Topic Guide"
+title: "Value Alignment: Aligned to Whom, Aligned to What | Stanford CS234 Lecture 10"
 date: 2026-09-30
 category: ai
 type: guide
