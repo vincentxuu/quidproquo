@@ -41,7 +41,7 @@ No code is involved, and it takes about half a day. The data is simulated; the p
 Staff phone (AppSheet) ──writes──> Google Sheets ──reads──> HQ dashboard (Looker Studio)
 ```
 
-All three read and write the same data. No exports, no emailed Excel files. Looker Studio's interface now shows a new name, and Google's [help pages](https://support.google.com/looker-studio/answer/6299685?hl=en) are titled Data Studio; it is the same product.
+All three read and write the same data. No exports, no emailed Excel files. In April 2026, Looker Studio [went back to its original name, Data Studio](https://docs.cloud.google.com/data-studio/welcome); the URL is now datastudio.google.com, and the old address redirects automatically. This post keeps the better-known name, Looker Studio.
 
 ## What the first version got wrong
 
@@ -89,7 +89,7 @@ In the spreadsheet, choose Extensions → AppSheet → Create an app, and AppShe
 | Setting | How | Effect |
 |---|---|---|
 | Barcode as **Ref** | References the product master ([References between tables](https://support.google.com/appsheet/answer/10106510?hl=en)) | Like VLOOKUP: the barcode looks up name and price |
-| Barcode marked **Scannable** | Column properties → Other Properties | A scan icon appears and the phone camera reads barcodes ([barcode scanner](https://support.google.com/appsheet/answer/10106618?hl=en)) |
+| Barcode marked **Scannable** | Column properties → Other Properties | A scan icon appears and the phone camera reads barcodes; requires the Core plan or above ([barcode scanner](https://support.google.com/appsheet/answer/10106618?hl=en)) |
 | Product master **Read-Only** | Chosen when adding the table | Staff can't edit master data |
 | Photo as **Image** | Column type | Becomes a camera button |
 | **App formulas** | See below | Staff don't fill these in |
@@ -114,6 +114,7 @@ I confirmed one loaf of milk bread as a staff member: tapped + to set the actual
 
 - Opened in a desktop browser, the app shows a two-pane layout with the list on the left and details on the right; on a phone it shows one screen at a time. For a demo, use a phone or the phone preview inside the editor so it looks like what staff actually see.
 - Before the app is deployed, the owner sees a "Preview of your app" banner at the top. That is prototype mode, not a bug.
+- Barcode scanning can only be tested in the mobile app. In a browser the scan button doesn't appear, and in the editor's phone preview the button is there but doesn't really scan; it [just fills in a fixed 111122333](https://support.google.com/appsheet/answer/10106618?hl=en).
 - Writing the confirmer and time with formulas has a catch: editing the same row again overwrites them. In production, write them with a button (an Action) instead.
 
 ## Looker Studio: from four charts to a dashboard people can act on
@@ -161,7 +162,7 @@ Starting from "which step does AI go into, and whose pain does it solve" is more
 
 The first two steps mean **less** waste, the third makes logging **faster**, the last two make management **more accurate**.
 
-Photo recognition uses AppSheet's AI Tasks (Extract and Categorize). The official help page says they are [available to AppSheet Enterprise Plus accounts only](https://support.google.com/appsheet/answer/16045284?hl=en), and they became [generally available in July 2025](https://workspaceupdates.googleblog.com/2025/07/appsheet-extract-and-categorize-with-gemini-generally-available.html). Taking photos as evidence costs nothing. Without upgrading, there are two options: use barcode scanning instead of recognition, or save photos to Drive and have Apps Script call the Gemini API and write the results back to the sheet.
+Photo recognition uses AppSheet's AI Tasks (Extract and Categorize). The official help page says they are [available to AppSheet Enterprise Plus accounts only](https://support.google.com/appsheet/answer/16106353?hl=en), and they became [generally available in July 2025](https://workspaceupdates.googleblog.com/2025/07/appsheet-extract-and-categorize-with-gemini-generally-available.html). Taking photos as evidence costs nothing. Without upgrading to Enterprise Plus, there are two options: use barcode scanning instead of recognition (this needs the Core plan, which some Google Workspace plans include), or save photos to Drive and have Apps Script call the Gemini API and write the results back to the sheet.
 
 I also tried AppSheet's natural-language rule builder. I typed "show waste records with a shortage above 0 in red text" (in Chinese), and it created an empty rule; I ended up writing the condition by hand.
 
@@ -178,7 +179,7 @@ Tell it as a story rather than a feature tour. About 6–8 minutes:
 5. **Closing the loop (1 minute)**: back in the app, search for Store A and look at who confirmed and the photos. Spotting the problem and tracing it happen in the same set of tools.
 6. **Next steps (1 minute)**: get the rules running first, then talk about demand forecasting and AI recognition.
 
-Before the demo, prepare a confirmed record ahead of time and check that the dashboard's date range covers it, so the 15-minute refresh delay doesn't leave you looking for missing data.
+Before the demo, prepare a confirmed record ahead of time and check that the dashboard's date range covers it, so the 15-minute refresh delay doesn't leave you looking for missing data; if it still hasn't shown up, a report editor can [refresh the data manually](https://docs.cloud.google.com/data-studio/manage-data-freshness).
 
 ## What isn't done yet
 
@@ -187,6 +188,10 @@ Before the demo, prepare a confirmed record ahead of time and check that the das
 - **The data is simulated**: Store A's anomaly was designed to demonstrate the reasoning.
 
 This post covers the "on-site confirmation and reporting" task type. Upcoming posts move on to requests and approvals, sign-ups and rosters, inventory and assets, and inspections and audits, testing Power Apps, Glide, and Airtable on the same dimensions; the list is in the [series introduction](/posts/product/2026-11-12-no-code-tools-series-intro-en).
+
+## Update Log
+
+- 2026-12-06: Rechecked against official docs. Added that AppSheet barcode scanning requires the Core plan or above and only works on a phone; Looker Studio is now described as renamed back to Data Studio in April 2026; the AI Task plan restriction now links to the help page that states it; the demo section adds manual refresh.
 
 ## References
 
@@ -197,6 +202,9 @@ This post covers the "on-site confirmation and reporting" task type. Upcoming po
 - [Use a barcode scanner - AppSheet Help](https://support.google.com/appsheet/answer/10106618?hl=en)
 - [Configure column properties - AppSheet Help](https://support.google.com/appsheet/answer/10106509?hl=en)
 - [Overview of AI in automations - AppSheet Help](https://support.google.com/appsheet/answer/16045284?hl=en)
+- [Use Gemini in AppSheet - AppSheet Help](https://support.google.com/appsheet/answer/16106353?hl=en)
+- [Looker Studio is now called Data Studio - Google Cloud](https://docs.cloud.google.com/data-studio/welcome)
+- [Manage data freshness - Data Studio](https://docs.cloud.google.com/data-studio/manage-data-freshness)
 - [Extract and categorize data in AppSheet with Gemini (GA announcement)](https://workspaceupdates.googleblog.com/2025/07/appsheet-extract-and-categorize-with-gemini-generally-available.html)
 - [About calculated fields - Looker Studio / Data Studio Help](https://support.google.com/looker-studio/answer/6299685?hl=en)
 - [Table reference - Data Studio](https://docs.cloud.google.com/looker/docs/studio/table-reference)

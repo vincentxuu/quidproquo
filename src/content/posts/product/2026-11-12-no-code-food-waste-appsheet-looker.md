@@ -42,7 +42,7 @@ draft: false
 店員手機 (AppSheet) ──寫入──> Google Sheet ──讀取──> 總部儀表板 (Looker Studio)
 ```
 
-三個工具讀寫的是同一份資料，不用匯出、不用寄 Excel。Looker Studio 的介面最近顯示改名為「數據分析」，Google 的[說明文件](https://support.google.com/looker-studio/answer/6299685?hl=en)標題也寫成 Data Studio，是同一個產品。
+三個工具讀寫的是同一份資料，不用匯出、不用寄 Excel。Looker Studio 在 2026 年 4 月[改回舊名 Data Studio](https://docs.cloud.google.com/data-studio/welcome)，繁中介面顯示「數據分析」，網址換成 datastudio.google.com，舊網址會自動轉過去。本文沿用較多人認得的 Looker Studio。
 
 ## 先講第一版做錯的地方
 
@@ -90,7 +90,7 @@ draft: false
 | 設定 | 做法 | 效果 |
 |---|---|---|
 | 商品條碼設成 **Ref** | 參照商品主檔（[References between tables](https://support.google.com/appsheet/answer/10106510?hl=en)） | 類似 VLOOKUP，用條碼查出品名與單價 |
-| 商品條碼勾 **Scannable** | 欄位屬性 → Other Properties | 欄位旁出現掃描圖示，手機鏡頭可以掃條碼（[barcode scanner](https://support.google.com/appsheet/answer/10106618?hl=en)） |
+| 商品條碼勾 **Scannable** | 欄位屬性 → Other Properties | 欄位旁出現掃描圖示，手機鏡頭可以掃條碼；要 Core 以上方案（[barcode scanner](https://support.google.com/appsheet/answer/10106618?hl=en)） |
 | 商品主檔設 **Read-Only** | 加入表格時選 Read-Only | 店員不能改主檔 |
 | 照片設 **Image** | 欄位型別 | 變成拍照按鈕 |
 | **App formula** | 見下方公式 | 店員不用填 |
@@ -115,6 +115,7 @@ draft: false
 
 - 用電腦瀏覽器開 App，會是左清單、右明細的雙欄版；手機才是一次一個畫面。展示時用手機或編輯器右側的手機預覽，比較貼近店員實際看到的樣子。
 - App 沒有正式部署前，擁有者打開會看到頂端「Preview of your app」橫條，這是原型模式，不是壞掉。
+- 掃條碼只能在手機 App 上測。瀏覽器裡不會出現掃描按鈕，編輯器的手機預覽有按鈕但不會真的掃，[只會填入固定的 111122333](https://support.google.com/appsheet/answer/10106618?hl=en)。
 - 確認人、確認時間用公式寫入有個缺點：同一筆再被編輯會覆寫。正式上線改用按鈕（Action）寫入比較穩。
 
 ## Looker Studio：從四張圖到能行動的儀表板
@@ -162,7 +163,7 @@ draft: false
 
 前兩段讓報廢**變少**，第三段讓登記**變快**，後兩段讓管理**變準**。
 
-拍照辨識要用 AppSheet 的 AI Task（Extract、Categorize），官方說明寫明[只開放給 Enterprise Plus 帳號](https://support.google.com/appsheet/answer/16045284?hl=en)，2025 年 7 月[正式上線](https://workspaceupdates.googleblog.com/2025/07/appsheet-extract-and-categorize-with-gemini-generally-available.html)。拍照存證本身不用付費。不升級方案的做法有兩個：先用條碼掃描取代辨識；或照片存進 Drive 後，用 Apps Script 呼叫 Gemini API 辨識再寫回試算表。
+拍照辨識要用 AppSheet 的 AI Task（Extract、Categorize），官方說明寫明[只開放給 Enterprise Plus 帳號](https://support.google.com/appsheet/answer/16106353?hl=en)，2025 年 7 月[正式上線](https://workspaceupdates.googleblog.com/2025/07/appsheet-extract-and-categorize-with-gemini-generally-available.html)。拍照存證本身不用付費。不升到 Enterprise Plus 的做法有兩個。一是改用條碼掃描取代辨識，要 Core 方案，部分 Google Workspace 方案已內含。二是照片存進 Drive 後，用 Apps Script 呼叫 Gemini API 辨識再寫回試算表。
 
 我也試了 AppSheet 用自然語言建立規則的功能，輸入「短少數量大於 0 的報廢紀錄用紅色字體標示」，它只建了一條空白規則，條件最後還是手寫的。
 
@@ -179,7 +180,7 @@ AppSheet 本身的費用：原型免費，最多可以邀請 10 位測試使用�
 5. **回頭追查（1 分鐘）**：回 App 搜尋 A 店，看確認人和照片，從發現問題到追查在同一套工具完成。
 6. **下一步（1 分鐘）**：規則先跑起來，再談需求預測和 AI 辨識。
 
-展示前先準備好一筆已確認的資料，並確認儀表板的日期範圍涵蓋它，避免現場因為 15 分鐘的更新延遲找不到資料。
+展示前先準備好一筆已確認的資料，並確認儀表板的日期範圍涵蓋它，避免現場因為 15 分鐘的更新延遲找不到資料。真的還沒出現，報表編輯者可以[手動重新整理資料](https://docs.cloud.google.com/data-studio/manage-data-freshness)。
 
 ## 還沒做完的
 
@@ -188,6 +189,10 @@ AppSheet 本身的費用：原型免費，最多可以邀請 10 位測試使用�
 - **資料是模擬的**：A 店的異常是刻意設計來示範判斷流程。
 
 這篇屬於「現場確認與回報」這類任務。接下來的篇章會換成申請審核、報名名單、庫存資產、巡檢稽核等任務，用 Power Apps、Glide、Airtable 測同一組維度，篇目見[系列導讀](/posts/product/2026-11-12-no-code-tools-series-intro)。
+
+## 更新紀錄
+
+- 2026-12-06：重新核對官方文件。補 AppSheet 條碼掃描要 Core 以上方案、只能在手機上掃；Looker Studio 改寫成 2026 年 4 月已改回 Data Studio；AI Task 的方案限制換成有寫明方案的說明頁；展示一節補手動重新整理。
 
 ## 參考資料
 
@@ -198,6 +203,9 @@ AppSheet 本身的費用：原型免費，最多可以邀請 10 位測試使用�
 - [Use a barcode scanner - AppSheet Help](https://support.google.com/appsheet/answer/10106618?hl=en)
 - [Configure column properties - AppSheet Help](https://support.google.com/appsheet/answer/10106509?hl=en)
 - [Overview of AI in automations - AppSheet Help](https://support.google.com/appsheet/answer/16045284?hl=en)
+- [Use Gemini in AppSheet - AppSheet Help](https://support.google.com/appsheet/answer/16106353?hl=en)
+- [Looker Studio is now called Data Studio - Google Cloud](https://docs.cloud.google.com/data-studio/welcome)
+- [Manage data freshness - Data Studio](https://docs.cloud.google.com/data-studio/manage-data-freshness)
 - [Extract and categorize data in AppSheet with Gemini（GA 公告）](https://workspaceupdates.googleblog.com/2025/07/appsheet-extract-and-categorize-with-gemini-generally-available.html)
 - [About calculated fields - Looker Studio / Data Studio Help](https://support.google.com/looker-studio/answer/6299685?hl=en)
 - [Table reference - Data Studio](https://docs.cloud.google.com/looker/docs/studio/table-reference)

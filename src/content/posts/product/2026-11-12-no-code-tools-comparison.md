@@ -55,7 +55,7 @@ Power Apps 的免費開發者方案只接受公司或學校帳號，本系列沒
 
 ### 2. 手機體驗
 
-- **AppSheet**：欄位勾 Scannable 就能用手機鏡頭掃條碼，現場確認流程最順。
+- **AppSheet**：欄位勾 Scannable 就能用手機鏡頭掃條碼，現場確認流程最順；掃碼[要 Core 以上方案](https://support.google.com/appsheet/answer/10106618?hl=en)，而且只能在手機上掃。
 - **Glide**：產出的 App 預設就是手機版，有底部導覽列；器材借用有「相機掃描」按鈕，但我只在電腦上預覽，沒用手機實測。
 - **Airtable**：介面以電腦操作為主，這次沒測手機。
 - **Power Apps**：未實測。
@@ -98,7 +98,7 @@ AI 建出來的 App 都能用，也都有同一個盲點：它照你的資料表
 
 ### 6. 系統整合
 
-- **AppSheet**：同屬 Google，接 Looker Studio 做儀表板最自然（第 2 篇）。
+- **AppSheet**：同屬 Google，接 Looker Studio 做儀表板最自然（第 2 篇；Looker Studio 已在 2026 年 4 月[改回 Data Studio](https://docs.cloud.google.com/data-studio/welcome)）。
 - **Power Apps**：審核可以交給 Power Automate，在 Teams 裡核准（第 3 篇整理的官方文件）。
 - **Glide**：右上角 Connect 可以產生唯讀或可讀寫的連線給外部工具；這次沒有接任何外部系統。
 - **Airtable**：資料、介面、儀表板都在同一個地方，少一層整合；自動化免費方案每月 100 次。
@@ -107,7 +107,7 @@ AI 建出來的 App 都能用，也都有同一個盲點：它照你的資料表
 
 | 任務類型 | 建議 | 理由 |
 |---|---|---|
-| 現場確認與回報 | AppSheet | 掃條碼、寫回試算表、接 Looker Studio 一條龍 |
+| 現場確認與回報 | AppSheet | 掃條碼（要 Core 方案）、寫回試算表、接 Looker Studio 一條龍 |
 | 申請與審核 | 有 Microsoft 365 選 Power Apps；否則 Airtable | 多層簽核要 Power Automate；一兩層的審核 Airtable 看板加按鈕就夠 |
 | 報名與名單管理 | Glide | 名額、額滿、出席率都自動算，手機版現成；要公開報名需 Plus 方案 |
 | 庫存與資產追蹤 | Glide | 掃碼借還、逾期清單，內部使用 Basic 方案即可 |
@@ -134,7 +134,7 @@ AI 建出來的 App 都能用，也都有同一個盲點：它照你的資料表
 
 ## 更新紀錄
 
-- 2026-12-06：重新核對各工具的方案與價格。Glide 改寫成 GlideOS 的計價（月費加 credits、建置者人數有上限），刪掉屬於 Glide Classic 的 Google Sheets 同步規則；Airtable 補年繳與月繳價、Business 要公司網域信箱；Power Apps 補 2026-11-15 開發者方案變更；AI 功能補 AppSheet 的 Gemini for App Creation（未實測）；新增「導入前先想好退場」一節。
+- 2026-12-06：重新核對各工具的方案與價格。Glide 改寫成 GlideOS 的計價（月費加 credits、建置者人數有上限），刪掉屬於 Glide Classic 的 Google Sheets 同步規則；Airtable 補年繳與月繳價、Business 要公司網域信箱；Power Apps 補 2026-11-15 開發者方案變更；AI 功能補 AppSheet 的 Gemini for App Creation（未實測）；新增「導入前先想好退場」一節；AppSheet 掃碼補 Core 方案限制，Looker Studio 註明已改回 Data Studio。
 
 ## 參考資料
 

@@ -103,7 +103,7 @@ When I clicked into paid features during the build, Airtable's upgrade dialog li
 | Plan | Price | Key limits |
 |---|---|---|
 | Free | Free | 1,000 records per base, 1GB attachments, 100 automation runs per month, 500 AI credits per user per month |
-| Business | US$45 per user per month | 125,000 records per base, 100,000 automation runs per month, 20,000 AI credits per user per month, free read-only users |
+| Business | US$45 per user per month (billed annually; US$54 monthly), requires a company email domain | 125,000 records per base, 100,000 automation runs per month, 20,000 AI credits per user per month, free read-only users |
 
 When creating a base, a separate prompt offered a 14-day free trial of the Team plan (normally US$20 per user per month). See the [Airtable pricing page](https://airtable.com/pricing) for current prices.
 
@@ -122,11 +122,11 @@ For 3 locations and a few dozen repair requests a month, the free plan's record 
 
 ## Comparison: how Power Apps handles approvals (not tested)
 
-The free Power Apps [Developer Plan](https://learn.microsoft.com/en-us/power-platform/developer/plan) only accepts work or school accounts managed by Microsoft Entra ID. Personal accounts can't sign up, so I didn't build this part. The following is drawn from official docs and case studies.
+The free Power Apps [Developer Plan](https://learn.microsoft.com/en-us/power-platform/developer/plan) only accepts work or school accounts managed by Microsoft Entra ID. Personal accounts can't sign up, and from 2026-11-15 each person can create only one managed developer environment. So I didn't build this part. The following is drawn from official docs and case studies.
 
-- **Approvals run in Power Automate**: [Power Automate approvals](https://learn.microsoft.com/en-us/power-automate/get-started-approvals) come in four types: "everyone must approve", "first to respond", and two versions with custom response options. After a requester submits, the approvers get a notification.
+- **Approvals run in Power Automate**: [Power Automate approvals](https://learn.microsoft.com/en-us/power-automate/get-started-approvals) can be "everyone must approve", "first to respond", two versions with custom response options, or "sequential approval": the request goes to one approver at a time and moves on only after the previous one responds, which is multi-level sign-off. After a requester submits, the approvers get a notification.
 - **Approving in Teams**: [Approvals in Microsoft Teams](https://learn.microsoft.com/en-us/power-automate/teams/native-approvals-in-teams) lets you start and handle approvals from a chat, a channel, or the Approvals app.
-- **Public case study**: A Microsoft [customer story](https://www.microsoft.com/en/customers/story/24543-oklahoma-city-fire-department-microsoft-power-platform) says the Oklahoma City Fire Department built inspections, records, and approvals into 15 Power Apps integrated with SharePoint and Teams, alongside Power BI dashboards, and cut manual work by 40%. This is a vendor-written case study, and the figures are self-reported.
+- **Public case study**: A Microsoft [customer story](https://www.microsoft.com/en/customers/story/24543-oklahoma-city-fire-department-microsoft-power-platform) says consulting firm AgreeYa built inspections, records, and approvals for the Oklahoma City Fire Department into 15 Power Apps integrated with SharePoint and Teams, alongside Power BI dashboards, and cut manual work by 40%. This is a vendor-written case study, and the figures are self-reported.
 
 The two differ in how deep the approval goes. In Airtable, approving means changing a field value. In Power Automate, an approval is a separate flow with multi-person sign-off, waiting for responses, and notifications. If a company already uses Microsoft 365 and Teams and needs multi-level sign-off, Power Apps plus Power Automate is the better fit.
 
@@ -135,6 +135,10 @@ The two differ in how deep the approval goes. In Airtable, approving means chang
 - **Airtable**: smaller teams with one or two approval levels that want to stand up "tables + board + dashboard" quickly. Data, screens, and charts live in one place, so it's the fastest to learn.
 - **Power Apps + Power Automate**: organizations that already have Microsoft 365 and need multi-person sign-off, Teams notifications, and SharePoint integration.
 - Back to the series' three principles: "let the system calculate first" worked this time (repair days, Lookup fields filled in automatically). "Give the conclusion first" was only half done: the dashboard shows numbers and charts, and people still have to read the conclusion themselves.
+
+## Update Log
+
+- 2026-12-06: Rechecked plans and docs. Airtable Business now shows annual and monthly prices and the company-email requirement; the Power Apps Developer Plan notes the 2026-11-15 change; Power Automate approval types now include sequential approval; the fire department case notes that a consulting firm built the apps.
 
 ## References
 

@@ -55,7 +55,7 @@ If you want the data to stay in your own spreadsheet, AppSheet is the most direc
 
 ### 2. Mobile experience
 
-- **AppSheet**: tick Scannable on a column and the phone camera can scan barcodes. It had the smoothest flow for on-site confirmation.
+- **AppSheet**: tick Scannable on a column and the phone camera can scan barcodes. It had the smoothest flow for on-site confirmation; scanning [requires the Core plan or above](https://support.google.com/appsheet/answer/10106618?hl=en) and only works on a phone.
 - **Glide**: the apps it produces are mobile-first by default, with a bottom navigation bar. The equipment loan app had a "相機掃描" (camera scan) button, but I only previewed on a computer and didn't test on a phone.
 - **Airtable**: interfaces are mainly designed for desktop use; I didn't test mobile this time.
 - **Power Apps**: not tested.
@@ -98,7 +98,7 @@ The pricing models are very different: Glide doesn't charge per app user, which 
 
 ### 6. System integration
 
-- **AppSheet**: also a Google product, so connecting to Looker Studio for dashboards is the most natural fit (part 2).
+- **AppSheet**: also a Google product, so connecting to Looker Studio for dashboards is the most natural fit (part 2; Looker Studio [went back to the name Data Studio](https://docs.cloud.google.com/data-studio/welcome) in April 2026).
 - **Power Apps**: approvals can be handed to Power Automate and approved in Teams (from the official documentation summarized in part 3).
 - **Glide**: Connect, in the top right, can generate a read-only or read-write connection for external tools; I didn't connect any external system this time.
 - **Airtable**: data, interfaces, and dashboards all live in one place, so there's one less layer to integrate; the free plan allows 100 automation runs per month.
@@ -107,7 +107,7 @@ The pricing models are very different: Glide doesn't charge per app user, which 
 
 | Task type | Recommendation | Why |
 |---|---|---|
-| On-site confirmation and reporting | AppSheet | Barcode scanning, writing back to the spreadsheet, and Looker Studio dashboards in one chain |
+| On-site confirmation and reporting | AppSheet | Barcode scanning (Core plan), writing back to the spreadsheet, and Looker Studio dashboards in one chain |
 | Requests and approvals | Power Apps if you have Microsoft 365; otherwise Airtable | Multi-level approvals need Power Automate; for one or two levels, an Airtable kanban with a button is enough |
 | Sign-ups and list management | Glide | Spots, full events, and attendance rates are calculated automatically, and the mobile layout is ready; public sign-ups need the Plus plan |
 | Inventory and asset tracking | Glide | Barcode checkout and return plus an overdue list; the Basic plan is enough for internal use |
@@ -134,7 +134,7 @@ If you remember only one thing: AI has made "building an app" fast, and the time
 
 ## Update Log
 
-- 2026-12-06: Rechecked each tool's plans and prices. Glide now reflects GlideOS pricing (monthly fee plus credits, capped builder seats), and the Google Sheets sync rule that belongs to Glide Classic was removed; Airtable now shows annual and monthly prices and the company-email requirement for Business; Power Apps notes the 2026-11-15 Developer Plan change; the AI section adds AppSheet's Gemini for App Creation (not tested); added a new section, "Plan your exit before you start."
+- 2026-12-06: Rechecked each tool's plans and prices. Glide now reflects GlideOS pricing (monthly fee plus credits, capped builder seats), and the Google Sheets sync rule that belongs to Glide Classic was removed; Airtable now shows annual and monthly prices and the company-email requirement for Business; Power Apps notes the 2026-11-15 Developer Plan change; the AI section adds AppSheet's Gemini for App Creation (not tested); added a new section, "Plan your exit before you start"; AppSheet scanning now notes the Core plan requirement, and Looker Studio notes its rename back to Data Studio.
 
 ## References
 

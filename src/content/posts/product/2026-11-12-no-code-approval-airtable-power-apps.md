@@ -101,7 +101,7 @@ Automation 這次沒有做，免費方案每月有 100 次執行額度（見下�
 | 方案 | 價格 | 重點額度 |
 |---|---|---|
 | Free | 免費 | 每個 base 1,000 筆、附件 1GB、每月 100 次自動化、每人每月 500 AI credits |
-| Business | 每人每月 45 美元 | 每個 base 125,000 筆、每月 100,000 次自動化、每人每月 20,000 AI credits、免費唯讀使用者 |
+| Business | 每人每月 45 美元（年繳；月繳 54），要用公司網域信箱 | 每個 base 125,000 筆、每月 100,000 次自動化、每人每月 20,000 AI credits、免費唯讀使用者 |
 
 建立 base 時另外跳出 Team 方案的 14 天免費試用（原價每人每月 20 美元）。最新價格以 [Airtable 定價頁](https://airtable.com/pricing)為準。
 
@@ -120,11 +120,11 @@ Automation 這次沒有做，免費方案每月有 100 次執行額度（見下�
 
 ## 對照：Power Apps 怎麼做審核（未實測）
 
-Power Apps 的免費[開發者方案](https://learn.microsoft.com/en-us/power-platform/developer/plan)只接受由 Microsoft Entra ID 管理的公司或學校帳號，個人帳號無法申請，所以本篇沒有實作，以下是官方文件與案例整理。
+Power Apps 的免費[開發者方案](https://learn.microsoft.com/en-us/power-platform/developer/plan)只接受由 Microsoft Entra ID 管理的公司或學校帳號，個人帳號無法申請；2026-11-15 起每人只能建一個受管理的開發環境。所以本篇沒有實作，以下是官方文件與案例整理。
 
-- **審核交給 Power Automate**：[Power Automate 的 approvals](https://learn.microsoft.com/en-us/power-automate/get-started-approvals) 有四種類型：「所有人都要核准」「第一個回應即生效」，以及兩種自訂選項的版本。申請人送出後，核准者會收到通知。
+- **審核交給 Power Automate**：[Power Automate 的 approvals](https://learn.microsoft.com/en-us/power-automate/get-started-approvals) 可以選「所有人都要核准」「第一個回應即生效」、兩種自訂選項的版本，以及「依序審核」。依序審核一次送一位核准者，前一位回應後才往下送，就是多層簽核。申請人送出後，核准者會收到通知。
 - **在 Teams 裡核准**：[Approvals in Microsoft Teams](https://learn.microsoft.com/en-us/power-automate/teams/native-approvals-in-teams) 可以從聊天、頻道或 Approvals App 發起和處理審核。
-- **公開案例**：Microsoft 的[客戶故事](https://www.microsoft.com/en/customers/story/24543-oklahoma-city-fire-department-microsoft-power-platform)指出，奧克拉荷馬市消防局把檢查、紀錄與審核做成 15 個整合在 SharePoint 和 Teams 的 Power Apps，搭配 Power BI 儀表板，手動作業減少 40%。這是廠商撰寫的案例，數字是自述。
+- **公開案例**：Microsoft 的[客戶故事](https://www.microsoft.com/en/customers/story/24543-oklahoma-city-fire-department-microsoft-power-platform)指出，顧問公司 AgreeYa 幫奧克拉荷馬市消防局把檢查、紀錄與審核做成 15 個整合在 SharePoint 和 Teams 的 Power Apps，搭配 Power BI 儀表板，手動作業減少 40%。這是廠商撰寫的案例，數字是自述。
 
 兩者的差別在審核的「深度」：Airtable 的核准是改一個欄位值；Power Automate 的審核是一個獨立的流程，有多人簽核、等待回應、通知這些機制。公司已經在用 Microsoft 365 和 Teams，需要多層簽核時，Power Apps 加 Power Automate 比較合適。
 
@@ -133,6 +133,10 @@ Power Apps 的免費[開發者方案](https://learn.microsoft.com/en-us/power-pl
 - **Airtable**：團隊不大、流程一兩層、想很快做出「資料表 + 看板 + 儀表板」的組織。資料、畫面、圖表都在同一個地方，上手最快。
 - **Power Apps + Power Automate**：已經有 Microsoft 365，需要多人簽核、Teams 通知、跟 SharePoint 整合的組織。
 - 回到系列的三個原則：這次「系統先算」做到了（維修天數、Lookup 自動帶出）；「結論先給」只做了一半，儀表板只有數字和圖表，結論還是要人自己讀。
+
+## 更新紀錄
+
+- 2026-12-06：重新核對方案與文件。Airtable Business 補年繳與月繳價、要公司網域信箱；Power Apps 開發者方案補 2026-11-15 變更；Power Automate 審核類型補依序審核；消防局案例註明由顧問公司建置。
 
 ## 參考資料
 

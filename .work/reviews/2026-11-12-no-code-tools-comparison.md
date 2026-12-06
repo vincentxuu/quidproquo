@@ -91,3 +91,7 @@ post-verify report: 2026-11-12-no-code-tools-comparison
 保真回讀：成本表、計價段、新增退場一節、三原則與結尾從頭讀一次。另修兩處：表頭日期改成兩個日期；「公民開發者」首次出現補括號說明（自己動手做 App 的非 IT 員工）。四問：建議段都有可照做的動作（退場一節兩步）；英文只剩產品、方案與 credits 等計價單位；沒有稽核 memo 語氣；新標題「導入前先想好退場」單獨讀像台灣中文判斷句。沒有刪內容。
 
 驗證（2026-12-06）：完整 `pnpm verify` 綠（Node 24）；`check:tw` 0；`check:links` 報 `support.google.com/appsheet/answer/16106353?hl=en` 404，為誤判：Google 說明中心對 HEAD 一律回 404（既有的 10106510 也是），檢查器遇 404 不改試 GET；以檢查器同一 User-Agent 送 GET 回 200，頁面內容已讀過（見 post-verify 第 10 點）。
+
+## 系列同步（2026-12-06，第三批）
+
+第 2 篇查出 AppSheet 條碼掃描限 Core 以上方案、只能在手機掃（AppSheet Help 10106618），以及 Looker Studio 已於 2026 年 4 月改回 Data Studio（docs.cloud.google.com/data-studio/welcome）。本篇「2. 手機體驗」AppSheet、「6. 系統整合」AppSheet、「照任務類型的建議」現場確認列三處補上，中英同步，更新紀錄併入同日條目。
