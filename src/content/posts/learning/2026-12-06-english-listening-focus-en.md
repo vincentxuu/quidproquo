@@ -10,7 +10,7 @@ tldr: "Listening in a second language takes more effort, and people whose L2 voc
 series:
   name: "English Speaking Practice"
   order: 34
-draft: true
+draft: false
 ---
 
 > :globe: [中文版](/posts/learning/2026-12-06-english-listening-focus)

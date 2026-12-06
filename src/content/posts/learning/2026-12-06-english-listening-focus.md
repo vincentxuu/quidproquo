@@ -10,7 +10,7 @@ tldr: "聽第二語言比聽母語費力，第二語言詞彙量明顯弱於母�
 series:
   name: "英文口說練習"
   order: 34
-draft: true
+draft: false
 ---
 
 > :globe: [English version](/posts/learning/2026-12-06-english-listening-focus-en)
