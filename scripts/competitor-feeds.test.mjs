@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { checkSources, clusterUnmatched, isOfficialUrl, unlistedReleaseCompanies, matchSignal, normalizeUrl, parseFeed, parseOpenTrends, similarity, splitLinks, tierOf } from './competitor-feeds.mjs';
+import { checkSources, clusterUnmatched, frequentUnlistedHosts, isOfficialUrl, unlistedReleaseCompanies, matchSignal, normalizeUrl, parseFeed, parseOpenTrends, similarity, splitLinks, tierOf } from './competitor-feeds.mjs';
 
 test('parseFeed reads RSS items and the first external link in description', () => {
   const xml = `<rss><channel>
@@ -108,4 +108,16 @@ test('unlistedReleaseCompanies lists release-category companies missing from the
     { category: 'vendor-update', companies: ['other-co'] },
     { category: 'pricing-change', companies: ['alpha-co'] },
   ], t), ['alpha-co', 'zeta-lab']);
+});
+
+test('frequentUnlistedHosts keeps hosts seen on enough days and skips listed ones', () => {
+  const tiers = { community: new Set(['reddit']), c: new Set(['explainx']), official: new Map([['OpenAI', ['openai.com']]]) };
+  const day = (d, urls) => [d, urls.map(u => ({ sourceUrl: u }))];
+  const byDay = [
+    day('2026-12-01', ['https://newdaily.ai/a', 'https://openai.com/x', 'https://reddit.com/r', 'https://tldr.tech/ai/1', 'https://explainx.ai/p']),
+    day('2026-12-02', ['https://www.newdaily.ai/b', 'https://newdaily.ai/c', 'https://once.example/x']),
+    day('2026-12-03', ['https://newdaily.ai/d', 'https://help.openai.com/y']),
+  ];
+  const out = frequentUnlistedHosts(byDay, tiers, new Set(['tldr.tech']));
+  assert.deepEqual(out, [{ host: 'newdaily.ai', days: ['2026-12-01', '2026-12-02', '2026-12-03'] }]);
 });

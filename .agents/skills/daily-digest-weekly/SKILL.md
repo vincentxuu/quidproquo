@@ -111,6 +111,7 @@ node scripts/competitor-feeds.mjs weekly --end "${TODAY}"
 - 某地區命中率明顯低於其他地區，寫進「本週選題對照」。
 - 這段只講我們的選題，不評論參考源本身。缺幾天紀錄就照實寫。
 - 輸出最後若有「官方網域待補」表，整張原樣抄進本週的 daily-log，不寫進週報。要補表就逐家實際打開網域確認是該公司所有（看頁面標題、GitHub 組織名稱），改 `scripts/config/official-domains.json` 跟週報同一個 commit 送出；沒把握的留在 daily-log 給人處理。
+- 輸出最後若有「常見未分級來源」表，逐個網域打開看是什麼站，結果寫進本週 daily-log 的「競品候選」段，不寫進週報：AI 日報／電子報／新聞聚合寫「競品候選：<網域>｜<名稱>｜語言｜有無 RSS 或封存頁」，留給每月競品盤點決定要不要加進 `scripts/config/competitor-feeds.json`；確定是 SEO 站、轉載站或廠商行銷頁的，照 C 級名單規則提議加進 `scripts/config/news-source-tiers.json`（commit 寫理由）；一般媒體、官方站、新聞稿平台不用處理。
 
 ### Step 4b-4：signals 抽查結果
 

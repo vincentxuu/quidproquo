@@ -238,6 +238,27 @@ export function unlistedReleaseCompanies(signals, tiers) {
   return [...out].sort();
 }
 
+/**
+ * 一週內至少 minDays 天被當成主來源、但沒列在任何名單（官方網域、C 級、社群、參考源）的網域。
+ * 給週報找兩種東西：還沒納入比對的新日報／電子報，以及該進 C 級的聚合站。只列候選，由 agent 打開判斷。
+ */
+export function frequentUnlistedHosts(signalsByDay, tiers, feedHosts, minDays = 3) {
+  const officialDomains = [...(tiers.official?.values() ?? [])].flat();
+  const days = new Map();
+  for (const [day, signals] of signalsByDay) {
+    for (const s of signals) {
+      const host = safeHost(s.sourceUrl);
+      if (!host || tierOf(host, tiers) || isOfficialUrl(s.sourceUrl, officialDomains)) continue;
+      if ([...feedHosts].some(f => host === f || host.endsWith(`.${f}`))) continue;
+      if (!days.has(host)) days.set(host, new Set());
+      days.get(host).add(day);
+    }
+  }
+  return [...days].filter(([, ds]) => ds.size >= minDays)
+    .map(([host, ds]) => ({ host, days: [...ds].sort() }))
+    .sort((a, b) => b.days.length - a.days.length || a.host.localeCompare(b.host));
+}
+
 export function checkSources(signals, tiers) {
   const problems = [];
   for (const s of signals) {
@@ -432,6 +453,14 @@ function weekly(args) {
   if (unlisted.size) {
     L.push('', '## 官方網域待補', '', '發佈類 signals 提到、`scripts/config/official-domains.json` 沒列的公司。只供補表，不寫進週報。', '', '| 公司 | 出現日期 |', '|---|---|');
     for (const [c, ds] of [...unlisted].sort()) L.push(`| ${c} | ${ds.join('、')} |`);
+  }
+  const { feeds } = JSON.parse(readFileSync(FEEDS_CONFIG, 'utf8'));
+  const feedHosts = new Set(feeds.flatMap(f => [f.url, f.site]).map(safeHost).filter(Boolean));
+  const byDay = days.filter(d => existsSync(join(SIGNALS_DIR, `${d}.json`))).map(d => [d, readSignals(d)]);
+  const frequent = frequentUnlistedHosts(byDay, tiers, feedHosts);
+  if (frequent.length) {
+    L.push('', '## 常見未分級來源', '', '本週至少 3 天被當主來源、但不在官方網域、C 級、社群或參考源名單的網域。可能是還沒納入比對的新日報／電子報，或該進 C 級的聚合站。只供判斷，不寫進週報。', '', '| 網域 | 天數 | 日期 |', '|---|---|---|');
+    for (const { host, days: ds } of frequent.slice(0, 20)) L.push(`| ${host} | ${ds.length} | ${ds.join('、')} |`);
   }
   console.log(L.join('\n'));
 }
