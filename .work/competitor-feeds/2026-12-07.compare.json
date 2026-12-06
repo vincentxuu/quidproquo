@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-07",
+  "signals": 10,
+  "referenceItems": 188,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "techmeme",
+        "juya",
+        "the-neuron",
+        "the-decoder"
+      ],
+      "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Frontier for All",
+      "url": "https://openaifoundation.org/news/introducing-frontier-for-all?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "cutting fully AI-generated songs out of subscription payouts",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Pangram's own CEO says people trust the AI detector more than they should",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "AI models may be building Plato's vision of one shared factual world",
+      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+    }
+  ],
+  "noHits": [
+    "sig-003",
+    "sig-004",
+    "sig-005",
+    "sig-007",
+    "sig-010"
+  ],
+  "regionItems": {
+    "china": 38,
+    "us": 52,
+    "middle-east": 4,
+    "japan": 6,
+    "india": 40,
+    "europe": 20,
+    "korea": 10,
+    "taiwan": 5,
+    "global": 13
+  },
+  "regionMatchedItems": {
+    "us": 10,
+    "china": 5,
+    "japan": 1,
+    "india": 2,
+    "europe": 1,
+    "global": 2
+  },
+  "regionCoveredSignals": {
+    "us": 3,
+    "global": 1,
+    "china": 2,
+    "japan": 1
+  }
+}
