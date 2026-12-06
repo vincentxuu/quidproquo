@@ -263,7 +263,7 @@ title: MIT 6.7960 Fall 2024 — Lec 06. Generalization Theory
 - [MIT OCW — Lec 06. Generalization Theory](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec06_mp4/)
 - [MIT 6.7960 Fall 2024 — official lecture video gallery](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/video_galleries/lecture-videos/)
 
-查核日期：2026-11-09。
+查核日期：2026-12-06。
 
 編號說明：本站 L03–L06 這四篇的編號，是本站早期依一般深度學習教學順序（優化、正則化、CNN、現代 CNN）自行規劃的，沒有逐一對照 OCW 講次表；OCW Fall 2024 的 Lec 03–06 實際是 Approximation Theory、Architectures: Grids、Architectures: Graphs、Generalization Theory，所以這四篇的 L 編號與 OCW 講次不同。2026-10-13 起標題改依 OCW 講次：CNN 架構篇對應 Lec 04，標為第 4 堂；優化、正則化、現代 CNN 三篇沒有對應的單一講次，改標主題單元。網址維持不變，所以現代 CNN 篇的網址仍帶 l06；從 Lec 07 起各篇本來就與 OCW 講次一致。
 
@@ -275,6 +275,7 @@ title: MIT 6.7960 Fall 2024 — Lec 06. Generalization Theory
 - 2026-10-10：重查影片狀態。原嵌入的 Lec 06 Generalization Theory 與本文主題（weight decay、dropout、Batch Norm）不是同一講，狀態改為「僅附相關補充影片；原講次錄影未確認」，並註明「影片時間戳」章節未對應任何官方影片。
 - 2026-10-10：依字幕核對影片內容。刪除對不上任何影片的「影片時間戳」章節，改寫為依字幕的對應說明；更正 Lec 09 講者為 Phillip Isola（原誤寫 Sara Beery），並註明 Lec 09 建議不要用 Batch Norm。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
+- 2026-12-06：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 
 ## 參考資料
 

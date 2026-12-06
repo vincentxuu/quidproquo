@@ -252,7 +252,7 @@ Course and recording entries:
 - [Stanford CS234 Spring 2024 YouTube playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX)
 - [Official course / lecture source](https://web.stanford.edu/class/cs234/)
 
-The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: 2026-11-09.
+The Winter 2026 official Lecture Materials page lists slides only and no recordings; the public YouTube playlist is Spring 2024. Checked: 2026-12-06.
 
 Content check: verified against the video transcript (2026-10-10): Read both transcripts: in Spring 2024 Lecture 6, "Policy Search 2", the later part (after about 53%) covers monotonic improvement, the performance difference lemma, KL/trust regions and the PPO clip, with GAE only mentioned at the very end; the first half of Lecture 7, "Policy Search 3" (before about 55%), covers GAE, monotonic improvement and PPO before turning to imitation learning. Both match this post; "YouTube chapters" became "transcript" and the minute mark is now approximate.
 
@@ -262,6 +262,7 @@ Content check: verified against the video transcript (2026-10-10): Read both tra
 - 2026-10-10: Rechecked video status. Embedded videos are from an earlier public term, not the 2026 course, so status changed to related supplementary.
 - 2026-10-10: Checked the video content against its transcript. Both videos match the topic; "YouTube chapters" became "transcript" and the minute mark is approximate.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## References
 

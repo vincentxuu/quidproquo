@@ -39,7 +39,7 @@ RL Basics 把問題改寫成 MDP：policy 產生 trajectory，trajectory 累積 
 
 ## 課程影片來源
 
-2026-10-10 即時核對：講師已把 Spring 2026 講課錄影公開在 RAIL 的 YouTube 頻道（播放清單「CS 185/285: Deep Reinforcement Learning (Spring 2026)」，27 支，2026-08-15 起公開）。講次編號與官方投影片清單一致，這些錄影對應本文涵蓋的講次。課程 syllabus 仍寫錄影在 bCourses、課站也仍連到 Fall 2023 播放清單，但觀看這些錄影不需要它們。此處嵌入其中兩講，其餘請見播放清單。
+2026-10-10 即時核對：講師已把 Spring 2026 講課錄影公開在 RAIL 的 YouTube 頻道（播放清單「CS 185/285: Deep Reinforcement Learning (Spring 2026)」，27 支，2026-08-15 起公開）。講次編號與官方投影片清單一致，這些錄影對應本文涵蓋的講次。課程 syllabus 仍寫錄影在 bCourses，但觀看這些錄影不需要它；2026-12-06 重查時，課站首頁已直接連到這份 Spring 2026 播放清單。此處嵌入其中兩講，其餘請見播放清單。
 
 ```youtube
 url: https://www.youtube.com/watch?v=yatA09E0J00
@@ -67,6 +67,7 @@ title: CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-10-10：重查影片狀態。在 RAIL 頻道找到公開的 Spring 2026 CS 185/285 播放清單，嵌入兩講對應錄影，狀態由僅附官方入口改為已附影片。
 - 2026-10-10：依字幕核對影片內容。確認兩支影片是 Lecture 2 與 4，內容與本文相符；補註 credit assignment 一詞影片未出現。
+- 2026-12-06：重查影片來源。播放清單仍是 27 支；課站首頁已改為直接連到 Spring 2026 播放清單，更正「課站仍連到 Fall 2023 播放清單」的說法。
 
 ## 參考資料
 

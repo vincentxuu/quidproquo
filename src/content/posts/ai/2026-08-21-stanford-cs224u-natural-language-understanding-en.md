@@ -184,7 +184,7 @@ Each part marks what isn't available: the Canvas quizzes, classroom recordings, 
 
 ## Course video sources
 
-Official course and existing recording entries are linked below. A single public video matching this article has not been verified for embedding. Rechecked live on 2026-11-12: the official course page and the 50-video Spring 2023 playlist list per-lecture recordings; this article is a course-level guide that does not map to a single lecture, so only the entries are listed. See the per-lecture guides for the individual recordings. Checked: 2026-11-12.
+Official course and existing recording entries are linked below. A single public video matching this article has not been verified for embedding. Rechecked live on 2026-11-12: the official course page and the 50-video Spring 2023 playlist list per-lecture recordings; this article is a course-level guide that does not map to a single lecture, so only the entries are listed. See the per-lecture guides for the individual recordings. Checked: 2026-12-06.
 
 Course and recording entries:
 
@@ -227,3 +227,4 @@ Course and recording entries:
 - 2026-09-29: Added "Series contents", linking parts 2–17 and noting what isn't public. Re-queried ExploreCourses through the same XML interface on 29 and 30 September 2026: the 2026-27 `<sections>` element is now empty (the Spring lecture and discussion sections are gone). The tldr, the hard-facts section, and the appendix were revised to match.
 - 2026-10-10: Rechecked video status. Rechecked official sources; there is still no public recording matching this article, and a check date was added.
 - 2026-11-12: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.

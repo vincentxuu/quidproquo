@@ -127,7 +127,7 @@ Course and recording entries:
 - [CS224V Fall 2024 public playlist (StanfordCSVideos, 19 videos)](https://www.youtube.com/playlist?list=PLYxk7xb0yXslcWlWqnNF5yx4Z8z10p6Zl)
 - [Official course home page (recordings on Canvas)](https://cs224v.stanford.edu/)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 ## Update Log
 
@@ -135,6 +135,7 @@ Checked: 2026-11-09.
 - 2026-10-10: Rechecked video status. The official site says recordings are on Canvas (sign-in required); the public Fall 2024 lecture on the same topic is included as a related supplementary video, and the original Fall 2025 recording remains unverified.
 - 2026-10-10: Checked the video content against its transcript. The video topic and lecture number match (course introduction, hallucination, fact-checking). The article makes no specific claims about the video, so only the check note was added.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## References
 

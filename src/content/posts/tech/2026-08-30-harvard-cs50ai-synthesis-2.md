@@ -249,7 +249,7 @@ Q-learning 學到的 Q 值是 1.0 與貼近 −1，選 Q 值最高的動作，�
 - [CS50 AI — official course playlist](https://www.youtube.com/playlist?list=PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm)
 - [CS50 AI — official course page](https://cs50.harvard.edu/ai/)
 
-查核日期：2026-11-09。
+查核日期：2026-12-06。
 
 ## 更新紀錄
 
@@ -260,6 +260,7 @@ Q-learning 學到的 Q 值是 1.0 與貼近 −1，選 Q 值最高的動作，�
 - 2026-10-13：依獨立審稿修正：例子二不再抄第 4 週導讀的實跑次數與範圍，改成連過去；可對照講課示範的專案補上 Tic-Tac-Toe 與 PageRank，共九個；Attention 的檢查點是兩個示範句；「只有它不訓練也不推理」改為「只有它用別人訓練好的模型」；PageRank 一列拿掉連到貝氏網路取樣的連結；check50 的帳號說法統一為 GitHub 帳號；tags 拿掉 difficulty 與 portfolio。
 - 2026-10-14：依複審修正：自我檢查第四題的題幹與判準改成涵蓋「講課的定義」，Tic-Tac-Toe 對照的是定義，不是程式。tags 再拿掉 comparison。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
+- 2026-12-06：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 
 ## 參考資料
 

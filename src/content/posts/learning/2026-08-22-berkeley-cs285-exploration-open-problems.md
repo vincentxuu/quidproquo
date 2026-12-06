@@ -47,7 +47,7 @@ Advanced Exploration 延伸到稀疏 reward 與表示層面的資訊取得。Mul
 
 ## 課程影片來源
 
-2026-10-10 即時核對：講師已把 Spring 2026 講課錄影公開在 RAIL 的 YouTube 頻道（播放清單「CS 185/285: Deep Reinforcement Learning (Spring 2026)」，27 支，2026-08-15 起公開）。講次編號與官方投影片清單一致，這些錄影對應本文涵蓋的講次。課程 syllabus 仍寫錄影在 bCourses、課站也仍連到 Fall 2023 播放清單，但觀看這些錄影不需要它們。此處嵌入其中兩講，其餘請見播放清單。
+2026-10-10 即時核對：講師已把 Spring 2026 講課錄影公開在 RAIL 的 YouTube 頻道（播放清單「CS 185/285: Deep Reinforcement Learning (Spring 2026)」，27 支，2026-08-15 起公開）。講次編號與官方投影片清單一致，這些錄影對應本文涵蓋的講次。課程 syllabus 仍寫錄影在 bCourses，但觀看這些錄影不需要它；2026-12-06 重查時，課站首頁已直接連到這份 Spring 2026 播放清單。此處嵌入其中兩講，其餘請見播放清單。
 
 ```youtube
 url: https://www.youtube.com/watch?v=tHq2gcdtumQ
@@ -72,6 +72,7 @@ title: CS 185/285 (Spring 2026): Lecture 25, Challenges and Open Problems
 
 ## 更新紀錄
 
+- 2026-12-06：重查影片來源。播放清單仍是 27 支；課站首頁已改為直接連到 Spring 2026 播放清單，更正「課站仍連到 Fall 2023 播放清單」的說法。
 - 2026-10-11：補上自編教學例子、推理結果與理解檢查答案。
 
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。

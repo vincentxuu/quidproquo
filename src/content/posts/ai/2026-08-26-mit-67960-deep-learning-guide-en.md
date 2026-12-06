@@ -164,7 +164,7 @@ Course and recording entries:
 
 - [mit-6-7960-fall-2024-ocw — official course materials and recording index](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/video_galleries/lecture-videos/)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 Content check: verified against the video transcript (2026-10-10): this post embeds no video, so only its statements about the videos were checked: I read the transcripts and descriptions of the 18 lecture videos Lec 01–18 (Lec 19 onward not read) and confirmed that the Fall 2024 lecturers were Isola, Bernstein and Beery (Beery did not only join in 2025); the old "taught by Isola and Bernstein" omitted Beery and was corrected.
 
@@ -175,6 +175,7 @@ Content check: verified against the video transcript (2026-10-10): this post emb
 - 2026-10-10: Checked the video content against its transcript. Corrected the Fall 2024 lecturers (added Sara Beery) and noted who gave which lecture.
 - 2026-10-13: Added "OCW Fall 2024, Lecture by Lecture" with links to the new guides for Lectures 2, 6, 19, 20, 21, 23 and 24, and notes on why Lectures 22 and 25 have no public material and why the Lecture 20 recording is only the first half; title scope changed from "Topic Guide" to "Course Overview".
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## References
 

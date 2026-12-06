@@ -217,18 +217,20 @@ The assignment depends on Modal and course-provided model credits; outside the c
 
 ## Course video sources
 
-This is an assignment walkthrough with an official course entry. A dedicated recording for this assignment has not been verified. Some lectures are public, but they do not establish a dedicated assignment video.
+This is an assignment walkthrough with an official course entry. A dedicated recording for this assignment has not been verified. The official CS Learn at Carnegie Mellon channel has published the Fall 2026 lecture recordings (uploaded 2026-11-19), but the lectures do not walk through this assignment, so they do not establish a dedicated assignment video.
 
 Official sources:
 
 - [cmu-11-768-ai-agents — official course materials and recording index](https://www.cmu-agents.com/#/schedule)
+- [CMU AI Agents (Fall 2026) lecture playlist (CS Learn at Carnegie Mellon)](https://www.youtube.com/playlist?list=PLf0BEPn2BGr0)
 
-Checked on 2026-11-09.
+Checked on 2026-12-06.
 
 ## Update Log
 
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources. The official channel has published the Fall 2026 lecture playlist, so it is now linked; the lectures do not walk through this assignment, so the status is unchanged.
 
 ## References
 

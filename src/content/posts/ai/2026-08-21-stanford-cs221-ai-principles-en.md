@@ -183,7 +183,7 @@ Course and recording entries:
 - [Official Stanford Online CS221 playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN)
 - [Official course / lecture source](https://stanford-cs221.github.io/autumn2025/)
 
-Checked: 2026-11-12.
+Checked: 2026-12-06.
 
 Content check: verified against the video transcript (2026-10-10): read the whole transcript (1:06:26). This is Percy Liang's first lecture of Autumn 2025: he says it is his 14th year at Stanford and 13th time teaching the course, with quite large changes this year; it covers the definition and brief history of AI, the four abilities perceive/reason/act/learn under resource constraints (computation and data), expressing algorithms as tensors, the learning-by-doing philosophy of the homeworks, and a preview of AI's societal issues, matching this article's description of the course. The transcript does not discuss the dropped constraint-satisfaction material, the lecture repo, or assignment and grading details; those claims rest on welcome.py and the official pages, not this video.
 
@@ -193,6 +193,7 @@ Content check: verified against the video transcript (2026-10-10): read the whol
 - 2026-10-10: Rechecked video status. The official playlist is public with 20 lectures; embedded Lecture 1 as a related supplement because this is a course-level article.
 - 2026-10-10: Checked the video content against its transcript. Read the whole transcript; it matches the article's description of the course; noted that the dropped constraint-satisfaction material, lecture repo and assignment/grading claims rest on other sources, not this video.
 - 2026-11-12: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## References
 

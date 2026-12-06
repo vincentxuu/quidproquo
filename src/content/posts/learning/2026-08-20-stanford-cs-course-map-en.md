@@ -294,6 +294,7 @@ Three items could not be fully confirmed, and none for lack of searching. Stanfo
 - 2026-10-10: Rechecked video status. This multi-course map embeds no video; confirmed the official source page opens and kept the official-entry-only status with an updated check date.
 
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## Course video sources
 
@@ -303,7 +304,7 @@ Course and recording entries:
 
 - [Official course / lecture source](https://www.cs.stanford.edu/bs-degree-requirements)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 ## References
 

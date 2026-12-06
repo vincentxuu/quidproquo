@@ -237,7 +237,7 @@ Course and recording entries:
 - [CS50 AI — official course playlist](https://www.youtube.com/playlist?list=PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm)
 - [CS50 AI — official course page](https://cs50.harvard.edu/ai/)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 ## Update Log
 
@@ -248,6 +248,7 @@ Checked: 2026-11-09.
 - 2026-10-13: Fixes from independent review: in four rows of the "methods the lectures replace" table the limit is stated in an earlier section, so each now links to that section and the explanatory sentence was rewritten; example 3 and the last self-check question now use the words "loved" and "it" so they no longer duplicate the self-check in the Week 6 guide; added the places where the lecturer refers back to Week 1; tags reduced from 12 to 5.
 - 2026-10-14: Fixes from re-review: only the Week 5 remark refers back to Week 1 by name; in the Week 3 remark the lecturer does not name Week 1, so it is now marked as this site's guess. The tag python was also removed, leaving 4.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## References
 

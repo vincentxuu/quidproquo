@@ -165,7 +165,7 @@ CS50 AI 用四週教不靠資料學習的方法（搜尋、邏輯、機率、最
 - [CS50 AI — official course playlist](https://www.youtube.com/playlist?list=PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm)
 - [CS50 AI — official course page](https://cs50.harvard.edu/ai/)
 
-查核日期：2026-11-09。
+查核日期：2026-12-06。
 
 ## 更新紀錄
 
@@ -176,6 +176,7 @@ CS50 AI 用四週教不靠資料學習的方法（搜尋、邏輯、機率、最
 - 2026-10-13：依獨立審稿修正：講課由 Brian Yu 主講（原寫兩人主講）；變數消去一項補上講者提過列舉可以避免重複計算；「接著讀什麼」的小標改為第 2、4、5 週；tags 拿掉 career 與 llm。
 - 2026-10-14：依複審修正：授課者的說法改為依課程官網頁首與 edX 課程頁（官網頁首並列兩人的名字，edX 課程頁把兩人都列為授課者）。tags 再拿掉 retrospective。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
+- 2026-12-06：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 
 ## 參考資料
 

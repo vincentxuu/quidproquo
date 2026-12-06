@@ -143,7 +143,7 @@ title: CS224V Fall 2024 Lecture 3: Introduction to Agents on 9 30 2024 Mon
 - [CS224V Fall 2024 公開播放清單（StanfordCSVideos，19 支）](https://www.youtube.com/playlist?list=PLYxk7xb0yXslcWlWqnNF5yx4Z8z10p6Zl)
 - [官方課程首頁（錄影在 Canvas）](https://cs224v.stanford.edu/)
 
-查核日期：2026-11-09。
+查核日期：2026-12-06。
 
 ## 更新紀錄
 
@@ -151,6 +151,7 @@ title: CS224V Fall 2024 Lecture 3: Introduction to Agents on 9 30 2024 Mon
 - 2026-10-10：重查影片狀態。官方站寫明錄影在 Canvas（需登入）；找到 Fall 2024 公開的同主題講次，附為相關補充影片，Fall 2025 原講次錄影未確認。
 - 2026-10-10：依字幕核對影片內容。影片主題相符（任務導向 agent、Genie worksheet）；影片來源段把影片標題「Building a task-oriented agent」改成不加引號的主題描述，其餘只加標記。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
+- 2026-12-06：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 
 ## 參考資料
 

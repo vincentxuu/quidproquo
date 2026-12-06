@@ -47,19 +47,20 @@ Rechecked against the live official course page on 2026-11-09: the public page l
 
 Course and recording entries:
 
-- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/)
+- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/2026/index.html)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 ## Update Log
 
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Live-checked the official public page: it still lists lecture recordings only, with none dedicated to this article, so the status is now “Checked: no corresponding recording link listed on the public official page.”
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live. The course home page now shows the 2027 edition, so the 2026 links point to the 2026 archive page, which still lists the nine public lecture videos; the status is unchanged.
 
 ## References
 
-- [MIT 6.S191 2026 course site](https://introtodeeplearning.com/)
+- [MIT 6.S191 2026 course site](https://introtodeeplearning.com/2026/index.html)
 - [Official 2026 Lab 2 code and notebooks](https://github.com/MITDeepLearning/introtodeeplearning/tree/2026/lab2)
 - [Official repository README](https://github.com/MITDeepLearning/introtodeeplearning/blob/2026/README.md)
 - On this site: [Complete MIT 6.S191 guide](/posts/ai/2026-08-21-mit-6s191-introduction-to-deep-learning-en)

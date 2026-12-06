@@ -177,18 +177,20 @@ Part 1 和 Part 3 代表兩種找評分器弱點的方法：一種是讀真實�
 
 ## 課程影片來源
 
-本篇是作業導讀，附官方課程入口；尚未核對到這份作業的專屬錄影。課程已有部分公開講課影片，但不能直接視為這份作業的影片。
+本篇是作業導讀，附官方課程入口；尚未核對到這份作業的專屬錄影。官方頻道 CS Learn at Carnegie Mellon 已公開 Fall 2026 的講課錄影（2026-11-19 上架），但講課不是這份作業的講解，不能直接視為這份作業的影片。
 
 官方來源：
 
 - [cmu-11-768-ai-agents — official course materials and recording index](https://www.cmu-agents.com/#/schedule)
+- [CMU AI Agents (Fall 2026) 講課播放清單（CS Learn at Carnegie Mellon）](https://www.youtube.com/playlist?list=PLf0BEPn2BGr0)
 
-查核日期：2026-11-09。
+查核日期：2026-12-06。
 
 ## 更新紀錄
 
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
+- 2026-12-06：重查影片來源。官方頻道已公開 Fall 2026 講課播放清單，補上入口；講課沒有這份作業的講解，狀態不變。
 
 ## 參考資料
 

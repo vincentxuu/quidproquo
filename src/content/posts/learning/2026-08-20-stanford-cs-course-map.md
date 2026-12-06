@@ -284,7 +284,7 @@ https://explorecourses.stanford.edu/search?view=xml-20200810&academicYear=202520
 
 - [官方課程／講次來源](https://www.cs.stanford.edu/bs-degree-requirements)
 
-查核日期：2026-11-09。
+查核日期：2026-12-06。
 
 ## 更新紀錄
 
@@ -304,6 +304,7 @@ https://explorecourses.stanford.edu/search?view=xml-20200810&academicYear=202520
 - 2026-10-10：重查影片狀態。多課地圖文章不嵌入影片；即時確認官方來源頁可開啟，維持僅附官方入口並更新查核日期。
 
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
+- 2026-12-06：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 
 ## 參考資料
 

@@ -169,13 +169,14 @@ Course and recording entries:
 
 - [Official course / lecture source](https://cs228.stanford.edu/)
 
-Checked: 2026-11-12.
+Checked: 2026-12-06.
 
 ## Update Log
 
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Opened the official site’s Lecture Videos link live and confirmed it redirects to the Canvas login page; no public release was found, so the status stays sign-in required and the source note now reflects the live check.
 - 2026-11-12: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## References
 

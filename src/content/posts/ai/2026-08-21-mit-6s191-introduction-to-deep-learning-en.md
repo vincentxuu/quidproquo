@@ -148,6 +148,7 @@ Give it ninety minutes. If you can explain the tensor shapes, gradients, and pur
 ## Changelog
 
 
+- 2026-12-06: Rechecked the video sources live. The course home page now shows the 2027 edition, so the 2026 links point to the 2026 archive page, which still lists the nine public lecture videos; the status is unchanged.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Live-checked the official entry: per-lecture recordings are listed there and embedded in each lecture article; the status stays “Official entry or recording index only.”
@@ -158,13 +159,13 @@ This article covers multiple lectures; choose recordings by topic and lecture fr
 
 Course and recording entries:
 
-- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/)
+- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/2026/index.html)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 ## References
 
-- [MIT 6.S191 2026 course site](https://introtodeeplearning.com/) — dates, nine videos and slide decks, three labs, prerequisites, credit, assessment, and open-source statement
+- [MIT 6.S191 2026 course site](https://introtodeeplearning.com/2026/index.html) — dates, nine videos and slide decks, three labs, prerequisites, credit, assessment, and open-source statement
 - [MIT 6.S191 2025 archive](https://introtodeeplearning.com/2025/index.html) — ten-lecture structure and edition comparison
 - [MITDeepLearning/introtodeeplearning](https://github.com/MITDeepLearning/introtodeeplearning) — 2026 labs, Colab/Google-account and GPU-runtime instructions, MIT License
 - [Lab 1: PyTorch and Music Generation](https://github.com/MITDeepLearning/introtodeeplearning/tree/2026/lab1) — RNN/LSTM, Comet, and public solutions

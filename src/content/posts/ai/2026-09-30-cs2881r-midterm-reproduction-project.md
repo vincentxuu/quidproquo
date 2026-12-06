@@ -160,11 +160,12 @@ head TA Roy Rinberg 在課程結束後的回顧文裡，對期中的描述是：
 - [harvard-cs2881r — official course materials and recording index](https://boazbk.github.io/mltheoryseminar/fall2025/)
 - [CS2881R Fall 2025 official YouTube playlist (AI Safety; includes Fall 2026 lectures added later)](https://www.youtube.com/playlist?list=PL_b4B2IWlal3j01Rbj5ebT663E7x4bl_W)
 
-查核日期：2026-11-09。
+查核日期：2026-12-06。
 
 ## 更新紀錄
 
 
+- 2026-12-06：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 - 2026-11-09：重查影片狀態。播放清單現有 20 支，多了後來加入的 Fall 2026 講課；Fall 2025 部分沒有變動，結論不變。
 - 2026-10-11：補上自編推理例子與理解檢查，保留來源限制及原作業範圍。
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。

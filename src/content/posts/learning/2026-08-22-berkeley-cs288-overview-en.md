@@ -65,13 +65,14 @@ Course and recording entries:
 - [Official course and recording entry](https://cal-cs288.github.io/sp26/course_info/)
 - [CS288 Spring 2026 lecture recordings playlist (Berkeley sign-in required)](https://www.youtube.com/playlist?list=PLnocShPlK-Fv9YZIX7qdOyc2GJqnT3D-8)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 ## Update Log
 
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Confirmed live that the recordings playlist is labeled as needing Berkeley sign-in and shows no videos anonymously; the status stays sign-in or course authorization required.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## References
 

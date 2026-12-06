@@ -47,19 +47,20 @@ draft: false
 
 課程與錄影入口：
 
-- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/)
+- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/2026/index.html)
 
-查核日期：2026-11-09。
+查核日期：2026-12-06。
 
 ## 更新紀錄
 
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-10-10：重查影片狀態。即時核對官方公開頁，仍只列講次錄影，沒有本篇對應的專屬錄影；狀態改為「已查核：官方公開頁未列對應錄影」。
 - 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
+- 2026-12-06：即時重查影片來源。課程首頁已換成 2027 年版，2026 版的連結改指向 2026 封存頁（仍列九講公開錄影）；狀態不變。
 
 ## 參考資料
 
-- [MIT 6.S191 2026 課程官網](https://introtodeeplearning.com/)
+- [MIT 6.S191 2026 課程官網](https://introtodeeplearning.com/2026/index.html)
 - [官方 2026 Lab 1 程式與 notebooks](https://github.com/MITDeepLearning/introtodeeplearning/tree/2026/lab1)
 - [官方 repository README](https://github.com/MITDeepLearning/introtodeeplearning/blob/2026/README.md)
 - 站內：[MIT 6.S191 完整導讀](/posts/ai/2026-08-21-mit-6s191-introduction-to-deep-learning)

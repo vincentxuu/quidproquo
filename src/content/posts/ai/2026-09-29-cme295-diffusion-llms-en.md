@@ -32,7 +32,7 @@ glossary:
 
 > :globe: [中文版](/posts/ai/2026-09-29-cme295-diffusion-llms)
 
-**Video status: Checked: no corresponding recording link listed on the public official page.** [Source details](#course-video-sources)
+**Video status: The original lecture recording is now available, but this article has not yet been updated against it.** [Source details](#course-video-sources)
 
 > **Written before the lecture**: this post was written on September 29, 2026. Lecture 8 of the 2026 edition (November 20, 2026) has not happened yet. The content is based on the topic list in the 2026 syllabus, the parts already covered in the 2025 slides, and the original papers. It will be checked against the video and slides once they are released.
 
@@ -46,7 +46,7 @@ Instead it picks up the three questions order 9 left open:
 2. Why is the masked diffusion objective "cross-entropy on masked positions only, multiplied by 1/t"?
 3. Where does the speed of "filling several positions at once" come from, and what does it cost?
 
-The 2026 slides and recording are not out yet. Anything marked "2025 slides" below comes from pages 71–98 of the [2025 Lecture 9 deck](https://cme295.stanford.edu/slides/fall25-cme295-lecture9.pdf). Everything else comes from the original papers and official pages, and does not represent how the 2026 lecture will present it.
+The 2026 [slides](https://cme295.stanford.edu/slides/fall26-cme295-lecture8.pdf) and [recording](https://www.youtube.com/watch?v=rkByitBwAQo) are now out; this article was written before the lecture and has not yet been updated against them. Anything marked "2025 slides" below comes from pages 71–98 of the [2025 Lecture 9 deck](https://cme295.stanford.edu/slides/fall25-cme295-lecture9.pdf). Everything else comes from the original papers and official pages, and does not represent how the 2026 lecture will present it.
 
 ## Start with a contradiction: where does 10x come from
 
@@ -379,19 +379,20 @@ Once the November 20, 2026 video and slides are released, this post will be chec
 
 ## Course video sources
 
-This article is a pre-written guide to CME295 2026 Lecture 8 (Diffusion LLMs, November 20). The official 2026 syllabus, read live on 2026-11-09, still marks that lecture "Coming soon", so no recording exists yet; the 2025 syllabus has no corresponding lecture, so there is no public video to include.
+This article is a pre-written guide to CME295 2026 Lecture 8 (Diffusion LLMs, November 20). The official 2026 syllabus, read live on 2026-12-06, now lists the original recording for this lecture: [Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 8 - Diffusion LLMs](https://www.youtube.com/watch?v=rkByitBwAQo). This article was written before the lecture and has not yet been checked against that recording or the 2026 slides, so the recording is not placed in the introduction yet; the 2025 syllabus has no corresponding lecture.
 
 Course and recording entries:
 
 - [Official 2026 syllabus](https://cme295.stanford.edu/syllabus/)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 ## Update Log
 
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Read the official 2026 syllabus live: the Lecture 8 recording is not yet published and the 2025 course has no matching lecture; the status is now checked, no recording listed.
 - 2026-11-09: Rechecked video status. Lecture 8 is still marked "Coming soon" on the official syllabus, so the status is unchanged.
+- 2026-12-06: Rechecked video status. The 2026 Lecture 8 recording and slides are now on the official syllabus; added the recording link and rewrote the status line. Updating the body against the recording is still to do.
 
 ## References
 

@@ -133,10 +133,11 @@ Course and recording entries:
 
 - [Official course / lecture source](https://web.stanford.edu/class/cs124/)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 ## Update Log
 
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 - 2026-10-13: Rewritten from the public slides. The post now follows the actual content of the introduction: the scope of the course, the preview examples, the ambiguity example, the reasons for the flipped classroom, and the comparison of CS124 and CS224N; removed advice about self-study record-keeping that was unrelated to the course content.
 - 2026-10-10: Rechecked video status. The official page says the January 6 Introduction is a live lecture that is not recorded; the only video listed for the week is the PA0 setup demo (Canvas, sign-in required); the status is now checked, no recording listed.

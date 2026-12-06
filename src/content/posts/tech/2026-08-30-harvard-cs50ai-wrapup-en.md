@@ -165,7 +165,7 @@ Course and recording entries:
 - [CS50 AI — official course playlist](https://www.youtube.com/playlist?list=PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm)
 - [CS50 AI — official course page](https://cs50.harvard.edu/ai/)
 
-Checked: 2026-11-09.
+Checked: 2026-12-06.
 
 ## Update Log
 
@@ -176,6 +176,7 @@ Checked: 2026-11-09.
 - 2026-10-13: Fixes from independent review: the lectures are given by Brian Yu (the post said both instructors taught); the variable elimination item now notes that the lecturer mentions enumeration can avoid repeated computation; the subheading under "What to read next" now reads Weeks 2, 4, and 5; the tags career and llm were removed.
 - 2026-10-14: Fixes from re-review: the statement about instructors now follows the course site header and the edX course page (the header shows both names, and the edX course page lists both as instructors). The tag retrospective was also removed.
 - 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## References
 
