@@ -946,7 +946,7 @@
 
 ### 2026-12-02：Skills 開發流程文章的全站驗證受阻（已解除）
 
-- 解除：2026-12-02 pull 後查明，四篇含地球 emoji 的 product 文章來自本機未推送的 commit（無程式碼系列，正本在 `origin/post/no-code-tools-series`），已從本機 main 移除；`check:course-videos` 在新 main 上僅為警告。Node 24 下完整 `pnpm verify` 全綠。無程式碼系列分支 14 篇仍有原始 emoji，合併前要先修。
+- 解除：2026-12-02 pull 後查明，四篇含地球 emoji 的 product 文章來自本機未推送的 commit（無程式碼系列，正本在 `origin/post/no-code-tools-series`），已從本機 main 移除；`check:course-videos` 在新 main 上僅為警告。Node 24 下完整 `pnpm verify` 全綠。無程式碼系列 14 篇的 emoji 已於 2026-12-06 改為 shortcode 並合進 main。
 
 - 工作：`src/content/posts/ai/2026-12-02-daodao-skills-development-workflow{,-en}.md`，中英草稿，未 commit／發布。
 - 阻擋：完整 `pnpm verify` 的 `check:no-emoji` 指出四篇 2026-11-12 product 文章使用原始地球 emoji；`check:course-videos` 指出 14 個課程影片來源紀錄過期。本次文章、Astro 型別及其他檢查通過，沒有修改無關文章或放寬檢查。
