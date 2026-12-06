@@ -48,7 +48,7 @@ Power Apps 的免費開發者方案只接受公司或學校帳號，本系列沒
 |---|---|---|
 | AppSheet | 你的 Google Sheets（也能接資料庫） | App 改的資料直接寫回試算表，團隊照樣用試算表看 |
 | Power Apps | Dataverse、SharePoint、Microsoft 365 等 | 未實測 |
-| Glide | 新版把上傳的 Excel 複製進 Glide 內建表 | 不回寫原檔，欄名被改成英文；連 Google Sheets 同步要付費方案 |
+| Glide | GlideOS 把上傳的 Excel 複製進 Glide 內建表 | 不回寫原檔，欄名被改成英文；這次只試了上傳 Excel，沒試連 Google Sheets |
 | Airtable | Airtable 自己的 base | Excel 匯入一次進兩張表、自動判斷單選與日期；免費方案每個 base 1,000 筆 |
 
 資料想留在自己的試算表，AppSheet 最直接；接受資料搬家，Glide 和 Airtable 上手更快。
@@ -65,8 +65,8 @@ Power Apps 的免費開發者方案只接受公司或學校帳號，本系列沒
 這是本系列測得最少的一項，以下是做的過程中碰到的事，不是完整評估：
 
 - **AppSheet**：原型最多邀請 10 位測試使用者。
-- **Airtable**：介面發布後只給 base 協作者；按鈕的顯示條件（例如只在待核准時顯示）要 Business 方案。
-- **Glide**：免費方案不能發布；公開 App 從 Plus 方案開始。
+- **Airtable**：介面發布後只給 base 協作者；按鈕的顯示條件（例如只在待核准時顯示）[要 Business 方案](https://support.airtable.com/articles/2099494420-using-buttons-in-interfaces)。
+- **Glide**：免費方案不能發布；公開 App [從 Plus 方案開始](https://www.glideapps.com/pricing)。
 - 每個單位只看自己的資料（例如店長只看自己門市），三個工具都有對應做法，但這次都沒有實作，要另外測。
 
 ### 4. AI 功能
@@ -75,7 +75,8 @@ Power Apps 的免費開發者方案只接受公司或學校帳號，本系列沒
 
 | 工具 | 實測 | 結果 |
 |---|---|---|
-| AppSheet | 用自然語言建格式規則 | 只得到一條空白規則；拍照辨識（AI Task）要 Enterprise Plus |
+| AppSheet | 用自然語言建格式規則 | 只得到一條空白規則；拍照辨識（AI Task）[要 Enterprise Plus](https://support.google.com/appsheet/answer/16106353?hl=en) |
+| AppSheet | 用一段描述產生 App（Gemini for App Creation） | 未實測；[所有付費授權](https://support.google.com/appsheet/answer/16106353?hl=en)都能用，包含 Google Workspace 內含的 AppSheet Core |
 | Airtable | 用中文產生公式 | 一次就對 |
 | Airtable Omni | 用一段需求建整個介面 | 三頁都做出來，會先問才新增欄位，遇到錯誤自己修 |
 | Glide | 用一段需求建整個 App | 三次都在幾分鐘內做出來，會主動建議下一步，並說明哪些還沒測 |
@@ -84,16 +85,16 @@ AI 建出來的 App 都能用，也都有同一個盲點：它照你的資料表
 
 ### 5. 授權成本
 
-2026-11-12 實作時看到的價格，最新以各官網為準：
+2026-11-12 實作、2026-12-06 重新核對的價格，最新以各官網為準：
 
 | 工具 | 免費能做到 | 正式使用 |
 |---|---|---|
 | AppSheet | 原型、最多 10 位測試使用者 | 部分 Google Workspace 方案內含 AppSheet Core（[定價頁](https://about.appsheet.com/pricing/)） |
-| Power Apps | 開發者方案（限公司或學校帳號） | 依 Microsoft 授權 |
-| Glide | 建置與預覽，不能發布 | 每月固定 25／50／125 美元（Basic／Plus／Pro），不按人數計價（[定價頁](https://www.glideapps.com/pricing)） |
-| Airtable | 每個 base 1,000 筆、每月 100 次自動化、每人每月 500 AI credits | Business 每人每月 45 美元（[定價頁](https://airtable.com/pricing)） |
+| Power Apps | [開發者方案](https://learn.microsoft.com/en-us/power-platform/developer/plan)（限公司或學校帳號；2026-11-15 起每人限一個受管理的開發環境） | 依 Microsoft 授權 |
+| Glide | 建置與預覽，不能發布 | 月費 25／50／125 美元起（Basic／Plus／Pro），App 使用者不另計費；建置者人數有上限，Pro 最少 5 人、依人數分級；AI 建置與工作流程另耗 credits，用完要加購（[定價頁](https://www.glideapps.com/pricing)） |
+| Airtable | 每個 base 1,000 筆、每個 workspace 每月 100 次自動化、每人每月 500 AI credits（[方案說明](https://support.airtable.com/articles/2277136852-airtable-plans-overview)） | Business 每人每月 45 美元（年繳；月繳 54），要用公司網域信箱，Gmail 不能升級（[定價頁](https://airtable.com/pricing)） |
 
-計價方式差很多：Glide 每月固定價，人越多越划算；Airtable 按人計價，人少、流程複雜時划算；AppSheet 和 Power Apps 要先看公司既有授權。
+計價方式差很多：Glide 不按 App 使用者收費，用的人多時划算，但 AI 用量會讓月費浮動；Airtable 按有編輯權的人計價，人少、流程複雜時划算；AppSheet 和 Power Apps 要先看公司既有授權。
 
 ### 6. 系統整合
 
@@ -112,6 +113,15 @@ AI 建出來的 App 都能用，也都有同一個盲點：它照你的資料表
 | 庫存與資產追蹤 | Glide | 掃碼借還、逾期清單，內部使用 Basic 方案即可 |
 | 巡檢與稽核 | Glide 或 Airtable | 要快選 Glide；要結論型總覽、跟其他表串接選 Airtable |
 
+## 導入前先想好退場
+
+做出 App 很快，換掉它很難。Amazon 自己的無程式碼工具 Honeycode 在 [2024 年 2 月底停止服務](https://www.businessinsider.com/amazon-honeycode-discontinue-app-building-service-2023-8)，之後用它做的 App 都不能再用。工具還在，App 也可能沒人顧：[一份訪談 30 位公民開發者（自己動手做 App 的非 IT 員工）與平台專家的研究](https://aisel.aisnet.org/misqe/vol23/iss3/6)裡，受訪者提到 App 做完就沒人維護、做的人離開就沒人接手。
+
+導入前先做兩件事：
+
+1. 確認資料能整批匯出。AppSheet 的資料本來就在你的 Google Sheets；Airtable 可以[逐張表匯出 CSV](https://support.airtable.com/articles/2277136852-airtable-plans-overview)。
+2. 指定一個人接手 App，並把「主檔加紀錄」的資料表設計寫下來。CSV 只帶得走資料，帶不走畫面和自動化；表的設計有寫下來，換工具時才不用從頭想。
+
 ## 回到三個原則
 
 系列開頭定了三個原則，五篇做完的對照：
@@ -122,10 +132,15 @@ AI 建出來的 App 都能用，也都有同一個盲點：它照你的資料表
 
 如果只記一件事：AI 讓「做出 App」變得很快，花時間的地方移到了**資料表設計**和**驗收**。動手前先列好表、想好「一筆紀錄代表什麼」；做完後拿一組預先算好答案的資料逐項對，這兩步省不掉。
 
+## 更新紀錄
+
+- 2026-12-06：重新核對各工具的方案與價格。Glide 改寫成 GlideOS 的計價（月費加 credits、建置者人數有上限），刪掉屬於 Glide Classic 的 Google Sheets 同步規則；Airtable 補年繳與月繳價、Business 要公司網域信箱；Power Apps 補 2026-11-15 開發者方案變更；AI 功能補 AppSheet 的 Gemini for App Creation（未實測）；新增「導入前先想好退場」一節。
+
 ## 參考資料
 
 - [AppSheet](https://about.appsheet.com/)
 - [AppSheet Pricing](https://about.appsheet.com/pricing/)
+- [Use Gemini in AppSheet - AppSheet Help](https://support.google.com/appsheet/answer/16106353?hl=en)
 - [What is Power Apps? - Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/powerapps-overview)
 - [Power Apps Developer Plan - Microsoft Learn](https://learn.microsoft.com/en-us/power-platform/developer/plan)
 - [Glide](https://www.glideapps.com/)
@@ -133,6 +148,10 @@ AI 建出來的 App 都能用，也都有同一個盲點：它照你的資料表
 - [Airtable](https://www.airtable.com/)
 - [Airtable Omni](https://www.airtable.com/platform/app-building)
 - [Airtable Pricing](https://airtable.com/pricing)
+- [Airtable plans overview - Airtable Support](https://support.airtable.com/articles/2277136852-airtable-plans-overview)
+- [Using buttons in interfaces - Airtable Support](https://support.airtable.com/articles/2099494420-using-buttons-in-interfaces)
+- [Amazon confirms plans to discontinue its Honeycode app-building service - Business Insider](https://www.businessinsider.com/amazon-honeycode-discontinue-app-building-service-2023-8)
+- [Viljoen et al., Governing Citizen Development to Address Low-Code Platform Challenges, MIS Quarterly Executive 23(3), 2024](https://aisel.aisnet.org/misqe/vol23/iss3/6)
 - [無程式碼工具實戰：系列導讀](/posts/product/2026-11-12-no-code-tools-series-intro)
 - [第 2 篇：門市鮮食報廢 × AppSheet + Looker Studio](/posts/product/2026-11-12-no-code-food-waste-appsheet-looker)
 - [第 3 篇：設備報修 × Airtable 與 Power Apps](/posts/product/2026-11-12-no-code-approval-airtable-power-apps)

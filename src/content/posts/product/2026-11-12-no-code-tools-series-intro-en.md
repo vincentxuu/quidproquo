@@ -49,10 +49,12 @@ After the [AppSheet post](/posts/product/2026-11-12-no-code-food-waste-appsheet-
 |---|---|---|
 | [AppSheet](https://about.appsheet.com/) | Google | Generates apps from spreadsheets and databases; prototypes are free with up to 10 invited test users ([pricing](https://about.appsheet.com/pricing/)) |
 | [Power Apps](https://learn.microsoft.com/en-us/power-apps/powerapps-overview) | Microsoft | Low-code business apps; data can live in Dataverse or come from sources such as SharePoint and Microsoft 365 |
-| [Glide](https://www.glideapps.com/data-sources/google-sheets) | Glide | Turns spreadsheets into apps; apps connected to Google Sheets are capped at 25,000 rows, and Sheets syncing starts on the Maker plan |
+| [Glide](https://www.glideapps.com/pricing) | Glide | Hands a spreadsheet, a file, or a written brief to AI that builds the app (GlideOS); the older drag-and-drop builder is now called Glide Classic, and the two are [separate subscriptions](https://community.glideapps.com/t/introducing-glideos/87253) |
 | [Airtable](https://www.airtable.com/platform/interface-designer) | Airtable | Data lives in an Airtable base; Interface Designer builds views for different roles |
 
-Why these four: the first two are tied to Google Workspace and Microsoft 365, which companies most often already license; the other two are standalone tools and represent the option that isn't tied to an office suite.
+Why these four: the first two are tied to Google Workspace and Microsoft 365, and many companies already license one of them; the other two are standalone tools and represent the option that isn't tied to an office suite.
+
+All four are American vendors. Readers in Taiwan may also be weighing the Taiwan-built [Ragic](https://www.ragic.com/intl/zh-TW/pricing) (in Mandarin), or Lark Base, the multi-dimensional tables built into the Lark office suite; teams that can run their own servers also have open-source, self-hostable options such as [Baserow](https://baserow.io/). This series doesn't build with any of them. If you already use one, you can check it against the six dimensions below yourself.
 
 ## Six dimensions
 
@@ -91,7 +93,11 @@ Where possible, each post will also include one publicly documented company depl
 | 6 | [Inspections and audits × Glide and Airtable Omni: one brief, built twice](/posts/product/2026-11-12-no-code-inspection-glide-airtable-en) |
 | 7 | [Comparing all four, with recommendations](/posts/product/2026-11-12-no-code-tools-comparison-en) |
 
-Power Apps' free Developer Plan only accepts work or school accounts, so post 3 was built in Airtable instead, with Power Apps covered through official documentation and customer stories.
+Power Apps' free [Developer Plan](https://learn.microsoft.com/en-us/power-platform/developer/plan) only accepts work or school accounts, so post 3 was built in Airtable instead, with Power Apps covered through official documentation and customer stories.
+
+## Update Log
+
+- 2026-12-06: Rechecked the tools table and customer stories. The Glide row now describes GlideOS (since June 2026 a separate subscription from the older Glide Classic), and the row limit and plan name that belong to Glide Classic were removed. Added a paragraph on tools the series doesn't cover (Ragic, Lark Base, open-source self-hosting), and noted that the Oklahoma City Fire Department's Power Apps were built by a consulting firm.
 
 ## References
 
@@ -99,13 +105,17 @@ Power Apps' free Developer Plan only accepts work or school accounts, so post 3 
 - [AppSheet Pricing](https://about.appsheet.com/pricing/)
 - [What is Power Apps? - Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/powerapps-overview)
 - [Microsoft Power Apps product page](https://www.microsoft.com/en/power-platform/products/power-apps)
-- [Glide Google Sheets Integration](https://www.glideapps.com/data-sources/google-sheets)
+- [Glide Pricing (GlideOS)](https://www.glideapps.com/pricing)
+- [Introducing GlideOS - Glide Community](https://community.glideapps.com/t/introducing-glideos/87253)
+- [Power Apps Developer Plan - Microsoft Learn](https://learn.microsoft.com/en-us/power-platform/developer/plan)
+- [Ragic pricing](https://www.ragic.com/intl/zh-TW/pricing) (in Mandarin)
+- [Baserow](https://baserow.io/)
 - [Airtable Interface Designer](https://www.airtable.com/platform/interface-designer)
 - [Getting started with Airtable Interface Designer](https://support.airtable.com/articles/8078126534-getting-started-with-airtable-interface-designer)
 - Official customer stories (written by the vendors; results are self-reported):
   - [AppSheet Customers](https://about.appsheet.com/customers/): deployments at Kentucky Power, New Incentives, and others
   - [Google Workspace brings AppSheet to more of its customers](https://workspace.google.com/blog/product-announcements/giving-more-customers-access-appsheet): Globe Telecom frontline staff handling customer requests and tracking inventory
-  - [OKCFD transforms operations with Power Apps](https://www.microsoft.com/en/customers/story/24543-oklahoma-city-fire-department-microsoft-power-platform): Oklahoma City Fire Department runs inspections, logs, and approvals on 15 Power Apps
+  - [OKCFD transforms operations with Power Apps](https://www.microsoft.com/en/customers/story/24543-oklahoma-city-fire-department-microsoft-power-platform): consulting firm AgreeYa built 15 Power Apps for the Oklahoma City Fire Department covering inspections, logs, and approvals
   - [Catapult Sports Customer Story - Glide](https://www.glideapps.com/customers/catapult-sports): NetSuite data moved into Google Sheets and turned into an internal CRM with Glide
   - [Airtable Customer Stories](https://www.airtable.com/customer-stories)
 - [Managing convenience-store food waste without code (part 2 of this series)](/posts/product/2026-11-12-no-code-food-waste-appsheet-looker-en)

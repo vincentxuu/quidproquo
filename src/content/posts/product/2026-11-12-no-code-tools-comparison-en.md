@@ -48,7 +48,7 @@ Power Apps' free Developer Plan only accepts work or school accounts, so this se
 |---|---|---|
 | AppSheet | Your Google Sheets (it can also connect to databases) | Data changed in the app is written straight back to the spreadsheet, so the team can keep using the spreadsheet as before |
 | Power Apps | Dataverse, SharePoint, Microsoft 365, and others | Not tested |
-| Glide | The new Glide copies an uploaded Excel file into its built-in tables | It doesn't write back to the original file, and column names are changed to English; syncing with Google Sheets requires a paid plan |
+| Glide | GlideOS copies an uploaded Excel file into its built-in tables | It doesn't write back to the original file, and column names are changed to English; I only tried uploading Excel this time, not connecting Google Sheets |
 | Airtable | Airtable's own base | An Excel import brings in two tables at once and detects single-select and date fields automatically; the free plan allows 1,000 records per base |
 
 If you want the data to stay in your own spreadsheet, AppSheet is the most direct choice; if you're fine with moving the data, Glide and Airtable are quicker to get started with.
@@ -65,8 +65,8 @@ If you want the data to stay in your own spreadsheet, AppSheet is the most direc
 This is the dimension the series tested least. What follows is what I ran into while building, not a full evaluation:
 
 - **AppSheet**: prototypes can invite up to 10 test users.
-- **Airtable**: once published, an interface is only available to base collaborators; conditions for when a button shows (for example, only while a request is pending approval) require the Business plan.
-- **Glide**: the free plan can't publish; public apps start at the Plus plan.
+- **Airtable**: once published, an interface is only available to base collaborators; conditions for when a button shows (for example, only while a request is pending approval) [require the Business plan](https://support.airtable.com/articles/2099494420-using-buttons-in-interfaces).
+- **Glide**: the free plan can't publish; public apps [start at the Plus plan](https://www.glideapps.com/pricing).
 - Letting each unit see only its own data (for example, store managers seeing only their own store) is possible in all three tools, but I didn't implement it this time and it needs separate testing.
 
 ### 4. AI features
@@ -75,7 +75,8 @@ This is the dimension that changed most. When the series started, AI meant "writ
 
 | Tool | Test | Result |
 |---|---|---|
-| AppSheet | Create a format rule in natural language | Only produced a blank rule; photo recognition (AI Task) requires Enterprise Plus |
+| AppSheet | Create a format rule in natural language | Only produced a blank rule; photo recognition (AI Task) [requires Enterprise Plus](https://support.google.com/appsheet/answer/16106353?hl=en) |
+| AppSheet | Build an app from a description (Gemini for App Creation) | Not tested; available with [all paid licenses](https://support.google.com/appsheet/answer/16106353?hl=en), including the AppSheet Core bundled with Google Workspace |
 | Airtable | Generate a formula from Chinese | Right on the first try |
 | Airtable Omni | Build an entire interface from a brief | Built all three pages, asked before adding fields, and fixed its own errors |
 | Glide | Build an entire app from a brief | Built the app within minutes all three times, suggested next steps on its own, and said what hadn't been tested yet |
@@ -84,16 +85,16 @@ The apps the AI built all worked, and they all share the same blind spot: the AI
 
 ### 5. Licensing cost
 
-Prices as seen while building on 2026-11-12; check each vendor's site for current prices:
+Prices as seen while building on 2026-11-12 and rechecked on 2026-12-06; check each vendor's site for current prices:
 
 | Tool | What's free | For real use |
 |---|---|---|
 | AppSheet | Prototypes, up to 10 test users | Some Google Workspace plans include AppSheet Core ([pricing page](https://about.appsheet.com/pricing/)) |
-| Power Apps | Developer Plan (work or school accounts only) | Depends on Microsoft licensing |
-| Glide | Build and preview, but can't publish | Flat US$25/50/125 per month (Basic/Plus/Pro), not priced per user ([pricing page](https://www.glideapps.com/pricing)) |
-| Airtable | 1,000 records per base, 100 automation runs per month, 500 AI credits per person per month | Business at US$45 per person per month ([pricing page](https://airtable.com/pricing)) |
+| Power Apps | [Developer Plan](https://learn.microsoft.com/en-us/power-platform/developer/plan) (work or school accounts only; from 2026-11-15, one managed developer environment per person) | Depends on Microsoft licensing |
+| Glide | Build and preview, but can't publish | From US$25/50/125 per month (Basic/Plus/Pro); app users aren't billed. Builder seats are capped, and Pro starts at 5 members with tiers by member count; AI building and workflows consume credits, which must be topped up when they run out ([pricing page](https://www.glideapps.com/pricing)) |
+| Airtable | 1,000 records per base, 100 automation runs per workspace per month, 500 AI credits per person per month ([plans overview](https://support.airtable.com/articles/2277136852-airtable-plans-overview)) | Business at US$45 per person per month (billed annually; US$54 monthly), and it requires a company email domain, so Gmail accounts can't upgrade ([pricing page](https://airtable.com/pricing)) |
 
-The pricing models are very different: Glide charges a flat monthly price, so it gets better value the more people use it; Airtable charges per user, which works out well for small teams with complex workflows; for AppSheet and Power Apps, check your company's existing licenses first.
+The pricing models are very different: Glide doesn't charge per app user, which pays off when many people use the app, but AI usage makes the monthly bill vary; Airtable charges per user with edit access, which works out well for small teams with complex workflows; for AppSheet and Power Apps, check your company's existing licenses first.
 
 ### 6. System integration
 
@@ -112,6 +113,15 @@ The pricing models are very different: Glide charges a flat monthly price, so it
 | Inventory and asset tracking | Glide | Barcode checkout and return plus an overdue list; the Basic plan is enough for internal use |
 | Inspections and audits | Glide or Airtable | Pick Glide for speed; pick Airtable for a conclusion-first overview and links to other tables |
 
+## Plan your exit before you start
+
+Building an app is fast; replacing it is hard. Amazon's own no-code tool, Honeycode, [shut down at the end of February 2024](https://www.businessinsider.com/amazon-honeycode-discontinue-app-building-service-2023-8), and the apps built with it could no longer be used. Even when the tool survives, the app may not: in [a study that interviewed 30 citizen developers and platform experts](https://aisel.aisnet.org/misqe/vol23/iss3/6), interviewees described apps that nobody maintained once they were built, and that nobody took over when their builder left.
+
+Before you roll one out, do two things:
+
+1. Confirm you can export the data in bulk. AppSheet's data already lives in your Google Sheets; Airtable can [export each table as a CSV](https://support.airtable.com/articles/2277136852-airtable-plans-overview).
+2. Name someone to take over the app, and write down the "master data plus records" table design. A CSV carries the data but not the screens or automations; with the table design written down, you won't be starting from scratch when you switch tools.
+
 ## Back to the three principles
 
 The series set three principles at the start. Here's how they held up after five posts:
@@ -122,10 +132,15 @@ The series set three principles at the start. Here's how they held up after five
 
 If you remember only one thing: AI has made "building an app" fast, and the time now goes into **table design** and **acceptance testing**. Before you start, lay out the tables and decide what "one record" represents; when you're done, check the app item by item against a dataset whose answers you've worked out in advance. Neither step can be skipped.
 
+## Update Log
+
+- 2026-12-06: Rechecked each tool's plans and prices. Glide now reflects GlideOS pricing (monthly fee plus credits, capped builder seats), and the Google Sheets sync rule that belongs to Glide Classic was removed; Airtable now shows annual and monthly prices and the company-email requirement for Business; Power Apps notes the 2026-11-15 Developer Plan change; the AI section adds AppSheet's Gemini for App Creation (not tested); added a new section, "Plan your exit before you start."
+
 ## References
 
 - [AppSheet](https://about.appsheet.com/)
 - [AppSheet Pricing](https://about.appsheet.com/pricing/)
+- [Use Gemini in AppSheet - AppSheet Help](https://support.google.com/appsheet/answer/16106353?hl=en)
 - [What is Power Apps? - Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/powerapps-overview)
 - [Power Apps Developer Plan - Microsoft Learn](https://learn.microsoft.com/en-us/power-platform/developer/plan)
 - [Glide](https://www.glideapps.com/)
@@ -133,6 +148,10 @@ If you remember only one thing: AI has made "building an app" fast, and the time
 - [Airtable](https://www.airtable.com/)
 - [Airtable Omni](https://www.airtable.com/platform/app-building)
 - [Airtable Pricing](https://airtable.com/pricing)
+- [Airtable plans overview - Airtable Support](https://support.airtable.com/articles/2277136852-airtable-plans-overview)
+- [Using buttons in interfaces - Airtable Support](https://support.airtable.com/articles/2099494420-using-buttons-in-interfaces)
+- [Amazon confirms plans to discontinue its Honeycode app-building service - Business Insider](https://www.businessinsider.com/amazon-honeycode-discontinue-app-building-service-2023-8)
+- [Viljoen et al., Governing Citizen Development to Address Low-Code Platform Challenges, MIS Quarterly Executive 23(3), 2024](https://aisel.aisnet.org/misqe/vol23/iss3/6)
 - [No-Code Tools in Practice: Series Intro](/posts/product/2026-11-12-no-code-tools-series-intro-en)
 - [Part 2: Store Fresh-Food Waste × AppSheet + Looker Studio](/posts/product/2026-11-12-no-code-food-waste-appsheet-looker-en)
 - [Part 3: Equipment Repairs × Airtable and Power Apps](/posts/product/2026-11-12-no-code-approval-airtable-power-apps-en)

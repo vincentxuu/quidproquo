@@ -49,10 +49,12 @@ draft: false
 |---|---|---|
 | [AppSheet](https://about.appsheet.com/) | Google | 從試算表、資料庫產生 App，原型免費、最多邀請 10 位測試使用者（[定價頁](https://about.appsheet.com/pricing/)） |
 | [Power Apps](https://learn.microsoft.com/en-us/power-apps/powerapps-overview) | Microsoft | 低程式碼建立商業 App，資料可放 Dataverse，也能連 SharePoint、Microsoft 365 等來源 |
-| [Glide](https://www.glideapps.com/data-sources/google-sheets) | Glide | 把試算表變成 App；連 Google Sheets 的 App 上限是 25,000 列，同步功能從 Maker 方案起才有 |
+| [Glide](https://www.glideapps.com/pricing) | Glide | 把試算表、文件或一段需求交給 AI 產生 App（GlideOS）；舊版的拖拉式編輯器改名 Glide Classic，兩者[分開訂閱](https://community.glideapps.com/t/introducing-glideos/87253) |
 | [Airtable](https://www.airtable.com/platform/interface-designer) | Airtable | 資料放在 Airtable 的 base，用 Interface Designer 做給不同角色使用的介面 |
 
-挑這四個的理由：前兩個分別綁 Google Workspace 和 Microsoft 365，企業最常已經有授權；後兩個是獨立工具，代表「不綁辦公套件」的選項。
+挑這四個的理由：前兩個分別綁 Google Workspace 和 Microsoft 365，很多公司已經有其中一套授權；後兩個是獨立工具，代表「不綁辦公套件」的選項。
+
+這四個都是美國廠商。台灣讀者可能也在考慮台灣開發的 [Ragic](https://www.ragic.com/intl/zh-TW/pricing)，或 Lark 辦公套件內建的多維表格（Lark Base）；能自己架主機的團隊，還有 [Baserow](https://baserow.io/) 這類開源、可自架的選項。這個系列沒有實作它們，已經在用的讀者可以拿下面的六個維度自己對照一次。
 
 ## 用哪六個維度比
 
@@ -91,7 +93,11 @@ draft: false
 | 6 | [巡檢與稽核 × Glide 與 Airtable Omni：同一段需求各做一次](/posts/product/2026-11-12-no-code-inspection-glide-airtable) |
 | 7 | [四個工具總比較與選擇建議](/posts/product/2026-11-12-no-code-tools-comparison) |
 
-Power Apps 的免費開發者方案只接受公司或學校帳號，所以第 3 篇改用 Airtable 實作，Power Apps 以官方文件與客戶故事對照。
+Power Apps 的[免費開發者方案](https://learn.microsoft.com/en-us/power-platform/developer/plan)只接受公司或學校帳號，所以第 3 篇改用 Airtable 實作，Power Apps 以官方文件與客戶故事對照。
+
+## 更新紀錄
+
+- 2026-12-06：重新核對工具表與客戶故事。Glide 列改寫成 GlideOS（2026 年 6 月起與舊版 Glide Classic 分開訂閱），刪掉屬於 Glide Classic 的列數上限與方案名稱；補一段沒有涵蓋的工具（Ragic、Lark Base、開源自架）；註明奧克拉荷馬市消防局的 Power Apps 是顧問公司建的。
 
 ## 參考資料
 
@@ -99,13 +105,17 @@ Power Apps 的免費開發者方案只接受公司或學校帳號，所以第 3 
 - [AppSheet Pricing](https://about.appsheet.com/pricing/)
 - [What is Power Apps? - Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/powerapps-overview)
 - [Microsoft Power Apps 產品頁](https://www.microsoft.com/en/power-platform/products/power-apps)
-- [Glide Google Sheets Integration](https://www.glideapps.com/data-sources/google-sheets)
+- [Glide Pricing（GlideOS）](https://www.glideapps.com/pricing)
+- [Introducing GlideOS - Glide Community](https://community.glideapps.com/t/introducing-glideos/87253)
+- [Power Apps Developer Plan - Microsoft Learn](https://learn.microsoft.com/en-us/power-platform/developer/plan)
+- [Ragic 定價](https://www.ragic.com/intl/zh-TW/pricing)
+- [Baserow](https://baserow.io/)
 - [Airtable Interface Designer](https://www.airtable.com/platform/interface-designer)
 - [Getting started with Airtable Interface Designer](https://support.airtable.com/articles/8078126534-getting-started-with-airtable-interface-designer)
 - 官方客戶故事（廠商撰寫，成效數字為廠商與客戶自述）：
   - [AppSheet Customers](https://about.appsheet.com/customers/)：Kentucky Power、New Incentives 等組織的導入案例
   - [Google Workspace brings AppSheet to more of its customers](https://workspace.google.com/blog/product-announcements/giving-more-customers-access-appsheet)：Globe Telecom 第一線員工處理客戶需求與追蹤庫存
-  - [OKCFD transforms operations with Power Apps](https://www.microsoft.com/en/customers/story/24543-oklahoma-city-fire-department-microsoft-power-platform)：奧克拉荷馬市消防局以 15 個 Power Apps 處理檢查、紀錄與審核
+  - [OKCFD transforms operations with Power Apps](https://www.microsoft.com/en/customers/story/24543-oklahoma-city-fire-department-microsoft-power-platform)：顧問公司 AgreeYa 為奧克拉荷馬市消防局建了 15 個 Power Apps，處理檢查、紀錄與審核
   - [Catapult Sports Customer Story - Glide](https://www.glideapps.com/customers/catapult-sports)：把 NetSuite 資料放進 Google Sheets，用 Glide 做成內部 CRM
   - [Airtable Customer Stories](https://www.airtable.com/customer-stories)
 - [門市鮮食報廢怎麼用無程式碼工具管（本系列第 2 篇）](/posts/product/2026-11-12-no-code-food-waste-appsheet-looker)
