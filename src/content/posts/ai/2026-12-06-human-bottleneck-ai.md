@@ -21,9 +21,9 @@ draft: false
 瓶頸是一串串行環節同時被壓滿：
 
 - **審核佇列**：每件產出都要等一個人看，產出量一成長，等待時間先爆炸。[AWS 的 agentic AI 安全規範](https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentsec04-bp02.html)把「所有動作都送人審」列為 anti-pattern，理由正是 reviewer fatigue 會讓核准變橡皮章。
-- **驗證成本**：AI 產出的東西更大、更不熟 codebase，作者本人未必能說明設計意圖，每件的審核強度跟著上升——Chen 與 Stratton 資料中 active review 時間增加 58.5%、每支 PR 評論數增加 38.6%，是這條路徑的量測。其次，backlog 等待時間增加 59.9%。
-- **規格與意圖**：人往上移之後，規格寫得含糊，驗證就失去基準。Bain 在同一份報告裡引述 Stripe 的做法：每個 agent 任務都有明文 spec（目標、範圍、驗證方式、限制），並稱「槓桿在 spec，不在模型」。這是轉述案例，數字未獨立驗證，但方向與其他來源一致。
-- **並行監督**：一人同時盯多個 agent，每一次切換都要重建上下文。Bain 的 47% 數字量的是同時進行的工作流，不是品質。
+- **驗證成本**：AI 產出的東西更大、更不熟 codebase，作者本人未必能說明設計意圖，每件的審核強度跟著上升——Chen 與 Stratton 資料中 active review 時間增加 58.5%、每支 PR 評論數增加 38.6%，是這條路徑的量測。其次，backlog 等待時間增加 59.9%。從源頭減量也是一條路：[ponytail](https://github.com/DietrichGebert/ponytail) 要 agent 動手前先確認這段程式需不需要存在、codebase 或平台是不是已經有了，但驗證、錯誤處理與安全不准省——要審的量本來就等於寫出來的量。
+- **規格與意圖**：人往上移之後，規格寫得含糊，驗證就失去基準。Bain 在同一份報告裡引述 Stripe 的做法：每個 agent 任務都有明文 spec（目標、範圍、驗證方式、限制），並稱「槓桿在 spec，不在模型」。這是轉述案例，數字未獨立驗證，但方向與其他來源一致。開源社群的回應是把「先寫 spec 再動手」做成可安裝的流程：[GitHub spec-kit](https://github.com/github/spec-kit) 用 constitution 檔加 `/specify`、`/plan`、`/tasks` 分階段，[OpenSpec](https://github.com/Fission-AI/OpenSpec) 要求先提 proposal、人看過再 apply，[Superpowers](https://github.com/obra/superpowers) 則在每個子任務後先查「有沒有照 spec」、再查程式品質。三者在 2026 年都長期掛在 GitHub Trending，人審的位置從讀 diff 往前移到讀計畫。
+- **並行監督**：一人同時盯多個 agent，每一次切換都要重建上下文。Bain 的 47% 數字量的是同時進行的工作流，不是品質。[Orca](https://github.com/stablyai/orca) 這類多 agent 工作台把每個 agent 放進獨立 worktree、需要人時才推播，在 diff 的特定行留註記退回給 agent——它能減少切換成本，但沒有減少要看的東西。
 - **決策延遲**：核准閘門若沒有逾時與升級路徑，agent 就在那裡等，等的同時流程吞吐直接歸零。
 
 ## 突破一：例行驗證自動化，人只看例外
@@ -33,6 +33,10 @@ Bain 把這稱為 automate confidence：用確定性驗證層（測試、policy-
 但驗證自動化有一個容易被忽略的前提：測試覆蓋的維度。SpecBench 用 30 個系統級任務量測「可見測試全過、held-out 組合測試卻失敗」的 gap，發現 gap 隨程式規模成長（每 10 倍約 +27pp），最常見的原因是 feature isolation：每個功能分開實作、彼此不共用狀態，單測全過、組合就壞。回頭看前面提過的 Anthropic 平行 agent 編譯器案例：它在獨立 held-out 評測上的 gap 是 14.5pp，幾乎全來自「非法程式沒有被拒絕」這個從沒被測過的維度。有效程式的組合通過率超過 97%。換句話說，驗證層的價值不只在「有沒有測試」，而在「測了哪些維度」——valid、invalid、組合、錯誤處理，缺哪個維度，agent 就會在哪個維度長出問題。
 
 更進一步的作法是把「任務本身可不可解」也自動檢查。[SpecGuard](https://arxiv.org/html/2610.09159) 在 agent 動手前，把 issue 意圖與測試分別形式化、用 Lean 檢驗兩者是否能同時滿足：能偵測 72.8% 的衝突任務、形式證明 51.1%，漏檢率 8.1%（LLM judge 基線 39.8%）。代價是約 35% 的情況下它只能回 inconclusive——留下灰區給人判，比假裝全懂更誠實。
+
+開源工具裡最接近這套分工的是兩個 2026 年的熱門專案。[Alibaba 的 open-code-review](https://github.com/alibaba/open-code-review) 把「每個變更檔都要看到」「留言要對準正確行號」交給確定性流程，只讓 LLM agent 判斷內容；README 點名的正是通用 agent 在大變更上挑著看、行號漂移的問題。[Cloudflare 的 security-audit-skill](https://github.com/cloudflare/security-audit-skill) 則讓每個候選漏洞交給一個全新的 verifier 嘗試推翻，結果分成 confirmed、needs_validation、rejected 三類，再用 schema 驗證輸出——needs_validation 就是明文留給人判的灰區。如果你要自建驗證層，可以照它們的切法：覆蓋率與格式交給腳本，判斷交給 agent，推翻不了也證實不了的交給人。
+
+Cursor 工程師 Lauren Tan（poteto）的 [pstack](https://github.com/cursor/plugins/tree/main/pstack) 把同一個想法往前推到開發流程本身：`create-verification-skill` 替專案產生一個像使用者一樣實際操作 app、留下證據的驗證 skill，`create-formal-verification-skill` 挑出程式裡最危險的性質做形式驗證，留給下一個 agent 重跑。它的立場是先讓單一 agent 的產出可驗證，才談得上放心平行開好幾個——也就是先解驗證成本，再解並行監督。
 
 ## 突破二：風險分級，而不是全審或全放
 
@@ -181,7 +185,9 @@ Bain 把這稱為 automate confidence：用確定性驗證層（測試、policy-
 
 它不擅長的，列起來很長：Wang 等人的 ISSTA 研究發現 pairwise 比較在交換順序後一致性不足 25，code summarization 相關性不到 30；Norman 等人的大規模稽核發現 exact-match 比 chance-corrected κ 高估 34–41pp，排名跨 benchmark 移動多達 14 位，且存在 consistency–bias paradox（重測一致性最高的人往往 position 偏誤也最重）。[He 等人的再分析](https://arxiv.org/html/2611.40719)更進一步指出：許多「judge 接近人類」的舊結論用的是 pooled label，換成 matched human baseline 後全部低於人類——**引用 judge 數字時，先問對比對象是誰**。
 
-實務上可行的 judge 用法因此收窄成三件：排序候選、用 ensemble 多策略初篩（[SE-Jury](https://arxiv.org/html/2505.20854v2) 證明五策略 ensemble 加少量人工標註選組，在程式修復與生成上接近人類一致性，但 code summarization 仍不可取代人）、以及在評論抵達開發者之前先攔截預期被拒的內容——[CodeRabbit 野外研究](https://arxiv.org/html/2607.03316v2)中 56.3% 的 agentic reviews 被拒，輕量預測模型可達 F1 76%。judge 上線前至少要做：報 κ 而非 agreement、A/B 順序對調、重跑一致性、跨兩個評測基準——這是 Norman 等人提出的最低驗證協定。
+實務上可行的 judge 用法因此收窄成三件：排序候選、用 ensemble 多策略初篩（[SE-Jury](https://arxiv.org/html/2505.20854v2) 證明五策略 ensemble 加少量人工標註選組，在程式修復與生成上接近人類一致性，但 code summarization 仍不可取代人）、以及在評論抵達開發者之前先攔截預期被拒的內容——[CodeRabbit 野外研究](https://arxiv.org/html/2607.03316v2)中 56.3% 的 agentic reviews 被拒，輕量預測模型可達 F1 76%。開源的 [PR-Agent](https://github.com/The-PR-Agent/pr-agent) 與 [reviewdog](https://github.com/reviewdog/reviewdog) 可以接在這一層：前者產生 AI review，後者只把落在本次 diff 範圍內的評論貼回 PR，先擋掉一部分雜訊。
+
+judge 上線前至少要做：報 κ 而非 agreement、A/B 順序對調、重跑一致性、跨兩個評測基準——這是 Norman 等人提出的最低驗證協定。這四項不必自己寫框架：[promptfoo](https://github.com/promptfoo/promptfoo)、[DeepEval](https://github.com/confident-ai/deepeval) 與 UK AISI 的 [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) 都能把 judge 寫成可重跑的測試，[Langfuse](https://github.com/langfuse/langfuse) 的人工標註佇列則能收集算 κ 需要的人類標籤。
 
 ## 其他領域：同構的骨架，不同的肉
 
@@ -211,6 +217,10 @@ METR 在 2026 年的評測更新裡還量到審查品質的另一面：AI judge 
 6. **拒絕寫回規則**：每一次人工拒絕都回寫成驗證規則或分級門檻，定期刪除已變橡皮章的閘門；同時保留 junior 無 AI 練習核心判斷的路徑。
 
 還沒解的只有兩塊：驗證規則本身的正確性由誰保證（SpecGuard 只覆蓋可形式化的矛盾，灰區仍要人判），以及保險理賠的田野生產力證據目前仍是空白——公開數字互相矛盾，本篇不引。
+
+## 更新紀錄
+
+- 2026-12-07：補上相關的 GitHub 熱門開源專案（spec-kit、OpenSpec、Superpowers、Orca、open-code-review、security-audit-skill、PR-Agent、reviewdog、promptfoo、DeepEval、Inspect、Langfuse、pstack、ponytail），寫進對應段落
 
 ## 參考資料
 
@@ -243,3 +253,20 @@ METR 在 2026 年的評測更新裡還量到審查品質的另一面：AI judge 
 - [METR, Q4 2026 Capability Update (2026)](https://metr.org/blog/2026-11-20-q4-2026-capability-update)
 - [Green, The Flaws of Policies Requiring Human Oversight (2022)](https://arxiv.org/pdf/2109.05067v3)
 - [Dell'Acqua et al., Navigating the Jagged Technological Frontier](https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf)
+
+### 開源專案（星數為 2026-12-07 GitHub 數字）
+
+- [github/spec-kit：spec-driven development 工具組（★15.4 萬）](https://github.com/github/spec-kit)
+- [obra/superpowers：agent 開發方法與 skills（★33.4 萬）](https://github.com/obra/superpowers)
+- [Fission-AI/OpenSpec：proposal → apply → archive 的 spec 流程（★7.7 萬）](https://github.com/Fission-AI/OpenSpec)
+- [cursor/plugins/pstack：poteto 的 agent 工程流程 skills（所在 repo ★2.2 萬）](https://github.com/cursor/plugins/tree/main/pstack)
+- [DietrichGebert/ponytail：只寫任務需要的程式（★20.6 萬）](https://github.com/DietrichGebert/ponytail)
+- [stablyai/orca：多 agent 並行工作台（★16 萬）](https://github.com/stablyai/orca)
+- [alibaba/open-code-review：確定性流程＋agent 的 code review CLI（★5.8 萬）](https://github.com/alibaba/open-code-review)
+- [cloudflare/security-audit-skill：獨立驗證的安全稽核 skill（★8.3 萬）](https://github.com/cloudflare/security-audit-skill)
+- [The-PR-Agent/pr-agent：開源 PR reviewer（★1.7 萬）](https://github.com/The-PR-Agent/pr-agent)
+- [reviewdog/reviewdog：把分析結果限縮到 diff 再回貼 PR（★9.8 千）](https://github.com/reviewdog/reviewdog)
+- [promptfoo/promptfoo：prompt／agent 測試與紅隊（★2.8 萬）](https://github.com/promptfoo/promptfoo)
+- [confident-ai/deepeval：LLM 評測框架（★2 萬）](https://github.com/confident-ai/deepeval)
+- [UKGovernmentBEIS/inspect_ai：UK AISI 的 LLM 評測框架（★3.4 千）](https://github.com/UKGovernmentBEIS/inspect_ai)
+- [langfuse/langfuse：觀測、評測與人工標註平台（★3.8 萬）](https://github.com/langfuse/langfuse)

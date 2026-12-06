@@ -21,9 +21,9 @@ The practical question this article answers is how to redesign the flow: which s
 It is not one point. Several serial stages fill up at once:
 
 - **The review queue.** Every artifact waits for a person. As output grows, wait time explodes first. [AWS's agentic AI security guidance](https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentsec04-bp02.html) lists routing every action through human review as an anti-pattern, because reviewer fatigue turns approvals into rubber stamps.
-- **Verification cost.** AI output is larger and less familiar with the codebase, and the nominal author often cannot explain the design intent, so each review gets more expensive — the second channel behind longer active review in the Chen and Stratton results.
-- **Specification and intent.** Once humans move up a level, a vague spec leaves verification without a baseline. Bain's report cites Stripe's approach — every agent task carries an explicit spec (objective, scope, verification method, constraints) — and calls the spec, not the model, the leverage. That is a reported case rather than independently verified numbers, but it points the same way as the other sources.
-- **Parallel supervision.** One person watching several agents pays a context-rebuilding cost at every switch. Bain's 47% measures concurrent workstreams, not quality.
+- **Verification cost.** AI output is larger and less familiar with the codebase, and the nominal author often cannot explain the design intent, so each review gets more expensive — the second channel behind longer active review in the Chen and Stratton results. Cutting volume at the source is another lever: [ponytail](https://github.com/DietrichGebert/ponytail) makes the agent ask whether the code needs to exist and whether the codebase or platform already covers it, while never cutting validation, error handling, or security — the amount to review is the amount written.
+- **Specification and intent.** Once humans move up a level, a vague spec leaves verification without a baseline. Bain's report cites Stripe's approach — every agent task carries an explicit spec (objective, scope, verification method, constraints) — and calls the spec, not the model, the leverage. That is a reported case rather than independently verified numbers, but it points the same way as the other sources. Open source turned "write the spec first" into installable workflows: [GitHub spec-kit](https://github.com/github/spec-kit) stages work through a constitution file plus `/specify`, `/plan`, and `/tasks`; [OpenSpec](https://github.com/Fission-AI/OpenSpec) requires a proposal a human reviews before `apply`; and [Superpowers](https://github.com/obra/superpowers) checks each subtask for spec compliance before checking code quality. All three sat on GitHub Trending for long stretches of 2026, and they move human review from reading diffs to reading plans.
+- **Parallel supervision.** One person watching several agents pays a context-rebuilding cost at every switch. Bain's 47% measures concurrent workstreams, not quality. Multi-agent workbenches such as [Orca](https://github.com/stablyai/orca) give each agent its own worktree, ping you only when one needs you, and let you annotate exact diff lines to send back — they cut the switching cost, not the amount there is to read.
 - **Decision latency.** An approval gate without timeouts and escalation paths idles agents indefinitely; throughput goes to zero while the work waits.
 
 ## Breakthrough 1: automate routine verification, spend humans on exceptions
@@ -33,6 +33,10 @@ Bain calls this "automate confidence": a deterministic verification layer (tests
 But automated verification has a precondition that is easy to miss: which dimensions the tests cover. [SpecBench](https://arxiv.org/html/2605.21384v2), with 30 systems-level tasks and 2,046 runs, measures the gap between visible tests passing and held-out composition tests failing. The gap grows with code size (about +27pp per tenfold LOC increase at the 90th percentile), mostly through feature isolation — each feature implemented separately with no shared state, passing isolated tests and failing when composed. Revisiting Anthropic's parallel-agent C compiler case: on an independent held-out evaluation its gap was 14.5pp, almost entirely from never rejecting invalid programs, while valid-program composition pass rates exceeded 97%. The value of a verification layer therefore depends on which dimensions it covers — valid, invalid, composition, error handling. Whichever dimension is untested is where problems will grow.
 
 One step further is checking whether the task itself is satisfiable before the agent starts. [SpecGuard](https://arxiv.org/html/2610.09159) formalizes issue intent and tests independently and uses Lean to check whether any implementation could satisfy both: it detects up to 72.8% of conflicted tasks and formally certifies 51.1%, with an 8.1% miss rate versus 39.8% for an LLM-judge baseline. The cost is an inconclusive verdict on roughly 35% of runs — the gray zone stays with humans, which is more honest than pretending certainty.
+
+Two of 2026's most-starred open-source projects come closest to this division of labor. [Alibaba's open-code-review](https://github.com/alibaba/open-code-review) hands "every changed file gets reviewed" and "comments land on the right line" to a deterministic pipeline and lets the LLM agent judge only the content; its README names exactly the failure it targets — general-purpose agents skimming large changesets and drifting line numbers. [Cloudflare's security-audit-skill](https://github.com/cloudflare/security-audit-skill) gives every candidate finding to a fresh verifier that tries to disprove it, sorts results into confirmed, needs_validation, and rejected, and validates the output against a schema — needs_validation is the gray zone explicitly left to humans. If you build your own verification layer, copy the split: scripts own coverage and format, agents own judgment, and whatever can be neither proved nor disproved goes to a person.
+
+Cursor engineer Lauren Tan (poteto)'s [pstack](https://github.com/cursor/plugins/tree/main/pstack) pushes the same idea into the development loop itself: `create-verification-skill` generates a project skill that drives the app the way a user does and captures evidence, and `create-formal-verification-skill` picks the riskiest property in the code, formally verifies it, and leaves a check the next agent reruns. Its premise is that you can only run several agents in parallel with confidence once a single agent's output is verifiable — solve verification cost first, then parallel supervision.
 
 ## Breakthrough 2: tier by risk, instead of reviewing everything or nothing
 
@@ -181,7 +185,9 @@ What judges do well, first, is **catching deliberate cheating**: [EvilGenie](htt
 
 The list of what they do badly is longer. [Wang et al.'s ISSTA study](https://arxiv.org/html/2502.06193v2) found pairwise comparisons with below-25 agreement after swapping order, and code-summarization correlation under 30. [Norman et al.'s large-scale audit](https://arxiv.org/html/2606.19544v1) found exact-match agreement overstating chance-corrected κ by 34–41pp, rankings shifting by up to 14 positions across benchmarks, and a consistency–bias paradox where the most reproducible judges are often the most position-biased. [He et al.'s re-analysis](https://arxiv.org/html/2611.40719) goes further: many "judges match humans" claims compare against pooled labels, and under a matched human baseline the original best judges fall below humans overall. **When someone cites a judge-agreement number, ask what it was compared against.**
 
-Usable judge deployments therefore narrow to three jobs: ranking candidates, ensembling multiple strategies for first-pass screening ([SE-Jury](https://arxiv.org/html/2505.20854v2) reaches near-human agreement for program repair and generation with five strategies plus a small human-labeled selection set, while code summarization remains well below human levels), and gating review comments before they reach developers — in [CodeRabbit field data](https://arxiv.org/html/2607.03316v2), 56.3% of agentic reviews were rejected, and lightweight predictors of rejection reach F1 up to 76%. Before deployment, a judge should at minimum report κ rather than raw agreement, survive A/B order swapping, show test–retest stability, and be checked on two benchmarks — the minimum validation protocol Norman et al. propose.
+Usable judge deployments therefore narrow to three jobs: ranking candidates, ensembling multiple strategies for first-pass screening ([SE-Jury](https://arxiv.org/html/2505.20854v2) reaches near-human agreement for program repair and generation with five strategies plus a small human-labeled selection set, while code summarization remains well below human levels), and gating review comments before they reach developers — in [CodeRabbit field data](https://arxiv.org/html/2607.03316v2), 56.3% of agentic reviews were rejected, and lightweight predictors of rejection reach F1 up to 76%. Open-source [PR-Agent](https://github.com/The-PR-Agent/pr-agent) and [reviewdog](https://github.com/reviewdog/reviewdog) fit this layer: the first generates AI reviews, the second posts back only comments that fall inside the current diff, filtering some noise up front.
+
+Before deployment, a judge should at minimum report κ rather than raw agreement, survive A/B order swapping, show test–retest stability, and be checked on two benchmarks — the minimum validation protocol Norman et al. propose. You do not need to build a framework for these four checks: [promptfoo](https://github.com/promptfoo/promptfoo), [DeepEval](https://github.com/confident-ai/deepeval), and UK AISI's [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) all turn a judge into rerunnable tests, and [Langfuse](https://github.com/langfuse/langfuse) annotation queues collect the human labels that κ needs.
 
 ## Other domains: same skeleton, different flesh
 
@@ -209,6 +215,10 @@ Keeping humans has its own cost. Green (2022) surveyed 41 policies requiring hum
 6. **Feed rejections back as rules.** Every human rejection becomes a verification rule or a tiering threshold; periodically delete gates that have decayed into rubber stamps; preserve no-AI practice paths for juniors.
 
 Two problems remain open: who guarantees the verification rules themselves (SpecGuard covers formalizable contradictions; the gray zone still needs humans), and insurance claims, where public field evidence on adjuster productivity is still missing and secondary numbers contradict each other — this article cites none of them.
+
+## Changelog
+
+- 2026-12-07: Added the relevant trending GitHub open-source projects (spec-kit, OpenSpec, Superpowers, Orca, open-code-review, security-audit-skill, PR-Agent, reviewdog, promptfoo, DeepEval, Inspect, Langfuse, pstack, ponytail) to the matching sections
 
 ## References
 
@@ -241,3 +251,20 @@ Two problems remain open: who guarantees the verification rules themselves (Spec
 - [METR, Q4 2026 Capability Update (2026)](https://metr.org/blog/2026-11-20-q4-2026-capability-update)
 - [Green, The Flaws of Policies Requiring Human Oversight (2022)](https://arxiv.org/pdf/2109.05067v3)
 - [Dell'Acqua et al., Navigating the Jagged Technological Frontier](https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf)
+
+### Open-source projects (GitHub stars as of 2026-12-07)
+
+- [github/spec-kit: spec-driven development toolkit (★154k)](https://github.com/github/spec-kit)
+- [obra/superpowers: agentic development methodology and skills (★334k)](https://github.com/obra/superpowers)
+- [Fission-AI/OpenSpec: proposal → apply → archive spec workflow (★77k)](https://github.com/Fission-AI/OpenSpec)
+- [cursor/plugins/pstack: poteto's agent engineering workflow skills (host repo ★22k)](https://github.com/cursor/plugins/tree/main/pstack)
+- [DietrichGebert/ponytail: write only the code the task needs (★206k)](https://github.com/DietrichGebert/ponytail)
+- [stablyai/orca: parallel multi-agent workbench (★160k)](https://github.com/stablyai/orca)
+- [alibaba/open-code-review: deterministic pipeline + agent code review CLI (★58k)](https://github.com/alibaba/open-code-review)
+- [cloudflare/security-audit-skill: security audit skill with independently verified findings (★83k)](https://github.com/cloudflare/security-audit-skill)
+- [The-PR-Agent/pr-agent: open-source PR reviewer (★17k)](https://github.com/The-PR-Agent/pr-agent)
+- [reviewdog/reviewdog: posts analyzer results scoped to the diff (★9.8k)](https://github.com/reviewdog/reviewdog)
+- [promptfoo/promptfoo: prompt/agent testing and red teaming (★28k)](https://github.com/promptfoo/promptfoo)
+- [confident-ai/deepeval: LLM evaluation framework (★20k)](https://github.com/confident-ai/deepeval)
+- [UKGovernmentBEIS/inspect_ai: UK AISI's LLM evaluation framework (★3.4k)](https://github.com/UKGovernmentBEIS/inspect_ai)
+- [langfuse/langfuse: observability, evals, and human annotation (★38k)](https://github.com/langfuse/langfuse)
