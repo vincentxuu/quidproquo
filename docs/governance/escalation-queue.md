@@ -35,12 +35,11 @@
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
 | Q-034 | 課程標題 85 個既有問題（`--audit` 實測，原 138） |
 | Q-035 | 播放器仍在文末來源區 529 篇；Wang × Founders 那條（同號）人工耳聽未做，建議改號 |
-| Q-039 | `.astro/data-store.json` 仍 173MB，`pnpm dev` posts collection 為空的修復未找到 |
 | 內文 H1 | 實測 22 篇／74 處（`check-post-quality` 70 WARN），舊註解「177 篇」已過期 |
 
 ### 已結案
 
-Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
+Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
 
 ---
 
@@ -687,8 +686,10 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 - **使用者決定（2026-10-16）**：不發表這兩篇新稿。把草稿中 `zero-11` 沒有的內容整合進已發佈的 `zero-11-reports-and-expected-value`（中英各一；slug／`date`／檔名不動），草稿移出 `src/content/posts/` 到 `.work/bug-bounty-from-zero/retired/` **保留不刪**。整合範圍：一頁紙模板加「嚴重度」欄；新增「送出之後：分流狀態與聲望」節（HackerOne 開啟／結案狀態表，補上草稿漏掉的 `Pending Program Review`，聲望數字歸給 HackerOne Reputation 頁）與「讓自己少碰到重複的三個做法」；新增「交件前的自我檢查」（改用本文自己的欄位命名，不用草稿的英文字段名）；新增「系列流程圖」；兩版都加 `## 更新紀錄`；參考資料補 HackerOne Report States／Reputation 兩筆。驗證：`pnpm verify` 27 項全綠（含 `check:references`、`check:series-order`、`check:lang-parity`）。未 commit，待使用者看過 diff。
 - 接手第一步：無（結案）。日後若要重看被退的草稿，在 `.work/bug-bounty-from-zero/retired/`。
 
-## Q-039 `pnpm dev` 下 posts collection 為空，所有文章 404
-- 2026-12-06 體檢：仍開著 — `.astro/data-store.json` 仍 173MB，找不到針對「posts collection 為空」的修復 commit。
+## Q-039 ✅ 已結案（2026-12-06）：`pnpm dev` 下 posts collection 為空，所有文章 404
+- 結案（2026-12-06）：先前體檢誤判為「找不到修復 commit」——實際已由 commit `e84610198`／`07aae46f0` 修好：`astro.config.mjs` 的 `dev-content-store-chunks` integration 在 `command === 'dev'` 時把 `experimental.collectionStorage` 設為 `{ type: 'chunked', chunkSize: 1MB }`，避開單一 181MB `data-store.json` 的載入問題（舊檔仍在 `.astro/`，但 dev 讀的是 `.astro/data-store/` 的 chunk，不再受影響）。
+- 實測（2026-12-06，Node v25.6.1）：`ASTRO_DEV_BACKGROUND=0 npx astro dev --port 4417` → `astro ready in 21752 ms`、`Synced content`、無「collection 為空」錯誤；HTTP `/`＝200、`/posts/learning/2026-10-10-agency-ai-shadowing`＝200、`/posts/ai/2026-12-06-human-bottleneck-ai`＝200。
+- 2026-12-06 體檢（已更正）：仍開著 — `.astro/data-store.json` 仍 173MB，找不到針對「posts collection 為空」的修復 commit。
 - 登錄：2026-10-16（來源：Dan Koe 跟讀區補完 session，想在本機看渲染時發現）
 - 現象：`astro dev` 啟動後 `[content] Synced content`，接著 `The collection "posts" does not exist or is empty`，所有 `/posts/...` 回 404（含舊文 `learning/2026-10-10-agency-ai-shadowing`）。另一個 session 在主目錄開的 dev server（:4321）也一樣。
 - 觀測：`.astro/data-store.json` 約 310MB（乾淨 worktree 從零 sync 也是）。推測是資料存放區太大，dev 端載入失敗後靜默變空；未驗證根因。
