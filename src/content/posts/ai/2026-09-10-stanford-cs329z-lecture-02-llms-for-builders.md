@@ -111,7 +111,7 @@ Prefill 先處理輸入，decode 再逐步產生輸出。圖中保留下來的 k
 
 <a href="https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=160" data-slide-page="160">投影片第 160–176 頁</a>
 
-最後把 system prompt、歷史、記憶、工具結果與附件列成同一份 context 預算。重點包括避免肥大、按需檢索、盡量維持可重用的前綴、用 eval 比較取捨，以及 compaction 時保存關鍵限制。Recursive LM 是另一種把大量材料放在外部、按需操作的課堂方向。結尾回顧全課並銜接 RAG。
+最後把 system prompt、歷史、記憶、工具結果與附件列成同一份 context 預算。重點包括避免肥大、按需檢索、盡量維持可重用的前綴、用 eval 比較取捨，以及 compaction 時保存關鍵限制。Recursive LM 是另一種把大量資料放在外部、按需操作的課堂方向。結尾回顧全課並銜接 RAG。
 
 自測時先保存完整事件，再製作送入模型的精簡版本。檢查任務目標、未完成步驟與使用者禁止事項是否還在。這讓「減少 token」有明確的驗收條件，也銜接下面 Anthropic 的延伸閱讀。
 

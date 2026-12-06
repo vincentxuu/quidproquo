@@ -20,7 +20,7 @@ draft: false
 
 Stanford CS329Z 第一堂的三份讀物，從不同角度談同一件事：模型之外的流程，如何改變 AI 的實際表現？BAIR 提出系統設計的問題；Andrew Ng 整理可迭代的工作模式；Si 等人則把研究構想交給程式與 GPU 實驗檢驗。下文先介紹投影片的主線，再逐篇深讀，也分清觀點文章與實驗論文的證據差別。
 
-| 材料 | 課程角色 | 閱讀重點 |
+| 教材 | 課程角色 | 閱讀重點 |
 |---|---|---|
 | [Lecture 01：Intro to Agentic Systems](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) | 第一堂投影片，9/23 | Agent 歷史、模型／推理／記憶／工具／環境，以及 system、data、evals 的工程問題 |
 | [Zaharia 等人：Compound AI Systems](https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/) | 本堂指定閱讀 | 為什麼要把整套系統當成改善單位 |
@@ -541,6 +541,6 @@ BAIR 讓我們把改善單位放到整套系統；Ng 提供改變工作方式的
 - [Zaharia 等人，The Shift from Models to Compound AI Systems，BAIR Blog，2024](https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/)：第一份讀物的完整論證與案例。
 - [Andrew Ng，Agentic Design Patterns Part 1，The Batch，2024](https://www.deeplearning.ai/the-batch/how-agents-can-improve-llm-performance/)：四種模式、寫作流程與跨研究 HumanEval 比較。
 - [Si 等人，Towards Execution-Grounded Automated AI Research，2026](https://arxiv.org/html/2601.14525)：§2 執行器與環境、§4 搜尋、§5 RL 動態、§8 限制；[公開環境與軌跡](https://github.com/NoviScl/Automated-AI-Researcher)。
-- [Lecture 01：Intro to Agentic Systems](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)、[官方課表](https://cs329z.stanford.edu/)與[Logistics](https://cs329z.stanford.edu/logistics.html)：課程材料角色、作業時程與錄影取得方式。
+- [Lecture 01：Intro to Agentic Systems](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)、[官方課表](https://cs329z.stanford.edu/)與[Logistics](https://cs329z.stanford.edu/logistics.html)：教材角色、作業時程與錄影取得方式。
 - [官方 HW1 handout 與 starter](https://github.com/cs329z/assignment1-harness)：後續作業要求。
 - 站內：[CS329Z 課程總覽](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)、[第 2 堂：LLMs for Builders](/posts/ai/2026-09-10-stanford-cs329z-lecture-02-llms-for-builders)、[第 3 堂：RAG](/posts/ai/2026-09-10-stanford-cs329z-lecture-03-rag)。
