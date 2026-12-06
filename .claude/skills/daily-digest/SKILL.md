@@ -26,7 +26,7 @@ description: "Index and shared rules for the quidproquo.cc/daily routines; each 
 | K | `daily-digest-report` | 每日 Stage 3 | 日報彙整組裝 |
 | L | `daily-digest-weekly` | 每週五 | 週回顧 + Watchlist 建議 |
 | M | `daily-digest-region` | 每週五 | 區域焦點 |
-| — | `daily-digest-monthly` | 每月，手動（尚未排程） | 月報：月對月指標、判斷回顧、更正、下月驗證 |
+| — | `daily-digest-monthly` | 每月 2 日 22:00 台北 | 月報：月對月指標、判斷回顧、更正、下月驗證 |
 
 ## Routine 排程（台灣時間）
 
