@@ -247,6 +247,7 @@ max_results: 5 each
 
 - `crossValidated: true` 的條件：除了主來源之外，至少 1 個 A 或 B 級來源，且這個來源不是轉述主來源（同一篇新聞稿的轉載不算）。
 - `crossValidationSources` 只放 A／B 級。C 級、社群一律不放。
+- **模型發佈、框架發佈、價格變動**（`model-release`／`framework-release`／`pricing-change`）：發佈方就是 `companies` 裡的公司，`sourceUrl` 必須是它自己的網域（官方部落格、文件、價格頁、GitHub release、Hugging Face 頁面），對照表在 `scripts/config/official-domains.json`。官方頁找不到就是還沒正式發佈，不收或改成其他類別並在 summary 寫明消息來源。表裡沒有的公司不檢查；新增網域要確認真的是該公司所有，同一個 commit 送出。
 - 名單沒列到的來源由你判斷，判不出來就當 C。看到新的 C 級來源，加進 `news-source-tiers.json` 的 `c` 陣列，同一個 commit 送出。
 
 **比對參考源**（Step 7 寫完 JSON 之後跑）：

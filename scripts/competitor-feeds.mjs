@@ -22,6 +22,9 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = join(ROOT, '.work/competitor-feeds');
 const FEEDS_CONFIG = join(ROOT, 'scripts/config/competitor-feeds.json');
 const TIERS_CONFIG = join(ROOT, 'scripts/config/news-source-tiers.json');
+const OFFICIAL_CONFIG = join(ROOT, 'scripts/config/official-domains.json');
+/** 這幾類的發佈方就是 companies 裡的公司，主來源必須是它自己的網域。廠商動態、工具、開源常由第三方發佈或媒體報導，不套用。 */
+export const OFFICIAL_SOURCE_CATEGORIES = new Set(['model-release', 'framework-release', 'pricing-change']);
 const SIGNALS_DIR = join(ROOT, 'src/data/daily-signals');
 const UA = 'Mozilla/5.0 (compatible; quidproquo-feed-reader/1.0)';
 
@@ -193,9 +196,25 @@ export function clusterUnmatched(items) {
 
 const bare = x => String(x ?? '').toLowerCase().replace(/^www\./, '').replace(/(\.|-)(com|net|org|io|ai|co|info|news|app)(\.[a-z]{2})?$/, '');
 
-export function loadTiers(path = TIERS_CONFIG) {
+export function loadTiers(path = TIERS_CONFIG, officialPath = OFFICIAL_CONFIG) {
   const t = JSON.parse(readFileSync(path, 'utf8'));
-  return { community: new Set(t.community.map(bare)), c: new Set(t.c.map(bare)) };
+  const official = existsSync(officialPath)
+    ? new Map(Object.entries(JSON.parse(readFileSync(officialPath, 'utf8'))).filter(([k]) => !k.startsWith('$')))
+    : new Map();
+  return { community: new Set(t.community.map(bare)), c: new Set(t.c.map(bare)), official };
+}
+
+/** 網址是不是在官方網域清單內：子網域算；'github.com/org' 形式比對第一層路徑。 */
+export function isOfficialUrl(url, domains) {
+  let u;
+  try { u = new URL(url); } catch { return false; }
+  const host = u.hostname.toLowerCase().replace(/^www\./, '');
+  const org = u.pathname.split('/').filter(Boolean)[0]?.toLowerCase() ?? '';
+  return domains.some(d => {
+    const [dh, dorg] = d.toLowerCase().split('/');
+    if (dorg) return host === dh && org === dorg;
+    return host === dh || host.endsWith(`.${dh}`);
+  });
 }
 
 /** 來源簡稱或網址 → 'community' | 'C' | ''。容許 benchlm／benchlm.ai／investing-com，以及 instagram-帳號 這類「平台-帳號」寫法。 */
@@ -214,6 +233,10 @@ export function checkSources(signals, tiers) {
   for (const s of signals) {
     const mainTier = tierOf(s.source, tiers) || tierOf(s.sourceUrl, tiers);
     if (mainTier) problems.push({ id: s.id, kind: 'main-source', detail: `主來源 ${s.source} 是 ${mainTier}，要改找一手或有編輯台的報導`, title: s.title });
+    const known = (s.companies ?? []).filter(c => tiers.official?.has(c));
+    if (OFFICIAL_SOURCE_CATEGORIES.has(s.category) && known.length && !known.some(c => isOfficialUrl(s.sourceUrl, tiers.official.get(c)))) {
+      problems.push({ id: s.id, kind: 'non-official-release', detail: `${s.category} 的主來源要是 ${known.join('／')} 的官方網域（official-domains.json），目前是 ${s.source}`, title: s.title });
+    }
     if (!s.crossValidated) continue;
     const srcs = s.crossValidationSources ?? [];
     const bad = srcs.filter(x => tierOf(x, tiers));

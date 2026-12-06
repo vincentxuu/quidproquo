@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { checkSources, clusterUnmatched, matchSignal, normalizeUrl, parseFeed, parseOpenTrends, similarity, splitLinks, tierOf } from './competitor-feeds.mjs';
+import { checkSources, clusterUnmatched, isOfficialUrl, matchSignal, normalizeUrl, parseFeed, parseOpenTrends, similarity, splitLinks, tierOf } from './competitor-feeds.mjs';
 
 test('parseFeed reads RSS items and the first external link in description', () => {
   const xml = `<rss><channel>
@@ -85,4 +85,18 @@ test('checkSources flags C-tier main source and all-C corroboration', () => {
     { id: 's2', title: 't', source: 'openai-blog', sourceUrl: 'https://openai.com/x', crossValidated: true, crossValidationSources: ['techcrunch'] },
   ], tiers);
   assert.deepEqual(p.map(x => `${x.id}:${x.kind}`), ['s1:main-source', 's1:corroboration', 's1:false-crossvalidated']);
+});
+
+test('checkSources requires official domains for release categories only', () => {
+  const t = { ...tiers, official: new Map([['openai', ['openai.com', 'github.com/openai']]]) };
+  assert.equal(isOfficialUrl('https://www.openai.com/index/x', t.official.get('openai')), true);
+  assert.equal(isOfficialUrl('https://github.com/openai/openai-agents-python/releases', t.official.get('openai')), true);
+  assert.equal(isOfficialUrl('https://github.com/someone/openai-fork', t.official.get('openai')), false);
+  const p = checkSources([
+    { id: 'a', title: 't', source: 'freeanswers', sourceUrl: 'https://freeanswers.net/x', category: 'framework-release', companies: ['openai'] },
+    { id: 'b', title: 't', source: 'openai-github', sourceUrl: 'https://github.com/openai/x/releases', category: 'framework-release', companies: ['openai'] },
+    { id: 'c', title: 't', source: 'reuters', sourceUrl: 'https://reuters.com/x', category: 'vendor-update', companies: ['openai'] },
+    { id: 'd', title: 't', source: 'the-decoder', sourceUrl: 'https://the-decoder.com/x', category: 'model-release', companies: ['unknown-co'] },
+  ], t);
+  assert.deepEqual(p.map(x => `${x.id}:${x.kind}`), ['a:non-official-release']);
 });

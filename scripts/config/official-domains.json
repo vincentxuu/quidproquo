@@ -1,0 +1,164 @@
+{
+  "$comment": "發佈類 signals 的主來源必須是發佈方自己的網域（competitor-feeds.mjs check-sources 的 non-official-release）。鍵是 agent-watchlist.json 的 slug；子網域自動算進去；github.com/<org>、huggingface.co/<org> 寫成 'github.com/org'。沒列的公司不檢查。新增要確認網域真的是該公司所有。",
+  "openai": [
+    "openai.com",
+    "chatgpt.com",
+    "github.com/openai",
+    "huggingface.co/openai"
+  ],
+  "google": [
+    "blog.google",
+    "research.google",
+    "google.com",
+    "deepmind.google",
+    "ai.google.dev",
+    "googleblog.com",
+    "github.com/google",
+    "github.com/google-deepmind",
+    "huggingface.co/google",
+    "android.com"
+  ],
+  "anthropic": [
+    "anthropic.com",
+    "claude.com",
+    "claude.ai",
+    "github.com/anthropics"
+  ],
+  "amazon": [
+    "amazon.com",
+    "aboutamazon.com",
+    "amazon.science",
+    "github.com/aws",
+    "github.com/awslabs",
+    "huggingface.co/amazon"
+  ],
+  "nvidia": [
+    "nvidia.com",
+    "github.com/nvidia",
+    "huggingface.co/nvidia"
+  ],
+  "alibaba-qwen": [
+    "qwen.ai",
+    "qwenlm.github.io",
+    "alibabacloud.com",
+    "alibabagroup.com",
+    "alizila.com",
+    "aliyun.com",
+    "github.com/qwenlm",
+    "huggingface.co/qwen",
+    "modelscope.cn"
+  ],
+  "microsoft": [
+    "microsoft.com",
+    "github.blog",
+    "github.com/microsoft",
+    "huggingface.co/microsoft"
+  ],
+  "meta": [
+    "meta.com",
+    "fb.com",
+    "github.com/meta-llama",
+    "github.com/facebookresearch",
+    "huggingface.co/meta-llama"
+  ],
+  "ai2-allen-institute": [
+    "allenai.org",
+    "github.com/allenai",
+    "huggingface.co/allenai"
+  ],
+  "mastra": [
+    "mastra.ai",
+    "github.com/mastra-ai"
+  ],
+  "ibm": [
+    "ibm.com",
+    "github.com/ibm",
+    "huggingface.co/ibm-granite"
+  ],
+  "mistral": [
+    "mistral.ai",
+    "github.com/mistralai",
+    "huggingface.co/mistralai"
+  ],
+  "minimax": [
+    "minimax.io",
+    "minimaxi.com",
+    "github.com/minimax-ai",
+    "huggingface.co/minimaxai"
+  ],
+  "cognition-devin": [
+    "cognition.ai",
+    "cognition.com",
+    "devin.ai",
+    "windsurf.com"
+  ],
+  "sakana-ai": [
+    "sakana.ai",
+    "github.com/sakanaai",
+    "huggingface.co/sakanaai"
+  ],
+  "cloudflare": [
+    "cloudflare.com",
+    "github.com/cloudflare"
+  ],
+  "salesforce": [
+    "salesforce.com",
+    "github.com/salesforce",
+    "huggingface.co/salesforce"
+  ],
+  "langchain": [
+    "langchain.com",
+    "langchain.dev",
+    "github.com/langchain-ai"
+  ],
+  "sap": [
+    "sap.com",
+    "github.com/sap"
+  ],
+  "apple": [
+    "apple.com",
+    "github.com/apple",
+    "huggingface.co/apple"
+  ],
+  "cursor": [
+    "cursor.com"
+  ],
+  "servicenow": [
+    "servicenow.com"
+  ],
+  "xai": [
+    "x.ai",
+    "github.com/xai-org"
+  ],
+  "perplexity": [
+    "perplexity.ai"
+  ],
+  "cohere": [
+    "cohere.com",
+    "github.com/cohere-ai",
+    "huggingface.co/cohere"
+  ],
+  "elevenlabs": [
+    "elevenlabs.io"
+  ],
+  "zhipu": [
+    "zhipuai.cn",
+    "z.ai",
+    "bigmodel.cn",
+    "github.com/zai-org",
+    "huggingface.co/zai-org"
+  ],
+  "baidu": [
+    "baidu.com",
+    "github.com/baidu",
+    "huggingface.co/baidu"
+  ],
+  "openrouter": [
+    "openrouter.ai"
+  ],
+  "v0-vercel": [
+    "vercel.com",
+    "v0.dev",
+    "v0.app"
+  ]
+}
