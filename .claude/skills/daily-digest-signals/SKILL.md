@@ -43,6 +43,7 @@ echo "${TODAY}: $(jq -r '[.signals[].sourceUrl] | join(", ")' src/data/daily-sig
 # Step 10: 提交（含 push 失敗 retry）
 git add src/data/daily-signals/${TODAY}.json src/data/daily-signals/seen-signal-urls.txt
 git add .work/competitor-feeds/${TODAY}.jsonl .work/competitor-feeds/${TODAY}.status.json .work/competitor-feeds/${TODAY}.compare.md 2>/dev/null || true
+git add .work/source-dates/${TODAY}.json 2>/dev/null || true
 [ -f ".work/daily-log/${TODAY}/daily-digest-signals.md" ] && git add ".work/daily-log/${TODAY}/daily-digest-signals.md"
 git commit -m "chore(daily): signals ${TODAY}"
 git push origin main || { git pull --rebase origin main && git push origin main; }
@@ -263,7 +264,21 @@ node scripts/competitor-feeds.mjs check-sources --date "${TODAY}"  # 列出 C �
 
 參考源只用來發現漏報和觸發重查，**永遠不當事實來源，也不算佐證**：它們彼此轉載，十家都寫一樣也不代表是真的。比對只看網址和標題用詞，跨語言同一事件常比不到，「無命中」不代表錯。
 
-改完 JSON 重跑 `check-sources`，要 0 問題才進 Step 8。快照若因網路全失敗（`.status.json` 全部 `ok: false`），跳過比對、照舊做來源分級，並在 daily-log 記 `toolDegradation: competitor-feeds 全部無法連線`。
+**對照原文日期**（同樣在 Step 7 寫完 JSON 之後跑）：
+
+```bash
+node scripts/source-dates.mjs check --date "${TODAY}"   # 寫 .work/source-dates/${TODAY}.json
+```
+
+腳本打開每則的 `sourceUrl`，從頁面 metadata（JSON-LD `datePublished`、`article:published_time`、`<time datetime>`）讀發佈日期，和 `publishedDate` 對照。日期以腳本讀到的為準，不要自己從內文猜：
+
+| 狀態 | 處理 |
+|---|---|
+| `mismatch`（差超過 1 天） | 打開頁面確認讀到的是這篇文章本身的日期（不是側欄別篇），確認後把 `publishedDate` 改成頁面日期、`dateConfidence: "verified"` |
+| `stale`（頁面比今天早 7 天以上） | 舊聞，移除。例外：頁面是持續更新的頁面（價格頁、排行榜），而且內容裡寫得出這次變動的日期，才保留並寫進 summary |
+| `not-found`／`fetch-failed` | 頁面上看得到明確日期才 `verified`，否則 `unverified`；不要把報導日、抓取日當事件日 |
+
+改完 JSON 重跑 `check-sources` 和 `source-dates`：`check-sources` 要 0 問題，`source-dates` 不能有 `mismatch` 或 `stale`，才進 Step 8。快照若因網路全失敗（`.status.json` 全部 `ok: false`），跳過比對、照舊做來源分級，並在 daily-log 記 `toolDegradation: competitor-feeds 全部無法連線`。
 
 ### Step 6f：決定最終數量
 
@@ -350,6 +365,7 @@ node -e "const cats=new Set(['vendor-update','model-release','pricing-change','b
 
 額外人工檢查：
 - [ ] `node scripts/competitor-feeds.mjs check-sources --date "${TODAY}"` 0 問題
+- [ ] `node scripts/source-dates.mjs check --date "${TODAY}"` 沒有 `mismatch`、`stale`
 - [ ] `compare.md` 的「先重查」逐則處理過，「漏報候選」逐條看過
 - [ ] 社群來源（HN/Reddit）不算獨立來源做交叉驗證
 - [ ] 中文來源涉及具體數字的信號，已嘗試用英文來源交叉驗證
