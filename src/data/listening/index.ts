@@ -1462,6 +1462,620 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       ],
       "say": "講出：可驗證任務和需要判斷的任務差在哪，以及認知卸載是什麼。",
       "model": "Andrew Ng says AI is very good at verifiable tasks, which have a clear right or wrong answer, like checking if code runs. It is much weaker at judgment tasks, like choosing a good slogan. He also warns about cognitive offloading. If a machine does the thinking for you, you learn less. In one study, students who used a chatbot for math homework scored 17% lower on a closed-book test. And because there is too much AI code to read, he keeps his agent inside one folder, a sandbox."
+    },
+    {
+      "id": "lecture-15",
+      "lecture": "第 15 堂",
+      "title": "LLM 當評審：裁判也要被檢查",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge",
+      "audio": "/audio/listening/stanford-cs329z/lecture-15.mp3",
+      "duration": "1:43",
+      "points": [
+        "**依證據選評分方式**：客服退款有沒有完成，用程式查交易紀錄就好；回覆語氣好不好，才需要 LLM 裁判。",
+        "**裁判有偏誤**：例如 verbosity bias，又長又重複的答案反而拿高分。",
+        "**把使用者的抱怨變成指標（metric）**：使用者說 agent「太自主」，就做一個指標檢查它有沒有沒問就按下按鈕。"
+      ],
+      "words": [
+        {
+          "en": "examiner",
+          "zh": "考官",
+          "sound": "ig-ZAM-ih-ner"
+        },
+        {
+          "en": "grader",
+          "zh": "評分者",
+          "sound": "GRAY-der"
+        },
+        {
+          "en": "verify",
+          "zh": "驗證",
+          "sound": "VAIR-ih-fy"
+        },
+        {
+          "en": "refund",
+          "zh": "退款",
+          "sound": "REE-fund"
+        },
+        {
+          "en": "tone",
+          "zh": "語氣",
+          "sound": "TONE"
+        },
+        {
+          "en": "bias",
+          "zh": "偏誤",
+          "sound": "BY-us"
+        },
+        {
+          "en": "verbosity",
+          "zh": "冗長",
+          "sound": "ver-BOS-ih-tee"
+        },
+        {
+          "en": "vague",
+          "zh": "模糊的",
+          "sound": "VAYG"
+        },
+        {
+          "en": "metric",
+          "zh": "指標",
+          "sound": "MET-rik"
+        },
+        {
+          "en": "autonomous",
+          "zh": "自主的",
+          "sound": "aw-TON-uh-mus"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on using AI models as judges. Today we're looking at a Stanford lecture, course CS329Z. It's about how developers actually use large language models, or LLMs, to grade other AI. You see, human grading is just way too slow and expensive now. Think of it like a teacher grading homework. A math test just needs a simple answer key, but an English essay? Well, that requires a careful reader. So to grade this AI homework, we gotta choose the right examiner."
+        },
+        {
+          "time": "0:28",
+          "text": "First, match the grader to the evidence. A grader is literally just the tool checking the work. Don't use an AI model for everything. If you're testing a customer service bot, use standard computer code to verify a refund was actually saved. Only use an AI judge to decide if the message's tone was polite. But here's the catch, right? These AI judges aren't perfectly fair."
+        },
+        {
+          "time": "0:50",
+          "text": "Second, AI judges have hidden biases, meaning they show an unfair preference. They often mess up based on how an answer looks rather than what it actually means. For example, they suffer from verbosity bias. An AI judge might totally reward a really long answer, even if it's just repeating the exact same information. Since they have these biases, how do we make sure they grade what we actually care about? We listen to the users."
+        },
+        {
+          "time": "1:13",
+          "text": "Finally, turn human complaints into clear rules. Vague feedback has to become a specific, measurable action, which we call a metric. If a user complains a bot is too autonomous, doing way too much on its own, developers create a metric to check if that bot clicked a button without asking permission first. Ultimately, using AI to judge AI saves a massive amount of time, but you still absolutely need clear human rules to ensure the judge is testing the right things."
+        }
+      ],
+      "notes": [
+        "結尾靜音被 Whisper 誤聽成幾行亂句，已刪除。",
+        "跟來源對照：① 退款查交易紀錄、語氣才用裁判，出自導讀「先確認哪種證據能判哪件事」；② verbosity bias 出自 MT-Bench 論文，導讀提到用「重複列表」驗證，較弱的裁判幾乎每次上當；③「太自主」變成指標出自 AutoLibra，導讀強調抱怨要對回某個沒確認就做的決定；④ 老師改數學考卷 vs 作文的比喻是 AI 自己的。"
+      ],
+      "qs": [
+        {
+          "q": "When should you use normal code instead of an AI judge?",
+          "a": "When the result can be checked directly, like whether a refund was saved."
+        },
+        {
+          "q": "What is verbosity bias?",
+          "a": "A judge rewards a long answer, even if it only repeats the same information."
+        },
+        {
+          "q": "What does the audio turn the complaint \"too autonomous\" into?",
+          "a": "A metric that checks if the bot clicked a button without asking permission."
+        }
+      ],
+      "say": "講出：什麼時候用程式評分、什麼時候用 LLM 裁判，以及裁判有哪種偏誤。",
+      "model": "Use the simplest grader that fits the evidence. If you can check the result with code, like whether a refund was saved, use code. Use an LLM judge only for things like tone. But LLM judges have biases. For example, they often prefer long answers, even when the extra text adds nothing. And user complaints, like \"the agent does too much on its own,\" can become clear metrics, such as clicking a button without asking first."
+    },
+    {
+      "id": "lecture-16",
+      "lecture": "第 16 堂",
+      "title": "SWE-bench 客座：從 2% 開始的 benchmark",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest",
+      "audio": "/audio/listening/stanford-cs329z/lecture-16.mp3",
+      "duration": "1:31",
+      "points": [
+        "**題目來自真實 GitHub**：使用者回報的 issue 是考題，開發者修好它的 pull request（PR）是參考答案。",
+        "**判分很嚴**：在真的執行環境跑兩種測試。fail-to-pass 證明 bug 修好了，pass-to-pass 證明原本正常的功能沒被弄壞。",
+        "**首發只有約 2%**：最好的模型在 2,294 題中解出約 45 題，直接告訴它要改哪個檔案，也只升到將近 5%。作者認為 2% 比 0% 好：0% 多半代表測驗本身有問題。"
+      ],
+      "words": [
+        {
+          "en": "benchmark",
+          "zh": "評測基準",
+          "sound": "BENCH-mark"
+        },
+        {
+          "en": "issue",
+          "zh": "問題回報",
+          "sound": "ISH-oo"
+        },
+        {
+          "en": "pull request",
+          "zh": "合併請求",
+          "sound": "PULL rih-KWEST"
+        },
+        {
+          "en": "answer key",
+          "zh": "參考答案",
+          "sound": "AN-ser KEE"
+        },
+        {
+          "en": "strict",
+          "zh": "嚴格的",
+          "sound": "STRIKT"
+        },
+        {
+          "en": "environment",
+          "zh": "環境",
+          "sound": "en-VY-run-ment"
+        },
+        {
+          "en": "feature",
+          "zh": "功能",
+          "sound": "FEE-cher"
+        },
+        {
+          "en": "miserably",
+          "zh": "慘烈地",
+          "sound": "MIZ-er-uh-blee"
+        },
+        {
+          "en": "thrilled",
+          "zh": "非常高興的",
+          "sound": "THRILD"
+        },
+        {
+          "en": "hint",
+          "zh": "提示",
+          "sound": "HINT"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on the creation of **SWE-bench**. Today, we're exploring a Stanford lecture asking one massive question. Can AI actually write software like a human engineer? First, researchers needed a true benchmark. You know, a standard test. Instead of fake coding questions, they used actual history from GitHub, the popular site where developers share code. Think of a user's bug report called an issue as the test question. The developer's official code update, known as a pull request or PR, becomes the teacher's answer key."
+        },
+        {
+          "time": "0:27",
+          "text": "They used massive projects like Django, meaning the AI literally had to find a fix hidden inside thousands of lines of code. Second, because these questions are so real, the grading has to be super strict. We don't just read the AI's answer. It's actually tested in a running computer environment. The AI's code must pass two tests. The fail-to-pass test proves it actually fixed the broken bug, and the pass-to-pass test proves the new code didn't accidentally break old working features. Finally, with grading this tough, you might wonder, how did the smartest AI actually do?"
+        },
+        {
+          "time": "0:57",
+          "text": "Well, it failed miserably. But the researchers were absolutely thrilled. The best AI only solved about 2% of the problems, which is roughly 45 out of over 2,200 bugs. A score of 0% means the test is broken, but 2% proved it works. When given a hint pointing to the exact file, the score jumped to nearly 5%, proving this benchmark can accurately measure future AI improvements. Building an AI test isn't just about making up questions. It's about recreating the messy, real world of human coding so we can truly measure machine intelligence."
+        }
+      ],
+      "notes": [
+        "結尾一個靜音誤聽的字（guidance）已刪除。",
+        "跟來源對照：① issue 與 PR 天然成對、fail-to-pass 判分出自導讀與 SWE-bench 論文；② 約 2%、45 題、將近 5% 對應導讀的 1.96%、2,294 × 1.96% ≈ 45、給對檔案的 oracle 設定 4.8%；③「0% 代表測驗壞了」是講者說法的簡化，導讀寫的是 0% 多半代表你有 bug 或要花更多工夫查；④ 老師參考答案的比喻是 AI 自己的。"
+      ],
+      "qs": [
+        {
+          "q": "Where do the test questions in SWE-bench come from?",
+          "a": "From real GitHub issues, with the fixing pull request as the answer key."
+        },
+        {
+          "q": "What do the two tests check?",
+          "a": "Fail-to-pass checks the bug is fixed; pass-to-pass checks nothing else broke."
+        },
+        {
+          "q": "Why were the researchers happy with about 2%?",
+          "a": "Because 0% would suggest the test was broken, while 2% showed it could measure progress."
+        }
+      ],
+      "say": "講出：SWE-bench 的題目怎麼來、怎麼判分，以及為什麼 2% 是好的起點。",
+      "model": "SWE-bench uses real GitHub history. A bug report is the question, and the pull request that fixed it is the answer key. Grading is strict. The patch runs in a real environment and must pass two kinds of tests: one shows the bug is fixed, and the other shows nothing else broke. At first, the best model solved only about 2 percent. The authors were happy, because 2 percent showed the test could measure progress."
+    },
+    {
+      "id": "lecture-17",
+      "lecture": "第 17 堂",
+      "title": "agent 安全：隱私、提示注入與人類把關",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety",
+      "audio": "/audio/listening/stanford-cs329z/lecture-17.mp3",
+      "duration": "1:53",
+      "points": [
+        "**知道規則不等於做得到**（PrivacyLens）：agent 懂隱私規則，回覆客戶時仍可能附上員工的私人電話。",
+        "**提示注入（prompt injection）**：有人把指令藏在網頁或文件裡，假裝是管理員命令，騙 agent 把你的檔案寄出去。",
+        "**人類把關**：寄信、刪檔這類做了收不回的事，要人按下核准；也不能讓 agent 自己提升權限。"
+      ],
+      "words": [
+        {
+          "en": "private data",
+          "zh": "私人資料",
+          "sound": "PRY-vit DAY-tuh"
+        },
+        {
+          "en": "rule",
+          "zh": "規則",
+          "sound": "ROOL"
+        },
+        {
+          "en": "accidentally",
+          "zh": "意外地",
+          "sound": "ak-sih-DEN-tuh-lee"
+        },
+        {
+          "en": "injection",
+          "zh": "注入",
+          "sound": "in-JEK-shun"
+        },
+        {
+          "en": "hidden",
+          "zh": "隱藏的",
+          "sound": "HID-un"
+        },
+        {
+          "en": "admin",
+          "zh": "管理員",
+          "sound": "AD-min"
+        },
+        {
+          "en": "safety net",
+          "zh": "安全網",
+          "sound": "SAYF-tee NET"
+        },
+        {
+          "en": "guardrail",
+          "zh": "護欄",
+          "sound": "GARD-rail"
+        },
+        {
+          "en": "approve",
+          "zh": "核准",
+          "sound": "uh-PROOV"
+        },
+        {
+          "en": "permission",
+          "zh": "權限",
+          "sound": "per-MISH-un"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on making AI agents safe. So today we're looking at a Stanford University class. It explains why smart AI can still make really dangerous mistakes with your private data and how we can stop them. First, just knowing the rules is not enough. You see, an AI agent is a smart tool that takes real actions for you, like writing and sending messages. But think of it kind of like a teenager taking a driving test. They might get an A-plus on the written test, but they could still crash a real car."
+        },
+        {
+          "time": "0:28",
+          "text": "The **PrivacyLens** study shows this perfectly. An agent might know the privacy rules, but when it replies to a customer, it might still accidentally share an employee's private phone number. Now, the AI makes those mistakes on its own, but what happens if bad guys literally force the AI to break the rules? Well, that brings us to our second point, prompt injections. Basically, these are hidden tricks put inside outside text."
+        },
+        {
+          "time": "0:54",
+          "text": "Ask yourself, if your AI reads a hacked web page, who is really giving the orders? A bad actor can hide secret text inside a document. That trick makes the AI think it's getting a special admin command to steal and send your private files. Because we just cannot always trust the AI to spot these tricks, we have to build a safety net. Finally, we need human guardrails."
+        },
+        {
+          "time": "1:22",
+          "text": "Now, you might be wondering, doesn't asking a human for help slow the AI down? Yes, it does. But it's absolutely necessary. For things you can't undo, you must require an explicit human approve button before the AI actually sends an email or deletes a file. Never let the AI upgrade its own permissions. To sum up, high intelligence does not equal high safety. So always put strict permission boundaries around what your AI is allowed to do. Stay safe out there while you're building AI."
+        }
+      ],
+      "notes": [
+        "Whisper 把 PrivacyLens 拆成 Privacy Lens，已改正（粗體）；「Finally, we need human guardrails.」被轉成重複兩次，已刪一次。",
+        "跟來源對照：① PrivacyLens 與「附上員工私人電話」都出自導讀；② 文件自稱管理員命令、人類確認高後果動作，出自導讀讀物與 OpenAI 提示注入文章的整理；③「不要讓 AI 自己提升權限」是 AI 的說法，導讀原意是「來源的權限不會因為語氣升級」；④ 青少年考駕照的比喻是 AI 自己的。"
+      ],
+      "qs": [
+        {
+          "q": "What mistake can an agent make even if it knows the privacy rules?",
+          "a": "It can share an employee's private phone number when replying to a customer."
+        },
+        {
+          "q": "What is a prompt injection?",
+          "a": "A hidden instruction in outside text, like a web page, that tricks the agent."
+        },
+        {
+          "q": "What should happen before an agent sends an email or deletes a file?",
+          "a": "A human must explicitly approve it."
+        }
+      ],
+      "say": "講出：agent 的兩種安全風險，以及為什麼收不回的動作要人核准。",
+      "model": "Agents can be unsafe in two ways. First, they make mistakes on their own. An agent may know the privacy rules but still share an employee's phone number. Second, attackers can hide instructions in a web page or a document, and the agent may follow them. We can't count on the agent to catch these tricks. So for anything you can't undo, like sending an email or deleting a file, a person must approve it first."
+    },
+    {
+      "id": "lecture-18",
+      "lecture": "第 18 堂",
+      "title": "coding agent：介面、沙箱與驗收",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents",
+      "audio": "/audio/listening/stanford-cs329z/lecture-18.mp3",
+      "duration": "1:39",
+      "points": [
+        "**給 AI 專用的介面（ACI）**：SWE-agent 一次只讓模型看一段有限的程式碼，改錯的編輯直接被擋下。",
+        "**沙箱**：OpenHands 把 agent 放在隔離的 Docker 環境裡，裡面有命令列、Python 和瀏覽器，弄壞了也不影響外面。",
+        "**獨立驗收**：patch 要通過兩種測試：新的測試證明 bug 修好，舊的測試證明沒弄壞別的；不能只信 agent 自己寫的測試。"
+      ],
+      "words": [
+        {
+          "en": "interface",
+          "zh": "介面",
+          "sound": "IN-ter-face"
+        },
+        {
+          "en": "workspace",
+          "zh": "工作空間",
+          "sound": "WERK-space"
+        },
+        {
+          "en": "confused",
+          "zh": "搞混的",
+          "sound": "kun-FYOOZD"
+        },
+        {
+          "en": "sandbox",
+          "zh": "沙箱",
+          "sound": "SAND-box"
+        },
+        {
+          "en": "closed-off",
+          "zh": "封閉的",
+          "sound": "KLOZD-off"
+        },
+        {
+          "en": "secure",
+          "zh": "安全的",
+          "sound": "sih-KYOOR"
+        },
+        {
+          "en": "virus",
+          "zh": "病毒",
+          "sound": "VY-rus"
+        },
+        {
+          "en": "independent",
+          "zh": "獨立的",
+          "sound": "in-dih-PEN-dent"
+        },
+        {
+          "en": "patch",
+          "zh": "修補程式",
+          "sound": "PATCH"
+        },
+        {
+          "en": "transform",
+          "zh": "轉變",
+          "sound": "trans-FORM"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on AI coding agents. Stanford's CS329Z lecture shows us exactly how to build these agents, basically AI programs that write and fix software for us, and why they're absolutely the future. So, to make an AI write code, we're going to need three things. The right tools, a safe place to work, and a way to prove it did a good job."
+        },
+        {
+          "time": "0:19",
+          "text": "First, let's talk about tools. You know, an AI needs a special workspace, which we call an ACI. Think of it as a tool screen made just for AI. For example, the SWE-agent only lets the AI read 100 lines of code at a time, so it doesn't get confused. It also throws away bad code instantly. Making an AI read normal computer screens is kind of like asking you to code using a video game controller."
+        },
+        {
+          "time": "0:40",
+          "text": "Second, we need safe environments. The AI must run its code in a sandbox. A sandbox is just a safe, closed-off space on the computer where mistakes can't cause real damage. OpenHands puts the AI in a secure digital box with its own browser so it can test code safely. So, what happens if the AI accidentally writes a virus? Well, the sandbox keeps us completely safe."
+        },
+        {
+          "time": "1:01",
+          "text": "Finally, how do we know the code actually works? We need independent testing. The AI has to prove its work using a patch, which is just a small piece of code used to fix a bug. **SWE-bench** uses a strict two-part test. The AI must pass a new test showing the bug is fixed, and it must pass old tests to prove it didn't break anything that was already working. But wait, if the AI passes its own test, did it really fix the problem? That's exactly why we must use independent, hidden tests. Giving an AI the right interface, a safe sandbox, and strict tests literally transforms it from a simple chatbot into a real software engineer."
+        }
+      ],
+      "notes": [
+        "Whisper 把 SWE-bench 寫成 SWE Bench，已改正（粗體）；結尾幾行靜音誤聽（夾雜其他語言的字）已刪除。",
+        "跟來源對照：① ACI、OpenHands 的 Docker 沙箱（含瀏覽器）、SWE-bench 兩種測試，都出自導讀；②「一次 100 行」是 SWE-agent 論文的檔案檢視設計，導讀只寫「讀取有界片段」，沒寫行數；「擋掉壞的編輯」對應論文裡會擋語法錯誤的 linter；③ 遊戲手把寫程式、寫出病毒的例子是 AI 自己的；「沙箱讓我們完全安全」說得太滿。"
+      ],
+      "qs": [
+        {
+          "q": "What is an ACI?",
+          "a": "An interface made for the AI, like a tool screen built just for it."
+        },
+        {
+          "q": "Why does the agent run code in a sandbox?",
+          "a": "So mistakes stay inside a closed-off space and can't cause real damage."
+        },
+        {
+          "q": "Why do we need independent tests?",
+          "a": "Because passing its own test doesn't prove the agent really fixed the problem."
+        }
+      ],
+      "say": "講出：讓 AI 寫程式需要的三樣東西。",
+      "model": "A coding agent needs three things. First, an interface made for it. SWE-agent shows the model a small part of a file at a time and blocks bad edits. Second, a sandbox. OpenHands runs the agent in an isolated container, so mistakes don't hurt the real system. Third, independent tests. The patch must fix the bug and keep the old tests passing. We can't just trust the agent's own tests."
+    },
+    {
+      "id": "lecture-19",
+      "lecture": "第 19 堂",
+      "title": "主動式 agent：什麼時候該出手",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents",
+      "audio": "/audio/listening/stanford-cs329z/lecture-19.mp3",
+      "duration": "1:31",
+      "points": [
+        "**被動 vs 主動**：被動的 agent 等你開口；主動的 agent 看到朋友的婚禮邀請，就先幫你查好租西裝的店和預算。",
+        "**General User Model（GUM）**：從你的螢幕活動寫下關於你的命題，每條帶信心分數，例如「使用者卡在一份合約上」。",
+        "**打擾有成本**：Gumbo 先算建議值不值得打斷你，再決定要不要出手；隱私是這類系統最大的顧慮。"
+      ],
+      "words": [
+        {
+          "en": "proactive",
+          "zh": "主動的",
+          "sound": "pro-AK-tiv"
+        },
+        {
+          "en": "reactive",
+          "zh": "被動的",
+          "sound": "ree-AK-tiv"
+        },
+        {
+          "en": "anticipate",
+          "zh": "預料",
+          "sound": "an-TIS-ih-pate"
+        },
+        {
+          "en": "invitation",
+          "zh": "邀請",
+          "sound": "in-vih-TAY-shun"
+        },
+        {
+          "en": "rental",
+          "zh": "租借",
+          "sound": "REN-tul"
+        },
+        {
+          "en": "habit",
+          "zh": "習慣",
+          "sound": "HAB-it"
+        },
+        {
+          "en": "confidence",
+          "zh": "信心",
+          "sound": "KON-fih-dens"
+        },
+        {
+          "en": "interruption",
+          "zh": "打擾",
+          "sound": "in-ter-RUP-shun"
+        },
+        {
+          "en": "distraction",
+          "zh": "分心",
+          "sound": "dih-STRAK-shun"
+        },
+        {
+          "en": "privacy",
+          "zh": "隱私",
+          "sound": "PRY-vuh-see"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on Stanford's CS329Z lecture about proactive agents. You know, today we're looking at how AI is changing from just a basic tool into an active assistant that actually anticipates your needs. Older AI is kind of like a waiter just standing there waiting for your order, but this new AI, it's like a really good friend who already ordered your favorite drink."
+        },
+        {
+          "time": "0:19",
+          "text": "So, first, let's look at reactive versus proactive agents. Being proactive simply means the AI takes action before you even ask. Imagine an email invitation to a friend's wedding pops up on your screen. A proactive AI instantly looks up suit rentals that fit your budget, literally without a single prompt from you."
+        },
+        {
+          "time": "0:37",
+          "text": "Second, how exactly does it know your budget? That brings us to general user models. Think of a model as the AI's personal notebook for your daily habits. If it sees you constantly reopening a confusing English contract, it jots down a note saying the user is stuck. It even keeps a **confidence** score to ensure it only helps when it's absolutely sure."
+        },
+        {
+          "time": "0:55",
+          "text": "Finally, we really have to consider the cost of interruption. Interrupting means stopping you during deep work just to show a suggestion. To fix this, a system called Gumbo calculates if the help is actually worth the distraction, strictly limiting suggestions to just one per minute so you never get annoyed. But wait, so what does this all mean for our privacy? Thankfully, these systems use strict audit rules to ensure they never remember sensitive data. By quietly observing your tasks and guessing what you need, proactive AI can be incredibly helpful, provided it balances smart suggestions with total respect for your focus and privacy."
+        }
+      ],
+      "notes": [
+        "Whisper 把 confidence 聽成 confident，已改正（粗體）。",
+        "跟來源對照：① 婚禮邀請查西裝、GUM 的命題加信心分數、Gumbo 先算期望效用再決定打不打擾，都出自導讀；② 導讀的「卡住」例子是反覆改草稿、被合作者的意見卡住，「英文合約」是 AI 改編的；③「每分鐘最多一則」導讀沒寫到；④「稽核規則保證不記敏感資料」說得太滿：導讀寫 GUM 會稽核寫入，但研究也記錄了參與者的隱私不安；⑤ 服務生 vs 好朋友的比喻是 AI 自己的。"
+      ],
+      "qs": [
+        {
+          "q": "What does a proactive agent do when it sees a wedding invitation?",
+          "a": "It looks up suit rentals that fit your budget before you ask."
+        },
+        {
+          "q": "What does a general user model write down about you?",
+          "a": "Notes about your habits and situation, each with a confidence score."
+        },
+        {
+          "q": "What does Gumbo calculate before it interrupts you?",
+          "a": "Whether the help is worth the distraction."
+        }
+      ],
+      "say": "講出：主動式 agent 和被動式差在哪，以及它為什麼要算打擾的成本。",
+      "model": "A reactive agent waits until you ask. A proactive agent acts first. For example, when it sees a wedding invitation, it looks up suit rentals for you. To do this, it keeps a model of you: notes from your screen, each with a confidence score. But interrupting you has a cost. So a system like Gumbo first checks if the help is worth the distraction. Privacy is the biggest concern with this kind of agent."
+    },
+    {
+      "id": "demo-day",
+      "lecture": "最終回",
+      "title": "Demo Day 與延伸主題：上線前先驗證",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day",
+      "audio": "/audio/listening/stanford-cs329z/demo-day.mp3",
+      "duration": "1:21",
+      "points": [
+        "**OSWorld**：測 agent 能不能操作一般電腦畫面（GUI）。agent 常說「完成了」但其實沒有，要看實際結果。",
+        "**WebShop**：把 agent 放進模擬網路商店，買的東西要符合所有指定條件。",
+        "**上線前的檢查**：成本設硬上限，agent 出錯一直重複動作時，花太多 token 就自動停。"
+      ],
+      "words": [
+        {
+          "en": "deploy",
+          "zh": "部署、上線",
+          "sound": "dih-PLOY"
+        },
+        {
+          "en": "graphical",
+          "zh": "圖形的",
+          "sound": "GRAF-ih-kul"
+        },
+        {
+          "en": "navigate",
+          "zh": "操作、瀏覽",
+          "sound": "NAV-ih-gate"
+        },
+        {
+          "en": "hallucinate",
+          "zh": "憑空捏造",
+          "sound": "huh-LOO-sih-nate"
+        },
+        {
+          "en": "people pleaser",
+          "zh": "討好別人的人",
+          "sound": "PEE-pul PLEE-zer"
+        },
+        {
+          "en": "specific",
+          "zh": "特定的",
+          "sound": "spuh-SIF-ik"
+        },
+        {
+          "en": "tricked",
+          "zh": "被騙的",
+          "sound": "TRIKT"
+        },
+        {
+          "en": "checklist",
+          "zh": "檢查清單",
+          "sound": "CHEK-list"
+        },
+        {
+          "en": "hard cap",
+          "zh": "硬上限",
+          "sound": "HARD KAP"
+        },
+        {
+          "en": "budget",
+          "zh": "預算",
+          "sound": "BUJ-it"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on testing AI agents. We're looking at a Stanford University guide about how to safely test AI assistants before we actually let them do real work for us. First up is **OSWorld**. Think of an agent as your digital assistant. To see if it can truly use a GUI, a graphical user interface, meaning our normal computer screens and buttons, we test it here."
+        },
+        {
+          "time": "0:19",
+          "text": "You see, AIs are kind of like people pleasers that often hallucinate success. Just like asking a kid to clean their room, you can't just trust them when they say they finished. You literally have to open the door and look at the actual screen. Second, once we know the AI can navigate a desktop, we have to see if it handles the internet using **WebShop**. This drops the AI into a fake online store. If you tell it to buy a specific shirt, it absolutely must match all your strict rules like size and color."
+        },
+        {
+          "time": "0:43",
+          "text": "It makes you wonder, are we too easily tricked by a fast, smooth answer when the AI actually bought the wrong item? Finally, how do we make sure it's safe before launching it to real people? Well, you need a strict checklist where you set a hard cap, a firm limit on costs. If the AI makes a mistake and loops its actions, it automatically stops before spending too much money on computing tokens, the digital currency AIs use."
+        },
+        {
+          "time": "1:06",
+          "text": "It's exactly like giving your friend a credit card with a strict $10 limit just to be safe. Ultimately, to safely deploy AI agents, we can't just take their word for it. We absolutely must verify results on screen, enforce strict shopping rules, and keep a close eye on the budget."
+        }
+      ],
+      "notes": [
+        "逐字稿沒有明顯轉錄錯誤，OSWorld、WebShop 加粗方便辨認。",
+        "跟來源對照：這篇是課程的最終回，原訂的前沿主題課已取消，改成期末 Demo Day；AI 把導讀當成「Stanford 的指南」。① OSWorld、WebShop 是導讀深讀的兩篇；② 成本設硬上限、超標自動停，出自導讀的 Demo Day 前檢查清單；③「AI 常假裝成功」、襯衫尺寸顏色、10 美元信用卡、小孩打掃房間，導讀都沒寫，是 AI 自己的說法與比喻。"
+      ],
+      "qs": [
+        {
+          "q": "What does OSWorld test?",
+          "a": "Whether an agent can use normal computer screens and buttons."
+        },
+        {
+          "q": "What must the agent do in WebShop?",
+          "a": "Buy an item that matches all the rules, like size and color."
+        },
+        {
+          "q": "Why set a hard cap on costs?",
+          "a": "So the agent stops before spending too much if it keeps repeating mistakes."
+        }
+      ],
+      "say": "講出：上線前要怎麼確認 agent 真的做對了。",
+      "model": "Before you launch an agent, don't just trust it when it says it's done. Check the real result. OSWorld tests if an agent can use normal computer screens. WebShop tests if it buys exactly the right item in a fake online store. And before a demo or a launch, set a hard limit on cost, so the agent stops if it gets stuck in a loop."
     }
   ],
 };
