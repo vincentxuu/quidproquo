@@ -327,6 +327,109 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       ],
       "say": "講出：chunk 為什麼要切對，以及 keyword 和 dense 搜尋各適合找什麼。",
       "model": "A RAG system lets the AI read real facts before it answers. First, chunking matters. If you cut a document in the wrong place, a number can lose its company name and become useless. Second, keyword search is good for exact words, like an error code, and dense search is good for the same idea in different words. Using both is usually best. Finally, in agentic RAG, the agent decides when to search and when to stop, and it should admit when it can't find the answer."
+    },
+    {
+      "id": "lecture-04",
+      "lecture": "第 4 堂",
+      "title": "工具、MCP 與用錯工具",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-04-tool-use",
+      "audio": "/audio/listening/stanford-cs329z/lecture-04.mp3",
+      "duration": "1:30",
+      "points": [
+        "**工具（tool）** 是模型外面的一段程式，模型自己做不好的事交給它。例子：模型心算乘法可能算錯，就給它一個計算機工具拿精確答案。",
+        "**MCP（Model Context Protocol）** 是把 AI 接上工具的一套共通規則，像萬用插頭，開發者不用每接一個工具就重寫一次連線。但安全和權限還是由 **host**（裝著 AI 的那個應用程式）管。",
+        "有工具不代表會用對，所以要測。例子：手上只有加法工具時，遇到乘法題不該硬拿加法工具來湊答案。"
+      ],
+      "words": [
+        {
+          "en": "real-world task",
+          "zh": "真實世界的任務",
+          "sound": "REEL-world TASK"
+        },
+        {
+          "en": "live data",
+          "zh": "即時資料",
+          "sound": "LIVE DAY-tuh"
+        },
+        {
+          "en": "calculator",
+          "zh": "計算機",
+          "sound": "KAL-kyuh-lay-ter"
+        },
+        {
+          "en": "multiplication",
+          "zh": "乘法",
+          "sound": "mul-tih-plih-KAY-shun"
+        },
+        {
+          "en": "addition",
+          "zh": "加法",
+          "sound": "uh-DIH-shun"
+        },
+        {
+          "en": "protocol",
+          "zh": "協定、共通規則",
+          "sound": "PRO-tuh-kol"
+        },
+        {
+          "en": "universal plug",
+          "zh": "萬用插頭",
+          "sound": "yoo-nih-VER-sul PLUG"
+        },
+        {
+          "en": "host",
+          "zh": "主程式（裝著 AI 的應用）",
+          "sound": "HOST"
+        },
+        {
+          "en": "permission",
+          "zh": "權限",
+          "sound": "per-MIH-shun"
+        },
+        {
+          "en": "rigorously",
+          "zh": "嚴格地",
+          "sound": "RIG-er-us-lee"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on how AI agents use tools. AI models are super smart, but they absolutely need outside apps to do real-world tasks, and this Stanford lecture explains exactly how we connect them. First, AI models kind of can't do everything on their own, especially math or checking live data. You know, you can think of a tool as just a simple outside program the AI can use."
+        },
+        {
+          "time": "0:24",
+          "text": "For example, an AI might guess wrong on a math problem, so we give it a calculator tool specifically for multiplication to get the exact answer. So how does the AI actually plug into these tools? Second, hooking up every new tool used to be really difficult, but now we have a standard way to do it called **MCP**. MCP, or Model Context Protocol, is basically just a standard set of rules for connecting AI to tools."
+        },
+        {
+          "time": "0:49",
+          "text": "It's literally like a universal plug, so developers don't have to rewrite the connection every single time. And remember, the host app is still the boss that controls safety and permissions. Finally, just because an AI has a tool, well, that doesn't mean it'll use it correctly. We have to test them to make sure they can actually finish the job."
+        },
+        {
+          "time": "1:10",
+          "text": "Like, if an AI only has an addition tool, it definitely shouldn't force that tool to answer a multiplication question just because it's the only one available. Giving AI the right tools and a universal plug like MCP is awesome, but we still have to rigorously test them to make absolutely sure they don't use the wrong tool for the job."
+        }
+      ],
+      "notes": [
+        "這段 Whisper 轉得很乾淨，沒有要修的字。",
+        "跟來源對照：① 乘法計算機、只有加法工具不能硬用，都是課堂例子；②「萬用插頭」是 AI 自己的比喻，導讀用的類比是 LSP（每個編輯器配每種語言不用再重寫）；③「host 管安全與權限」出自導讀裡的 MCP 規範讀物；④ 課堂還講了 Toolformer、Gorilla／ToolLLM 找 API、inbound／outbound 兩段認證、pass^k 與 τ-bench，這段 AI 摘要都沒講。"
+      ],
+      "qs": [
+        {
+          "q": "Why does the AI get a calculator tool in the example?",
+          "a": "Because it might guess wrong on a math problem, and the calculator gives the exact answer for multiplication."
+        },
+        {
+          "q": "What does the audio compare MCP to?",
+          "a": "A universal plug: a standard set of rules, so developers don't rewrite the connection every time."
+        },
+        {
+          "q": "If an AI only has an addition tool, what should it not do?",
+          "a": "It shouldn't force the addition tool to answer a multiplication question."
+        }
+      ],
+      "say": "講出：工具是什麼、MCP 解決什麼問題，以及為什麼有工具還要測。",
+      "model": "A tool is an outside program that an AI can use when it can't do something well on its own, like exact multiplication. MCP is a standard set of rules for connecting AI to tools, like a universal plug, so developers don't rebuild the connection every time. The host app still controls safety and permissions. But having a tool doesn't mean the AI uses it correctly. For example, if it only has an addition tool, it shouldn't use it for a multiplication question. So we need to test it."
     }
   ],
 };
