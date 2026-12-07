@@ -8,6 +8,7 @@ import Icons from '../../components/Icons.astro';
 import { getRelatedPosts } from '../../utils/relatedPosts';
 import { getSeriesNavs } from '../../utils/seriesNav';
 import PostListening from '../../components/PostListening.astro';
+import PostListeningJump from '../../components/PostListeningJump.astro';
 import { listeningByPost } from '../../data/listening';
 import { useTranslations, type Lang } from '../../i18n/utils';
 import { getPublishedPosts, type Post } from '../../utils/content';
@@ -251,6 +252,8 @@ const breadcrumbLD = {
         ))}
       </div>
     )}
+
+    {listening && <PostListeningJump item={listening} />}
 
     <div class="post-grid">
       {/* Sidebar: sticky TOC + optional related video — only rendered when there is
