@@ -430,6 +430,212 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       ],
       "say": "講出：工具是什麼、MCP 解決什麼問題，以及為什麼有工具還要測。",
       "model": "A tool is an outside program that an AI can use when it can't do something well on its own, like exact multiplication. MCP is a standard set of rules for connecting AI to tools, like a universal plug, so developers don't rebuild the connection every time. The host app still controls safety and permissions. But having a tool doesn't mean the AI uses it correctly. For example, if it only has an addition tool, it shouldn't use it for a multiplication question. So we need to test it."
+    },
+    {
+      "id": "lecture-05",
+      "lecture": "第 5 堂",
+      "title": "DSPy 和 LangGraph 各管什麼",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-05-frameworks",
+      "audio": "/audio/listening/stanford-cs329z/lecture-05.mp3",
+      "duration": "1:22",
+      "points": [
+        "**DSPy**：不用自己一直試 prompt 怎麼寫，改成給它資料和評分目標，讓它自動調出更好的指令。論文裡 GPT-3.5 在數學題 GSM8K 因此衝到 82%。",
+        "**LangGraph**：把 agent 的每一步放進程式定義好的流程圖，所有步驟共用一塊工作區，叫 **state**。",
+        "例子：寄信前先查 state，信件沒有被標成「已確認」就不准寄出。"
+      ],
+      "words": [
+        {
+          "en": "framework",
+          "zh": "框架",
+          "sound": "FRAME-work"
+        },
+        {
+          "en": "reliable",
+          "zh": "可靠的",
+          "sound": "rih-LIE-uh-bul"
+        },
+        {
+          "en": "prompt",
+          "zh": "給模型的指令文字",
+          "sound": "PROMPT"
+        },
+        {
+          "en": "optimize",
+          "zh": "最佳化、調到更好",
+          "sound": "OP-tih-mize"
+        },
+        {
+          "en": "analyze",
+          "zh": "分析",
+          "sound": "AN-uh-lize"
+        },
+        {
+          "en": "strategy",
+          "zh": "策略",
+          "sound": "STRAT-uh-jee"
+        },
+        {
+          "en": "multi-step",
+          "zh": "多步驟的",
+          "sound": "MUL-tee STEP"
+        },
+        {
+          "en": "state",
+          "zh": "狀態，這裡指共用工作區",
+          "sound": "STATE"
+        },
+        {
+          "en": "enforce",
+          "zh": "強制執行",
+          "sound": "en-FORCE"
+        },
+        {
+          "en": "boundary",
+          "zh": "界線",
+          "sound": "BOUN-dree"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on AI agent frameworks. You see, building AI tools has totally moved past just guessing text instructions. And the Stanford lecture reveals exactly how modern frameworks make these systems reliable and easy to measure. First, we have **DSPy**, a tool that completely changes how we talk to AI. Instead of manually guessing the best text instructions, you know, what we call a prompt, it uses data and clear goals to automatically optimize them for us. Think of DSPy kind of like a smart sports coach."
+        },
+        {
+          "time": "0:28",
+          "text": "Instead of just yelling the same basic plays at the team over and over, it analyzes actual game data to improve the strategy. By doing this, it actually boosted one AI model's math test score to 82%. Now that we have a smart AI that can follow optimized instructions, how do we safely control its multi-step actions so it doesn't make mistakes?"
+        },
+        {
+          "time": "0:48",
+          "text": "Second, to solve that, we use LangGraph. This is a framework that controls the AI's step-by-step actions using strict rules in a shared workspace, which we call the AI's state. Because think about it. What happens if an AI tries to send an email for you before you even approve it? LangGraph fixes this by using that state to enforce really clear boundaries."
+        },
+        {
+          "time": "1:08",
+          "text": "For example, it checks the shared memory to ensure an email is clearly marked as confirmed before the AI is ever allowed to send it. Ultimately, these frameworks transform AI from a random guessing game into structured, reliable software engineering."
+        }
+      ],
+      "notes": [
+        "Whisper 把 DSPy 寫成 DSPY，已改正（粗體）；音檔結尾的靜音被 Whisper 誤聽成幾行亂碼，已刪除。",
+        "跟來源對照：①「82%」出自導讀裡的 DSPy 論文（GPT-3.5、GSM8K 數學題），是特定設定下的結果；② 運動教練的比喻是 AI 自己的；③「未確認不得寄信」是導讀自擬的 LangGraph 練習，不是課堂例子；④ 課堂還講了 harness 比較（同一模型換 harness 成功率差很多）、Temporal 失敗重試與 telemetry，這段 AI 摘要都沒講。"
+      ],
+      "qs": [
+        {
+          "q": "What does DSPy use instead of manually guessing prompts?",
+          "a": "Data and clear goals, to optimize the instructions automatically."
+        },
+        {
+          "q": "In LangGraph, what is the \"state\"?",
+          "a": "A shared workspace that every step reads and writes."
+        },
+        {
+          "q": "In the email example, what must be true before the AI can send the email?",
+          "a": "The email must be marked as confirmed in the state."
+        }
+      ],
+      "say": "講出：DSPy 和 LangGraph 各解決什麼問題，各舉一個例子。",
+      "model": "DSPy and LangGraph solve different problems. DSPy improves the instructions. Instead of guessing a prompt by hand, you give it data and a goal, and it optimizes the prompt for you. In the paper, this raised a math score to 82%. LangGraph controls the steps. Every step shares a workspace called the state, and the rules check it. For example, the AI can't send an email unless the state says the email is confirmed."
+    },
+    {
+      "id": "lecture-06",
+      "lecture": "第 6 堂",
+      "title": "workflow、ReAct 與整理 context",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-06-design-patterns",
+      "audio": "/audio/listening/stanford-cs329z/lecture-06.mp3",
+      "duration": "1:37",
+      "points": [
+        "**workflow vs agent**：workflow 是工程師事先寫好的固定步驟，agent 是 AI 自己決定下一步。做固定報表用 workflow，處理沒料到的錯誤才需要 agent。比喻：workflow 是軌道上的火車，agent 是在城市裡找路的汽車。",
+        "**ReAct（Reasoning and Acting）**：想一下、做一個動作、看結果，再決定下一步。例子是做菜：切菜是動作，想到該燒水是推理，發現沒鹽就改用醬油。",
+        "**context 管理**：只留下當下需要的資訊，把舊資料收起來，但不能弄丟重要限制，例如「這封信先別寄」。比喻是整理桌面，只擺現在要用的工具。"
+      ],
+      "words": [
+        {
+          "en": "workflow",
+          "zh": "固定流程",
+          "sound": "WERK-flow"
+        },
+        {
+          "en": "fixed",
+          "zh": "固定的",
+          "sound": "FIXT"
+        },
+        {
+          "en": "unexpected",
+          "zh": "沒料到的",
+          "sound": "un-ex-PEK-tid"
+        },
+        {
+          "en": "reasoning",
+          "zh": "推理",
+          "sound": "REE-zuh-ning"
+        },
+        {
+          "en": "observe",
+          "zh": "觀察",
+          "sound": "ub-ZERV"
+        },
+        {
+          "en": "chop",
+          "zh": "切（菜）",
+          "sound": "CHOP"
+        },
+        {
+          "en": "soy sauce",
+          "zh": "醬油",
+          "sound": "SOY SAWS"
+        },
+        {
+          "en": "overwhelmed",
+          "zh": "負荷不了",
+          "sound": "oh-ver-WELMD"
+        },
+        {
+          "en": "crucial",
+          "zh": "關鍵的",
+          "sound": "KROO-shul"
+        },
+        {
+          "en": "workspace",
+          "zh": "工作區",
+          "sound": "WERK-space"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is The Brief, on Stanford's lecture about designing AI agents. Today, we're looking at how to build helpful AI assistants by figuring out when they should follow strict rules and when they should just think for themselves. First, how does AI make choices? What exactly is a workflow? Well, it's a fixed step-by-step path written by a programmer. But an agent, that's an AI that decides its own next steps. So, making a standard report uses a workflow. But fixing an unexpected error? That needs an agent."
+        },
+        {
+          "time": "0:30",
+          "text": "Now, you might wonder, why give an AI freedom if a fixed path is safer? Think of it like this. A workflow is a train on a track, but an agent is a car exploring a city. Second, how does that agent drive without getting lost? This brings us to **ReAct**, which stands for Reasoning and Acting. The AI thinks, takes an action, and observes the result before its next step."
+        },
+        {
+          "time": "0:52",
+          "text": "It's kind of like cooking. You chop vegetables, that's an action. You think about boiling water, that's reasoning. You check for salt, and if it's missing, you grab soy sauce. Does this extra thinking slow the AI down? Yeah, but it totally stops wild guesses. Finally, an active AI can get overwhelmed. So, how do we keep it focused? We use context management."
+        },
+        {
+          "time": "1:14",
+          "text": "This just means keeping only important information active. We hide old data, so it doesn't forget a crucial rule like, do not send this email yet. How much should it remember? It's like cleaning your desk, so you only see the tools you need right now. So, by choosing the right path, thinking step by step, and keeping a clean workspace, we can build AI that truly works for us."
+        }
+      ],
+      "notes": [
+        "Whisper 把 ReAct 寫成 REACT，已改正（粗體）。",
+        "跟來源對照：①「報表用 workflow、查錯才用 agent」與做菜的例子都出自導讀（做菜是 ReAct 論文自己的比喻）；② 火車與汽車、整理桌面是 AI 自己的比喻；③「We hide old data, so it doesn't forget…」這句因果講得有點怪，導讀的意思是收起舊資料時，要小心別把「先別寄」這類限制一起丟掉；④ 課堂還講了五種 workflow 組合、Reflexion／CRITIC、CodeAct、ReWOO、Pi 案例，這段 AI 摘要都沒講。"
+      ],
+      "qs": [
+        {
+          "q": "Which one should make a standard report, a workflow or an agent?",
+          "a": "A workflow. An agent is for things like fixing an unexpected error."
+        },
+        {
+          "q": "What does ReAct stand for, and what does the AI do in each step?",
+          "a": "Reasoning and Acting. It thinks, takes an action, and observes the result before the next step."
+        },
+        {
+          "q": "In the cooking example, what do you do when there is no salt?",
+          "a": "You grab soy sauce instead."
+        }
+      ],
+      "say": "講出：workflow 和 agent 的差別，以及 ReAct 每一步在做什麼。",
+      "model": "A workflow is a fixed path that a programmer writes, like a train on a track. An agent decides its own next step, like a car in a city. Use a workflow for a standard report, and an agent for an unexpected error. ReAct means reasoning and acting. The AI thinks, acts, and looks at the result before the next step, like cooking: if there's no salt, you use soy sauce. Finally, keep the context clean, but don't lose important rules."
     }
   ],
 };
