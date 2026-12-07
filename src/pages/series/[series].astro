@@ -5,8 +5,6 @@ import PostLayout from '../../layouts/PostLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import Icons from '../../components/Icons.astro';
 import EnglishPostNav from '../../components/EnglishPostNav.astro';
-import SeriesListening from '../../components/SeriesListening.astro';
-import { listeningBySeries } from '../../data/listening';
 import { useTranslations } from '../../i18n/utils';
 import { getPublishedPosts } from '../../utils/content';
 import { getSeriesHref, getSeriesSummaries } from '../../utils/series';
@@ -31,7 +29,6 @@ const { series, switchHref } = Astro.props;
 // series.posts 已依 series.order 排序，第 0 篇為系列導讀。
 const introPost = series.posts[0];
 const otherPosts = series.posts.slice(1);
-const listening = listeningBySeries[series.slug] ?? [];
 ---
 <PostLayout title={`${series.title} — quidproquo`} lang="zh-TW" description={series.description} switchHref={switchHref}>
   <a href="/series" class="back-link"><Icons name="chevron-left" size={14} />{t('nav.series')}</a>
@@ -64,9 +61,6 @@ const listening = listeningBySeries[series.slug] ?? [];
     </div>
   )}
 
-  {listening.length > 0 && (
-    <SeriesListening items={listening} methodHref="/posts/learning/2026-12-06-english-listening-focus" />
-  )}
 
   {otherPosts.length > 0 && (
     <div class="series-posts">

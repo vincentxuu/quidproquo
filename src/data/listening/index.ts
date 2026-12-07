@@ -1,4 +1,4 @@
-// 系列頁「聽力練習」資料：每堂一段由 Gemini Notebook（NotebookLM）讀本站導讀生成的英文語音摘要。
+// 導讀文章「聽力練習」資料（顯示在對應文章底部）：每堂一段由 Gemini Notebook（NotebookLM）讀本站導讀生成的英文語音摘要。
 // 只收 AI 生成、來源為本站導讀的音檔與其逐字稿；Stanford 課堂原音的逐字稿不放（著作權）。
 // 音檔放在 public/audio/listening/<series-slug>/；轉逐字稿用 node scripts/transcribe.mjs <音檔>。
 
@@ -226,3 +226,8 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
     }
   ],
 };
+
+/** 依導讀文章的 post id 查聽力練習；文章頁用這個決定要不要顯示。 */
+export const listeningByPost: ReadonlyMap<string, ListeningItem> = new Map(
+  Object.values(listeningBySeries).flat().map((item) => [item.post, item]),
+);

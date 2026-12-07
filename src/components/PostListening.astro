@@ -1,14 +1,14 @@
 ---
-// 系列頁「聽力練習」：每堂一張可摺疊卡片，內含 AI 語音摘要播放器、中文重點、單字、逐字稿與問答。
-// 資料在 src/data/listening/index.ts；目前只有 stanford-cs329z 系列有內容。
+// 導讀文章底部的「聽力練習」：AI 語音摘要播放器、中文重點、單字、逐字稿與問答。
+// 由 src/pages/posts/[...slug].astro 依 post id 查 src/data/listening/index.ts，有資料的文章才顯示。
 import type { ListeningItem } from '../data/listening';
 
 interface Props {
-  items: ListeningItem[];
+  item: ListeningItem;
   methodHref?: string;
 }
 
-const { items, methodHref } = Astro.props;
+const { item, methodHref } = Astro.props;
 
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
@@ -17,8 +17,9 @@ const rich = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong
 
 <section class="listening" id="listening" aria-labelledby="listening-title">
   <h2 id="listening-title">聽力練習</h2>
+  <p class="meta">{item.lecture}・{item.title}・{item.duration}</p>
   <p class="lede">
-    每堂一段 1–2 分鐘的英文語音摘要，由 Gemini Notebook（NotebookLM）讀本系列導讀後生成，<strong>是 AI 語音，不是老師原音</strong>，講得比課堂慢、用字也比較常見。
+    一段 1–2 分鐘的英文語音摘要，由 Gemini Notebook（NotebookLM）讀這篇導讀後生成，<strong>是 AI 語音，不是老師原音</strong>，講得比課堂慢、用字也比較常見。
   </p>
   <ol class="how">
     <li>讀中文重點和單字（3 分鐘）</li>
@@ -31,19 +32,12 @@ const rich = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong
     <p class="method">為什麼這樣練：<a href={methodHref}>聽英文比聽中文難專注？</a></p>
   )}
 
-  <div class="cards">
-    {items.map((item) => (
-      <details class="card" id={`listening-${item.id}`}>
-        <summary>
-          <span class="lec">{item.lecture}</span>
-          <span class="title">{item.title}</span>
-          <span class="dur">{item.duration}</span>
-        </summary>
+  <div class="card">
         <div class="body">
           <audio class="player" controls preload="none" src={item.audio}>
             <a href={item.audio}>下載音檔</a>
           </audio>
-          <p class="label">AI 生成語音（Gemini Notebook），來源：<a href={`/posts/${item.post}`}>本系列{item.lecture}導讀</a></p>
+          <p class="label">AI 生成語音（Gemini Notebook），來源：這篇導讀</p>
 
           <h3>1. 中文重點</h3>
           <ul class="points">
@@ -87,14 +81,17 @@ const rich = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong
             <p><strong>30 秒範例：</strong><span lang="en">{item.model}</span></p>
           </details>
         </div>
-      </details>
-    ))}
   </div>
 </section>
 
 <style>
   .listening {
-    margin: 0 0 var(--space-8);
+    margin: var(--space-8) 0;
+  }
+  .meta {
+    margin: 0 0 var(--space-2);
+    font-size: var(--fs-sm);
+    color: var(--text-muted);
   }
   .listening a {
     color: var(--brand-700);
@@ -118,54 +115,13 @@ const rich = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong
     color: var(--text-secondary);
     line-height: 1.7;
   }
-  .cards {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-3);
-  }
   .card {
     border: 1px solid var(--border);
     border-radius: var(--corner-md);
     background: var(--bg-card);
   }
-  .card > summary {
-    display: flex;
-    align-items: baseline;
-    gap: var(--space-2);
-    min-height: 44px;
-    padding: var(--space-3) var(--space-4);
-    cursor: pointer;
-    color: var(--text-primary);
-    list-style: none;
-  }
-  .card > summary::-webkit-details-marker {
-    display: none;
-  }
-  .card > summary::before {
-    content: '▸';
-    color: var(--brand-500);
-  }
-  .card[open] > summary::before {
-    content: '▾';
-  }
-  .lec {
-    flex: none;
-    font-size: var(--fs-sm);
-    color: var(--text-muted);
-  }
-  .title {
-    flex: 1;
-    font-weight: 600;
-  }
-  .dur {
-    flex: none;
-    font-size: var(--fs-sm);
-    color: var(--text-muted);
-    font-variant-numeric: tabular-nums;
-  }
   .body {
     padding: 0 var(--space-4) var(--space-4);
-    border-top: 1px solid var(--border);
   }
   .player {
     display: block;

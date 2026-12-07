@@ -7,6 +7,8 @@ import PostLayout from '../../layouts/PostLayout.astro';
 import Icons from '../../components/Icons.astro';
 import { getRelatedPosts } from '../../utils/relatedPosts';
 import { getSeriesNavs } from '../../utils/seriesNav';
+import PostListening from '../../components/PostListening.astro';
+import { listeningByPost } from '../../data/listening';
 import { useTranslations, type Lang } from '../../i18n/utils';
 import { getPublishedPosts, type Post } from '../../utils/content';
 import { getTranslation } from '../../utils/i18n-pairing';
@@ -57,6 +59,7 @@ const inlineIcons = (remarkPluginFrontmatter?.[INLINE_ICONS_KEY] ?? []) as IconN
 const lang = post.data.lang as Lang;
 const t = useTranslations(lang);
 const index = getPostIndex(allPosts);
+const listening = listeningByPost.get(post.id);
 
 // allPosts is already published + date-sorted (getPublishedPosts), so the
 // index lookup is equivalent to the old per-page filter/sort.
@@ -353,6 +356,10 @@ const breadcrumbLD = {
       <Content />
       {inlineIcons.length > 0 && <Fragment set:html={renderIconSprite(inlineIcons, { size: INLINE_ICON_SPRITE_PX })} />}
     </div>
+
+    {listening && (
+      <PostListening item={listening} methodHref="/posts/learning/2026-12-06-english-listening-focus" />
+    )}
 
     {faq.length > 0 && (
       <section class="faq">
