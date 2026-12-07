@@ -65,6 +65,8 @@ type BuiltStepSpan = {
     startTime?: string
     endTime?: string
     metadata?: Record<string, unknown>
+    model?: string
+    usage?: { input: number; output: number }
   }
   stepIndex: number
   mappingMode: SpanMappingMode
@@ -193,7 +195,9 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   enqueueTraceOp(createTrace({
     id: traceId,
     name: 'blog-rag',
-    userId: isAdmin ? 'owner' : ip,
+    // 訪客不記 IP（個資）；以對話 thread 當 session 串起同一段對話
+    userId: isAdmin ? 'owner' : undefined,
+    sessionId: thread_id,
     input: { message },
     metadata: {
       request_path: '/api/chat',
@@ -205,7 +209,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
       page_context_slug: pageContext?.slug ?? null,
       recent_turns: recentTurns.length,
       started_at: new Date(startedAt).toISOString(),
-      request_user: isAdmin ? 'owner' : ip,
+      request_user: isAdmin ? 'owner' : 'visitor',
     },
   }))
 
@@ -633,6 +637,12 @@ function buildStepSpans({
     }
 
     consumed.add(chosen.index)
+    // 呼叫模型的步驟（有 token 數）送成 generation，帶上該 stage 最後一次使用的模型
+    const tokens = chosen.step.tokens
+    const modelUsed = state.model_usage.filter((u) => u.stage === chosen.step.stage).at(-1)?.model
+    const generation = tokens && (tokens.input || tokens.output) && modelUsed
+      ? { model: modelUsed, usage: { input: tokens.input, output: tokens.output } }
+      : {}
 
     return [{
       span: {
@@ -658,6 +668,7 @@ function buildStepSpans({
           pipeline_engine: pipelineEngine,
           request_path: '/api/chat',
         },
+        ...generation,
       },
       stepIndex: chosen.index,
       mappingMode: usedMapped ? 'mapped' : 'fallback',
