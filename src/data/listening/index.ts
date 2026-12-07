@@ -842,6 +842,316 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       ],
       "say": "講出：多 agent 為什麼容易出錯，以及什麼時候應該只用一個 agent。",
       "model": "Multi-agent systems can fail because errors grow. If the first agent misses the word \"maybe,\" the second agent may say a delay is definite, and it can't tell the first one was wrong. Agents also need coordination, like a task ledger that records who is doing what, so two agents don't edit the same file. And for a simple task, like answering a question from one email, one agent is better, because nothing gets lost in a handoff."
+    },
+    {
+      "id": "lecture-09",
+      "lecture": "第 9 堂",
+      "title": "改 prompt、改權重、多想一點",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-09-optimization",
+      "audio": "/audio/listening/stanford-cs329z/lecture-09.mp3",
+      "duration": "1:21",
+      "points": [
+        "AI 出錯時有三個地方可以改，先看失敗紀錄再決定改哪個。",
+        "**改 prompt**：不要用猜的。例子是 **GEPA**，它讀 AI 失敗的過程、反思，再修掉造成錯誤的那句指令。",
+        "**改權重（weights）**：權重是模型內部學到的東西。**SFT** 是拿聰明「老師模型」的成功紀錄，去訓練一個比較便宜的「學生模型」。",
+        "**多給運算（compute）**：讓 AI 多想一下、修改答案，難題常會變好，但一定要有 **verifier**（檢查答案對不對的工具）。"
+      ],
+      "words": [
+        {
+          "en": "optimize",
+          "zh": "最佳化",
+          "sound": "OP-tih-mize"
+        },
+        {
+          "en": "upgrade",
+          "zh": "升級",
+          "sound": "up-GRADE"
+        },
+        {
+          "en": "reflect",
+          "zh": "反思",
+          "sound": "rih-FLECT"
+        },
+        {
+          "en": "weights",
+          "zh": "權重（模型參數）",
+          "sound": "WAITS"
+        },
+        {
+          "en": "fine-tuning",
+          "zh": "微調",
+          "sound": "FINE TOO-ning"
+        },
+        {
+          "en": "supervised",
+          "zh": "有監督的",
+          "sound": "SOO-per-vized"
+        },
+        {
+          "en": "compute",
+          "zh": "運算資源",
+          "sound": "com-PYOOT"
+        },
+        {
+          "en": "revise",
+          "zh": "修改",
+          "sound": "rih-VIZE"
+        },
+        {
+          "en": "verifier",
+          "zh": "驗證器",
+          "sound": "VAIR-ih-fy-er"
+        },
+        {
+          "en": "evidence",
+          "zh": "證據",
+          "sound": "EV-ih-dence"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on optimizing AI agents. So when your AI makes a mistake, do you just throw it away? Well, no, you definitely don't. Instead, Stanford's **CS329Z** course teaches us we can fix it by upgrading three specific areas. But we've got to look at the failure data first to know exactly which one. First, you might change the prompt, which is simply the written instructions we give the AI. Don't just guess what to fix, you know, read the actual history of its mistakes."
+        },
+        {
+          "time": "0:25",
+          "text": "For instance, a tool called GEPA reads the AI's exact failure track to reflect on the mistake, and then it fixes the specific instruction causing the error. Second, we can change the weights. You can think of weights as the AI's internal brain or memory. If the instructions are fine, you might need to train that brain. We do this with supervised fine-tuning, or SFT. This is where we take successful records from a really smart teacher AI and use them to train a new, cheaper student AI."
+        },
+        {
+          "time": "0:52",
+          "text": "Finally, you can increase the compute. Compute just means the processing time and power the AI's allowed to use. Sometimes it literally just needs more time to think and revise its answer. **Snell's** research on test-time compute shows that giving the AI extra time works great for hard problems. But you absolutely must have a verifier tool to check if that final answer is actually correct."
+        },
+        {
+          "time": "1:12",
+          "text": "Remember, to improve your AI, look at the evidence of its failure to decide if you need to rewrite its rules, train its brain, or just give it more time to think."
+        }
+      ],
+      "notes": [
+        "Whisper 把人名 Snell 聽成 Cell，已改正（粗體）。「failure track」照轉錄保留，意思是失敗的過程紀錄。",
+        "跟來源對照：① 三條路（prompt、權重、運算）和「先看失敗再決定」是課堂主軸；② GEPA 與 Snell 等人的 test-time compute 是導讀深讀的讀物；③「權重像大腦」是 AI 自己的比喻；④「難題多想有用」在論文裡有條件，導讀的寫法是某些題目重試會改善、且要有可靠 verifier；⑤ 課堂還講了 few-shot 順序、MIPROv2、RL／PPO／GRPO、讓 agent 改 harness，這段 AI 摘要都沒講。"
+      ],
+      "qs": [
+        {
+          "q": "What should you look at before deciding what to fix?",
+          "a": "The failure data, the history of the AI's mistakes."
+        },
+        {
+          "q": "In SFT, whose records are used, and to train what?",
+          "a": "Successful records from a smart teacher AI, to train a cheaper student AI."
+        },
+        {
+          "q": "What must you have when you give the AI more compute?",
+          "a": "A verifier, to check if the final answer is actually correct."
+        }
+      ],
+      "say": "講出：AI 出錯時可以改的三個地方，各舉一個例子。",
+      "model": "When an AI agent fails, first look at the failure data. Then you can change one of three things. You can change the prompt, like GEPA, which reads the failure and fixes the instruction. You can change the weights, for example with SFT, using a teacher model's good records to train a cheaper student. Or you can give it more compute, so it can think longer. But then you need a verifier to check the answer."
+    },
+    {
+      "id": "lecture-10",
+      "lecture": "第 10 堂",
+      "title": "看最後結果：Terminal-Bench 與驗證器",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-10-terminal-bench",
+      "audio": "/audio/listening/stanford-cs329z/lecture-10.mp3",
+      "duration": "1:24",
+      "points": [
+        "agent 的行為是學出來的，沒有可以逐行讀的規則，所以評估要看**最後結果（final state）**，不看中間打了哪些指令。",
+        "例子：把 2D 圖轉成 3D 檔，測試檢查做出來的物體體積、表面積，不管 agent 下了哪些終端機指令。",
+        "**verifier（驗證器）**要和指令一一對應，也要檢查不准做的事。例子：只算「confirmed」的報名，結果應是台北 2、台中 1，同時檢查 agent 沒有偷改原始輸入檔。"
+      ],
+      "words": [
+        {
+          "en": "evaluate",
+          "zh": "評估",
+          "sound": "ih-VAL-yoo-ate"
+        },
+        {
+          "en": "final state",
+          "zh": "最後的狀態",
+          "sound": "FY-nul STATE"
+        },
+        {
+          "en": "terminal",
+          "zh": "終端機",
+          "sound": "TER-mih-nul"
+        },
+        {
+          "en": "regardless of",
+          "zh": "不管",
+          "sound": "rih-GARD-less uv"
+        },
+        {
+          "en": "volume",
+          "zh": "體積",
+          "sound": "VOL-yoom"
+        },
+        {
+          "en": "surface area",
+          "zh": "表面積",
+          "sound": "SER-fis AIR-ee-uh"
+        },
+        {
+          "en": "verifier",
+          "zh": "驗證器",
+          "sound": "VAIR-ih-fy-er"
+        },
+        {
+          "en": "cheating",
+          "zh": "作弊",
+          "sound": "CHEE-ting"
+        },
+        {
+          "en": "filter",
+          "zh": "篩選",
+          "sound": "FIL-ter"
+        },
+        {
+          "en": "input file",
+          "zh": "輸入檔",
+          "sound": "IN-put FILE"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on evaluating AI agents. Based on a Stanford computer science lecture about a tool called **Terminal-Bench**, we're going to learn why we must judge AI agents by their final results instead of their code, since they learn on their own rather than following strict human rules. First, we have to focus on the final state, not the steps. So what is an agent? Well, it's just a smart computer program that does tasks for you. Because it chooses its own actions in a computer terminal, we can't read its rules. We can only evaluate its final output."
+        },
+        {
+          "time": "0:28",
+          "text": "But it's kind of like grading a math test where you only check if the final answer is correct, regardless of the method the student used. For example, if an agent turns a 2D picture into a 3D file, the test checks the final object's volume and surface area. It doesn't check which specific terminal commands the agent typed."
+        },
+        {
+          "time": "0:46",
+          "text": "Second, tests must perfectly match the instructions. We use a verifier, which is the program checking if the agent's work is correct. A verifier must check every rule, including things the agent is not supposed to do to prevent cheating. But what if the agent gets the right answer by breaking the rules?"
+        },
+        {
+          "time": "1:02",
+          "text": "Imagine telling an agent to filter a CSV file of cities to only show confirmed guests. The verifier checks that the final numbers are correct, like two for Taipei and one for Taichung. But it also checks that the agent didn't cheat by secretly deleting the original input file. Ultimately, testing modern AI simply means proving the final environment state perfectly matches our instructions."
+        }
+      ],
+      "notes": [
+        "Whisper 把 lecture 聽成 lecturer，已改正；結尾靜音被誤聽成幾個亂字，已刪除。",
+        "跟來源對照：① 2D 圖轉 3D（STEP 檔）、檢查體積與表面積是課堂第 38 頁的範例；②「台北 2、台中 1」的報名 CSV 是導讀自擬的例子，導讀寫的是「不能改動輸入檔」，AI 說成「偷刪輸入檔」；③ 數學考試只看答案的比喻是 AI 自己的；④ 課堂還講了演繹與歸納式開發、Harbor 任務目錄、false positive／negative、任務版本號，這段 AI 摘要都沒講。"
+      ],
+      "qs": [
+        {
+          "q": "Why do we evaluate an agent by its final state?",
+          "a": "Because it chooses its own actions and we can't read its rules, so we can only check the final output."
+        },
+        {
+          "q": "In the 3D file example, what does the test check?",
+          "a": "The final object's volume and surface area, not the commands the agent typed."
+        },
+        {
+          "q": "Besides the numbers, what else does the verifier check in the CSV example?",
+          "a": "That the agent didn't change or delete the original input file."
+        }
+      ],
+      "say": "講出：為什麼評估 agent 要看最後結果，以及好的驗證器要檢查什麼。",
+      "model": "We evaluate agents by the final result, because they choose their own actions and we can't read their rules. For example, when an agent turns a 2D picture into a 3D file, the test checks the object's volume and surface area, not the commands. A good verifier matches the instructions exactly, and it also checks what the agent must not do. In the CSV example, it checks the counts, two for Taipei and one for Taichung, and also that the input file wasn't changed."
+    },
+    {
+      "id": "lecture-11",
+      "lecture": "第 11 堂",
+      "title": "agent 的訓練資料與資料飛輪",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents",
+      "audio": "/audio/listening/stanford-cs329z/lecture-11.mp3",
+      "duration": "1:37",
+      "points": [
+        "agent 要學，需要 **trajectory（軌跡）**，也就是一步一步做了什麼的紀錄，還要一個可以練習的環境。例子：有人錄下螢幕、滑鼠和打字，示範怎麼用一個網站。",
+        "**資料飛輪（data flywheel）**：不要只給失敗一個分數，要找出錯在哪一步、修正後再放回去。例子：彙整已付款訂單時忘了排除取消的訂單，就把這條規則修好、補成正確示範。",
+        "**要能類推（generalize）**：訓練資料和測試資料分開。用台北的資料修好錯誤，就要拿另一個城市來測。"
+      ],
+      "words": [
+        {
+          "en": "trajectory",
+          "zh": "軌跡、步驟紀錄",
+          "sound": "truh-JEK-tuh-ree"
+        },
+        {
+          "en": "environment",
+          "zh": "環境",
+          "sound": "en-VY-run-ment"
+        },
+        {
+          "en": "record",
+          "zh": "錄下來",
+          "sound": "rih-CORD"
+        },
+        {
+          "en": "blindly",
+          "zh": "盲目地",
+          "sound": "BLIND-lee"
+        },
+        {
+          "en": "flywheel",
+          "zh": "飛輪",
+          "sound": "FLY-wheel"
+        },
+        {
+          "en": "spreadsheet",
+          "zh": "試算表",
+          "sound": "SPRED-sheet"
+        },
+        {
+          "en": "canceled",
+          "zh": "取消的",
+          "sound": "KAN-suld"
+        },
+        {
+          "en": "generalize",
+          "zh": "類推",
+          "sound": "JEN-er-uh-lize"
+        },
+        {
+          "en": "memorize",
+          "zh": "背起來",
+          "sound": "MEM-uh-rize"
+        },
+        {
+          "en": "separate",
+          "zh": "分開的",
+          "sound": "SEP-ruht"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on training data for AI agents. So we're looking at a Stanford lecture guide today, and the big takeaway is that choosing the right data is the absolute secret to making AI actually useful in the real world. First, let's look at how these agents learn. An AI agent is basically a smart computer helper. To learn, it needs a trajectory, which is a step-by-step record of actions and a safe digital environment to practice in."
+        },
+        {
+          "time": "0:24",
+          "text": "For example, someone might record their screen, mouse clicks, and typing to show the AI exactly how to use a website. Think of a trajectory like a recipe for baking a cake. But does the AI actually understand the recipe, or is it just blindly copying? Second, to make sure it's really learning, we use a data flywheel. That's a repeating cycle where fixing an AI's mistakes makes it smarter for next time."
+        },
+        {
+          "time": "0:48",
+          "text": "When an AI fails, don't just give it a bad score. Say it makes a spreadsheet of paid orders, but forgets to remove the canceled ones. You fix that exact rule and feed the correct example back to it. If you just tell a student they failed a math test, they won't improve. You have to show them the exact wrong step, right? Finally, the AI absolutely must generalize. This means learning the actual rule instead of just memorizing the answer."
+        },
+        {
+          "time": "1:11",
+          "text": "You do this by keeping your training and testing data completely separate. If you fixed a spreadsheet mistake using data for **Taipei**, you must test the AI later using a totally different city. It's like giving a student the exact same exam twice. How do you know they got smarter, or if they just memorized the answers? Ultimately, to build a great AI agent, you must show it clear step-by-step examples, learn from its daily mistakes, and always test it with brand new challenges."
+        }
+      ],
+      "notes": [
+        "Whisper 把 Taipei 聽成「type A」，已改正（粗體）；結尾多出一句「Let's get started.」是靜音誤聽，已刪除。",
+        "跟來源對照：① 錄螢幕、滑鼠、鍵盤的示範是課堂講的 OpenCUA；②「已付款訂單漏排除取消」與資料飛輪三步是導讀自擬的例子；③ 導讀說的是「修正資料與驗收資料分開」，AI 把它說成換一個城市測，這是 AI 自己的延伸；④ 做蛋糕食譜、考試的比喻是 AI 自己的；⑤ 課堂還講了五種資料來源、合成軌跡、模擬使用者、reward hacking 與對 harness 過擬合，這段 AI 摘要都沒講。"
+      ],
+      "qs": [
+        {
+          "q": "What is a trajectory?",
+          "a": "A step-by-step record of an agent's actions."
+        },
+        {
+          "q": "In the paid-orders example, what did the AI forget?",
+          "a": "To remove the canceled orders."
+        },
+        {
+          "q": "How do you check that the AI generalizes instead of memorizing?",
+          "a": "Keep training and testing data separate, and test on new data, like a different city."
+        }
+      ],
+      "say": "講出：資料飛輪怎麼運作，以及為什麼訓練和測試資料要分開。",
+      "model": "An agent learns from trajectories, which are step-by-step records of actions, and from an environment where it can practice. A data flywheel means you learn from each failure. If the agent forgets to remove canceled orders, you don't just give it a bad score. You fix that rule and add a correct example. You also keep training and testing data separate. If you fixed the mistake with Taipei data, test it with another city, so you know it learned the rule and didn't just memorize."
     }
   ],
 };
