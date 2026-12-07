@@ -14,7 +14,7 @@ description: "依課表與指定閱讀預習 Stanford CS329Z 第 19 堂 Personal
 draft: false
 ---
 
-> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en)
+> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 62 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 16，與本站第 19 堂編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
@@ -197,7 +197,7 @@ LongNAP 結合參數學習與上下文歷史，用連續手機操作紀錄預測
 
 ## 它在課程裡的位置
 
-第 19 堂把 agent 的起點從指令換成觀察，也是最後一堂正課。課程在 12/9 以期末 Demo Day 收尾；[最終回導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)整理 Demo Day 安排，並把 multimodal、web 與 computer-use agent 的開放問題當成延伸閱讀。
+第 19 堂把 agent 的起點從指令換成觀察，也是最後一堂正課。課程在 12/9 以期末 Demo Day 收尾；[最終回導讀](/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers)整理 Demo Day 安排，並把 multimodal、web 與 computer-use agent 的開放問題當成延伸閱讀。
 
 ## 本堂 Course Material 對照
 
@@ -215,6 +215,7 @@ LongNAP 結合參數學習與上下文歷史，用連續手機操作紀錄預測
 
 ## 更新紀錄
 
+- 2026-12-08：網址改成依官方課表的堂數編號（舊網址 `lecture-18-proactive-agents`），舊網址會自動轉到這裡。
 - 2026-12-07：Stanford Online 已公開本堂錄影（12/4 上架，官方課表已掛上影片連結），狀態改為已附影片並嵌入播放器，改寫影片來源區。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
 
 
@@ -230,6 +231,6 @@ LongNAP 結合參數學習與上下文歷史，用連續手機操作紀錄預測
 
 ## 參考資料
 
-- 站內：[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)、[最終回：期末 Demo Day 與延伸前沿主題](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)、[最終回：期末 Demo Day 與延伸前沿主題](/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 原文：[Shaikh et al., Creating General User Models from Computer Use, UIST 2025](https://arxiv.org/abs/2505.10831)、[Shaikh et al., Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923)、[GUM 專案頁與開源套件](https://generalusermodels.github.io/)、[Horvitz, Principles of Mixed-Initiative User Interfaces, CHI 1999](https://dl.acm.org/doi/10.1145/302979.303030)

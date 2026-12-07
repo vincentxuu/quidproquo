@@ -18,7 +18,7 @@ draft: false
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。本週兩堂錄影都已由 Stanford Online 公開上架：LLM-as-Judge 全片約 80 分鐘（YouTube 編為 Lecture 13）、Agent Safety 全片約 77 分鐘（YouTube 編為 Lecture 14）；YouTube 編號不計客座場次，與本站編號不同，內容就是對應的兩堂。本文依官方課表與指定讀物整理，各節沒有附時間連結，可對照錄影的章節目錄。
 
-這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、11/16 加入 [SWE-bench 客座演講](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 15 堂 LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)、[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)。
+這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、11/16 加入 [SWE-bench 客座演講](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 15 堂 LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)、[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)。
 
 Week 8 是裁判週加安全週。LLM-as-Judge 與評測基建在 11/11（週三），Agent Safety 與 Guardrails 在 11/18（週三）。週五 paper video 到期，季度專案進入最後彩排。
 

@@ -14,7 +14,7 @@ description: "依課表與指定閱讀預習 Stanford CS329Z 第 18 堂 Coding &
 draft: false
 ---
 
-> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en)
+> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 83 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 15，與本站第 18 堂編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
@@ -274,7 +274,7 @@ Patch是否有效，由行為與測試決定。
 
 ## 它在課程裡的位置
 
-coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 context（第 6 堂）、評估四元組（第 13 堂）、沙箱與許可（第 17 堂）。同一週週三（12/2）的[第 19 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)談 personal agent 什麼時候該主動出手。
+coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 context（第 6 堂）、評估四元組（第 13 堂）、沙箱與許可（第 17 堂）。同一週週三（12/2）的[第 19 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents)談 personal agent 什麼時候該主動出手。
 
 ## 本堂 Course Material 對照
 
@@ -292,6 +292,7 @@ coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 con
 
 ## 更新紀錄
 
+- 2026-12-08：網址改成依官方課表的堂數編號（舊網址 `lecture-17-coding-agents`），舊網址會自動轉到這裡。
 - 2026-12-07：Stanford Online 已公開本堂錄影（12/3 上架，官方課表已掛上影片連結），狀態改為已附影片並嵌入播放器，改寫影片來源區。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
 
 
@@ -307,7 +308,7 @@ coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 con
 
 ## 參考資料
 
-- 站內：[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)、[第 19 堂：Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)、[第 19 堂：Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 原文：[Yang et al., SWE-agent](https://arxiv.org/abs/2405.15793)、[Wang et al., OpenHands, ICLR 2025](https://arxiv.org/abs/2407.16741)、[Jimenez et al., SWE-bench, ICLR 2024](https://arxiv.org/abs/2310.06770)、[Wang et al., CodeAct, ICML 2024](https://arxiv.org/abs/2402.01030)、[Muennighoff et al., OctoPack 與 HumanEvalPack](https://arxiv.org/abs/2308.07124)
 - 工具：[OpenHands](https://github.com/OpenHands/openhands)

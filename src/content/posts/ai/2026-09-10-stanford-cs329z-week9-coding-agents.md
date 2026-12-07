@@ -18,7 +18,7 @@ draft: false
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。Coding & Software Agents 的錄影已由 Stanford Online 公開上架，全片約 83 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 15，與本站第 18 堂編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
-這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 Andrew Ng 爐邊對談、11/16 加入 SWE-bench 客座演講，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 16 堂 SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)（11/16）、[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)（11/18）、[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）。
+這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 Andrew Ng 爐邊對談、11/16 加入 SWE-bench 客座演講，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 16 堂 SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)（11/16）、[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)（11/18）、[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)（11/30）。
 
 第九週是寫程式週。週一（十一月十六日）是 SWE-bench 客座場。Coding 與 Software Agents 則排在感恩節停課後的十一月三十日（週一）。第二份作業在週五到期（十一月二十日）。
 

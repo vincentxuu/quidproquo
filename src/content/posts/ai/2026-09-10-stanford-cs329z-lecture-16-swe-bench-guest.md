@@ -20,7 +20,7 @@ draft: false
 
 第 16 堂（11/16 週一）沒有投影片，是一場客座對談：來賓是 [SWE-bench](https://arxiv.org/abs/2310.06770) 的兩位共同作者 Carlos Jimenez 與 Alexander Wettig（都在 Anthropic，Jimenez 做評估、Wettig 做預訓練），主持人是本課講師、同樣是 SWE-bench 共同作者的 John Yang。三人當年都在 Princeton（Jimenez 與 Wettig 是博士生）。前 54 分鐘是 Yang 照自己準備的問題一路問，之後約 28 分鐘開放現場與線上提問。
 
-這堂排在[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)之後、[第 17 堂 agent 安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)之前，Yang 自己說課程正處在談評估與資料的那一半（總覽的閱讀路線表把它排在「安全與應用」的開頭）。Yang 在課堂上提到學生正在做 HW2，要自己出 benchmark 題目，所以整場對談的重點不在 SWE-bench 的分數，而在「一份評估實際上是怎麼做出來的」。讀完這篇，你應該能說明 SWE-bench 一題怎麼判定解出、判斷低分什麼時候代表評估壞掉、說出自己出題時力氣該花在哪裡，以及用「訊號從哪裡來」決定造評估時哪些步驟可以交給 agent。
+這堂排在[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)之後、[第 17 堂 agent 安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)之前，Yang 自己說課程正處在談評估與資料的那一半（總覽的閱讀路線表把它排在「安全與應用」的開頭）。Yang 在課堂上提到學生正在做 HW2，要自己出 benchmark 題目，所以整場對談的重點不在 SWE-bench 的分數，而在「一份評估實際上是怎麼做出來的」。讀完這篇，你應該能說明 SWE-bench 一題怎麼判定解出、判斷低分什麼時候代表評估壞掉、說出自己出題時力氣該花在哪裡，以及用「訊號從哪裡來」決定造評估時哪些步驟可以交給 agent。
 
 讀這篇時把三種內容分開看：一般段落轉述講者在錄影裡說的話；「讀物」那一節依論文寫，不是錄影內容；標「**連回課程**」或「本文註」的段落是本文的整理，不是講者的說法。字幕沒有標說話者，本文依自我介紹與彼此的稱呼判定；判定不了的地方寫「一位來賓」。
 
@@ -59,7 +59,7 @@ Jimenez 的回答從機器學習資料的基本結構講起：任何資料集，
 
 ## 讀物：SWE-bench 論文怎麼出題、怎麼判分
 
-本節依指定讀物 Jimenez、Yang 等人的 [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)（ICLR 2024；本文對照 arXiv 第 3 版），不是錄影內容。後面幾節講者談「怎麼做出來」的地方，這裡先把成品講清楚。[第 18 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)的「讀物 5」也讀過這篇，那邊偏重怎麼拿它評 coding agent，這裡偏重它怎麼建成。
+本節依指定讀物 Jimenez、Yang 等人的 [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)（ICLR 2024；本文對照 arXiv 第 3 版），不是錄影內容。後面幾節講者談「怎麼做出來」的地方，這裡先把成品講清楚。[第 18 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)的「讀物 5」也讀過這篇，那邊偏重怎麼拿它評 coding agent，這裡偏重它怎麼建成。
 
 ### 三階段把九萬個 PR 篩成 2,294 題
 
@@ -205,7 +205,7 @@ Yang 補了兩個例子。一個是早期軌跡裡的好笑安全網：`rm -r` �
 
 一位來賓最後提醒：試著站在模型的位置，每一次任務開始，它面前都是突然冒出一個問題要解。我們解題時常有大量預設的脈絡，模型不一定有。所以要看模型在評估裡做了什麼，看它是不是總在某個兔子洞裡浪費大量工具呼叫，而那從模型的角度可能完全可以理解。
 
-**連回課程**：SWE-agent 的介面設計（ACI）在[第 18 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)有完整的讀物整理；「harness 是什麼」見[第 5 堂框架](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks)。Jimenez 的「先扶一把、再拿掉」可以當成一條實務順序：新任務先用較重的 harness 確認有訊號，再逐步拆掉看分數掉不掉。
+**連回課程**：SWE-agent 的介面設計（ACI）在[第 18 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)有完整的讀物整理；「harness 是什麼」見[第 5 堂框架](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks)。Jimenez 的「先扶一把、再拿掉」可以當成一條實務順序：新任務先用較重的 harness 確認有訊號，再逐步拆掉看分數掉不掉。
 
 **理解檢查**：你在一個新任務上用很重的 harness（大量 prompt、工具與防呆）拿到 30%，用只有 bash 的最小 harness 拿到 5%。依 Jimenez 的說法，這代表什麼？半年後換更強的模型，你預期會看到什麼？**答案判準**：代表模型的原始能力存在，但還不會自己摸清這個環境，重 harness 把能力引出來了；這時評估仍有訊號。換更強的模型後，預期最小 harness 的分數追上甚至超過重 harness，因為重 harness 的部分功能被模型吸收，甚至可能變成干擾。答案要提到「harness 的作用是引出能力，不是能力本身」。
 
@@ -253,7 +253,7 @@ Jimenez 分兩部分回答。第一，工程變便宜了：只要問題想得夠
 
 Yang 追問兩人現在實際怎麼建評估。Wettig 說每個人都得找到自己的工作流程，但有幾個通則：重點是做好介面，讓你能監督模型、搞清楚它們在做什麼。以前 Yang 得一個個翻 scikit-learn 的 PR，找參考解裡有測試的那一個；現在可以直接問模型有沒有這種東西，找到後再自己去核對。開始建環境、抓資料之後，要有好的儀表板顯示正在處理什麼；派很多 agent 進各個環境時，要讓它們都回報到同一個地方，你能進去看 log、抽查，也可以有一個外層 agent 讓你查詢、給你摘要。他也建議主動想可能出錯的情境，直接問模型：發生過哪些錯誤、各個 agent 怎麼修的？因為你不希望它們用損害資料品質的方式硬修。
 
-**連回課程**：「訊號要從哪裡來」和[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)的核心問題相同：用模型評模型時，裁判本身的可信度要靠人工標註校準。
+**連回課程**：「訊號要從哪裡來」和[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)的核心問題相同：用模型評模型時，裁判本身的可信度要靠人工標註校準。
 
 ### 其他角色能幫什麼；SWE-bench Verified 怎麼做出來
 
@@ -307,7 +307,7 @@ Yang 先答。他說很多人覺得寫程式已經解決了、好像要闔上書
 
 ## 它在課程裡的位置
 
-這堂是期中之後的客座，Yang 說課程此時正在談評估與資料。[第 13 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)把評估寫成四元組，SWE-bench 是四元組的經典實例：request 是 issue，environment 是固定在 base commit 的程式碼庫，stopping criteria 是交出 patch，scorer 是 `FAIL_TO_PASS` 加 `PASS_TO_PASS`。[第 14 堂 Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)講可驗證任務進步快，這堂從出題者的角度補上「可驗證」是怎麼做出來的；[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)處理沒有測試可跑的情況，問答裡「人看了是否同意」是同一個判準。SWE-smith 與資料規模見[第 12 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection)，SWE-agent 與 coding agent 的介面設計見[第 18 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)。全課程的閱讀路線見 [CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)。
+這堂是期中之後的客座，Yang 說課程此時正在談評估與資料。[第 13 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)把評估寫成四元組，SWE-bench 是四元組的經典實例：request 是 issue，environment 是固定在 base commit 的程式碼庫，stopping criteria 是交出 patch，scorer 是 `FAIL_TO_PASS` 加 `PASS_TO_PASS`。[第 14 堂 Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)講可驗證任務進步快，這堂從出題者的角度補上「可驗證」是怎麼做出來的；[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)處理沒有測試可跑的情況，問答裡「人看了是否同意」是同一個判準。SWE-smith 與資料規模見[第 12 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection)，SWE-agent 與 coding agent 的介面設計見[第 18 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)。全課程的閱讀路線見 [CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)。
 
 ## 自我檢查（綜合）
 
@@ -329,4 +329,4 @@ Yang 先答。他說很多人覺得寫程式已經解決了、好像要闔上書
 - 讀物：Jimenez, Yang, Wettig, Yao, Pei, Press, Narasimhan, [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)（ICLR 2024）
 - OpenAI：[Introducing SWE-bench Verified](https://openai.com/index/introducing-swe-bench-verified/)（2024-08-13）
 - 相關 benchmark：Chen et al., [Evaluating Large Language Models Trained on Code（HumanEval）](https://arxiv.org/abs/2107.03374)；Yao et al., [τ-bench](https://arxiv.org/abs/2406.12045)
-- 站內：[第 5 堂：Agent Frameworks](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks)、[第 10 堂：Terminal-Bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-10-terminal-bench)、[第 11 堂：Data for Agentic Systems](/posts/ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents)、[第 12 堂：Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection)、[第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)、[第 14 堂：Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、[第 15 堂：LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)、[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)、[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 5 堂：Agent Frameworks](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks)、[第 10 堂：Terminal-Bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-10-terminal-bench)、[第 11 堂：Data for Agentic Systems](/posts/ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents)、[第 12 堂：Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection)、[第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)、[第 14 堂：Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、[第 15 堂：LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)、[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)、[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)

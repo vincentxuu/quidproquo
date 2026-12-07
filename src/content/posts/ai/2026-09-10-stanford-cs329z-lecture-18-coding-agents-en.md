@@ -14,7 +14,7 @@ description: "A preview of Stanford CS329Z Lecture 18, Coding & Software Agents:
 draft: false
 ---
 
-> :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)
+> :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)
 
 **Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 83 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 15 rather than this series' Lecture 18, but it is this lecture). This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
@@ -274,7 +274,7 @@ Fix the base commit and clean environment and separately test the repair and beh
 
 ## Where it sits in the course
 
-Coding agents tie the earlier lectures together: tools (Lecture 4), loops and context (Lecture 6), the evaluation 4-tuple (Lecture 13), and sandboxes and permissions (Lecture 17). On Wednesday of the same week (Dec 2), [Lecture 19](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en) asks when a personal agent should act first.
+Coding agents tie the earlier lectures together: tools (Lecture 4), loops and context (Lecture 6), the evaluation 4-tuple (Lecture 13), and sandboxes and permissions (Lecture 17). On Wednesday of the same week (Dec 2), [Lecture 19](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents-en) asks when a personal agent should act first.
 
 ## Course material for this lecture
 
@@ -292,6 +292,7 @@ Coding agents tie the earlier lectures together: tools (Lecture 4), loops and co
 
 ## Update log
 
+- 2026-12-08: URL renumbered to match the official CS329Z schedule (old: `lecture-17-coding-agents`). The old address redirects here.
 - 2026-12-07: Stanford Online has published this lecture's recording (up on Dec 3; the official schedule now links to it), so the status is now Videos included, the player is embedded, and the video-source section is rewritten. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
 
 
@@ -307,7 +308,7 @@ Coding agents tie the earlier lectures together: tools (Lecture 4), loops and co
 
 ## References
 
-- On this site: [Lecture 17: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en), [Lecture 19: Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 17: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en), [Lecture 19: Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Yang et al., SWE-agent](https://arxiv.org/abs/2405.15793), [Wang et al., OpenHands, ICLR 2025](https://arxiv.org/abs/2407.16741), [Jimenez et al., SWE-bench, ICLR 2024](https://arxiv.org/abs/2310.06770), [Wang et al., CodeAct, ICML 2024](https://arxiv.org/abs/2402.01030), [Muennighoff et al., OctoPack and HumanEvalPack](https://arxiv.org/abs/2308.07124)
 - Tools: [OpenHands](https://github.com/OpenHands/openhands)

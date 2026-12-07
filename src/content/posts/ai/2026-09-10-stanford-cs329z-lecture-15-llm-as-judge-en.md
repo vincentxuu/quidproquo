@@ -14,7 +14,7 @@ description: "A preview of Stanford CS329Z Lecture 15, LLM-as-Judge & Evaluation
 draft: false
 ---
 
-> :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)
+> :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)
 
 **Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 80 minutes (the YouTube title numbers it Lecture 13, which differs from this series' numbering, but it is this lecture). This post follows the official schedule and readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
@@ -255,7 +255,7 @@ Collect complaints paired with actual trajectories. Mark the relevant action and
 
 ## Where it sits in the course
 
-The previous session (Nov 9), the [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en), pointed out that judgment tasks have no reference answer and that AI improves slowly on them, which is exactly the problem a model judge has to face. Lecture 15 lets scores judge quality. The next session (Nov 16) is the [SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en), and [Lecture 17](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en) then answers a different question: why an agent that passes evaluation can still cause harm in deployment. HW2 requires at least one LLM-as-judge, and this lecture's calibration steps apply directly.
+The previous session (Nov 9), the [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en), pointed out that judgment tasks have no reference answer and that AI improves slowly on them, which is exactly the problem a model judge has to face. Lecture 15 lets scores judge quality. The next session (Nov 16) is the [SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en), and [Lecture 17](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en) then answers a different question: why an agent that passes evaluation can still cause harm in deployment. HW2 requires at least one LLM-as-judge, and this lecture's calibration steps apply directly.
 
 ## Course material for this lecture
 
@@ -275,7 +275,7 @@ The previous session (Nov 9), the [Andrew Ng fireside chat](/posts/ai/2026-09-10
 
 ## Update log
 
-
+- 2026-12-08: URL renumbered to match the official CS329Z schedule (old: `lecture-14-llm-as-judge`). The old address redirects here.
 - 2026-12-01: The guide to the Lecture 16 SWE-bench guest lecture is up; the pointer to the next session in "Where it sits in the course" now links to it.
 - 2026-12-01: The guide to the Lecture 14 Andrew Ng fireside chat is up; added links to it in "Where it sits in the course" and the on-site references.
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, so this lecture is now Lecture 15 (Wed Nov 11); the slides and the Stanford Online recording are public, so the video is embedded, the video status changed to videos included, and the video sources section was rewritten.
@@ -291,6 +291,6 @@ The previous session (Nov 9), the [Andrew Ng fireside chat](/posts/ai/2026-09-10
 
 ## References
 
-- On this site: [Lecture 13: Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks-en), [Lecture 14: Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en), [Lecture 17: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 13: Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks-en), [Lecture 14: Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en), [Lecture 17: Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Grace et al., Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents), [Zheng et al., Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena, NeurIPS 2023](https://arxiv.org/abs/2306.05685), [Ryan et al., AutoMetrics](https://arxiv.org/abs/2512.17267), [Zhu et al., AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn)

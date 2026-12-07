@@ -14,7 +14,7 @@ description: "A preview of Stanford CS329Z Lecture 19, Personal Agents, from rea
 draft: false
 ---
 
-> :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)
+> :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents)
 
 **Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 62 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 16 rather than this series' Lecture 19, but it is this lecture). This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
@@ -197,7 +197,7 @@ List enabled channels, data, and actions and check permissions and disable contr
 
 ## Where it sits in the course
 
-Lecture 19 moves the agent's starting point from instructions to observations, and it is the last regular lecture. The course ends with the Final Project Demo Day on Dec 9; the [finale guide](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en) covers the Demo Day arrangements and treats open problems in multimodal, web and computer-use agents as extended reading.
+Lecture 19 moves the agent's starting point from instructions to observations, and it is the last regular lecture. The course ends with the Final Project Demo Day on Dec 9; the [finale guide](/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers-en) covers the Demo Day arrangements and treats open problems in multimodal, web and computer-use agents as extended reading.
 
 ## Course material for this lecture
 
@@ -215,6 +215,7 @@ Lecture 19 moves the agent's starting point from instructions to observations, a
 
 ## Update log
 
+- 2026-12-08: URL renumbered to match the official CS329Z schedule (old: `lecture-18-proactive-agents`). The old address redirects here.
 - 2026-12-07: Stanford Online has published this lecture's recording (up on Dec 4; the official schedule now links to it), so the status is now Videos included, the player is embedded, and the video-source section is rewritten. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
 
 
@@ -230,6 +231,6 @@ Lecture 19 moves the agent's starting point from instructions to observations, a
 
 ## References
 
-- On this site: [Lecture 18: Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en), [Finale: Final Project Demo Day and extended frontier topics](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 18: Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents-en), [Finale: Final Project Demo Day and extended frontier topics](/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Shaikh et al., Creating General User Models from Computer Use, UIST 2025](https://arxiv.org/abs/2505.10831), [Shaikh et al., Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923), [GUM project page and open-source package](https://generalusermodels.github.io/), [Horvitz, Principles of Mixed-Initiative User Interfaces, CHI 1999](https://dl.acm.org/doi/10.1145/302979.303030)

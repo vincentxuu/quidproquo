@@ -18,7 +18,7 @@ draft: false
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片 70 分 50 秒，本文依序涵蓋整場對談與現場問答；每節開頭有錄影時間連結，想聽原話時點進去即可，引文以錄影字幕為準。
 
-第 14 堂（11/9 週一）沒有投影片，也沒有指定讀物，是一場爐邊對談：課程講師 Diyi Yang 提問，來賓是 [Andrew Ng](https://learnvector.ai/)（Coursera 與 Google Brain 共同創辦人、DeepLearning.AI 創辦人）。前 47 分鐘是 Yang 的七個問題，之後約 23 分鐘開放現場與線上提問。這堂排在[第 13 堂 benchmark 設計](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)與[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)之間，Ng 開場講的正好是評估紀律，中段講的「判斷型任務」正是第 15 堂要處理的難題。
+第 14 堂（11/9 週一）沒有投影片，也沒有指定讀物，是一場爐邊對談：課程講師 Diyi Yang 提問，來賓是 [Andrew Ng](https://learnvector.ai/)（Coursera 與 Google Brain 共同創辦人、DeepLearning.AI 創辦人）。前 47 分鐘是 Yang 的七個問題，之後約 23 分鐘開放現場與線上提問。這堂排在[第 13 堂 benchmark 設計](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)與[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)之間，Ng 開場講的正好是評估紀律，中段講的「判斷型任務」正是第 15 堂要處理的難題。
 
 讀這篇時把兩種內容分開看：一般段落轉述 Ng 與 Yang 在錄影裡說的話，標「**連回課程**」的段落是本文把對談接回本系列前面幾堂的整理，不是講者的說法。兩人有幾處明確意見不同（程式碼要不要審、AI 能不能讓有動機的人自學到專家），本文照實並列，不替誰下結論。
 
@@ -71,7 +71,7 @@ Ng 先提到今年初開始流行的 agent harness 設計模式。接著他講�
 
 第二個例子是他週末用一個公開 API，實際被限流的門檻遠低於官網公布的數字，工具等於壞了，只好替 agent 換一個工具。沒試之前，他不可能知道這件事。他的結論是很多事只能靠實際試出來（"discover empirically rather than by theorizing about it"）。
 
-**連回課程**：Ng 列的瓶頸幾乎對應到本系列的各堂：記憶壓縮是[第 7 堂記憶](/posts/ai/2026-09-10-stanford-cs329z-lecture-07-memory)，工具組是[第 4 堂工具使用](/posts/ai/2026-09-10-stanford-cs329z-lecture-04-tool-use)，harness 的差距是[第 5 堂框架](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks)，沙箱與護欄是[第 17 堂 agent 安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)。這些主題各自都重要，但在你自己的系統裡哪一個才是瓶頸，要先跑起來才知道。
+**連回課程**：Ng 列的瓶頸幾乎對應到本系列的各堂：記憶壓縮是[第 7 堂記憶](/posts/ai/2026-09-10-stanford-cs329z-lecture-07-memory)，工具組是[第 4 堂工具使用](/posts/ai/2026-09-10-stanford-cs329z-lecture-04-tool-use)，harness 的差距是[第 5 堂框架](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks)，沙箱與護欄是[第 17 堂 agent 安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)。這些主題各自都重要，但在你自己的系統裡哪一個才是瓶頸，要先跑起來才知道。
 
 **理解檢查**：組員提議先花一個月替你們的 agent 寫一套完整的檔案操作工具，再開始測。用 Ng 的論點回應。**答案判準**：要指出瓶頸在哪事先不知道，可能是指示遵循、意圖推斷或 token 成本，不一定是工具；建議先用最小工具組（例如 bash）在沙箱裡跑一版、看失敗分布，再決定投資哪裡。只說「先做 MVP」而沒提沙箱或用失敗決定方向，不算完整。
 
@@ -111,7 +111,7 @@ Ng 承認焦慮是真的，很多應屆畢業生（不只 CS）找工作比以�
 
 他接著回顧歷史：每次 AI 有突破，人性傾向把它推廣到其他能力上。IBM Watson 贏了 Jeopardy!、AlphaGo 贏了圍棋、Deep Blue 擊敗西洋棋世界冠軍 Kasparov，當時都很轟動，但都沒有像大家想的那樣推廣出去。他認為現在 AI 在可驗證任務上的進步真實而有價值，在判斷型任務也有些進步，但兩者落差很大，很多人對判斷型任務的進展過度樂觀，人在這些任務上還有很大的角色。
 
-**連回課程**：這張表直接說明了[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)為什麼存在：可驗證任務用測試判分就好（第 13 堂的 scorer），判斷型任務沒有標準答案，只好請模型當裁判，而裁判本身也要驗證。Ng 說的獎勵函數不對就會 reward hacking，和第 13 堂談的 scorer 漏洞是同一類問題。
+**連回課程**：這張表直接說明了[第 15 堂 LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)為什麼存在：可驗證任務用測試判分就好（第 13 堂的 scorer），判斷型任務沒有標準答案，只好請模型當裁判，而裁判本身也要驗證。Ng 說的獎勵函數不對就會 reward hacking，和第 13 堂談的 scorer 漏洞是同一類問題。
 
 **理解檢查**：把下列任務分到「可驗證」或「判斷型」，並說明對 agent 開發的影響：(1) 把 SQL 查詢從 MySQL 方言改寫成 PostgreSQL；(2) 決定客服 agent 遇到退款爭議時要不要轉真人。**答案判準**：(1) 可驗證，能跑兩邊資料庫比對結果，可大量自動評估；(2) 判斷型，沒有唯一正解，評估要靠人工標註或經過校準的 LLM 裁判，迭代會慢得多。答案要點出「能否自動判分」決定評估成本。
 
@@ -189,7 +189,7 @@ Yang 把這點變成研究問題：人類專家修某類 issue 寫的 patch 通�
 
 Ng 回答："I 2/3 agree with you." 他同意 coding agent 不知為何特別愛寫冗長的程式碼，叫它做一個空白網頁都會生出大量 CSS；他也認為更短、更好解釋的程式碼不只方便人審，也方便 AI agent 審。接著他提到一個不太好的事實：不少 AI 公司有讓我們多用 token 的誘因，他覺得用某些 coding harness 時，token 消耗似乎比實際需要的高。（他同意的是哪三分之二、不同意的是哪三分之一，錄影裡沒有明講。）
 
-**連回課程**：Ng 的工作目錄沙箱，就是[第 17 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)講的沙箱與許可：用程式限制 agent 能碰的範圍，不靠模型自己守規矩；Yang 的密碼外洩例子和 patch 長度問題，接到[第 18 堂 coding agent](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/16 的 [SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)也在談同一類任務）。兩人的分歧可以拆成兩個問題來看：信任機制能不能取代人工審查（Ng 說多數情況可以，Yang 說短期不行），以及審查成本能不能降低（兩人都同意要讓程式碼變短）。
+**連回課程**：Ng 的工作目錄沙箱，就是[第 17 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)講的沙箱與許可：用程式限制 agent 能碰的範圍，不靠模型自己守規矩；Yang 的密碼外洩例子和 patch 長度問題，接到[第 18 堂 coding agent](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)（11/16 的 [SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)也在談同一類任務）。兩人的分歧可以拆成兩個問題來看：信任機制能不能取代人工審查（Ng 說多數情況可以，Yang 說短期不行），以及審查成本能不能降低（兩人都同意要讓程式碼變短）。
 
 **理解檢查**：你要讓 coding agent 自動修改一個內部報表工具（約 3,000 行，只有公司內部使用），以及一段處理付款授權的模組（約 200 行）。依兩位講者的論點，各自該怎麼安排人工審查？**答案判準**：報表工具接近 Ng 說的「相對於風險可接受」：靠測試、CI、沙箱與權限限制，不必逐行審。付款模組程式碼少、風險高，符合 Ng 自己說的「該派人審」的例外，Yang 的立場更會要求審。好的答案會用「程式碼量 × 風險」兩個維度來判斷，並提到沙箱或權限是用程式強制的保護。
 
@@ -273,7 +273,7 @@ Ng 說他的孩子 5 歲和 7 歲，AI 使用很有限，但他在教女兒打�
 
 ## 它在課程裡的位置
 
-這堂是期中之後的客座對談，前後兩堂都在談評估：[第 13 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)把評估規格寫成四元組，[第 15 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)處理沒有標準答案時怎麼請模型當裁判。Ng 的開場（評估紀律、光譜式流程）替第 13 堂補上「什麼時候該用」，他的可驗證 vs 判斷型框架替第 15 堂說明「為什麼需要」。程式碼審查的爭論則預告了後面的[第 17 堂 agent 安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)與[第 18 堂 coding agent](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)。全課程的閱讀路線見 [CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)。
+這堂是期中之後的客座對談，前後兩堂都在談評估：[第 13 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)把評估規格寫成四元組，[第 15 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)處理沒有標準答案時怎麼請模型當裁判。Ng 的開場（評估紀律、光譜式流程）替第 13 堂補上「什麼時候該用」，他的可驗證 vs 判斷型框架替第 15 堂說明「為什麼需要」。程式碼審查的爭論則預告了後面的[第 17 堂 agent 安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)與[第 18 堂 coding agent](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)。全課程的閱讀路線見 [CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)。
 
 ## 自我檢查（綜合）
 
@@ -294,4 +294,4 @@ Ng 說他的孩子 5 歲和 7 歲，AI 使用很有限，但他在教女兒打�
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 研究：Bastani et al., [Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://www.pnas.org/doi/10.1073/pnas.2422633122)（PNAS, 2025）
 - LearnVector：[官網](https://learnvector.ai/)、[Coursera 對 LearnVector 的策略投資新聞稿](https://investor.coursera.com/news/news-details/2026/Coursera-Makes-100-Million-Strategic-Investment-in-LearnVector-a-New-AI-Native-Learning-Company-Founded-by-Andrew-Ng/default.aspx)
-- 站內：[第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)、[第 15 堂：LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)、[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)、[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 13 堂：Evaluation Fundamentals & Benchmark Design](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)、[第 15 堂：LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)、[第 17 堂：Agent Safety & Guardrails](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)、[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)

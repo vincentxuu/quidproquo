@@ -14,7 +14,7 @@ description: "A preview of Stanford CS329Z Lecture 17, Agent Safety & Guardrails
 draft: false
 ---
 
-> :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)
+> :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)
 
 **Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 77 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 14 rather than this series' Lecture 17, but it is this lecture). This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
@@ -336,7 +336,7 @@ Write release conditions for one high-risk feature: the dangerous scenario, requ
 
 ## Where it sits in the course
 
-Lecture 17 puts limits on what the agent may do. After the Thanksgiving week with no class, [Lecture 18](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30) covers coding agents, where sandboxes and permissions are everyday design decisions.
+Lecture 17 puts limits on what the agent may do. After the Thanksgiving week with no class, [Lecture 18](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents-en) (Nov 30) covers coding agents, where sandboxes and permissions are everyday design decisions.
 
 ## Course material for this lecture
 
@@ -354,6 +354,7 @@ Lecture 17 puts limits on what the agent may do. After the Thanksgiving week wit
 
 ## Update log
 
+- 2026-12-08: URL renumbered to match the official CS329Z schedule (old: `lecture-15-agent-safety`). The old address redirects here.
 - 2026-12-07: Stanford Online has published this lecture's recording (up on Dec 1; the official schedule now links to it), so the status is now Videos included, the player is embedded, and the video-source section is rewritten. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
 
 
@@ -370,6 +371,6 @@ Lecture 17 puts limits on what the agent may do. After the Thanksgiving week wit
 
 ## References
 
-- On this site: [Lecture 15: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en), [Lecture 18: Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 15: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en), [Lecture 18: Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Shao et al., PrivacyLens, NeurIPS 2024](https://arxiv.org/abs/2409.00138), [Zhang & Yang, Searching for Privacy Risks via Simulation](https://arxiv.org/abs/2508.10880), [Li, Agentic LLMs as Powerful Deanonymizers](https://arxiv.org/abs/2601.05918), [Wen et al., Contextualized Privacy Defense](https://arxiv.org/abs/2603.02983), [OpenAI, Understanding Prompt Injections](https://openai.com/index/prompt-injections/), [Anthropic, Responsible Scaling Policy v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy), [Anthropic, current RSP](https://www.anthropic.com/responsible-scaling-policy)

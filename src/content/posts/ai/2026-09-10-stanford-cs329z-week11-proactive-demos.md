@@ -18,7 +18,7 @@ draft: false
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。Proactive Agents 的錄影已由 Stanford Online 公開上架，全片約 62 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 16，與本站第 19 堂編號不同，內容就是這一堂）；期末 Demo Day（12/9）在官方課表沒有影片連結。本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
-這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、11/16 加入 [SWE-bench 客座演講](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）、[第 19 堂 Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)（12/2）、[最終回：期末 Demo Day](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)（12/9）。
+這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、11/16 加入 [SWE-bench 客座演講](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)（11/30）、[第 19 堂 Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents)（12/2）、[最終回：期末 Demo Day](/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers)（12/9）。
 
 想像兩種助理。第一種永遠等你開口，你沒說，它就不動。第二種會看：你收到朋友的婚禮邀請，它先查好租西裝的地點與預算，把結果放在你面前。第一種叫 reactive，第二種叫 [proactive agent](https://arxiv.org/abs/2505.10831)，Week 11 的 Personal Agents 課（12/2 週三）談的正是第二種。
 

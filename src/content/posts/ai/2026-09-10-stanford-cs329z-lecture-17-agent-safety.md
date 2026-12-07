@@ -14,7 +14,7 @@ description: "依課表與指定閱讀預習 Stanford CS329Z 第 17 堂 Agent Sa
 draft: false
 ---
 
-> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en)
+> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 77 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 14，與本站第 17 堂編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
@@ -338,7 +338,7 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 ## 它在課程裡的位置
 
-第 17 堂替 agent 的行動設下限制。感恩節週停課後，[第 18 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）談 coding agent：沙箱與許可在那裡是每天都會碰到的設計。
+第 17 堂替 agent 的行動設下限制。感恩節週停課後，[第 18 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)（11/30）談 coding agent：沙箱與許可在那裡是每天都會碰到的設計。
 
 ## 本堂 Course Material 對照
 
@@ -356,6 +356,7 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 ## 更新紀錄
 
+- 2026-12-08：網址改成依官方課表的堂數編號（舊網址 `lecture-15-agent-safety`），舊網址會自動轉到這裡。
 - 2026-12-07：Stanford Online 已公開本堂錄影（12/1 上架，官方課表已掛上影片連結），狀態改為已附影片並嵌入播放器，改寫影片來源區。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
 
 
@@ -372,6 +373,6 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 ## 參考資料
 
-- 站內：[第 15 堂：LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)、[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 15 堂：LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)、[第 18 堂：Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 原文：[Shao et al., PrivacyLens, NeurIPS 2024](https://arxiv.org/abs/2409.00138)、[Zhang & Yang, Searching for Privacy Risks via Simulation](https://arxiv.org/abs/2508.10880)、[Li, Agentic LLMs as Powerful Deanonymizers](https://arxiv.org/abs/2601.05918)、[Wen et al., Contextualized Privacy Defense](https://arxiv.org/abs/2603.02983)、[OpenAI, Understanding Prompt Injections](https://openai.com/index/prompt-injections/)、[Anthropic, Responsible Scaling Policy v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)、[Anthropic, current RSP](https://www.anthropic.com/responsible-scaling-policy)

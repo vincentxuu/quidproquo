@@ -1467,7 +1467,7 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       "id": "lecture-15",
       "lecture": "第 15 堂",
       "title": "LLM 當評審：裁判也要被檢查",
-      "post": "ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge",
       "audio": "/audio/listening/stanford-cs329z/lecture-15.mp3",
       "duration": "1:43",
       "points": [
@@ -1669,7 +1669,7 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       "id": "lecture-17",
       "lecture": "第 17 堂",
       "title": "agent 安全：隱私、提示注入與人類把關",
-      "post": "ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety",
       "audio": "/audio/listening/stanford-cs329z/lecture-17.mp3",
       "duration": "1:53",
       "points": [
@@ -1772,7 +1772,7 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       "id": "lecture-18",
       "lecture": "第 18 堂",
       "title": "coding agent：介面、沙箱與驗收",
-      "post": "ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents",
       "audio": "/audio/listening/stanford-cs329z/lecture-18.mp3",
       "duration": "1:39",
       "points": [
@@ -1875,7 +1875,7 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       "id": "lecture-19",
       "lecture": "第 19 堂",
       "title": "主動式 agent：什麼時候該出手",
-      "post": "ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents",
       "audio": "/audio/listening/stanford-cs329z/lecture-19.mp3",
       "duration": "1:31",
       "points": [
@@ -1978,7 +1978,7 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       "id": "demo-day",
       "lecture": "最終回",
       "title": "Demo Day 與延伸主題：上線前先驗證",
-      "post": "ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day",
+      "post": "ai/2026-09-10-stanford-cs329z-demo-day-frontiers",
       "audio": "/audio/listening/stanford-cs329z/demo-day.mp3",
       "duration": "1:21",
       "points": [

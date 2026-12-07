@@ -86,6 +86,17 @@ export default defineConfig({
   output: 'server',
   // 已發佈文章換檔名時，舊網址一律留一條 301，外站連過來才不會 404。
   redirects: {
+    // Stanford CS329Z：檔名照官方課表堂數重編（2026-12-08），舊網址轉到新網址。
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day': { destination: '/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers-en', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents-en', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents-en', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en', status: 301 },
     // Agent 隔離邊界：移除重複附錄，保留原文導讀（2026-10-26）。
     '/posts/ai/2026-10-24-agent-isolation-retelling-check': { destination: '/posts/ai/2026-10-24-agent-isolation-openai-red-team-reading', status: 301 },
     '/posts/ai/2026-10-24-agent-isolation-retelling-check-en': { destination: '/posts/ai/2026-10-24-agent-isolation-openai-red-team-reading-en', status: 301 },

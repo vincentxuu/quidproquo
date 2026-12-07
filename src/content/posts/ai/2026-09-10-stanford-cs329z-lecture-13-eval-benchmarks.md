@@ -177,7 +177,7 @@ Zhu 等人的論文開門見山：很多 agentic benchmark 的題目設定或獎
 
 ## 它在課程裡的位置
 
-第 13 堂把評估規格寫完整。下一週週一（11/9）是 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)，週三（11/11）的[第 15 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)處理沒有標準答案時怎麼請模型當裁判。HW2 要依四元組建 benchmark 任務，本堂的檢查表可以直接拿來自我審查。
+第 13 堂把評估規格寫完整。下一週週一（11/9）是 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)，週三（11/11）的[第 15 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)處理沒有標準答案時怎麼請模型當裁判。HW2 要依四元組建 benchmark 任務，本堂的檢查表可以直接拿來自我審查。
 
 ## 本堂 Course Material 對照
 
@@ -210,6 +210,6 @@ Zhu 等人的論文開門見山：很多 agentic benchmark 的題目設定或獎
 
 ## 參考資料
 
-- 站內：[第 12 堂：Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection)、[第 15 堂：LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
+- 站內：[第 12 堂：Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection)、[第 15 堂：LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)、[CS329Z 總導讀](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)
 - 課程：[CS329Z 官網課表](https://cs329z.stanford.edu/)
 - 原文：[Shankar et al., Who Validates the Validators?](https://arxiv.org/abs/2404.12272)、[Zhu et al., Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825)
