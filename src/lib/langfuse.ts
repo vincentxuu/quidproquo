@@ -106,6 +106,7 @@ export interface TraceOptions {
   id: string
   name: string
   userId?: string
+  sessionId?: string
   input?: unknown
   metadata?: Record<string, unknown>
 }
@@ -115,6 +116,7 @@ export async function createTrace(opts: TraceOptions): Promise<void> {
     id: opts.id,
     name: opts.name,
     userId: opts.userId,
+    sessionId: opts.sessionId,
     input: opts.input,
     metadata: opts.metadata,
     environment: getConfig().environment,
@@ -131,9 +133,28 @@ export interface SpanOptions {
   startTime?: string
   endTime?: string
   metadata?: Record<string, unknown>
+  /** With a model, the step is sent as a generation so token usage and cost are tracked. */
+  model?: string
+  usage?: { input: number; output: number }
 }
 
 export async function createSpan(opts: SpanOptions): Promise<void> {
+  if (opts.model) {
+    await post('/api/public/generations', {
+      id: opts.id,
+      traceId: opts.traceId,
+      name: opts.name,
+      input: opts.input,
+      output: opts.output,
+      startTime: opts.startTime ?? new Date().toISOString(),
+      endTime: opts.endTime,
+      metadata: opts.metadata,
+      model: opts.model,
+      usage: opts.usage ? { input: opts.usage.input, output: opts.usage.output, unit: 'TOKENS' } : undefined,
+      environment: getConfig().environment,
+    })
+    return
+  }
   await post('/api/public/spans', {
     id: opts.id,
     traceId: opts.traceId,
