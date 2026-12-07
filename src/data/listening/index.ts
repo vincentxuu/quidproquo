@@ -223,6 +223,110 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       ],
       "say": "講出：為什麼不要一次給模型所有資料，以及為什麼格式對還不夠。",
       "model": "Context is a limited budget, so you shouldn't give the model everything at once. Give it a short index first, and let it read the full text only when it needs to decide something. For outputs, a structured format works like a contract. But a correct format doesn't mean correct facts. In the Thursday email example, the form looks fine but misses the time zone, the date, and the receiver."
+    },
+    {
+      "id": "lecture-03",
+      "lecture": "第 3 堂",
+      "title": "切 chunk、選搜尋、讓 agent 決定",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-03-rag",
+      "audio": "/audio/listening/stanford-cs329z/lecture-03.mp3",
+      "duration": "1:20",
+      "points": [
+        "**RAG** 是讓 AI 先查外部資料再回答，不用靠猜。這段講三件事。",
+        "第一，**chunk 怎麼切**很重要。切錯位置，關鍵資訊就斷掉：「成長 500 萬美元」這個數字跟公司名 Acme 被切到不同段，那個數字就沒用了。",
+        "第二，**不同搜尋法解不同問題**：找錯誤碼這種精確字面用 keyword 搜尋，找換了說法的概念用 dense（依語意）搜尋，通常兩個合併最好。",
+        "第三，**agentic RAG**：讓 agent 自己決定何時查、問什麼、何時停。查不到就承認不知道，不要編答案。"
+      ],
+      "words": [
+        {
+          "en": "external",
+          "zh": "外部的",
+          "sound": "ex-TER-nul"
+        },
+        {
+          "en": "chunking",
+          "zh": "把文件切成小段",
+          "sound": "CHUNK-ing"
+        },
+        {
+          "en": "slice",
+          "zh": "切開",
+          "sound": "SLICE"
+        },
+        {
+          "en": "isolated",
+          "zh": "孤立的、被切開的",
+          "sound": "EYE-so-lay-tid"
+        },
+        {
+          "en": "exact",
+          "zh": "精確的",
+          "sound": "ig-ZACT"
+        },
+        {
+          "en": "error code",
+          "zh": "錯誤碼",
+          "sound": "AIR-er code"
+        },
+        {
+          "en": "dense",
+          "zh": "密集（向量）的，這裡指依語意搜尋",
+          "sound": "DENSE"
+        },
+        {
+          "en": "wording",
+          "zh": "措辭、用字",
+          "sound": "WER-ding"
+        },
+        {
+          "en": "crucially",
+          "zh": "最關鍵的是",
+          "sound": "KROO-shul-ee"
+        },
+        {
+          "en": "evidence",
+          "zh": "證據",
+          "sound": "EV-ih-dence"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on building your first **RAG** system from Stanford's **CS329Z** class. This guide shows how to build a RAG system, which gives an AI external facts to read, so it doesn't have to guess. First, how you cut your text matters. This is called chunking, meaning you slice a long document into smaller pieces for the AI. Think of it like cutting up a photograph. Cut off the face, and you lose the most important part."
+        },
+        {
+          "time": "0:20",
+          "text": "If you slice a document and separate a $5 million growth number from the Acme company name, that isolated number is totally useless to the AI. So, once you have good chunks, how does the AI actually find the right one? Second, different search methods solve different problems. The system has to search your chunks to find answers, and no single method is perfect. So, do you search for exact words or general meaning?"
+        },
+        {
+          "time": "0:42",
+          "text": "Well, use a keyword search to find an exact error code, but use a dense, meaning-based search to find broad ideas that use different wording. Honestly, combining both is usually best. Now, how do we stop the AI from answering when the facts just aren't there? Finally, adding an agent makes the system smarter. **Agentic RAG** means the AI gets to make its own decisions."
+        },
+        {
+          "time": "1:02",
+          "text": "It decides when to search, what to ask, and crucially, when to stop. If the facts are missing, the agent stops and admits it doesn't know, rather than making up a fake answer. By cutting text carefully, choosing the right search method, and letting an agent control the flow, you build an AI that relies on real evidence instead of blind guesses."
+        }
+      ],
+      "notes": [
+        "Whisper 把 Agentic RAG 寫成「A gentic rag」，已改正（粗體）；音檔結尾的靜音被 Whisper 誤聽成幾行網址，已刪除。",
+        "跟來源對照：①「500 萬美元」是 AI 自己加的數字，課堂的 ACME 例子只說片段裡有「成長了多少」卻沒有公司與季度；② 照片切掉臉的比喻是 AI 自己的；③「查不到就停下來交代」是導讀建議的自測方式；④ 課堂還講了 RAPTOR／GraphRAG、HNSW 近似搜尋、reranker 與 ColBERT、評估指標，這段 AI 摘要都沒講。"
+      ],
+      "qs": [
+        {
+          "q": "Why is a number like \"$5 million growth\" useless after a bad cut?",
+          "a": "Because it was separated from the company name (Acme), so the AI can't tell whose number it is."
+        },
+        {
+          "q": "Which search method should you use to find an exact error code?",
+          "a": "Keyword search. Dense, meaning-based search is for ideas written in different words."
+        },
+        {
+          "q": "In agentic RAG, what should the agent do when the facts are missing?",
+          "a": "Stop and admit it doesn't know, instead of making up an answer."
+        }
+      ],
+      "say": "講出：chunk 為什麼要切對，以及 keyword 和 dense 搜尋各適合找什麼。",
+      "model": "A RAG system lets the AI read real facts before it answers. First, chunking matters. If you cut a document in the wrong place, a number can lose its company name and become useless. Second, keyword search is good for exact words, like an error code, and dense search is good for the same idea in different words. Using both is usually best. Finally, in agentic RAG, the agent decides when to search and when to stop, and it should admit when it can't find the answer."
     }
   ],
 };
