@@ -1,7 +1,7 @@
 ---
 title: "幫 agent 上護欄：隱私、提示注入、沙箱與許可｜Stanford CS329Z 第 17 堂"
 date: 2026-09-10
-updated: 2026-10-29
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent]
@@ -16,11 +16,17 @@ draft: false
 
 > :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 77 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 14，與本站第 17 堂編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
 品質評分過關，不代表 agent 可以放手去做。第 17 堂（11/18 週三，Agent Safety & Guardrails）處理的是行動授權：agent 能讀到的資料，不表示能傳出去；網頁或文件裡的指令，不表示是使用者的指令。課表列出工具存取的隱私風險、提示注入、紅隊、沙箱與許可模型、輸出護欄、責任歸屬，以及人類把關的模式。
 
 指定讀物是 Shao 等人的 [PrivacyLens](https://arxiv.org/abs/2409.00138)、Zhang 與 Yang 的隱私風險模擬搜尋，以及 Li 的 agent 去匿名化研究；延伸閱讀是情境化隱私防禦、OpenAI 的提示注入說明與 Anthropic 的 Responsible Scaling Policy。本文六篇都深讀。本文寫於這堂開課前，是依官方課表與指定閱讀寫的預習。官方[投影片](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf)後來已公開，本文尚未依投影片改寫，不代表講師在課堂上說過的內容。堂次編號依官方投影片檔名。
+
+
+```youtube
+url: https://www.youtube.com/watch?v=svGRZtwuUs4
+title: AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang
+```
 
 ## 工具能讀到，不表示能傳出去
 
@@ -343,18 +349,14 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 ## 課程影片來源
 
-官方 Logistics 頁（2026-11-09 即時讀取）的 Lecture Recordings 一節寫明：講課錄影只能登入課程 Canvas 取得。我實際開啟課程 Canvas 入口（canvas.stanford.edu/courses/233286），被導向 Stanford 登入頁，確認有登入牆。課程官網與搜尋都沒有找到公開的 YouTube 或 OCW 錄影，所以沒有可嵌入的影片。
-
-Stanford Online 已在 [YouTube 播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)陸續公開本課程錄影，本堂的錄影尚未上架。
-
-課程與錄影入口：
-
-- [官方課程／講次來源](https://cs329z.stanford.edu/)
-- [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
-
-查核日期：2026-12-01。
+- 錄影：[AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang](https://www.youtube.com/watch?v=svGRZtwuUs4)（Stanford Online 頻道，2026-12-01 上架，全片約 77 分鐘）。YouTube 標題不計客座場次，把本站第 17 堂編為 Lecture 14；官方課表 11/18 這一列的 Video 連結就是這支。
+- [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
+- 本文依官方課表與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-12-07。
 
 ## 更新紀錄
+
+- 2026-12-07：Stanford Online 已公開本堂錄影（12/1 上架，官方課表已掛上影片連結），狀態改為已附影片並嵌入播放器，改寫影片來源區。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
 
 
 - 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，本堂改為第 17 堂（11/18 週三）；投影片已公開，改寫材料狀態並連結投影片，刪去綁舊日期的 paper video 截止提醒。錄影仍未上架，更新查核日期。

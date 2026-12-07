@@ -1,7 +1,7 @@
 ---
 title: "Let a Model Judge, Then Guardrail the Agent | Stanford CS329Z Week 8"
 date: 2026-09-10
-updated: 2026-10-23
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag]
@@ -16,7 +16,7 @@ draft: false
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety)
 
-**Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
+**Video status: Videos included.** [Source details](#course-video-sources). Both of this week's recordings are now published by Stanford Online: LLM-as-a-Judge runs about 80 minutes (YouTube Lecture 13) and Agent Safety about 77 minutes (YouTube Lecture 14). The YouTube numbers do not count guest sessions, so they differ from this series' numbering, but they are the recordings for the two lectures this post covers. This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recordings' chapter lists if you want to hear how a part was presented.
 
 This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) was added on Nov 9, a [SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 15, LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en) and [Lecture 17, Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en).
 
@@ -27,6 +27,17 @@ Open-ended answers have no answer key, and that is the week's starting point. Cl
 Human grading is the gold standard, at gold-standard prices and speed. Every prompt change cannot mean rehiring dozens of graduate students to vote again. The fix is asking a strong model to judge, validated end to end in the [MT-Bench paper](https://arxiv.org/abs/2306.05685). Anthropic's [eval guide](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) then slots the judge into the full agent-evaluation puzzle. Judges make mistakes too, and Wednesday's safety lecture answers the other question: why do agents that pass grading still fail in production?
 
 The sections below cover all six main readings and four additional readings separately. Evaluation moves from grader selection to judge bias, metric generation, and feedback induction. Safety moves from PrivacyLens information flows to adaptive attacks, dataset release, action guidance, and deployment decisions.
+
+
+```youtube
+url: https://www.youtube.com/watch?v=J61-q-mk9y0
+title: LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=svGRZtwuUs4
+title: AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang
+```
 
 ## Separate quality judgments from action permissions
 
@@ -570,6 +581,8 @@ Write release conditions for one high-risk feature: the dangerous scenario, requ
 
 ## Update log
 
+- 2026-12-07: Both of this week's recordings (Lecture 15 LLM-as-Judge and Lecture 17 Agent Safety) are now published by Stanford Online, so the status is now Videos included, both players are embedded in the introduction, and the video-source section is rewritten; this weekly post's URL no longer redirects to a per-lecture guide. The post still follows the official schedule and assigned readings and was not checked against the recordings' captions.
+
 
 - 2026-12-01: Linked the Nov 9 and Nov 16 guest sessions mentioned at the top to their guides.
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: corrected this post's lecture dates and added a pointer at the top to the per-lecture guides with the current dates.
@@ -589,14 +602,12 @@ Write release conditions for one high-risk feature: the dangerous scenario, requ
 
 ## Course video sources
 
-The Lecture Recordings section of the official Logistics page (read live on 2026-11-09) says recordings are available only by logging into the course Canvas site. I opened the course Canvas entry (canvas.stanford.edu/courses/233286) and was redirected to the Stanford login page, confirming the sign-in wall. Neither the course site nor a web search turned up a public YouTube or OCW recording, so there is nothing to embed.
-
-Course and recording entries:
-
-- [Official course / lecture source](https://cs329z.stanford.edu/)
-- [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
-
-Checked: {{course-check}}.
+- Recording 1: [LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang](https://www.youtube.com/watch?v=J61-q-mk9y0) (Stanford Online channel, published 2026-11-28, about 80 minutes; this series' Lecture 15. The Nov 11 row of the official schedule links to this video.)
+- Recording 2: [AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang](https://www.youtube.com/watch?v=svGRZtwuUs4) (Stanford Online channel, published 2026-12-01, about 77 minutes; this series' Lecture 17. The Nov 18 row of the official schedule links to this video.)
+- The YouTube titles do not count guest sessions, so their lecture numbers differ from this series'.
+- [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
+- This post follows the official schedule and assigned readings; it was not checked against the recordings' captions.
+- Checked: 2026-12-07.
 
 ## References
 

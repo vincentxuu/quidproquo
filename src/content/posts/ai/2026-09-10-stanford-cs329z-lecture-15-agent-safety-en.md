@@ -1,7 +1,7 @@
 ---
 title: "Put Guardrails on the Agent: Privacy, Prompt Injection, Sandboxes, and Permissions | Stanford CS329Z Lecture 17"
 date: 2026-09-10
-updated: 2026-10-29
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent]
@@ -16,11 +16,17 @@ draft: false
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety)
 
-**Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
+**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 77 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 14 rather than this series' Lecture 17, but it is this lecture). This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
 Passing a quality evaluation does not mean an agent can act unsupervised. Lecture 17 (Wed Nov 18, Agent Safety & Guardrails) is about authorizing actions: data the agent can read is not data it may send, and instructions inside a web page or document are not the user's instructions. The schedule lists privacy risks from tool access, prompt injection, red-teaming, sandboxing and permission models, output guardrails, liability, and human-in-the-loop patterns.
 
 The assigned readings are Shao et al.'s [PrivacyLens](https://arxiv.org/abs/2409.00138), Zhang and Yang's simulation-based search for privacy risks, and Li's work on agents as deanonymizers; the additional readings are contextualized privacy defense, OpenAI's explainer on prompt injection and Anthropic's Responsible Scaling Policy. This post digests all six. This post was written before the lecture as a preview built from the official schedule and assigned readings. The official [slides](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) were published later, but this post has not been rewritten from them, so it is not a record of what was said in class. Lecture numbers follow the official slide file names.
+
+
+```youtube
+url: https://www.youtube.com/watch?v=svGRZtwuUs4
+title: AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang
+```
 
 ## Reading access does not establish sharing permission
 
@@ -341,18 +347,14 @@ Lecture 17 puts limits on what the agent may do. After the Thanksgiving week wit
 
 ## Course video sources
 
-The Lecture Recordings section of the official Logistics page (read live on 2026-11-09) says recordings are available only by logging into the course Canvas site. I opened the course Canvas entry (canvas.stanford.edu/courses/233286) and was redirected to the Stanford login page, confirming the sign-in wall. Neither the course site nor a web search turned up a public YouTube or OCW recording, so there is nothing to embed.
-
-Stanford Online is publishing this course's recordings on a [YouTube playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U); this lecture's recording is not up yet.
-
-Course and recording entries:
-
-- [Official course / lecture source](https://cs329z.stanford.edu/)
-- [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
-
-Checked: 2026-12-01.
+- Recording: [AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang](https://www.youtube.com/watch?v=svGRZtwuUs4) (Stanford Online channel, published 2026-12-01, about 77 minutes). The YouTube title does not count guest sessions and numbers this series' Lecture 17 as Lecture 14; the Nov 18 row of the official schedule links to this video.
+- [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
+- This post follows the official schedule and assigned readings; it was not checked against the recording's captions.
+- Checked: 2026-12-07.
 
 ## Update log
+
+- 2026-12-07: Stanford Online has published this lecture's recording (up on Dec 1; the official schedule now links to it), so the status is now Videos included, the player is embedded, and the video-source section is rewritten. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
 
 
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, so this lecture is now Lecture 17 (Wed Nov 18); the slides are public, so the source status was rewritten and the slides linked, and the paper-video reminder tied to the old date was removed. The recording is still not up, so the check date was updated.

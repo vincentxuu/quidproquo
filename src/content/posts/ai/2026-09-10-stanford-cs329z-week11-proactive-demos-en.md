@@ -1,7 +1,7 @@
 ---
 title: "(Finale): From Waiting for Orders to Acting First — Proactive Agents and Demo Day | Stanford CS329Z Week 11"
 date: 2026-09-10
-updated: 2026-10-23
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag, compound-ai-systems]
@@ -16,7 +16,7 @@ draft: false
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-week11-proactive-demos)
 
-**Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
+**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online has published the Proactive Agents recording; it runs about 62 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 16 rather than this series' Lecture 19, but it is this lecture). The final Demo Day (Dec 9) has no video link on the official schedule. This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
 This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) was added on Nov 9, a [SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 18, Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30), [Lecture 19, Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en) (Dec 2), and [the finale on the Final Project Demo Day](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en) (Dec 9).
 
@@ -32,6 +32,12 @@ The difference is not model size but who moves first. A reactive agent's loop st
 | Question in this guide | Can it complete the task? | Are observation, memory and interruption appropriate? |
 
 Week 11 is arranged like a closing act. Dec 2 (Wednesday, Personal Agents) assigns Shaikh et al.'s [General User Models](https://arxiv.org/abs/2505.10831), with a follow-up paper on Next Action Prediction plus privacy-and-trust discussion. The original schedule's Open Problems & Final Demos had no single assigned reading; it laid out multimodal agents, web and computer use, science agents, long-running architectures, and production observability, converging on three open directions. That lecture was later removed, and the course now ends with the final Demo Day. My write-up of this part below is framed as the original schedule's view, not any one paper's claim. Paper-video peer reviews are also due Monday, and Demo Day lands in finals week, on Wed Dec 9, 3:30–6:30 p.m., location TBA; the current project guide permits student-selected topics connected to course themes.
+
+
+```youtube
+url: https://www.youtube.com/watch?v=qGPH0rxoBwE
+title: Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang
+```
 
 ## Before proactive assistance: observation, inference, and intervention
 
@@ -300,6 +306,8 @@ Verify product attributes and user constraints instead of equating clicks or flu
 
 ## Update log
 
+- 2026-12-07: Stanford Online has published the Proactive Agents recording (up on Dec 4), so the status is now Videos included, the player is embedded, and the video-source section is rewritten; this weekly post's URL no longer redirects to a per-lecture guide. The final Demo Day (Dec 9) has not happened yet. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
+
 
 - 2026-12-01: Linked the Nov 9 and Nov 16 guest sessions mentioned at the top to their guides.
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: corrected this post's lecture dates, noted that the frontiers lecture was removed and the Demo Day is set for Dec 9, 3:30–6:30 p.m., and added a pointer at the top to the per-lecture guides with the current dates.
@@ -317,14 +325,10 @@ Verify product attributes and user constraints instead of equating clicks or flu
 
 ## Course video sources
 
-The Lecture Recordings section of the official Logistics page (read live on 2026-11-09) says recordings are available only by logging into the course Canvas site. I opened the course Canvas entry (canvas.stanford.edu/courses/233286) and was redirected to the Stanford login page, confirming the sign-in wall. Neither the course site nor a web search turned up a public YouTube or OCW recording, so there is nothing to embed.
-
-Course and recording entries:
-
-- [Official course / lecture source](https://cs329z.stanford.edu/)
-- [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
-
-Checked: {{course-check}}.
+- Recording: [Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang](https://www.youtube.com/watch?v=qGPH0rxoBwE) (Stanford Online channel, published 2026-12-04, about 62 minutes). The YouTube title does not count guest sessions and numbers this series' Lecture 19 as Lecture 16; the Dec 2 row of the official schedule links to this video. The final Demo Day (Dec 9) has not happened yet and that row of the official schedule has no video link.
+- [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
+- This post follows the official schedule and assigned readings; it was not checked against the recording's captions.
+- Checked: 2026-12-07.
 
 ## References
 

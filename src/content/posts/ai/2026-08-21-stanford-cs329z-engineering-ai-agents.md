@@ -1,7 +1,7 @@
 ---
 title: "AI Agent 工程：不靠框架，從一個 chat-completion 呼叫做出 agent harness｜Stanford CS329Z 課程總覽"
 date: 2026-08-21
-updated: 2026-10-29
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag]
@@ -12,14 +12,14 @@ series:
 additionalSeries:
   - name: "Stanford CS 主線課程導讀"
     order: 16
-tldr: "CS329Z 是 Stanford 的 AI agent 工程課：先不靠框架手刻 RAG、工具呼叫與 agent 迴圈，再看 DSPy 這類框架抽掉了什麼，兩份作業分別是做 agent harness 與設計 agent 評估。課綱、指定閱讀、前十一堂投影片與第一份作業的起始碼、資料和公開測試都拿得到；錄影已由 Stanford Online 在 YouTube 公開上架（11/16 以前的第 1–16 堂已上架，其餘陸續上架）。"
+tldr: "CS329Z 是 Stanford 的 AI agent 工程課：先不靠框架手刻 RAG、工具呼叫與 agent 迴圈，再看 DSPy 這類框架抽掉了什麼，兩份作業分別是做 agent harness 與設計 agent 評估。課綱、指定閱讀、前十一堂投影片與第一份作業的起始碼、資料和公開測試都拿得到；錄影已由 Stanford Online 在 YouTube 公開上架（第 1–19 堂已上架）。"
 description: "Stanford CS329Z Engineering AI Agents 自學路線：從 RAG、工具與迴圈走到 context、記憶、多智慧體協調與優化，整理前十一堂官方投影片（含 Terminal-Bench 客座與 agent 資料）及 HW1 起始碼。"
 draft: false
 ---
 
 > :globe: [English version](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 
-**影片狀態：已附影片（第 1 場代表影片）。** [影片來源與說明](#課程影片來源)。各堂錄影由 Stanford Online 在 YouTube 公開上架，11/16 以前的第 1–16 堂已上架；各堂導讀嵌入對應錄影，第 1 堂全片約 70 分鐘。
+**影片狀態：已附影片（第 1 場代表影片）。** [影片來源與說明](#課程影片來源)。各堂錄影由 Stanford Online 在 YouTube 公開上架，第 1–19 堂已上架；各堂導讀嵌入對應錄影，第 1 堂全片約 70 分鐘。
 
 ```youtube
 url: https://www.youtube.com/watch?v=DGI4vucR71w
@@ -30,7 +30,7 @@ title: What Are AI Agents? Agentic Systems Explained | Stanford CS329Z Lecture 1
 
 課程官網開宗明義給的框架是「compound AI systems」：由 LLM、檢索器、工具、優化器多個元件組成、彼此互動的系統。官網說這代表 AI 應用建構方式的一次根本改變。整學期的三條軸線寫在第一堂的描述裡——拆解（decomposition）、資料（data）、評估（evaluation）。
 
-自學這門課，可以沿著「先做出來，再讓它可靠」讀下去：前段手刻檢索與工具，中段管理 context、記憶與多智慧體，接著用資料和評估決定如何優化。本文整理材料入口與起步方式；系列改為一堂一篇：第 1～11 堂已依實際投影片逐頁帶讀，第 12 堂以後依課表與指定閱讀預習。錄影由 Stanford Online 在 YouTube 公開上架，11/16 以前的第 1–16 堂已上架，其餘陸續上架。
+自學這門課，可以沿著「先做出來，再讓它可靠」讀下去：前段手刻檢索與工具，中段管理 context、記憶與多智慧體，接著用資料和評估決定如何優化。本文整理材料入口與起步方式；系列改為一堂一篇：第 1～11 堂已依實際投影片逐頁帶讀，第 12 堂以後依課表與指定閱讀預習。錄影由 Stanford Online 在 YouTube 公開上架，第 1–19 堂已上架。
 
 ## 把系列讀成一次接得起來的工程練習
 
@@ -46,7 +46,7 @@ title: What Are AI Agents? Agentic Systems Explained | Stanford CS329Z Lecture 1
 
 ### 先讀材料狀態，再決定怎麼使用導讀
 
-截至 2026-10-29，官網連出 Lecture 01–11（到 10/28 的 Data for Agentic Systems）。第 12 堂以後目前是依課表與指定閱讀寫的預習，不能當成尚未發生的課堂紀錄；閱讀 Digest 也與主線解釋分開。自學者可用公開投影片與論文，[錄影也已公開上架](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)（11/16 以前的第 1–16 堂已上架，其餘陸續上架）。
+截至 2026-10-29，官網連出 Lecture 01–11（到 10/28 的 Data for Agentic Systems）。第 12 堂以後目前是依課表與指定閱讀寫的預習，不能當成尚未發生的課堂紀錄；閱讀 Digest 也與主線解釋分開。自學者可用公開投影片與論文，[錄影也已公開上架](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)（第 1–19 堂已上架）。
 
 **理解檢查**：助理找到正確信件，寫出合理解釋，並說已寄信，還缺什麼證據？**答案判準**：先確認解釋有保留原信的不確定性；寄送則要有實際工具結果與對應授權。「已完成」一句話無法證明這兩件事。
 
@@ -149,7 +149,7 @@ DSPy 出自 Stanford NLP。[Omar Khattab](https://omarkhattab.com/) 在 Stanford
 
 ## 自學者實際拿得到什麼
 
-先講結論：**拿得到課綱、閱讀清單，以及一堂一堂放出來的投影片；HW1 起始碼與測試也已公開；錄影由 Stanford Online 在 YouTube 公開上架，11/16 以前的第 1–16 堂已上架。**
+先講結論：**拿得到課綱、閱讀清單，以及一堂一堂放出來的投影片；HW1 起始碼與測試也已公開；錄影由 Stanford Online 在 YouTube 公開上架，第 1–19 堂已上架。**
 
 **拿得到：前十一堂投影片，而且不用登入。** 截至 2026-10-29，[官方課表](https://cs329z.stanford.edu/)已連到 10/28 的 Data for Agentic Systems。自學可以照下面的順序讀：
 
@@ -186,7 +186,7 @@ DSPy 出自 Stanford NLP。[Omar Khattab](https://omarkhattab.com/) 在 Stanford
 
 **拿得到：課程網站的原始碼與修改史。** 上一節那些課綱變動就是從這裡讀出來的。
 
-**拿得到（陸續上架）：錄影。** Stanford Online 在 YouTube 開了[課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)，2026-11-09 至 11-18 約每天一堂，依序上架第 1–10 堂（第 10 堂是 Terminal-Bench 客座）；11-24 至 11-30 接著上架第 11–16 堂（含 11/9 Andrew Ng 爐邊對談與 11/16 SWE-bench 客座），11/18 以後的課堂陸續上架。第一堂投影片寫的「Lecture slides and videos will be posted online」正在兌現，後續堂次陸續上架。
+**拿得到（陸續上架）：錄影。** Stanford Online 在 YouTube 開了[課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)，2026-11-09 至 11-18 約每天一堂，依序上架第 1–10 堂（第 10 堂是 Terminal-Bench 客座）；11-24 至 11-30 接著上架第 11–16 堂（含 11/9 Andrew Ng 爐邊對談與 11/16 SWE-bench 客座），12-01 至 12-04 接著上架第 17–19 堂。第一堂投影片寫的「Lecture slides and videos will be posted online」正在兌現，後續堂次陸續上架。
 
 **拿得到：HW1 起始碼、資料與公開測試。** 官網 Logistics 頁已連到[官方 starter repo](https://github.com/cs329z/assignment1-harness)，裡面有作業講義、壓縮的企業郵件封存、Cardinal Energy 文件、待實作的 adapter、確定性與 live 測試，以及模擬使用者評估。Cardinal Energy 是虛構公司；講義把另一份 email archive 說明為真實企業郵件。這已足夠讓自學者照正式介面開工，但 starter 並不是完成的解答。HW2 已在 10/26 發布，不過官網截止日期表沒有連出公開檔案，cs329z 的 GitHub 組織也還沒有 HW2 repo（2026-10-29 查）。
 
@@ -302,8 +302,8 @@ Agent展示容易隱藏選題、失敗與安裝條件。專案規格要求把這
 ## 課程影片來源
 
 - 課程播放清單：[Stanford CS329Z Engineering AI Agents | Autumn 2026](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)（Stanford Online 頻道）
-- 第 1–10 堂已於 2026-11-09 至 11-18 公開上架，第 11–16 堂於 11-24 至 11-30 上架；11/18 以後的課堂陸續上架。各堂導讀嵌入對應錄影，本篇導言嵌第 1 堂（全片約 70 分鐘）。
-- 查核日期：2026-11-19。上架前「錄影需登入課程 Canvas」的說法已不再適用。
+- 第 1–10 堂已於 2026-11-09 至 11-18 公開上架，第 11–16 堂於 11-24 至 11-30 上架，第 17–19 堂於 12-01 至 12-04 上架；期末 Demo Day（12/9）尚未舉行。各堂導讀嵌入對應錄影，本篇導言嵌第 1 堂（全片約 70 分鐘）。
+- 查核日期：2026-12-07。上架前「錄影需登入課程 Canvas」的說法已不再適用。
 
 課程與錄影入口：
 
@@ -311,6 +311,8 @@ Agent展示容易隱藏選題、失敗與安裝條件。專案規格要求把這
 - [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
 
 ## 更新紀錄
+
+- 2026-12-07：錄影上架狀態更新到第 1–19 堂（第 17–19 堂於 12/1–12/4 上架，Demo Day 尚未舉行），各堂導讀同步嵌入對應錄影；清理與已復活週次文衝突的舊轉址，週次文網址改連回週次文本身。
 
 - 2026-12-01：錄影上架狀態更新到第 1–16 堂（11/16 以前的課堂都已上架），刪掉「清單內另有兩支影片尚未公開」。
 - 2026-12-01：第 16 堂 SWE-bench 客座的導讀上線，閱讀路線表與自學材料段落改為連結；更正自學材料段落的錄影上架日期（11/18 上架的是 Terminal-Bench 客座，SWE-bench 客座是 11/30）。

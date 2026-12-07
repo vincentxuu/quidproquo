@@ -1,7 +1,7 @@
 ---
 title: "From Waiting for Instructions to Acting First: Personal Agents and General User Models | Stanford CS329Z Lecture 19"
 date: 2026-09-10
-updated: 2026-10-29
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent]
@@ -16,7 +16,7 @@ draft: false
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)
 
-**Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
+**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 62 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 16 rather than this series' Lecture 19, but it is this lecture). This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
 Picture two assistants. The first always waits for you to ask; if you say nothing, it does nothing. The second watches: when a friend's wedding invitation arrives, it looks up suit rentals and budgets and puts the results in front of you. The first is reactive; the second is a [proactive agent](https://arxiv.org/abs/2505.10831), the subject of the first line of the schedule's description for Lecture 19 (Wed Dec 2, Personal Agents): "From reactive to proactive."
 
@@ -28,6 +28,12 @@ The difference is not model size but who moves first. A reactive agent's loop st
 | Context | Request; may include a user model | User model for candidate suggestions |
 | When assistance appears | Response to a request | Usefulness weighed against interruption cost |
 | Question in this guide | Can it complete the task? | Are observation, memory and interruption appropriate? |
+
+
+```youtube
+url: https://www.youtube.com/watch?v=qGPH0rxoBwE
+title: Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang
+```
 
 ## Before proactive assistance: observation, inference, and intervention
 
@@ -202,16 +208,14 @@ Lecture 19 moves the agent's starting point from instructions to observations, a
 
 ## Course video sources
 
-The Lecture Recordings section of the official Logistics page (read live on 2026-11-09) says recordings are available only by logging into the course Canvas site. I opened the course Canvas entry (canvas.stanford.edu/courses/233286) and was redirected to the Stanford login page, confirming the sign-in wall. Neither the course site nor a web search turned up a public YouTube or OCW recording, so there is nothing to embed.
-
-Course and recording entries:
-
-- [Official course / lecture source](https://cs329z.stanford.edu/)
-- [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
-
-Checked: {{course-check}}.
+- Recording: [Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang](https://www.youtube.com/watch?v=qGPH0rxoBwE) (Stanford Online channel, published 2026-12-04, about 62 minutes). The YouTube title does not count guest sessions and numbers this series' Lecture 19 as Lecture 16; the Dec 2 row of the official schedule links to this video.
+- [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
+- This post follows the official schedule and assigned readings; it was not checked against the recording's captions.
+- Checked: 2026-12-07.
 
 ## Update log
+
+- 2026-12-07: Stanford Online has published this lecture's recording (up on Dec 4; the official schedule now links to it), so the status is now Videos included, the player is embedded, and the video-source section is rewritten. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
 
 
 - 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16, so this lecture moved to Wed Dec 2, is inferred to be Lecture 19, and is now officially titled Personal Agents; Dec 2 no longer has a frontiers lecture and the course ends with the Dec 9 Final Project Demo Day. Updated the dates, lecture numbers and next-post pointer, and removed the peer-review reminder tied to the old date.
