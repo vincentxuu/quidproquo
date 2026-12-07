@@ -1152,6 +1152,316 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       ],
       "say": "講出：資料飛輪怎麼運作，以及為什麼訓練和測試資料要分開。",
       "model": "An agent learns from trajectories, which are step-by-step records of actions, and from an environment where it can practice. A data flywheel means you learn from each failure. If the agent forgets to remove canceled orders, you don't just give it a bad score. You fix that rule and add a correct example. You also keep training and testing data separate. If you fixed the mistake with Taipei data, test it with another city, so you know it learned the rule and didn't just memorize."
+    },
+    {
+      "id": "lecture-12",
+      "lecture": "第 12 堂",
+      "title": "資料要挑，不只要多",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-12-data-selection",
+      "audio": "/audio/listening/stanford-cs329z/lecture-12.mp3",
+      "duration": "1:42",
+      "points": [
+        "主軸：訓練資料重點是挑得好，不是收得多。",
+        "**自動造練習題**（SWE-smith）：故意把現有軟體弄壞、讓測試失敗，就得到一題可以驗證的修 bug 練習。比喻：老師做一台自動印小考的機器。",
+        "**評分標準會漂移（criteria drift）**（EvalGen）：人看到真實答案後才發現原本的規則漏了什麼，當場改規則；連人都要看了答案才知道標準，AI 評分更難。",
+        "**少量精選資料**（LIMA）：1000 組精選示範就足以教模型回答的樣子。"
+      ],
+      "words": [
+        {
+          "en": "high-quality",
+          "zh": "高品質的",
+          "sound": "HI-KWAH-lih-tee"
+        },
+        {
+          "en": "generate",
+          "zh": "產生",
+          "sound": "JEN-er-ate"
+        },
+        {
+          "en": "intentionally",
+          "zh": "故意地",
+          "sound": "in-TEN-shuh-nuh-lee"
+        },
+        {
+          "en": "verifiable",
+          "zh": "可驗證的",
+          "sound": "VAIR-ih-fy-uh-bul"
+        },
+        {
+          "en": "pop quiz",
+          "zh": "隨堂小考",
+          "sound": "POP KWIZ"
+        },
+        {
+          "en": "criteria",
+          "zh": "標準（複數）",
+          "sound": "cry-TEER-ee-uh"
+        },
+        {
+          "en": "drift",
+          "zh": "漂移、慢慢改變",
+          "sound": "DRIFT"
+        },
+        {
+          "en": "on the spot",
+          "zh": "當場",
+          "sound": "on thuh SPOT"
+        },
+        {
+          "en": "alignment",
+          "zh": "對齊",
+          "sound": "uh-LINE-ment"
+        },
+        {
+          "en": "hand-picked",
+          "zh": "精挑細選的",
+          "sound": "HAND-pikt"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on selecting high-quality data for AI. So, this Stanford lecture explains that when training artificial intelligence, carefully choosing your data is actually way more important than just collecting a huge amount of it. Well, to get this high-quality data, we first need good practice problems. First, we look at AI agents, which are simply AI programs taking actions to solve real tasks."
+        },
+        {
+          "time": "0:23",
+          "text": "Instead of writing practice data by hand, we can just automatically generate it. The system intentionally breaks existing software tests, giving the AI a brand-new, verifiable puzzle to fix. It's kind of like a teacher building a machine to automatically print out endless pop quizzes. But once the AI takes these quizzes, we've got to grade them."
+        },
+        {
+          "time": "0:43",
+          "text": "Second, we face a surprisingly human grading problem. Using AI to grade other AI causes criteria drift, which is just when grading rules change over time. A human grader might look at an AI's real answer, realize their original rule missed something, and change it on the spot. So, how can we expect an AI to grade properly if even we don't know the exact rules until we see the answers?"
+        },
+        {
+          "time": "1:07",
+          "text": "Because grading thousands of answers is so messy, maybe we don't need millions of tests. Finally, let's talk about alignment, a fancy way of saying we're teaching the AI the proper, polite tone to use. A tiny amount of perfect data actually works best here. Using just a thousand hand-picked, perfect examples is totally enough to teach the AI. We always hear bigger is better in tech, but you really just need better examples, not more of them. To build smarter AI, you need clever practice tests, flexible grading rules, and a small stack of perfect data."
+        }
+      ],
+      "notes": [
+        "Whisper 把 taking 聽成 teaching，已改正。",
+        "跟來源對照：本堂投影片尚未公開，三點分別出自導讀深讀的三篇讀物：SWE-smith、EvalGen（Who Validates the Validators?）、LIMA。② AI 說 criteria drift 是「用 AI 評 AI 造成的」，論文的重點其實是人看了輸出才修正標準，所以評分器要跟人對齊；③ LIMA 的 1000 組示範是真的，但論文主張的是對齊主要教「格式」、而且依賴很強的預訓練模型，AI 說成「禮貌語氣」並講成「少量就夠」，說得太滿；④ 小考機器的比喻是 AI 自己的。"
+      ],
+      "qs": [
+        {
+          "q": "How does the system create new practice problems automatically?",
+          "a": "It intentionally breaks existing software tests, so the AI gets a verifiable bug to fix."
+        },
+        {
+          "q": "What is criteria drift?",
+          "a": "When grading rules change over time, for example after a grader sees real answers."
+        },
+        {
+          "q": "How many hand-picked examples does the audio mention?",
+          "a": "About a thousand."
+        }
+      ],
+      "say": "講出：本堂三篇讀物各說了什麼，以及「資料挑得好」為什麼比「資料多」重要。",
+      "model": "This lecture is about choosing good data, not just more data. First, you can make practice problems automatically: break working code so a test fails, and the agent has a bug to fix that we can check. Second, grading is hard because the rules drift. People often change their rules after they see real answers. Third, a small set of very good examples, about a thousand, can teach a model how to answer, if the base model is already strong."
+    },
+    {
+      "id": "lecture-13",
+      "lecture": "第 13 堂",
+      "title": "考題寫完整，再相信分數",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks",
+      "audio": "/audio/listening/stanford-cs329z/lecture-13.mp3",
+      "duration": "1:24",
+      "points": [
+        "**一份考題有四個部分**：request（要求）、environment（環境）、stopping criteria（停止條件）、scorer（評分器）。例子：修 bug 的題目，要求是「修好這個 issue」，環境是程式碼，停止是交出 patch，評分是跑測試。",
+        "**高分可能是假的**：TAU-bench 航空題組裡，交白卷的 agent 因為評分規則有漏洞，還能拿到 38% 成功率。",
+        "**先測評分器**：故意丟空白答案、假證據給評分器，它要是放行，就先修評分器。"
+      ],
+      "words": [
+        {
+          "en": "fair",
+          "zh": "公平的",
+          "sound": "FAIR"
+        },
+        {
+          "en": "tricky",
+          "zh": "棘手的",
+          "sound": "TRIK-ee"
+        },
+        {
+          "en": "four-tuple",
+          "zh": "四元組",
+          "sound": "FOR-TOO-pul"
+        },
+        {
+          "en": "stopping criteria",
+          "zh": "停止條件",
+          "sound": "STOP-ing cry-TEER-ee-uh"
+        },
+        {
+          "en": "scorer",
+          "zh": "評分器",
+          "sound": "SKOR-er"
+        },
+        {
+          "en": "patch",
+          "zh": "修補程式",
+          "sound": "PATCH"
+        },
+        {
+          "en": "loophole",
+          "zh": "漏洞",
+          "sound": "LOOP-hole"
+        },
+        {
+          "en": "aviation",
+          "zh": "航空",
+          "sound": "ay-vee-AY-shun"
+        },
+        {
+          "en": "game the system",
+          "zh": "鑽規則漏洞",
+          "sound": "GAME thuh SIS-tum"
+        },
+        {
+          "en": "blank",
+          "zh": "空白的",
+          "sound": "BLANK"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on building fair tests for AI agents. Today, we're looking at a Stanford University lecture called **CS329Z** about why grading an AI is actually really tricky and how to avoid tricking yourself with fake high scores. First, you've got to build a four-part test. Now, an AI agent is really just a smart computer program that does tasks. To test it right, you need a four-tuple. That's a test with four specific parts. The request, the environment, the stopping criteria, and the scorer, which is just your grader."
+        },
+        {
+          "time": "0:27",
+          "text": "Let's think about a bug-fixing test. The request is, fix this issue. The environment is the code, the stopping criteria is handing in a patch, and the scorer runs a test to see if it works. So, okay, we have a grader, but what happens if the grader is just plain wrong? Second, high scores can be a total lie. You really have to watch out for loopholes."
+        },
+        {
+          "time": "0:47",
+          "text": "Just because an AI finishes a task doesn't mean it actually succeeded. For example, in an aviation test called **TAU-bench**, an AI handed in a completely empty answer. But because the grading rule had a tiny loophole, this lazy AI still passed 38% of the time. It literally gamed the system."
+        },
+        {
+          "time": "1:04",
+          "text": "Finally, test your grader. Before testing the AI, you absolutely must make sure your grader catches bad work. Just intentionally give it a bad example, like a totally blank answer, or fake proof. If your grader passes a blank answer, well, you need to fix the grader first. So before you trust a high score, make sure your test is actually grading the right things."
+        }
+      ],
+      "notes": [
+        "Whisper 把 TAU-bench 寫成 TauBench，已改正（粗體）；結尾多出的「Thank you very much.」是靜音誤聽，已刪除。",
+        "跟來源對照：① 四元組出自導讀引的 Press benchmark 指南；② 交白卷拿 38% 出自導讀深讀的 ABC 論文（Agentic Benchmark Checklist），是 TAU-bench 航空子集的特定案例；③ 先用反例（空答案、假引用）測評分器是導讀的建議做法；④ 修 bug 那題的四個部分是 AI 自己舉的例子。"
+      ],
+      "qs": [
+        {
+          "q": "What are the four parts of a good test?",
+          "a": "The request, the environment, the stopping criteria, and the scorer."
+        },
+        {
+          "q": "What did the empty-answer agent score on the TAU-bench airline tasks?",
+          "a": "38%, because the grading rule had a loophole."
+        },
+        {
+          "q": "What should you do if your grader passes a blank answer?",
+          "a": "Fix the grader first, before testing the AI."
+        }
+      ],
+      "say": "講出：一份完整的 agent 考題有哪四個部分，以及為什麼要先測評分器。",
+      "model": "A good test for an agent has four parts: the request, the environment, the stopping criteria, and the scorer. For a bug-fixing task, the request is to fix an issue, the environment is the code, it stops when the agent hands in a patch, and the scorer runs the tests. But a high score can be fake. On one benchmark, an agent that gave an empty answer still passed 38% of the time. So first test your grader with bad answers, like a blank one."
+    },
+    {
+      "id": "lecture-14a",
+      "lecture": "第 14 堂",
+      "title": "Andrew Ng 對談：可驗證、認知卸載、沙箱",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside",
+      "audio": "/audio/listening/stanford-cs329z/lecture-14a.mp3",
+      "duration": "1:22",
+      "points": [
+        "**可驗證 vs 需要判斷**：AI 在有明確對錯的任務（例如程式能不能跑）進步很快；需要人判斷的事（例如選一句好記的行銷標語）還差很多。",
+        "**認知卸載（cognitive offloading）**：讓機器替你想，你自己的能力會退步。Ng 引用一項研究：用聊天機器人寫數學作業的學生，閉書考試分數低 17%。",
+        "**沙箱（sandbox）**：AI 寫的程式太多，人沒辦法逐行看。Ng 的做法是只讓 agent 在一個資料夾裡操作，弄亂也不會壞到外面。"
+      ],
+      "words": [
+        {
+          "en": "verifiable",
+          "zh": "可驗證的",
+          "sound": "VAIR-ih-fy-uh-bul"
+        },
+        {
+          "en": "judgment",
+          "zh": "判斷",
+          "sound": "JUJ-ment"
+        },
+        {
+          "en": "catchy",
+          "zh": "好記的",
+          "sound": "KATCH-ee"
+        },
+        {
+          "en": "slogan",
+          "zh": "標語",
+          "sound": "SLOH-gun"
+        },
+        {
+          "en": "tempting",
+          "zh": "誘人的",
+          "sound": "TEMP-ting"
+        },
+        {
+          "en": "cognitive",
+          "zh": "認知的",
+          "sound": "KOG-nih-tiv"
+        },
+        {
+          "en": "offloading",
+          "zh": "卸下、交給別人",
+          "sound": "OFF-load-ing"
+        },
+        {
+          "en": "sandbox",
+          "zh": "沙箱",
+          "sound": "SAND-box"
+        },
+        {
+          "en": "restrict",
+          "zh": "限制",
+          "sound": "rih-STRIKT"
+        },
+        {
+          "en": "folder",
+          "zh": "資料夾",
+          "sound": "FOLE-der"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on **Andrew Ng's** Stanford lecture about AI agents. In this talk, AI expert **Andrew Ng** breaks down what machines actually do best, giving us a clear guide for our future. First, **Ng** points out a huge gap in AI abilities. It's incredibly fast at verifiable tasks. What's that? Well, it's anything with a clear right or wrong answer."
+        },
+        {
+          "time": "0:18",
+          "text": "Think about grading a math test versus judging an art contest. AI instantly checks if code runs perfectly, because that's verifiable. But picking a catchy marketing slogan requires human judgment. And AI just isn't there yet. Second, because AI is so fast at verifiable tasks, it's super tempting to let it do our work."
+        },
+        {
+          "time": "0:34",
+          "text": "But this actually hurts human learning through cognitive offloading. Basically, that means letting the machine do the hard thinking for you, so your brain kind of loses skills. One study showed students using AI for math homework scored 17% lower on tests without it. Think about it. If the machine gives you the answer, did you really learn the math or did you just copy it?"
+        },
+        {
+          "time": "0:52",
+          "text": "Finally, how do we use this tech safely? Since AI writes massive amounts of code, we literally can't read every line to spot mistakes. Instead, we rely on a sandbox. A sandbox is just a locked, safe space on a computer where you test programs without breaking important data. When **Ng** uses AI, he restricts it to one specific folder. Think of a child's sandbox. The AI makes a total mess inside the box, but your house stays perfectly clean. So by knowing what AI does best and testing it safely, we can work much faster without losing our ability to think."
+        }
+      ],
+      "notes": [
+        "Whisper 把 Andrew Ng 聽成「Andrew Uang」，已全部改正（粗體）；結尾靜音被誤聽成幾行亂句，已刪除。",
+        "跟來源對照：① 可驗證與判斷型任務的落差、認知卸載、17%（Ng 引用的 UPenn 研究，閉書數學考試）、只給 agent 一個工作目錄的沙箱，都出自導讀整理的對談內容；② 行銷標語、小孩沙坑的比喻是 AI 自己的；③ 這是對談，Diyi Yang 對「不審程式碼」有不同意見，AI 摘要只講了 Ng 這邊。"
+      ],
+      "qs": [
+        {
+          "q": "What is a verifiable task?",
+          "a": "A task with a clear right or wrong answer, like checking if code runs."
+        },
+        {
+          "q": "What happened to students who used AI for math homework?",
+          "a": "They scored 17% lower on tests without it."
+        },
+        {
+          "q": "How does Ng keep his coding agent safe?",
+          "a": "He restricts it to one specific folder, a sandbox."
+        }
+      ],
+      "say": "講出：可驗證任務和需要判斷的任務差在哪，以及認知卸載是什麼。",
+      "model": "Andrew Ng says AI is very good at verifiable tasks, which have a clear right or wrong answer, like checking if code runs. It is much weaker at judgment tasks, like choosing a good slogan. He also warns about cognitive offloading. If a machine does the thinking for you, you learn less. In one study, students who used a chatbot for math homework scored 17% lower on a closed-book test. And because there is too much AI code to read, he keeps his agent inside one folder, a sandbox."
     }
   ],
 };
