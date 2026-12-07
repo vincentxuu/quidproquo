@@ -636,6 +636,212 @@ export const listeningBySeries: Record<string, ListeningItem[]> = {
       ],
       "say": "講出：workflow 和 agent 的差別，以及 ReAct 每一步在做什麼。",
       "model": "A workflow is a fixed path that a programmer writes, like a train on a track. An agent decides its own next step, like a car in a city. Use a workflow for a standard report, and an agent for an unexpected error. ReAct means reasoning and acting. The AI thinks, acts, and looks at the result before the next step, like cooking: if there's no salt, you use soy sauce. Finally, keep the context clean, but don't lose important rules."
+    },
+    {
+      "id": "lecture-07",
+      "lecture": "第 7 堂",
+      "title": "agent 的記憶：分類、分層、更新",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-07-memory",
+      "audio": "/audio/listening/stanford-cs329z/lecture-07.mp3",
+      "duration": "1:35",
+      "points": [
+        "**事實和規則分開記**：事實像「預算是八萬」，規則像「只寫草稿，不要寄出」。",
+        "**分層記憶**：context window 一次能讀的量有限，**MemGPT** 把重要的留在眼前，舊的推到外部資料庫。比喻：context window 是快的 RAM，資料庫是慢的硬碟。",
+        "**記憶要更新**：開會時間從早上改成下午，要更新那一條，不能新舊兩條都貼著，否則 AI 不知道該信哪個。"
+      ],
+      "words": [
+        {
+          "en": "goldfish",
+          "zh": "金魚",
+          "sound": "GOLD-fish"
+        },
+        {
+          "en": "amnesia",
+          "zh": "失憶",
+          "sound": "am-NEE-zhuh"
+        },
+        {
+          "en": "budget",
+          "zh": "預算",
+          "sound": "BUD-jit"
+        },
+        {
+          "en": "draft",
+          "zh": "草稿；打草稿",
+          "sound": "DRAFT"
+        },
+        {
+          "en": "overflow",
+          "zh": "滿出來",
+          "sound": "OH-ver-flow"
+        },
+        {
+          "en": "context window",
+          "zh": "一次能讀的內容範圍",
+          "sound": "CON-text WIN-doh"
+        },
+        {
+          "en": "layered",
+          "zh": "分層的",
+          "sound": "LAY-erd"
+        },
+        {
+          "en": "database",
+          "zh": "資料庫",
+          "sound": "DAY-tuh-base"
+        },
+        {
+          "en": "hard drive",
+          "zh": "硬碟",
+          "sound": "HARD drive"
+        },
+        {
+          "en": "schedule",
+          "zh": "行程",
+          "sound": "SKED-jool"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on AI agent memory. Today, we're looking at a Stanford class on how AI programs, called agents, can actually remember what you tell them, instead of just forgetting everything like a goldfish. Imagine a human assistant waking up with amnesia every single day. Why does a smart AI forget yesterday's rules? Well, to stop this, we have to divide memory into types."
+        },
+        {
+          "time": "0:21",
+          "text": "First, we separate facts from rules. You see, an agent is simply an AI assistant doing tasks for you. It needs facts, like remembering your budget is $80,000. It also needs rules, like knowing to only draft an email, not send it. But wait, if we give the AI a giant list of everything, won't its brain completely overflow?"
+        },
+        {
+          "time": "0:43",
+          "text": "Second, because that active brain does get full, it needs clever outside storage. We call this active space the context window. That's the limited text the AI can read at once. A system called **MemGPT** solves this overflow using layered memory. It keeps critical things active and pushes older items into a database. Think of the context window as fast computer RAM and the database as a slow hard drive."
+        },
+        {
+          "time": "1:07",
+          "text": "Finally, memories must be actively updated. If your schedule changes from morning to afternoon meetings, the AI has to update that specific rule. If it just pastes the old and new rules together, how will it ever know which one to trust? Ultimately, giving an AI true memory means teaching it to sort facts from rules, manage its brain space, and carefully update changes. A smart AI isn't just about how much data it holds, but knowing exactly when to use it and when to let it go."
+        }
+      ],
+      "notes": [
+        "這次用 notebooklm-py 產生，Whisper 轉得乾淨；結尾靜音被誤聽成「So... Thank you.」，已刪除。",
+        "跟來源對照：①「預算八萬、只寫草稿」出自導讀自擬的報價例子，導讀沒寫幣別，AI 說成 80,000 美元；② RAM 和硬碟的比喻出自導讀裡的 MemGPT 論文；③「早上改下午」是導讀自擬的記憶維護例子；④ 金魚、失憶的比喻是 AI 自己的；⑤ 課堂還講了四種記憶類型、Voyager 技能庫、記憶評測與過度個人化，這段 AI 摘要都沒講。"
+      ],
+      "qs": [
+        {
+          "q": "Give one fact and one rule from the audio.",
+          "a": "Fact: the budget is $80,000. Rule: only draft the email, don't send it."
+        },
+        {
+          "q": "In the MemGPT comparison, what is like RAM and what is like a hard drive?",
+          "a": "The context window is like fast RAM; the database is like a slow hard drive."
+        },
+        {
+          "q": "What goes wrong if the AI pastes the old and new meeting rules together?",
+          "a": "It won't know which one to trust."
+        }
+      ],
+      "say": "講出：為什麼要分開記事實和規則，以及 MemGPT 怎麼處理記憶滿了的問題。",
+      "model": "An agent needs to remember two kinds of things: facts, like the budget, and rules, like only drafting an email and not sending it. The context window is small, so it can't hold everything. MemGPT keeps the important things in the context window and moves older things to a database, like RAM and a hard drive. Memory also has to be updated. If a meeting moves from morning to afternoon, the AI should replace the old rule, not keep both."
+    },
+    {
+      "id": "lecture-08",
+      "lecture": "第 8 堂",
+      "title": "多 agent：錯誤傳遞、協調、先用一個",
+      "post": "ai/2026-09-10-stanford-cs329z-lecture-08-multi-agent",
+      "audio": "/audio/listening/stanford-cs329z/lecture-08.mp3",
+      "duration": "1:41",
+      "points": [
+        "**錯誤會在 agent 之間放大**：第一個 agent 讀信時漏掉「maybe」，第二個 agent 就很有把握地寫成「確定延期」，而且它不會知道前面錯了。",
+        "**要有協調機制**：只靠聊天不夠，要有 **task ledger**（記錄誰在做什麼的共用清單），不然兩個 agent 可能同時改同一個檔案。比喻：兩個廚師都往同一鍋湯加鹽。",
+        "**先用一個 agent**：一個能做完就不要拆成多個。只看一封信回答問題，單一 agent 比較好，因為交接時不會掉資訊。"
+      ],
+      "words": [
+        {
+          "en": "multi-agent",
+          "zh": "多個 agent 的",
+          "sound": "MUL-tee AY-jent"
+        },
+        {
+          "en": "permanent",
+          "zh": "永久的、定了的",
+          "sound": "PER-muh-nent"
+        },
+        {
+          "en": "hallucination",
+          "zh": "幻覺（AI 編造內容）",
+          "sound": "huh-loo-sih-NAY-shun"
+        },
+        {
+          "en": "confidently",
+          "zh": "很有把握地",
+          "sound": "CON-fih-dent-lee"
+        },
+        {
+          "en": "coordination",
+          "zh": "協調",
+          "sound": "co-or-dih-NAY-shun"
+        },
+        {
+          "en": "conflict",
+          "zh": "衝突",
+          "sound": "CON-flict"
+        },
+        {
+          "en": "ledger",
+          "zh": "帳本、紀錄表",
+          "sound": "LEJ-er"
+        },
+        {
+          "en": "handoff",
+          "zh": "交接",
+          "sound": "HAND-off"
+        },
+        {
+          "en": "surprising",
+          "zh": "出乎意料的",
+          "sound": "ser-PRY-zing"
+        },
+        {
+          "en": "tracking",
+          "zh": "追蹤",
+          "sound": "TRAK-ing"
+        }
+      ],
+      "transcript": [
+        {
+          "time": "0:00",
+          "text": "This is the brief on Stanford's **CS329Z** lecture about multi-agent AI systems. So today we're looking at how multiple AI programs work together to solve problems, how they communicate, and honestly, why they often fail. Before we figure out how to organize these systems, we really have to understand their biggest danger. First, errors grow between agents."
+        },
+        {
+          "time": "0:20",
+          "text": "When agents pass information, a small mistake by the first agent becomes a permanent fact for the second agent. Now, an agent is just an AI program that does a specific task, and a hallucination is when that AI makes up false information. Think about sorting emails. If the first agent reads an email and misses the word maybe, the second agent will confidently write a summary that says a delay is definitely happening. If the first agent makes a mistake, how does the second agent know? Well, it doesn't."
+        },
+        {
+          "time": "0:45",
+          "text": "Because these communication errors happen so easily, we need strict rules to manage their teamwork. Second, agents need strict coordination. They cannot just chat with each other. They need a shared system to track work and avoid conflicts. This requires a task ledger, which is basically a shared list that records who is doing what. Without it, two agents might try to edit the exact same computer file at the exact same time. It's like two cooks adding salt to the same soup because they didn't write down who was doing it."
+        },
+        {
+          "time": "1:11",
+          "text": "Seeing how hard it is to coordinate multiple agents leads us to a surprising final rule. Finally, start with just one agent. Don't use multiple agents if a single agent can do the job. For a simple task like answering a question from one email, a single agent is better because there is no risk of **losing** information during a handoff. But isn't a team of AI always better and faster? No. Because managing the team costs time and causes errors. When building AI tools, you should focus on clear communication and careful tracking, not just adding more agents."
+        }
+      ],
+      "notes": [
+        "Whisper 把 losing 聽成 leasing，已改正（粗體）；結尾靜音被誤聽成幾行亂句，已刪除。",
+        "跟來源對照：①「漏掉 maybe 變成確定延期」和「一封信先用單 agent」都出自導讀自擬的 email 例子；② task ledger、兩個 agent 改同一個檔案是課堂內容；③ 兩個廚師加鹽是 AI 自己的比喻；④ 課堂還講了四種編排方式、handoff 和 agent-as-tool 的差別、A2A，這段 AI 摘要都沒講。"
+      ],
+      "qs": [
+        {
+          "q": "What word does the first agent miss in the email example, and what happens next?",
+          "a": "\"Maybe.\" The second agent then writes that a delay is definitely happening."
+        },
+        {
+          "q": "What is a task ledger?",
+          "a": "A shared list that records who is doing what."
+        },
+        {
+          "q": "Why is one agent better for answering a question from one email?",
+          "a": "There's no risk of losing information during a handoff."
+        }
+      ],
+      "say": "講出：多 agent 為什麼容易出錯，以及什麼時候應該只用一個 agent。",
+      "model": "Multi-agent systems can fail because errors grow. If the first agent misses the word \"maybe,\" the second agent may say a delay is definite, and it can't tell the first one was wrong. Agents also need coordination, like a task ledger that records who is doing what, so two agents don't edit the same file. And for a simple task, like answering a question from one email, one agent is better, because nothing gets lost in a handoff."
     }
   ],
 };
