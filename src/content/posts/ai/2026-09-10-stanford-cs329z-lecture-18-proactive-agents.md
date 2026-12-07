@@ -1,7 +1,7 @@
 ---
 title: "從等指令到先出手：Personal Agents 與 General User Models｜Stanford CS329Z 第 19 堂"
 date: 2026-09-10
-updated: 2026-10-29
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent]
@@ -16,7 +16,7 @@ draft: false
 
 > :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 62 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 16，與本站第 19 堂編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
 想像兩種助理。第一種永遠等你開口，你沒說，它就不動。第二種會看：你收到朋友的婚禮邀請，它先查好租西裝的地點與預算，把結果放在你面前。第一種叫 reactive，第二種叫 [proactive agent](https://arxiv.org/abs/2505.10831)，第 19 堂（12/2 週三，Personal Agents）課表描述的第一句「From reactive to proactive」談的正是第二種。
 
@@ -28,6 +28,12 @@ draft: false
 | 需要的脈絡 | 當下請求，也可使用使用者模型 | 使用者模型用來產生候選建議 |
 | 何時出現 | 回應請求 | 評估有用程度與打擾成本 |
 | 本文追問 | 任務能否完成 | 觀察、記憶與打斷是否合宜 |
+
+
+```youtube
+url: https://www.youtube.com/watch?v=qGPH0rxoBwE
+title: Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang
+```
 
 ## 主動協助之前，先回答觀察、推測與介入
 
@@ -202,16 +208,14 @@ LongNAP 結合參數學習與上下文歷史，用連續手機操作紀錄預測
 
 ## 課程影片來源
 
-官方 Logistics 頁（2026-11-09 即時讀取）的 Lecture Recordings 一節寫明：講課錄影只能登入課程 Canvas 取得。我實際開啟課程 Canvas 入口（canvas.stanford.edu/courses/233286），被導向 Stanford 登入頁，確認有登入牆。課程官網與搜尋都沒有找到公開的 YouTube 或 OCW 錄影，所以沒有可嵌入的影片。
-
-課程與錄影入口：
-
-- [官方課程／講次來源](https://cs329z.stanford.edu/)
-- [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
-
-查核日期：{{course-check}}。
+- 錄影：[Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang](https://www.youtube.com/watch?v=qGPH0rxoBwE)（Stanford Online 頻道，2026-12-04 上架，全片約 62 分鐘）。YouTube 標題不計客座場次，把本站第 19 堂編為 Lecture 16；官方課表 12/2 這一列的 Video 連結就是這支。
+- [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
+- 本文依官方課表與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-12-07。
 
 ## 更新紀錄
+
+- 2026-12-07：Stanford Online 已公開本堂錄影（12/4 上架，官方課表已掛上影片連結），狀態改為已附影片並嵌入播放器，改寫影片來源區。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
 
 
 - 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，本堂順延為 12/2（週三），堂次依順序推算為第 19 堂，官方名稱改為 Personal Agents；12/2 不再有前沿主題課，課程以 12/9 的期末 Demo Day 收尾。同步更新日期、講次與下一篇的指引，並刪去綁舊日期的互評截止提醒。

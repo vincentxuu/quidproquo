@@ -1,7 +1,7 @@
 ---
 title: "For a Coding Agent, Build a Good IDE First | Stanford CS329Z Lecture 18"
 date: 2026-09-10
-updated: 2026-10-29
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, rag]
@@ -16,11 +16,17 @@ draft: false
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)
 
-**Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
+**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 83 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 15 rather than this series' Lecture 18, but it is this lecture). This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
 Give an agent a GitHub issue: can it fix it on its own? That is where Lecture 18 (Mon Nov 30, Coding & Software Agents) begins. The end-to-end flow has five steps: understand the request, find the relevant code, write a reproduction script, change the code, and run the tests. The deliverable is a patch plus a passing test suite.
 
 Think of it as an apprentice engineer who can use a computer: give it a task and tools, and it makes progress by trial and error in a sandbox. The assigned [SWE-agent](https://arxiv.org/abs/2405.15793) answers the interface question, what tools an agent needs to edit code effectively; [OpenHands](https://arxiv.org/abs/2407.16741) answers the platform question, how sandboxes, tool libraries and evaluation combine into a general base. The additional readings are Claude Code best practices, long-running harnesses and SWE-bench, all digested here. The Nov 16 guest lecture was on SWE-bench, given by its authors Carlos Jimenez and Alexander Wettig (Anthropic), and its assigned reading is the same paper listed here as an additional reading; watching that session (see the [Lecture 16 guide](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en)) before this post's SWE-bench section makes the task construction and grading more concrete. As of 2026-12-01 the course site has not linked slides for this lecture, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. This series numbers lectures by the official slide file names; Lecture 18 is inferred from schedule order and will be confirmed once the slides are posted.
+
+
+```youtube
+url: https://www.youtube.com/watch?v=kx6314HoVPI
+title: How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang
+```
 
 ## Follow one repair through interface, environment, patch, and verification
 
@@ -279,16 +285,14 @@ Coding agents tie the earlier lectures together: tools (Lecture 4), loops and co
 
 ## Course video sources
 
-The Lecture Recordings section of the official Logistics page (read live on 2026-11-09) says recordings are available only by logging into the course Canvas site. I opened the course Canvas entry (canvas.stanford.edu/courses/233286) and was redirected to the Stanford login page, confirming the sign-in wall. Neither the course site nor a web search turned up a public YouTube or OCW recording, so there is nothing to embed.
-
-Course and recording entries:
-
-- [Official course / lecture source](https://cs329z.stanford.edu/)
-- [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
-
-Checked: {{course-check}}.
+- Recording: [How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang](https://www.youtube.com/watch?v=kx6314HoVPI) (Stanford Online channel, published 2026-12-03, about 83 minutes). The YouTube title does not count guest sessions and numbers this series' Lecture 18 as Lecture 15; the Nov 30 row of the official schedule links to this video.
+- [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
+- This post follows the official schedule and assigned readings; it was not checked against the recording's captions.
+- Checked: 2026-12-07.
 
 ## Update log
+
+- 2026-12-07: Stanford Online has published this lecture's recording (up on Dec 3; the official schedule now links to it), so the status is now Videos included, the player is embedded, and the video-source section is rewritten. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
 
 
 - 2026-12-01: The guide to the Lecture 16 SWE-bench guest lecture is up; the mention of that session in the introduction now links to it.

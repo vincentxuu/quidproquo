@@ -1,7 +1,7 @@
 ---
 title: "（最終回）：從等指令到先出手——proactive agent 與 Demo Day｜Stanford CS329Z 第 11 週"
 date: 2026-09-10
-updated: 2026-10-23
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag, compound-ai-systems]
@@ -16,7 +16,7 @@ draft: false
 
 > :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-week11-proactive-demos-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。Proactive Agents 的錄影已由 Stanford Online 公開上架，全片約 62 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 16，與本站第 19 堂編號不同，內容就是這一堂）；期末 Demo Day（12/9）在官方課表沒有影片連結。本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
 這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、11/16 加入 [SWE-bench 客座演講](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents)（11/30）、[第 19 堂 Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents)（12/2）、[最終回：期末 Demo Day](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day)（12/9）。
 
@@ -32,6 +32,12 @@ draft: false
 | 本文追問 | 任務能否完成 | 觀察、記憶與打斷是否合宜 |
 
 Week 11 的安排很像收官。12/2（週三，Personal Agents）的主讀物是 Shaikh 等人的 [General User Models](https://arxiv.org/abs/2505.10831)，另有 Next Action Prediction 延伸論文與隱私信任的討論。原課表的 Open Problems & Final Demos 沒有單一讀物，把 multimodal、web 與 computer-use、science agent、long-running 架構、production observability 攤開，收斂成三個開放方向。這堂後來從課表移除，課程改以期末 Demo Day 收尾。以下對這部分的整理標示為原課表的視角，而非某篇論文的主張。paper video 的 peer review 也在週一截止，Demo Day 排在 finals week 的 12/9（週三）下午 3:30–6:30，地點待公告；專案題目依現行官方要求自選，連到課程核心主題。
+
+
+```youtube
+url: https://www.youtube.com/watch?v=qGPH0rxoBwE
+title: Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang
+```
 
 ## 主動協助之前，先回答觀察、推測與介入
 
@@ -300,16 +306,14 @@ WebShop 在模擬電商環境用自然語言購物指令測搜尋與選擇，連
 
 ## 課程影片來源
 
-官方 Logistics 頁（2026-11-09 即時讀取）的 Lecture Recordings 一節寫明：講課錄影只能登入課程 Canvas 取得。我實際開啟課程 Canvas 入口（canvas.stanford.edu/courses/233286），被導向 Stanford 登入頁，確認有登入牆。課程官網與搜尋都沒有找到公開的 YouTube 或 OCW 錄影，所以沒有可嵌入的影片。
-
-課程與錄影入口：
-
-- [官方課程／講次來源](https://cs329z.stanford.edu/)
-- [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
-
-查核日期：{{course-check}}。
+- 錄影：[Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang](https://www.youtube.com/watch?v=qGPH0rxoBwE)（Stanford Online 頻道，2026-12-04 上架，全片約 62 分鐘）。YouTube 標題不計客座場次，把本站第 19 堂編為 Lecture 16；官方課表 12/2 這一列的 Video 連結就是這支。期末 Demo Day（12/9）尚未舉行，官網課表這一列沒有影片連結。
+- [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
+- 本文依官方課表與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-12-07。
 
 ## 更新紀錄
+
+- 2026-12-07：Proactive Agents 的錄影已由 Stanford Online 公開上架（12/4 上架），狀態改為已附影片並嵌入播放器，改寫影片來源區；週次文網址不再轉址到單堂導讀。期末 Demo Day（12/9）尚未舉行。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
 
 
 - 2026-12-01：開頭提到的 11/9、11/16 兩堂客座課改成連到各自的導讀。

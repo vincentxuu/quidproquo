@@ -1,7 +1,7 @@
 ---
 title: "Coding Agents Need Their Own IDE First | Stanford CS329Z Week 9"
 date: 2026-09-10
-updated: 2026-10-23
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, rag]
@@ -16,7 +16,7 @@ draft: false
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-week9-coding-agents)
 
-**Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
+**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online has published the Coding & Software Agents recording; it runs about 83 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 15 rather than this series' Lecture 18, but it is this lecture). This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
 This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an Andrew Ng fireside chat was added on Nov 9, a SWE-bench guest lecture on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 16, SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) (Nov 16), [Lecture 17, Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en) (Nov 18), and [Lecture 18, Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en) (Nov 30).
 
@@ -25,6 +25,12 @@ Week nine is coding week. Monday the sixteenth brings the SWE-bench guest sessio
 The week's question is simple: hand an agent a GitHub issue and see if it can fix the bug on its own. The end-to-end loop has five steps: read the request, find the relevant code, write a reproduction script, edit the code, and run the tests. What comes out is a patch plus a green test suite.
 
 Think of the coding agent as an apprentice engineer with a computer: give it a task and tools, and let it fail and recover inside a sandbox. Two anchor readings carry the week. [SWE-agent](https://arxiv.org/abs/2405.15793) asks the interface question: what tools does an agent need before it can change code at all? [OpenHands](https://arxiv.org/abs/2407.16741) asks the platform question: how do sandboxes, tool libraries, and benchmarks snap into one general base? The guest lecture's assigned reading, SWE-bench, is Reading 5 here.
+
+
+```youtube
+url: https://www.youtube.com/watch?v=kx6314HoVPI
+title: How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang
+```
 
 ## Follow one repair through interface, environment, patch, and verification
 
@@ -287,16 +293,14 @@ Three further readings round out the week. [Anthropic's Claude Code best practic
 
 ## Course video sources
 
-The Lecture Recordings section of the official Logistics page (read live on 2026-11-09) says recordings are available only by logging into the course Canvas site. I opened the course Canvas entry (canvas.stanford.edu/courses/233286) and was redirected to the Stanford login page, confirming the sign-in wall. Neither the course site nor a web search turned up a public YouTube or OCW recording, so there is nothing to embed.
-
-Course and recording entries:
-
-- [Official course / lecture source](https://cs329z.stanford.edu/)
-- [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
-
-Checked: {{course-check}}.
+- Recording: [How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang](https://www.youtube.com/watch?v=kx6314HoVPI) (Stanford Online channel, published 2026-12-03, about 83 minutes). The YouTube title does not count guest sessions and numbers this series' Lecture 18 as Lecture 15; the Nov 30 row of the official schedule links to this video. The SWE-bench guest lecture and Agent Safety mentioned at the top of this post have their own per-lecture guides and recordings.
+- [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
+- This post follows the official schedule and assigned readings; it was not checked against the recording's captions.
+- Checked: 2026-12-07.
 
 ## Update Log
+
+- 2026-12-07: Stanford Online has published the Coding & Software Agents recording, so the status is now Videos included, the player is embedded, and the video-source section is rewritten; this weekly post's URL no longer redirects to a per-lecture guide. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
 
 
 - 2026-12-01: The guide to the Lecture 16 SWE-bench guest lecture is up; the list of per-lecture guides at the top and this week's schedule mapping now link to it.
