@@ -1,31 +1,126 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "swebench_verified_top5": [
-    { "rank": 1, "model": "Sonar Foundation Agent + Claude 4.5 Opus", "org": "Sonar", "score": 79.20 },
-    { "rank": 2, "model": "live-SWE-agent + Claude 4.5 Opus medium", "org": "UIUC", "score": 79.20 },
-    { "rank": 3, "model": "TRAE + Doubao-Seed-Code", "org": "ByteDance", "score": 78.80 },
-    { "rank": 4, "model": "live-SWE-agent + Gemini 3 Pro Preview", "org": "UIUC", "score": 77.40 },
-    { "rank": 5, "model": "EPAM AI/Run Developer Agent + Atlassian Rovo Dev + Claude 4.5 Opus（三方並列 76.80）", "org": "EPAM／Atlassian／Anthropic", "score": 76.80 }
+    {
+      "rank": 1,
+      "model": "Sonar Foundation Agent + Claude 4.5 Opus",
+      "org": "Sonar",
+      "score": 79.2
+    },
+    {
+      "rank": 2,
+      "model": "live-SWE-agent + Claude 4.5 Opus medium",
+      "org": "UIUC",
+      "score": 79.2
+    },
+    {
+      "rank": 3,
+      "model": "TRAE + Doubao-Seed-Code",
+      "org": "ByteDance",
+      "score": 78.8
+    },
+    {
+      "rank": 4,
+      "model": "live-SWE-agent + Gemini 3 Pro Preview",
+      "org": "UIUC",
+      "score": 77.4
+    },
+    {
+      "rank": 5,
+      "model": "EPAM AI/Run Developer Agent + Atlassian Rovo Dev + Claude 4.5 Opus（三方並列 76.80）",
+      "org": "EPAM／Atlassian／Anthropic",
+      "score": 76.8
+    }
   ],
   "lmsys_agent_top5": [
-    { "rank": 1, "model": "Claude Fable 5.2 (Max)", "score": 1435, "scale": "Elo" },
-    { "rank": 2, "model": "Claude Opus 5.5 (Max)", "score": 1351, "scale": "Elo" },
-    { "rank": 3, "model": "Gemini 4 Neon (xHigh)", "score": 1313, "scale": "Elo" },
-    { "rank": 4, "model": "Gemini 4 Carbon (High)", "score": 1305, "scale": "Elo" },
-    { "rank": 5, "model": "GPT-6 Astra (Max)", "score": 1283, "scale": "Elo" }
+    {
+      "rank": 1,
+      "model": "Claude Fable 5.2 (Max)",
+      "score": 1435,
+      "scale": "Elo"
+    },
+    {
+      "rank": 2,
+      "model": "Claude Opus 5.5 (Max)",
+      "score": 1348,
+      "scale": "Elo"
+    },
+    {
+      "rank": 3,
+      "model": "Gemini 4 Neon (xHigh)",
+      "score": 1314,
+      "scale": "Elo"
+    },
+    {
+      "rank": 4,
+      "model": "Gemini 4 Carbon (High)",
+      "score": 1305,
+      "scale": "Elo"
+    },
+    {
+      "rank": 5,
+      "model": "GPT-6 Astra (Max)",
+      "score": 1282,
+      "scale": "Elo"
+    }
   ],
   "aa_agentic_index_top3": [
-    { "rank": 1, "model": "Antigravity CLI + Gemini 4 Neon (xhigh)", "org": "Google", "score": 58.6 },
-    { "rank": 2, "model": "Claude Code + Claude Fable 5.2 (xhigh, default fallback)", "org": "Anthropic", "score": 58.5 },
-    { "rank": 3, "model": "Devin Fusion CLI + Claude Opus 5.5 (max) + GPT-6 Luna (high)", "org": "Cognition", "score": 58.4 }
+    {
+      "rank": 1,
+      "model": "GitHub Copilot - Copilot Fusion (max)",
+      "org": "GitHub",
+      "score": 60.1
+    },
+    {
+      "rank": 2,
+      "model": "Antigravity CLI + Gemini 4 Neon (xhigh)",
+      "org": "Google",
+      "score": 58.6
+    },
+    {
+      "rank": 3,
+      "model": "Claude Code + Claude Fable 5.2 (xhigh, default fallback)",
+      "org": "Anthropic",
+      "score": 58.5
+    }
   ],
   "cursorbench_top5": [
-    { "rank": 1, "model": "Gemini 4 Neon (Extra High)", "org": "Google", "score": 65.4, "version": "4.1" },
-    { "rank": 2, "model": "Gemini 4 Carbon (High)", "org": "Google", "score": 61.5, "version": "4.1" },
-    { "rank": 3, "model": "Gemini 4 Hydrogen (Extra High)", "org": "Google", "score": 61.4, "version": "4.1" },
-    { "rank": 4, "model": "Claude Fable 5.2 (Max)", "org": "Anthropic", "score": 61.3, "version": "4.1" },
-    { "rank": 5, "model": "Claude Opus 5.5 (Max)", "org": "Anthropic", "score": 58.1, "version": "4.1" }
+    {
+      "rank": 1,
+      "model": "Gemini 4 Neon (Extra High)",
+      "org": "Google",
+      "score": 65.4,
+      "version": "4.1"
+    },
+    {
+      "rank": 2,
+      "model": "GPT-6.2 Astra (Max)",
+      "org": "OpenAI",
+      "score": 65.2,
+      "version": "4.1"
+    },
+    {
+      "rank": 3,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 61.5,
+      "version": "4.1"
+    },
+    {
+      "rank": 4,
+      "model": "Gemini 4 Hydrogen (Extra High)",
+      "org": "Google",
+      "score": 61.4,
+      "version": "4.1"
+    },
+    {
+      "rank": 5,
+      "model": "Claude Fable 5.2 (Max)",
+      "org": "Anthropic",
+      "score": 61.3,
+      "version": "4.1"
+    }
   ],
   "morphllm_top3": null,
-  "notes": "2026-12-06：Groundlane MCP web_fetch／web_search 正常。SWE-bench Verified：Bash curl 直連 raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json（4,091,442 bytes，與前日同一位元數），python3 -I 解析出 Verified 180 筆結果：前 5 名 79.20／79.20／78.80／77.40／76.80，與 2026-12-05 快照逐項相同，無異動。LMSYS Agent Arena：web_fetch 直連 benchlm.ai/benchmarks/arena-agent 鏡像，仍是 December 3, 2026 board（與前日同一份快照，Arena 尚未發新 board）：前 5 名 1435／1351／1313／1305／1283 逐項相同，無異動。Artificial Analysis Coding Agent Index：web_fetch 直連 benchlm.ai/benchmarks/aacodingagents，仍是 source captured 2026-12-03 的快照，前 3 名 Antigravity CLI+Gemini 4 Neon(xhigh) 58.6／Claude Code+Fable 5.2(xhigh) 58.5／Devin Fusion CLI+Opus 5.5(max)+GPT-6 Luna(high) 58.4，與前日快照逐項相同，無異動。CursorBench 4.1：benchlm.ai/benchmarks/cursorbench 鏡像，仍是 data verified December 4, 2026 的快照，前 5 名 65.4／61.5／61.4／61.3／58.1 與前日快照逐項相同，版本仍是 4.1（2026-11-18 發布），無新版本。Q1/Q2 補充 web_search（week 範圍）：結果多為第三方聚合站（lmmarketcap、benchleader、llm-stats、metatext、openlm.ai 等）對既有榜單的鏡像或舊資料，無 watchlist 追蹤榜單（SWE-bench／LMSYS Agent Arena／MorphLLM／Open LLM Leaderboard／Terminal-Bench）的新排名或分數異動；SWE-Bench Pro V2（benchleader.com）、FantasticML、Harness Leaderboard 等均非 watchlist 既有榜單。均不構成觸發條件。morphllm.com/leaderboard 本次重新嘗試仍回 429（Vercel Security Checkpoint），維持既有 Q-023 阻塞，無新進展。整體結論：今日無 Benchmark 異動，未產出文章。"
+  "notes": "2026-12-08：Groundlane web_fetch 正常。SWE-bench Verified 前5名 79.2/79.2/78.8/77.4/76.8 無異動。Arena Agent（benchlm 鏡像，12-04 board）前5 1435/1348/1314/1305/1282，變動在個位數 Elo，未觸發。AA Coding Agent Index：Copilot Fusion (max) 60.1 登頂（GitHub 12-07 官方部落格；二手來源稱 GitHub 出資委託，待確認）。CursorBench 4.1：GPT-6.2 Astra (Max) 65.2% 第二（cursor.com 官方頁）。已產出 2026-12-08-benchmark-copilot-fusion-aa-index。morphllm.com 本次未重試（沿用 Q-023）。"
 }
