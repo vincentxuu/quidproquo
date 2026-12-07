@@ -10,6 +10,12 @@ import { getSeriesNavs } from '../../utils/seriesNav';
 import PostListening from '../../components/PostListening.astro';
 import PostListeningJump from '../../components/PostListeningJump.astro';
 import { listeningByPost } from '../../data/listening';
+import PostReview from '../../components/PostReview.astro';
+import PostReviewJump from '../../components/PostReviewJump.astro';
+import { reviewByPost } from '../../data/review';
+import PostLectureAudio from '../../components/PostLectureAudio.astro';
+import PostLectureAudioJump from '../../components/PostLectureAudioJump.astro';
+import { lectureAudioByPost } from '../../data/lecture-audio';
 import { useTranslations, type Lang } from '../../i18n/utils';
 import { getPublishedPosts, type Post } from '../../utils/content';
 import { getTranslation } from '../../utils/i18n-pairing';
@@ -61,6 +67,8 @@ const lang = post.data.lang as Lang;
 const t = useTranslations(lang);
 const index = getPostIndex(allPosts);
 const listening = listeningByPost.get(post.id);
+const review = reviewByPost.get(post.id);
+const lectureAudio = lectureAudioByPost.get(post.id);
 
 // allPosts is already published + date-sorted (getPublishedPosts), so the
 // index lookup is equivalent to the old per-page filter/sort.
@@ -253,7 +261,9 @@ const breadcrumbLD = {
       </div>
     )}
 
+    {lectureAudio && <PostLectureAudioJump item={lectureAudio} />}
     {listening && <PostListeningJump item={listening} />}
+    {review && <PostReviewJump item={review} />}
 
     <div class="post-grid">
       {/* Sidebar: sticky TOC + optional related video — only rendered when there is
@@ -360,9 +370,13 @@ const breadcrumbLD = {
       {inlineIcons.length > 0 && <Fragment set:html={renderIconSprite(inlineIcons, { size: INLINE_ICON_SPRITE_PX })} />}
     </div>
 
+    {lectureAudio && <PostLectureAudio item={lectureAudio} />}
+
     {listening && (
       <PostListening item={listening} methodHref="/posts/learning/2026-12-06-english-listening-focus" />
     )}
+
+    {review && <PostReview item={review} />}
 
     {faq.length > 0 && (
       <section class="faq">

@@ -1,0 +1,47 @@
+---
+// 文章開頭的「中文課程講解」快捷按鈕：播放器在文章最底部，點了直接跳過去。樣式與 PostListeningJump 一致。
+import type { LectureAudioItem } from '../data/lecture-audio';
+
+interface Props {
+  item: LectureAudioItem;
+}
+
+const { item } = Astro.props;
+const label = `${item.lecture}中文課程講解，${item.duration}`;
+---
+
+<a class="lecture-audio-jump" href="#lecture-audio" title={label} aria-label={`${label}，跳到文章底部的播放器`}>
+  <span class="label">中文課程講解</span>
+  <span class="dur">{item.duration}</span>
+  <span class="arrow" aria-hidden="true">↓</span>
+</a>
+
+<style>
+  .lecture-audio-jump {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 44px;
+    margin: 0 var(--space-2) var(--space-5) 0;
+    padding: 0 var(--space-4);
+    border: 1px solid var(--brand-300);
+    border-radius: var(--corner-pill);
+    background: var(--bg-subtle);
+    color: var(--brand-700);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .lecture-audio-jump:hover {
+    border-color: var(--brand-500);
+  }
+  .lecture-audio-jump:focus-visible {
+    outline: 2px solid var(--brand-500);
+    outline-offset: 2px;
+  }
+  .dur {
+    color: var(--text-muted);
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+</style>

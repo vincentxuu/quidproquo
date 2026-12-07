@@ -1,0 +1,371 @@
+---
+// 導讀文章底部的「複習」：一次一張的閃卡，和點了才揭曉的選擇題（每個選項都有解析）。
+// 由 src/pages/posts/[...slug].astro 依 post id 查 src/data/review/index.ts，有資料的文章才顯示。
+// 沒有 JavaScript 時，閃卡正反面一起顯示，選擇題底下有展開式答案，內容不會讀不到。
+import type { ReviewItem } from '../data/review';
+
+interface Props {
+  item: ReviewItem;
+}
+
+const { item } = Astro.props;
+
+const esc = (s: string) =>
+  s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+const rich = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const letter = (i: number) => String.fromCharCode(65 + i);
+---
+
+<section class="review" id="review" aria-labelledby="review-title" data-review>
+  <h2 id="review-title">複習</h2>
+  <p class="lede">
+    閃卡 {item.cards.length} 張、選擇題 {item.quiz.length} 題。題目由 Gemini Notebook（NotebookLM）讀這篇導讀後生成，逐題對照導讀修過。先自己想答案，再翻面或作答。
+  </p>
+
+  <h3>閃卡</h3>
+  <div class="deck" data-deck>
+    <div class="cards">
+      {item.cards.map((c, i) => (
+        <button type="button" class="flash" data-card={i} aria-pressed="false" aria-label={`第 ${i + 1} 張閃卡，按一下翻面`}>
+          <span class="side front" set:html={rich(c.front)} />
+          <span class="side back" set:html={rich(c.back)} />
+          <span class="hint-flip" aria-hidden="true">點一下翻面</span>
+        </button>
+      ))}
+    </div>
+    <div class="nav">
+      <button type="button" class="step" data-prev aria-label="上一張">← 上一張</button>
+      <span class="count" aria-live="polite"><span data-pos>1</span> / {item.cards.length}</span>
+      <button type="button" class="step" data-next aria-label="下一張">下一張 →</button>
+    </div>
+  </div>
+
+  <h3>選擇題</h3>
+  <ol class="quiz">
+    {item.quiz.map((q, qi) => (
+      <li class="qitem" data-q={qi} data-answer={q.answer}>
+        <p class="q" set:html={rich(q.q)} />
+        {q.hint && (
+          <details class="hint">
+            <summary>提示</summary>
+            <p set:html={rich(q.hint)} />
+          </details>
+        )}
+        <div class="opts">
+          {q.options.map((o, oi) => (
+            <div class="opt-wrap">
+              <button type="button" class="opt" data-opt={oi}>
+                <span class="key" aria-hidden="true">{letter(oi)}</span>
+                <span set:html={rich(o.text)} />
+              </button>
+              <p class="why" data-why={oi} hidden set:html={rich(o.why)} />
+            </div>
+          ))}
+        </div>
+        <details class="nojs-answer">
+          <summary>答案</summary>
+          <p>
+            {letter(q.answer)}．<span set:html={rich(q.options[q.answer].why)} />
+          </p>
+        </details>
+      </li>
+    ))}
+  </ol>
+  <div class="result" data-result hidden>
+    <p><strong>答對 <span data-score>0</span> / {item.quiz.length}</strong>：答錯的題目，回到文章對應段落再讀一次。</p>
+    <button type="button" class="step" data-reset>重做一次</button>
+  </div>
+</section>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-review]')) {
+    root.classList.add('js-ready');
+
+    // 閃卡：一次顯示一張，點卡片翻面，左右鍵換卡
+    const cards = [...root.querySelectorAll<HTMLButtonElement>('.flash')];
+    const pos = root.querySelector('[data-pos]');
+    let cur = 0;
+    const show = (i: number) => {
+      cur = (i + cards.length) % cards.length;
+      cards.forEach((c, k) => {
+        c.classList.toggle('is-current', k === cur);
+        c.setAttribute('aria-pressed', 'false');
+        c.classList.remove('is-flipped');
+      });
+      if (pos) pos.textContent = String(cur + 1);
+    };
+    cards.forEach((c) =>
+      c.addEventListener('click', () => {
+        const flipped = c.classList.toggle('is-flipped');
+        c.setAttribute('aria-pressed', String(flipped));
+      }),
+    );
+    root.querySelector('[data-prev]')?.addEventListener('click', () => show(cur - 1));
+    root.querySelector('[data-next]')?.addEventListener('click', () => show(cur + 1));
+    root.querySelector('[data-deck]')?.addEventListener('keydown', (e) => {
+      const ke = e as KeyboardEvent;
+      if (ke.key === 'ArrowLeft') show(cur - 1);
+      if (ke.key === 'ArrowRight') show(cur + 1);
+    });
+    if (cards.length) show(0);
+
+    // 選擇題：點選項後鎖住該題，標出對錯並顯示解析；全部答完顯示分數
+    const items = [...root.querySelectorAll<HTMLElement>('.qitem')];
+    const result = root.querySelector<HTMLElement>('[data-result]');
+    const scoreEl = root.querySelector('[data-score]');
+    let done = 0;
+    let score = 0;
+    for (const item of items) {
+      const answer = Number(item.dataset.answer);
+      const opts = [...item.querySelectorAll<HTMLButtonElement>('.opt')];
+      opts.forEach((btn, i) =>
+        btn.addEventListener('click', () => {
+          if (item.classList.contains('is-done')) return;
+          item.classList.add('is-done');
+          opts.forEach((b) => (b.disabled = true));
+          btn.classList.add(i === answer ? 'is-right' : 'is-wrong');
+          opts[answer].classList.add('is-right');
+          item.querySelector<HTMLElement>(`[data-why="${i}"]`)!.hidden = false;
+          item.querySelector<HTMLElement>(`[data-why="${answer}"]`)!.hidden = false;
+          done += 1;
+          if (i === answer) score += 1;
+          if (done === items.length && result && scoreEl) {
+            scoreEl.textContent = String(score);
+            result.hidden = false;
+          }
+        }),
+      );
+    }
+    root.querySelector('[data-reset]')?.addEventListener('click', () => {
+      done = 0;
+      score = 0;
+      for (const item of items) {
+        item.classList.remove('is-done');
+        item.querySelectorAll<HTMLButtonElement>('.opt').forEach((b) => {
+          b.disabled = false;
+          b.classList.remove('is-right', 'is-wrong');
+        });
+        item.querySelectorAll<HTMLElement>('.why').forEach((w) => (w.hidden = true));
+      }
+      if (result) result.hidden = true;
+      items[0]?.scrollIntoView({ block: 'center' });
+    });
+  }
+</script>
+
+<style>
+  .review {
+    margin: var(--space-8) 0;
+    scroll-margin-top: var(--space-6);
+  }
+  h2 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--fs-h3);
+    color: var(--text-primary);
+  }
+  h3 {
+    margin: var(--space-5) 0 var(--space-2);
+    font-size: var(--fs-md);
+    color: var(--text-primary);
+  }
+  .lede {
+    margin: 0 0 var(--space-3);
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  /* 閃卡 */
+  .cards {
+    display: grid;
+    gap: var(--space-3);
+  }
+  .flash {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space-3);
+    width: 100%;
+    min-height: 10rem;
+    padding: var(--space-5) var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: var(--corner-md);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font: inherit;
+    line-height: 1.7;
+    text-align: left;
+    cursor: pointer;
+  }
+  .flash:focus-visible,
+  .opt:focus-visible,
+  .step:focus-visible {
+    outline: 2px solid var(--brand-500);
+    outline-offset: 2px;
+  }
+  .front {
+    font-weight: 600;
+  }
+  .back {
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+  }
+  .hint-flip,
+  .nav {
+    display: none;
+  }
+  /* 有 JS：一次一張，背面翻開才顯示 */
+  .js-ready .flash {
+    display: none;
+  }
+  .js-ready .flash.is-current {
+    display: flex;
+  }
+  .js-ready .back {
+    display: none;
+  }
+  .js-ready .flash.is-flipped {
+    background: var(--bg-subtle);
+  }
+  .js-ready .flash.is-flipped .back {
+    display: block;
+  }
+  .js-ready .hint-flip {
+    display: block;
+    font-size: var(--fs-xs);
+    color: var(--text-muted);
+  }
+  .js-ready .flash.is-flipped .hint-flip {
+    display: none;
+  }
+  .js-ready .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+  }
+  .count {
+    font-size: var(--fs-sm);
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .step {
+    min-height: 44px;
+    padding: 0 var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: var(--corner-pill);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font: inherit;
+    font-size: var(--fs-sm);
+    cursor: pointer;
+  }
+  .step:hover {
+    border-color: var(--brand-500);
+  }
+
+  /* 選擇題 */
+  .quiz {
+    margin: 0;
+    padding-left: var(--space-5);
+  }
+  .qitem {
+    margin: 0 0 var(--space-6);
+  }
+  .q {
+    margin: 0 0 var(--space-2);
+    color: var(--text-primary);
+    font-weight: 600;
+    line-height: 1.7;
+  }
+  .hint {
+    margin: 0 0 var(--space-2);
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+  }
+  .hint > summary,
+  .nojs-answer > summary {
+    cursor: pointer;
+    min-height: 32px;
+  }
+  .hint > summary::marker,
+  .nojs-answer > summary::marker {
+    color: var(--brand-500);
+  }
+  .hint p {
+    margin: var(--space-1) 0 0;
+    line-height: 1.7;
+  }
+  .opts {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .opt {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    width: 100%;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--border);
+    border-radius: var(--corner-md);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font: inherit;
+    line-height: 1.6;
+    text-align: left;
+    cursor: pointer;
+  }
+  .opt:hover:not(:disabled) {
+    border-color: var(--brand-500);
+  }
+  .opt:disabled {
+    cursor: default;
+  }
+  .key {
+    flex: none;
+    min-width: 1.5em;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+  .opt.is-right {
+    border-color: var(--success-border);
+    background: var(--success-bg);
+  }
+  .opt.is-right .key {
+    color: var(--success);
+  }
+  .opt.is-wrong {
+    border-color: var(--danger);
+    background: var(--danger-bg);
+  }
+  .opt.is-wrong .key {
+    color: var(--danger);
+  }
+  .why {
+    margin: var(--space-1) 0 0 var(--space-6);
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  .nojs-answer {
+    margin-top: var(--space-2);
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+  }
+  .js-ready .nojs-answer {
+    display: none;
+  }
+  .result {
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: var(--corner-md);
+    background: var(--bg-subtle);
+  }
+  .result p {
+    margin: 0 0 var(--space-2);
+    color: var(--text-primary);
+    line-height: 1.7;
+  }
+</style>

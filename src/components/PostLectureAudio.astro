@@ -1,0 +1,66 @@
+---
+// 導讀文章底部的「中文課程講解」：AI 依該堂公開錄影與官方投影片生成的繁中長版語音。
+// 由 src/pages/posts/[...slug].astro 依 post id 查 src/data/lecture-audio/index.ts，有資料的文章才顯示。
+import type { LectureAudioItem } from '../data/lecture-audio';
+
+interface Props {
+  item: LectureAudioItem;
+}
+
+const { item } = Astro.props;
+---
+
+<section class="lecture-audio" id="lecture-audio" aria-labelledby="lecture-audio-title">
+  <h2 id="lecture-audio-title">中文課程講解</h2>
+  <p class="meta">{item.lecture}・{item.duration}</p>
+  <p class="lede">
+    用中文把整堂課從頭講一遍，適合通勤時聽、或讀導讀前先聽。由 Gemini Notebook（NotebookLM）讀這堂課的錄影與投影片後生成，<strong>是 AI 語音，不是老師原音，內容可能有誤</strong>；要確認細節，請回到原始錄影與投影片。
+  </p>
+  <audio class="player" controls preload="none" src={item.audio}>
+    <a href={item.audio}>下載音檔</a>
+  </audio>
+  <p class="label">
+    AI 生成語音，非官方內容。來源：
+    {item.sources.map((s, i) => (
+      <>{i > 0 && '、'}<a href={s.url} rel="noopener" target="_blank">{s.label}</a></>
+    ))}
+  </p>
+</section>
+
+<style>
+  .lecture-audio {
+    margin: var(--space-8) 0;
+    scroll-margin-top: var(--space-6);
+  }
+  h2 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--fs-h3);
+    color: var(--text-primary);
+  }
+  .meta {
+    margin: 0 0 var(--space-2);
+    font-size: var(--fs-sm);
+    color: var(--text-muted);
+  }
+  .lede {
+    margin: 0 0 var(--space-3);
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  .player {
+    display: block;
+    width: 100%;
+    margin: 0 0 var(--space-1);
+  }
+  .label {
+    margin: 0;
+    font-size: var(--fs-xs);
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+  .label a {
+    color: var(--brand-700);
+    text-decoration-color: var(--brand-300);
+    text-underline-offset: 0.2em;
+  }
+</style>

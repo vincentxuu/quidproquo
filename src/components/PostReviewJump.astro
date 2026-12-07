@@ -1,0 +1,41 @@
+---
+// 文章開頭的「複習」快捷按鈕：閃卡與選擇題在文章最底部，點了直接跳過去。樣式與 PostListeningJump 一致。
+import type { ReviewItem } from '../data/review';
+
+interface Props {
+  item: ReviewItem;
+}
+
+const { item } = Astro.props;
+const label = `閃卡 ${item.cards.length} 張、選擇題 ${item.quiz.length} 題`;
+---
+
+<a class="review-jump" href="#review" title={label} aria-label={`${label}，跳到文章底部的複習`}>
+  <span class="label">閃卡＋測驗</span>
+  <span class="arrow" aria-hidden="true">↓</span>
+</a>
+
+<style>
+  .review-jump {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 44px;
+    margin: 0 var(--space-2) var(--space-5) 0;
+    padding: 0 var(--space-4);
+    border: 1px solid var(--brand-300);
+    border-radius: var(--corner-pill);
+    background: var(--bg-subtle);
+    color: var(--brand-700);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .review-jump:hover {
+    border-color: var(--brand-500);
+  }
+  .review-jump:focus-visible {
+    outline: 2px solid var(--brand-500);
+    outline-offset: 2px;
+  }
+</style>
