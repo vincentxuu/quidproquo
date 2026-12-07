@@ -7,7 +7,7 @@ description: Turn a published zh-TW post (course guide, deep dive) into a narrat
 
 把站上一篇 zh-TW 文章做成有旁白的長版導讀影片。流程固定：講稿 → 假時間 build → TTS → 檢查 → 真時間 build → 渲染 → 抽影格驗收。每一步都有會失敗的檢查，紅了就修，不要跳過。
 
-講稿格式、形狀清單、build 失敗條件：`references/schema.md`。形狀出現頻率（選形狀的依據）：`references/shape-inventory.md`。HyperFrames 本身的寫法見 `hyperframes` skill；這裡的引擎已經照它的規則產生 HTML，一般不需要手寫。
+講稿格式、形狀清單、build 失敗條件：`references/schema.md`。形狀出現頻率（選形狀的依據）：`references/shape-inventory.md`。畫面怎麼設計（問題、隱喻、構圖、標註、配色）先讀 `infographic-design` skill，改模板前照它的 checklist 驗。HyperFrames 本身的寫法見 `hyperframes` skill；這裡的引擎已經照它的規則產生 HTML，一般不需要手寫。
 
 ## 0. 準備
 
