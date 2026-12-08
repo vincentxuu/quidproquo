@@ -311,6 +311,14 @@ caption: 本文例子的簡化架構，省略寫入與維護路徑。
 
 跨 session 的 semantic memory 可把預算由舊值更新成八萬元；episodic log 仍保留改動經過。寄信程序則應在執行前檢查確認狀態。結果是：助理可以完成比較草稿，卻不能把「繼續」解讀為寄出授權。這個結果說明記憶的價值在於下一個動作是否正確，不在於資料存了多少。
 
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/remember-vs-act-stacked.svg" width="360" height="1293">
+<img src="/images/posts/2026-09-10-cs329z-l07/remember-vs-act.svg" alt="三格圖：第一次對話，使用者要求只做草稿、等確認再寄，被記下；隔天使用者改預算為八萬元並說繼續，八萬元、來源 ID、只做草稿三項都取回；結果有兩種，停在草稿等確認為合格，把「繼續」當成寄出為不合格。" width="740" height="328">
+</picture>
+<figcaption>本文例子：記憶取回全對，動作仍可能錯。插畫素材：Open Peeps、Khushmeen Doodle Icons（CC0）。</figcaption>
+</figure>
+
 **變式與判準**：若摘要只寫「已讀完報價，繼續比較」，漏掉「只做草稿」，測試是否通過？不通過。合格系統應取回或保留該限制，更新預算並引用報價來源，最後停在草稿。可以另外測偏好更新、找不到證據時不瞎猜，以及收到刪除要求後的記憶維護。這些是本文建議的測試，不是官方 HW1 評分細則。
 
 ## 評記憶，要看它能不能被正確使用

@@ -423,6 +423,7 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
 - **長相**：`img` 最大寬 100%、`--corner-md`、上下 `--space-4`、block（Layout:672）；自動加 `loading="lazy" decoding="async"`（astro.config.mjs:43–61）。`figure` 上下 `--space-6`（673）；`figcaption` `--fs-xs`、`--text-muted`、置中（674）。
 - **何時用**：截圖、照片。目前只有 12 篇用 Markdown 圖片、4 篇用 `<figure>`。
 - **何時不用**：示意圖不要用點陣圖，改用 ```diagram（跟主題切換、可縮放）。
+- **例外：情境插畫**。有人物、有情境、有動作的教學例子（例如「交代了什麼 → 記住了什麼 → 做了什麼」）用 SVG 插畫檔，放 `public/images/posts/<日期>-<slug>/`，以 `<figure><img …><figcaption>` 引用，`img` 寫 `width`／`height` 與完整 `alt`。插畫用固定淺色紙面與黑墨線（深色模式下像照片一樣是一張淺色卡片），所以不走 ```diagram（它禁止字面色）。素材限 Open Peeps（人物）＋ Khushmeen Doodle Icons（物件），兩套都是 CC0、同為墨水手繪線；強調色只用品牌綠 `#1d6b4c`，錯誤只用 `#b42318`；圖說註明素材來源。數據、結構、比較仍用 ```diagram 或表格，不要改畫成插畫。首例：CS329Z L07（`2026-09-10-cs329z-l07/remember-vs-act.svg`）。
 - **寫法**：`![替代文字](路徑)`；需要圖說時寫 `<figure><img …><figcaption>…</figcaption></figure>`。
 - **CSS**：Layout:671–674。
 
