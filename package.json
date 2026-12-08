@@ -29,6 +29,7 @@
     "check:series-order": "node scripts/check-series-order.mjs",
     "check:lang-parity": "node scripts/check-lang-parity.mjs",
     "check:course-videos": "node scripts/check-course-videos.mjs",
+    "check:redirect-collisions": "node scripts/check-redirect-collisions.mjs",
     "check:crag-coverage": "node scripts/check-crag-coverage.mjs",
     "check:process-leak": "node scripts/check-process-leak.mjs",
     "check:series-plan": "node scripts/check-series-plan.mjs",

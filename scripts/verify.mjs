@@ -205,6 +205,9 @@ const FULL_STEPS = [
   ['check:no-emoji', 'pnpm check:no-emoji'],
   ['course-videos regression tests', 'node scripts/check-course-videos.mjs --self-test'],
   ['check:course-videos', 'pnpm check:course-videos'],
+  // redirect 來源不得撞已發佈文章路由（轉址會蓋過頁面）：CS329Z 週文轉址在週文回流後未清，系列頁點週文全被轉到別堂（2026-12-07）。
+  ['redirect collisions regression tests', 'node scripts/check-redirect-collisions.mjs --self-test'],
+  ['check:redirect-collisions', 'pnpm check:redirect-collisions'],
   ['check:seo-smoke', 'pnpm check:seo-smoke'],
   // 截圖比對不擋部署，但每個 compareScreenshot() 至少要有 -linux 基線，否則那組比對永遠紅、等於沒在審。
   ['visual baselines regression tests', 'node scripts/check-visual-baselines.mjs --self-test'],
@@ -276,7 +279,8 @@ function stagedPlan() {
     if (zhPosts.length > 0) steps.push(['check:tw (staged)', `node scripts/check-tw-terms.mjs ${quote(zhPosts)}`]);
     // 這些看的是文章之間的關係（系列編號、中英成對、課程標題與版面），本來就要全站看；實測每項 2 秒內。
     steps.push(...pick('check:chat-style', 'check:series-order', 'course title gate', 'course source layout gate',
-      'check:lang-parity', 'check:grades', 'check:seo-smoke', 'check:diagram-geometry', 'check:diagram-text'), courseVideosStep);
+      'check:lang-parity', 'check:grades', 'check:seo-smoke', 'check:diagram-geometry', 'check:diagram-text',
+      'check:redirect-collisions'), courseVideosStep);
     steps.push(['check:no-emoji (staged)', `pnpm exec tsx scripts/check-no-emoji.ts ${quote(posts)}`]);
   }
   if (entries.some((e) => isDepsOrCi(e.path))) steps.push(...pick('lint (oxlint)'));
