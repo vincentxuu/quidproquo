@@ -263,6 +263,6 @@ jobs:
     uses: ./.github/workflows/content-index.yml
     with:
       worker_url: https://quidproquo.cc
-      embedding_max_batches: 200
+      embedding_max_batches: 100
       lock_group: production-index-sync
     secrets: inherit
