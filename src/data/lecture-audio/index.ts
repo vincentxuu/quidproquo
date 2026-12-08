@@ -44,6 +44,11 @@ export const lectureAudioItems: LectureAudioItem[] = [
   cs329z(8, '2026-09-10-stanford-cs329z-lecture-08-multi-agent', '19:52', 'TlX_ft_PQIM', true),
   cs329z(9, '2026-09-10-stanford-cs329z-lecture-09-optimization', '21:46', 'e_m99aR7_3Q', true),
   cs329z(10, '2026-09-10-stanford-cs329z-lecture-10-terminal-bench', '10:11', '7GW-9ug2nvw', true),
+  cs329z(11, '2026-09-10-stanford-cs329z-lecture-11-data-for-agents', '19:23', 'HbgZFwWj4vY', true),
+  cs329z(12, '2026-09-10-stanford-cs329z-lecture-12-data-selection', '21:49', 'y2cwbmOy12U', true),
+  cs329z(13, '2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks', '19:56', '_iVIugwpiUI', true),
+  cs329z(14, '2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside', '16:46', 'aDHf1r6ZZRA', false),
+  cs329z(15, '2026-09-10-stanford-cs329z-lecture-15-llm-as-judge', '21:47', 'J61-q-mk9y0', true),
 ];
 
 export const lectureAudioByPost: ReadonlyMap<string, LectureAudioItem> = new Map(
