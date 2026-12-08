@@ -27,7 +27,7 @@
 | Q-002 | 0010b 已進 `migrations/`，但 soak 門檻檔不存在，PRD 仍列未套用（Tier 2） |
 | Q-003 | `0020_drop_admin_jobs.sql` 存在，但 flag 仍是 `true`、無 28 天零寫入紀錄（Tier 2） |
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
-| Q-009 | RAG production sync／embed／20 題 live eval 仍待授權 |
+| Q-009 | 61% 文章區塊的向量落後目前內容（embed-sync 吞吐 400 筆／次 ≈ 每日新增量，積壓清不掉）；20 題 live eval 仍待授權 |
 | Q-023 | benchmark 官方榜單抓不到已 28 天，資料來源策略未拍板 |
 | Q-057 | behavior auto-PR 引擎不存在（Q-028 拆出），需設計觸發點／權限／branch prefix／失敗處理 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
@@ -220,6 +220,7 @@ Q-001、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-0
 
 ## Q-009 RAG P0 production rollout 與 live baseline
 - 2026-12-06 體檢：仍開著 — `.work/rag-qwen3-rollout-plan.md:31` 的 20 題 live eval 未勾；production sync／embed 需使用者授權。
+- **2026-12-08 唯讀實測（新發現，優先於 20 題 eval）**：production `post_chunks` 142,469 筆，`embedded_hash` 與目前內容相符只有 55,026（39%），87,443 筆 NULL（7,943 篇裡 7,530 篇有），stale 0（模型版本沒有混用）。Vectorize 132,786 個向量。chunk id＝`sha256(slug::index)`，所以 NULL 的區塊多半還留著舊內容的向量，約 9.7k 個區塊完全沒有向量。成因：每次部署的 embed-sync 上限 20 批×20 筆＝400 筆，而每天新增約 400 筆區塊（12/01–12/08 每日 263–492），全站改稿會把整篇區塊重設成 NULL，積壓清不掉。要處理的是吞吐量（調高 `embedding_max_batches`、加排程專跑 embed-sync，或手動 `workflow_dispatch` 補跑），都是 production 寫入，要使用者授權。
 - 登錄：2026-08-16（來源：企業知識庫問答品質優化）
 - 做什麼：部署 RAG P0 程式碼後執行 production D1 sync、完整 embed-sync，確認 posts/post_chunks/chunks_fts/Vectorize 數量與新鮮度，再以 20 題 golden dataset 跑真正 `/api/chat` matrix 並保存 top-k、來源與失敗案例。
 - 為什麼現在不能做：Tier 2（deploy、`sync:prod`、production embedding 都會改正式環境並可能產生 Workers AI 費用），需要使用者明確同意。
