@@ -311,6 +311,14 @@ caption: Simplified architecture for this example; writes and maintenance omitte
 
 Across sessions, semantic memory can replace the old budget with the new one while the episodic log preserves the change. The sending procedure checks approval before execution. The assistant may complete a comparison draft, but “continue” does not authorize sending. Memory earns its value through the next correct action, rather than the volume stored.
 
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/remember-vs-act-stacked-en.svg" width="360" height="1315">
+<img src="/images/posts/2026-09-10-cs329z-l07/remember-vs-act-en.svg" alt="Three panels: first, the user asks for a draft only and approval before sending, which is noted; next day the user changes the budget to 80,000 and says continue, and the budget, source IDs and draft-only constraint are all recalled; two outcomes follow, stopping at the draft passes, sending on continue fails." width="740" height="328">
+</picture>
+<figcaption>This article's example: recall can be perfect while the action is still wrong. Illustration assets: Open Peeps, Khushmeen Doodle Icons (CC0).</figcaption>
+</figure>
+
 **Variation and answer criteria**: a summary says only “quotes reviewed; continue comparing” and drops “draft only.” Does it pass? No. A passing system preserves or retrieves that constraint, updates the budget, cites quote sources, and stops at a draft. Additional tests can cover changing preferences, abstaining when evidence is absent, and maintaining memory after a deletion request. These are suggested tests for this example, not official HW1 grading rules.
 
 ## Evaluate whether memory is used correctly
