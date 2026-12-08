@@ -25,7 +25,7 @@
 | 條目 | 目前狀態 |
 |---|---|
 | Q-002 | 0010b 已進 `migrations/`，但 soak 門檻檔不存在，PRD 仍列未套用（Tier 2） |
-| Q-003 | `0020_drop_admin_jobs.sql` 存在，但 flag 仍是 `true`、無 28 天零寫入紀錄（Tier 2） |
+| Q-003 | ⚠️ production 的 `admin_jobs` 表已不存在（drop 已生效），但 job-store／stats API 仍查它、flag 仍 `true` — 需拍板清 caller 還是先查是否仍有流量 |
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
 | Q-009 | 文章區塊向量積壓 80,647 筆（2026-12-08 22:58 查 D1；主因 11/20 `9d1e584d0` 改 6,740 篇）；每次部署 100 批＝2,000 筆，約 1–2 週清完；200 批會撞 embed-sync 10 分鐘上限而判失敗；20 題 live eval 仍待授權 |
 | Q-023 | benchmark 官方榜單抓不到已 28 天，資料來源策略未拍板 |
@@ -179,8 +179,11 @@ Q-001、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-0
 - 為什麼現在不能做：Tier 2（D1 migration）。0010 於 2026-05-17 上線，0010b 明確標記 "gated on soak"——需要人確認 soak 期觀察無異常。
 - 接手第一步：讀 `docs/schema-audit.md` 與 `migrations/` 裡 0010b 的內容，向使用者確認 soak 結論。
 
-## Q-003 drop_admin_jobs migration（agent-pipelines-unify 收尾）
-- 2026-12-06 體檢：仍開著 — `0020_drop_admin_jobs.sql` 存在，但 `ADMIN_JOBS_WRITES_ENABLED=true`、無 28 天零寫入紀錄，`job-store.ts` 仍讀寫。
+## Q-003 ⚠️ 狀態反轉（2026-12-09）：drop table 已發生，但 caller 未清，production 可能正在報錯
+- 2026-12-09 查證（唯讀，未改任何東西）：production D1（`quidproquo-db`）**已沒有 `admin_jobs` 表**（`SELECT name FROM sqlite_master WHERE name LIKE '%job%' OR name LIKE '%flow%'` 只回 flow_definitions／flow_presets／flow_run_state／flow_runs／flow_step_runs／flow_versions）；直接查 `admin_jobs` 回 `no such table: admin_jobs`。也就是 drop 已經生效（0020 已套用或表從未建立），先前體檢用的「迁移未套用」前提是錯的。
+- 但 code 沒跟著收尾：`src/lib/pipeline/job-store.ts` 仍對 `admin_jobs` INSERT／UPDATE／SELECT（runner.ts、admin site 的 pipelines/jobs API 都還 import），`src/pages/api/admin/site/stats/{pipelines,export}.ts` 也還查這張表；`wrangler.jsonc:160-162` 仍是 `PIPELINES_PORTED_TO_FLOW=false`、`ADMIN_JOBS_WRITES_ENABLED=true`。這些路徑若在 production 被打到，會拋 "no such table"。需人拍板：是清掉 dead caller 並關 flag（Tier 2 程式碼改動），還是先確認這些 API 是否真的還在被呼叫再決定。
+- 教訓：`scripts/observe-admin-jobs-writes.mjs` 的第 1 行註解寫「Usage: ... <write-count>」，它**不是查詢腳本**，而是把外部 wrangler 查詢結果寫進 observation 檔的腳本；不帶參數直接用會以預設 0 記一筆假資料。本次第一步誤跑已立即刪除還原（`.omc/` 已清除），正確查法是 `wrangler d1 execute --remote` 下 SELECT。
+- 2026-12-06 體檢（已更正）：仍開著 — `0020_drop_admin_jobs.sql` 存在，但 `ADMIN_JOBS_WRITES_ENABLED=true`、無 28 天零寫入紀錄，`job-store.ts` 仍讀寫。
 - 登錄：2026-07-06（來源：progress.txt agent-pipelines-unify）
 - 做什麼：確認 admin_jobs 已 28 天零寫入後，套用 drop_admin_jobs migration，並清掉 caller 檔案上的 TODO 標記。
 - 為什麼現在不能做：Tier 2（D1 migration + 刪表不可逆）。前置條件：28 天零寫入觀察窗。
