@@ -25,7 +25,7 @@
 | 條目 | 目前狀態 |
 |---|---|
 | Q-002 | 0010b 已進 `migrations/`，但 soak 門檻檔不存在，PRD 仍列未套用（Tier 2） |
-| Q-003 | ⚠️ production 的 `admin_jobs` 表已不存在（drop 已生效），但 job-store／stats API 仍查它、flag 仍 `true` — 需拍板清 caller 還是先查是否仍有流量 |
+| Q-003 | ⚠️ 舊系統收尾：production 已無 `admin_jobs` 表，flow_runs 停更於 2026-08-25 且無 pipeline 記錄；dead caller＋五個 flag 待拍板清除（Tier 2） |
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
 | Q-009 | 文章區塊向量積壓 80,647 筆（2026-12-08 22:58 查 D1；主因 11/20 `9d1e584d0` 改 6,740 篇）；每次部署 100 批＝2,000 筆，約 1–2 週清完；200 批會撞 embed-sync 10 分鐘上限而判失敗；20 題 live eval 仍待授權 |
 | Q-023 | benchmark 官方榜單抓不到已 28 天，資料來源策略未拍板 |
@@ -181,7 +181,9 @@ Q-001、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-0
 
 ## Q-003 ⚠️ 狀態反轉（2026-12-09）：drop table 已發生，但 caller 未清，production 可能正在報錯
 - 2026-12-09 查證（唯讀，未改任何東西）：production D1（`quidproquo-db`）**已沒有 `admin_jobs` 表**（`SELECT name FROM sqlite_master WHERE name LIKE '%job%' OR name LIKE '%flow%'` 只回 flow_definitions／flow_presets／flow_run_state／flow_runs／flow_step_runs／flow_versions）；直接查 `admin_jobs` 回 `no such table: admin_jobs`。也就是 drop 已經生效（0020 已套用或表從未建立），先前體檢用的「迁移未套用」前提是錯的。
-- 但 code 沒跟著收尾：`src/lib/pipeline/job-store.ts` 仍對 `admin_jobs` INSERT／UPDATE／SELECT（runner.ts、admin site 的 pipelines/jobs API 都還 import），`src/pages/api/admin/site/stats/{pipelines,export}.ts` 也還查這張表；`wrangler.jsonc:160-162` 仍是 `PIPELINES_PORTED_TO_FLOW=false`、`ADMIN_JOBS_WRITES_ENABLED=true`。這些路徑若在 production 被打到，會拋 "no such table"。需人拍板：是清掉 dead caller 並關 flag（Tier 2 程式碼改動），還是先確認這些 API 是否真的還在被呼叫再決定。
+- 但 code 沒跟著收尾：`src/lib/pipeline/job-store.ts` 仍對 `admin_jobs` INSERT／UPDATE／SELECT（runner.ts、admin site 的 pipelines/jobs API 都還 import），`src/pages/api/admin/site/stats/{pipelines,export}.ts` 也還查這張表；`wrangler.jsonc:160-162` 仍是 `PIPELINES_PORTED_TO_FLOW=false`、`ADMIN_JOBS_WRITES_ENABLED=true`。這些路徑若在 production 被打到，會拋 "no such table"。
+- 流量查證（2026-12-09，唯讀）：無 request log 表也無 logpush，`wrangler tail` 只即時，改查資料面。production `flow_runs` 共 3000 筆，全部集中在 2026-08-25 約 6 小時內（oldest 1787626587244／newest 1787648362333 = 2026-08-25T08:59Z），之後零新增；`parent_kind` 只有 `null`（3000 筆），**沒有任何 `parent_kind='pipeline'`** — 0019 的 pipeline 資料遷移看來沒跑過，pipeline 系統 8 月底就停了。Admin nav 仍連到 `/admin/settings/site/pipelines`，但背後查的是已不存在的表，點了只會拿到空／錯。
+- 建議（待拍板）：這是舊系統死掉的收尾，不是「要不要 drop table」。方向是移除 dead caller（`job-store.ts`、pipelines/jobs／stats API、nav 連結）並關掉 wrangler 的五個 pipeline flag（`PIPELINES_PORTED_TO_FLOW`／`ADMIN_PIPELINES_REDIRECT_TO_FLOW`／`ADMIN_JOBS_WRITES_ENABLED`／`PIPELINE_CONTENT_OPS_USE_FLOW`／`PIPELINE_POST_QUALITY_USE_FLOW`）；屬 Tier 2 程式碼＋設定改動，需確認無其他 admin 流程依賴後由人同意才動。
 - 教訓：`scripts/observe-admin-jobs-writes.mjs` 的第 1 行註解寫「Usage: ... <write-count>」，它**不是查詢腳本**，而是把外部 wrangler 查詢結果寫進 observation 檔的腳本；不帶參數直接用會以預設 0 記一筆假資料。本次第一步誤跑已立即刪除還原（`.omc/` 已清除），正確查法是 `wrangler d1 execute --remote` 下 SELECT。
 - 2026-12-06 體檢（已更正）：仍開著 — `0020_drop_admin_jobs.sql` 存在，但 `ADMIN_JOBS_WRITES_ENABLED=true`、無 28 天零寫入紀錄，`job-store.ts` 仍讀寫。
 - 登錄：2026-07-06（來源：progress.txt agent-pipelines-unify）
