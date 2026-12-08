@@ -3,6 +3,8 @@
 // 來源只用本站導讀，不用課堂錄影，避免把第三方課程內容搬上公開網站。
 // 由 src/pages/posts/[...slug].astro 依 post id 查 reviewByPost，有資料的文章才顯示。
 
+import cs329zL01 from './stanford-cs329z/lecture-01.json';
+
 export interface ReviewCard {
   /** 正面：問題或名詞 */
   front: string;
@@ -32,7 +34,8 @@ export interface ReviewItem {
   quiz: ReviewQuestion[];
 }
 
-export const reviewItems: ReviewItem[] = [];
+// 每篇一個 JSON：src/data/review/<系列>/<篇>.json
+export const reviewItems: ReviewItem[] = [cs329zL01];
 
 export const reviewByPost: ReadonlyMap<string, ReviewItem> = new Map(
   reviewItems.map((item) => [item.post, item]),

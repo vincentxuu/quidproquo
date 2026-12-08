@@ -35,6 +35,10 @@ const cs329z = (n: number, post: string, duration: string, video: string, slides
 
 export const lectureAudioItems: LectureAudioItem[] = [
   cs329z(1, '2026-09-09-stanford-cs329z-lecture-01-compound-ai-systems', '25:20', 'DGI4vucR71w', true),
+  cs329z(2, '2026-09-10-stanford-cs329z-lecture-02-llms-for-builders', '22:29', 'Vr1NzH8bT44', true),
+  cs329z(3, '2026-09-10-stanford-cs329z-lecture-03-rag', '26:59', 'psLc-46GqY0', true),
+  cs329z(4, '2026-09-10-stanford-cs329z-lecture-04-tool-use', '22:12', 's0S38lz6O7M', true),
+  cs329z(5, '2026-09-10-stanford-cs329z-lecture-05-frameworks', '20:58', 'q0Q-Hy8TTps', true),
 ];
 
 export const lectureAudioByPost: ReadonlyMap<string, LectureAudioItem> = new Map(
