@@ -21,6 +21,7 @@ description: 在 quidproquo 文章裡畫圖：依內容從 46 種圖型選型，
 ## 流程
 
 0. **定問題**：寫下這張圖回答哪一個問題、讀者看完要記住哪 1–3 件事；圖說（`title`／正文裡的引導句）寫成結論句，不只寫主題名詞（「agent 的五個元件」✗ →「模型說要查詢，不等於真的查了」✓）。接著查 `../infographic-design/references/works-catalog.md` 的「AI／agent 主題速查」：常見概念（工具呼叫、上下文視窗、迴圈、評估、RAG）已經有別人畫得好的手法。**先打開參考作品的圖再畫**：速查表或作品索引指到的作品，動手前用 Read 打開圖（本機副本在 `.work/infodesign-collect/img/`，沒有就照索引網址抓），寫下要搬的具體做法（例：「左邊一池彩色小卡、中間 Curation 箭頭、視窗底下一把剪刀」）。只看速查表上的名稱就畫，等於沒參考。判斷原則見 `infographic-design` skill；顏色、字級仍照本 skill 的 `style.md`。
+   要讀者特別記住的重點圖，```diagram 只做得出方框技術圖；改走 `../infographic-design/SKILL.md` 的「重點圖的做法：先發散，再精修」（插畫、指定 studio 參考、多張小稿給使用者挑）。
 1. **選圖型**（下表）。兩種都像時，挑讀者最需要的那個軸。讀對應的 `references/types/<type>.md`，第一次畫也要讀 `references/style.md` 和 `references/primitives.md`。
 2. **定範圍**：寫下這張圖的圖型、viewBox 寬度、因為複雜度上限要砍掉什麼（上限見 `primitives.md`）。寫文章流程中不用停下來問使用者，在回報時說明即可。
 3. **畫**：用 ```` ```diagram ```` 區塊（格式見 `primitives.md`），從圖型參考檔的範例改起，不要從零開始。
