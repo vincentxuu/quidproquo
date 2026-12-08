@@ -1,0 +1,325 @@
+{
+  "post": "ai/2026-09-10-stanford-cs329z-lecture-05-frameworks",
+  "cards": [
+    {
+      "front": "Lecture 05 把 agent 工程畫成哪三根支柱？",
+      "back": "**資料**、system／model、evaluation／metric。框架選型要放回這三根支柱來看。"
+    },
+    {
+      "front": "課堂依控制流程，把框架從哪裡排到哪裡？",
+      "back": "從 model、workflow 排到 agent；觀測與可靠執行工具則是另一層。"
+    },
+    {
+      "front": "選框架前，第一步該先釐清什麼？",
+      "back": "先列出自己缺哪一層：模型呼叫介面、可組合流程、agent harness，還是失敗後可恢復的執行。全都叫「agent framework」容易選到功能多卻答不了自己問題的工具。"
+    },
+    {
+      "front": "DSPy 的 Signature 是什麼？",
+      "back": "自然語言的**輸入輸出宣告**（例如 `user_question -> search_query`），只說要什麼，不說怎麼哄模型。"
+    },
+    {
+      "front": "DSPy 的 Module 負責什麼？",
+      "back": "Module 是 Signature 的實作，決定如何完成契約、組織模型呼叫與參數；例如 ChainOfThought 在輸出前插一個 rationale 欄位再交給 Predict。"
+    },
+    {
+      "front": "DSPy 的 optimizer（論文稱 teleprompter）做什麼？",
+      "back": "根據訓練輸入與驗證 **metric**，替各模組挑選示範或其他參數，優化單位可以是整條管線。"
+    },
+    {
+      "front": "手寫 prompt 和 DSPy 的根本差別？",
+      "back": "手寫 prompt 把資料格式、示範與流程混在字串裡；DSPy 將**任務意圖與執行策略**拆開，讓同一份程式可由資料驅動地改善。"
+    },
+    {
+      "front": "DSPy 編譯時，候選示範怎麼產生？",
+      "back": "先跑管線，只留下**通過 metric 的軌跡**當候選示範；再用隨機搜尋或 Optuna 挑示範組合，必要時改寫程式結構（如 ensemble 投票）。"
+    },
+    {
+      "front": "用 DSPy 時，哪些東西框架不會替你定義？",
+      "back": "資料、評分標準（metric）與**保留測試集**仍要自己設計；框架不會替你定義產品成功。"
+    },
+    {
+      "front": "評估 DSPy 編譯結果時要避免什麼？",
+      "back": "不能讓 compile 用過的例子再充當最後成績。要保留測試集，並檢查示範是否**洩漏答案**。"
+    },
+    {
+      "front": "DSPy 論文用哪個結果支持「小模型加好系統」？",
+      "back": "以 200 條標註輸入與 800 條無標註問題蒸餾出 **770M T5** 程式，在開發集得到 39.3% answer exact match。"
+    },
+    {
+      "front": "Metric 設計錯了，DSPy 會怎樣？",
+      "back": "Optimizer 會**優化錯目標**；效果來自資料與 metric 配合，不是 signature 本身會自動提高準確。"
+    },
+    {
+      "front": "LangGraph 的 State 與 Node 各是什麼？",
+      "back": "State 是節點共同讀寫的**工作區**；Node 是讀寫 state 的函式。"
+    },
+    {
+      "front": "LangGraph 的 edge 與 conditional edge 差在哪？",
+      "back": "Edge 決定下一步；**conditional edge** 讓結果導向不同分支。"
+    },
+    {
+      "front": "在 LangGraph 怎麼落實「未確認不得寄出」？",
+      "back": "把查信、摘要、等待確認拆成節點，讓確認與否成為可檢查的 **state 與分支條件**。"
+    },
+    {
+      "front": "Harness 在課堂上定下哪些東西？",
+      "back": "把**工具、歷史與執行方式**定下來，例如只有 bash 或多種工具、線性或樹狀歷史、獨立 subprocess 或持續 terminal。"
+    },
+    {
+      "front": "持續 terminal 與獨立 subprocess 的差別？",
+      "back": "持續 shell 會保留 cd 與環境變數；獨立執行則**不能假設上次 shell 狀態**還在。"
+    },
+    {
+      "front": "Terminal-Bench 2 的 harness 比較帶出什麼原則？",
+      "back": "同一個 Claude Haiku 4.5，套 Codex 31.1%、套 Pi 47.8%。比較模型之前要**先固定 harness**，否則分不出進步來自哪一邊。"
+    },
+    {
+      "front": "什麼是 Meta-Harness？",
+      "back": "讓 agent 讀過往候選的程式碼、軌跡與分數，提出新 harness 再評估，把 **harness 本身當成優化對象**。"
+    },
+    {
+      "front": "為什麼長任務 agent 需要 durable orchestration（如 Temporal）？",
+      "back": "agent 連續工作越久，中途當機或 API 逾時就讓前面步驟白費，沒紀錄也無從除錯。Temporal 把 workflow 與會失敗的 activity 分開，由 **server 保存執行歷史**、佇列與狀態，worker 執行工作。"
+    },
+    {
+      "front": "重試會寄出重複信件時，該怎麼處理？",
+      "back": "保存**操作識別與執行結果**，確認可否安全重試；Temporal 不會自動保證外部操作只發生一次。"
+    },
+    {
+      "front": "為什麼不該只追 coding benchmark？",
+      "back": "除非在做通用 coding harness，否則要用**代表性任務**評估，例如繁中問題、內部詞彙、權限差異與真實工具錯誤。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "在建構 AI Agent 系統時，若將模型呼叫介面、可組合流程、Harness 與失敗恢復執行層混為一談，最容易導致下列哪種工程困境？",
+      "options": [
+        {
+          "text": "選到功能很多、卻答不了自己問題的框架",
+          "why": "課堂提醒把這幾件事都叫「agent framework」，容易選到**功能很多卻無法回答自己問題**的工具。"
+        },
+        {
+          "text": "觀測工具因此無法記錄模型呼叫軌跡",
+          "why": "MLflow、LangSmith 等觀測工具能否追蹤呼叫，與選型時的概念混淆無直接關係。"
+        },
+        {
+          "text": "所有框架機制都必須改成手刻程式碼",
+          "why": "手刻是 HW1 的學習安排，不是層級混淆後的必然結果。"
+        },
+        {
+          "text": "DSPy 因此無法自動編譯與優化示範",
+          "why": "DSPy 能否優化取決於資料與 metric，與選型時概念混淆無關。"
+        }
+      ],
+      "answer": 0,
+      "hint": "思考選型時若缺乏明確的抽象分層意識，對工具選擇會帶來什麼負面影響。"
+    },
+    {
+      "q": "在 DSPy 框架中，關於 Signature、Module 與 Optimizer（Teleprompter）的分工，下列敘述何者正確？",
+      "options": [
+        {
+          "text": "Signature 宣告輸入輸出，Module 實作它，Optimizer 依資料與 metric 挑示範",
+          "why": "Signature 宣告文字轉換，Module 組織呼叫，**optimizer** 依資料與 metric 選示範或其他參數。"
+        },
+        {
+          "text": "Signature 控制流程轉移，Module 決定節點邊界，Optimizer 負責逾時重試",
+          "why": "這混淆了 LangGraph 的控制流與 Temporal 的重試機制。"
+        },
+        {
+          "text": "Signature 產生 rationale 欄位，Module 負責評分，Optimizer 把文字轉成流程圖",
+          "why": "插入 rationale 是 ChainOfThought 這個 Module 的做法；評分靠 metric。"
+        },
+        {
+          "text": "Signature 撰寫提示模板，Module 切出保留測試集，Optimizer 攔截異常呼叫",
+          "why": "Signature 正是為了不手寫哄模型的提示；optimizer 也不在執行階段攔截呼叫。"
+        }
+      ],
+      "answer": 0,
+      "hint": "關注 DSPy 如何將任務意圖、執行實作與參數優化三者拆開。"
+    },
+    {
+      "q": "關於 LangGraph 的 State、Node 與 Edge，下列敘述何者正確？",
+      "options": [
+        {
+          "text": "State 宣告輸入輸出契約，Node 編譯程式，Edge 清空記憶體",
+          "why": "宣告輸入輸出是 DSPy signature 的角色，不是 LangGraph 的 State。"
+        },
+        {
+          "text": "State 是共同讀寫的工作區，Node 是函式，Edge 決定下一步",
+          "why": "State 是節點共同讀寫的工作區，Node 讀寫 state，**conditional edge** 讓結果導向不同分支。"
+        },
+        {
+          "text": "State 記錄 trace，Node 負責重試，Edge 限制 token",
+          "why": "重試失敗的 activity 是 Temporal 這類 durable orchestration 的職責。"
+        },
+        {
+          "text": "State 優化提示文字，Node 是外部資料庫，Edge 決定採樣溫度",
+          "why": "依 metric 優化提示屬於 DSPy 的做法，不是 LangGraph 的 State。"
+        }
+      ],
+      "answer": 1,
+      "hint": "思考在圖形結構中，資料如何在節點之間共享，以及分支邏輯如何控制走向。"
+    },
+    {
+      "q": "設計自動處理電子郵件的 Agent 流程時，若要確保「未經使用者確認前，絕不寄信」，在 LangGraph 中最適合如何實現？",
+      "options": [
+        {
+          "text": "把寄信包成 Temporal activity，並把逾時設為零來阻止它執行",
+          "why": "Temporal 處理失敗後的重試與續跑，不是用來表達業務上的分支條件。"
+        },
+        {
+          "text": "把確認狀態寫進 State，用 conditional edge 決定是否寄信",
+          "why": "讓「未確認不得寄出」成為可檢查的 **state 與分支條件**，由程式定義的圖把關。"
+        },
+        {
+          "text": "用 ChainOfThought 優化 prompt，讓模型自己學會拒絕寄信",
+          "why": "這仍是交給模型判斷，無法像 state 與分支條件那樣由程式檢查。"
+        },
+        {
+          "text": "在 harness 裡把線性歷史換成樹狀歷史，防止確認狀態被覆寫",
+          "why": "歷史結構是 harness 的設計維度，不能當成可檢查的分支條件。"
+        }
+      ],
+      "answer": 1,
+      "hint": "想一想如何利用圖結構中的「共享狀態」與「條件分支」來實現防護牆。"
+    },
+    {
+      "q": "Terminal-Bench 2 上，同一個 Claude Haiku 4.5 套 Codex 與 Pi 兩種 harness，成功率分別是 31.1% 與 47.8%。這揭示了什麼？",
+      "options": [
+        {
+          "text": "分數完全取決於模型大小，換 harness 不影響評測結果",
+          "why": "同一模型在不同 harness 下分數大不同，正好反駁這個說法。"
+        },
+        {
+          "text": "Pi 勝出是因為它把所有 prompt 都寫死在框架裡面",
+          "why": "課堂比較的是工具、歷史與執行方式等設計維度，不是 prompt 寫死與否。"
+        },
+        {
+          "text": "比較模型前要先固定 harness，否則分不出進步來自哪一邊",
+          "why": "文章指出比較模型之前**先固定 harness**，否則分不出進步來自模型還是 harness。"
+        },
+        {
+          "text": "Harness 只是輕量的 API 包裝，對任務成功率幾乎沒有影響",
+          "why": "同一模型換 harness 成功率差了 16.7 個百分點，影響明顯。"
+        }
+      ],
+      "answer": 2,
+      "hint": "考慮實驗控制變因原則，當 Harness 變動時，測試出來的分數代表什麼意義。"
+    },
+    {
+      "q": "關於 Meta-Harness，下列何者最符合其運作方式？",
+      "options": [
+        {
+          "text": "用 Temporal 監控所有外部 API，在 harness 當機時自動切換備援",
+          "why": "失敗後續跑是 Temporal 這層的工作，不是 Meta-Harness 的目標。"
+        },
+        {
+          "text": "把 DSPy signature 與 LangGraph node 合併編譯",
+          "why": "Meta-Harness 是迭代改善 harness，不是合併不同框架的抽象元件。"
+        },
+        {
+          "text": "人工準備多組工具選單，每次呼叫模型時隨機切換，以增加測試的多樣性",
+          "why": "Meta-Harness 依過往分數自動提出並評估新 harness，不是人工隨機切換。"
+        },
+        {
+          "text": "讓 agent 讀過往候選的程式碼、軌跡與分數，提出新 harness 再評估",
+          "why": "Meta-Harness 把 **harness 本身當成優化對象**，依過往候選的程式碼、軌跡與分數提出新版本。"
+        }
+      ],
+      "answer": 3,
+      "hint": "關鍵在於將 Harness 本身當成可以被 Agent 量測與疊代改善的「對象」。"
+    },
+    {
+      "q": "Agent 執行長時間、多步驟任務時，導入 Temporal 等 durable orchestration 工具的主要目的為何？",
+      "options": [
+        {
+          "text": "自動替模型呼叫產生合成測試資料集，並同時自動生成對應的評分指標",
+          "why": "測試資料與 metric 要自己設計，不是 Temporal 的功能。"
+        },
+        {
+          "text": "自動優化 LLM 的提示詞，減少 token 消耗並提升單次回答精準度",
+          "why": "依資料與 metric 優化提示是 DSPy 這類框架的範疇。"
+        },
+        {
+          "text": "把所有工具呼叫強制轉成符合 MCP 協定的標準介面，統一工具格式",
+          "why": "Temporal 處理可靠執行與續跑，不負責轉換工具協定。"
+        },
+        {
+          "text": "由 server 保存執行歷史，讓 agent 失敗後能從中斷處繼續",
+          "why": "Temporal 由 **server 保存執行歷史**、佇列與狀態，避免當機或逾時讓前面步驟白費。"
+        }
+      ],
+      "answer": 3,
+      "hint": "考慮系統在長途運作中遭遇當機或網路中斷時，如何避免「前面做完的步驟全部白費」。"
+    },
+    {
+      "q": "用 Temporal 執行帶外部副作用的步驟（例如寄信）時，若 API 已收件但回應遺失，直接重跑可能重複寄出。文章建議怎麼做？",
+      "options": [
+        {
+          "text": "每次失敗就清空工作區 state，從流程起點整個重新執行",
+          "why": "重頭執行反而讓已完成的步驟白費，也無法避免重複寄出。"
+        },
+        {
+          "text": "保存操作識別與執行結果，重試前先確認這次寄信是否已經送出",
+          "why": "文章建議保存**操作識別與執行結果**，確認可否安全重試。"
+        },
+        {
+          "text": "交給 Temporal 預設機制，它會保證外部 API 只被呼叫一次",
+          "why": "文章明講這不是 Temporal 自動保證任何外部操作只發生一次。"
+        },
+        {
+          "text": "把寄信步驟改寫成 DSPy 的 Predict 模組來避免網路延遲",
+          "why": "換成 DSPy 模組與外部 API 回應遺失的副作用問題無關。"
+        }
+      ],
+      "answer": 1,
+      "hint": "回想當網路在中途斷掉導致回應遺失時，如何確認該次操作是否已經在外部發生過。"
+    },
+    {
+      "q": "在 Agent 選型與框架優化時，關於評估與測試集的設計，下列何者符合課程強調的工程原則？",
+      "options": [
+        {
+          "text": "直接用 compile 時用過的訓練樣本，評估最終成功率",
+          "why": "不能讓 compile 用過的例子再充當最後成績，要保留測試集。"
+        },
+        {
+          "text": "每次改框架只要 compile 通過，不必重測保留測試集",
+          "why": "每次改框架或加模組都要比較結果，說明改善了哪類失敗、增加多少耗時。"
+        },
+        {
+          "text": "用代表產品情境的測例評估，並保存原版 trace 對照改動",
+          "why": "除非在做通用 coding harness，否則應用**代表性任務**與邊界情境比較，並保存原版 trace 與結果。"
+        },
+        {
+          "text": "只要追蹤 coding benchmark 分數，就能代表企業內部表現",
+          "why": "課堂提醒除非做通用 coding harness，否則不應只追 coding benchmark。"
+        }
+      ],
+      "answer": 2,
+      "hint": "想想如何確保評估結果能反映真實產品情境，而非只追逐通用榜單。"
+    },
+    {
+      "q": "根據 DSPy 論文與導讀，下列關於其實驗發現與限制的敘述何者正確？",
+      "options": [
+        {
+          "text": "小模型搭配良好系統，有機會勝過只搭配差系統的大型語言模型",
+          "why": "論文蒸餾出的 **770M T5** 程式得到 39.3% exact match，呼應「小模型加好系統，打大模型加爛系統」。"
+        },
+        {
+          "text": "Teleprompter 編譯時會自動修正設計錯誤的 metric",
+          "why": "metric 設計錯會優化錯目標，框架不會替你修正。"
+        },
+        {
+          "text": "把手寫 prompt 改成 signature，不需資料就能提高準確率",
+          "why": "效果來自資料與 metric 配合，signature 本身不會自動提高準確。"
+        },
+        {
+          "text": "DSPy 編譯完全在本地進行，不會產生額外的模型呼叫成本",
+          "why": "prompt 編譯仍會呼叫模型，有成本。"
+        }
+      ],
+      "answer": 0,
+      "hint": "思考「系統（System）與模型（Model）」之間的關係，以及 Compound AI Systems 的核心論點。"
+    }
+  ]
+}
