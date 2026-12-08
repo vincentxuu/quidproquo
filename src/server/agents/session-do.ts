@@ -515,7 +515,7 @@ export class AgentSessionDO extends DurableObject<Env> {
                 ...systemTexts.map((text) => new SystemMessage(text)),
                 ...toModelMessages(session.id, msgs, requestPlan),
               ]
-              const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover)
+              const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover, session.id)
               return withOriginalToolNames(result, requestPlan)
             } catch (e) {
               // A model failure ends the run as failed instead of passing for an answer.
@@ -655,7 +655,7 @@ export class AgentSessionDO extends DurableObject<Env> {
           modelInvoke: async (msgs) => {
             try {
               const lcMessages = toModelMessages(sessionId, msgs, requestPlan)
-              const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover)
+              const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover, session.id)
               return withOriginalToolNames(result, requestPlan)
             } catch (e) {
               const msg = e instanceof Error ? e.message : String(e)

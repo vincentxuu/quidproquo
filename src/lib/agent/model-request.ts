@@ -172,6 +172,7 @@ export async function invokeModelWithTools(
   lcMessages: BaseMessageLike[],
   toolDefs: LangChainToolDef[],
   failover: ModelFailover = { routeIndex: 0, keyIndex: 0 },
+  sessionId?: string,
 ): Promise<ModelInvokeResult> {
   // The configured model first, then the shared `agent-tools` route (src/lib/model-routes).
   const primary = { provider: modelConfig.defaultProvider, model: modelConfig.defaultModel }
@@ -183,7 +184,7 @@ export async function invokeModelWithTools(
     entries: routes,
     state,
     keysFor: (route) => providerKeyList(keyLists, route.provider),
-    attempt: ({ entry, key }) => invokeRoute(entry, key !== undefined ? withProviderKey(apiKeys, entry.provider, key) : apiKeys, lcMessages, toolDefs),
+    attempt: ({ entry, key }) => invokeRoute(entry, key !== undefined ? withProviderKey(apiKeys, entry.provider, key) : apiKeys, lcMessages, toolDefs, sessionId),
     onFailure: ({ label, step, error }) => {
       if (step === 'throw') return
       const msg = error instanceof Error ? error.message : String(error)
@@ -200,8 +201,9 @@ async function invokeRoute(
   apiKeys: ProviderApiKeys,
   lcMessages: BaseMessageLike[],
   toolDefs: LangChainToolDef[],
+  sessionId?: string,
 ): Promise<ModelInvokeResult> {
-  const rawModel = createRawModel(4096, { route: { ...route, fallback: false }, apiKeys })
+  const rawModel = createRawModel(4096, { route: { ...route, fallback: false }, apiKeys, sessionId })
 
   let model = rawModel
   if (toolDefs.length > 0 && typeof rawModel.bindTools === 'function') {
