@@ -28,10 +28,8 @@
 | Q-003 | `0020_drop_admin_jobs.sql` 存在，但 flag 仍是 `true`、無 28 天零寫入紀錄（Tier 2） |
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
 | Q-009 | RAG production sync／embed／20 題 live eval 仍待授權 |
-| Q-017 根因 | 日報實例已解決，但 Stage 3 排程早於 Stage 1/2 的順序問題未修 |
 | Q-023 | benchmark 官方榜單抓不到已 28 天，資料來源策略未拍板 |
 | Q-057 | behavior auto-PR 引擎不存在（Q-028 拆出），需設計觸發點／權限／branch prefix／失敗處理 |
-| Q-029 | daily-digest 用量上限靜默失敗，屬外部帳號額度層 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
 | Q-034 | 課程標題 85 個既有問題（`--audit` 實測，原 138） |
 | Q-035 | 播放器仍在文末來源區 529 篇；Wang × Founders 那條（同號）人工耳聽未做，建議改號 |
@@ -39,7 +37,7 @@
 
 ### 已結案
 
-Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
+Q-001、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
 
 ---
 
@@ -435,6 +433,7 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 - 接手第一步（排程順序本身仍待處理）：(1) 確認各 daily-digest-* routine 目前的排程設定（觸發時間、時區、間隔），評估要不要把 Stage 3 的排程往後移，確保穩定晚於 Stage 1/2 完成時間，減少每天都要人工重跑一次的成本；(2) 若排程無法保證順序，決定是否要在 `daily-digest-report` SKILL.md 加一個「太早（例如 Taipei 時間凌晨且 Stage 1/2 完全空白）就跳過並排定稍後自動重試」的邏輯，而不是永遠依賴使用者記得手動說「重新跑一下」。
 - **復發（2026-08-31）**：本次 `daily-digest-report` routine 於 UTC 2026-08-30 20:14（Taipei 2026-08-31 04:14，凌晨）被排程觸發，`TZ=Asia/Taipei date +%Y-%m-%d` 算出 `TODAY=2026-08-31`。檢查確認 `src/data/daily-signals/2026-08-31.json` 不存在，`src/content/posts/daily/2026-08-31-*.md` 一篇都沒有——最新的仍是 2026-08-30（該日全套 Stage 1→2→3 已於當天 10:30–16:03 Taipei 完成並發佈，`draft: false`）。與 Q-017 當初記錄的情況完全同構：Stage 3 排程時槽早於 Stage 1/2，不是資料蒐集失敗。比對 2026-08-30 的 commit 時間（signals 10:30、日報首版 11:11 Taipei），Stage 1/2 通常要到台北上午才開始產出，凌晨 4 點觸發必然撲空。本次比照 Q-017 先例處置：**不產出 `2026-08-31-ai-agent-daily.md`**，避免硬跑 fallback 湊出單薄報告，也避免觸發 skill 冪等檢查鎖死當天正式版。排程順序問題本身第二次復發，證實 Q-017 原本的警告（「同樣的空跑很可能明天再發生一次」）成立，建議儘快由人拍板 Q-017 接手步驟 (1)(2) 其中一項，否則會持續每隔數日重新消耗一次 session 去做同樣的判斷。
 - **復發後解決經過（2026-08-31，同日稍後）**：排程再次觸發 `daily-digest-report` 時，Stage 1（7 篇）與 Stage 2（`src/data/daily-signals/2026-08-31.json`，30 則信號）皆已由其他 session 產出並在 main 上可見，於是依 skill 正常組裝並發佈 `2026-08-31-ai-agent-daily.md`＋英文版（series order 16），`pnpm verify` 全綠，push 到 `claude/eager-hamilton-a8isdk`。與 08-29 那次一樣，「跳過不硬產出」的判斷再次證明是對的、也沒有被冪等鎖死。**排程順序問題本身第三次驗證成立、仍未修正**——這已經是連續三天（08-29／08-30／08-31）都要靠某個 session 手動判斷「現在該不該跳過」，建議不要再等人一次性拍板，直接照步驟 (2) 在 `daily-digest-report` SKILL.md 補上「Taipei 凌晨且 Stage 1/2 全空就跳過並排定稍後自動重試」的邏輯，把這個每天都在發生的判斷從人力／session 判斷改成 skill 自身的規則。
+- **2026-12-08 根因結案**：2026-09-19 排程全部 +30 分鐘後（Q-029），11-23～12-08 共 16 天第 1 階段 02:40–03:11、第 2 階段 03:43–03:52、日報 04:36–04:50，順序全部正確（11-25 那天三者同時在 11-26 補 commit，是 Q-054 紅燈擋 commit，不是排程）。萬一再撲空，`daily-digest-report` Step 2b 遇三項上游全缺會跳過不組稿，Step 2 會在上游到齊後補組，不再靠人判斷。
 
 ## 內文 H1：177 篇用了，但頁面已經有一個 H1
 
@@ -612,6 +611,7 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 
 ## Q-029 daily-digest routine 撞帳號 5 小時用量上限會靜默失敗——session 顯示 success、repo 側零痕跡，日報在缺 Stage 1 素材下照常組稿
 - 2026-12-06 體檢：仍開著 — daily-digest-* SKILL.md 仍無心跳／rate_limit 失敗可見邏輯；屬外部帳號額度層，repo 內無解。
+- **2026-12-08 repo 側結案**：`daily-digest-report` 新增 Step 2b 上游完整性閘門：缺的上游寫進 daily-log `- 缺上游：` 一行（可 `grep -r "缺上游" .work/daily-log/` 一次查出），三項全缺不組稿，上游補跑後下次觸發自動補組。額度本身（routine 改獨立帳號）仍是外部層，同一個月內「缺上游」出現兩次以上再提。
 - 登錄：2026-09-19（來源：使用者問「9/19 日報為什麼缺」的排查 session）
 - 做什麼：9/19 缺 arxiv／github digest。用 `RemoteTrigger get_run_log` 看兩支 routine 的 session（`cse_01VLC2VrocecuSuc9Xm18cX8`、`cse_01MGXA2a2nLwHEToxDH9SPES`）：沙箱 02:03／02:07 啟動，固定約 10 分鐘後首次呼叫模型（02:13／02:17），直接被 `rate_limit: rejected (five_hour) resets_at=02:20` 拒絕，`result: success is_error=true turns=1`，0 輪結束。第三支 model-card 02:11 啟動、02:21 首次呼叫剛好過 reset，之後全部正常。5 小時窗（21:20–02:20 台北）與使用者週五晚間兩筆大量寫作 commit 重疊；9/12（同為週六）arxiv／github 同樣缺、同樣無紀錄，判斷同一模式。
   - 症狀特徵：routines 頁面與 `list_runs` 都顯示 `success`，只有 `get_run_log` 能看到 `rate_limit` 事件；不會 commit、不會寫 progress.txt、不會登錄本檔，所以從 repo 端完全查不出「排程有跑但被拒」跟「排程沒觸發」的差別。Stage 3 日報 skill 對缺 Stage 1 素材沒有硬性阻擋，會照常組稿並在 progress.txt 寫「當日無 arxiv／github digest」。
