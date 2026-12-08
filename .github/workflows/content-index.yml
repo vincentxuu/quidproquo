@@ -41,7 +41,7 @@ on:
         description: Safety limit for one maintenance run
         required: false
         type: number
-        default: 600
+        default: 100
 
 jobs:
   sync:
