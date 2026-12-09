@@ -95,6 +95,14 @@ Reflexion 與 Generative Agents 展示從事件形成較高層反思的路徑；
 
 自擬例子是使用者從「偏好早上開會」改成「這個月只能下午」。新記憶應帶範圍與時間，不能直接永久刪掉早上偏好，也不該把兩條無差別貼入 prompt。檢查維護策略是否保留來源與適用條件。
 
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/memory-maintain-stacked.svg" width="360" height="1774">
+<img src="/images/posts/2026-09-10-cs329z-l07/memory-maintain.svg" alt="三欄比較圖：情境是兩張便條，「偏好早上開會」是使用者先前說、平常適用，「這個月只能下午」是使用者這次說、只到本月底。第一欄直接刪掉舊偏好，本月採用下午，月底後失去早上偏好的依據。第二欄兩條原樣一起貼進 prompt，本月與月底後都由模型自己判斷哪條適用。第三欄保留兩條並各自標上來源與條件，依會議日期選用：本月採用下午，月底後沿用早上偏好。結論：記憶維護要留下來源與適用條件，取用時才不必猜。" width="720" height="690">
+</picture>
+<figcaption>本文自擬例子：同一個偏好更新，三種維護方式的後果。</figcaption>
+</figure>
+
 ### 第 67–94 頁：從答對記憶題到完成有約束的任務
 
 [錄影 67:06–74:40](https://www.youtube.com/watch?v=qh5tP6PBZ6U&t=4026s)
