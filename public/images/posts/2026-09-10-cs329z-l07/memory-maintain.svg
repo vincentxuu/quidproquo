@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="689.5" viewBox="0 0 720 689.5" font-family="PingFang TC, Noto Sans TC, sans-serif">
+<rect width="720" height="689.5" fill="#e6e2da"/>
+<text x="24.0" y="40.0" font-size="21" fill="#1a1918" font-weight="800" text-anchor="start">平常偏好早上，這個月只能下午，該怎麼更新記憶？</text>
+<rect x="80" y="64" width="620" height="74" fill="#f4f1ea" stroke="#1a1918" stroke-width="1.4"/>
+<rect x="101" y="84" width="134" height="42.0" fill="#d3cec4"/>
+<path d="M98 80 h134 v33.0 l-9 9 h-125 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<path d="M232 113.0 h-9 v9" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="98" y="80" width="6" height="41.99" fill="#1d6b4c"/>
+<path d="M98 80 h134 v33.0 l-9 9 h-125 z" fill="none" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<text x="116.0" y="106.7" font-size="16" fill="#1a1918" font-weight="700" text-anchor="start">偏好早上開會</text>
+<line x1="238" y1="101.0" x2="254" y2="101.0" stroke="#67635d" stroke-width="1"/>
+<text x="258.0" y="97.0" font-size="13" fill="#1d6b4c" font-weight="700" text-anchor="start">使用者先前說</text>
+<text x="258.0" y="115.0" font-size="13" fill="#67635d" font-weight="400" text-anchor="start">平常適用</text>
+<rect x="419" y="84" width="150" height="42.0" fill="#d3cec4"/>
+<path d="M416 80 h150 v33.0 l-9 9 h-141 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<path d="M566 113.0 h-9 v9" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="416" y="80" width="6" height="41.99" fill="#e07a2e"/>
+<path d="M416 80 h150 v33.0 l-9 9 h-141 z" fill="none" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<text x="434.0" y="106.7" font-size="16" fill="#1a1918" font-weight="700" text-anchor="start">這個月只能下午</text>
+<line x1="572" y1="101.0" x2="588" y2="101.0" stroke="#67635d" stroke-width="1"/>
+<text x="592.0" y="97.0" font-size="13" fill="#b85a17" font-weight="700" text-anchor="start">使用者這次說</text>
+<text x="592.0" y="115.0" font-size="13" fill="#67635d" font-weight="400" text-anchor="start">只到本月底</text>
+<path d="M72 64 q-7 0 -7 7 v25.0 q0 5 -5 5 q5 0 5 5 v25.0 q0 7 7 7" fill="none" stroke="#1a1918" stroke-width="1.3"/>
+<text x="56.0" y="105.5" font-size="13" fill="#1a1918" font-weight="700" text-anchor="end">情境</text>
+<rect x="80" y="156" width="174" height="423.5" fill="#f4f1ea" stroke="#1a1918" stroke-width="1.4"/>
+<line x1="124" y1="222" x2="124" y2="430.5" stroke="#1a1918" stroke-width="1.3" stroke-dasharray="2 4"/>
+<text x="94.0" y="182.0" font-size="16" fill="#1a1918" font-weight="800" text-anchor="start">直接刪掉</text>
+<text x="94.0" y="202.0" font-size="16" fill="#1a1918" font-weight="800" text-anchor="start">舊偏好</text>
+<text x="242.0" y="180.0" font-size="18" fill="#a29d94" font-weight="900" text-anchor="end">1</text>
+<line x1="92" y1="216" x2="242" y2="216" stroke="#1a1918" stroke-width="1" opacity=".35"/>
+<rect x="90" y="222" width="68" height="86" fill="#f4f1ea"/>
+<path d="M104 256 h40 l-5 44 h-30 z" fill="#bdb8af" stroke="#1a1918" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="116" y1="264" x2="117.6" y2="292" stroke="#1a1918" stroke-width="1.4"/>
+<line x1="124" y1="264" x2="124.0" y2="292" stroke="#1a1918" stroke-width="1.4"/>
+<line x1="132" y1="264" x2="130.4" y2="292" stroke="#1a1918" stroke-width="1.4"/>
+<g transform="translate(116,228) rotate(28)"><path d="M0 0 h30.0 v16.0 l-6.0 6.0 h-24.0 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="4.0" height="20.2" fill="#1d6b4c"/><line x1="9.0" y1="7.0" x2="25.0" y2="7.0" stroke="#1a1918" stroke-width="1.4"/><line x1="9.0" y1="13.0" x2="20.0" y2="13.0" stroke="#1a1918" stroke-width="1.4"/></g>
+<rect x="99" y="249" width="50" height="8" rx="2" fill="#bdb8af" stroke="#1a1918" stroke-width="2.2"/>
+<path d="M146 224 l6 -6 M152 232 l8 -2" stroke="#1a1918" stroke-width="1.6"/>
+<line x1="158" y1="264" x2="166" y2="264" stroke="#67635d" stroke-width="1"/>
+<text x="170.0" y="268.0" font-size="13" fill="#b42318" font-weight="700" text-anchor="start">舊便條</text>
+<text x="170.0" y="285.0" font-size="13" fill="#b42318" font-weight="700" text-anchor="start">直接丟掉</text>
+<rect x="94" y="326" width="154" height="88.5" rx="10" fill="#d3cec4"/>
+<rect x="90" y="320" width="154" height="88.5" rx="10" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2"/>
+<rect x="100" y="331" width="106" height="28.25" fill="none" stroke="#67635d" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="153.0" y="350.1" font-size="13" fill="#67635d" font-weight="400" text-anchor="middle">已刪除</text>
+<rect x="103" y="373.25" width="119" height="28.25" fill="#d3cec4"/>
+<path d="M100 369.25 h119 v19.25 l-9 9 h-110 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<path d="M219 388.5 h-9 v9" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="100" y="369.25" width="6" height="28.24" fill="#e07a2e"/>
+<path d="M100 369.25 h119 v19.25 l-9 9 h-110 z" fill="none" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<text x="113.0" y="388.2" font-size="13" fill="#1a1918" font-weight="700" text-anchor="start">這個月只能下午</text>
+<rect x="90" y="430.5" width="154" height="91" rx="6" fill="#fffdf8" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="90" y="430.5" width="154" height="20" rx="6" fill="#33302d"/><rect x="90" y="442.5" width="154" height="8" fill="#33302d"/>
+<text x="128.5" y="445.5" font-size="13" fill="#fffdf8" font-weight="700" text-anchor="middle">本月</text>
+<text x="205.5" y="445.5" font-size="13" fill="#fffdf8" font-weight="700" text-anchor="middle">月底後</text>
+<line x1="167.0" y1="430.5" x2="167.0" y2="521.5" stroke="#1a1918" stroke-width="2.4"/>
+<g transform="translate(115.0,457.5) rotate(0)"><path d="M0 0 h27.0 v14.4 l-5.4 5.4 h-21.6 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.6" height="18.0" fill="#e07a2e"/><line x1="8.1" y1="6.3" x2="22.5" y2="6.3" stroke="#1a1918" stroke-width="1.4"/><line x1="8.1" y1="11.700000000000001" x2="18.0" y2="11.700000000000001" stroke="#1a1918" stroke-width="1.4"/></g>
+<text x="128.5" y="496.5" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">採用下午</text>
+<rect x="192.0" y="457.5" width="27" height="20" fill="none" stroke="#b42318" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="205.5" y="473.5" font-size="15" fill="#b42318" font-weight="900" text-anchor="middle">?</text>
+<text x="205.5" y="496.5" font-size="13" fill="#b42318" font-weight="700" text-anchor="middle">沒有依據</text>
+<text x="94.0" y="545.5" font-size="14" fill="#b42318" font-weight="700" text-anchor="start">月底後，失去</text>
+<text x="94.0" y="563.5" font-size="14" fill="#b42318" font-weight="700" text-anchor="start">早上偏好的依據</text>
+<rect x="264" y="156" width="172" height="423.5" fill="#f4f1ea" stroke="#1a1918" stroke-width="1.4"/>
+<line x1="308" y1="222" x2="308" y2="430.5" stroke="#1a1918" stroke-width="1.3" stroke-dasharray="2 4"/>
+<text x="278.0" y="182.0" font-size="16" fill="#1a1918" font-weight="800" text-anchor="start">兩條都貼進</text>
+<text x="278.0" y="202.0" font-size="16" fill="#1a1918" font-weight="800" text-anchor="start">prompt</text>
+<text x="424.0" y="180.0" font-size="18" fill="#a29d94" font-weight="900" text-anchor="end">2</text>
+<line x1="276" y1="216" x2="424" y2="216" stroke="#1a1918" stroke-width="1" opacity=".35"/>
+<rect x="274" y="222" width="68" height="86" fill="#f4f1ea"/>
+<path d="M284 246 h48 v6 q7 4 7 14 v30 q0 10 -10 10 h-42 q-10 0 -10 -10 v-30 q0 -10 7 -14 z" fill="#e3ece8" stroke="#1a1918" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="281" y="238" width="54" height="10" rx="2" fill="#67635d" stroke="#1a1918" stroke-width="2.2"/>
+<g transform="translate(284,276) rotate(-12)"><path d="M0 0 h28.5 v15.2 l-5.699999999999999 5.699999999999999 h-22.8 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.8" height="19.099999999999998" fill="#1d6b4c"/><line x1="8.549999999999999" y1="6.6499999999999995" x2="23.75" y2="6.6499999999999995" stroke="#1a1918" stroke-width="1.4"/><line x1="8.549999999999999" y1="12.35" x2="19.0" y2="12.35" stroke="#1a1918" stroke-width="1.4"/></g>
+<g transform="translate(306,272) rotate(14)"><path d="M0 0 h28.5 v15.2 l-5.699999999999999 5.699999999999999 h-22.8 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.8" height="19.099999999999998" fill="#e07a2e"/><line x1="8.549999999999999" y1="6.6499999999999995" x2="23.75" y2="6.6499999999999995" stroke="#1a1918" stroke-width="1.4"/><line x1="8.549999999999999" y1="12.35" x2="19.0" y2="12.35" stroke="#1a1918" stroke-width="1.4"/></g>
+<rect x="285" y="256" width="46" height="16" rx="2" fill="#fffdf8" stroke="#1a1918" stroke-width="1.4"/>
+<text x="308.0" y="268.5" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">prompt</text>
+<line x1="342" y1="264" x2="350" y2="264" stroke="#67635d" stroke-width="1"/>
+<text x="354.0" y="268.0" font-size="13" fill="#1a1918" font-weight="700" text-anchor="start">兩條原樣</text>
+<text x="354.0" y="285.0" font-size="13" fill="#1a1918" font-weight="700" text-anchor="start">一起塞進去</text>
+<rect x="278" y="326" width="152" height="88.5" rx="10" fill="#d3cec4"/>
+<rect x="274" y="320" width="152" height="88.5" rx="10" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2"/>
+<rect x="280" y="310" width="133.75599999999997" height="20" rx="4" fill="#1a1918"/>
+<text x="346.9" y="324.5" font-size="13" fill="#fffdf8" font-weight="700" text-anchor="middle">送進 prompt 的內容</text>
+<rect x="287" y="338" width="106" height="28.25" fill="#d3cec4"/>
+<path d="M284 334 h106 v19.25 l-9 9 h-97 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<path d="M390 353.25 h-9 v9" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="284" y="334" width="6" height="28.24" fill="#1d6b4c"/>
+<path d="M284 334 h106 v19.25 l-9 9 h-97 z" fill="none" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<text x="297.0" y="353.0" font-size="13" fill="#1a1918" font-weight="700" text-anchor="start">偏好早上開會</text>
+<rect x="287" y="376.25" width="119" height="28.25" fill="#d3cec4"/>
+<path d="M284 372.25 h119 v19.25 l-9 9 h-110 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<path d="M403 391.5 h-9 v9" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="284" y="372.25" width="6" height="28.24" fill="#e07a2e"/>
+<path d="M284 372.25 h119 v19.25 l-9 9 h-110 z" fill="none" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<text x="297.0" y="391.2" font-size="13" fill="#1a1918" font-weight="700" text-anchor="start">這個月只能下午</text>
+<rect x="274" y="430.5" width="152" height="91" rx="6" fill="#fffdf8" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="274" y="430.5" width="152" height="20" rx="6" fill="#33302d"/><rect x="274" y="442.5" width="152" height="8" fill="#33302d"/>
+<text x="312.0" y="445.5" font-size="13" fill="#fffdf8" font-weight="700" text-anchor="middle">本月</text>
+<text x="388.0" y="445.5" font-size="13" fill="#fffdf8" font-weight="700" text-anchor="middle">月底後</text>
+<line x1="350.0" y1="430.5" x2="350.0" y2="521.5" stroke="#1a1918" stroke-width="2.4"/>
+<g transform="translate(279.0,457.5) rotate(-6)"><path d="M0 0 h25.5 v13.6 l-5.1 5.1 h-20.4 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.4" height="16.9" fill="#1d6b4c"/><line x1="7.6499999999999995" y1="5.95" x2="21.25" y2="5.95" stroke="#1a1918" stroke-width="1.4"/><line x1="7.6499999999999995" y1="11.049999999999999" x2="17.0" y2="11.049999999999999" stroke="#1a1918" stroke-width="1.4"/></g>
+<g transform="translate(300.0,459.5) rotate(8)"><path d="M0 0 h25.5 v13.6 l-5.1 5.1 h-20.4 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.4" height="16.9" fill="#e07a2e"/><line x1="7.6499999999999995" y1="5.95" x2="21.25" y2="5.95" stroke="#1a1918" stroke-width="1.4"/><line x1="7.6499999999999995" y1="11.049999999999999" x2="17.0" y2="11.049999999999999" stroke="#1a1918" stroke-width="1.4"/></g>
+<text x="338.0" y="478.5" font-size="20" fill="#b42318" font-weight="900" text-anchor="middle">?</text>
+<text x="312.0" y="498.5" font-size="13" fill="#b42318" font-weight="700" text-anchor="middle">由模型</text>
+<text x="312.0" y="513.5" font-size="13" fill="#b42318" font-weight="700" text-anchor="middle">判斷</text>
+<g transform="translate(355.0,457.5) rotate(-6)"><path d="M0 0 h25.5 v13.6 l-5.1 5.1 h-20.4 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.4" height="16.9" fill="#1d6b4c"/><line x1="7.6499999999999995" y1="5.95" x2="21.25" y2="5.95" stroke="#1a1918" stroke-width="1.4"/><line x1="7.6499999999999995" y1="11.049999999999999" x2="17.0" y2="11.049999999999999" stroke="#1a1918" stroke-width="1.4"/></g>
+<g transform="translate(376.0,459.5) rotate(8)"><path d="M0 0 h25.5 v13.6 l-5.1 5.1 h-20.4 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.4" height="16.9" fill="#e07a2e"/><line x1="7.6499999999999995" y1="5.95" x2="21.25" y2="5.95" stroke="#1a1918" stroke-width="1.4"/><line x1="7.6499999999999995" y1="11.049999999999999" x2="17.0" y2="11.049999999999999" stroke="#1a1918" stroke-width="1.4"/></g>
+<text x="414.0" y="478.5" font-size="20" fill="#b42318" font-weight="900" text-anchor="middle">?</text>
+<text x="388.0" y="498.5" font-size="13" fill="#b42318" font-weight="700" text-anchor="middle">由模型</text>
+<text x="388.0" y="513.5" font-size="13" fill="#b42318" font-weight="700" text-anchor="middle">判斷</text>
+<text x="278.0" y="545.5" font-size="14" fill="#b42318" font-weight="700" text-anchor="start">模型得自己判斷</text>
+<text x="278.0" y="563.5" font-size="14" fill="#b42318" font-weight="700" text-anchor="start">哪條適用</text>
+<rect x="446" y="156" width="254" height="423.5" fill="#f4f1ea" stroke="#1d6b4c" stroke-width="2.6"/>
+<line x1="490" y1="222" x2="490" y2="430.5" stroke="#1a1918" stroke-width="1.3" stroke-dasharray="2 4"/>
+<text x="460.0" y="182.0" font-size="16" fill="#1d6b4c" font-weight="800" text-anchor="start">保留兩條</text>
+<text x="460.0" y="202.0" font-size="16" fill="#1d6b4c" font-weight="800" text-anchor="start">並標明條件</text>
+<text x="688.0" y="180.0" font-size="18" fill="#1d6b4c" font-weight="900" text-anchor="end">3</text>
+<rect x="646" y="188" width="42" height="20" rx="10" fill="#1d6b4c"/>
+<text x="667.0" y="202.5" font-size="13" fill="#fffdf8" font-weight="700" text-anchor="middle">推薦</text>
+<line x1="458" y1="216" x2="688" y2="216" stroke="#1a1918" stroke-width="1" opacity=".35"/>
+<rect x="456" y="222" width="68" height="86" fill="#f4f1ea"/>
+<path d="M468 254 q-8 -22 10 -30" fill="none" stroke="#1a1918" stroke-width="1.6"/>
+<g transform="translate(468,256) rotate(-12)"><path d="M0 0 l12 -14 h38 v28 h-38 z" fill="#fffdf8" stroke="#1d6b4c" stroke-width="2.4" stroke-linejoin="round"/><circle cx="9" cy="0" r="3" fill="#f4f1ea" stroke="#1d6b4c" stroke-width="1.6"/><line x1="20" y1="-5" x2="42" y2="-5" stroke="#1d6b4c" stroke-width="2"/><line x1="20" y1="5" x2="36" y2="5" stroke="#1d6b4c" stroke-width="2"/></g>
+<g transform="translate(498,274) rotate(-6)"><path d="M0 0 h27.0 v14.4 l-5.4 5.4 h-21.6 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.6" height="18.0" fill="#1d6b4c"/><line x1="8.1" y1="6.3" x2="22.5" y2="6.3" stroke="#1a1918" stroke-width="1.4"/><line x1="8.1" y1="11.700000000000001" x2="18.0" y2="11.700000000000001" stroke="#1a1918" stroke-width="1.4"/></g>
+<g transform="translate(464,278) rotate(6)"><path d="M0 0 h27.0 v14.4 l-5.4 5.4 h-21.6 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.6" height="18.0" fill="#e07a2e"/><line x1="8.1" y1="6.3" x2="22.5" y2="6.3" stroke="#1a1918" stroke-width="1.4"/><line x1="8.1" y1="11.700000000000001" x2="18.0" y2="11.700000000000001" stroke="#1a1918" stroke-width="1.4"/></g>
+<line x1="524" y1="264" x2="532" y2="264" stroke="#67635d" stroke-width="1"/>
+<text x="536.0" y="268.0" font-size="13" fill="#1d6b4c" font-weight="700" text-anchor="start">每條掛上</text>
+<text x="536.0" y="285.0" font-size="13" fill="#1d6b4c" font-weight="700" text-anchor="start">來源與條件</text>
+<rect x="460" y="326" width="234" height="88.5" rx="10" fill="#d3cec4"/>
+<rect x="456" y="320" width="234" height="88.5" rx="10" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2"/>
+<rect x="469" y="335" width="106" height="28.25" fill="#d3cec4"/>
+<path d="M466 331 h106 v19.25 l-9 9 h-97 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<path d="M572 350.25 h-9 v9" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="466" y="331" width="6" height="28.24" fill="#1d6b4c"/>
+<path d="M466 331 h106 v19.25 l-9 9 h-97 z" fill="none" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<text x="479.0" y="350.0" font-size="13" fill="#1a1918" font-weight="700" text-anchor="start">偏好早上開會</text>
+<rect x="469" y="373.25" width="119" height="28.25" fill="#d3cec4"/>
+<path d="M466 369.25 h119 v19.25 l-9 9 h-110 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<path d="M585 388.5 h-9 v9" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="466" y="369.25" width="6" height="28.24" fill="#e07a2e"/>
+<path d="M466 369.25 h119 v19.25 l-9 9 h-110 z" fill="none" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/>
+<text x="479.0" y="388.2" font-size="13" fill="#1a1918" font-weight="700" text-anchor="start">這個月只能下午</text>
+<line x1="572" y1="345.125" x2="578" y2="345.125" stroke="#1d6b4c" stroke-width="1.8"/>
+<path d="M578 345.125 l12 -20.6 h67 v41.2 h-67 z" fill="#fffdf8" stroke="#1d6b4c" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="587" cy="345.125" r="2.6" fill="#f4f1ea" stroke="#1d6b4c" stroke-width="1.6"/>
+<text x="594.0" y="341.9" font-size="13" fill="#1d6b4c" font-weight="700" text-anchor="start">先前說</text>
+<text x="594.0" y="357.5" font-size="13" fill="#1d6b4c" font-weight="700" text-anchor="start">平常適用</text>
+<line x1="585" y1="383.375" x2="591" y2="383.375" stroke="#e07a2e" stroke-width="1.8"/>
+<path d="M591 383.375 l12 -20.6 h67 v41.2 h-67 z" fill="#fffdf8" stroke="#e07a2e" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="600" cy="383.375" r="2.6" fill="#f4f1ea" stroke="#e07a2e" stroke-width="1.6"/>
+<text x="607.0" y="380.1" font-size="13" fill="#b85a17" font-weight="700" text-anchor="start">這次說</text>
+<text x="607.0" y="395.7" font-size="13" fill="#b85a17" font-weight="700" text-anchor="start">到本月底</text>
+<rect x="456" y="430.5" width="234" height="91" rx="6" fill="#fffdf8" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="456" y="430.5" width="234" height="20" rx="6" fill="#33302d"/><rect x="456" y="442.5" width="234" height="8" fill="#33302d"/>
+<text x="514.5" y="445.5" font-size="13" fill="#fffdf8" font-weight="700" text-anchor="middle">本月</text>
+<text x="631.5" y="445.5" font-size="13" fill="#fffdf8" font-weight="700" text-anchor="middle">月底後</text>
+<line x1="573.0" y1="430.5" x2="573.0" y2="521.5" stroke="#1a1918" stroke-width="2.4"/>
+<g transform="translate(501.0,457.5) rotate(0)"><path d="M0 0 h27.0 v14.4 l-5.4 5.4 h-21.6 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.6" height="18.0" fill="#e07a2e"/><line x1="8.1" y1="6.3" x2="22.5" y2="6.3" stroke="#1a1918" stroke-width="1.4"/><line x1="8.1" y1="11.700000000000001" x2="18.0" y2="11.700000000000001" stroke="#1a1918" stroke-width="1.4"/></g>
+<text x="514.5" y="496.5" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">採用下午</text>
+<g transform="translate(618.0,457.5) rotate(0)"><path d="M0 0 h27.0 v14.4 l-5.4 5.4 h-21.6 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="3.6" height="18.0" fill="#1d6b4c"/><line x1="8.1" y1="6.3" x2="22.5" y2="6.3" stroke="#1a1918" stroke-width="1.4"/><line x1="8.1" y1="11.700000000000001" x2="18.0" y2="11.700000000000001" stroke="#1a1918" stroke-width="1.4"/></g>
+<text x="631.5" y="496.5" font-size="13" fill="#1d6b4c" font-weight="700" text-anchor="middle">沿用早上偏好</text>
+<text x="460.0" y="545.5" font-size="14" fill="#1d6b4c" font-weight="700" text-anchor="start">排會議時</text>
+<text x="460.0" y="563.5" font-size="14" fill="#1d6b4c" font-weight="700" text-anchor="start">依日期採用</text>
+<path d="M72 222 q-7 0 -7 7 v33.0 q0 5 -5 5 q5 0 5 5 v33.0 q0 7 7 7" fill="none" stroke="#1a1918" stroke-width="1.3"/>
+<text x="56.0" y="271.6" font-size="13" fill="#1a1918" font-weight="700" text-anchor="end">處理</text>
+<path d="M72 320 q-7 0 -7 7 v35.25 q0 5 -5 5 q5 0 5 5 v35.25 q0 7 7 7" fill="none" stroke="#1a1918" stroke-width="1.3"/>
+<text x="56.0" y="363.4" font-size="13" fill="#1a1918" font-weight="700" text-anchor="end">保留的</text>
+<text x="56.0" y="380.2" font-size="13" fill="#1a1918" font-weight="700" text-anchor="end">記憶</text>
+<path d="M72 430.5 q-7 0 -7 7 v59.5 q0 5 -5 5 q5 0 5 5 v59.5 q0 7 7 7" fill="none" stroke="#1a1918" stroke-width="1.3"/>
+<text x="56.0" y="498.1" font-size="13" fill="#1a1918" font-weight="700" text-anchor="end">依會議</text>
+<text x="56.0" y="515.0" font-size="13" fill="#1a1918" font-weight="700" text-anchor="end">日期選用</text>
+<rect x="24" y="597.5" width="676" height="48" fill="#33302d"/>
+<text x="332.0" y="626.9" font-size="15" fill="#fffdf8" font-weight="700" text-anchor="middle">記憶維護要留下來源與適用條件，取用時才不必猜</text>
+<g transform="translate(570,609.5) rotate(-10)"><rect x="4" y="6" width="75.39999999999999" height="58.0" fill="#d3cec4" opacity=".7"/><path d="M0 0 h75.39999999999999 v43.5 l-14.5 14.5 h-60.89999999999999 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="2.6" stroke-linejoin="round"/><rect x="1.3" y="1.3" width="10.15" height="55.4" fill="#1d6b4c"/><path d="M75.39999999999999 43.5 h-14.5 v14.5" fill="#fffdf8" stroke="#1a1918" stroke-width="2" stroke-linejoin="round"/><line x1="20.3" y1="17.4" x2="63.79999999999999" y2="17.4" stroke="#1a1918" stroke-width="2.4"/><line x1="20.3" y1="31.9" x2="49.3" y2="31.9" stroke="#1a1918" stroke-width="2.4"/><path d="M71.39999999999999 11.6 q23.2 2.9 26.099999999999998 23.2" fill="none" stroke="#1d6b4c" stroke-width="2"/><g transform="translate(92.79999999999998,37.699999999999996) rotate(40)"><path d="M0 0 l11.6 -13.049999999999999 h29.0 v26.099999999999998 h-29.0 z" fill="#fffdf8" stroke="#1d6b4c" stroke-width="2.4" stroke-linejoin="round"/><circle cx="8.7" cy="0" r="2.9" fill="#f4f1ea" stroke="#1d6b4c" stroke-width="1.6"/></g></g>
+</svg>

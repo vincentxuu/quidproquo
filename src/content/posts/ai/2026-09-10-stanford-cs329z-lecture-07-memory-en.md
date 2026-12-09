@@ -95,6 +95,14 @@ Reflexion and Generative Agents illustrate higher-level reflection over events. 
 
 In an original example, “prefer mornings” changes to “afternoons only this month.” Store the new statement’s time and scope rather than permanently deleting the older preference or inserting both without qualification.
 
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/memory-maintain-stacked-en.svg" width="360" height="2037">
+<img src="/images/posts/2026-09-10-cs329z-l07/memory-maintain-en.svg" alt="Three-column comparison. Two notes set the case: 'Prefers mornings', said earlier and usually applies; 'Afternoons this month', the latest update, valid until month-end. Column 1 deletes the old preference: afternoons this month, and after month-end the morning preference is lost. Column 2 pastes both into the prompt: in both periods the model has to work out which applies. Column 3 keeps both, each tagged with source and scope, and picks by meeting date: afternoons this month, mornings after month-end. Takeaway: keep each memory's source and scope so retrieval never has to guess." width="720" height="822">
+</picture>
+<figcaption>Original example: one preference update, three maintenance strategies and their outcomes.</figcaption>
+</figure>
+
 ### Pages 67–94: Evaluate recall and constrained task completion separately
 
 [Recording 67:06–74:40](https://www.youtube.com/watch?v=qh5tP6PBZ6U&t=4026s)
