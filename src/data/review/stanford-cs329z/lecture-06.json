@@ -3,327 +3,268 @@
   "cards": [
     {
       "front": "Workflow 與 agent 的核心差別是什麼？",
-      "back": "差在**誰掌握控制權**：workflow 是 LLM 和工具照預先寫好的路徑走；agent 由模型依觀察決定下一步與工具怎麼用。"
+      "back": "差在**誰決定下一步**：workflow 照程式預先寫好的路徑走；agent 由模型依觀察決定流程與工具。"
     },
     {
-      "front": "什麼時候選 workflow，什麼時候才交給 agent？",
-      "back": "任務切得開、可重複，用固定路徑就夠穩，選 workflow；步驟數預測不了、要模型依回饋臨場判斷（例如探索式查錯），agent 才划算。實際系統常把兩者組合。"
+      "front": "什麼樣的任務才值得交給 agent？",
+      "back": "步驟數無法事先預測、需要依環境回饋臨場判斷的任務，例如探索式查錯。切得開、可重複的任務用 workflow 就夠穩。"
     },
     {
-      "front": "Anthropic 對選型的「煞車皮」是什麼？",
-      "back": "多數應用連 workflow 或 agent 都不需要——**單次 LLM 呼叫**加檢索和範例通常就夠了；每增加一層都要證明值得。"
+      "front": "為什麼建議先做單次呼叫或固定 workflow，再考慮 agent？",
+      "back": "多數應用單次 LLM 呼叫加檢索和範例就夠；簡單版本也是比較**基線**，每多一層自主性都要證明值得。"
     },
     {
-      "front": "串接（prompt chaining）怎麼運作？",
-      "back": "上一步輸出餵下一步，中間可加程式檢查點；任務切得乾淨時用，**拿延遲換準確**。"
+      "front": "分流（routing）最主要的風險在哪？",
+      "back": "在**分類**那一步：先分類再送專門流程，分類一錯，後面整條流程都跟著錯。"
     },
     {
-      "front": "分流（routing）的用途與前提？",
-      "back": "先分類再送專門流程，適合不同輸入值得不同 prompt 時；前提是**分類錯會全盤錯**。"
+      "front": "並行的 sectioning 與 voting 差在哪？",
+      "back": "Sectioning 把任務切成獨立子任務同時跑，求速度；voting 讓同一任務跑多次再投票，求信心。"
     },
     {
-      "front": "並行（parallelization）有哪兩種型態？",
-      "back": "**Sectioning**：切成獨立子任務同時跑；voting：同一任務跑多次投票。要速度或要信心時用。"
+      "front": "Orchestrator-workers 和並行（parallelization）差在哪？",
+      "back": "差在子任務是否**預先定好**：並行的切法事先寫死；orchestrator 由中央 LLM 依輸入臨場拆任務、發包、彙整。"
     },
     {
-      "front": "Orchestrator-workers 和並行差在哪？",
-      "back": "中央 LLM 臨場拆任務、發包、彙整，**子任務不是預先定好的**；適合拆法隨輸入變的任務，例如多檔案改 code。"
+      "front": "Evaluator-optimizer 什麼時候值得用？",
+      "back": "評分標準清楚，而且來回修改真的會變好時，例如文學翻譯。"
     },
     {
-      "front": "評審-優化（evaluator-optimizer）適合什麼情境？",
-      "back": "一通生成、一通批改的迴圈；**評分標準清楚**、且來回改真的會變好時用，例如文學翻譯。"
+      "front": "判斷一個組合系統（如 STORM）有沒有動態發包，要看什麼？",
+      "back": "看**誰決定子任務**。多個呼叫同時執行只代表並行；子任務由模型臨場決定，才算 orchestrator-workers。"
     },
     {
-      "front": "看 STORM 這類組合系統時要注意什麼？",
-      "back": "STORM 同時有拆解、搜尋、整合與批改；要對照**誰決定子任務**，不能只因多個呼叫同時執行就稱為動態發包。"
+      "front": "ReAct 中 Thought 扮演什麼角色？",
+      "back": "Thought **不碰外部環境**，只整理目前脈絡、決定下一個 Action；Observation 再把環境結果帶回下一輪。"
     },
     {
-      "front": "ReAct 的核心迴圈與 Thought 的角色？",
-      "back": "Thought → Action → Observation 重複交錯。Thought **不碰外部環境**，只整理脈絡、幫下一步行動做決策。"
+      "front": "ReAct 想補的是純 CoT 與純 Act 的哪兩個缺口？",
+      "back": "純 CoT 不接外部資訊，容易編出事實；純 Act 沒有**工作記憶**，會原地重複幻覺動作。"
     },
     {
-      "front": "相較 ReAct，純 CoT 與純 Act 各有什麼毛病？",
-      "back": "純 CoT 是靜態黑箱，不接外部資訊，錯了就一路錯；純 Act 沒有**工作記憶**，會原地重複幻覺動作。"
+      "front": "ReAct 相對 CoT 付出的代價是什麼？",
+      "back": "結構較僵硬、推理錯誤率較高；常見死法是同一組想法和動作**重複播放**，跳不出迴圈。"
     },
     {
-      "front": "ReAct 在 HotpotQA 人工錯誤分析的發現？",
-      "back": "CoT 答錯案例中幻覺佔 56%；ReAct 在抽查失敗軌跡中的幻覺分類是 0%，但不代表所有情境幻覺率為零。代價是**推理錯誤率較高**，常無限重播同一組想法和動作。"
+      "front": "為什麼讓 ReAct 與 CoT 互為退路？",
+      "back": "兩者分工不同：**內部知識**負責結構，外部檢索負責事實。一方卡住（步數用完或共識太低）就換另一方。"
     },
     {
-      "front": "ReAct 與 CoT-SC 的混血版在兩個任務怎麼排？",
-      "back": "HotpotQA 由 ReAct 先答、失敗再退回 CoT-SC（35.1）；FEVER 反過來，CoT-SC 先答、**共識不足**再退回 ReAct（64.6）。"
+      "front": "Reflexion 式的自我反思在什麼情況下可能沒用？",
+      "back": "自評**缺乏外部依據**時，可能只是重複原來的錯誤；CRITIC 的補法是把工具接進 verifier。"
     },
     {
-      "front": "Reflexion 怎麼延伸 ReAct？CRITIC 又補上什麼？",
-      "back": "把評估與失敗反思存成下次可讀的文字；但自評若缺乏外部依據，可能只是重複原來的錯誤。CRITIC 把工具接進 **verifier**，補上可以核對的訊號。"
+      "front": "CodeAct 相對逐項 JSON 工具呼叫，好處與代價各是什麼？",
+      "back": "好處是用程式就能表達迴圈與組合操作；代價是**執行環境與權限**必須設計清楚。"
     },
     {
-      "front": "CodeAct 的做法與代價？",
-      "back": "把行動改成**可執行程式**，比逐項 JSON 呼叫更容易表達迴圈與組合操作；代價是程式執行環境與權限必須設計清楚。"
+      "front": "ReWOO 和 LLMCompiler 的共同思路是什麼？",
+      "back": "先產生**計畫與工具依賴**再執行；LLMCompiler 進一步強調並行執行與動態重規劃。"
     },
     {
-      "front": "ReWOO 與 LLMCompiler 各強調什麼？",
-      "back": "ReWOO 先產生**計畫與工具依賴**；LLMCompiler 再強調並行執行與動態重規劃。"
+      "front": "Context 管理的「聚焦」與「延續」各指什麼？",
+      "back": "聚焦：context 只放當下需要的資訊；延續：不能丟掉**目標、限制與進度**。"
     },
     {
-      "front": "Context 管理的兩個原則？",
-      "back": "**聚焦**：只保留當下需要的資訊；延續：不能丟掉目標、限制與進度。"
+      "front": "為什麼要把 event log 和每次的模型輸入分開？",
+      "back": "Event log 保存完整原始事件，每次再從中組出模型輸入；context 可以只放**當下需要**的內容，完整事件仍留在紀錄裡。"
     },
     {
-      "front": "OpenHands 的 event log 怎麼處理 context？",
-      "back": "保存**原始事件**，每次再建模型輸入，讓完整事件與當前 context 分開管理。"
+      "front": "壓縮 context 後，什麼情況仍算失敗？",
+      "back": "遺失目標或限制，例如「先別寄出」；省再多 token 都不算成功。"
     },
     {
-      "front": "Offloading、compaction、observation masking、isolation、progressive disclosure 各做什麼？",
-      "back": "Offloading 把內容移到外部，compaction 壓縮文字；masking 隱藏舊工具輸出；isolation 讓子任務只回傳所需結果；**progressive disclosure** 等需要時才讀工具或 skill 細節。可以組合使用。"
+      "front": "Pi 只有 read、write、edit、bash 四個工具，為什麼不代表安全？",
+      "back": "工具少只降低定義負擔，**bash 能做什麼**沒被限制；Pi 以啟動程序的權限執行、不跳確認，等於一直開自動模式。"
     },
     {
-      "front": "壓縮 context 時，什麼情況仍算失敗？",
-      "back": "摘要後遺失「先別寄出」這類**限制**，就算省了很多 token 仍算失敗；刪長測試輸出時可保留指令、exit code、結論與原檔路徑。"
-    },
-    {
-      "front": "Pi harness 刻意不做什麼？安全上有何特徵？",
-      "back": "沒有 subagent、權限檢查、plan mode、待辦清單，也不能在背景跑 bash；以啟動程序的權限執行、不跳確認視窗，**等於一直開著自動模式**。"
-    },
-    {
-      "front": "Anthropic 對框架的建議？",
-      "back": "多一層抽象就多一層**除錯黑箱**，還會誘惑你加不需要的複雜度；先直接用 LLM API，真要用框架先搞懂底層。"
-    },
-    {
-      "front": "什麼是 ACI？舉一個 SWE-bench 的例子。",
-      "back": "Agent-computer interface：工具介面也是 prompt 的一部分，值得像 HCI 一樣花心力。SWE-bench 實作中相對路徑害模型換目錄後出錯，改成**強制絕對路徑**就好了。"
+      "front": "什麼是 ACI（agent-computer interface）？",
+      "back": "把工具介面當成 prompt 的一部分：名稱、描述、參數格式都值得像 HCI 一樣打磨，例如強制絕對路徑。"
     }
   ],
   "quiz": [
     {
-      "q": "根據課程內容與 Anthropic 的實務指南，劃分 workflow 與 agent 的核心標準為何？",
+      "q": "你在做 email 助理，要把來信分成「請款／請假／其他」，各接一條固定處理流程，分類規則都能事先列出。最合理的架構是？",
       "options": [
         {
-          "text": "任務執行的總延遲時間與 token 消耗量是否夠多",
-          "why": "延遲與成本是架構選擇的結果，不是定義兩者的標準。"
+          "text": "Evaluator-optimizer：分類後再批改、反覆迴圈",
+          "why": "這個模式適合來回修改會變好的生成任務，分類規則明確時用不上。"
         },
         {
-          "text": "是否使用 LangGraph 或 DSPy 等第三方框架封裝",
-          "why": "框架只是建構工具，不決定控制流程屬於哪一種。"
+          "text": "Routing：先分類，再送進對應的固定流程",
+          "why": "步驟都能事先列出，用 **workflow** 的分流就夠穩，也容易重現與除錯。"
         },
         {
-          "text": "下一步由預先寫好的程式路徑決定，還是由模型決定",
-          "why": "兩者都有模型呼叫，真正差異是**誰掌握控制權**。"
+          "text": "Agent：讓模型每封信自己決定呼叫哪些工具",
+          "why": "步驟可預測時交給 agent，只是多付成本與不可預測性，換不到好處。"
         },
         {
-          "text": "系統中是否有呼叫 LLM，以及是否使用外部 API 工具",
-          "why": "Workflow 與 agent 都會呼叫 LLM 和工具，這不是分界。"
+          "text": "Orchestrator：中央 LLM 為每封信臨場拆子任務",
+          "why": "子任務固定不變，不需要臨場拆解；這是給拆法隨輸入變的任務用的。"
+        }
+      ],
+      "answer": 1,
+      "hint": "先問：下一步需要模型臨場判斷嗎？"
+    },
+    {
+      "q": "你的 ReAct agent 軌跡裡，同一組 Thought 和 search 動作重複了十幾次，最後逾時。最直接的修正是？",
+      "options": [
+        {
+          "text": "讓 Thought 直接呼叫外部 API 查資料",
+          "why": "Thought 不碰外部環境；呼叫工具是 Action 的工作，這樣改破壞了迴圈分工。"
+        },
+        {
+          "text": "拿掉 Thought，只讓模型輸出 Action",
+          "why": "純 Act 沒有工作記憶，更容易原地重複幻覺動作。"
+        },
+        {
+          "text": "加步數上限，超過就退回 CoT 作答",
+          "why": "重複播放是 ReAct 的典型失敗；**步數上限**加 CoT 退路正是論文的護欄設計。"
         }
       ],
       "answer": 2,
-      "hint": "思考在執行過程中，究竟是由寫死的程式邏輯還是由模型動態決定接下來該做什麼。"
+      "hint": "回想 ReAct 常見的死法，以及論文加的護欄。"
     },
     {
-      "q": "Orchestrator-workers 與 parallelization（並行）最大的差別為何？",
+      "q": "你的長任務 agent 做到一半壓縮了 context，之後把使用者交代「先別寄出」的草稿寄了出去。問題最可能出在？",
       "options": [
         {
-          "text": "Parallelization 專門用於批改，另一個只用於生成",
-          "why": "一通生成、一通批改是 evaluator-optimizer 的特徵。"
+          "text": "沒有在一開始就預先載入所有 skill 細節",
+          "why": "Progressive disclosure 本來就是需要時才載入，與遺失限制無關。"
         },
         {
-          "text": "Orchestrator-workers 由中央 LLM 臨場拆子任務",
-          "why": "和並行差在**子任務不是預先定好的**，而是中央 LLM 臨場拆任務、發包、彙整。"
+          "text": "舊工具輸出沒做 masking，干擾了判斷",
+          "why": "寄信的限制來自使用者指示，不是舊工具輸出；遮蔽輸出救不回它。"
         },
         {
-          "text": "Parallelization 不呼叫 LLM，另一個才會呼叫",
-          "why": "並行的 sectioning 與 voting 都是多次呼叫 LLM。"
+          "text": "壓縮比例不夠，context 仍塞滿舊輸出",
+          "why": "問題不是太長，而是該留的限制被丟掉；壓得更兇只會更糟。"
         },
         {
-          "text": "Orchestrator-workers 只能串行執行子任務，無法同時處理",
-          "why": "兩者差別在子任務由誰決定，不在能否同時執行。"
-        }
-      ],
-      "answer": 1,
-      "hint": "注意子任務的拆解與發包是由程式預先設定，還是由中央模型依輸入臨場決定。"
-    },
-    {
-      "q": "在 ReAct 中，關於 Thought、Action 與 Observation 的分工，下列敘述何者正確？",
-      "options": [
-        {
-          "text": "Thought 不碰外部環境，Action 呼叫工具，Observation 是回傳",
-          "why": "想法只整理脈絡、幫下一步做決策；**Observation** 是工具回傳的結果。"
-        },
-        {
-          "text": "Action 只能輸出程式碼，執行完畢後也不需要回傳任何 Observation",
-          "why": "問答任務的動作是 search、lookup、finish，且每步都要記一筆 Observation。"
-        },
-        {
-          "text": "Thought 直接向外部 API 發送請求，再由 Action 接收輸入參數",
-          "why": "想法不碰外部環境，呼叫工具的是 Action。"
-        },
-        {
-          "text": "Observation 是模型自己寫的推理，用來檢查上一輪 Action 是否成功",
-          "why": "Observation 是工具回了什麼，不是模型生成的推理。"
-        }
-      ],
-      "answer": 0,
-      "hint": "區分模型內部的推理思考、對外部環境發出的指令，以及外部環境回傳的真實訊號。"
-    },
-    {
-      "q": "根據 ReAct 論文對 HotpotQA 與 FEVER 的分析，關於 ReAct 與 CoT 的比較，下列敘述何者正確？",
-      "options": [
-        {
-          "text": "在所有實驗中，單獨使用 ReAct 都勝過 CoT 與混血退路版本",
-          "why": "HotpotQA 上 ReAct 27.4 小輸 CoT 29.4，最強的是混血版。"
-        },
-        {
-          "text": "CoT 因為接上外部資訊，事實準確度在問答任務全面勝過 ReAct",
-          "why": "純 CoT 只用內部表徵，不接外部資訊；兩者分數互有勝負。"
-        },
-        {
-          "text": "微調小模型時，教它用 CoT 背答案比教它用 ReAct 查詢更有效",
-          "why": "8B 模型用 ReAct 軌跡微調反超 62B prompting，教「如何查」更通用。"
-        },
-        {
-          "text": "ReAct 抽查中幻覺較少，但推理錯誤率較高，常陷入重複迴圈",
-          "why": "CoT 答錯案例幻覺佔 56%，ReAct 抽查失敗軌跡為 0%；代價是**推理錯誤率**比 CoT 高。"
+          "text": "摘要沒保留使用者限制，違反延續原則",
+          "why": "壓縮後仍要保留**目標、限制與進度**；丟了限制，省再多 token 都算失敗。"
         }
       ],
       "answer": 3,
-      "hint": "思考內部推理與外部檢索各自的優缺點，以及兩者組合時所帶來的互補效果。"
+      "hint": "Context 管理有兩個原則，哪一個被違反？"
     },
     {
-      "q": "CodeAct 與 ReWOO 分別具備何種設計特徵？",
+      "q": "你接手一個像 Pi 的 harness，只有 read、write、edit、bash，準備讓團隊用在正式 repo。最該先確認的是？",
       "options": [
         {
-          "text": "CodeAct 只能處理文字搜尋；ReWOO 專門負責自動批改與評估",
-          "why": "課堂用跨國手機比價示範 CodeAct 的迴圈與資料處理，ReWOO 則是先規劃。"
+          "text": "工具數量是否該再精簡到三個以內",
+          "why": "工具數只影響定義負擔，沒有限制 bash 能做什麼。"
         },
         {
-          "text": "CodeAct 完全不需要程式執行環境；ReWOO 每步都動態重規劃",
-          "why": "CodeAct 的代價正是執行環境與權限要設計清楚；動態重規劃是 LLMCompiler 的強調。"
+          "text": "能否改用 CodeAct 讓行動更有彈性",
+          "why": "CodeAct 同樣要先設計好執行環境與權限，沒有回答誰來擋危險操作。"
         },
         {
-          "text": "兩者都要求每一步都回傳 JSON，並立即交給人類審核後才能繼續",
-          "why": "CodeAct 正是用程式取代逐項 JSON 呼叫，文中也沒有要求每步人工審核。"
-        },
-        {
-          "text": "CodeAct 用可執行程式行動；ReWOO 先產生計畫與工具依賴",
-          "why": "CodeAct 更容易表達組合操作；**ReWOO** 先產生計畫與工具依賴。"
-        }
-      ],
-      "answer": 3,
-      "hint": "想想一個是用程式語言來表達複雜操作，另一個則是先畫出任務依賴圖再執行。"
-    },
-    {
-      "q": "關於 Reflexion 與 CRITIC，下列比較何者正確？",
-      "options": [
-        {
-          "text": "Reflexion 只在單次嘗試內修正，不會留下任何文字給下一次參考",
-          "why": "Reflexion 正是把評估與失敗反思存成下次可讀的文字。"
-        },
-        {
-          "text": "Reflexion 存失敗反思；CRITIC 把工具接進 verifier",
-          "why": "自評缺乏外部依據可能重複錯誤，**CRITIC** 用工具補上可核對的訊號。"
-        },
-        {
-          "text": "Reflexion 依賴外部工具回報錯誤；CRITIC 只做內部自我對話",
-          "why": "兩者角色顛倒：把工具接進 verifier 的是 CRITIC。"
-        },
-        {
-          "text": "Reflexion 能保證零幻覺；CRITIC 則無法提供任何驗證訊號",
-          "why": "文章提醒反思研究不是保證；自評缺外部依據時可能重複錯誤。"
-        }
-      ],
-      "answer": 1,
-      "hint": "注意當模型進行「自我反思」時，如果沒有外部工具做檢查（verifier），可能會發生什麼問題。"
-    },
-    {
-      "q": "處理長任務時，系統常用多種 context 管理手法。下列描述何者正確？",
-      "options": [
-        {
-          "text": "Isolation 是讓子任務完整繼承主任務的所有歷史訊息與系統 prompt",
-          "why": "Isolation 讓子任務只回傳所需結果，不是繼承全部歷史。"
-        },
-        {
-          "text": "Masking 藏舊工具輸出，progressive disclosure 按需載入",
-          "why": "Masking 隱藏舊工具輸出；**progressive disclosure** 等需要時才讀工具或 skill 細節。"
-        },
-        {
-          "text": "只要用 compaction 壓縮文字，就完全不必擔心遺失「先別寄出」這類限制",
-          "why": "摘要後遺失「先別寄出」的限制，就算省了 token 仍算失敗。"
-        },
-        {
-          "text": "Compaction 是把內容移到外部保存，offloading 則是把舊的文字摘要壓縮",
-          "why": "兩者顛倒：offloading 移到外部，compaction 壓縮文字。"
-        }
-      ],
-      "answer": 1,
-      "hint": "留意「隱藏舊工具輸出」與「按需載入技能」分別對應哪種 context 管理詞彙。"
-    },
-    {
-      "q": "根據第 6 堂對 Pi harness 的案例分析，下列何者屬於 Pi 刻意不做的事？",
-      "options": [
-        {
-          "text": "每個工具執行前，都強制跳出視窗請使用者手動確認",
-          "why": "Pi 以啟動程序的權限執行、不跳確認視窗，等於一直開著自動模式。"
-        },
-        {
-          "text": "不支援 ReAct 風格的迴圈，也不保存樹狀的歷史紀錄",
-          "why": "投影片中的 Pi 正是使用 ReAct 風格迴圈與樹狀歷史。"
-        },
-        {
-          "text": "沒有 subagent、權限檢查與 plan mode",
-          "why": "第 78 頁列出 Pi 刻意不做這些，其他主流 harness 功能交給**社群擴充**。"
-        },
-        {
-          "text": "不提供 read、write、edit 等基本工具",
-          "why": "Pi 的基本工具正是 read、write、edit、bash。"
+          "text": "誰限制 bash 權限、何時要人確認",
+          "why": "Pi 以啟動程序權限執行、不跳確認；**使用者限制由哪一層執行**要先講清楚。"
         }
       ],
       "answer": 2,
-      "hint": "回想投影片中提到的 Pi 極簡哲學，它把許多主流 harness 的功能刻意留給社群擴充。"
+      "hint": "工具少，不等於能做的事少。"
     },
     {
-      "q": "Anthropic〈Building Effective Agents〉強調工具介面（ACI）也值得投入心力。下列何者符合其工具設計建議？",
+      "q": "Orchestrator-workers 與並行（parallelization）最關鍵的差別是？",
       "options": [
         {
-          "text": "強制絕對路徑，docstring 寫到新手看得懂",
-          "why": "相對路徑害模型換目錄後出錯，改成**強制絕對路徑**就好了；docstring 要寫得讓新手看得懂。"
+          "text": "子任務由中央 LLM 依輸入臨場決定",
+          "why": "並行的切法事先寫死；orchestrator 的**子任務是臨場拆的**。"
         },
         {
-          "text": "工具一律用相對路徑，讓模型自己追蹤目前所在的目錄",
-          "why": "SWE-bench 實作中相對路徑正是出錯原因，改成絕對路徑才解決。"
+          "text": "只有它在流程中會呼叫多次 LLM",
+          "why": "兩者都會多次呼叫 LLM；差別在誰決定子任務。"
         },
         {
-          "text": "工具說明寫得越短越抽象越好，不必交代參數與邊界",
-          "why": "名稱、描述、邊界與參數若讓模型容易誤用，換框架也不會修好。"
-        },
-        {
-          "text": "要求模型輸出大量轉義的 JSON，而非 markdown",
-          "why": "原文指出 JSON 轉義比 markdown 累，格式要好寫。"
+          "text": "只有它能讓多個子任務同時執行",
+          "why": "並行本來就是同時跑子任務；同時執行不是區分兩者的依據。"
         }
       ],
       "answer": 0,
-      "hint": "思考如何減少模型的負擔，例如檔案路徑指示或傳遞參數時的格式親和度。"
+      "hint": "想想子任務是什麼時候決定的。"
     },
     {
-      "q": "評估是否把現有業務流程改造成 agent 系統時，下列哪一項原則最符合課程與指定讀物？",
+      "q": "Reflexion 與 CRITIC 的關鍵差別是？",
       "options": [
         {
-          "text": "先做單次呼叫或固定 workflow，證明值得才加自主性",
-          "why": "先建立可工作的簡單版本，**每增加一層**都要證明值得。"
+          "text": "Reflexion 不留文字；CRITIC 把反思存給下次",
+          "why": "把失敗反思存成下次可讀文字的，正是 Reflexion。"
         },
         {
-          "text": "用第三方框架比直接呼叫 API 更容易除錯與調整工具",
-          "why": "Anthropic 建議先直接用 LLM API，框架多一層抽象就多一層除錯黑箱。"
+          "text": "Reflexion 接工具核對；CRITIC 只做自我對話",
+          "why": "方向弄反了：接工具做驗證的是 CRITIC。"
         },
         {
-          "text": "只要流程裡有 LLM 呼叫，就立刻改寫成多 agent 框架",
-          "why": "多數應用單次 LLM 呼叫加檢索和範例就夠，框架還會增加除錯黑箱。"
+          "text": "Reflexion 靠自評；CRITIC 接工具做外部核對",
+          "why": "Reflexion 存自我反思，CRITIC 把工具接進 **verifier** 補上可核對訊號。"
+        }
+      ],
+      "answer": 2,
+      "hint": "哪一個有外部可核對的訊號？"
+    },
+    {
+      "q": "下列哪個做法屬於 offloading，而不是 compaction？",
+      "options": [
+        {
+          "text": "把舊的工具輸出從模型輸入中隱藏起來",
+          "why": "隱藏舊工具輸出是 observation masking。"
         },
         {
-          "text": "Agent 迴圈可以完全不設步數上限或任何失敗退路",
-          "why": "Agent 成本高、錯誤會複利，要配檢查點和步數上限。"
+          "text": "把長測試輸出存成檔案，context 只留路徑",
+          "why": "內容移到外部、需要時再讀，這是 **offloading**。"
+        },
+        {
+          "text": "讓子任務只把結論回傳給主 agent",
+          "why": "子任務只回傳所需結果是 isolation。"
+        },
+        {
+          "text": "把前二十輪對話改寫成一段較短的摘要",
+          "why": "把文字壓短是 compaction。"
+        }
+      ],
+      "answer": 1,
+      "hint": "回想各種 context 手法分別對內容做了什麼。"
+    },
+    {
+      "q": "下列哪種任務最能發揮 CodeAct 相對逐項 JSON 工具呼叫的優勢？",
+      "options": [
+        {
+          "text": "需要迴圈與資料處理的組合操作",
+          "why": "可執行程式能直接寫**迴圈與資料處理**，比一項項 JSON 呼叫好表達。"
+        },
+        {
+          "text": "執行環境完全不允許跑任何程式",
+          "why": "CodeAct 需要程式執行環境，這種情況根本無法使用。"
+        },
+        {
+          "text": "只需要呼叫一次搜尋工具的查詢",
+          "why": "單一呼叫用 JSON 就夠，程式的表達力派不上用場。"
         }
       ],
       "answer": 0,
-      "hint": "想想 Anthropic 提出的「煞車皮」觀點：複雜度應該如何疊加？什麼時候才需要用到最高自主性的 agent？"
+      "hint": "CodeAct 的行動形式是什麼？"
+    },
+    {
+      "q": "讓 ReAct 與 CoT-SC 互為退路，背後的理由是？",
+      "options": [
+        {
+          "text": "內部知識負責結構，外部檢索負責事實",
+          "why": "兩者強項不同，**互補**才是混血版勝出的原因。"
+        },
+        {
+          "text": "CoT 也能查外部資料，可替 ReAct 補事實",
+          "why": "CoT 只用內部推理、不接外部資訊，補事實的是 ReAct。"
+        },
+        {
+          "text": "ReAct 幻覺為零，所以永遠應該先跑它",
+          "why": "零幻覺只是少量人工抽查的分類結果；FEVER 上反而是 CoT-SC 先答。"
+        }
+      ],
+      "answer": 0,
+      "hint": "兩者各擅長什麼？"
     }
   ]
 }

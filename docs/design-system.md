@@ -576,7 +576,7 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
 - **長相**：區塊標題用 `--fs-h3`，說明文字 `--text-secondary`、行高 1.7。快捷按鈕是膠囊：`--corner-pill`、`--brand-300` 框、`--bg-subtle` 底、`--brand-700` 字、最小高度 44px，按鈕之間右距 `--space-2`，放不下就換行。
 - **中文課程講解**（`PostLectureAudio.astro`，資料 `src/data/lecture-audio/`）：一個 `audio` 播放器（`preload="none"`），下方 `--fs-xs` 小字標明 AI 生成、非官方，並連回原始錄影與投影片。
 - **聽力練習**（`PostListening.astro`，資料 `src/data/listening/`）：英文 Brief、中文重點、單字表、可展開逐字稿與答案。
-- **複習**（`PostReview.astro`，資料 `src/data/review/`）：閃卡一次一張、點卡片翻面，左右鍵或按鈕換卡；選擇題點選項後鎖住該題，對的選項用 `--success-bg`／`--success-border`，選錯的用 `--danger-bg`／`--danger`，並顯示解析；全部答完顯示分數。沒有 JavaScript 時閃卡正反面都顯示、選擇題有展開式答案。
+- **複習**（`PostReview.astro`，資料 `src/data/review/`）：閃卡一次一張、點卡片翻面，左右鍵或按鈕換卡；選擇題點選項後鎖住該題，對的選項用 `--success-bg`／`--success-border`，選錯的用 `--danger-bg`／`--danger`，並顯示解析；全部答完顯示分數，可「只重做答錯的」或全部重做。閃卡翻面後出現「還不熟」（`--warning-border` 框）與「記得了」（`--success-border` 框）兩顆按鈕，標完自動換下一張；上方膠囊按鈕可切到「只練還不熟的」或清除進度。進度存在瀏覽器 localStorage（`qpq:review:v1`，以題目文字雜湊為鍵，題目改版舊進度自動失效），不用登入、不跨裝置。沒有 JavaScript 時閃卡正反面都顯示、選擇題有展開式答案，進度相關按鈕不出現。
 - **何時用**：內容由 AI 生成時一律在區塊內標明來源與「AI 生成」。不要把這些區塊寫進文章 Markdown。
 - **CSS**：各元件自己的 `<style>`；快捷按鈕在 `PostLectureAudioJump.astro`、`PostListeningJump.astro`、`PostReviewJump.astro`。
 
