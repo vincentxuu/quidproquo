@@ -28,6 +28,7 @@
 | Q-003 | ⚠️ 舊系統收尾：production 已無 `admin_jobs` 表，flow_runs 停更於 2026-08-25 且無 pipeline 記錄；dead caller＋五個 flag 待拍板清除（Tier 2） |
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
 | Q-009 | 文章區塊向量積壓 80,647 筆（2026-12-08 22:58 查 D1；主因 11/20 `9d1e584d0` 改 6,740 篇）；每次部署 100 批＝2,000 筆，約 1–2 週清完；200 批會撞 embed-sync 10 分鐘上限而判失敗；20 題 live eval 仍待授權 |
+| Q-058 | 12-09 daily-digest 整天沒跑（帳號用量上限），已本機補跑；額度重置後要用 RemoteTrigger 確認原因，並決定是否給 routine 獨立額度 |
 | Q-023 | benchmark 官方榜單抓不到已 28 天，資料來源策略未拍板 |
 | Q-057 | behavior auto-PR 引擎不存在（Q-028 拆出），需設計觸發點／權限／branch prefix／失敗處理 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
@@ -40,6 +41,13 @@
 Q-001、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
 
 ---
+
+## Q-058 2026-12-09 daily-digest 整天沒跑：帳號用量上限（out of usage credits），已本機補跑
+- 登錄：2026-12-09（來源：對話，使用者回報「今天日報沒跑」）
+- 做什麼：12-09 的 Stage 1～3 在 origin/main 完全沒有產出（文章、`src/data/daily-signals/2026-12-09.json`、`.work/daily-log/2026-12-09/` 都不存在），12-08 那批是正常的。22:30 台北在本機用 `claude -p` 呼叫 RemoteTrigger 查 run log，直接被擋：`You've hit your 5-hour limit · resets 1:20am (Asia/Taipei) · out of usage credits`，所以這次沒辦法拿到 session log。雲端 routine 跟本機 Claude Code 是同一個帳號，判斷是 Q-029 的同一類問題：撞到用量上限，routine 0 輪就結束，repo 這邊看不到任何痕跡。不同的地方是這次整條產線都沒跑，而且訊息寫的是 credits 用完，不只是 5 小時窗。
+- 已做：在 OpenCode（另一組模型額度）開 worktree，平行補跑 11 支 Stage 1（含 ai-interview／product-interview）+ signals，再接 report，照一般流程 commit 到 main。各支 daily-log 都註明「本機補跑」。
+- 為什麼現在不能做：要查確切原因，得等額度重置後用 RemoteTrigger `list_runs`／`get_run_log` 看 12-08 18:33Z 之後的 run（trigger_id 在 `docs/daily-digest-routines.json`）；要不要給 routine 另開獨立額度，或在晚上大量使用時避開凌晨的排程，需要使用者決定。
+- 接手第一步：額度重置後跑 `RemoteTrigger list_runs trig_01S4euViSzrH53cTLwH1XLqv`，確認 12-09 那次 run 的錯誤類型（`rate_limit five_hour` 還是 credits／billing）。如果是 credits 用完，12-10 凌晨的排程也可能失敗，要先確認額度已經恢復。
 
 ## Q-054 ✅ 已結案（2026-12-06）：既有紅燈擋住 2026-11-25 arxiv digest commit：understanding-benchmarks 系列缺規劃表 + 2 篇文章缺審稿紀錄
 - 2026-12-06 體檢覆核：commit 6c1f5169e 補上 `.work/series-plans/understanding-benchmarks.md` 與兩份審稿紀錄，`check:series-plan` 全站 0 error。
