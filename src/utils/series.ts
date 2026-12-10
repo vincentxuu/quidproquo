@@ -1365,6 +1365,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
       en: 'How the body works, from muscle, bone and energy to pain and ageing, read through systematic reviews and textbooks, with the certainty of evidence marked for each claim. No training prescriptions: what has evidence, what is only association, and what could not be found.',
     },
   },
+  {
+    slug: 'infographic-design',
+    category: 'learning',
+    names: { 'zh-TW': '資訊圖表設計', en: 'Infographic Design' },
+    descriptions: {
+      'zh-TW': '從一張圖要被點開、被記住還是被看懂開始，依序談選形式、重點與顏色、標題與標註、地圖與不確定性、概念圖與插畫、懶人包與解說影片，最後談怎麼把設計判斷寫成 agent skill。主題篇對照研究證據，穿插經典書籍、論文、作品與組織的導讀，並標明每條規則是有實驗、編輯部共識還是作者主張。',
+      en: 'Starting from whether a graphic should be clicked, remembered or understood, the series covers choosing a form, emphasis and colour, titles and annotation, maps and uncertainty, concept diagrams and illustration, explainers and video, and finally how to turn design judgement into an agent skill. Topic posts are checked against research and interleaved with readings of classic books, papers, works and organisations, each rule marked as experimental evidence, newsroom consensus or author opinion.',
+    },
+  },
 ];
 
 export function validateSeriesDefinitions(
