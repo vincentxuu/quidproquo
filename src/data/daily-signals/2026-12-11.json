@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T19:36:19Z",
+  "routineId": "J",
+  "signalCount": 24,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Bringing the Gemini agent to businesses everywhere: global rollout with minis",
+      "source": "google-cloud-blog",
+      "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google Cloud 全球開放 Gemini agent 給各規模企業，主打 Gemini 4 Neon、內建於 Workspace，新增可配發工作信箱與權限的 minis 協作 agent，管理員可混用 Anthropic 與 OpenAI 模型（OpenAI 預覽下週開放）。",
+      "relevance": 0.96,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "cnbc",
+        "techcrunch"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+      "source": "uk-cma",
+      "sourceUrl": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "英國 CMA 對 Meta 展開競爭法調查，指其禁止第三方 AI agent 在 WhatsApp 使用、卻讓自家 Meta AI 與 Muse 優先曝光，並表示傾向採取暫時性措施。",
+      "relevance": 0.88,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-004",
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "source": "darkreading",
+      "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Cyera 在 Black Hat Europe 揭露 Claude Cowork 沙箱逃逸鏈：CVE-2026-43284（Dirty Frag）取得 VM root，竊取憑證與代理 CA 金鑰後偽造模型回應；Anthropic 已修補，Linux 核心部分在 Desktop 1.11847.5。",
+      "relevance": 0.9,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-005",
+      "title": "Exa raises $500M Series D to go beyond the web",
+      "source": "exa-blog",
+      "sourceUrl": "https://exa.ai/blog/announcing-series-d",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [
+        "exa"
+      ],
+      "section": "C1",
+      "ring": 1,
+      "summary": "AI agent 搜尋 API 新創 Exa 由 Menlo Ventures 領投 $5 億 D 輪，估值 $70 億，距上一輪（$2.2B）僅 7 個月；公司稱 ARR 已超過 $1 億。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techcrunch",
+        "fortune"
+      ]
+    },
+    {
+      "id": "sig-006",
+      "title": "We raised $90M to enable every company to run on AI (Runlayer Series B)",
+      "source": "runlayer-blog",
+      "sourceUrl": "https://runlayer.com/blog/series-b",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "企業 agent 治理平台 Runlayer 完成 $9,000 萬 B 輪（ICONIQ 領投），累計 $1.32 億；稱已治理超過一兆筆 AI 事件，客戶 Klaviyo 兩個月內員工建了 750 個 agent。",
+      "relevance": 0.82,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-007",
+      "title": "Conduct Raises $100 Million at a $1.35 Billion Valuation",
+      "source": "globenewswire",
+      "sourceUrl": "https://globenewswire.com/news-release/2026/12/10/3419401/0/en/conduct-raises-100-million-at-a-1-35-billion-valuation.html",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "企業 IT agent 平台 Conduct 由 ICONIQ 領投募資 $1 億、估值 $13.5 億，距今年 6 月 A 輪 $6,000 萬僅半年。",
+      "relevance": 0.75,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-008",
+      "title": "Rogo Raises $400 Million Series E, Surpasses $100 Million in ARR",
+      "source": "prnewswire",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "金融業 AI 平台 Rogo 完成 $4 億 E 輪（Bessemer 與 General Catalyst 共同領投），估值 $37.5 億，ARR 破 $1 億，八個月前才完成 D 輪 $1.6 億。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "pymnts"
+      ]
+    },
+    {
+      "id": "sig-009",
+      "title": "Valkai Raises $250M to Accelerate Development in Life Sciences With Agent Systems",
+      "source": "businesswire",
+      "sourceUrl": "https://www.businesswire.com/news/home/20261209338025/en/Valkai-Raises-%24250M-to-Accelerate-Development-in-Life-Sciences-With-Agent-Systems",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "生命科學 agent 系統新創 Valkai 公布 B 輪，累計募資超過 $2.5 億、估值 $15 億，投資方含 Sequoia、a16z、Index；TechCrunch 稱未揭露本輪金額。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "id": "sig-011",
+      "title": "Red Hat Brings Autonomous AI Agents Under Enterprise Control with Red Hat AI 3.6",
+      "source": "redhat-press",
+      "sourceUrl": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Red Hat AI 3.6 加入 OpenShell 隔離 agent 執行環境、擴充 AI Gateway 管控外部模型與商業工具，並提供多叢集 Models-as-a-Service。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "itdaily"
+      ]
+    },
+    {
+      "id": "sig-012",
+      "title": "openai-agents-python v0.27.0",
+      "source": "github-openai-agents",
+      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "framework-release",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI Agents SDK（Python）釋出 0.27.0 minor 版，距 0.26.2 的下一個次版本；同日 CopilotKit 宣布該 SDK 支援 AG-UI 前端協定。",
+      "relevance": 0.78,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-013",
+      "title": "C1 achieves FedRAMP Class C certification with Knox Systems",
+      "source": "c1-press",
+      "sourceUrl": "https://www.c1.ai/news/press-release/c1-achieves-fedramp-class-c-certification-with-knox-systems/",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Workday 旗下 C1.ai 取得 FedRAMP Class C 認證，提供聯邦機關以同一套政策管理人與 AI agent 的存取權限、人工核准與完整行為紀錄。",
+      "relevance": 0.62,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-014",
+      "title": "Exclusive: Speakeasy introduces 'Okta for agents' to manage identities",
+      "source": "siliconangle",
+      "sourceUrl": "https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Speakeasy 推出被稱為「agent 版 Okta」的身分管理產品，鎖定 agent 身分與權限治理；細節以報導為準，未見官方公告。",
+      "relevance": 0.6,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-015",
+      "title": "CVE-2026-144411: Hermes Agent messaging gateway lets allowed chat users run host shell commands",
+      "source": "gitlab-advisory",
+      "sourceUrl": "https://advisories.gitlab.com/pypi/hermes-agent/CVE-2026-144411",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "開源 Hermes Agent 訊息閘道漏洞：任何被允許的聊天使用者可用 /goal gate add 加入指令，後續以 shell=True 在閘道程序執行，繞過終端後端設定與核准。",
+      "relevance": 0.62,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-016",
+      "title": "Meta's Muse Ember 1.1 Matches OpenAI's GPT-6.1 Sol on the DualEntry Accounting AI Benchmark",
+      "source": "businesswire",
+      "sourceUrl": "https://businesswire.com/news/home/20261210352693/en/Metas-Muse-Ember-1.1-Matches-OpenAIs-GPT-6.1-Sol-on-the-DualEntry-Accounting-AI-Benchmark-for-64-Cents-a-Run",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "benchmark-shift",
+      "companies": [
+        "meta",
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "DualEntry 稱 Meta 12/8 發佈的 Muse Ember 1.1 在其會計基準上與 GPT-6.1 Sol 同為 81.2%，全跑一次 $0.64 對 $27.34；Meta 定價 $0.07/$0.35 每百萬 token，12/15 前免費。為基準方自述，未見 Meta 官方頁。",
+      "relevance": 0.66,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-018",
+      "title": "中国信通院最新大模型榜单出炉：Claude Fable 5.2登顶 MiniMax M4国产第一",
+      "source": "sina-finance",
+      "sourceUrl": "https://finance.sina.com.cn/tech/roll/2026-12-10/doc-inkcqznu6473257.shtml",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "benchmark-shift",
+      "companies": [
+        "anthropic",
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "中國信通院 12 月「方升」大模型基準：Claude Fable 5.2 居冠、GPT-6.2 Astra 次之；國產 MiniMax M4 以 61.5 分居首，Kimi K3.1 Pro 與 Qwen4-Max 緊隨。",
+      "relevance": 0.64,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-019",
+      "title": "India likely to propose graded AI obligations, reject blanket licensing of models",
+      "source": "moneycontrol",
+      "sourceUrl": "https://www.moneycontrol.com/artificial-intelligence/india-likely-to-propose-graded-ai-obligations-reject-blanket-licensing-of-models-article-14099999.html",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據 Moneycontrol 報導，印度擬提出分級 AI 義務、不採模型全面發照，並徵詢是否應禁止或加強管理特定 AI 活動；尚為擬議階段。",
+      "relevance": 0.55,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-020",
+      "title": "Malaysia said to grant US request on AI project to counter China — Bloomberg",
+      "source": "the-edge-malaysia",
+      "sourceUrl": "https://theedgemalaysia.com/node/829051",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據 Bloomberg 報導，馬來西亞擬建立兩套主權 AI 系統，一套用美國技術、一套用中國技術，以回應美方要求；為媒體消息，未見官方確認。",
+      "relevance": 0.58,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-021",
+      "title": "Hong Kong Expands AI Infrastructure and Governance Frameworks",
+      "source": "opengov-asia",
+      "sourceUrl": "https://opengovasia.com/hong-kong-expands-ai-infrastructure-and-governance-frameworks/",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "香港擴大 AI 基礎建設與治理框架，研究機構將與數位政策辦公室合作，預計 2027 年發佈 AI agent 安全管理指引。",
+      "relevance": 0.55,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-022",
+      "title": "EAC Launches Regional Digital Transformation and AI Strategies for Eight Partner States",
+      "source": "techafrica-news",
+      "sourceUrl": "https://techafricanews.com/2026/12/10/eac-digital-transformation-ai-strategies/",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "東非共同體發佈區域數位轉型與 AI 策略，涵蓋八個成員國，強調協調法規、共通技術標準與跨境互通。",
+      "relevance": 0.52,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-023",
+      "title": "IBM and AWS launch APAC CoE to help enterprises scale AI businesses",
+      "source": "hindu-businessline",
+      "sourceUrl": "https://www.thehindubusinessline.com/info-tech/ibm-and-aws-launch-apac-coe-to-help-enterprises-scale-ai-businesses/article71800105.ece",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [
+        "ibm",
+        "amazon"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "IBM 與 AWS 宣布五年合作，成立亞太 AI 卓越中心，服務東協、澳洲、印度、香港、韓國與台灣，可部署 IBM 逾 6,000 個 AI agent 資產。",
+      "relevance": 0.6,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-024",
+      "title": "Hawley introduces AI data center moratorium bill",
+      "source": "hawley-senate",
+      "sourceUrl": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "美國參議員 Hawley 提出法案，擬對 20 MW 以上 AI 資料中心的新建與擴建暫停一年，除非滿足電費、揭露與社區意見條件；需立法通過才生效。",
+      "relevance": 0.58,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-025",
+      "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "TechCrunch 報導 Nscale 為 Anthropic 興建的資料中心因 Nvidia 緊縮而暫緩，顯示算力供給鏈對 AI 實驗室擴張的影響；細節以該報導為準，未見官方公告。",
+      "relevance": 0.68,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-026",
+      "title": "World Mechanics launches with $30M to open the black box of physical AI",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "World Mechanics 現身並募得 $3,000 萬，主打檢視驅動機器人的 AI 模型內部運作。",
+      "relevance": 0.55,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-027",
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "英國上訴法院一致駁回 Getty 對 Stability AI 的上訴，認定模型權重不含訓練素材副本、因此不構成侵權副本；The Decoder 提醒此判決不是 AI 與著作權爭議的定論。",
+      "relevance": 0.66,
+      "crossValidated": false
+    }
+  ]
+}
