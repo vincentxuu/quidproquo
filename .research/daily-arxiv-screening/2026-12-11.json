@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-11",
+  "status": "published",
+  "selectedCount": 3,
+  "toolDegradation": "Groundlane 直接未用；arXiv list/export/html 以 curl 直取成功；Semantic Scholar 429；HF Daily Papers 前 50 筆無候選",
+  "candidateSources": {
+    "layerA": "arXiv /new batch Thursday 10 Dec 2026（與 2026-12-10 同批；排除已入選 ID 後重新篩選，cs.AI/CL/MA 共 158 筆）",
+    "layerB": [
+      "HF Daily Papers (no hit)",
+      "Semantic Scholar (429, unavailable)"
+    ],
+    "layerC": "lookback 2026-11-27 to 2026-12-10：僅帶入 12-10 的 watch 候選，未新增"
+  },
+  "generatedAt": "2026-12-10T18:36:35Z",
+  "candidates": [
+    {
+      "arxivId": "2612.14846",
+      "title": "Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "institution": "Deep Insight Labs; Kent; Cambridge",
+      "communitySignals": [],
+      "decision": "selected",
+      "reason": "入選：護欄移轉的直接證據，標籤由環境規則產生",
+      "citationCount": null,
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec.4 Fig.2 AUROC 0.520/0.822/0.421",
+        "Sec.5 Table 1 shortcut tests",
+        "Sec.10 limitations"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "三模型網格、約六個目標，部分格樣本小",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "Reproducibility Statement: code planned"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "方向可信但網格小",
+      "primaryLimitation": "三個模型約六個目標；GPT-4.1 反向僅 16 正例",
+      "hiddenAssumption": "benchmark 環境（ToolSandbox/HarnessAudit/FIN）能代表產線環境",
+      "hiddenAssumptionImpact": "移轉失敗的定性結論仍成立，但具體數字不可外推",
+      "presentation": "clear",
+      "presentationReason": "三層區分與限制明確",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.13756",
+      "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "institution": "Tsinghua University",
+      "communitySignals": [],
+      "decision": "selected",
+      "reason": "入選：挑戰記憶越複雜越好；有全協議與消融",
+      "citationCount": null,
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Table 2 MemoryAgentBench 63.3 vs 59.2",
+        "Table 4 ablations",
+        "Limitations section"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "消融與關鍵對照為單次跑",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "Appendix C settings; no code link found"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "數字可回溯表格，但協議自訂",
+      "primaryLimitation": "無線索任務落後 9.8 分；Planner 每題皆跑",
+      "hiddenAssumption": "在新 backbone 重現的基線能代表各系統原本實力",
+      "hiddenAssumptionImpact": "若基線被低估，領先幅度縮小，但「直接讀全文」對照仍成立",
+      "presentation": "clear",
+      "presentationReason": "協議、公平性與限制揭露完整",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.14219",
+      "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "institution": "UC San Diego; GenseeAI",
+      "communitySignals": [
+        "code: github.com/WukLab/merge4agent"
+      ],
+      "decision": "selected",
+      "reason": "入選：併發 Agent 合併，證據完整且有公開程式碼",
+      "citationCount": null,
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec.4.2 Fig.5-8",
+        "Sec.4.6 external effects",
+        "Sec.3.6 guarantee boundaries"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "6 基線、5 benchmark、商用 harness、消融與失敗處理",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "GitHub WukLab/merge4agent；CoAgent 基線自行實作"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "數字有圖表支撐，範圍明確",
+      "primaryLimitation": "保證僅涵蓋被中介的輸入與外部效果",
+      "hiddenAssumption": "任務間依賴只經由工具觀察傳遞，且模型回覆可重用",
+      "hiddenAssumptionImpact": "若有未宣告副作用，可序列化保證不成立，但效能增益仍在",
+      "presentation": "clear",
+      "presentationReason": "設計與保證邊界清楚",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.13980",
+      "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "institution": "n/a",
+      "communitySignals": [],
+      "decision": "watch",
+      "reason": "12 個 Claude Code 個案分析，貼近實務但為質性案例，無量化比較，證據弱於入選的 TMerge 與 SeaMem",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "12 個個案能代表一般交接失敗型態",
+      "hiddenAssumptionImpact": "僅剩個案敘述",
+      "credibility": "not-assessed"
+    },
+    {
+      "arxivId": "2612.13974",
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "institution": "n/a",
+      "communitySignals": [],
+      "decision": "rejected",
+      "reason": "僅有預註冊協議與模擬，沒有實證；作者自承模擬無法取代評估",
+      "rejectionCategory": "evidence-insufficient",
+      "credibility": "reject"
+    },
+    {
+      "arxivId": "2612.14626",
+      "title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "institution": "n/a",
+      "communitySignals": [],
+      "decision": "rejected",
+      "reason": "與入選 SeaMem 同為長期記憶，本輪未讀正文，不足以比較 SeaMem 的完整協議與消融",
+      "rejectionCategory": "stronger-competitor",
+      "credibility": "not-assessed"
+    },
+    {
+      "arxivId": "2612.15395",
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "institution": "n/a",
+      "communitySignals": [],
+      "decision": "watch",
+      "reason": "前一日已列 watch；本輪無新信號",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.14773",
+      "title": "A2SI: Designing Agent-to-Software Interfaces",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "institution": "n/a",
+      "communitySignals": [],
+      "decision": "watch",
+      "reason": "前一日已列 watch，evidence-insufficient；本輪無新 code 或複現信號",
+      "rejectionCategory": "evidence-insufficient"
+    }
+  ]
+}
