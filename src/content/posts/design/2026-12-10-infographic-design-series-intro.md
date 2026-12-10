@@ -97,9 +97,9 @@ draft: false
 
 - 讓重點跳出來：聚焦勝過去雜訊
 - 配色的五個決定（含色盲）
-- 標題要寫結論嗎
-- 投影片標題寫一句結論：assertion–evidence 的證據
-- 字放哪裡：標註與圖例
+- 圖表標題要寫結論嗎
+- 投影片標題寫一句結論：assertion–evidence 的實驗、反證與改稿做法
+- 字放哪裡：直接標註、圖例、指引線與標註量
 - 替代文字之外：讓看不到圖的人也讀到重點
 - 編輯部的規則，哪些有證據
 - 延伸：Tufte 的三本書、Knaflic《Storytelling with Data》、Minto《金字塔原理》、PowerPoint 與哥倫比亞號、FT 與 NYT 的圖表團隊

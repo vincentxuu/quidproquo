@@ -97,9 +97,9 @@ This part answers: how to make readers see the right place first, how to choose 
 
 - Make the point stand out: focus beats decluttering
 - Five decisions about color (including color blindness)
-- Should the title state the conclusion?
-- One-sentence slide titles: the evidence for assertion–evidence
-- Where text goes: annotations and legends
+- Should a chart title state the conclusion?
+- Write the slide title as a conclusion: the assertion–evidence experiments, the counter-evidence, and how to revise a deck
+- Where the words go: direct labels, legends, leader lines and how much to annotate
 - Beyond alt text: getting the point to people who can't see the chart
 - Which newsroom rules have evidence
 - Further reading: Tufte's three books, Knaflic's *Storytelling with Data*, Minto's *The Pyramid Principle*, PowerPoint and the Columbia disaster, the FT and NYT graphics teams

@@ -1,0 +1,234 @@
+# 資訊圖表設計系列：跨篇一致性核對（2026-12-11）
+
+範圍：`src/content/posts/design/2026-12-10-infographic-*.md` 17 篇新稿（中英），order 0、1 只當參照不改。
+權威來源：`.work/infographic-<slug>/evidence.md`＋論文導讀篇（order 2、3、5、7）。有爭議的 Saket 2019 另抓 arXiv 1709.08546 全文核對。
+抽取方式：腳本以「拉丁姓氏（＋共同作者／等人）＋年份」比對 zh 正文逐句，抽出句中數字與樣本，表在文末；另用 25 字 n-gram 掃跨篇重複段、用標題比對掃〈〉與英文引號內的篇名。
+
+## 發現與修正
+
+### 1. 同一研究跨篇矛盾
+
+| # | 研究 | 矛盾 | 依據 | 修正 |
+|---|---|---|---|---|
+| 1-1 | Ajani 2021 Declutter and Focus | order 23 寫聚焦版＝強調色＋「結論標題」＋標註；order 19 寫標題改寫在部分圖屬於去雜訊步驟，聚焦版只有強調色＋一句標註 | order 19 evidence.md 第 11 行「研究筆記更正」 | order 23 中英改成「強調色＋一句說出結論的標註」「顏色是和那句標註一起測的」 |
+| 1-2 | Saket 2019 | order 5（導讀）寫圓餅只在看相關、看分布落後，列 4 種相當的任務；order 15 寫七種相當、相關／異常／分布三種較差 | 論文原句："comparably as accurate and fast as Bar Chart and Table for Retrieve, Range, Order, Filter, Extremum, Derived and Cluster tasks, it is less accurate for Correlation, Anomalies and Distribution tasks"（arXiv 全文 L754–757） | order 5 中英正文改為七種任務、補「找異常」；對照表該列改為「看相關、找異常、看分布」。order 15 原文正確不動 |
+| 1-3 | Kim & Heer 2018 | order 4 寫點大小在彙總任務「反而表現好」；order 5 寫「跟位置差不多好」 | order 5 為導讀 | order 4 中英改為「卻跟位置差不多好」 |
+
+核對後一致、不改：Borkin 2016（33 人／平均 22.9 歲 vs 約 23 歲；標題最常被看與描述）、Kong 2018／2019（77%、80–89% 中立、133 對 68）、Cleveland & McGill 排序文字、Heer & Bostock 重做、Davis 2024、Lee 2026（面積與色相跳出率最高）、Mairena（模糊最醒目、顏色最不醒目）、Stokes 2022（302 人、趨勢放標題）、Kuo 2023（3.46%／0.14%）、Jiang 2025 Hue-Man（18 人訪談）、Katsarava 2025、Zacks & Tversky 1999、Baker 2018（48 篇）。
+
+### 2. 主題篇講了導讀篇的實驗細節
+
+| # | 篇 | 段落 | 修正 |
+|---|---|---|---|
+| 2-1 | order 4 task-before-form | Saket（180 人）、Kim & Heer（1,920 人、12 種編碼）、Davis（109 人、十三萬筆）的樣本與設計，order 5 已講 | 中英刪樣本數與設計，只留結論；開頭的「系列後面有一篇論文導讀」改成篇名〈「位置比角度準」怎麼量出來的〉，並說明後續研究細節也在那篇 |
+| 2-2 | order 15 pie-3d-area | C&M 一句結論後只寫「系列裡有一篇專門的論文導讀」，沒篇名 | 中英補篇名〈「位置比角度準」怎麼量出來的〉 |
+| 2-3 | order 24 conclusion-titles | Borkin 2016 一句結論後寫「專講 Borkin 兩篇記憶度論文的導讀」，沒篇名 | 中英補篇名〈好記的圖長什麼樣〉 |
+| 2-4 | order 30 annotation-legends | Borkin 2016 一句結論，沒篇名 | 中英補「這項實驗見系列的論文導讀〈好記的圖長什麼樣〉」 |
+
+判斷不算違規：order 24 詳述 Kong 2018／2019、order 30 詳述 Stokes 2022 與 Arunkumar 2025、order 12 詳述 Meyer 1997 與 Katsarava 2025——這些研究沒有論文導讀篇，主題篇就是它們的主場。order 15 的 Saket 兩句（圓餅專屬結論）與 Heer & Bostock 一句保留。
+
+### 3. 跨篇大段重複
+
+| # | 篇 | 重複內容 | 修正 |
+|---|---|---|---|
+| 3-1 | order 23 color-decisions ↔ order 31 accessibility-beyond-alt | Kuo 2023 盛行率＋Jiang 2025 模擬器研究，兩篇各一整段、內容幾乎相同 | 主場留在 order 23 決定四；order 31 中英壓成兩句結論＋「見系列〈配色的五個決定〉的決定四」 |
+
+n-gram 掃描其餘命中都是參考資料條目、`<details>` 樣板與 SVG 標記，不算重複內容。Kong 2019 在 order 2（一段）與 24（一節）都有，篇幅與角度不同，保留。
+
+### 4. 篇名寫錯（以 frontmatter title 為準）
+
+| # | 出現處 | 原寫法 | 改為 |
+|---|---|---|---|
+| 4-1 | order 19 ×2、26、27、30 ×2（zh） | 〈標題要寫結論嗎〉 | 〈圖表標題要寫結論嗎〉 |
+| 4-2 | order 19 en ×2 | "Should the Title State the Conclusion?" | "Should a Chart Title State the Conclusion?" |
+| 4-3 | order 24、27（zh） | 〈投影片標題寫一句結論：assertion–evidence 的證據〉 | 〈投影片標題寫一句結論：assertion–evidence 的實驗、反證與改稿做法〉 |
+| 4-4 | order 24 en | "Slide titles as one-sentence conclusions: the evidence for assertion–evidence" | "Write the Slide Title as a Conclusion: The Assertion–Evidence Experiments, the Counter-Evidence, and How to Revise a Deck" |
+| 4-5 | order 24、31（zh） | 〈字放哪裡：標註與圖例〉 | 〈字放哪裡：直接標註、圖例、指引線與標註量〉 |
+| 4-6 | order 24 en、31 en | "Where text goes: annotations and legends"／"Where the Words Go: Annotations and Legends" | "Where the Words Go: Direct Labels, Legends, Leader Lines and How Much to Annotate" |
+| 4-7 | order 5 en | "Write Down the Reader's Judgment, Then Choose the Form" | "Write Down the Reader's Judgment Before Choosing a Form" |
+| 4-8 | order 24 en 結尾 | 系列總覽、第 1 篇連到中文版 slug | 改連 `-en` 版 |
+
+這些舊篇名多半沿用規劃表與 order 0 總覽的暫定名；order 0 已上線，依指示未改（總覽 L100–102 仍是舊名，待決定是否另開一次更新）。
+
+## 修改檔案
+
+zh＋en 各一：order 4、5、15、19、23、24、30、31；只改 zh：order 26、27。
+
+## 抽取表（修正後重跑）
+
+| 研究 | 篇（order） | 數字／樣本 | 結論句（節錄） |
+|---|---|---|---|
+| Borkin 2016 | 1 -click-remember-understand |  | 一項用眼動儀記錄的追蹤研究發現，有標題的圖，標題是最常被描述的元素（[Borkin 等人 2016]）。 |
+| Borkin 2016 | 2 -borkin-memorability |  | [Borkin 2016] 結論引了溝通學者 Jean-Luc Doumont 的話：要讓人理解，"we must first get them to pay attention"。 |
+| Borkin 2016 | 2 -borkin-memorability |  | 想得起訊息 ／ 說得出主題和一句結論 ／ 自由回想，評描述品質 ／ Borkin 2016；標題、訊息冗餘有利 |
+| Borkin 2016 | 2 -borkin-memorability | 0.35 | 這組題目分數和 Borkin 2016 的描述品質，相關只有 0.35，兩種量法抓到的不太是同一件事。 |
+| Borkin 2016 | 2 -borkin-memorability | 33 位 | ** 這次換成實驗室（[Borkin 等人 2016]），從劍橋與波士頓當地招募 33 位受試者，平均年齡約 23 歲。 |
+| Borkin 2016 | 2 -borkin-memorability | 393 張, 33 人, 2.9, 10 秒, 2 秒, 59%, 46%, 1.90, 1.30, 1 秒, 0.34 | Borkin 2016 ／ 同一批 393 張目標圖＋393 張新圖 ／ 波士頓一帶 33 人，平均 22.9 歲 ／ 記住 10 秒、辨認 2 秒、回想共 20 分鐘 ／ 眼動、辨認、模糊圖上的自由描述 ／ 有標題時 59% 被看、46% 被寫進描述；有標題描述品質 1.90 對 1.30；1 秒記憶分數與描述品質相關 0.34 |
+| Borkin 2016 | 24 -conclusion-titles |  | 讀者回憶一張圖時，最常講出來的元素是標題（[Borkin 等人 2016]）。 |
+| Borkin 2016 | 30 -annotation-legends |  | 眼動研究也看得到這個成本：[Borkin 等人 2016] 記錄讀者看圖的過程，圖例是被回頭重看最多次的元素之一（這項實驗見系列的論文導讀〈好記的圖長什麼樣〉）。 |
+| Cleveland 1984 | 3 -kosara-haroz-replication |  | 視覺化的經典結論裡，被認真重做過的仍是少數；在那份盤點裡，被重做最多次的是 Cleveland 與 McGill 1984 年的圖形感知實驗。 |
+| Cleveland 1984 | 4 -task-before-form |  | 它來自 [Cleveland 與 McGill 1984 年的實驗]，受試者判斷「小的是大的幾 %」；[Heer 與 Bostock 2010 年]用線上受試者重做，大致的排序還在。 |
+| Cleveland 1984 | 5 -cleveland-mcgill-heer-bostock | 1984 位, 54 人, 51 人 | Cleveland & McGill 1984 位置對角度 ／ 受試者 ／ 54 人參加，51 人納入分析 |
+| Cleveland 1984 | 5 -cleveland-mcgill-heer-bostock | 1984 位, 55 人, 51 人 | Cleveland & McGill 1984 位置對長度 ／ 受試者 ／ 55 人參加，51 人納入分析 |
+| Cleveland 1984 | 15 -pie-3d-area |  | 反對圓餅的理由，多半追溯到 [Cleveland 與 McGill 1984 年的圖形知覺研究]。 |
+| Heer 2010 | 3 -kosara-haroz-replication |  | [Heer 與 Bostock 2010] 就是這樣做的。 |
+| Heer 2010 | 4 -task-before-form |  | 它來自 [Cleveland 與 McGill 1984 年的實驗]，受試者判斷「小的是大的幾 %」；[Heer 與 Bostock 2010 年]用線上受試者重做，大致的排序還在。 |
+| Heer 2010 | 5 -cleveland-mcgill-heer-bostock |  | Heer & Bostock 2010 圖高與格線 ／ 條件 ／ 圖高 40、80、160、320 像素；格線每 10、20、50、100 單位一條 |
+| Heer 2010 | 5 -cleveland-mcgill-heer-bostock | 10 張, 70 個, 50 人, 0.05 | Heer & Bostock 2010 比例判斷 ／ 規格 ／ 380×380 像素；7 種判斷 × 10 張圖 = 70 個任務；每張 50 人；每次判斷 0.05 美元 |
+| Heer 2010 | 5 -cleveland-mcgill-heer-bostock | 186 名, 7.77, 42 秒 | Heer & Bostock 2010 成本 ／ 全部實驗 ／ 186 名受試者；花費 367.77 美元，同規模實驗室研究估計 2,190 美元；反應時間中位數 42 秒 |
+| Heer 2010 | 15 -pie-3d-area |  | 這跟 [Heer 與 Bostock 2010] 的發現一致：比較矩形面積時，正方形最難判斷，作者推測讀者是拿邊長來代替面積。 |
+| Borkin 2013 | 0 -design-series-intro |  | - 延伸：Borkin 2013／2016 的記憶度研究、Kosara & Haroz 2018 談「研究顯示」能信幾分 |
+| Borkin 2013 | 1 -click-remember-understand |  | 系列接下來會先讀 Borkin 2013 與 2016 兩篇記憶度論文的實驗細節，再談「研究顯示」這四個字能信幾分，然後才進入怎麼選圖。 |
+| Borkin 2013 | 1 -click-remember-understand |  | 談圖表記憶最常被引用的是 [Borkin 等人 2013 年的記憶度研究]。 |
+| Borkin 2013 | 2 -borkin-memorability |  | ** 研究團隊（[Borkin 等人 2013]）從政府與世界組織報告、新聞媒體、資訊圖表網站 Visual.ly、科學期刊爬了幾千張真實的圖，留下單一面板的圖建成圖庫。 |
+| Borkin 2013 | 2 -borkin-memorability |  | 」這句話常追溯到 Michelle Borkin 等人 2013 年發表在 IEEE 視覺化年會的論文〈[What Makes a Visualization Memorable?]〉。 |
+| Borkin 2013 | 2 -borkin-memorability | 1 秒 | 和 Borkin 2013 放在一起看，重疊的是物件和多顏色：這兩項讓圖在 1 秒內好認，也讓讀者把圖當成一張圖像，而不是一份資料。 |
+| Borkin 2013 | 2 -borkin-memorability | 1 秒, 2 秒 | 認得 ／ 再看到時知道看過 ／ 1 秒到 2 秒辨認測驗 ／ Borkin 2013；物件、色彩、少見圖型有利 |
+| Borkin 2013 | 2 -borkin-memorability | 5,693 張, 2,070 張, 410 張, 17 張, 261 人, 1 秒, 1.4 秒, 55%, 67.5%, 53.6%, 0.81 | Borkin 2013 ／ 爬 5,693 張，2,070 張單一面板，410 張目標圖（剔除 17 張長寬比過大） ／ MTurk 261 人，16–66 歲 ／ 1 秒，間隔 1.4 秒 ／ 辨認重複出現的圖 ／ 平均命中率 55%（場景照片 67.5%、人臉 53.6%）；兩半受試者排名相關 0.81 |
+| Kong 2019 | 1 -click-remember-understand |  | 有實驗故意讓標題和圖講不同的事（[Kong、Liu 與 Karahalios 2019]）。 |
+| Kong 2019 | 2 -borkin-memorability |  | [Kong、Liu 與 Karahalios 2019] 故意讓標題和圖講不同的事：例如圖強調美國軍費的金額一路上升，標題卻寫軍費佔 GDP 的比例在下降。 |
+| Kong 2019 | 2 -borkin-memorability |  | 後來的 Kong 2019 和 VisRecall 也都看到標題的影響力。 |
+| Kong 2019 | 24 -conclusion-titles |  | 隔年同一組研究者把偏差加大（[Kong、Liu 與 Karahalios 2019]）。 |
+| Ajani 2021 | 19 -focus-over-declutter |  | [Ajani 等人 2021 年的 Declutter and Focus]（[TVCG]）用的六張圖改編自 Cole Nussbaumer Knaflic 的《Storytelling with Data》，Knaflic 本人也是共同作者。 |
+| Ajani 2021 | 23 -color-decisions |  | [Ajani 等人 2021] 比較雜亂版、去雜訊版、去雜訊加聚焦版。 |
+| Arunkumar 2023 | 1 -click-remember-understand |  | 讀者會把一張圖當成「圖像」或「資訊」來記（[Arunkumar 等人 2023]）。 |
+| Arunkumar 2023 | 2 -borkin-memorability |  | [Arunkumar 等人 2023] 換了一個角度。 |
+| Franconeri 2021 | 19 -focus-over-declutter |  | [Franconeri 等人 2021 年的綜述]整理之後的結論是：去雜訊能不能讓人覺得比較好看，證據好壞參半；能不能讓人讀得更快更準，幾乎沒有證據。 |
+| Franconeri 2021 | 30 -annotation-legends |  | Franconeri 等人 2021 年的[資料視覺化溝通綜述]用一張示範圖說明這個成本。 |
+| Jiang 2025 | 23 -color-decisions | 18 人 | [Jiang 等人 2025 的 Hue-Man 研究]讓正常色覺者看模擬版、讓確診的色覺異常者看原版，再訪談 18 人。 |
+| Jiang 2025 | 31 -accessibility-beyond-alt |  | 很多人會用色盲模擬器檢查配色，但模擬器抓得到「顏色往哪個方向偏」，抓不到真實讀者讀圖時卡住的地方（[Jiang、Arunkumar 與 Bryan 2025]）。 |
+| Katsarava 2025 | 4 -task-before-form |  | ** 讀者要判斷趨勢時，[Katsarava 與 Gaschler 2025] 的實驗發現圖和表的正確率沒有顯著差別，但看圖的人答得較快，也比較有信心。 |
+| Katsarava 2025 | 4 -task-before-form |  | 看趨勢 ／ 折線，線尾標名稱 ／ 分組長條、原始表格 ／ 長條被讀成個別比較（Zacks & Tversky 1999）；表格較慢（Katsarava 2025） |
+| Katsarava 2025 | 12 -when-to-use-tables |  | ### Katsarava & Gaschler 2025：判斷走向，圖較快、較有把握 |
+| Kuo 2023 | 23 -color-decisions | 3.46%, 0.14% | [Kuo 等人 2023] 分析高雄國小到國一學生的色覺篩檢，男生紅綠色覺異常的比例是 3.46%，女生 0.14%。 |
+| Kuo 2023 | 31 -accessibility-beyond-alt | 30 人, 1 人 | 台灣男性大約每 30 人有 1 人分不清紅綠（[Kuo 等人 2023]），讀者以男性為主的技術文章，紅綠配色的圖幾乎一定有人讀不出來。 |
+| Saket 2019 | 4 -task-before-form |  | ** [Saket、Endert 與 Demiralp 2019] 比較表格、長條、折線、散佈圖、圓餅在十種任務上的表現。 |
+| Saket 2019 | 4 -task-before-form |  | 找異常 ／ 點圖或散佈圖 ／ 長表格 ／ 散佈圖找異常又準又快（Saket 2019）；長表格要逐列掃 |
+| Saket 2019 | 4 -task-before-form |  | 讀值：某一個是多少 ／ 表格，或在圖上直接標數字 ／ 沒標數字的折線 ／ 從折線讀單點精確值最吃虧（Saket 2019） |
+| Saket 2019 | 15 -pie-3d-area |  | [Saket、Endert 與 Demiralp 2019] 讓受試者用五種圖做十種任務，結果是看任務。 |
+| Saket 2019 | 15 -pie-3d-area |  | 部分占整體時圓餅、甜甜圈、長條一樣準 ／ :green-circle: 有實驗，而且多篇方向一致（Hill 2025、Bailey 與 Gleicher 2025、Saket 等人 2019）；Hill 的樣本小且都是同一個碩士班 |
+| Stokes 2022 | 24 -conclusion-titles |  | 圖只有一個明顯重點，你要讀者帶走它（報告、技術文章配圖） ／ 結論句：寫出變數、方向，最好有一個數字 ／ 「新版 API 的 p95 延遲從 420 降到 180 毫秒」 ／ Stokes 2022：趨勢放標題最常被帶走；Wanzer 2021：讀者較省力 |
+| Stokes 2022 | 24 -conclusion-titles |  | 描述趨勢的那一句放在標題時，最常出現在讀者寫下的重點裡；描述座標軸的那一句放在標題，很少被寫成重點（[Stokes 等人 2022]）。 |
+| Stokes 2022 | 30 -annotation-legends |  | 那個研究（Stokes 2022）量的是偏好排名，沒有量答題正確率。 |
+| Stokes 2022 | 30 -annotation-legends | 302 名, 9 張 | [Stokes 等人 2022] 請 302 名美國線上受試者看 9 張虛構的折線圖，每張圖的標題或標註寫了不同層次的內容，看完再寫下自己記住的重點。 |
+| Academy 2025 | 32 -misleading-chart-regulation |  | [Prosperi Academy（2025）] ／ 投資教學 app 廣告：帳戶餘額不斷往上跳的畫面與圖 ／ 業者說那是模擬資料，但廣告沒說清楚是虛構的；畫面裡只有賺錢的交易，沒有賠錢的 |
+| Alcaraz-Martínez 2024 | 31 -accessibility-beyond-alt | 12 位 | [Alcaraz-Martínez 等人 2024 年]請 12 位低視能者用兩種版本做同樣的讀圖任務。 |
+| Angerbauer 2022 | 23 -color-decisions | 60% | [Angerbauer 等人 2022] 把上千張視覺化論文的圖模擬成四種色覺異常，請群眾評分，約 60% 被評為可讀。 |
+| Arunkumar 2025 | 30 -annotation-legends |  | 測了正確率的是 [Arunkumar、Padilla 與 Bryan 2025]。 |
+| BDET 2020 | 13 -table-typesetting |  | - Li, N., Huang, J., Cheng, G., & Du, Z. (2020). [Research on the Influence of Information Alignment on the Performance of Human-Computer Interaction]. BDET 2020, ACM. |
+| BELIV 2018 | 3 -kosara-haroz-replication |  | - Kosara, R., & Haroz, S. (2018). [Skipping the Replication Crisis in Visualization: Threats to Study Validity and How to Address Them]. *BELIV 2018*（IEEE VIS workshop）,  |
+| BELIV 2024 | 3 -kosara-haroz-replication |  | - Besançon, L., Nosek, B. A., Haven, T., Meyer, M., Dunne, C., & Ghoniem, M. (2024). [Merits and Limits of Preregistration for Visualization Research]. *BELIV 2024*. |
+| BELIV 2024 | 3 -kosara-haroz-replication |  | - Isenberg, T. (2024). [The State of Reproducibility Stamps for Visualization Research Papers]. *BELIV 2024*.（談程式碼能否重現論文結果，與重做人類受試實驗是不同層次） |
+| Bae 2014 | 19 -focus-over-declutter |  | ** [Bae 與 Watson 2014 年]請受試者看一張有多層分組的圖，再用資料夾把自己看到的層級重建出來。 |
+| Bailey 2025 | 15 -pie-3d-area |  | [Bailey 與 Gleicher 2025] 比較圓餅和百分比堆疊長條，兩種圖型之間沒有顯著差異。 |
+| Bailey 2025 | 15 -pie-3d-area |  | 部分占整體時圓餅、甜甜圈、長條一樣準 ／ :green-circle: 有實驗，而且多篇方向一致（Hill 2025、Bailey 與 Gleicher 2025、Saket 等人 2019）；Hill 的樣本小且都是同一個碩士班 |
+| Baker 2018 | 26 -assertion-evidence-slides | 48 個 | [Baker 等人 2018 年的統合分析]整合了 48 個研究，比較「用 PowerPoint 教」和「傳統教法」。 |
+| Bateman 2010 | 3 -kosara-haroz-replication |  | ** Bateman 等人 2010 年的〈[Useful Junk?]〉發現加插畫的圖表比較好記。 |
+| Bateman 2010 | 3 -kosara-haroz-replication |  | **情境一：** 一篇設計文章寫「研究證明，加上插圖的圖表讓人記得更久」，連到 Bateman 2010。 |
+| Bateman 2010 | 3 -kosara-haroz-replication |  | 只有一個研究，可能是統計僥倖或做法造成的 ／ Bateman 2010「加插畫的圖表更好記」，別的團隊四次重做只部分成立；其中一次改成受試者自己用線上表單作答，描述與回憶的差異都不顯著 ／ 寫成「一個研究發現」，不寫成規則 |
+| Bearfield 2023 | 19 -focus-over-declutter |  | ** [Xiong Bearfield 等人 2023 年]請讀者看分組長條圖，寫下第一個想到的結論。 |
+| BitMEX 2019 | 32 -misleading-chart-regulation |  | [BitMEX（2019）] ／ 全國性報紙跨頁廣告：比特幣十年價格，縱軸用對數刻度 ／ 對數刻度本身是正當的畫法，但一般報紙讀者沒有專業知識、圖旁也沒解釋，會把 2017 年初約 1,000 美元衝到 14,000、到 2019 年初又跌回 4,000 的劇烈波動，讀成高點之後的溫和下滑 |
+| Bland 2024 | 26 -assertion-evidence-slides |  | [Bland 等人 2024] 照多媒體學習原則重做一所醫學院的藥理課投影片：用圖示和流程圖取代文字、相關比較放同一張、整套課程配色一致。 |
+| Buljan 2018 | 1 -click-remember-understand |  | - **理解**：克羅埃西亞一組研究者做了三個平行試驗，比較資訊圖表和文字版研究摘要（[Buljan 等人 2018]）。 |
+| Bullion 2017 | 32 -misleading-chart-regulation | 29.7% | [Direct Bullion（2017）] ／ 黃金商電視廣告：「2016 年漲 29.7%」，配一條一路向上的折線 ／ 29.7% 有資料支持，成立的是那條線：金價 7 月就見頂回落，線卻一直往上。 |
+| Burns 2021 | 15 -pie-3d-area |  | [Burns 等人 2021] 比較用重複圖示計數的版本和用幾何面積的版本，讀者擷取資訊和產生洞見的準確度整體沒有差異。 |
+| CAIB 2003 | 27 -tufte-powerpoint-columbia |  | CAIB 2003 ／ 用投影片取代技術報告；資訊在層級間流失 ／ 決策要有書面技術報告 |
+| Chapman 2019 | 1 -click-remember-understand |  | 一本外科期刊把新論文隨機分成三種推文方式（[Chapman 等人 2019]）。 |
+| Chintalapati 2022 | 31 -accessibility-beyond-alt | 31% | [Chintalapati 等人 2022 年]分析 HCI 論文裡約 3,400 則替代文字，只有 31% 提到主要趨勢或比較。 |
+| Chun 2020 | 30 -annotation-legends |  | Chun 2020 拿三家美國大報的三張新聞圖做線上實驗，[結論是直接標註沒有比圖例好]。 |
+| Crameri 2020 | 23 -color-decisions | 8% | 常見的「8%」是 [Crameri 等人 2020] 這類文章引用的全球估計，Kuo 等人在文中指出它接近白人男性的比例。 |
+| Datawrapper 2019 | 4 -task-before-form |  | 查自己那一列 ／ 可排序、可搜尋的表格 ／ 任何圖 ／ 讀者只看自己那一列（Datawrapper 2019） |
+| Davis 2024 | 4 -task-before-form |  | [Davis 等人 2024] 重做 Cleveland 與 McGill 的比較任務、替每個人分別估計，發現有些人的準確度排序和經典排序明顯不同。 |
+| Doumont 2005 | 27 -tufte-powerpoint-columbia |  | **[Doumont 2005]**（《Technical Communication》期刊）。 |
+| Enders 2008 | 13 -table-typesetting | 1,200 名 | Enders 2008 研究三（同上文） ／ 約 1,200 名澳洲成人看六種樣式，排出最好讀的 ／ 單色隔列斑馬紋最多人選第一，也最少人選最差；兩色交替意見分歧 |
+| Enders 2008 | 13 -table-typesetting | 15 秒, 8 題, 3 題 | [Enders 2008 研究二] ／ 每題限 15 秒、表格較長可能要捲動，比較素面、加線、斑馬紋 ／ 8 題裡 3 題斑馬紋正確率較高，其餘沒差 |
+| Enders 2008 | 13 -table-typesetting | 6 題, 1 題 | [Enders 2008 研究一] ／ 線上查表回答 6 題，不限時 ／ 正確率沒差；只有 1 題斑馬紋明顯較快；最多人偏好斑馬紋 |
+| Farkas 2006 | 27 -tufte-powerpoint-columbia |  | **[Farkas 2006]**（《Information Design Journal》）。 |
+| Garner 2011 | 26 -assertion-evidence-slides |  | [Garner 等人 2011]（研討會論文） ／ 55 對 56 ／ 約一半有圖，沒有動畫 ／ 申論題總分不顯著；隔週的選擇題，作者挑出三題合計才顯著 |
+| Garner 2013 | 26 -assertion-evidence-slides |  | [Garner 與 Alley 2013 年的論文]把兩種投影片並排定義： |
+| Garner 2013 | 26 -assertion-evidence-slides |  | 他們建議把時間花在照多媒體學習原則設計投影片，舉的例子正是 Garner 與 Alley 2013。 |
+| Garner 2013 | 26 -assertion-evidence-slides | 64%, 0.8, 0.9 | [Garner 與 Alley 2013]（期刊論文） ／ 51 對 59 ／ 64% 有圖，沒有動畫 ／ 申論題與一週多後的測驗，效果量都在 0.8 到 0.9（Cohen's d），依慣例算是大的差距 |
+| Gelman 2002 | 12 -when-to-use-tables |  | Gelman 等人 2002 建議，同時需要精確值和關係時，把數值當成標籤寫在圖上。 |
+| Gelman 2002 | 12 -when-to-use-tables |  | [Gelman 等人 2002 年的論文]轉述了 Meyer 等人 1999 年後續論文的看法：資料太小、題目沒有用到圖把資料組織起來的優勢，所以表格占了便宜。 |
+| Gelman 2011 | 12 -when-to-use-tables |  | ## Gelman 2011 是反諷，別引錯 |
+| Gillan 1994 | 19 -focus-over-declutter |  | 也有的發現刪掉刻度讓人算平均略快，刪掉其他元素反而變慢（Gillan 與 Richman 1994）。 |
+| Group 2005 | 27 -tufte-powerpoint-columbia |  | Return to Flight Task Group 2005（Tufte 轉引） ／ 決策理由只存在投影片和電子郵件裡 ／ 投影片可以用來報告，正式文件要另外寫 |
+| Harrison 2015 | 1 -click-remember-understand |  | 請受試者替資訊圖表的吸引力評分，讀者在 500 毫秒內就形成穩定的判斷，主要看色彩和視覺複雜度（[Harrison 等人 2015]）。 |
+| Harrower 2003 | 23 -color-decisions |  | ColorBrewer 自己也說明，它的色盲標示是依理論和一位紅綠色覺異常者的評估做的，作者希望有更完整的測試（[Harrower 與 Brewer 2003]）。 |
+| Healey 2012 | 19 -focus-over-declutter |  | ** [Healey 與 Enns 2012 年的綜述]整理：在一大群元素裡，只靠一個特徵（顏色不同、大小不同）就分得出的目標，約 200–250 毫秒內就能找到。 |
+| Hill 2025 | 15 -pie-3d-area |  | [Hill 與 Imokhai 2025] 給受試者看兩個大小不同的圖形，問「A 是 100，B 是多少」，再從答案推回他們用的是高度還是面積。 |
+| Hill 2025 | 15 -pie-3d-area |  | 排序或比較接近的值時長條較好 ／ :green-circle: 有實驗（Hill 2025，作者說與更早的排序研究一致） |
+| Hill 2025 | 15 -pie-3d-area |  | 部分占整體時圓餅、甜甜圈、長條一樣準 ／ :green-circle: 有實驗，而且多篇方向一致（Hill 2025、Bailey 與 Gleicher 2025、Saket 等人 2019）；Hill 的樣本小且都是同一個碩士班 |
+| Hill 2025 | 15 -pie-3d-area |  | 面積與人形圖示有一半讀者看高度 ／ :green-circle: 有實驗（Hill 與 Imokhai 2025），目前只有這一篇 |
+| Hill 2025 | 15 -pie-3d-area | 3 個 | Hill 2025 發現，問「A 和 B 哪塊比較大」而兩塊只差不到 3 個百分點時，讀者用長條答得明顯比圓餅和甜甜圈精確。 |
+| Hill 2025 | 15 -pie-3d-area | 42 名 | [Hill 2025〈Are pie charts evil?〉]找了 42 名商業分析碩士生，用眼動儀記錄他們讀長條、圓餅、甜甜圈。 |
+| Inbar 2007 | 19 -focus-over-declutter |  | 同一篇綜述轉引的研究裡，有的發現受試者反而偏好比較不極簡的版本（Inbar 等人 2007）。 |
+| Ji 2024 | 13 -table-typesetting |  | [Ji、Perin、Nacenta 2024] ／ 實驗室眼動追蹤，四種任務 ／ 查單一格的值、比較兩列的比例差，斑馬紋都較快，幅度約一成；找最大值沒幫助 |
+| Kahn 2026 | 31 -accessibility-beyond-alt |  | [Kahn 等人 2026 年的 MATCHA] 請螢幕閱讀器使用者（自認低視能或神經多樣，不是全盲）讀 AI 產生的圖表摘要再答題。 |
+| Kaplan 2011 | 27 -tufte-powerpoint-columbia |  | **[Kaplan 2011]**（《Organization Science》）。 |
+| Kim 2018 | 4 -task-before-form |  | ** [Kim 與 Heer 2018] 發現，用顏色區分類別的散佈圖，比較個別資料點時表現好；類別一多、要比較各類平均時就表現差。 |
+| Kim 2018 | 4 -task-before-form |  | 看整體：各類平均或分布 ／ 先算好平均再畫，或每類一小張圖 ／ 類別很多、只靠顏色區分的散佈圖 ／ 類別一多，讀者看不出各類平均（Kim & Heer 2018） |
+| Kim 2021 | 24 -conclusion-titles |  | 你要講的重點在圖上不顯眼 ／ 先改圖：裁切範圍、加強調色、加標註，讓它變顯眼，再寫結論 ／ 把 2009 年的小凹陷放大成主角，再寫「2009 年遊客數下滑」 ／ Kim 2021：說明文字講不顯眼的特徵，讀者會照圖 |
+| Kim 2021 | 24 -conclusion-titles |  | 另一個實驗的結果方向不同（[Kim、Setlur 與 Agrawala 2021]）。 |
+| Kim 2021 | 24 -conclusion-titles |  | 結論需要圖外資訊（原因、政策、預測） ／ 標題只寫圖上看得到的；原因放副標或內文，並標出處 ／ 主標「B 方案 3 月起加速」，副標「同月推出學生價（見內文）」 ／ Kim 2021：補背景會加強說明文字的效果，所以更要說清楚哪些是圖外資訊 |
+| Kim 2021 | 24 -conclusion-titles |  | 讀者是來查數字的（儀表板、對照表、附錄） ／ 主題名詞 ／ 「各縣市 2026 年每月用電量」 ／ 查值不需要引導；Kim 2021 也發現只描述座標軸的文字不影響讀者帶走的重點 |
+| Kim 2023 | 1 -click-remember-understand |  | 有資料重點、資料標籤和文字圖例的縮圖，較能吸引讀者點開（[Kim 等人 2023]）。 |
+| Kong 2018 | 24 -conclusion-titles |  | Kong 等人 2018 年的實驗挑了兩張爭議題材的圖：各國接收敘利亞難民的人數與占人口比例、美國五十年來的國防預算。 |
+| Kong 2018 | 24 -conclusion-titles |  | 」 ／ Kong 2018、2019 的設計建議；未經實驗 |
+| Kong 2018 | 24 -conclusion-titles | 200 人 | 圖上有兩個方向相反的事實（兩個變數、兩個指標） ／ 結論句把兩邊都寫進去；寫不下就用主標寫一邊、副標寫另一邊 ／ 「A 仍領先，B 八個月追到只差 200 人」 ／ Kong 2018：只挑一邊的標題會帶偏讀者 |
+| Kosara 2016 | 15 -pie-3d-area |  | [Kosara 與 Skau 2016] 測了資訊圖表上常見的四種變形：把一塊拉出來（爆開）、把一塊的半徑放大、壓成橢圓、裁成方形。 |
+| Kosara 2016 | 15 -pie-3d-area |  | 爆開、壓扁、方形圓餅會增加誤差 ／ :green-circle: 有實驗（Kosara 與 Skau 2016），作者說他們用的變形幅度不大，實際效果可能更強 |
+| Kosara 2018 | 0 -design-series-intro |  | - 延伸：Borkin 2013／2016 的記憶度研究、Kosara & Haroz 2018 談「研究顯示」能信幾分 |
+| Kwon 2021 | 24 -conclusion-titles |  | 結果最後幾天還在加速的疫情，看起來反而在趨緩（[Kwon 等人 2021]）。 |
+| Lee 2026 | 19 -focus-over-declutter |  | Mairena 等人量到顏色最不醒目、模糊最醒目；[Lee 等人 2026 年]卻量到色相和面積的跳出率最高，並建議要讓東西跳出來時優先用色相，而不是明度或飽和度。 |
+| Li 2018 | 2 -borkin-memorability |  | 俄亥俄州立大學的研究者用同一套記憶遊戲，測科學論文裡的 3D 模擬、醫學影像這類圖（[Li & Chen 2018]）。 |
+| Li 2018 | 2 -borkin-memorability | 50 張, 228 張, 677 人, 1 秒, 0.69 | Li & Chen 2018 ／ Borkin 圖庫 50 張＋科學視覺化 228 張 ／ MTurk 677 人 ／ 1 秒 ／ 同 2013 ／ 與 Borkin 排名相關 0.69；顏色多、雜亂的科學圖較難記 |
+| Li 2020 | 13 -table-typesetting | 16 名 | 找得到的直接實驗只有一個：[Li 等人 2020 年]在中國國防科技大學做的介面研究，受試者是 16 名男性。 |
+| Li 2025 | 30 -annotation-legends |  | [Li 等人 2025] 發現，圖上寫出的資料事實如果符合讀者原本的立場，會加深確認偏誤。 |
+| Lim 2026 | 24 -conclusion-titles |  | ** Lim 2026 是短論文，標題字數和語氣沒有拆開操弄，只能當方向參考。 |
+| Lim 2026 | 24 -conclusion-titles | 50 張 | 2026 年一篇短論文用《紐約時報》和《華爾街日報》的 50 張新聞折線圖做測試（[Lim 等人 2026]）。 |
+| Lin 2013 | 23 -color-decisions |  | [Lin 等人 2013] 請受試者讀長條圖、比較各類大小，類別是水果蔬菜或品牌、飲料。 |
+| Liu 2018 | 23 -color-decisions |  | [Liu 與 Heer 2018] 請受試者比較色階上三個顏色，判斷哪一個和參考色的數值比較近。 |
+| Lohse 1993 | 30 -annotation-legends |  | 綜述轉引 Lohse 1993 的實驗：資料直接標註時，受試者答題比對照圖例時更快也更準。 |
+| Mackinlay 1986 | 0 -design-series-intro |  | - 延伸：Mackinlay 1986 APT、Wilke《Fundamentals of Data Visualization》、Datawrapper 與 Flourish、消失的圖表團隊 |
+| Mamedica 2026 | 32 -misleading-chart-regulation |  | [Mamedica（2026）] ／ 醫療大麻診所官網：「第二年平均診所費」長條圖，自家 £0、對手數百英鎊 ／ 其中一個 £0 方案只限學生、退伍軍人或領補助的人申請；第一年費用和附加服務不同卻沒說；圖沒有寫資料來源與算法，消費者無法自己查核 |
+| Mayer 2024 | 30 -annotation-legends | 9 個, 0.82 | Richard Mayer 2024 年的回顧整理了自己實驗室 9 個實驗，[中位數效果量 d=0.82]，在他列的原則裡屬於大的。 |
+| McGill 1984 | 5 -cleveland-mcgill-heer-bostock |  | 這條規則出自兩位貝爾實驗室統計學家 William Cleveland 與 Robert McGill，1984 年刊在《美國統計學會期刊》（JASA）的論文〈[Graphical Perception]〉。 |
+| Meyer 1997 | 12 -when-to-use-tables |  | ### Meyer 1997：五種任務，表格都比較快 |
+| Meyer 1997 | 12 -when-to-use-tables |  | 作者直說，這個結果和 Meyer 1997 等「表格較好或沒差別」的研究不相容。 |
+| Meyer 1999 | 12 -when-to-use-tables |  | [Gelman 等人 2002 年的論文]轉述了 Meyer 等人 1999 年後續論文的看法：資料太小、題目沒有用到圖把資料組織起來的優勢，所以表格占了便宜。 |
+| OZCHI 2007 | 13 -table-typesetting |  | - Enders, J. (2008). [Zebra Striping: Does it Really Help?] *A List Apart*.（同一研究的論文版發表於 OZCHI 2007） |
+| Quadri 2022 | 4 -task-before-form |  | ** [Quadri 與 Rosen 2022] 整理 1980 年以來依任務分類的感知研究，寫得很直接：沒有一種視覺化適合所有情況。 |
+| Reda 2021 | 23 -color-decisions |  | [Reda 與 Szafir 2021] 測的是另一種任務：四張色彩圖裡有一張來自不同的資料模型，請受試者把它找出來。 |
+| Remshard 2023 | 13 -table-typesetting |  | Remshard 與 Queenborough 2023 年把各家準則整理成檢查表，再去數生態與演化期刊實際刊出的表格。 |
+| Schloss 2025 | 23 -color-decisions |  | 讀者預設「深色＝多」：[Schloss 2025 的綜述]整理的實驗中，圖例寫「越深代表越多」時，讀者判斷得比較快。 |
+| Schoenlein 2026 | 23 -color-decisions |  | [Schoenlein 等人 2026] 整理先前的實驗指出，這背後還有「越不透明＝越多」的預期，而背景決定哪一端看起來比較不透明。 |
+| Schroeder 2018 | 30 -annotation-legends |  | 數字來自同一個實驗室，可能偏高；獨立的統合分析（Schroeder & Cenkci 2018，原文付費，只讀到摘要）方向相同。 |
+| Schwabish 2020 | 13 -table-typesetting |  | 做表格的建議，網路上最常被轉貼的是經濟學家 Jonathan Schwabish 2020 年的〈[Ten Guidelines for Better Tables]〉。 |
+| Sharif 2021 | 31 -accessibility-beyond-alt |  | 站內那篇整理過 [Sharif 等人 2021 年]的實驗：圖有附資料表時，螢幕閱讀器使用者的答題正確率高很多，代價是花比較多時間。 |
+| Shibuya 2022 | 1 -click-remember-understand |  | 比較台灣各區的分析發現，口罩地圖用得多的區域，搶購減少（[Shibuya 等人 2022]）。 |
+| Siegrist 1996 | 15 -pie-3d-area |  | 3D 圓餅較不準 ／ :green-circle: 有實驗，但本文是經 Saket 等人轉述 Siegrist 1996 |
+| Siegrist 1996 | 15 -pie-3d-area |  | Saket 等人在論文裡轉述了 Siegrist 1996 的實驗：3D 長條跟平面長條的準確度沒有顯著差異，只是比較慢。 |
+| Skau 2016 | 15 -pie-3d-area |  | [Skau 與 Kosara 2016] 把圓餅拆開：只留弧長、只留角度、只留面積，各做成一種圖讓線上受試者讀數值。 |
+| Skau 2016 | 15 -pie-3d-area |  | 讀圓餅不主要靠角度；甜甜圈和圓餅一樣準 ／ :green-circle: 有實驗（Skau 與 Kosara 2016，線上受試者） |
+| Statistics 2012 | 30 -annotation-legends |  | - Simply Statistics (2012). [Interview with Amanda Cox, Graphics Editor at the New York Times]. *Simply Statistics*. |
+| Szafir 2018 | 23 -color-decisions | 461 人 | [Szafir 2018] 用 461 人量到，能察覺的最小色差大致和標記粗細成反比。 |
+| Togetter 2021 | 4 -task-before-form |  | - Togetter (2021). [「見やすくなった」「なにもわからん」政府が出すポンチ絵を「わかりやすく」手直しした資料へ賛否両論]。 |
+| Togetter 2021 | 4 -task-before-form |  | 反對的一方指出，行政文件的首要目標是不留誤解空間，刪掉的字對某些讀者有利害關係（[Togetter 2021]、[はてな 2023]）。 |
+| Trypke 2023 | 26 -assertion-evidence-slides | 63 個 | [Trypke 等人 2023 年的文獻回顧]整理了 63 個研究。 |
+| Tseng 2023 | 23 -color-decisions |  | [Tseng 等人 2023 年的實驗]請受試者在彩色散佈圖裡找出平均值最高的一類，類別數從 2 類到 10 類。 |
+| Tufte 1983 | 19 -focus-over-declutter |  | 「刪掉不承載資料的東西」最有名的版本來自 Edward Tufte 1983 年的 [The Visual Display of Quantitative Information]。 |
+| Tufte 2006 | 27 -tufte-powerpoint-columbia |  | Tufte 2006 ／ PowerPoint 這個工具與它的認知風格 ／ 幾乎所有工程與科學溝通都改用文書軟體 |
+| VisRecall 2022 | 2 -borkin-memorability | 200 張, 305 人, 10 秒, 20 秒, 83%, 49%, 66% | VisRecall 2022 ／ MASSVIS 200 張（排除資訊圖表） ／ MTurk 305 人 ／ 10 秒與 20 秒 ／ 辨認＋五類選擇題 ／ 辨認 83%、答對 49%；標題題 66% |
+| VisRecall 2022 | 2 -borkin-memorability | 83%, 49% | 看得懂 ／ 答得出趨勢、極值、數值 ／ 有標準答案的題目 ／ VisRecall 2022；認得 83%，答對 49% |
+| Wall 2025 | 30 -annotation-legends |  | - Li, Davidson, Xiong Bearfield, & Wall (2025). [Confirmation Bias: The Double-Edged Sword of Data Facts in Visual Data Communication]. CHI 2025. |
+| Wang 2022 | 2 -borkin-memorability |  | 斯圖加特大學的 [VisRecall]（Wang 等人 2022）把「回想」改成考題。 |
+| Wanzer 2021 | 24 -conclusion-titles |  | 圖只有一個明顯重點，你要讀者帶走它（報告、技術文章配圖） ／ 結論句：寫出變數、方向，最好有一個數字 ／ 「新版 API 的 p95 延遲從 420 降到 180 毫秒」 ／ Stokes 2022：趨勢放標題最常被帶走；Wanzer 2021：讀者較省力 |
+| Wanzer 2021 | 24 -conclusion-titles | 238 人 | 一項 238 人的線上實驗直接比較了兩種標題（[Wanzer 等人 2021]）。 |
+| Wiederich 2024 | 15 -pie-3d-area |  | 近年 [Wiederich 與 VanderPlas 2024] 測可旋轉的 3D 長條與 3D 列印長條，也沒有發現顯著較差，但他們沒有測報告常見的固定視角 3D 圖。 |
+| Wolfe 2012 | 26 -assertion-evidence-slides | 9.8, 9.2, 3.5 | [Wolfe、Alley 與 Garner 2012]（研討會論文） ／ 48 對 52 ／ 講 MRI 的每張都放了和 assertion–evidence 組同樣設計的圖，條列逐條出現 ／ 申論題 9.8 對 9.2 分（滿分 23.5），不顯著 |
+| Wu 2023 | 31 -accessibility-beyond-alt |  | - Kuo, Tsao, & Wu (2023). [Prevalence of Congenital Color Vision Deficiency in Southern Taiwan]. International Journal of Molecular Sciences. |
+| Zacks 1998 | 15 -pie-3d-area |  | 3D 長條代價不大 ／ :green-circle: 有實驗（Zacks 等人 1998）；近年新研究沒測固定視角 |
+| Zacks 1998 | 15 -pie-3d-area |  | [Zacks 等人 1998] 發現加上透視深度確實降低準確度，但讓讀者稍等片刻再作答，差距就縮小了。 |
+| Zacks 1999 | 4 -task-before-form |  | [Zacks 與 Tversky 1999] 的實驗發現，同樣兩個數字，畫成折線，讀者會描述成趨勢（「隨著 X 增加，Y 下降」）；畫成長條，讀者會描述成比較（「A 比 B 大」）。 |
+| Zacks 1999 | 4 -task-before-form |  | 看趨勢 ／ 折線，線尾標名稱 ／ 分組長條、原始表格 ／ 長條被讀成個別比較（Zacks & Tversky 1999）；表格較慢（Katsarava 2025） |
