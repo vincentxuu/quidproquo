@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-10",
+  "signals": 26,
+  "referenceItems": 526,
+  "recheck": [
+    "sig-026"
+  ],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "juya",
+        "the-neuron",
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI 与 Moonshot 为 ChatGPT 推出暴力风险干预措施",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Google Quantum AI 与 MIT 达成量子计算机部署协议",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends",
+        "the-decoder"
+      ],
+      "title": "German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a \"nine-figure sum\" to form new division Black Forest Labs Robotics (Joel Khalili/Wired)",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "Tacit Labs, which aims to enable autonomous \"zero-person biotech\" drug development pipelines using AI agents, raised a $48M Series A led by Sequoia and a16z (Morgan Chittum/Fortune)",
+      "url": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "AI 早报 2026-12-10 视频版 ： YouTube ｜ 哔哩哔哩 概览 要闻 Google 启动 Google AI Ultra 第三方编程工具接入试点",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "Google 宣布升级 Gemini Notebook 聊天功能",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "OpenAI 发布 ChatGPT 和 Codex 查询能耗报告",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "Claude Fable 5.2 辅助发现矮行星候选体 TESS TNO-2",
+      "url": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+      "feeds": [
+        "juya",
+        "ithome-ai"
+      ],
+      "title": "Arena 推出 Arena 3D Leaderboard",
+      "url": "https://arena.ai/blog/introducing-the-arena-3d-leaderboard"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends"
+      ],
+      "title": "亚马逊推出 Amazon Selling Partner plugin beta",
+      "url": "https://aws.amazon.com/cn/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "Google 推出 5-Day AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"reluctant businessman\" (Billy Perrigo/Time)",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Conduct, founded by ex-Palantir execs to use AI to map and analyze legacy enterprise software architectures, raised $100M led by Iconiq at a $1.35B valuation (Jagmeet Singh/TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "OpenAI and Anthropic each commit $100M to anchor the $240M San Francisco Housing Catalyst Fund, aiming to boost construction, as the AI boom fuels a rent surge (Jim Carlton/Wall Street Journal)",
+      "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?st=NMUzQF&reflink=desktopwebshare_permalink"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "A look at the history of the NSA and encryption after the agency's AI warnings; companies should look past NSA advice to the options cryptographers trust most (Christopher Soghoian)",
+      "url": "https://soghoian.net/"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends"
+      ],
+      "title": "warned of possible material fines",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends"
+      ],
+      "title": "topped Apple's 2026 list",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Claude Explore lets you browse artifacts your colleagues shared and remix one, like a teammate's task tracker, into your own version (beta on web and desktop).",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "Whalesync Workflows",
+      "url": "https://www.producthunt.com/products/whalesync?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Hugging Face",
+      "url": "https://huggingface.co/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=watch-aws-installs-an-ai-chip-every-14-seconds"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "drew new scrutiny",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-wants-your-ai-setup-to-travel"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "asked courts to dismiss",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-wants-your-ai-setup-to-travel"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "proposed an AI pause",
+      "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-wants-your-ai-setup-to-travel"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "geeknews"
+      ],
+      "title": "WorkOS Atlas",
+      "url": "https://workos.com/atlas?utm_source=tldrai&utm_medium=newsletter&utm_campaign=q42026"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Former iOS Soul Designer Is Re-inventing the Phone for AI",
+      "url": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Previously paying the 'Apple Tax' when buying a Mac, now avoiding the 'AI Tax'",
+      "url": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-decoder"
+      ],
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-decoder"
+      ],
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-decoder"
+      ],
+      "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+      "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-decoder"
+      ],
+      "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+      "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-decoder"
+      ],
+      "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-decoder"
+      ],
+      "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+      "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/"
+    }
+  ],
+  "noHits": [
+    "sig-001",
+    "sig-002",
+    "sig-003",
+    "sig-007",
+    "sig-008",
+    "sig-010",
+    "sig-011",
+    "sig-012",
+    "sig-013",
+    "sig-014",
+    "sig-016",
+    "sig-017",
+    "sig-018",
+    "sig-019",
+    "sig-020",
+    "sig-023",
+    "sig-024",
+    "sig-025",
+    "sig-026"
+  ],
+  "regionItems": {
+    "china": 116,
+    "taiwan": 30,
+    "japan": 22,
+    "us": 136,
+    "global": 50,
+    "middle-east": 16,
+    "europe": 61,
+    "india": 83,
+    "korea": 12
+  },
+  "regionMatchedItems": {
+    "china": 16,
+    "taiwan": 2,
+    "us": 32,
+    "global": 5,
+    "middle-east": 1,
+    "europe": 2,
+    "india": 8
+  },
+  "regionCoveredSignals": {
+    "us": 4,
+    "global": 4,
+    "india": 1,
+    "china": 3,
+    "europe": 2
+  }
+}
