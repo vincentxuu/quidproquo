@@ -137,29 +137,10 @@ Long-context 評測通常在選證據時就把問題給你（先知道要找什�
 - **行動力落差**：結構化記憶路線「狀態答對」的成對數遠多於「狀態+行動都對」——留住事實和留住決策規則是兩回事。
 - **作者自測，尚未外部複現**：160 對／split、56 核 bootstrap 區間有揭露；合成軌跡的單一事件差異是否代表真實多事件糾纏的狀態變化，尚未驗證。
 
-```diagram
-title: 先決定留什麼 vs 事後才檢索：資訊特權差多少
-desc: CATCH-Compose source-native 分割的 PCS 範圍：被迫在探針揭曉前 commit 內容的路線 0–26.3%，事後可檢索原始歷史的路線 81.3–98.8%
-caption: 依論文摘要數字整理。PCS 要求反事實成對的兩邊狀態與行動全對；兩條路線屬不同存取包絡，差距含資訊特權差異。
----
-<svg viewBox="0 0 640 250">
-  <text class="dg-small" x="200" y="24" dominant-baseline="central">PCS（%）</text>
-  <line class="dg-grid" x1="370" y1="44" x2="370" y2="200"/>
-  <line class="dg-grid" x1="540" y1="44" x2="540" y2="200"/>
-  <text class="dg-small" x="200" y="220" text-anchor="middle" dominant-baseline="central">0</text>
-  <text class="dg-small" x="370" y="220" text-anchor="middle" dominant-baseline="central">50</text>
-  <text class="dg-small" x="540" y="220" text-anchor="middle" dominant-baseline="central">100</text>
-
-  <rect class="dg-bar dg-bar--soft" x="200" y="64" width="89" height="32"/>
-  <rect class="dg-bar dg-c-accent" x="476" y="124" width="60" height="32"/>
-  <line class="dg-axis" x1="200" y1="44" x2="200" y2="200"/>
-
-  <text class="dg-sub" x="184" y="80" text-anchor="end" dominant-baseline="central">探針前 commit</text>
-  <text class="dg-label dg-text--accent" x="184" y="140" text-anchor="end" dominant-baseline="central">探針後檢索</text>
-  <text class="dg-sub" x="301" y="80" dominant-baseline="central">0–26.3%</text>
-  <text class="dg-label dg-text--accent" x="548" y="140" dominant-baseline="central">81.3–98.8%</text>
-</svg>
-```
+<figure>
+<img src="/images/posts/2026-12-10-ai-agent-arxiv-digest/catch-containers.svg" alt="CATCH 存取時機對照圖。兩個同尺寸的 16K 上下文容器：探針前 commit（問題還沒揭曉就要先決定留什麼）的容器幾乎是空的，PCS 範圍 0 到 26.3%，紅虛線是範圍上限；探針後檢索（揭曉後可撈原始歷史）的容器幾乎填滿，PCS 範圍 81.3% 到 98.8%，綠虛線是範圍下限。填滿高度為示意，差距混有資訊特權差異，不是同資源排行榜。" width="960" height="620">
+<figcaption>先決定留什麼（左）vs 事後才檢索（右）：兩條路線不在同一存取特權下。依 CATCH-Compose（source-native）數字整理，此圖依資訊圖表設計判斷（同尺寸容器填滿量）重新繪製。</figcaption>
+</figure>
 
 ### Reviewer 一句話評
 

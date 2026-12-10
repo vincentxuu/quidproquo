@@ -7,3 +7,5 @@
 - toolDegradation：Semantic Scholar API 全程回 429（curl 與 Groundlane 皆然），venue／citationCount 未取得，文章照實標示；arXiv API 與官方 HTML 正常。
 - 圖解：1 張長條圖（CATCH 兩種存取包絡的 PCS 範圍），中英同座標；diagram-preview 中英皆 ✓。
 - check:references 全站 0 error（本支兩檔無 WARN）；check:tw 0 blocking；series-order、lang-parity、diagram-text 全過。
+
+- 補記（2026-12-11）：CATCH 圖改依 infographic-design 判斷重繪——同尺寸 16K 容器填滿量表達 PCS 範圍，取代原方框長條 diagram；圖檔在 public/images/posts/2026-12-10-ai-agent-arxiv-digest/（中英各一版）。

@@ -137,29 +137,10 @@ Long-context evaluations usually reveal the question before evidence selection (
 - **The actionability gap**: structured-memory routes recover far more state-correct pairs than state-and-action-correct pairs — keeping facts and keeping the decision rule are different things.
 - **Author-run, not yet externally replicated**: 160 pairs per split with frozen 56-core bootstrap intervals are disclosed; whether single-event counterfactual differences represent real multi-event entangled state changes remains unverified.
 
-```diagram
-title: Commit before vs retrieve after: how much is information privilege
-desc: PCS ranges on the CATCH-Compose source-native split: routes forced to commit content before the probe is revealed score 0-26.3%, routes that can retrieve raw history after the probe score 81.3-98.8%
-caption: From the paper's abstract numbers. PCS requires both variants' state and action correct; the two groups sit in different access envelopes, so the gap includes information-privilege differences.
----
-<svg viewBox="0 0 640 250">
-  <text class="dg-small" x="200" y="24" dominant-baseline="central">PCS (%)</text>
-  <line class="dg-grid" x1="370" y1="44" x2="370" y2="200"/>
-  <line class="dg-grid" x1="540" y1="44" x2="540" y2="200"/>
-  <text class="dg-small" x="200" y="220" text-anchor="middle" dominant-baseline="central">0</text>
-  <text class="dg-small" x="370" y="220" text-anchor="middle" dominant-baseline="central">50</text>
-  <text class="dg-small" x="540" y="220" text-anchor="middle" dominant-baseline="central">100</text>
-
-  <rect class="dg-bar dg-bar--soft" x="200" y="64" width="89" height="32"/>
-  <rect class="dg-bar dg-c-accent" x="476" y="124" width="60" height="32"/>
-  <line class="dg-axis" x1="200" y1="44" x2="200" y2="200"/>
-
-  <text class="dg-sub" x="184" y="80" text-anchor="end" dominant-baseline="central">Pre-probe commit</text>
-  <text class="dg-label dg-text--accent" x="184" y="140" text-anchor="end" dominant-baseline="central">Post-probe retrieval</text>
-  <text class="dg-sub" x="301" y="80" dominant-baseline="central">0–26.3%</text>
-  <text class="dg-label dg-text--accent" x="548" y="140" dominant-baseline="central">81.3–98.8%</text>
-</svg>
-```
+<figure>
+<img src="/images/posts/2026-12-10-ai-agent-arxiv-digest/catch-containers-en.svg" alt="CATCH access-timing comparison. Two identical 16K context containers: the pre-probe commit container (decide what to keep before the question is revealed) is almost empty, PCS range 0 to 26.3% with the red dashed line at the upper bound; the post-probe retrieval container (fetch raw history after the probe) is almost full, PCS range 81.3% to 98.8% with the green dashed line at the lower bound. Fill heights are illustrative; the gap mixes information-privilege differences and is not a shared-resource ranking." width="960" height="620">
+<figcaption>Commit before (left) vs retrieve after (right): the two routes do not operate under the same access privilege. From CATCH-Compose (source-native) figures; redrawn following infographic-design judgment (same-size containers, fill level as value).</figcaption>
+</figure>
 
 ### Reviewer one-liner
 

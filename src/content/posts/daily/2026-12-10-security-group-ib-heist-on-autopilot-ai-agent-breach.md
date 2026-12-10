@@ -42,38 +42,10 @@ Group-IB 今天發布《Heist on Autopilot》，並在官方部落格放出個�
 
 同一個操作者的基礎設施還在準備下一批目標：針對中亞一家線上微貸款平台的 WordPress 主題供應鏈包（內含 PHP webshell 和六種封包變體）、釘住南美與東南亞金融域名的 hosts 檔、以及一支用被害組織自己的付款閘道、走南亞支付軌道的出金主控台。10 月 10 日與 29 日的第三方濫用通報顯示，攻擊者的 IP 已在掃描這些目標。
 
-```diagram
-title: 一個 agent 的 54 小時：從模板注入到 1,560 萬筆記錄
-desc: CyberStrikeAI agent 在一家南美金融機構的路徑：未授權 Razor 模板注入進入 documents-render-pdf pod，用 PDF 渲染服務夾帶命令輸出，再轉向 AD 攻擊與 SQL linked server 擴散，最後觸及 1,560 萬筆財務記錄
-caption: 依 Group-IB 2026-12-10 個案重建整理；個案受害機構未具名，攻擊鏈為操作者伺服器上回收的工作筆記與檔案。
----
-<svg viewBox="0 0 640 420">
-  <path class="dg-line" d="M320 72V96" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M320 152V176" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M320 232V256" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M320 312V336" marker-end="url(#arrow)"/>
-
-  <rect class="dg-box dg-box--accent" x="130" y="16" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="35" text-anchor="middle" dominant-baseline="central">未授權 Razor 模板注入</text>
-  <text class="dg-sub" x="320" y="55" text-anchor="middle" dominant-baseline="central">documents-render-pdf pod（K8s）</text>
-
-  <rect class="dg-box" x="130" y="96" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="115" text-anchor="middle" dominant-baseline="central">PDF 渲染服務夾帶命令輸出</text>
-  <text class="dg-sub" x="320" y="135" text-anchor="middle" dominant-baseline="central">回收 600 份 PDF、131 份錯誤回應</text>
-
-  <rect class="dg-box" x="130" y="176" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="195" text-anchor="middle" dominant-baseline="central">Active Directory 全套攻擊</text>
-  <text class="dg-sub" x="320" y="215" text-anchor="middle" dominant-baseline="central">AS-REP roasting、ESC17 證書、NTLM relay</text>
-
-  <rect class="dg-box" x="130" y="256" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="275" text-anchor="middle" dominant-baseline="central">SQL linked server 橫向擴散</text>
-  <text class="dg-sub" x="320" y="295" text-anchor="middle" dominant-baseline="central">db_owner → 16 台 linked server、xp_cmdshell</text>
-
-  <rect class="dg-box" x="130" y="336" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="355" text-anchor="middle" dominant-baseline="central">觸及 1,560 萬筆財務記錄</text>
-  <text class="dg-sub" x="320" y="375" text-anchor="middle" dominant-baseline="central">付款、稅務、客戶與信用資料表</text>
-</svg>
-```
+<figure>
+<img src="/images/posts/2026-12-10-security-group-ib-heist-on-autopilot/attack-chain.svg" alt="攻擊鏈剖面圖。紅色箭頭從上往下穿透四層系統：應用入口 documents-render-pdf pod 以模板注入進入，身份與憑證層的 Active Directory 被轉向（ESC17 證書），資料存取層的 SQL linked servers 被擴散（xp_cmdshell），最後抵達核心資料層，觸及 1,560 萬筆付款、稅務、客戶與信用記錄。時間線從 10/31 19:03 UTC 到 11/03 01:10，約 54 小時。" width="960" height="620">
+<figcaption>攻擊鏈剖面：紅箭頭是 agent 的穿透路徑，編號是攻擊步驟；層名是被穿透的系統。依 Group-IB 個案重建，此圖依資訊圖表設計判斷（先定問題、剖面穿透）重新繪製。</figcaption>
+</figure>
 
 ## 防禦做法
 

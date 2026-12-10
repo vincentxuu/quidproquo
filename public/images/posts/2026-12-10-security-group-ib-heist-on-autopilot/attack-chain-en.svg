@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+<defs>
+<pattern id="h1" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16 L16 0" stroke="#a39a86" stroke-width="1.6"/></pattern>
+<pattern id="h2" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 16 L16 0" stroke="#948c76" stroke-width="1.6"/></pattern>
+<pattern id="h3" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 14 L14 0" stroke="#857e69" stroke-width="1.8"/></pattern>
+<pattern id="h4" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 12 L12 0" stroke="#6f6855" stroke-width="2"/></pattern>
+</defs>
+<style>
+  .t{font-family:"Noto Sans TC","PingFang TC",sans-serif;fill:#1a1a1a}
+  .small{font-size:18px}.lab{font-size:21px;font-weight:700}.big{font-size:31px;font-weight:800}
+</style>
+<rect width="960" height="620" fill="#fbfaf7"/>
+<text class="t big" x="480" y="50" text-anchor="middle">54 hours, straight through to the deepest layer</text>
+<text class="t small" x="572" y="104" text-anchor="middle" fill="#5a5548">Starts Oct 31, 19:03 UTC</text>
+<!-- strata with wavy boundaries -->
+<path d="M90 150 C240 140 360 160 520 150 C680 140 780 158 870 150 L870 232 C720 242 600 222 450 232 C300 242 180 224 90 232 Z" fill="#ece9e2"/>
+<path d="M90 232 C240 224 360 242 520 232 C680 222 780 240 870 232 L870 312 C720 322 600 302 450 312 C300 322 180 304 90 312 Z" fill="url(#h1)"/>
+<path d="M90 312 C240 304 360 322 520 312 C680 302 780 320 870 312 L870 392 C720 402 600 382 450 392 C300 402 180 384 90 392 Z" fill="url(#h2)"/>
+<path d="M90 392 C240 384 360 402 520 392 C680 382 780 400 870 392 L870 472 C720 482 600 462 450 472 C300 482 180 464 90 472 Z" fill="url(#h3)"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="2.5">
+  <path d="M90 150 C240 140 360 160 520 150 C680 140 780 158 870 150"/>
+  <path d="M90 232 C240 224 360 242 520 232 C680 222 780 240 870 232"/>
+  <path d="M90 312 C240 304 360 322 520 312 C680 302 780 320 870 312"/>
+  <path d="M90 392 C240 384 360 402 520 392 C680 382 780 400 870 392"/>
+  <path d="M90 472 C240 464 360 482 520 472 C680 472 780 464 870 472"/>
+  <path d="M90 150 V472 M870 150 V472"/>
+</g>
+<!-- layer names inside left -->
+<text class="t lab" x="116" y="186">Application entry</text>
+<text class="t small" x="116" y="212">documents-render-pdf pod</text>
+<text class="t lab" x="116" y="266">Identity &amp; credentials</text>
+<text class="t small" x="116" y="292">Active Directory / Azure</text>
+<text class="t lab" x="116" y="346">Data access</text>
+<text class="t small" x="116" y="372">SQL linked servers (16)</text>
+<text class="t lab" x="116" y="426">Core data</text>
+<text class="t small" x="116" y="452">Payments · tax · clients · credit</text>
+<!-- penetration arrow -->
+<path d="M572 118 V448" stroke="#b42318" stroke-width="5"/>
+<path d="M572 458 l-11 -20 h22 z" fill="#b42318"/>
+<circle cx="572" cy="186" r="9" fill="#fbfaf7" stroke="#b42318" stroke-width="4"/>
+<circle cx="572" cy="266" r="9" fill="#fbfaf7" stroke="#b42318" stroke-width="4"/>
+<circle cx="572" cy="346" r="9" fill="#fbfaf7" stroke="#b42318" stroke-width="4"/>
+<circle cx="572" cy="432" r="11" fill="#b42318"/>
+<!-- stage labels ON the arrow crossings, to the right -->
+<text class="t lab" x="596" y="181">① Template injection</text>
+<text class="t lab" x="596" y="261">② AD pivot (ESC17)</text>
+<text class="t lab" x="596" y="341">③ SQL spread (xp_cmdshell)</text>
+<text x="596" y="425" font-size="23" font-weight="800" fill="#b42318" font-family="inherit">④ 15.6M records reached</text>
+<text class="t small" x="596" y="452">Nov 3, 01:10 · ~54 hours</text>
+<!-- depth bracket -->
+<path d="M52 150 V472" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M44 150 h16 M44 472 h16" stroke="#1a1a1a" stroke-width="2"/>
+<text class="t small" x="34" y="311" transform="rotate(-90 34 311)" text-anchor="middle">Penetration depth</text>
+<text class="t" x="480" y="548" text-anchor="middle" font-size="19">Every layer had a defense that could have fired — none stopped the agent</text>
+<text class="t" x="480" y="584" text-anchor="middle" font-size="14" fill="#8a8371">From Group-IB's case reconstruction (2026-12-10); layers = systems penetrated, numbers = attack steps</text>
+</svg>

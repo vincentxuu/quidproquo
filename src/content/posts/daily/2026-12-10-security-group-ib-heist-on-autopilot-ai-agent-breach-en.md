@@ -42,38 +42,10 @@ Group-IB's conclusion on why it worked: AI did not invent new techniques, it rem
 
 The same operator's infrastructure was preparing the next targets: a WordPress theme supply-chain kit (PHP webshell, six archive variants) built against a Central Asian online micro-lender, a hosts file pinning fintech domains in South America and Southeast Asia, and a payout console designed to send money through a target's own payment gateway over South Asian payment rails. Third-party abuse reports show the attacker's addresses probing those targets on October 10 and 29.
 
-```diagram
-title: One agent's 54 hours: from template injection to 15.6 million records
-desc: A CyberStrikeAI agent's path inside a South American financial institution: unauthenticated Razor template injection into a documents-render-pdf pod, command output smuggled through the PDF rendering service, then AD attacks and SQL linked-server pivots reaching 15.6 million financial records
-caption: Reconstructed from Group-IB's 2026-12-10 case study; the victim institution is unnamed, and the chain comes from working notes and files recovered on the operator's servers.
----
-<svg viewBox="0 0 640 420">
-  <path class="dg-line" d="M320 72V96" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M320 152V176" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M320 232V256" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M320 312V336" marker-end="url(#arrow)"/>
-
-  <rect class="dg-box dg-box--accent" x="130" y="16" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="35" text-anchor="middle" dominant-baseline="central">Unauthenticated Razor template injection</text>
-  <text class="dg-sub" x="320" y="55" text-anchor="middle" dominant-baseline="central">documents-render-pdf pod (K8s)</text>
-
-  <rect class="dg-box" x="130" y="96" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="115" text-anchor="middle" dominant-baseline="central">Command output via PDF rendering</text>
-  <text class="dg-sub" x="320" y="135" text-anchor="middle" dominant-baseline="central">600 PDFs and 131 error responses recovered</text>
-
-  <rect class="dg-box" x="130" y="176" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="195" text-anchor="middle" dominant-baseline="central">Full AD attack playbook</text>
-  <text class="dg-sub" x="320" y="215" text-anchor="middle" dominant-baseline="central">AS-REP roasting, ESC17 cert, NTLM relay</text>
-
-  <rect class="dg-box" x="130" y="256" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="275" text-anchor="middle" dominant-baseline="central">SQL linked-server lateral spread</text>
-  <text class="dg-sub" x="320" y="295" text-anchor="middle" dominant-baseline="central">db_owner → 16 linked servers, xp_cmdshell</text>
-
-  <rect class="dg-box" x="130" y="336" width="380" height="56" rx="6"/>
-  <text class="dg-label" x="320" y="355" text-anchor="middle" dominant-baseline="central">15.6 million financial records reached</text>
-  <text class="dg-sub" x="320" y="375" text-anchor="middle" dominant-baseline="central">Payment, tax, client and credit tables</text>
-</svg>
-```
+<figure>
+<img src="/images/posts/2026-12-10-security-group-ib-heist-on-autopilot/attack-chain-en.svg" alt="Attack-chain cross-section. A red arrow pierces four layers from top to bottom: template injection into the documents-render-pdf pod at the application entry, an AD pivot (ESC17 certificate) at the identity layer, spread through SQL linked servers (xp_cmdshell) at the data-access layer, finally reaching the core data layer and 15.6 million payment, tax, client and credit records. Timeline runs Oct 31 19:03 UTC to Nov 3 01:10, about 54 hours." width="960" height="620">
+<figcaption>Attack-chain cross-section: the red arrow is the agent path, numbers are attack steps, layers are the systems penetrated. Reconstructed from Group-IB; redrawn following infographic-design judgment (question first, penetration cross-section).</figcaption>
+</figure>
 
 ## Defenses
 

@@ -7,3 +7,5 @@
 - toolDegradation：Groundlane web_search 的 tavily unavailable，keenable/brave/you 實際回結果；web_fetch 正常讀到 Group-IB 全文。
 - 圖解：1 張攻擊鏈循序圖（5 步），中英同座標；diagram-preview 中英皆 ✓。
 - check:references 全站 0 error（本支兩檔無 WARN）；check:tw 0 blocking；diagram-text 0 error。
+
+- 補記（2026-12-11）：攻擊鏈圖改依 infographic-design 判斷重繪——剖面層界 + 紅箭頭穿透、步驟標籤落在穿層處，取代原方框循序圖；圖檔在 public/images/posts/2026-12-10-security-group-ib-heist-on-autopilot/（中英各一版）。

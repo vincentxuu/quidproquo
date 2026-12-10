@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+<defs>
+<clipPath id="glassL"><path d="M186 158 L220 434 Q221 446 234 446 H366 Q379 446 380 434 L414 158 Z"/></clipPath>
+<clipPath id="glassR"><path d="M546 158 L580 434 Q581 446 594 446 H726 Q739 446 740 434 L774 158 Z"/></clipPath>
+</defs>
+<style>
+  .t{font-family:"Noto Sans TC","PingFang TC",sans-serif;fill:#1a1a1a}
+  .small{font-size:18px}.lab{font-size:24px;font-weight:700}.num{font-size:38px;font-weight:800}
+</style>
+<rect width="960" height="620" fill="#fbfaf7"/>
+<text class="t" x="480" y="52" text-anchor="middle" font-size="30" font-weight="800">同一個 16K 窗口，一個幾乎空、一個幾乎滿</text>
+<!-- labels above glasses -->
+<text class="t lab" x="300" y="104" text-anchor="middle">探針前 commit</text>
+<text class="t small" x="300" y="132" text-anchor="middle" fill="#5a5548">問題還沒揭曉，先決定留什麼</text>
+<text class="t lab" x="660" y="104" text-anchor="middle">探針後檢索</text>
+<text class="t small" x="660" y="132" text-anchor="middle" fill="#5a5548">揭曉後再撈原始歷史</text>
+<!-- left glass: fill mid 13%, range-top dashed at 26.3% -->
+<g clip-path="url(#glassL)">
+  <rect x="180" y="400" width="240" height="52" fill="#cfc8b8"/>
+  <rect x="180" y="400" width="240" height="10" fill="#cfc8b8"/>
+</g>
+<path d="M186 158 L220 434 Q221 446 234 446 H366 Q379 446 380 434 L414 158" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<ellipse cx="300" cy="158" rx="114" ry="13" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M226 368 H374" stroke="#b42318" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text class="t small" x="388" y="362" fill="#b42318">上限 26.3%</text>
+<!-- right glass: fill ~90%, range-bottom dashed at 81.3% -->
+<g clip-path="url(#glassR)">
+  <rect x="540" y="196" width="240" height="256" fill="#cfc8b8"/>
+  <rect x="540" y="196" width="240" height="10" fill="#1d6b4c"/>
+</g>
+<path d="M546 158 L580 434 Q581 446 594 446 H726 Q739 446 740 434 L774 158" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<ellipse cx="660" cy="158" rx="114" ry="13" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M556 228 H764" stroke="#1d6b4c" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text class="t small" x="784" y="222" fill="#1d6b4c">下限 81.3%</text>
+<!-- big numbers below -->
+<text class="t num" x="300" y="505" text-anchor="middle">0–26.3%</text>
+<text class="t num" x="660" y="505" text-anchor="middle" fill="#1d6b4c">81.3–98.8%</text>
+<text class="t small" x="300" y="538" text-anchor="middle" fill="#5a5548">PCS · 成對全對才算過</text>
+<text class="t small" x="660" y="538" text-anchor="middle" fill="#5a5548">PCS · 成對全對才算過</text>
+<text class="t" x="480" y="590" text-anchor="middle" font-size="15" fill="#8a8371">填滿高度為示意（取範圍中段）；差距混有資訊特權差異，非同資源排行榜（CATCH-Compose, source-native）</text>
+</svg>
