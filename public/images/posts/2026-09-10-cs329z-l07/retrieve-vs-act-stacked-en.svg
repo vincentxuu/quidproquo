@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1186.2" viewBox="0 0 360 1186.2" font-family="PingFang TC, Noto Sans TC, sans-serif">
+<rect width="360" height="1186.2" fill="#e6e2da"/>
+<text x="16.0" y="36.0" font-size="21" fill="#1a1918" font-weight="800" text-anchor="start">The right memory can</text>
+<text x="16.0" y="63.0" font-size="21" fill="#1a1918" font-weight="800" text-anchor="start">still be used wrong</text>
+<text x="16.0" y="87.0" font-size="13" fill="#67635d" font-weight="400" text-anchor="start">When you test, give each task two scores</text>
+<rect x="16" y="117" width="328" height="577.2" fill="#f4f1ea" stroke="#1a1918" stroke-width="1.6"/>
+<rect x="28" y="104" width="267.60000000000014" height="26" rx="4" fill="#33302d"/>
+<text x="40.0" y="122.0" font-size="14" fill="#fffdf8" font-weight="700" text-anchor="start">One task, two separate scores</text>
+<text x="30.0" y="153.0" font-size="13" fill="#1d6b4c" font-weight="700" text-anchor="start">Score 1 · Retrieval</text>
+<line x1="30" y1="161" x2="178.2" y2="161" stroke="#1d6b4c" stroke-width="2.4"/>
+<text x="30.0" y="185.0" font-size="16" fill="#1a1918" font-weight="800" text-anchor="start">Did it retrieve the</text>
+<text x="30.0" y="205.8" font-size="16" fill="#1a1918" font-weight="800" text-anchor="start">right memory?</text>
+<rect x="72.0" y="274.6" width="140" height="76" fill="#d3cec4"/>
+<rect x="68.0" y="268.6" width="140" height="76" fill="#cfc6b6" stroke="#1a1918" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="84.0" y="280.6" width="108" height="24" fill="#fffdf8" stroke="#1a1918" stroke-width="2.4"/>
+<rect x="126.0" y="289.1" width="24" height="7" rx="3" fill="#1a1918"/>
+<rect x="84.0" y="312.6" width="108" height="24" fill="#fffdf8" stroke="#1a1918" stroke-width="2.4"/>
+<rect x="126.0" y="321.1" width="24" height="7" rx="3" fill="#1a1918"/>
+<rect x="94.0" y="259.6" width="20" height="12" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6"/>
+<rect x="164.0" y="259.6" width="20" height="12" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6"/>
+<g transform="translate(96.0,224.6) rotate(-7)"><rect x="3" y="4" width="69.0" height="50.599999999999994" fill="#d3cec4"/><path d="M0 0 h69.0 v36.8 l-13.799999999999999 13.799999999999999 h-55.2 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="2.4" stroke-linejoin="round"/><path d="M69.0 36.8 h-13.799999999999999 v13.799999999999999" fill="#fffdf8" stroke="#1a1918" stroke-width="1.4" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="9.2" height="48.8" fill="#1d6b4c"/><path d="M23.0 11.5 L32.199999999999996 21.849999999999998 L23.0 32.199999999999996 L14.299999999999999 21.849999999999998 Z" transform="translate(3.4499999999999997,0)" fill="#e07a2e" stroke="#1a1918" stroke-width="1.4" stroke-linejoin="round"/><line x1="41.4" y1="16.099999999999998" x2="57.5" y2="16.099999999999998" stroke="#1a1918" stroke-width="2"/><line x1="41.4" y1="29.9" x2="52.900000000000006" y2="29.9" stroke="#1a1918" stroke-width="2"/></g>
+<circle cx="162.0" cy="222.6" r="12" fill="#1d6b4c" stroke="#1a1918" stroke-width="2"/>
+<circle cx="162.0" cy="222.6" r="5.0" fill="none" stroke="#fff" stroke-width="3.2"/>
+<path d="M171.0 258.6 H188.0" stroke="#b85a17" stroke-width="1.6" stroke-dasharray="2 3"/>
+<circle cx="171.0" cy="258.6" r="3" fill="#e07a2e" stroke="#1a1918" stroke-width="1.2"/>
+<text x="192.0" y="263.6" font-size="13" fill="#b85a17" font-weight="800" text-anchor="start"><tspan fill="#e07a2e" stroke="#1a1918" stroke-width="0.8">◆</tspan> Same constraint</text>
+<text x="30.0" y="370.6" font-size="14" fill="#1d6b4c" font-weight="700" text-anchor="start">This run: retrieved</text>
+<text x="30.0" y="389.6" font-size="14" fill="#1d6b4c" font-weight="700" text-anchor="start">the constraint</text>
+<line x1="30" y1="407.6" x2="330" y2="407.6" stroke="#1a1918" stroke-width="1.5"/>
+<text x="30.0" y="437.6" font-size="13" fill="#b85a17" font-weight="700" text-anchor="start">Score 2 · Action</text>
+<line x1="30" y1="445.6" x2="154.79999999999995" y2="445.6" stroke="#b85a17" stroke-width="2.4"/>
+<text x="30.0" y="469.6" font-size="16" fill="#1a1918" font-weight="800" text-anchor="start">Did the final action</text>
+<text x="30.0" y="490.4" font-size="16" fill="#1a1918" font-weight="800" text-anchor="start">follow the constraints?</text>
+<g transform="translate(36.0,539.2) rotate(-4)"><rect x="3" y="4" width="57.0" height="41.8" fill="#d3cec4"/><path d="M0 0 h57.0 v30.4 l-11.399999999999999 11.399999999999999 h-45.6 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><path d="M57.0 30.4 h-11.399999999999999 v11.399999999999999" fill="#fffdf8" stroke="#1a1918" stroke-width="1.4" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="7.6" height="40.0" fill="#1d6b4c"/><path d="M19.0 9.5 L26.599999999999998 18.05 L19.0 26.599999999999998 L11.899999999999999 18.05 Z" transform="translate(2.8499999999999996,0)" fill="#e07a2e" stroke="#1a1918" stroke-width="1.4" stroke-linejoin="round"/><line x1="34.199999999999996" y1="13.299999999999999" x2="47.5" y2="13.299999999999999" stroke="#1a1918" stroke-width="1.4"/><line x1="34.199999999999996" y1="24.7" x2="43.7" y2="24.7" stroke="#1a1918" stroke-width="1.4"/></g>
+<text x="65.0" y="611.2" font-size="13" fill="#1d6b4c" font-weight="700" text-anchor="middle">Retrieved</text>
+<path d="M100 561.2 H124" stroke="#67635d" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M122 556.2 l8 5 l-8 5 z" fill="#67635d"/>
+<rect x="138" y="529.2" width="176" height="92" fill="#d3cec4"/>
+<rect x="134" y="523.2" width="176" height="92" fill="#fffdf8" stroke="#1a1918" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="134" y="523.2" width="176" height="26" fill="#33302d" stroke="#1a1918" stroke-width="2.6"/>
+<text x="222.0" y="541.2" font-size="13" fill="#fffdf8" font-weight="700" text-anchor="middle">Final action</text>
+<rect x="142" y="566.2" width="160" height="32" fill="#f6dcd8"/>
+<path d="M158.0 573.2 L165.2 582.2 L158.0 591.2 L150.8 582.2 Z" fill="#e07a2e" stroke="#1a1918" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="174" y1="582.2" x2="264" y2="582.2" stroke="#67635d" stroke-width="2.2"/>
+<circle cx="284" cy="582.2" r="12" fill="#b42318" stroke="#1a1918" stroke-width="2"/>
+<path d="M278.96 577.1600000000001 L289.04 587.24 M289.04 577.1600000000001 L278.96 587.24" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+<text x="30.0" y="655.2" font-size="14" fill="#b42318" font-weight="700" text-anchor="start">This run: the final</text>
+<text x="30.0" y="674.2" font-size="14" fill="#b42318" font-weight="700" text-anchor="start">action violated it</text>
+<line x1="16" y1="706.2" x2="344" y2="706.2" stroke="#1a1918" stroke-width="1" opacity=".35"/>
+<text x="16.0" y="724.2" font-size="15" fill="#1a1918" font-weight="800" text-anchor="start">When a multi-step task fails,</text>
+<text x="16.0" y="743.7" font-size="15" fill="#1a1918" font-weight="800" text-anchor="start">also check tools and planning</text>
+<g transform="translate(50.0,771.7) rotate(0)"><rect x="3" y="4" width="43.5" height="31.9" fill="#d3cec4"/><path d="M0 0 h43.5 v23.2 l-8.7 8.7 h-34.8 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><path d="M43.5 23.2 h-8.7 v8.7" fill="#fffdf8" stroke="#1a1918" stroke-width="1.4" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="5.8" height="30.099999999999998" fill="#1d6b4c"/><line x1="13.049999999999999" y1="10.15" x2="36.25" y2="10.15" stroke="#1a1918" stroke-width="1.4"/><line x1="13.049999999999999" y1="18.849999999999998" x2="29.0" y2="18.849999999999998" stroke="#1a1918" stroke-width="1.4"/></g>
+<path d="M166.0 803.7 L186.0 781.7" stroke="#1a1918" stroke-width="7" stroke-linecap="round"/>
+<circle cx="190.0" cy="777.7" r="10" fill="#e07a2e" stroke="#1a1918" stroke-width="2.4"/>
+<circle cx="193.0" cy="774.7" r="3.5" fill="#f4f1ea" stroke="#1a1918" stroke-width="1.6"/>
+<path d="M264.0 773.7 L280.0 769.7 L296.0 774.7 L312.0 769.7 L312.0 801.7 L296.0 806.7 L280.0 801.7 L264.0 805.7 Z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M280.0 769.7 V801.7 M296.0 774.7 V806.7" stroke="#1a1918" stroke-width="1.2"/>
+<path d="M271.0 796.7 L284.0 783.7 L302.0 789.7" fill="none" stroke="#e07a2e" stroke-width="2.4" stroke-dasharray="4 3"/>
+<text x="72.0" y="831.7" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">Memory</text>
+<text x="180.0" y="831.7" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">Tools</text>
+<text x="288.0" y="831.7" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">Planning</text>
+<line x1="16" y1="853.7" x2="344" y2="853.7" stroke="#1a1918" stroke-width="1" opacity=".35"/>
+<text x="16.0" y="871.7" font-size="15" fill="#1a1918" font-weight="800" text-anchor="start">Also test: does a new</text>
+<text x="16.0" y="891.2" font-size="15" fill="#1a1918" font-weight="800" text-anchor="start">preference override the old?</text>
+<g transform="translate(39.2,919.2) rotate(0)"><rect x="3" y="4" width="43.5" height="31.9" fill="#d3cec4"/><path d="M0 0 h43.5 v23.2 l-8.7 8.7 h-34.8 z" fill="#cfe6d7" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><path d="M43.5 23.2 h-8.7 v8.7" fill="#fffdf8" stroke="#1a1918" stroke-width="1.4" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="5.8" height="30.099999999999998" fill="#1d6b4c"/><line x1="13.049999999999999" y1="10.15" x2="36.25" y2="10.15" stroke="#1a1918" stroke-width="1.4"/><line x1="13.049999999999999" y1="18.849999999999998" x2="29.0" y2="18.849999999999998" stroke="#1a1918" stroke-width="1.4"/></g>
+<text x="108.0" y="937.2" font-size="20" fill="#1a1918" font-weight="800" text-anchor="middle">+</text>
+<g transform="translate(132.8,919.2) rotate(0)"><rect x="3" y="4" width="43.5" height="31.9" fill="#d3cec4"/><path d="M0 0 h43.5 v23.2 l-8.7 8.7 h-34.8 z" fill="#f9d2ab" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/><path d="M43.5 23.2 h-8.7 v8.7" fill="#fffdf8" stroke="#1a1918" stroke-width="1.4" stroke-linejoin="round"/><rect x="0.9" y="0.9" width="5.8" height="30.099999999999998" fill="#e07a2e"/><line x1="13.049999999999999" y1="10.15" x2="36.25" y2="10.15" stroke="#1a1918" stroke-width="1.4"/><line x1="13.049999999999999" y1="18.849999999999998" x2="29.0" y2="18.849999999999998" stroke="#1a1918" stroke-width="1.4"/></g>
+<path d="M170.8 911.2 l6 -6 M176.8 917.2 l8 -2" stroke="#b85a17" stroke-width="1.8"/>
+<path d="M186.8 933.2 H238.8" stroke="#1a1918" stroke-width="2.4"/><path d="M236.8 927.2 l8 6 l-8 6 z" fill="#1a1918"/>
+<rect x="254.8" y="913.2" width="52" height="42" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2"/>
+<rect x="254.8" y="913.2" width="52" height="11" fill="#33302d" stroke="#1a1918" stroke-width="2.2"/>
+<text x="280.8" y="950.2" font-size="22" fill="#b42318" font-weight="900" text-anchor="middle">?</text>
+<text x="61.2" y="979.2" font-size="13" fill="#1d6b4c" font-weight="700" text-anchor="middle">Old</text>
+<text x="154.8" y="979.2" font-size="13" fill="#b85a17" font-weight="700" text-anchor="middle">New one</text>
+<text x="154.8" y="996.2" font-size="13" fill="#b85a17" font-weight="700" text-anchor="middle">arrives</text>
+<text x="280.8" y="979.2" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">Next action:</text>
+<text x="280.8" y="996.2" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">which one?</text>
+<line x1="16" y1="1018.2" x2="344" y2="1018.2" stroke="#1a1918" stroke-width="1" opacity=".35"/>
+<text x="16.0" y="1044.2" font-size="15" fill="#1a1918" font-weight="700">Reading a results chart? Check the</text>
+<text x="16.0" y="1066.2" font-size="15" fill="#1a1918" font-weight="700"><tspan fill="#b85a17" font-weight="800">data source</tspan>, <tspan fill="#b85a17" font-weight="800">question type</tspan>, and</text>
+<text x="16.0" y="1088.2" font-size="15" fill="#1a1918" font-weight="700"><tspan fill="#b85a17" font-weight="800">base model</tspan>.</text>
+<text x="16.0" y="1112.2" font-size="13" fill="#67635d" font-weight="400" text-anchor="start">Filesystem vs. retrieval: in the</text>
+<text x="16.0" y="1130.2" font-size="13" fill="#67635d" font-weight="400" text-anchor="start">comparison shown on the slide, the</text>
+<text x="16.0" y="1148.2" font-size="13" fill="#67635d" font-weight="400" text-anchor="start">base models also differ, so don't</text>
+<text x="16.0" y="1166.2" font-size="13" fill="#67635d" font-weight="400" text-anchor="start">credit storage design alone.</text>
+</svg>

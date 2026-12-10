@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="610" viewBox="0 0 720 610" font-family="PingFang TC, Noto Sans TC, sans-serif">
+<defs><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#bdb5a8"/></pattern></defs>
+<rect width="720" height="610" fill="#e6e2da"/>
+<text x="28" y="44" font-size="22" font-weight="800" xml:space="preserve"><tspan fill="#1a1918">工作區有限：哪些記憶要</tspan><tspan fill="#b85a17">取回</tspan><tspan fill="#1a1918">才看得到？</tspan></text>
+<text x="28.0" y="72.0" font-size="14" fill="#5c5853" font-weight="400" text-anchor="start">MemGPT 管理的是模型「看得到哪些資訊」，context window 沒有因此變成無限</text>
+<line x1="176" y1="110" x2="692" y2="110" stroke="#b42318" stroke-width="2.2"/>
+<line x1="176" y1="102" x2="176" y2="120" stroke="#b42318" stroke-width="2.4"/>
+<line x1="692" y1="102" x2="692" y2="120" stroke="#b42318" stroke-width="2.4"/>
+<rect x="397.0" y="98" width="74" height="24" rx="12" fill="#b42318"/>
+<text x="434.0" y="115.0" font-size="14" fill="#fffdf8" font-weight="800" text-anchor="middle">容量上限</text>
+<rect x="181" y="134" width="516" height="170" rx="10" fill="#d3cec4"/>
+<rect x="176" y="128" width="516" height="170" rx="10" fill="#cfe6d7" stroke="#1d6b4c" stroke-width="3.5"/>
+<path d="M176 158 v-20 a10 10 0 0 1 10 -10 h496 a10 10 0 0 1 10 10 v20 z" fill="#1d6b4c" stroke="#1d6b4c" stroke-width="3.5"/>
+<text x="190.0" y="148.0" font-size="14" fill="#fffdf8" font-weight="800" text-anchor="start">context window</text>
+<rect x="203.0" y="182.0" width="44.0" height="54.0" fill="#d3cec4"/>
+<path d="M200.0 178.0 h33.0 l11.0 11.0 v43.0 h-44.0 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M233.0 178.0 v11.0 h11.0" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="208.0" y1="198.0" x2="235.28" y2="198.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="208.0" y1="208.0" x2="235.28" y2="208.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="208.0" y1="218.0" x2="226.48" y2="218.0" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="213.0" y="190.0" width="44.0" height="54.0" fill="#d3cec4"/>
+<path d="M210.0 186.0 h33.0 l11.0 11.0 v43.0 h-44.0 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M243.0 186.0 v11.0 h11.0" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="218.0" y1="206.0" x2="245.28" y2="206.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="218.0" y1="216.0" x2="245.28" y2="216.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="218.0" y1="226.0" x2="236.48" y2="226.0" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="223.0" y="198.0" width="44.0" height="54.0" fill="#d3cec4"/>
+<path d="M220.0 194.0 h33.0 l11.0 11.0 v43.0 h-44.0 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M253.0 194.0 v11.0 h11.0" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="228.0" y1="214.0" x2="255.28" y2="214.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="228.0" y1="224.0" x2="255.28" y2="224.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="228.0" y1="234.0" x2="246.48" y2="234.0" stroke="#1a1918" stroke-width="1.8"/>
+<text x="280.0" y="200.0" font-size="16" fill="#1d6b4c" font-weight="800" text-anchor="start">Working context</text>
+<text x="280.0" y="224.0" font-size="14" fill="#1a1918" font-weight="400" text-anchor="start">已在視窗裡，</text>
+<text x="280.0" y="244.0" font-size="14" fill="#1a1918" font-weight="400" text-anchor="start">不需再搜尋</text>
+<rect x="176" y="370" width="516" height="118" rx="10" fill="url(#dots)"/>
+<path d="M430.0 400 v66 a56.0 11 0 0 0 112 0 v-66" fill="#d3cec4"/>
+<path d="M426.0 396 v66 a56.0 11 0 0 0 112 0 v-66" fill="#ddd7cc" stroke="#1a1918" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="482" cy="396" rx="56.0" ry="11" fill="#ece7de" stroke="#1a1918" stroke-width="2.4"/>
+<path d="M426.0 423.72 a56.0 11 0 0 0 112 0" fill="none" stroke="#1a1918" stroke-width="1.3" opacity=".45"/>
+<text x="482.0" y="449.7" font-size="17" fill="#1a1918" font-weight="800" text-anchor="middle">Recall</text>
+<path d="M568.0 400 v66 a56.0 11 0 0 0 112 0 v-66" fill="#d3cec4"/>
+<path d="M564.0 396 v66 a56.0 11 0 0 0 112 0 v-66" fill="#ddd7cc" stroke="#1a1918" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="620" cy="396" rx="56.0" ry="11" fill="#ece7de" stroke="#1a1918" stroke-width="2.4"/>
+<path d="M564.0 423.72 a56.0 11 0 0 0 112 0" fill="none" stroke="#1a1918" stroke-width="1.3" opacity=".45"/>
+<text x="620.0" y="449.7" font-size="17" fill="#1a1918" font-weight="800" text-anchor="middle">Archival</text>
+<rect x="463" y="196" width="44.0" height="54.0" fill="#d3cec4"/>
+<path d="M460 192 h33.0 l11.0 11.0 v43.0 h-44.0 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M493.0 192 v11.0 h11.0" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="468.0" y1="212.0" x2="495.28" y2="212.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="468.0" y1="222.0" x2="495.28" y2="222.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="468.0" y1="232.0" x2="486.48" y2="232.0" stroke="#1a1918" stroke-width="1.8"/>
+<text x="482.0" y="183.0" font-size="13" fill="#b85a17" font-weight="800" text-anchor="middle">取回結果</text>
+<line x1="482" y1="384" x2="482" y2="266" stroke="#e07a2e" stroke-width="4" stroke-linecap="round"/>
+<path d="M473 268 L482 254 L491 268 z" fill="#e07a2e" stroke="#e07a2e" stroke-width="2" stroke-linejoin="round"/>
+<rect x="423.9" y="311.1" width="116.19999999999999" height="45.800000000000004" rx="10" fill="#fffdf8" stroke="#e07a2e" stroke-width="2"/>
+<text x="482.0" y="330.8" font-size="14" fill="#b85a17" font-weight="800" text-anchor="middle">取回</text>
+<text x="482.0" y="347.6" font-size="13" fill="#1a1918" font-weight="400" text-anchor="middle">經 recall 介面</text>
+<rect x="601" y="196" width="44.0" height="54.0" fill="#d3cec4"/>
+<path d="M598 192 h33.0 l11.0 11.0 v43.0 h-44.0 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M631.0 192 v11.0 h11.0" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="606.0" y1="212.0" x2="633.28" y2="212.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="606.0" y1="222.0" x2="633.28" y2="222.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="606.0" y1="232.0" x2="624.48" y2="232.0" stroke="#1a1918" stroke-width="1.8"/>
+<text x="620.0" y="183.0" font-size="13" fill="#b85a17" font-weight="800" text-anchor="middle">取回結果</text>
+<line x1="620" y1="384" x2="620" y2="266" stroke="#e07a2e" stroke-width="4" stroke-linecap="round"/>
+<path d="M611 268 L620 254 L629 268 z" fill="#e07a2e" stroke="#e07a2e" stroke-width="2" stroke-linejoin="round"/>
+<rect x="554.75" y="311.1" width="130.5" height="45.800000000000004" rx="10" fill="#fffdf8" stroke="#e07a2e" stroke-width="2"/>
+<text x="620.0" y="330.8" font-size="14" fill="#b85a17" font-weight="800" text-anchor="middle">取回</text>
+<text x="620.0" y="347.6" font-size="13" fill="#1a1918" font-weight="400" text-anchor="middle">經 archival 介面</text>
+<g stroke="#1a1918" stroke-width="2"><line x1="150" y1="128" x2="150" y2="298"/><line x1="143" y1="128" x2="157" y2="128"/><line x1="143" y1="298" x2="157" y2="298"/></g>
+<text x="134.0" y="206.5" font-size="16" fill="#1d6b4c" font-weight="800" text-anchor="end">視窗內</text>
+<text x="134.0" y="227.5" font-size="13" fill="#5c5853" font-weight="400" text-anchor="end">模型看得到</text>
+<g stroke="#1a1918" stroke-width="2"><line x1="150" y1="370" x2="150" y2="488"/><line x1="143" y1="370" x2="157" y2="370"/><line x1="143" y1="488" x2="157" y2="488"/></g>
+<text x="134.0" y="414.0" font-size="16" fill="#1a1918" font-weight="800" text-anchor="end">外部</text>
+<text x="134.0" y="435.0" font-size="13" fill="#5c5853" font-weight="400" text-anchor="end">要取回</text>
+<text x="134.0" y="452.0" font-size="13" fill="#5c5853" font-weight="400" text-anchor="end">才看得到</text>
+<line x1="28" y1="512" x2="692" y2="512" stroke="#1a1918" stroke-width="1" opacity=".3"/>
+<text x="28.0" y="544.0" font-size="15" fill="#1a1918" font-weight="800" text-anchor="start">模型用工具管理各記憶區</text>
+<rect x="211" y="527" width="52" height="26" rx="13" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6"/>
+<text x="237.0" y="545.0" font-size="14" fill="#1a1918" font-weight="700" text-anchor="middle">寫入</text>
+<rect x="271" y="527" width="52" height="26" rx="13" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6"/>
+<text x="297.0" y="545.0" font-size="14" fill="#1a1918" font-weight="700" text-anchor="middle">替換</text>
+<rect x="331" y="527" width="52" height="26" rx="13" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6"/>
+<text x="357.0" y="545.0" font-size="14" fill="#1a1918" font-weight="700" text-anchor="middle">搜尋</text>
+<text x="28.0" y="580.0" font-size="14" fill="#5c5853" font-weight="400" text-anchor="start">另一種分層：MemoryOS 區分短期記憶、中期記憶與長期 persona</text>
+</svg>

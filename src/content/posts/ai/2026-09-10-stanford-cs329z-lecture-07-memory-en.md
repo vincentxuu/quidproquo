@@ -55,6 +55,14 @@ Working memory is the current context; episodic memory records trajectories; sem
 
 A language preference is semantic memory, a reusable quote-processing procedure is procedural memory, and the full prior conversation is episodic evidence. Identify the needed information before choosing storage.
 
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/memory-types-stacked-en.svg" width="360" height="1305">
+<img src="/images/posts/2026-09-10-cs329z-l07/memory-types-en.svg" alt="Two questions side by side. Question 1, what kind is it: working memory holds the current working context; episodic memory holds past trajectories, such as the full conversation; semantic memory holds facts and preferences, such as a user who prefers replies in Traditional Chinese; procedural memory holds how to do things, and the steps used last time to prepare a quote may become procedural memory. Question 2, how does the model access this information: parametric knowledge is learned in the weights, while context is data retrieved from outside and passed in as the current input. Both get called memory, but don't lump them together. Takeaway: know which memory you need before deciding on a vector database; the storage tool doesn't answer that question." width="720" height="927">
+</picture>
+<figcaption>Memory type and storage location are two separate questions.</figcaption>
+</figure>
+
 ### Pages 23–29: Decide what, when, and how
 
 [Recording 21:08–30:56](https://www.youtube.com/watch?v=qh5tP6PBZ6U&t=1268s)
@@ -85,6 +93,14 @@ MemGPT gives the model tools to write, replace, and search memory tiers. Working
 
 Trace an updated preference through the diagram: where does the old value remain, when does the new value enter context, and what resolves the conflict? The MemGPT paper digest below retains its control-flow and experimental detail.
 
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/memory-tiers-stacked-en.svg" width="360" height="814">
+<img src="/images/posts/2026-09-10-cs329z-l07/memory-tiers-en.svg" alt="Context window diagram. A green window at the top has a capacity limit; the working context is already inside and needs no search. Outside the window sit Recall and Archival, each retrieved through its own interface; the retrieved content enters the window before the model can see it. The model manages the tiers with write, replace and search tools. Another tiering: MemoryOS distinguishes short-term memory, mid-term memory, and long-term persona." width="720" height="660">
+</picture>
+<figcaption>MemGPT manages what the model can see; the context window stays limited.</figcaption>
+</figure>
+
 ### Pages 50–66: Reflective consolidation and background maintenance
 
 [Recording 54:27–67:06](https://www.youtube.com/watch?v=qh5tP6PBZ6U&t=3267s)
@@ -112,6 +128,14 @@ In an original example, “prefer mornings” changes to “afternoons only this
 The desiderata are realism, long context, challenge, and verifiability. LoCoMo emphasizes long conversations; PersonaMem includes evolving preferences; LongMemEval-v2 recalls agent-trajectory details; MemoryArena tests multi-stage task completion. Read each result alongside its data, question format, and base model. The slides explicitly note model differences in a filesystem-versus-retrieval comparison.
 
 Correct retrieval can still be misused, and task failures can arise from planning or tools. Score retrieval correctness separately from whether the final action respects constraints, including updated preferences.
+
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/retrieve-vs-act-stacked-en.svg" width="360" height="1187">
+<img src="/images/posts/2026-09-10-cs329z-l07/retrieve-vs-act-en.svg" alt="One task, two separate scores. Score 1, retrieval: a drawer yields the note holding a constraint, and this run retrieved it. Score 2, action: the retrieved note is passed to the final action, but the matching line is marked with a red cross, so this run's final action violated the constraint. Below: when a multi-step task fails, also check memory, tools and planning; also test whether a new preference overrides the old one in the next action. When reading a results chart, check data source, question type and base model; in the slide's filesystem-versus-retrieval comparison the base models also differ, so don't credit storage design alone." width="720" height="785">
+</picture>
+<figcaption>The right memory can still be used wrong: score retrieval and action separately.</figcaption>
+</figure>
 
 ### Pages 95–103: Forgetting, trust, and over-personalization remain open
 

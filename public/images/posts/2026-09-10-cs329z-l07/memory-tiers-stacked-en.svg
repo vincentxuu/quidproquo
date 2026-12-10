@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="814" viewBox="0 0 360 814" font-family="PingFang TC, Noto Sans TC, sans-serif">
+<defs><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#bdb5a8"/></pattern></defs>
+<rect width="360" height="814" fill="#e6e2da"/>
+<text x="16" y="36" font-size="20" font-weight="800" xml:space="preserve"><tspan fill="#1a1918">Limited workspace:</tspan></text>
+<text x="16" y="63" font-size="20" font-weight="800" xml:space="preserve"><tspan fill="#1a1918">which memories must be</tspan></text>
+<text x="16" y="90" font-size="20" font-weight="800" xml:space="preserve"><tspan fill="#b85a17">retrieved</tspan><tspan fill="#1a1918"> before the model</tspan></text>
+<text x="16" y="117" font-size="20" font-weight="800" xml:space="preserve"><tspan fill="#1a1918">can see them?</tspan></text>
+<text x="16.0" y="144.0" font-size="13" fill="#5c5853" font-weight="400" text-anchor="start">MemGPT manages what the model can see;</text>
+<text x="16.0" y="162.0" font-size="13" fill="#5c5853" font-weight="400" text-anchor="start">the context window stays limited</text>
+<line x1="18" y1="198" x2="342" y2="198" stroke="#b42318" stroke-width="2.2"/>
+<line x1="18" y1="190" x2="18" y2="208" stroke="#b42318" stroke-width="2.4"/>
+<line x1="342" y1="190" x2="342" y2="208" stroke="#b42318" stroke-width="2.4"/>
+<rect x="116.4" y="186" width="127.19999999999997" height="24" rx="12" fill="#b42318"/>
+<text x="180.0" y="202.7" font-size="13" fill="#fffdf8" font-weight="800" text-anchor="middle">Capacity limit</text>
+<rect x="21" y="220" width="328" height="222" rx="10" fill="#d3cec4"/>
+<rect x="16" y="214" width="328" height="222" rx="10" fill="#cfe6d7" stroke="#1d6b4c" stroke-width="3.5"/>
+<path d="M16 244 v-20 a10 10 0 0 1 10 -10 h308 a10 10 0 0 1 10 10 v20 z" fill="#1d6b4c" stroke="#1d6b4c" stroke-width="3.5"/>
+<text x="30.0" y="234.0" font-size="13" fill="#fffdf8" font-weight="800" text-anchor="start">Context window</text>
+<rect x="35.0" y="264.0" width="37.4" height="45.9" fill="#d3cec4"/>
+<path d="M32.0 260.0 h28.049999999999997 l9.35 9.35 v36.55 h-37.4 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M60.050000000000004 260.0 v9.35 h9.35" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="38.8" y1="277.0" x2="61.988" y2="277.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="38.8" y1="285.5" x2="61.988" y2="285.5" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="38.8" y1="294.0" x2="54.507999999999996" y2="294.0" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="43.5" y="270.8" width="37.4" height="45.9" fill="#d3cec4"/>
+<path d="M40.5 266.8 h28.049999999999997 l9.35 9.35 v36.55 h-37.4 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M68.55000000000001 266.8 v9.35 h9.35" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="47.3" y1="283.8" x2="70.488" y2="283.8" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="47.3" y1="292.3" x2="70.488" y2="292.3" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="47.3" y1="300.8" x2="63.007999999999996" y2="300.8" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="52.0" y="277.6" width="37.4" height="45.9" fill="#d3cec4"/>
+<path d="M49.0 273.6 h28.049999999999997 l9.35 9.35 v36.55 h-37.4 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M77.05000000000001 273.6 v9.35 h9.35" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="55.8" y1="290.6" x2="78.988" y2="290.6" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="55.8" y1="299.1" x2="78.988" y2="299.1" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="55.8" y1="307.6" x2="71.508" y2="307.6" stroke="#1a1918" stroke-width="1.8"/>
+<text x="110.0" y="280.0" font-size="15" fill="#1d6b4c" font-weight="800" text-anchor="start">Working context</text>
+<text x="110.0" y="302.0" font-size="13" fill="#1a1918" font-weight="400" text-anchor="start">Already in the window,</text>
+<text x="110.0" y="320.0" font-size="13" fill="#1a1918" font-weight="400" text-anchor="start">no search needed</text>
+<rect x="16" y="512" width="328" height="138" rx="10" fill="url(#dots)"/>
+<text x="180.0" y="640.0" font-size="13" fill="#1a1918" font-weight="800" text-anchor="middle">Outside: retrieve it to see it</text>
+<path d="M56.0 542 v58 a52.0 11 0 0 0 104 0 v-58" fill="#d3cec4"/>
+<path d="M52.0 538 v58 a52.0 11 0 0 0 104 0 v-58" fill="#ddd7cc" stroke="#1a1918" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="104" cy="538" rx="52.0" ry="11" fill="#ece7de" stroke="#1a1918" stroke-width="2.4"/>
+<path d="M52.0 562.36 a52.0 11 0 0 0 104 0" fill="none" stroke="#1a1918" stroke-width="1.3" opacity=".45"/>
+<text x="104.0" y="588.4" font-size="16" fill="#1a1918" font-weight="800" text-anchor="middle">Recall</text>
+<path d="M208.0 542 v58 a52.0 11 0 0 0 104 0 v-58" fill="#d3cec4"/>
+<path d="M204.0 538 v58 a52.0 11 0 0 0 104 0 v-58" fill="#ddd7cc" stroke="#1a1918" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="256" cy="538" rx="52.0" ry="11" fill="#ece7de" stroke="#1a1918" stroke-width="2.4"/>
+<path d="M204.0 562.36 a52.0 11 0 0 0 104 0" fill="none" stroke="#1a1918" stroke-width="1.3" opacity=".45"/>
+<text x="256.0" y="588.4" font-size="16" fill="#1a1918" font-weight="800" text-anchor="middle">Archival</text>
+<rect x="88.3" y="372" width="37.4" height="45.9" fill="#d3cec4"/>
+<path d="M85.3 368 h28.049999999999997 l9.35 9.35 v36.55 h-37.4 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M113.35 368 v9.35 h9.35" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="92.1" y1="385.0" x2="115.288" y2="385.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="92.1" y1="393.5" x2="115.288" y2="393.5" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="92.1" y1="402.0" x2="107.80799999999999" y2="402.0" stroke="#1a1918" stroke-width="1.8"/>
+<text x="104.0" y="359.0" font-size="12" fill="#b85a17" font-weight="800" text-anchor="middle">Retrieved content</text>
+<line x1="104" y1="526" x2="104" y2="433" stroke="#e07a2e" stroke-width="4" stroke-linecap="round"/>
+<path d="M95 435 L104 421 L113 435 z" fill="#e07a2e" stroke="#e07a2e" stroke-width="2" stroke-linejoin="round"/>
+<rect x="41.20000000000002" y="452.4" width="125.59999999999997" height="43.2" rx="10" fill="#fffdf8" stroke="#e07a2e" stroke-width="2"/>
+<text x="104.0" y="471.0" font-size="13" fill="#b85a17" font-weight="800" text-anchor="middle">Retrieve via</text>
+<text x="104.0" y="486.6" font-size="12" fill="#1a1918" font-weight="400" text-anchor="middle">recall interface</text>
+<rect x="240.3" y="372" width="37.4" height="45.9" fill="#d3cec4"/>
+<path d="M237.3 368 h28.049999999999997 l9.35 9.35 v36.55 h-37.4 z" fill="#fffdf8" stroke="#1a1918" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M265.34999999999997 368 v9.35 h9.35" fill="none" stroke="#1a1918" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="244.10000000000002" y1="385.0" x2="267.288" y2="385.0" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="244.10000000000002" y1="393.5" x2="267.288" y2="393.5" stroke="#1a1918" stroke-width="1.8"/>
+<line x1="244.10000000000002" y1="402.0" x2="259.808" y2="402.0" stroke="#1a1918" stroke-width="1.8"/>
+<text x="256.0" y="359.0" font-size="12" fill="#b85a17" font-weight="800" text-anchor="middle">Retrieved content</text>
+<line x1="256" y1="526" x2="256" y2="433" stroke="#e07a2e" stroke-width="4" stroke-linecap="round"/>
+<path d="M247 435 L256 421 L265 435 z" fill="#e07a2e" stroke="#e07a2e" stroke-width="2" stroke-linejoin="round"/>
+<rect x="186.60000000000002" y="452.4" width="138.79999999999995" height="43.2" rx="10" fill="#fffdf8" stroke="#e07a2e" stroke-width="2"/>
+<text x="256.0" y="471.0" font-size="13" fill="#b85a17" font-weight="800" text-anchor="middle">Retrieve via</text>
+<text x="256.0" y="486.6" font-size="12" fill="#1a1918" font-weight="400" text-anchor="middle">archival interface</text>
+<text x="16.0" y="682.0" font-size="14" fill="#1a1918" font-weight="800" text-anchor="start">Model tools for the memory tiers</text>
+<rect x="16" y="699" width="59.75" height="26" rx="13" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6"/>
+<text x="45.9" y="717.0" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">Write</text>
+<rect x="83.75" y="699" width="74.05" height="26" rx="13" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6"/>
+<text x="120.8" y="717.0" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">Replace</text>
+<rect x="165.8" y="699" width="66.9" height="26" rx="13" fill="#fffdf8" stroke="#1a1918" stroke-width="1.6"/>
+<text x="199.2" y="717.0" font-size="13" fill="#1a1918" font-weight="700" text-anchor="middle">Search</text>
+<text x="16.0" y="754.0" font-size="13" fill="#5c5853" font-weight="400" text-anchor="start">Another tiering: MemoryOS distinguishes</text>
+<text x="16.0" y="772.0" font-size="13" fill="#5c5853" font-weight="400" text-anchor="start">short-term memory, mid-term memory,</text>
+<text x="16.0" y="790.0" font-size="13" fill="#5c5853" font-weight="400" text-anchor="start">and long-term persona.</text>
+</svg>
