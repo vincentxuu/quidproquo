@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "swebench_verified_top5": [
     {
       "rank": 1,
@@ -122,5 +122,5 @@
     }
   ],
   "morphllm_top3": null,
-  "notes": "2026-12-09（本機補跑）：Groundlane web_fetch/web_search 正常。SWE-bench Verified（官方 leaderboards.json）前5名 79.2/79.2/78.8/76.8(三方並列) 無異動。Arena Agent Capability Index（benchlm 鏡像，12-06 board）前3名不變 1432/1359/1315；第4 Gemini 4 Carbon 1307；第5 換成 Claude Sonnet 5.5 (Max) 1289，GPT-6 Astra (Max) 1277 退到第7，未觸發（只有前3名變動才觸發）。AA Coding Agent Index 前5名與 12-08 相同（Copilot Fusion max 60.1 第一）。CursorBench 4.1 前五 65.4/65.2/63.7/63.1/62.8，第1、2名不變（快照記錄以模型為單位，未變）。lmarena.ai 被 browser challenge 擋，改用 benchlm 鏡像。HF Harness Leaderboard（Copilot CLI 52.3 與 OpenCode 52.0 並列第一）原始公告 2026-12-04，超出時間窗未報。morphllm.com 未重試（沿用 Q-023）。"
+  "notes": "2026-12-09（本機補跑）：Groundlane web_fetch/web_search 正常。SWE-bench Verified（官方 leaderboards.json）前5名 79.2/79.2/78.8/76.8(三方並列) 無異動。Arena Agent Capability Index（benchlm 鏡像，12-06 board）前3名不變 1432/1359/1315；第4 Gemini 4 Carbon 1307；第5 換成 Claude Sonnet 5.5 (Max) 1289，GPT-6 Astra (Max) 1277 退到第7，未觸發（只有前3名變動才觸發）。AA Coding Agent Index 前5名與 12-08 相同（Copilot Fusion max 60.1 第一）。CursorBench 4.1 前五 65.4/65.2/63.7/63.1/62.8，第1、2名不變（快照記錄以模型為單位，未變）。lmarena.ai 被 browser challenge 擋，改用 benchlm 鏡像。HF Harness Leaderboard（Copilot CLI 52.3 與 OpenCode 52.0 並列第一）原始公告 2026-12-04，超出時間窗未報。morphllm.com 未重試（沿用 Q-023）。 2026-12-10（本機補跑）：CursorBench 4.1（benchlm，資料驗證日 12-09）前三 65.4/65.2/61.5 與快照相同；AA Coding Agent Index 第一名 Copilot Fusion 60.1 為 12-08 已報導事件，本日新聞皆為其 GA 後續，未觸發。SWE-bench 官網 JS 頁面抓不到榜單資料、lmarena.ai 仍為 JS 空頁面（沿用既有限制）；新聞面僅 Nanbeige4.3-3B（自報 SWE-bench Pro 67.85）與 OpenFrogNano（Verified 61.33）等單模型分數，未進入 Verified 前三，無新模型登頂。結論：今日無 Benchmark 異動。"
 }
