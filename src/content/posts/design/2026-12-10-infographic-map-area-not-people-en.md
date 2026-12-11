@@ -162,7 +162,7 @@ The most common mistake is to take the counts from the first row and draw the ch
 3. **Are any of the highest or lowest areas small?** If so, readers may not see them. *Action: write those areas' names and values directly on the map; give island insets the same colour scale.*
 4. **Does your election map flatten vote share into two colours?** If so, readers will see more polarisation. *Action: switch to a gradient by level of support, or add vote shares next to the winner map.*
 
-How to pick class breaks, and whether two maps can be compared side by side, is a separate question for the next article in the series, on how classification decides the conclusion.
+How to pick class breaks, and whether two maps can be compared side by side, is a separate question for the next article in the series, "[Classification Decides the Conclusion](/posts/design/2026-12-10-infographic-map-classification-breaks-en)".
 
 ## Strength of evidence
 

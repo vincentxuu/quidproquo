@@ -150,7 +150,7 @@ Based on the evidence above, here is my decision table. The first four rows have
 
 A question is not automatically safe. "Is Plan B about to overtake A?" leans just as much as a conclusion does. To keep a question neutral, ask about the judgement readers need to make, and let the numbers for both sides on the chart supply the answer.
 
-Slide titles add the complication of an audience listening while they look. The series has a separate post, "Write the Slide Title as a Conclusion: The Assertion–Evidence Experiments, the Counter-Evidence, and How to Revise a Deck", on that.
+Slide titles add the complication of an audience listening while they look. The series has a separate post on that: "[Write the Slide Title as a Conclusion: The Assertion–Evidence Experiments, the Counter-Evidence, and How to Revise a Deck](/posts/design/2026-12-10-infographic-assertion-evidence-slides-en)".
 
 ## A check before you publish: cover the title. Does the chart say that sentence on its own?
 

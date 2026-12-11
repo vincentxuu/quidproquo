@@ -37,7 +37,7 @@ When you read a study, check which column it measured first. "Research shows inf
 
 The most cited work on chart memory is [Borkin et al.'s 2013 memorability study](https://vis.csail.mit.edu/classes/6.859/readings/pdfs/Borkin-WhatMakesAVisualizationMemorable.pdf). Participants saw each visualisation for one second; charts with colour and recognisable objects (faces, animals, things) were more memorable, while common bar and line charts were easier to forget. The finding is often retold as "add illustrations to make charts more effective".
 
-The authors themselves said plainly that a more memorable visualisation is not necessarily a more comprehensible one, and that the study did not measure understanding. The experimental details, along with the 2016 follow-up, belong to the series' reading of those two Borkin papers.
+The authors themselves said plainly that a more memorable visualisation is not necessarily a more comprehensible one, and that the study did not measure understanding. The experimental details, along with the 2016 follow-up, are in the paper guide "[What Makes a Chart Memorable](/posts/design/2026-12-10-infographic-borkin-memorability-en)".
 
 Later work started separating "remembered" from "understood". Readers file a chart either as an "image" or as "information" ([Arunkumar et al. 2023](https://arxiv.org/pdf/2307.10571)). Charts remembered as images drew more positive reactions but conveyed trends and messages less well. What made readers treat a chart as information was mainly the presence of axes and text annotations, not illustration.
 
@@ -49,7 +49,7 @@ When readers recall a chart, the title is what they most often describe. An eye-
 
 That also means a title can override the data. One experiment deliberately paired charts with titles that said something different ([Kong, Liu and Karahalios 2019](https://hidykong.com/papers/Kong-CHI19-titles.pdf)). Most participants still judged the chart impartial, and the message they recalled aligned more often with the title than with the chart. You may think readers took away your data; they may have taken away your sentence.
 
-For designers this cuts both ways. If you want a conclusion remembered, putting it in the title works best; if the title is slanted, an accurate chart will not rescue it. Whether titles should state a conclusion, and what that costs, gets its own post later in the series.
+For designers this cuts both ways. If you want a conclusion remembered, putting it in the title works best; if the title is slanted, an accurate chart will not rescue it. Whether titles should state a conclusion, and what that costs, is covered in "[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)".
 
 ## Randomised trials of infographics: rarely worse, rarely better
 
@@ -123,7 +123,7 @@ The main goal is **clicked**: readers scroll past in a feed, and the image has t
 <details>
 <summary>Suggested answer</summary>
 
-The main goal is **understood**: readers must be able to read the correct flow from the diagram and use it while debugging. Test with three questions that have right answers ("When a request fails, which component does it pass through first?") and have a new colleague answer them from the diagram. Eye-catching colour or illustration is not needed; consistent labels, arrow direction and component names matter more than looks.
+The main goal is **understood**: readers must be able to read the correct flow from the diagram and use it while debugging. Test with three questions that have right answers ("When a request fails, which component does it pass through first?") and have a new colleague answer them from the diagram. Eye-catching colour or illustration is not needed; consistent labels, arrow direction and component names matter more than looks (what arrows and boxes are read to mean is covered in "[Boxes, Lines and Arrows Are Not Decoration](/posts/design/2026-12-10-infographic-boxes-lines-arrows-en)").
 
 </details>
 
@@ -136,7 +136,7 @@ The main goal is **acted on**, with **understood** second: viewers should actual
 
 </details>
 
-If you haven't read the [series overview](/posts/design/2026-12-10-infographic-design-series-intro-en), start there. Next the series reads the experimental details of Borkin's 2013 and 2016 memorability papers, then asks how far "research shows" can be trusted, before moving on to choosing a chart. The site's article [When a Teaching Article Should Use a Diagram](/posts/learning/2026-10-13-diagrams-in-teaching-articles-en) covers whether and which kind of diagram to use in teaching material, and pairs well with this one.
+If you haven't read the [series overview](/posts/design/2026-12-10-infographic-design-series-intro-en), start there. For the experimental details of Borkin's 2013 and 2016 memorability papers, read "[What Makes a Chart Memorable](/posts/design/2026-12-10-infographic-borkin-memorability-en)"; for how far "research shows" can be trusted, see "[How Much Should You Trust "Research Shows"?](/posts/design/2026-12-10-infographic-kosara-haroz-replication-en)"; for choosing a chart, start with "[Write Down the Reader's Judgment Before Choosing a Form](/posts/design/2026-12-10-infographic-task-before-form-en)". The site's article [When a Teaching Article Should Use a Diagram](/posts/learning/2026-10-13-diagrams-in-teaching-articles-en) covers whether and which kind of diagram to use in teaching material, and pairs well with this one.
 
 ## References
 

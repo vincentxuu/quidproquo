@@ -111,7 +111,7 @@ The perception gap is a difference in value judgments: one person thinks coriand
 
 How to check: show your first two panels, or the first 30 seconds of the script, to a friend who disagrees with you. Ask one question: "Reading this far, do you feel attacked?" If the answer is yes, change the wording or the order, and open with facts both sides accept.
 
-This lines up with ["[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)"](/posts/design/2026-12-10-infographic-conclusion-titles-en): when a title takes one side, readers take away the title's message. The first panel of an explainer and the opening of a video do the same job as that title.
+This lines up with "[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)": when a title takes one side, readers take away the title's message. The first panel of an explainer and the opening of a video do the same job as that title.
 
 ## What the checklist cannot catch: the 2025 recall-vote explainer
 

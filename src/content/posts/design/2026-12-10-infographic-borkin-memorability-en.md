@@ -118,7 +118,7 @@ The studies above each re-test a small part or switch to a different measure. No
 
 ## Why these papers got read as "decoration works," and are they still worth reading
 
-The misreading is easy to understand. The 2013 title asks what makes a visualization memorable, and the list of findings is easy to lift: objects, color, unusual chart types. In the conclusion the authors quote Tufte and also Nigel Holmes, the infographic designer who argued charts can be fun, and say the results seem to support both sides; in retelling, that easily shrinks to "the decoration camp won." The limit that this measures charts remembered as pictures sits in the methods and results, and it is the first thing to drop out of a summary.
+The misreading is easy to understand. The 2013 title asks what makes a visualization memorable, and the list of findings is easy to lift: objects, color, unusual chart types. In the conclusion the authors quote Tufte and also Nigel Holmes, the infographic designer who argued charts can be fun (the experiment run on his illustrated charts is covered in "[Are Embellished Charts More Memorable?](/posts/design/2026-12-10-infographic-bateman-useful-junk-en)"), and say the results seem to support both sides; in retelling, that easily shrinks to "the decoration camp won." The limit that this measures charts remembered as pictures sits in the methods and results, and it is the first thing to drop out of a summary.
 
 Both papers are still worth reading, for three reasons:
 
@@ -151,7 +151,7 @@ Next time you see "research shows this design is more memorable," ask whether it
 3. **Say the key point twice.** Label the most important bar with its value, and add a one-line annotation next to it that restates the conclusion. You do not need to label every bar.
 4. **Test the three layers.** Show the chart for 10 seconds to three people who have not seen it. The next day, first ask "Do you remember this chart?" (recognize), then ask them to write one sentence about what it says (recall). Finally ask one question with a right answer, such as "Which year was highest?" (understand). Record the three layers separately and you will see where your chart gets stuck.
 
-For the overall framework of being clicked, remembered, and understood, see [the first article in the series](/posts/design/2026-12-10-infographic-click-remember-understand-en). To check how far a design claim can be trusted, read on to "How Much Should You Trust 'Research Shows'?": why visualization studies are rarely replicated, and three questions for checking any design claim.
+For the overall framework of being clicked, remembered, and understood, see [the first article in the series](/posts/design/2026-12-10-infographic-click-remember-understand-en). To check how far a design claim can be trusted, read on to "[How Much Should You Trust 'Research Shows'?](/posts/design/2026-12-10-infographic-kosara-haroz-replication-en)": why visualization studies are rarely replicated, and three questions for checking any design claim.
 
 ## Appendix: study setups for both papers and the follow-up work
 

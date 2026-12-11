@@ -28,7 +28,7 @@ repo：/Users/xiaoxu/Projects/quidproquo。先讀：
 - 不要派子 agent；不要 commit；不要動 series.ts、規劃表
 
 補充（2026-12-11 第三批起，取代上面「已上線同系列」那一行）：
-- 已寫完、可連結的同系列 19 篇（連結用 `/posts/design/<slug>`，en 版連 `<slug>-en`；引用篇名照抄 title，不要自己改寫）：
+- 已寫完、可連結的同系列文章（連結用 `/posts/design/<slug>`，en 版連 `<slug>-en`；引用篇名照抄 title，不要自己改寫）：
   見 .work/research/infographic-design/written-posts.txt（order|slug|title）
 - 上一批跨篇核對與獨立冷讀抓到的問題，這批動筆就避開：
   - 統計詞（效果量、信賴區間、勝算比、p 值）第一次出現要附一句白話

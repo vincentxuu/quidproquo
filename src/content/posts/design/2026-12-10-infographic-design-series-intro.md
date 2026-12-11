@@ -118,40 +118,40 @@ draft: false
 
 這一段回答：沒有數字的圖怎麼畫。框、線、箭頭各有什麼意思，裝飾和插畫什麼時候幫忙、什麼時候擋路，圖示讀者第一次看得懂嗎。
 
-- 框、線、箭頭不是裝飾
-- 裝飾不是原罪：圖示與象形圖
-- 圖示看得懂嗎：辨識度、標籤與理解度測試
-- 插畫、隱喻與主視覺
-- 延伸：Tversky《Mind in Motion》、Bateman〈Useful Junk?〉與四次重做、Neurath 與 Isotype、McCandless 與它受到的批評、2020 防疫圖卡、韓國確診者動線與中國健康碼
+- [框、線、箭頭不是裝飾](/posts/design/2026-12-10-infographic-boxes-lines-arrows)
+- [裝飾不是原罪：插畫放旁邊、長條不改形、圖示當資料單位](/posts/design/2026-12-10-infographic-icons-pictographs)
+- [圖示看得懂嗎：辨識度、文字標籤與理解度測試](/posts/design/2026-12-10-infographic-icon-comprehension)
+- [插畫、隱喻與主視覺](/posts/design/2026-12-10-infographic-illustration-metaphor)
+- 延伸：[Larkin & Simon 1987 談圖什麼時候比文字省力](/posts/design/2026-12-10-infographic-larkin-simon-diagrams)、Tversky《Mind in Motion》、[Bateman〈Useful Junk?〉與四次重做](/posts/design/2026-12-10-infographic-bateman-useful-junk)、Neurath 與 Isotype、McCandless 與它受到的批評、2020 防疫圖卡、韓國確診者動線與中國健康碼
 
 ### 六、一串畫面與影片
 
 這一段回答：從一張圖變成一串畫面之後，順序怎麼排、要不要做成捲動或影片、旁白要不要上字。
 
-- 懶人包與多格畫面怎麼排
-- 捲動、點擊，還是一張靜態圖
-- 解說影片的畫面
-- 延伸：Segel & Heer 的資料故事七種結構、McCloud《Understanding Comics》、2014 服貿懶人包、[簡訊設計與志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77)、Mayer《Multimedia Learning》、Rosling、[Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt)、[3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim)
+- [懶人包與多格畫面怎麼排](/posts/design/2026-12-10-infographic-explainer-panels)
+- [捲動、點擊，還是一張靜態圖](/posts/design/2026-12-10-infographic-scroll-click-static)
+- [解說影片的畫面怎麼做](/posts/design/2026-12-10-infographic-explainer-video-frames)
+- 延伸：[Segel & Heer 的資料故事七種結構](/posts/design/2026-12-10-infographic-segel-heer-narrative)、McCloud《Understanding Comics》、2014 服貿懶人包、[簡訊設計與志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77)、Mayer《Multimedia Learning》、Rosling、[Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt)、[3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim)
 
 ### 七、讀者條件與工作流程
 
 這一段回答：同一張圖在手機、投影、字幕上要改什麼，中文排版有哪些規則。後半看一張圖從題目到發布，各家工作室與編輯部在哪裡設檢查點。
 
-- 手機與中文：字級、版面、排版
-- 資訊設計工作室與編輯部怎麼做一張圖
+- [手機與中文版面的圖怎麼改](/posts/design/2026-12-10-infographic-mobile-cjk-type)
+- [工作室與編輯部怎麼做一張圖](/posts/design/2026-12-10-infographic-studio-newsroom-workflow)
 - 延伸：Lupton《Thinking with Type》、《字型散步 Next》、日本図解書、[RE:LAB](/posts/design/2026-12-10-infographic-relab)、[報導者](/posts/design/2026-12-10-infographic-twreporter)、[SCMP](/posts/design/2026-12-10-infographic-scmp-graphics)、Beck 地鐵圖、資料視覺化宣言怎麼讀
 
 ### 八、做成 agent skill
 
 這一段回答：把前七段的判斷交給 agent 時，哪些能寫成程式檢查、哪些要給範例、哪些只能留給人。這一段假設你已經知道 agent skill 是什麼；不熟的先讀站上的 [Agent Skills：讓 AI 代理像資深工程師一樣工作的技能框架](/posts/ai/2026-04-10-agent-skills-engineering-workflows)。
 
-- AI 畫的資訊圖錯在哪
-- 設計工具的 AI 功能在做什麼
-- 為什麼 AI 做的設計都長一樣
-- 把設計判斷拆成四種：腳本、知識、範例、人
-- 先發散，再收斂
-- 本站個案：關卡全過，成品卻輸了
-- 延伸：Mackinlay 1986 APT、Wilke《Fundamentals of Data Visualization》、[Datawrapper 與 Flourish](/posts/design/2026-12-10-infographic-datawrapper-flourish)、[消失的圖表團隊](/posts/design/2026-12-10-infographic-disappearing-graphics-teams)
+- [AI 畫的資訊圖錯在哪](/posts/design/2026-12-10-infographic-ai-infographic-errors)
+- [設計工具的 AI 改了什麼](/posts/design/2026-12-10-infographic-design-tool-ai)
+- [為什麼 AI 做的設計都長一樣](/posts/design/2026-12-10-infographic-ai-design-sameness)
+- [把設計判斷拆成四種：腳本、知識、範例、人](/posts/design/2026-12-10-infographic-four-kinds-of-judgment)
+- [先發散，再收斂](/posts/design/2026-12-10-infographic-diverge-then-converge)
+- 本站個案：[關卡全過，成品卻輸了](/posts/design/2026-12-10-infographic-site-case-gates-passed)
+- 延伸：[Mackinlay 1986 APT](/posts/design/2026-12-10-infographic-mackinlay-apt)、Wilke《Fundamentals of Data Visualization》、[Datawrapper 與 Flourish](/posts/design/2026-12-10-infographic-datawrapper-flourish)、[消失的圖表團隊](/posts/design/2026-12-10-infographic-disappearing-graphics-teams)
 
 ## 五種篇目怎麼讀
 
@@ -183,9 +183,9 @@ draft: false
 
 **只讀主題篇。** 跳過所有導讀和組織篇，按順序讀上面八段每段「延伸」以外的篇名，連同這篇共 32 篇。每篇主題篇都會在文中連到它背後的書和論文，想深入時再點。
 
-**做數據圖。** 適合寫技術文章配圖、做報表和簡報的人。讀一、二、三段的主題篇，再加上「誤差線為什麼常被讀錯」與「手機與中文」。要深入，優先讀 Cleveland & McGill、Cairo《How Charts Lie》、Knaflic《Storytelling with Data》、Schwabish《Better Data Visualizations》。
+**做數據圖。** 適合寫技術文章配圖、做報表和簡報的人。讀一、二、三段的主題篇，再加上「誤差線為什麼常被讀錯」與「手機與中文版面的圖怎麼改」。要深入，優先讀 Cleveland & McGill、Cairo《How Charts Lie》、Knaflic《Storytelling with Data》、Schwabish《Better Data Visualizations》。
 
-**做懶人包與影片。** 適合做社群圖卡、懶人包、解說影片的人。先讀「被點開、被記住、被看懂是三件事」「先寫讀者要做的判斷，再選形式」「讓重點跳出來」「標題要寫結論嗎」。接著讀第五段與第六段的主題篇，最後讀「手機與中文」。導讀優先讀服貿懶人包、簡訊設計與志祺七七、Mayer《Multimedia Learning》、2020 防疫圖卡。
+**做懶人包與影片。** 適合做社群圖卡、懶人包、解說影片的人。先讀「被點開、被記住、被看懂是三件事」「先寫讀者要做的判斷，再選形式」「讓重點跳出來」「圖表標題要寫結論嗎」。接著讀第五段與第六段的主題篇，最後讀「手機與中文版面的圖怎麼改」。導讀優先讀服貿懶人包、簡訊設計與志祺七七、Mayer《Multimedia Learning》、2020 防疫圖卡。
 
 **讓 agent 出圖。** 適合要寫出圖或審圖 skill 的 AI 工程師。先讀第一段，包含 Borkin 與 Kosara & Haroz 兩篇論文導讀。再讀「先寫讀者要做的判斷，再選形式」「讓重點跳出來」「框、線、箭頭不是裝飾」，知道 agent 要做的判斷是什麼。最後讀第八段全部。
 

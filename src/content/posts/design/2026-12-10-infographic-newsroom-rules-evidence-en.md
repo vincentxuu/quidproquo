@@ -79,7 +79,7 @@ These rules point the same way across newsrooms, but no experiment tests them di
 | Lines from zero | The FT only requires columns to start at zero; its line section even lists three articles saying lines don't have to | The Economist's review cites a rule of thumb: when a line chart doesn't start at zero, leave at least a third of the plot area (the space inside the axes) empty below the line | Correll's experiment found lines are exaggerated by truncation just the same; the authors suggest setting the range by how large a change is meaningful |
 | Titles | Newsrooms: state the conclusion | C4: state the diagram type and scope | Conclusion titles save effort but can steer readers; see [Should a Chart Title State the Conclusion? Less Effort, Better Recall, and the Risk of Steering Readers](/posts/design/2026-12-10-infographic-conclusion-titles-en) |
 
-Behind the legend and box conflicts is most likely a difference in readers. A news chart is read once; a technical document is consulted again and again. Unfortunately, no study compares the two directly, and we found no experiment on whether concept diagrams are easier to read with boxes or without.
+Behind the legend and box conflicts is most likely a difference in readers. A news chart is read once; a technical document is consulted again and again. Unfortunately, no study compares the two directly, and we found no experiment on whether concept diagrams are easier to read with boxes or without; what a box in a concept diagram is usually read to mean is covered in "[Boxes, Lines and Arrows Are Not Decoration](/posts/design/2026-12-10-infographic-boxes-lines-arrows-en)".
 
 ## Three misattributions the originals correct
 

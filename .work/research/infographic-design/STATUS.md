@@ -40,3 +40,5 @@
 - 2026-12-11 17 篇 commit ab51fc6fa、order 24 圖說修正 57aaed7d0（皆未 push）；共 19/113 篇完成：主題 12/32、論文 4/8、經典 3/16、書籍 0/45、組織 0/12
 - 2026-12-11 第三批 17 篇並行起草：組織 39、40、49、78、80、87、88、94、96、97、106、108；主題 37、41、42、44、46（brief 加了上一批冷讀教訓、written-posts.txt）
 - 2026-12-11 第三批 17 篇完成：三關＋Codex 獨立冷讀（11 篇補跑）＋跨篇核對 13 項已修＋同批與總覽連結補齊；共 36/113（主題 17/32、論文 4/8、經典 3/16、組織 12/12、書籍 0/45）；未 commit
+- 2026-12-12 第三批已 push（4580a5e2f）。第四批 19 篇派工中（未 commit）：50 boxes-lines-arrows、52 larkin-simon-diagrams、59 icons-pictographs、60 bateman-useful-junk、62 icon-comprehension、64 illustration-metaphor、73 explainer-panels、75 segel-heer-narrative、79 scroll-click-static、81 explainer-video-frames、89 mobile-cjk-type、98 studio-newsroom-workflow、102 mackinlay-apt、103 ai-infographic-errors、104 design-tool-ai、107 ai-design-sameness、110 four-kinds-of-judgment、111 diverge-then-converge、112 site-case-gates-passed（檔名前綴 2026-12-10-infographic-）；收尾：Codex 冷讀、跨篇核對、補連結
+- 2026-12-12 第三批部署成功（run 48832468266）。第四批 19 篇初稿全完成；Codex 冷讀：10 篇已依回饋改稿，另 7 篇也已改稿完成；icon-comprehension 冷讀答案在 scratchpad/cold/ans/ 尚未改稿；bateman 由寫稿 agent 自跑 codex。62 改稿、跨篇核對約 20 項、補連結 43 處＋總覽、verify 綠、dev 看圖完成；待使用者確認後 commit

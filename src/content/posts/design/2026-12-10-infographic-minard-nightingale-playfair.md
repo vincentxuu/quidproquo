@@ -114,7 +114,7 @@ Minard 這張圖另一個長期的爭議，跟讀者能不能查值無關，而�
 - Kraak 用「在哪裡、是什麼、什麼時候」一系列問題考 Minard 的圖，波羅金諾會戰在哪、在莫斯科停了多久，圖都答不出來。他的結論仍是「one of the best maps ever made」，因為「It has probably never been designed with the purpose to answer these detailed questions」。
 - Nightingale 的圖撐住，靠的是她選形式時就想清楚讀者要做哪個比較，圓形本身沒有特別的優勢。Playfair 的原版也是如此。
 
-這正好接上系列開頭[〈[被點開、被記住、被看懂是三件事](/posts/design/2026-12-10-infographic-click-remember-understand)〉](/posts/design/2026-12-10-infographic-click-remember-understand)的區分。Minard 的圖要的是讓人感受戰爭的代價，這一點實驗沒有量；在「被看懂、查得到數字」上它表現很差，還會讓讀者帶走一個錯的因果。「史上最好」這種評語沒有說是對哪個目標而言，所以無法驗證。至於 Playfair，他當年想讓忙碌的人一眼看出走勢；現代改版加了第二個刻度，反而毀了他原本做對的事。
+這正好接上系列開頭〈[被點開、被記住、被看懂是三件事](/posts/design/2026-12-10-infographic-click-remember-understand)〉的區分。Minard 的圖要的是讓人感受戰爭的代價，這一點實驗沒有量；在「被看懂、查得到數字」上它表現很差，還會讓讀者帶走一個錯的因果。「史上最好」這種評語沒有說是對哪個目標而言，所以無法驗證。至於 Playfair，他當年想讓忙碌的人一眼看出走勢；現代改版加了第二個刻度，反而毀了他原本做對的事。
 
 ## 看到名圖時，先問兩個問題
 
@@ -154,7 +154,7 @@ Minard 這張圖另一個長期的爭議，跟讀者能不能查值無關，而�
 
 </details>
 
-系列裡談怎麼依讀者的判斷選形式、Bertin 的視覺變數那兩篇，可以和這篇搭配讀。
+系列裡〈[先寫讀者要做的判斷，再選形式](/posts/design/2026-12-10-infographic-task-before-form)〉可以和這篇搭配讀。
 
 ## 參考資料
 

@@ -132,7 +132,7 @@ Their advice to designers is practical: for most people, bars are about 2 percen
 
 Yes, but read the paper, not just the table.
 
-The table spread because it is short, memorable, and easy to turn into a rule. Heer and Bostock noted in 2010 that it had influenced automated presentation systems; Kim and Heer point out that APT, the 1986 automatic chart-design system, used Cleveland and McGill's ordering as its basis for effectiveness. But once it became a rule, all that survived was "position first." The paper's own qualifiers (the ordering is a hypothesis, the results hold for the graphs tested, position judgments depend on distance) fell away.
+The table spread because it is short, memorable, and easy to turn into a rule. Heer and Bostock noted in 2010 that it had influenced automated presentation systems; Kim and Heer point out that [APT](/posts/design/2026-12-10-infographic-mackinlay-apt-en), the 1986 automatic chart-design system, used Cleveland and McGill's ordering as its basis for effectiveness. But once it became a rule, all that survived was "position first." The paper's own qualifiers (the ordering is a hypothesis, the results hold for the graphs tested, position judgments depend on distance) fell away.
 
 Three things in the original are still worth taking with you:
 

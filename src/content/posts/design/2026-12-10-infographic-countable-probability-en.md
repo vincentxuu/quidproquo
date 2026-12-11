@@ -44,8 +44,6 @@ So the number of icons itself shapes how readers feel. Risks you want people to 
 
 Compared with bar charts, icon arrays hold up well. Kandel and colleagues ran two experiments in 2025. The first asked people to [estimate the difference between two risk values](https://arxiv.org/pdf/2509.16465); the second asked them to choose between two drugs based on survival rates. Icon arrays performed consistently on both the estimates and the choices. The study also found that estimating accurately and choosing well did not always line up, and results differed between people with low and high graph literacy.
 
-How much better natural frequencies ("8 in 100 people") really are than percentages, and how much of the effect survives when other teams rerun the experiments, is the subject of the series' reading guide to Gigerenzer's *Risk Savvy*.
-
 ## Quantile dotplots: cut a range into 20 dots
 
 Icon arrays handle "will it happen?" When the forecast is a number, such as how many minutes until the bus arrives, you need a different chart.
@@ -64,7 +62,7 @@ The third approach skips drawing the distribution and uses animation. HOPs (hypo
 
 In 2015, Hullman, Resnick, and Adar compared HOPs, error bars, and violin plots with 288 people; the animation advanced every 0.4 seconds. On questions comparing two or three values, such as "the chance that B is larger than A," [people using HOPs were more accurate](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0142444). People reading error bars and violin plots did badly on these questions: their mean error was above 36 percentage points on every one. For estimating the average of a single value, though, error bars were more accurate.
 
-The cost of HOPs is time. Accuracy depends on watching enough frames, and they cannot be printed, so they stop working in a PDF or a slide deck. How error bars themselves get misread is covered in the series post "Why error bars are so often misread."
+The cost of HOPs is time. Accuracy depends on watching enough frames, and they cannot be printed, so they stop working in a PDF or a slide deck. How error bars themselves get misread is covered in the series post "[Why Error Bars Get Misread](/posts/design/2026-12-10-infographic-error-bars-misread-en)."
 
 ## The effects are small, and text works too
 
