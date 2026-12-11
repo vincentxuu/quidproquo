@@ -18,7 +18,7 @@ Say you need to show six models' scores on four benchmarks. The reflex is a grou
 
 That doesn't make tables better. If you want readers to see that "the new model beats the old one on every benchmark," a table makes them subtract cell by cell, while a chart shows it at once. Tables and charts are good at different things. The trouble is that people who make graphics often treat "I have numbers" as "I need a chart."
 
-An earlier post in this series, "Write Down the Reader's Judgment Before Choosing a Form," argued that you should first write down what judgment the reader has to make, then pick the form. One option is not to draw a chart at all. Which judgments does a table handle better? What does the research say? And one paper on this is routinely misquoted.
+An earlier post in this series, "[Write Down the Reader's Judgment Before Choosing a Form,](/posts/design/2026-12-10-infographic-task-before-form-en)" argued that you should first write down what judgment the reader has to make, then pick the form. One option is not to draw a chart at all. Which judgments does a table handle better? What does the research say? And one paper on this is routinely misquoted.
 
 ## Three questions: table, chart, or both
 
@@ -118,7 +118,7 @@ When one of the three questions is "yes" and there is also a shape the reader sh
 2. **Chart in the body, full numbers in a table.** Chart only the direction readers need most, and put the table below the chart or in a collapsible section. This site's [post on accessibility in teaching articles](/posts/learning/2026-10-14-accessibility-in-teaching-articles-en) also recommends giving a one-sentence trend and a data table alongside any data chart; screen-reader users can go straight to the table.
 3. **Add a little chart to the table.** Muth suggests in-cell bars for the most important column, color scales to mark high and low values, or sparklines. Note that sparklines by default give each row its own y-axis, so each shows its own trend but rows can't be compared with each other: a row rising from 100 to 110 and another rising from 10 to 50 can look equally steep.
 
-How to lay out the table itself (number alignment, typefaces, zebra striping, mobile) is covered in "Table Typesetting: The Evidence on Alignment, Numeral Styles and Zebra Stripes" in this series.
+How to lay out the table itself (number alignment, typefaces, zebra striping, mobile) is covered in "[Table Typesetting: The Evidence on Alignment, Numeral Styles and Zebra Stripes](/posts/design/2026-12-10-infographic-table-typesetting-en)" in this series.
 
 ## Back to the model scores
 

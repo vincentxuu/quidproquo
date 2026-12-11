@@ -79,40 +79,40 @@ The series has 113 articles in eight parts. The first seven are for people who m
 This part answers: what kinds of goals a graphic can have and what research measured for each, and how much to trust a "research shows." The first article also covers a fourth goal, getting readers to act, measured through real behavior such as vaccination rates.
 
 - [Clicked, remembered, understood: three different things](/posts/design/2026-12-10-infographic-click-remember-understand-en)
-- Further reading: Borkin 2013/2016 on memorability; Kosara & Haroz 2018 on how much to trust "research shows"
+- Further reading: [Borkin 2013/2016 on memorability](/posts/design/2026-12-10-infographic-borkin-memorability-en); [Kosara & Haroz 2018 on how much to trust "research shows"](/posts/design/2026-12-10-infographic-kosara-haroz-replication-en)
 
 ### 2. Choosing the form
 
 This part answers: what to draw from a given dataset, and when not to draw at all. Where the classic "position beats angle" comes from and which tasks it holds for, and whether readers today can still read the graphics held up as classics.
 
-- Write down the reader's judgment first, then choose the form
-- When to use a table instead of a chart
-- Table layout: the evidence on alignment, numeric fonts, and zebra stripes
-- What's wrong with pie charts, 3D, and area icons
-- Further reading: Cleveland & McGill's ranking experiments, Bertin's *Semiology of Graphics*, Munzner, Minard and Nightingale retested, Cairo's three books
+- [Write down the reader's judgment first, then choose the form](/posts/design/2026-12-10-infographic-task-before-form-en)
+- [When to use a table instead of a chart](/posts/design/2026-12-10-infographic-when-to-use-tables-en)
+- [Table layout: the evidence on alignment, numeric fonts, and zebra stripes](/posts/design/2026-12-10-infographic-table-typesetting-en)
+- [What's wrong with pie charts, 3D, and area icons](/posts/design/2026-12-10-infographic-pie-3d-area-en)
+- Further reading: [Cleveland & McGill's ranking experiments](/posts/design/2026-12-10-infographic-cleveland-mcgill-heer-bostock-en), Bertin's *Semiology of Graphics*, Munzner, [Minard and Nightingale retested](/posts/design/2026-12-10-infographic-minard-nightingale-playfair-en), Cairo's three books
 
 ### 3. Focus, color, text
 
 This part answers: how to make readers see the right place first, how to choose colors, how to write titles and annotations. The second half covers readers who can't see the graphic, and which newsroom rules have evidence and which are just habit.
 
-- Make the point stand out: focus beats decluttering
-- Five decisions about color (including color blindness)
-- Should a chart title state the conclusion?
-- Write the slide title as a conclusion: the assertion–evidence experiments, the counter-evidence, and how to revise a deck
-- Where the words go: direct labels, legends, leader lines and how much to annotate
-- Beyond alt text: getting the point to people who can't see the chart
-- Which newsroom rules have evidence
-- Further reading: Tufte's three books, Knaflic's *Storytelling with Data*, Minto's *The Pyramid Principle*, PowerPoint and the Columbia disaster, the FT and NYT graphics teams
+- [Make the point stand out: focus beats decluttering](/posts/design/2026-12-10-infographic-focus-over-declutter-en)
+- [Five decisions about color (including color blindness)](/posts/design/2026-12-10-infographic-color-decisions-en)
+- [Should a chart title state the conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)
+- [Write the slide title as a conclusion: the assertion–evidence experiments, the counter-evidence, and how to revise a deck](/posts/design/2026-12-10-infographic-assertion-evidence-slides-en)
+- [Where the words go: direct labels, legends, leader lines and how much to annotate](/posts/design/2026-12-10-infographic-annotation-legends-en)
+- [Beyond alt text: getting the point to people who can't see the chart](/posts/design/2026-12-10-infographic-accessibility-beyond-alt-en)
+- [Which newsroom rules have evidence](/posts/design/2026-12-10-infographic-newsroom-rules-evidence-en)
+- Further reading: Tufte's three books, Knaflic's *Storytelling with Data*, Minto's *The Pyramid Principle*, [PowerPoint and the Columbia disaster](/posts/design/2026-12-10-infographic-tufte-powerpoint-columbia-en), the [FT](/posts/design/2026-12-10-infographic-ft-visual-data-en) and [NYT](/posts/design/2026-12-10-infographic-nyt-graphics-en) graphics teams
 
 ### 4. Maps and uncertainty
 
 This part answers: why area on a map misleads, how to choose class breaks, and how to draw error bars and probabilities so readers don't read "possible" as "certain."
 
-- Area on a map is not people: choropleths, cartograms, dot maps
-- Class breaks decide the conclusion: why the same air-pollution data turns yellow on one map and purple on another
-- Why error bars are so often misread
-- Drawing probability as something you can count
-- Further reading: Monmonier's *How to Lie with Maps*, Spiegelhalter, the hurricane cone and Taiwan's typhoon threat maps, Our World in Data
+- [Area on a map is not people: choropleths, cartograms, dot maps](/posts/design/2026-12-10-infographic-map-area-not-people-en)
+- [Class breaks decide the conclusion: why the same air-pollution data turns yellow on one map and purple on another](/posts/design/2026-12-10-infographic-map-classification-breaks-en)
+- [Why error bars are so often misread](/posts/design/2026-12-10-infographic-error-bars-misread-en)
+- [Drawing probability as something you can count](/posts/design/2026-12-10-infographic-countable-probability-en)
+- Further reading: Monmonier's *How to Lie with Maps*, Spiegelhalter, the hurricane cone and Taiwan's typhoon threat maps, [Our World in Data](/posts/design/2026-12-10-infographic-our-world-in-data-en)
 
 ### 5. Concept diagrams, icons, illustration
 
@@ -131,7 +131,7 @@ This part answers: once one graphic becomes a sequence of frames, how to order t
 - How to order explainer cards and multi-panel frames
 - Scrolling, clicking, or one static graphic
 - Frames in explainer videos
-- Further reading: Segel & Heer's seven genres of data stories, McCloud's *Understanding Comics*, the 2014 Cross-Strait Service Trade Agreement explainer, Simpleinfo and 志祺七七, Mayer's *Multimedia Learning*, Rosling, Kurzgesagt, 3Blue1Brown
+- Further reading: Segel & Heer's seven genres of data stories, McCloud's *Understanding Comics*, the 2014 Cross-Strait Service Trade Agreement explainer, [Simpleinfo and 志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77-en), Mayer's *Multimedia Learning*, Rosling, [Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt-en), [3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim-en)
 
 ### 7. Reading conditions and workflow
 
@@ -139,7 +139,7 @@ This part answers: what to change when the same graphic appears on a phone, a pr
 
 - Phones and Chinese: type size, layout, typesetting
 - How information design studios and newsrooms make a graphic
-- Further reading: Lupton's *Thinking with Type*, 《字型散步 Next》 (a Taiwanese guide to Chinese typefaces), Japanese 図解 books, RE:LAB, The Reporter (報導者), SCMP, Beck's Tube map, how to read data visualization manifestos
+- Further reading: Lupton's *Thinking with Type*, 《字型散步 Next》 (a Taiwanese guide to Chinese typefaces), Japanese 図解 books, [RE:LAB](/posts/design/2026-12-10-infographic-relab-en), [The Reporter (報導者)](/posts/design/2026-12-10-infographic-twreporter-en), [SCMP](/posts/design/2026-12-10-infographic-scmp-graphics-en), Beck's Tube map, how to read data visualization manifestos
 
 ### 8. Turning it into an agent skill
 
@@ -151,7 +151,7 @@ This part answers: when you hand the judgments from the first seven parts to an 
 - Splitting design judgment four ways: scripts, knowledge, examples, people
 - Diverge first, then converge
 - This site's case: every gate passed, and the output still lost
-- Further reading: Mackinlay's 1986 APT, Wilke's *Fundamentals of Data Visualization*, Datawrapper and Flourish, the vanishing graphics teams
+- Further reading: Mackinlay's 1986 APT, Wilke's *Fundamentals of Data Visualization*, [Datawrapper and Flourish](/posts/design/2026-12-10-infographic-datawrapper-flourish-en), [the vanishing graphics teams](/posts/design/2026-12-10-infographic-disappearing-graphics-teams-en)
 
 ## How to read the five kinds of articles
 
@@ -165,7 +165,7 @@ The 113 articles mix five kinds. Topic articles give rules and evidence; the oth
 | Classics | 16 | What a work, essay, video, or product did at the time, how it was passed on, how evidence revised it |
 | Organizations | 12 | A team's published process and checkpoints, and which checklist you can take away |
 
-If you're short on time, read the first five: this overview, [Clicked, remembered, understood](/posts/design/2026-12-10-infographic-click-remember-understand-en), Borkin, Kosara & Haroz, and "Write down the reader's judgment first, then choose the form." After those, each part can be read on its own.
+If you're short on time, read the first five: this overview, [Clicked, remembered, understood](/posts/design/2026-12-10-infographic-click-remember-understand-en), [Borkin](/posts/design/2026-12-10-infographic-borkin-memorability-en), [Kosara & Haroz](/posts/design/2026-12-10-infographic-kosara-haroz-replication-en), and "[Write down the reader's judgment first, then choose the form](/posts/design/2026-12-10-infographic-task-before-form-en)." After those, each part can be read on its own.
 
 ## Three evidence labels
 

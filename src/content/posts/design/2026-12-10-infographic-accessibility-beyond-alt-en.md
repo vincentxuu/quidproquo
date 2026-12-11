@@ -164,11 +164,11 @@ Tables do less for low-vision readers. [Alcaraz-Martínez et al. (2024)](https:/
 
 ## Color: simulators show the hue shift, not the reading trouble
 
-About 1 in 30 men in Taiwan can't tell red from green ([Kuo et al. 2023](https://www.mdpi.com/1422-0067/24/20/15247)), so on a technical article with a mostly male readership, a red-green chart will almost certainly lose someone. Many people check their palettes with a color-blindness simulator, but simulators capture which way the colors shift, not where real readers get stuck interpreting a chart ([Jiang, Arunkumar, and Bryan 2025](https://chrisbryan.github.io/assets/pdf/jiang2026hueman.pdf)). How the prevalence was measured and how the simulator study worked are covered in Decision 4 of this series' "Five Colour Decisions for a Chart".
+About 1 in 30 men in Taiwan can't tell red from green ([Kuo et al. 2023](https://www.mdpi.com/1422-0067/24/20/15247)), so on a technical article with a mostly male readership, a red-green chart will almost certainly lose someone. Many people check their palettes with a color-blindness simulator, but simulators capture which way the colors shift, not where real readers get stuck interpreting a chart ([Jiang, Arunkumar, and Bryan 2025](https://chrisbryan.github.io/assets/pdf/jiang2026hueman.pdf)). How the prevalence was measured and how the simulator study worked are covered in Decision 4 of this series' "[Five Colour Decisions for a Chart](/posts/design/2026-12-10-infographic-color-decisions-en)".
 
 They also found that reading breaks down not only in charts with hard-to-separate colors, but whenever redundant encoding or layout scaffolding is missing. So the fix is more than a new palette:
 
-- **Label directly.** Put the series name at the end of each line, so readers don't have to match colors to a legend (placement is covered in this series' "Where the Words Go: Direct Labels, Legends, Leader Lines and How Much to Annotate").
+- **Label directly.** Put the series name at the end of each line, so readers don't have to match colors to a legend (placement is covered in this series' "[Where the Words Go: Direct Labels, Legends, Leader Lines and How Much to Annotate](/posts/design/2026-12-10-infographic-annotation-legends-en)").
 - **Add a second encoding.** Solid versus dashed lines, different marker shapes in a scatterplot, patterns on bars.
 - **Keep color out of the description and the title.** That's WCAG 1.4.1: color must not be the only visual means of conveying information.
 

@@ -132,7 +132,7 @@ First, they remain among the few studies that put a number on how much distortio
 
 Second, the 1992 paper already split manipulation into "what you choose to graph" and "how you draw it". Thirty years on, both research and rulings are moving towards the first. The South African study finds selection the stronger tactic; what the ASA and the FTC penalise is mostly mismatched comparison bases, showing only the good side, and charts readers cannot verify.
 
-Who steps in when readers are misled? The answer is that rules exist only where money changes hands, and they mostly target how the data were chosen, not how the lines were drawn. Everywhere else, including your slides, reports and social media graphics, it is up to whoever makes the chart. Elsewhere in the series, "What Goes Wrong with Pie Charts, 3D and Area Icons" covers why areas and angles get misread; the checks below work alongside it.
+Who steps in when readers are misled? The answer is that rules exist only where money changes hands, and they mostly target how the data were chosen, not how the lines were drawn. Everywhere else, including your slides, reports and social media graphics, it is up to whoever makes the chart. Elsewhere in the series, "[What Goes Wrong with Pie Charts, 3D and Area Icons](/posts/design/2026-12-10-infographic-pie-3d-area-en)" covers why areas and angles get misread; the checks below work alongside it.
 
 ## A distortion check before you publish
 

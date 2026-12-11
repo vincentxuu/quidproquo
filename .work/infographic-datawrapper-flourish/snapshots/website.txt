@@ -1,0 +1,206 @@
+
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- New: Datawrapper has a new website | Datawrapper Blog
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+ Skip to main content 
+
+ Blog
+
+- Features 
+
+- Learn 
+
+- Pricing 
+
+- Contact 
+
+ Sign in 
+ Sign in 
+
+ This article is brought to you by Datawrapper, a data visualization
+ tool for creating charts, maps, and tables. Learn more.
+
+ All Blog Categories 
+ Datawrapper News
+ 2 min
+
+ December 22nd, 2025
+
+# New: Datawrapper has a new website
+
+ David Kokkelink
+
+ Some of you have already heard the news: Datawrapper has a freshly redesigned website! It features hand-picked examples of beautiful visualizations created with Datawrapper, a new Learn page that gives you all the resources you need to get the most out of the tool, and a unified navigation between our homepage and the blog.
+
+## What's new?
+We’ve put our visualization features more front and center than ever — from dark mode and accessibility support to exporting charts for PowerPoint. These are the tools many of you use every day, and the new site makes them easier to explore and understand.
+In the Learn overview, you will find quick links to the numerous resources we've created to help you make great visualizations with Datawrapper: from your first chart tutorial in the Academy, to regular webinars, and data vis tips and best practices on our blog.
+You’ll also find a growing collection of visualization examples from both our team and our customers, showing you how Datawrapper charts, maps, and tables are used by real newsrooms, companies, and organizations around the world.
+So go ahead: have a look around, and let us know what you think!
+
+ David Kokkelink (he/him, @DavidKokkelink) is a co-founder and co-CEO of Datawrapper. Originally a software developer, he works across our customer-facing and product development teams to make sure Datawrapper is headed in the right direction. David lives in Berlin.
+
+ Liked this article? Maybe your friends will too:
+ LinkedIn Bluesky
+
+## Newsletter
+
+ Sign up to our newsletters to get notified about everything new on
+ our blog.
+
+## Related Posts
+
+### A new design and name for our documentation
+ November 18th, 2026 by Alicia Madlangbayan 
+
+### New in locator maps: Pick from more icons or upload your own
+ November 4th, 2026 by Lisa Charlotte Muth 
+
+### New: Full keyboard navigation and dynamic font scaling
+ October 14th, 2026 by Elana Levin Schtulberg 
+
+## All Blog Categories
+
+ Climate visColor in data visCovid visData Vis Book ClubData Vis DispatchData vis do’s & don’tsDatawrapper NewsFix my chartHow to deal with dataMap StoriesMapsOpinionsTeam news and hiringUncategorizedUnder the hoodUnwrappedUser storiesWeekly Charts
+ View a chronological list of our articles Learn more about our newsletters
+
+- 
+
+- Get Support
+
+- Contact Us
+
+- Product
+
+- Charts
+
+- Maps
+
+- Tables
+
+- Pricing
+
+- Case Studies
+
+- Features
+
+- All Features
+
+- Custom Themes
+
+- Dark Mode
+
+- Print Export
+
+- Localization
+
+- Teams
+
+- Accessibility
+
+- Privacy
+
+- Security
+
+- PowerPoint Integration
+
+- Resources
+
+- Blog
+
+- Docs
+
+- River
+
+- Webinars
+
+- Training Materials
+
+- Developer Docs
+
+- Company
+
+- About Us
+
+- Latest Improvements
+
+- Careers
+
+- Privacy Policy
+
+- Cookie Preferences
+
+- Terms of Service
+
+- Imprint
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+ © 2026 Datawrapper is developed by Datawrapper GmbH
+

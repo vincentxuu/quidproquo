@@ -20,7 +20,7 @@ One experiment tested exactly that. Researchers made three versions of the same 
 
 By the end you will have an order of operations: pick one point, gray everything, color only that point and write one annotation, and decide what to delete last.
 
-It follows "Write down the reader's judgment before choosing a form" in this series: once the form is chosen, the next job is getting readers to look at the right place first. If you haven't decided whether the chart should get clicked, remembered, or understood, read [Clicked, Remembered, Understood Are Three Different Goals](/posts/design/2026-12-10-infographic-click-remember-understand-en) first.
+It follows "[Write down the reader's judgment before choosing a form](/posts/design/2026-12-10-infographic-task-before-form-en)" in this series: once the form is chosen, the next job is getting readers to look at the right place first. If you haven't decided whether the chart should get clicked, remembered, or understood, read [Clicked, Remembered, Understood Are Three Different Goals](/posts/design/2026-12-10-infographic-click-remember-understand-en) first.
 
 ## Where the declutter advice comes from
 
@@ -57,7 +57,7 @@ Four things to keep in mind when reading this result:
 
 - The participants were 24 undergraduates, and the task was recall after 10 seconds. The authors themselves say they don't know whether the results extend to readers who can study the chart at leisure.
 - The focused version added both color and an annotation sentence, so the experiment can't separate their contributions. The authors did this on purpose to maximize the contrast.
-- Rewriting the title as a narrative sentence counted as part of decluttering for some charts, not something only the focused version had. Whether titles should state the conclusion is a separate question, covered in "Should a Chart Title State the Conclusion?" in this series.
+- Rewriting the title as a narrative sentence counted as part of decluttering for some charts, not something only the focused version had. Whether titles should state the conclusion is a separate question, covered in "[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)" in this series.
 - Some participants felt the focused version "had an agenda" and trusted it less.
 
 ## Emphasize with one feature, and make the difference large
@@ -70,7 +70,7 @@ The first step in focusing is making those data points pop out at a glance. Visi
 
 Which feature is most prominent varies between studies. Mairena et al. found color the least prominent and blur the most; [Lee et al. 2026](https://hcil.snu.ac.kr/cms/uploads/Revisiting_Channel_Effectiveness_d6e6bb01a8.pdf) found hue and area had the highest pop-out rates (how often the target was found at a glance), and recommend prioritizing hue over luminance or saturation when pop-out is the goal. The chart types, exposure times, and magnitudes differed. For anyone making charts, the takeaway is: pick one feature, widen the gap, then shrink the chart and glance at it to confirm it actually pops out. Having "added a color" isn't enough.
 
-When you use color, newsroom practice matches the experiments. [Datawrapper's advice](https://www.datawrapper.de/blog/emphasize-with-color-in-data-visualizations) is to gray out all categories first, then color the important one. Which colors, how many, and how to handle color blindness are covered in "Five Colour Decisions for a Chart" in this series.
+When you use color, newsroom practice matches the experiments. [Datawrapper's advice](https://www.datawrapper.de/blog/emphasize-with-color-in-data-visualizations) is to gray out all categories first, then color the important one. Which colors, how many, and how to handle color blindness are covered in "[Five Colour Decisions for a Chart](/posts/design/2026-12-10-infographic-color-decisions-en)" in this series.
 
 ## Grouping: place things together, or box them
 
@@ -99,7 +99,7 @@ Here's a fictional dataset: six embedding APIs, 1,000 requests each, measuring p
 
 ![Decluttered version: six identical gray horizontal bars sorted largest to smallest with values at the ends](/images/posts/2026-12-10-infographic-focus-over-declutter/decluttered-en.svg)
 
-**Focused.** Only three more changes: D turns red and everything else light gray; next to D, "the service we use now" in the same red; next to A, a gray note on how much switching would save. The title also becomes a conclusion; the trade-offs of that step are left to "Should a Chart Title State the Conclusion?"
+**Focused.** Only three more changes: D turns red and everything else light gray; next to D, "the service we use now" in the same red; next to A, a gray note on how much switching would save. The title also becomes a conclusion; the trade-offs of that step are left to "[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)"
 
 ![Focused version: D's bar is red and the rest light gray, with a same-color note "the service we use now"; the title says D's p95 latency is more than double the other five](/images/posts/2026-12-10-infographic-focus-over-declutter/focused-en.svg)
 

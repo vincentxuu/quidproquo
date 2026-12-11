@@ -22,7 +22,7 @@ description: "圓餅圖到底能不能用：讀者讀圓餅靠什麼、部分占
 
 ## 圓餅被嫌的理由：據說讀者在比角度
 
-反對圓餅的理由，多半追溯到 [Cleveland 與 McGill 1984 年的圖形知覺研究](https://www.statsclass.com/dsci310/Notes/Cleveland_McGill_EPT.pdf)。他們把讀圖拆成幾種基本判斷，排出「共同軸上的位置（例如幾根長條的頂端對著同一條刻度）最準，長度、角度次之，面積更差」的順序。圓餅被歸在角度與面積，長條被歸在位置與長度，於是「長條比圓餅準」就成了規則。這份排序怎麼量出來、後來的重做改了什麼，見系列的論文導讀〈「位置比角度準」怎麼量出來的〉。
+反對圓餅的理由，多半追溯到 [Cleveland 與 McGill 1984 年的圖形知覺研究](https://www.statsclass.com/dsci310/Notes/Cleveland_McGill_EPT.pdf)。他們把讀圖拆成幾種基本判斷，排出「共同軸上的位置（例如幾根長條的頂端對著同一條刻度）最準，長度、角度次之，面積更差」的順序。圓餅被歸在角度與面積，長條被歸在位置與長度，於是「長條比圓餅準」就成了規則。這份排序怎麼量出來、後來的重做改了什麼，見系列的論文導讀〈[「位置比角度準」怎麼量出來的](/posts/design/2026-12-10-infographic-cleveland-mcgill-heer-bostock)〉。
 
 問題是，讀者看圓餅時不一定在比角度。[Skau 與 Kosara 2016](https://kosara.net/papers/2016/Skau-EuroVis-2016.pdf) 把圓餅拆開：只留弧長、只留角度、只留面積，各做成一種圖讓線上受試者讀數值。結果角度是三種線索裡最不重要的一個，作者的結論是「Angle is clearly not a significant bearer of information in pie charts」。圓心被挖空的甜甜圈圖，讀起來跟圓餅一樣準。
 

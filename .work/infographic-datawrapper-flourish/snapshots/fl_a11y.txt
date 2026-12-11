@@ -1,0 +1,285 @@
+
+- Accessible Data Visualization & WCAG Support | Flourish
+- 
+- 
+- 
+
+- Product
+Create
+
+- 
+
+Data visualization
+Create interactive charts and maps using no-code templates
+
+- 
+
+Flourish stories
+Build multi-step explainers with charts and captions
+
+- 
+
+Interactive content
+Visualize text, images and audio with interactive templates
+
+AI-powered
+
+- 
+
+Flourish Assistant
+Refine your charts faster with AI guidance
+
+- 
+
+Flourish Connector
+Connect Flourish to MCP-compatible AI tools
+
+- Examples
+
+- Solutions
+Industry
+
+- Financial services
+
+- Professional services
+
+- Newsrooms
+
+- Marketing
+
+- Nonprofits
+
+- Government
+
+- Education
+
+Use cases
+
+- Elections and polling
+
+- Sports and competitions
+
+- Maps
+
+- Survey responses
+
+- Scrollytelling
+
+- AI-powered workflows
+
+- Case studies
+
+Case studies
+
+- How teams tell data stories → Discover how organizations, agencies and newsrooms use Flourish
+
+- Resources
+
+- Master data storytelling → Build stronger data communication skills with our 5-step framework
+
+Get started
+
+- Master data storytelling
+
+- Help center
+
+- Chart guides
+
+- Webinars
+
+- Training
+
+- Flourish for developers
+
+Explore
+
+- Blog
+
+- What's new
+
+- Experts network
+
+- Datasets
+
+- Accessibility
+
+- Pricing
+Log in Sign up
+
+# Accessibility
+
+## Explore our commitment to creating accessible visualizations that ensure everyone can understand and engage with data. Used by organizations like the BBC, LSEG, and major financial institutions to deliver accessible data stories at scale.
+Get started now
+
+#### Built-in accessibility
+
+Create accessible visualizations with built-in features like screen reader support, keyboard navigation, and auto-contrast labels – no extra setup needed.
+
+#### Inclusive design choices
+
+Make your data stories accessible with clear titles, high-contrast colors, and downloadable data. Add thoughtful annotations and alternative formats.
+
+#### Flexible exploration
+
+Let users engage with your visualizations in their preferred way – whether through visuals, keyboard controls, or screen reader interaction.
+
+## Flourish accessibility features
+Discover all the tools and features Flourish offers to make data visualizations more accessible. From screen reader support to auto-contrasting labels, we’re committed to ensuring your visualizations are clear, inclusive, and easy for everyone to engage with – no matter how they interact with data.
+
+### Screen reader and keyboard support
+Access data in multiple ways: through overall chart descriptions, navigable data points, or downloadable data files. Our features ensure every user can understand the key insights.
+Screen-reader descriptions: Each visualization includes a screen-reader description explaining the chart type and purpose. Titles, subtitles, and annotations are read out by default.
+Data downloads: Access the underlying data as CSV to explore using preferred tools or assistive technologies.
+Reduced-motion support: Automatically adapts animations for users who prefer less movement.
+
+### Multiple ways to understand data
+Give users the flexibility to interact with and explore your visualizations in ways that meet their unique needs – efficiently and effectively.
+Interactive exploration: Navigate through data points using keyboard controls, with screen reader support for detailed insights
+Downloadable data: Access the underlying data in CSV format for analysis in preferred tools
+Auto-contrast labels: Ensure text is always legible through automatic contrast adjustment and text stroke options
+Clear titles and annotations:Make data stories more understandable through thoughtful labeling and context
+View features by template
+
+## Things you can do in Flourish to improve accessibility
+The accessibility of a Flourish visualization depends both on our platform features and how users implement them. While we provide the tools and capabilities for creating accessible charts, the final accessibility level also depends on user choices like color palettes, descriptive titles, and clear annotations. That’s why instead of a blanket WCAG AA certification, we focus on enabling and guiding users to create accessible visualizations.
+
+https://public.flourish.studio/visualisation/20837939/visualisation.json?ref=embed-script
+
+## Table of accessibility features
+Below is a table detailing which of our templates support specific accessibility features and the versions they were introduced in. It’s a quick reference to keep you informed about Flourish’s ongoing accessibility enhancements across our range of templates.
+
+https://public.flourish.studio/visualisation/19669253/visualisation.json?ref=embed-script
+
+## Our approach to accessibility standards
+We provide tools and features to help create accessible visualizations while recognizing that final accessibility depends on implementation choices. Our features support key WCAG principles:
+
+https://public.flourish.studio/visualisation/21300479/visualisation.json?ref=embed-script
+Flourish is ready for the European Accessibility Act (EAA), in force since June 2025, and we keep improving accessibility with every release:
+
+- ✅ EAA-ready with ACR (Accessibility Conformance Report) documentation available
+
+- ✅ Regular accessibility updates – see our accessibility changelog for the latest improvements
+
+- ✅ Named in the DataViz Accessibility Advocacy and Advisory Group’s recommended tools list
+
+- ✅ Ongoing improvements toward WCAG 2.2 AA
+To request our ACR documentation, please contact us.
+View our accessibility features table to see which features are supported in each template.
+
+## Accessibility changelog
+As part of our ongoing commitment to accessibility, we regularly update our templates and components to enhance screen reader support, keyboard navigation, and overall usability. This changelog documents specific improvements we’ve implemented across our platform, helping you track our progress toward making data visualization accessible to everyone.
+
+https://public.flourish.studio/visualisation/23048582/visualisation.json?ref=embed-script
+
+## Logging accessibility feedback and requests
+We encourage our users to help us improve the platform’s accessibility by reporting any issues they encounter. If you come across an element within a Flourish embed that appears to lack keyboard accessibility, please send us a bug report, including the URL and a description of the problematic elements. Your feedback is invaluable in our ongoing efforts to create a more inclusive and accessible platform for everyone.
+
+I don't think I've ever seen a vendor respond in such a detailed and thoughtful manner on the topic of accessibility.”Yahoo
+
+Really interesting to see how much you are doing to continually improve things based on latest guidance on accessibility and other innovations.”Oglivy (WPP)
+
+## Easy, quick,
+beautiful
+
+### Explore and explain your data with stunning visualizations and stories. Publish, present or download. No need to code or install software.
+Get started now
+
+#### Company
+
+- About us
+
+- Careers
+
+- Security
+
+- Pricing
+
+- Terms
+
+- Privacy policy
+
+- FAQs
+
+#### Product
+
+- Data visualization
+
+- Flourish stories
+
+- Interactive content
+
+- Flourish Assistant
+
+- Flourish Connector
+
+- Powerpoint
+
+#### Explore
+
+- Examples
+
+- Elections & polls
+
+- Sports & competitions
+
+- Interactive maps
+
+- Survey responses
+
+- Scrollytelling
+
+- Chart guides
+
+- AI-powered workflows
+
+- Blog
+
+#### Solutions
+
+- Financial services
+
+- Professional services
+
+- Newsrooms
+
+- Marketing
+
+- Nonprofits
+
+- Government
+
+- Education
+
+- Case studies
+
+#### Resources
+
+- Master data storytelling
+
+- What's new
+
+- Help docs
+
+- Training
+
+- Webinars
+
+- Datasets
+
+- Accessibility
+
+- Experts network
+
+- For developers
+
+#### Flourish
+Flourish is a registered trademark of Canva UK Operations Ltd, UK
+company 08825531
+33 Hoxton Square
+London N1 6NN
+
+#### Stay in touch
+Subscribe to our newsletter
+
+© 2026 Flourish, a Canva UK Operations Limited brand. All rights reserved.
+

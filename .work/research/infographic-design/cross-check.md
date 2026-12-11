@@ -232,3 +232,34 @@ zh＋en 各一：order 4、5、15、19、23、24、30、31；只改 zh：order 2
 | Zacks 1998 | 15 -pie-3d-area |  | [Zacks 等人 1998] 發現加上透視深度確實降低準確度，但讓讀者稍等片刻再作答，差距就縮小了。 |
 | Zacks 1999 | 4 -task-before-form |  | [Zacks 與 Tversky 1999] 的實驗發現，同樣兩個數字，畫成折線，讀者會描述成趨勢（「隨著 X 增加，Y 下降」）；畫成長條，讀者會描述成比較（「A 比 B 大」）。 |
 | Zacks 1999 | 4 -task-before-form |  | 看趨勢 ／ 折線，線尾標名稱 ／ 分組長條、原始表格 ／ 長條被讀成個別比較（Zacks & Tversky 1999）；表格較慢（Katsarava 2025） |
+
+## 第三批（2026-12-11，17 篇）
+
+### 研究筆記更正（正文已照一手來源寫；筆記本身未改）
+- Brewer & Pickle 2002「約 28%」：實為比較題答對率 43%→72%，單張圖題目沒有改善（order 42）
+- seg-D「BBC #dddddd 只用在啞鈴圖」：原文另有依條件替長條上色的範例（order 37）
+- facet-orgs「The Pudding 不收只由 AI agent 產生的投稿」：2026-09～10 才加入，11 月暫停收件（order 80，網頁存檔 13 版比對）
+- Hullman 2015「平均誤差超過 36 個百分點」：限誤差線與小提琴圖（order 46）
+- Yang 2024：量的是信任，不是理解；範圍卡「文字摘要一樣有效」改寫為「一樣受信任」（order 46）
+- facet-orgs「Flourish 被收購時 44 人併入」：查無一手來源，未寫（order 106）
+- SCMP「研究最多占一半時間」：原文 sometimes up to half（order 97）
+- ETtoday 報導「核四公投」：2025 年公投是核三，原影片逐字稿取不到，正文改寫成「之後處理公投題目時」（order 78）
+
+### 規劃表
+- order 39 範圍卡「接 26」改「接 37」（舊編號殘留）；全表「前置」欄已檢查，無往後引用
+
+### 跨篇補充
+- order 94 RE:LAB：Tal & Wansink 2016 查無撤稿，補 Cornell 2018 學術不當聲明
+- order 87、97、80 流程圖節點超過 9：87、97 併成每列一框；80 的「否」出口改為無框文字
+
+### 跨篇一致性核對（agent 報告 scratchpad/crosscheck3.md，13 項＋1 邊界）— 已修
+- ft-visual-data：Borkin 2016「標題被看得最久」→「最常被看、最常被寫出來」（最久是說明段、圖例、表頭；標題最久只在辨識階段）；Ajani 列改連 focus-over-declutter
+- newsroom-rules-evidence：Tse「數據沒有公開」→ 投影片沒附數字，85% 是 Aisch 2017 公開的按鈕點擊率，連 nyt-graphics；Burn-Murdoch 職稱改首席資料記者
+- nyt-graphics：人數改為 2013 約 30／2014 底約 40／2016 三十五出頭（口徑不同）；tldr 補年份
+- relab：「有完整交代」改「重做的經過見」（kosara 篇未談 Wansink）；Tal & Wansink 參考資料補 2014 線上先行
+- datawrapper-flourish：Archie Tse 職稱拿掉（2016 時為副總監）
+- twreporter：Sigma 譯名統一「資料新聞獎」；RE:LAB 補連結
+- 未寫篇目改未來式：disappearing（order 103）、countable（48）、datawrapper（104）、map-classification（43）
+- 3blue1brown-manim：Kurzgesagt 補連結
+- 邊界案例未改：conclusion-titles 重述 Kong 2019 條件（Kong 不是論文導讀主論文；保留）
+- 同批互相引用與總覽清單：腳本補 77 處篇名連結＋總覽 31 處（含前兩批遺留的未連結篇名）

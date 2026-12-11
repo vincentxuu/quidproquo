@@ -35,7 +35,7 @@ description: "同一份資料該畫成什麼、什麼時候不用畫：讀值、
 
 ## 「位置比角度準」只對一種判斷成立
 
-選圖規則裡最有名的一條，是視覺編碼的準確度排序：位置（點或長條頂端對著同一條刻度比高低）最準，長度（例如堆疊長條中間那段，起點不齊，只能比長短）與角度其次，面積更差，顏色排在最後。它來自 [Cleveland 與 McGill 1984 年的實驗](https://www.statsclass.com/dsci310/Notes/Cleveland_McGill_EPT.pdf)，受試者判斷「小的是大的幾 %」；[Heer 與 Bostock 2010 年](https://vis.stanford.edu/files/2010-MTurk-CHI.pdf)用線上受試者重做，大致的排序還在。兩篇的實驗細節，以及下面幾篇後續研究的樣本與做法，見系列的論文導讀〈「位置比角度準」怎麼量出來的〉。
+選圖規則裡最有名的一條，是視覺編碼的準確度排序：位置（點或長條頂端對著同一條刻度比高低）最準，長度（例如堆疊長條中間那段，起點不齊，只能比長短）與角度其次，面積更差，顏色排在最後。它來自 [Cleveland 與 McGill 1984 年的實驗](https://www.statsclass.com/dsci310/Notes/Cleveland_McGill_EPT.pdf)，受試者判斷「小的是大的幾 %」；[Heer 與 Bostock 2010 年](https://vis.stanford.edu/files/2010-MTurk-CHI.pdf)用線上受試者重做，大致的排序還在。兩篇的實驗細節，以及下面幾篇後續研究的樣本與做法，見系列的論文導讀〈[「位置比角度準」怎麼量出來的](/posts/design/2026-12-10-infographic-cleveland-mcgill-heer-bostock)〉。
 
 要記住的是條件：這個排序量的是「讀精確比例」這一種判斷。換了判斷，結果就會變。
 
