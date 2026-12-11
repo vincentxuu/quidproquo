@@ -40,6 +40,15 @@ That write-then-perform-as-dialogue generation is the same mechanism as Gemini's
 
 NotebookLM's known limits frame the whole category: fixed hosts, uneditable scripts, no voice choice, and no commercial-use license on the free tier. Nearly every alternative sells exactly those four holes filled.
 
+## Make one yourself: NotebookLM in five minutes
+
+1. **Create a notebook and add sources**: upload PDFs, paste web links, or paste text directly. Generation is grounded only in these sources, so source quality decides summary quality.
+2. **Studio → Audio Overview → Customize**: the "Brief" format is a roughly two-minute solo short — use it first to audition the overall accent. For a full two-host deep dive like lecture-01, pick the default deep-dive format (length varies with source size, typically ten-plus minutes).
+3. **Write a focus prompt** (optional): e.g. "focus on the gap between model capability and system reliability, using the course's tool-calling examples". Leave it blank and the system free-associates.
+4. **Set the language to Traditional Chinese (Taiwan)**: this is the setting verified on lecture-01, with Taiwan lexicon throughout (程式, 軟體, 行事曆). Other language settings follow those languages' conventions instead.
+5. **Generate and preview in the panel**: previous versions stay listed, so you can compare takes after tweaking the prompt.
+6. **Download the MP3** from the audio card's menu (lecture-01 exported as 44.1 kHz mono, 48 kbps). Then two checks before it counts as done: scan a full transcript for Taiwan lexicon markers, and ear-verify tones with the tone pack from the series overview.
+
 ## How to choose
 
 1. **Just understand a document quickly**: use NotebookLM directly. The Traditional Chinese (Taiwan) setting produced verified Taiwan Mandarin in our test, with zero setup.

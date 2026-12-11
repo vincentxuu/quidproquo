@@ -52,7 +52,7 @@ resp = _request("POST", "interactions", {
 })
 ```
 
-We wrapped this as a `dialogue` subcommand (script lines prefixed `A:`/`B:`), with the automatic ASR check attached. Verification status at writing time: single-speaker synthesis with designed voices is fully tested (the tone pack ran this way); the two-speaker generator is implemented and syntax-checked, and its first end-to-end generation is pending the daily quota reset — see Limits.
+We wrapped this as a `dialogue` subcommand (script lines prefixed `A:`/`B:`), with the automatic ASR check attached. Verified on 2026-12-11 after the quota reset: the ten-turn script (656 characters) generated in a single lite-model request (126 seconds), and the automatic ASR check passed at 1.4% CER; one spot ("71 頁投影片" transcribed as "71 頁同一篇") is still worth an ear check, per part 3's lesson.
 
 ## Quota economics: a 10× difference
 
@@ -75,7 +75,7 @@ The rule: **compress request count first (two-speaker mode, batching), then spen
 
 ## Limits and findings
 
-- At writing time, end-to-end two-speaker generation had not yet been verified (first attempt post-reset is the verification). The request format follows the official documentation; the remaining risk is how faithfully the model follows Chinese turn labels, with line-by-line synthesis as the fallback.
+- End-to-end two-speaker generation is now verified (one request, 1.4% CER) after the quota reset. The remaining risk is how faithfully the model follows Chinese turn labels as scripts grow longer; keep long dialogues segmented and ear-check each segment.
 - Quota counts requests, not characters: one long script per request is the most efficient use, but request payloads have practical ceilings — our explainer-video pipeline keeps chunks around two to three minutes.
 - Designed voices are persistent assets inside one account/project: IDs do not transfer across accounts. Archive the ID together with its description (we keep a `voices.txt` registry).
 

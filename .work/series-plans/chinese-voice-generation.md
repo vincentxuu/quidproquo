@@ -23,7 +23,7 @@
 | 1 | ASR 與 TTS：先分清方向（Cohere Transcribe 2 實測） | 兩條管線各吃什麼、吐什麼，CER 在量什麼 | 在 Mac 上裝好 Transcribe 2 並轉寫自己的錄音 | Cohere blog/HF 模型卡（read）、本站實測 | 已寫（雙語，含 flow-diagram） |
 | 2 | 零樣本複製為什麼字不準 | VoxCPM2/Qwen3 用三種參考音複製，為何 CER 低但人耳錯 | 用聲調測試包驗任何克隆模型，不被 CER 迷惑 | 本站實測（三來源複製皆敗） | 已寫（雙語） |
 | 3 | 參考音品質：悶、鼻音、拖尾的頻譜來源 | 手機錄音的頻寬天花板在哪，EQ/降噪救得回多少 | 量一段錄音的頻譜並決定能補多少、該不該重錄 | 本站頻譜量測＋EQ 實測 | 已寫（雙語） |
-| 4 | 設計聲音與雙人模式（Gemini） | 不複製、直接設計一支聲音，並用原生雙人模式生成對話 | 設計一支持久聲音並以 1 次請求生成整段雙人對話 | Gemini 官方文件（partial：multi-speaker 章節）、本站實作 | 已寫（雙語；雙人生成待額度重置後驗收，正文已明示） |
+| 4 | 設計聲音與雙人模式（Gemini） | 不複製、直接設計一支聲音，並用原生雙人模式生成對話 | 設計一支持久聲音並以 1 次請求生成整段雙人對話 | Gemini 官方文件（partial：multi-speaker 章節）、本站實作 | 已寫（雙語；雙人生成已於 2026-12-11 額度重置後驗證，CER 1.4%） |
 | 5 | 免費量產線：edge 預設聲音＋發音表 | 不用額度怎麼穩定量產中文旁白 | 用 lexicon＋自動 ASR 檢查跑完整條 narration 管線 | 本站 tts.py 管線、edge 聲調測試 8/8 | 已寫（雙語） |
 | 6 | 2026 開源模型全景 | Fish S2/CosyVoice3/IndexTTS2/OmniVoice/Kokoro 各自定位、授權與 Mac 可行性 | 依授權、平台、語言選一個本機候選試跑 | SEED leaderboard（snippet）、liudon 實測（partial）、Fish S2 論文（abstract） | 已寫（雙語） |
 | 7 | NotebookLM 式摘要：託管生成器與替代品 | 丟資料就出雙人摘要的產品長什麼樣、同類替代品有哪些、與自建管線差在哪 | 判斷何時用 NotebookLM/替代品、何時自建雙人管線 | 本站 lecture-01.mp3 實測、既有口音 A/B 研究、Podcastify/Jellypod 比較文（partial）、Open Notebook 官方文件 | 已寫（雙語） |
