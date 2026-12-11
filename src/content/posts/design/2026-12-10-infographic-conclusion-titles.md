@@ -27,7 +27,7 @@ description: "圖表標題寫主題名詞、結論句還是問題句：結論標
 ```diagram
 title: A 仍領先，B 八個月追到只差 200 人
 desc: A 方案每月新註冊在 900 到 960 人之間持平；B 方案從 250 人一路升到 760 人，到 8 月兩者只差 200 人。
-caption: 示意資料。換算：y = 300 − 人數 × 0.24，x = 80 + 60 × (月份 − 1)，縱軸從 0 起。
+caption: 示意資料，縱軸從 0 起。
 ---
 <svg viewBox="0 0 640 340">
   <text class="dg-small" x="64" y="32" dominant-baseline="central">每月新註冊（人）</text>

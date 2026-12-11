@@ -27,7 +27,7 @@ Start with an example. The data below are illustrative: monthly new sign-ups for
 ```diagram
 title: Plan A still leads; Plan B closed to within 200 in eight months
 desc: Plan A's monthly sign-ups stay flat between 900 and 960; Plan B rises from 250 to 760, so by August the gap is 200.
-caption: Illustrative data. Conversion: y = 300 − sign-ups × 0.24, x = 80 + 60 × (month − 1); the y-axis starts at 0.
+caption: Illustrative data; the y-axis starts at 0.
 ---
 <svg viewBox="0 0 640 340">
   <text class="dg-small" x="64" y="32" dominant-baseline="central">New sign-ups per month</text>
