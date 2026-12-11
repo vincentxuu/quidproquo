@@ -1339,6 +1339,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'chinese-voice-generation',
+    category: 'ai-agents',
+    names: { 'zh-TW': '中文聲音製作', en: 'Chinese Voice Generation' },
+    descriptions: {
+      'zh-TW': '做中文旁白、課程摘要與雙人對話的選型路線：先分清 ASR 與 TTS，用人耳聲調測試驗字準，再依需求走免費量產（edge＋發音表）、設計聲音（Gemini）、託管生成器（NotebookLM）或微調自己的聲音。',
+      en: 'Routes to Chinese narration, course summaries, and two-host dialogue: separate ASR from TTS first, verify pronunciation by ear with a tone test pack, then choose free-tier volume production (Edge plus a lexicon), designed voices (Gemini), hosted generators (NotebookLM), or fine-tuning your own voice.',
+    },
+  },
+  {
     slug: 'daodao-community-ops',
     category: 'business',
     names: { 'zh-TW': '島島阿學怎麼經營', en: 'How DaoDao Runs a Learning Community' },
@@ -1363,6 +1372,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     descriptions: {
       'zh-TW': '從肌肉、骨骼、能量到疼痛與老化，用系統性回顧和教科書認識人體怎麼運作，並標明每個說法的證據確定性。不給訓練處方，只說哪些有證據、哪些只是關聯、哪些查不到。',
       en: 'How the body works, from muscle, bone and energy to pain and ageing, read through systematic reviews and textbooks, with the certainty of evidence marked for each claim. No training prescriptions: what has evidence, what is only association, and what could not be found.',
+    },
+  },
+  {
+    slug: 'infographic-design',
+    category: 'learning',
+    names: { 'zh-TW': '資訊圖表設計', en: 'Infographic Design' },
+    descriptions: {
+      'zh-TW': '從一張圖要被點開、被記住還是被看懂開始，依序談選形式、重點與顏色、標題與標註、地圖與不確定性、概念圖與插畫、懶人包與解說影片，最後談怎麼把設計判斷寫成 agent skill。主題篇對照研究證據，穿插經典書籍、論文、作品與組織的導讀，並標明每條規則是有實驗、編輯部共識還是作者主張。',
+      en: 'Starting from whether a graphic should be clicked, remembered or understood, the series covers choosing a form, emphasis and colour, titles and annotation, maps and uncertainty, concept diagrams and illustration, explainers and video, and finally how to turn design judgement into an agent skill. Topic posts are checked against research and interleaved with readings of classic books, papers, works and organisations, each rule marked as experimental evidence, newsroom consensus or author opinion.',
     },
   },
 ];

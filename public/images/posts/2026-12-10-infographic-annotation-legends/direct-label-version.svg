@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="PingFang TC, Noto Sans TC, Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#fbfaf7"/>
+<text x="24" y="40" font-size="22" font-weight="700" fill="#1a1918">說明頁上線後，A 方案工單少了一半</text>
+<text x="24" y="66" font-size="15" fill="#5c5853">每月客服工單數，2025 年（虛構資料）</text>
+<line x1="70" y1="350.0" x2="520" y2="350.0" stroke="#e2ded6" stroke-width="1"/>
+<text x="62" y="355.0" font-size="14" fill="#5c5853" text-anchor="end">0</text>
+<line x1="70" y1="296.2" x2="520" y2="296.2" stroke="#e2ded6" stroke-width="1"/>
+<text x="62" y="301.2" font-size="14" fill="#5c5853" text-anchor="end">500</text>
+<line x1="70" y1="242.5" x2="520" y2="242.5" stroke="#e2ded6" stroke-width="1"/>
+<text x="62" y="247.5" font-size="14" fill="#5c5853" text-anchor="end">1,000</text>
+<line x1="70" y1="188.8" x2="520" y2="188.8" stroke="#e2ded6" stroke-width="1"/>
+<text x="62" y="193.8" font-size="14" fill="#5c5853" text-anchor="end">1,500</text>
+<line x1="70" y1="135.0" x2="520" y2="135.0" stroke="#e2ded6" stroke-width="1"/>
+<text x="62" y="140.0" font-size="14" fill="#5c5853" text-anchor="end">2,000</text>
+<text x="70.0" y="372" font-size="14" fill="#5c5853" text-anchor="middle">1月</text>
+<text x="151.8" y="372" font-size="14" fill="#5c5853" text-anchor="middle">3月</text>
+<text x="233.6" y="372" font-size="14" fill="#5c5853" text-anchor="middle">5月</text>
+<text x="315.5" y="372" font-size="14" fill="#5c5853" text-anchor="middle">7月</text>
+<text x="397.3" y="372" font-size="14" fill="#5c5853" text-anchor="middle">9月</text>
+<text x="479.1" y="372" font-size="14" fill="#5c5853" text-anchor="middle">11月</text>
+<polyline points="70.0,261.9 110.9,259.7 151.8,264.0 192.7,260.8 233.6,258.6 274.5,261.9 315.5,264.0 356.4,265.1 397.3,262.9 438.2,266.1 479.1,264.0 520.0,266.1" fill="none" stroke="#3f5f86" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="70.0,307.0 110.9,301.6 151.8,294.1 192.7,285.5 233.6,276.9 274.5,268.3 315.5,258.6 356.4,250.0 397.3,240.3 438.2,231.8 479.1,223.2 520.0,216.7" fill="none" stroke="#1d6b4c" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="70.0,135.0 110.9,129.6 151.8,137.2 192.7,124.2 233.6,132.8 274.5,140.4 315.5,188.8 356.4,221.0 397.3,231.8 438.2,237.1 479.1,240.3 520.0,242.5" fill="none" stroke="#b85a17" stroke-width="3" stroke-linejoin="round"/>
+<text x="530" y="247.5" font-size="16" font-weight="700" fill="#b85a17">A 方案</text>
+<text x="530" y="271.1" font-size="16" font-weight="700" fill="#3f5f86">B 方案</text>
+<text x="530" y="221.7" font-size="16" font-weight="700" fill="#1d6b4c">C 方案</text>
+<line x1="274.5" y1="98" x2="274.5" y2="350" stroke="#8a847b" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="282.5" y="104" font-size="14" fill="#3d3a36">6 月上線自助說明頁</text>
+<circle cx="520.0" cy="216.7" r="5" fill="#1d6b4c"/>
+<line x1="516.0" y1="210.7" x2="496.0" y2="186.7" stroke="#8a847b" stroke-width="1.2"/>
+<text x="492.0" y="182.7" font-size="14" fill="#3d3a36" text-anchor="end">12 月 1,240 件，全年最高</text>
+</svg>

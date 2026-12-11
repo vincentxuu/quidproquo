@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 806 689" width="806" height="689" role="img" aria-label="One line chart with 3, 6 and 10 colours, then two red-green simulations" style="font-family:'PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif">
+<rect width="806" height="689" fill="#ffffff"/>
+<text x="20" y="36" font-size="22" font-weight="700" fill="#222">One line chart with 3, 6 and 10 colours, then two red-green simulations</text>
+<text x="237.0" y="72" font-size="19" font-weight="700" fill="#222" text-anchor="middle">3 categories</text>
+<rect x="132" y="84" width="210" height="125" fill="#fafafa" stroke="#e2e2e2"/>
+<polyline points="142.0,99.9 169.1,96.2 196.3,99.6 223.4,110.6 250.6,116.2 277.7,128.4 304.9,127.7 332.0,111.1" fill="none" stroke="#1f77b4" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="142.0,107.8 169.1,101.7 196.3,97.3 223.4,96.0 250.6,107.5 277.7,107.9 304.9,99.3 332.0,115.9" fill="none" stroke="#ff7f0e" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="142.0,139.7 169.1,155.7 196.3,178.4 223.4,181.3 250.6,197.0 277.7,193.6 304.9,191.7 332.0,194.0" fill="none" stroke="#2ca02c" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="132.0" y="217" width="18.0" height="10" fill="#1f77b4"/>
+<rect x="153.0" y="217" width="18.0" height="10" fill="#ff7f0e"/>
+<rect x="174.0" y="217" width="18.0" height="10" fill="#2ca02c"/>
+<text x="342" y="245" font-size="17" fill="#555" text-anchor="end" font-weight="400">No clashing pairs</text>
+<rect x="132" y="267" width="210" height="125" fill="#fafafa" stroke="#e2e2e2"/>
+<polyline points="142.0,282.9 169.1,279.2 196.3,282.6 223.4,293.6 250.6,299.2 277.7,311.4 304.9,310.7 332.0,294.1" fill="none" stroke="#456cb3" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="142.0,290.8 169.1,284.7 196.3,280.3 223.4,279.0 250.6,290.5 277.7,290.9 304.9,282.3 332.0,298.9" fill="none" stroke="#c4ae05" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="142.0,322.7 169.1,338.7 196.3,361.4 223.4,364.3 250.6,380.0 277.7,376.6 304.9,374.7 332.0,377.0" fill="none" stroke="#968838" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="132.0" y="400" width="18.0" height="10" fill="#456cb3"/>
+<rect x="153.0" y="400" width="18.0" height="10" fill="#c4ae05"/>
+<rect x="174.0" y="400" width="18.0" height="10" fill="#968838"/>
+<text x="342" y="428" font-size="17" fill="#555" text-anchor="end" font-weight="400">No clashing pairs</text>
+<rect x="132" y="450" width="210" height="125" fill="#fafafa" stroke="#e2e2e2"/>
+<polyline points="142.0,465.9 169.1,462.2 196.3,465.6 223.4,476.6 250.6,482.2 277.7,494.4 304.9,493.7 332.0,477.1" fill="none" stroke="#5a79b7" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="142.0,473.8 169.1,467.7 196.3,463.3 223.4,462.0 250.6,473.5 277.7,473.9 304.9,465.3 332.0,481.9" fill="none" stroke="#a59100" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="142.0,505.7 169.1,521.7 196.3,544.4 223.4,547.3 250.6,563.0 277.7,559.6 304.9,557.7 332.0,560.0" fill="none" stroke="#a39119" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="132.0" y="583" width="18.0" height="10" fill="#5a79b7"/>
+<rect x="153.0" y="583" width="18.0" height="10" fill="#a59100"/>
+<rect x="174.0" y="583" width="18.0" height="10" fill="#a39119"/>
+<text x="342" y="611" font-size="17" fill="#b3261e" text-anchor="end" font-weight="700">1 clashing pair</text>
+<text x="461.0" y="72" font-size="19" font-weight="700" fill="#222" text-anchor="middle">6 categories</text>
+<rect x="356" y="84" width="210" height="125" fill="#fafafa" stroke="#e2e2e2"/>
+<polyline points="366.0,103.5 393.1,99.9 420.3,103.2 447.4,113.8 474.6,119.2 501.7,131.0 528.9,130.3 556.0,114.3" fill="none" stroke="#1f77b4" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,111.1 393.1,105.3 420.3,101.0 447.4,99.8 474.6,110.8 501.7,111.2 528.9,102.9 556.0,118.9" fill="none" stroke="#ff7f0e" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,141.9 393.1,157.2 420.3,179.1 447.4,181.9 474.6,197.0 501.7,193.8 528.9,191.9 556.0,194.1" fill="none" stroke="#2ca02c" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,130.3 393.1,130.8 420.3,129.5 447.4,147.7 474.6,153.4 501.7,165.0 528.9,174.6 556.0,162.0" fill="none" stroke="#d62728" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,106.5 393.1,96.0 420.3,102.9 447.4,104.3 474.6,103.0 501.7,102.2 528.9,116.8 556.0,115.9" fill="none" stroke="#9467bd" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,144.5 393.1,134.2 420.3,132.8 447.4,140.5 474.6,116.7 501.7,107.6 528.9,121.9 556.0,121.0" fill="none" stroke="#8c564b" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="356.0" y="217" width="18.0" height="10" fill="#1f77b4"/>
+<rect x="377.0" y="217" width="18.0" height="10" fill="#ff7f0e"/>
+<rect x="398.0" y="217" width="18.0" height="10" fill="#2ca02c"/>
+<rect x="419.0" y="217" width="18.0" height="10" fill="#d62728"/>
+<rect x="440.0" y="217" width="18.0" height="10" fill="#9467bd"/>
+<rect x="461.0" y="217" width="18.0" height="10" fill="#8c564b"/>
+<text x="566" y="245" font-size="17" fill="#555" text-anchor="end" font-weight="400">No clashing pairs</text>
+<rect x="356" y="267" width="210" height="125" fill="#fafafa" stroke="#e2e2e2"/>
+<polyline points="366.0,286.5 393.1,282.9 420.3,286.2 447.4,296.8 474.6,302.2 501.7,314.0 528.9,313.3 556.0,297.3" fill="none" stroke="#456cb3" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,294.1 393.1,288.3 420.3,284.0 447.4,282.8 474.6,293.8 501.7,294.2 528.9,285.9 556.0,301.9" fill="none" stroke="#c4ae05" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,324.9 393.1,340.2 420.3,362.1 447.4,364.9 474.6,380.0 501.7,376.8 528.9,374.9 556.0,377.1" fill="none" stroke="#968838" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,313.3 393.1,313.8 420.3,312.5 447.4,330.7 474.6,336.4 501.7,348.0 528.9,357.6 556.0,345.0" fill="none" stroke="#8b7c1f" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,289.5 393.1,279.0 420.3,285.9 447.4,287.3 474.6,286.0 501.7,285.2 528.9,299.8 556.0,298.9" fill="none" stroke="#5d7bbb" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,327.5 393.1,317.2 420.3,315.8 447.4,323.5 474.6,299.7 501.7,290.6 528.9,304.9 556.0,304.0" fill="none" stroke="#6f684a" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="356.0" y="400" width="18.0" height="10" fill="#456cb3"/>
+<rect x="377.0" y="400" width="18.0" height="10" fill="#c4ae05"/>
+<rect x="398.0" y="400" width="18.0" height="10" fill="#968838"/>
+<rect x="419.0" y="400" width="18.0" height="10" fill="#8b7c1f"/>
+<rect x="440.0" y="400" width="18.0" height="10" fill="#5d7bbb"/>
+<rect x="461.0" y="400" width="18.0" height="10" fill="#6f684a"/>
+<text x="566" y="428" font-size="17" fill="#b3261e" text-anchor="end" font-weight="700">2 clashing pairs</text>
+<rect x="356" y="450" width="210" height="125" fill="#fafafa" stroke="#e2e2e2"/>
+<polyline points="366.0,469.5 393.1,465.9 420.3,469.2 447.4,479.8 474.6,485.2 501.7,497.0 528.9,496.3 556.0,480.3" fill="none" stroke="#5a79b7" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,477.1 393.1,471.3 420.3,467.0 447.4,465.8 474.6,476.8 501.7,477.2 528.9,468.9 556.0,484.9" fill="none" stroke="#a59100" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,507.9 393.1,523.2 420.3,545.1 447.4,547.9 474.6,563.0 501.7,559.8 528.9,557.9 556.0,560.1" fill="none" stroke="#a39119" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,496.3 393.1,496.8 420.3,495.5 447.4,513.7 474.6,519.4 501.7,531.0 528.9,540.6 556.0,528.0" fill="none" stroke="#615725" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,472.5 393.1,462.0 420.3,468.9 447.4,470.3 474.6,469.0 501.7,468.2 528.9,482.8 556.0,481.9" fill="none" stroke="#5279c0" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="366.0,510.5 393.1,500.2 420.3,498.8 447.4,506.5 474.6,482.7 501.7,473.6 528.9,487.9 556.0,487.0" fill="none" stroke="#635d4a" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="356.0" y="583" width="18.0" height="10" fill="#5a79b7"/>
+<rect x="377.0" y="583" width="18.0" height="10" fill="#a59100"/>
+<rect x="398.0" y="583" width="18.0" height="10" fill="#a39119"/>
+<rect x="419.0" y="583" width="18.0" height="10" fill="#615725"/>
+<rect x="440.0" y="583" width="18.0" height="10" fill="#5279c0"/>
+<rect x="461.0" y="583" width="18.0" height="10" fill="#635d4a"/>
+<text x="566" y="611" font-size="17" fill="#b3261e" text-anchor="end" font-weight="700">2 clashing pairs</text>
+<text x="685.0" y="72" font-size="19" font-weight="700" fill="#222" text-anchor="middle">10 categories</text>
+<rect x="580" y="84" width="210" height="125" fill="#fafafa" stroke="#e2e2e2"/>
+<polyline points="590.0,120.3 617.1,117.4 644.3,120.0 671.4,128.7 698.6,133.2 725.7,142.8 752.9,142.3 780.0,129.2" fill="none" stroke="#1f77b4" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,126.5 617.1,121.7 644.3,118.2 671.4,117.2 698.6,126.3 725.7,126.6 752.9,119.8 780.0,132.9" fill="none" stroke="#ff7f0e" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,151.8 617.1,164.4 644.3,182.3 671.4,184.6 698.6,197.0 725.7,194.4 752.9,192.8 780.0,194.6" fill="none" stroke="#2ca02c" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,142.2 617.1,142.7 644.3,141.6 671.4,156.5 698.6,161.2 725.7,170.8 752.9,178.7 780.0,168.3" fill="none" stroke="#d62728" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,122.8 617.1,114.1 644.3,119.8 671.4,120.9 698.6,119.8 725.7,119.2 752.9,131.2 780.0,130.4" fill="none" stroke="#9467bd" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,153.9 617.1,145.5 644.3,144.3 671.4,150.6 698.6,131.1 725.7,123.6 752.9,135.3 780.0,134.6" fill="none" stroke="#8c564b" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,147.4 617.1,140.7 644.3,141.3 671.4,134.8 698.6,120.8 725.7,127.4 752.9,125.4 780.0,129.9" fill="none" stroke="#e377c2" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,128.9 617.1,134.5 644.3,136.4 671.4,127.7 698.6,116.5 725.7,129.4 752.9,137.2 780.0,130.8" fill="none" stroke="#7f7f7f" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,119.7 617.1,120.6 644.3,108.4 671.4,101.6 698.6,104.8 725.7,108.4 752.9,110.9 780.0,96.0" fill="none" stroke="#bcbd22" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,152.9 617.1,149.4 644.3,150.6 671.4,152.5 698.6,163.4 725.7,163.5 752.9,167.9 780.0,156.5" fill="none" stroke="#17becf" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="580.0" y="217" width="18.0" height="10" fill="#1f77b4"/>
+<rect x="601.0" y="217" width="18.0" height="10" fill="#ff7f0e"/>
+<rect x="622.0" y="217" width="18.0" height="10" fill="#2ca02c"/>
+<rect x="643.0" y="217" width="18.0" height="10" fill="#d62728"/>
+<rect x="664.0" y="217" width="18.0" height="10" fill="#9467bd"/>
+<rect x="685.0" y="217" width="18.0" height="10" fill="#8c564b"/>
+<rect x="706.0" y="217" width="18.0" height="10" fill="#e377c2"/>
+<rect x="727.0" y="217" width="18.0" height="10" fill="#7f7f7f"/>
+<rect x="748.0" y="217" width="18.0" height="10" fill="#bcbd22"/>
+<rect x="769.0" y="217" width="18.0" height="10" fill="#17becf"/>
+<text x="790" y="245" font-size="17" fill="#555" text-anchor="end" font-weight="400">No clashing pairs</text>
+<rect x="580" y="267" width="210" height="125" fill="#fafafa" stroke="#e2e2e2"/>
+<polyline points="590.0,303.3 617.1,300.4 644.3,303.0 671.4,311.7 698.6,316.2 725.7,325.8 752.9,325.3 780.0,312.2" fill="none" stroke="#456cb3" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,309.5 617.1,304.7 644.3,301.2 671.4,300.2 698.6,309.3 725.7,309.6 752.9,302.8 780.0,315.9" fill="none" stroke="#c4ae05" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,334.8 617.1,347.4 644.3,365.3 671.4,367.6 698.6,380.0 725.7,377.4 752.9,375.8 780.0,377.6" fill="none" stroke="#968838" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,325.2 617.1,325.7 644.3,324.6 671.4,339.5 698.6,344.2 725.7,353.8 752.9,361.7 780.0,351.3" fill="none" stroke="#8b7c1f" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,305.8 617.1,297.1 644.3,302.8 671.4,303.9 698.6,302.8 725.7,302.2 752.9,314.2 780.0,313.4" fill="none" stroke="#5d7bbb" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,336.9 617.1,328.5 644.3,327.3 671.4,333.6 698.6,314.1 725.7,306.6 752.9,318.3 780.0,317.6" fill="none" stroke="#6f684a" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,330.4 617.1,323.7 644.3,324.3 671.4,317.8 698.6,303.8 725.7,310.4 752.9,308.4 780.0,312.9" fill="none" stroke="#99a3bf" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,311.9 617.1,317.5 644.3,319.4 671.4,310.7 698.6,299.5 725.7,312.4 752.9,320.2 780.0,313.8" fill="none" stroke="#7f7f7f" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,302.7 617.1,303.6 644.3,291.4 671.4,284.6 698.6,287.8 725.7,291.4 752.9,293.9 780.0,279.0" fill="none" stroke="#ceb932" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,335.9 617.1,332.4 644.3,333.6 671.4,335.5 698.6,346.4 725.7,346.5 752.9,350.9 780.0,339.5" fill="none" stroke="#96a5cf" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="580.0" y="400" width="18.0" height="10" fill="#456cb3"/>
+<rect x="601.0" y="400" width="18.0" height="10" fill="#c4ae05"/>
+<rect x="622.0" y="400" width="18.0" height="10" fill="#968838"/>
+<rect x="643.0" y="400" width="18.0" height="10" fill="#8b7c1f"/>
+<rect x="664.0" y="400" width="18.0" height="10" fill="#5d7bbb"/>
+<rect x="685.0" y="400" width="18.0" height="10" fill="#6f684a"/>
+<rect x="706.0" y="400" width="18.0" height="10" fill="#99a3bf"/>
+<rect x="727.0" y="400" width="18.0" height="10" fill="#7f7f7f"/>
+<rect x="748.0" y="400" width="18.0" height="10" fill="#ceb932"/>
+<rect x="769.0" y="400" width="18.0" height="10" fill="#96a5cf"/>
+<text x="790" y="428" font-size="17" fill="#b3261e" text-anchor="end" font-weight="700">4 clashing pairs</text>
+<rect x="580" y="450" width="210" height="125" fill="#fafafa" stroke="#e2e2e2"/>
+<polyline points="590.0,486.3 617.1,483.4 644.3,486.0 671.4,494.7 698.6,499.2 725.7,508.8 752.9,508.3 780.0,495.2" fill="none" stroke="#5a79b7" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,492.5 617.1,487.7 644.3,484.2 671.4,483.2 698.6,492.3 725.7,492.6 752.9,485.8 780.0,498.9" fill="none" stroke="#a59100" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,517.8 617.1,530.4 644.3,548.3 671.4,550.6 698.6,563.0 725.7,560.4 752.9,558.8 780.0,560.6" fill="none" stroke="#a39119" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,508.2 617.1,508.7 644.3,507.6 671.4,522.5 698.6,527.2 725.7,536.8 752.9,544.7 780.0,534.3" fill="none" stroke="#615725" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,488.8 617.1,480.1 644.3,485.8 671.4,486.9 698.6,485.8 725.7,485.2 752.9,497.2 780.0,496.4" fill="none" stroke="#5279c0" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,519.9 617.1,511.5 644.3,510.3 671.4,516.6 698.6,497.1 725.7,489.6 752.9,501.3 780.0,500.6" fill="none" stroke="#635d4a" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,513.4 617.1,506.7 644.3,507.3 671.4,500.8 698.6,486.8 725.7,493.4 752.9,491.4 780.0,495.9" fill="none" stroke="#7c92c5" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,494.9 617.1,500.5 644.3,502.4 671.4,493.7 698.6,482.5 725.7,495.4 752.9,503.2 780.0,496.8" fill="none" stroke="#7f7f7f" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,485.7 617.1,486.6 644.3,474.4 671.4,467.6 698.6,470.8 725.7,474.4 752.9,476.9 780.0,462.0" fill="none" stroke="#cdb500" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="590.0,518.9 617.1,515.4 644.3,516.6 671.4,518.5 698.6,529.4 725.7,529.5 752.9,533.9 780.0,522.5" fill="none" stroke="#adb6d0" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="580.0" y="583" width="18.0" height="10" fill="#5a79b7"/>
+<rect x="601.0" y="583" width="18.0" height="10" fill="#a59100"/>
+<rect x="622.0" y="583" width="18.0" height="10" fill="#a39119"/>
+<rect x="643.0" y="583" width="18.0" height="10" fill="#615725"/>
+<rect x="664.0" y="583" width="18.0" height="10" fill="#5279c0"/>
+<rect x="685.0" y="583" width="18.0" height="10" fill="#635d4a"/>
+<rect x="706.0" y="583" width="18.0" height="10" fill="#7c92c5"/>
+<rect x="727.0" y="583" width="18.0" height="10" fill="#7f7f7f"/>
+<rect x="748.0" y="583" width="18.0" height="10" fill="#cdb500"/>
+<rect x="769.0" y="583" width="18.0" height="10" fill="#adb6d0"/>
+<text x="790" y="611" font-size="17" fill="#b3261e" text-anchor="end" font-weight="700">3 clashing pairs</text>
+<text x="118" y="146.5" font-size="17" font-weight="700" fill="#222" text-anchor="end">Original</text>
+<text x="118" y="319.5" font-size="17" font-weight="700" fill="#222" text-anchor="end">Deuteranopia</text>
+<text x="118" y="339.5" font-size="14" font-weight="400" fill="#222" text-anchor="end">simulation</text>
+<text x="118" y="502.5" font-size="17" font-weight="700" fill="#222" text-anchor="end">Protanopia</text>
+<text x="118" y="522.5" font-size="14" font-weight="400" fill="#222" text-anchor="end">simulation</text>
+<text x="20" y="655" font-size="14" fill="#555">Palette: first n colours of matplotlib tab10. Simulation: Machado 2009, severity 1.0.</text>
+<text x="20" y="675" font-size="14" fill="#555">Clash = CIELAB difference below 15 (a threshold chosen for this figure).</text>
+</svg>
