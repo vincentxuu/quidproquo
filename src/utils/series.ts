@@ -1339,6 +1339,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'chinese-voice-generation',
+    category: 'ai-agents',
+    names: { 'zh-TW': '中文聲音製作', en: 'Chinese Voice Generation' },
+    descriptions: {
+      'zh-TW': '做中文旁白、課程摘要與雙人對話的選型路線：先分清 ASR 與 TTS，用人耳聲調測試驗字準，再依需求走免費量產（edge＋發音表）、設計聲音（Gemini）、託管生成器（NotebookLM）或微調自己的聲音。',
+      en: 'Routes to Chinese narration, course summaries, and two-host dialogue: separate ASR from TTS first, verify pronunciation by ear with a tone test pack, then choose free-tier volume production (Edge plus a lexicon), designed voices (Gemini), hosted generators (NotebookLM), or fine-tuning your own voice.',
+    },
+  },
+  {
     slug: 'daodao-community-ops',
     category: 'business',
     names: { 'zh-TW': '島島阿學怎麼經營', en: 'How DaoDao Runs a Learning Community' },
