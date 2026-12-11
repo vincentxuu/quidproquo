@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-12",
+  "checkedAt": "2026-12-11T22:54:54.926Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Introducing GPT-6.3 Astra",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "publishedDate": "2026-12-11",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-002",
+      "title": "Claude Duet is out of research preview",
+      "sourceUrl": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "publishedDate": "2026-12-10",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-003",
+      "title": "DeepSeek weighs $250 billion IPO valuation in Shanghai, filing by early February",
+      "sourceUrl": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "publishedDate": "2026-12-10",
+      "status": "ok",
+      "detail": "2026-12-10（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "publishedDate": "2026-12-10",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-005",
+      "title": "Updated joint guidance on careful adoption of agentic AI services",
+      "sourceUrl": "https://cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services",
+      "publishedDate": "2026-12-11",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-006",
+      "title": "President Lai announces Taiwan Smart Nation Action Plan",
+      "sourceUrl": "https://focustaiwan.tw/business/202612110015",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-11（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+      "sourceUrl": "https://bbc.com/zhongwen/articles/cq702yd3896yo/trad.amp",
+      "publishedDate": "2026-12-11",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-008",
+      "title": "Huawei Cloud launches enterprise agent platforms at INSPIRE APAC 2026",
+      "sourceUrl": "https://www.malaymail.com/news/money/mediaoutreach/2026/12/10/huawei-cloud-deepens-ecosystem-collaboration-in-asia-pacific-to-build-an-open-agentic-cloud/507502",
+      "publishedDate": "2026-12-10",
+      "status": "ok",
+      "detail": "2026-12-10（json-ld）"
+    },
+    {
+      "id": "sig-009",
+      "title": "DFC Approves $3.7 Billion in New Investments (includes Latin America technology vehicle)",
+      "sourceUrl": "https://www.dfc.gov/media/press-releases/dfc-approves-37-billion-new-investments-strengthen-us-economic-security-and",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-11（time）"
+    },
+    {
+      "id": "sig-010",
+      "title": "Wamen Nezar Patria: Masa Depan AI Bergantung pada Kendali Manusia",
+      "sourceUrl": "https://komdigi.go.id/berita/siaran-pers/detail/wamen-nezar-patria-masa-depan-ai-bergantung-pada-kendali-manusia",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-11（json-ld）"
+    },
+    {
+      "id": "sig-011",
+      "title": "DFSA advances AI-enabled regulation with deployment of Agentic AI across regulatory functions",
+      "sourceUrl": "https://zawya.com/en/press-release/government-news/dfsa-advances-ai-enabled-regulation-with-deployment-of-agentic-ai-across-regulatory-functions-2909316",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-11（json-ld）"
+    },
+    {
+      "id": "sig-012",
+      "title": "December 2026 AI R&D Risk Update",
+      "sourceUrl": "https://www.anthropic.com/dec-2026-aird-risk-update",
+      "publishedDate": "2026-12-10",
+      "status": "fetch-failed",
+      "detail": "不是 HTML（application/pdf）"
+    },
+    {
+      "id": "sig-013",
+      "title": "Accurate, robust transcription for real-world audio (Gemini Transcribe 1 and Live 1)",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "publishedDate": "2026-12-10",
+      "status": "ok",
+      "detail": "2026-12-11（json-ld）"
+    }
+  ]
+}

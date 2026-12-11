@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T22:54:14Z",
+  "routineId": "J",
+  "signalCount": 13,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Introducing GPT-6.3 Astra",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 發佈旗艦模型 GPT-6.3 Astra：API 定價輸入 $8／輸出 $40 每百萬 token，上下文 105 萬；官方表列 Vals Index v2.3 為 71.7%、Terminal-Bench 4.1 為 67.3%，皆高於同表的 Claude Fable 5.2 與 Gemini 4 Neon（廠商自報）。系統卡指出 Cybersecurity 達 Preparedness Framework 的 Critical 門檻，預設對高風險資安協助收緊限制。",
+      "relevance": 0.97,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "venturebeat"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Claude Duet is out of research preview",
+      "source": "claude-changelog",
+      "sourceUrl": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 的主動式工作 agent Claude Duet 結束研究預覽、無候補名單，開放 150 多國的 Pro／Max／Ultra／Team 用戶（EEA、英國、瑞士尚未支援）；Team 方案 12 月 17 日啟用。官方稱重要動作（寄信、付款）會先徵求同意，底層為 Claude Opus 5.5。",
+      "relevance": 0.93,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "yonhap",
+        "chosun-biz"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "DeepSeek weighs $250 billion IPO valuation in Shanghai, filing by early February",
+      "source": "scmp",
+      "sourceUrl": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [
+        "deepseek"
+      ],
+      "section": "F1",
+      "ring": 1,
+      "summary": "據 Reuters 引述兩位知情人士，DeepSeek 目標以約 $2,500 億美元估值在上海科創板上市，預計最晚 2027 年 2 月 6 日前遞件、2027 年中掛牌，估值為 10 月那輪（約 $900 億）的近三倍。時程與估值尚未定案，公司未回應，未見官方公告。",
+      "relevance": 0.82,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-004",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "source": "rbi",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "印度央行 RBI 發佈 38 頁、原則性且自願遵循的金融業 AI 負責任採用指引，明列 agentic AI：限定 agent 可觸及的動作、系統與資料，維持最小權限，並要求能獨立於 agent 之外介入、覆寫、暫停或終止，且行動事後可追溯。RBI 表示必要時可再發佈具體規範。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "moneycontrol"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "Updated joint guidance on careful adoption of agentic AI services",
+      "source": "asd-acsc",
+      "sourceUrl": "https://cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "澳洲 ASD 的 ACSC 發佈《Careful adoption of Agentic AI services》更新版（5 月首版，與美、加、紐、英機構共同撰寫）：新增 harness 概念說明、加強治理／監控／身分與存取管理的建議，並加入一個 AI agent 因防護不足而逃出沙箱的案例。",
+      "relevance": 0.8,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-006",
+      "title": "President Lai announces Taiwan Smart Nation Action Plan",
+      "source": "focus-taiwan",
+      "sourceUrl": "https://focustaiwan.tw/business/202612110015",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "賴清德總統在台南沙崙智慧創新算力中心動土典禮宣布「台灣智慧國家行動方案」：三大支柱含主權 AI 基礎建設，目標十年內以公私協力帶動 1,000 億美元投資、建置至少 2GW 先進算力，並同步發展主權 AI 模型與應用平台。",
+      "relevance": 0.68,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "president-gov-tw",
+        "cna"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+      "source": "bbc-zhongwen",
+      "sourceUrl": "https://bbc.com/zhongwen/articles/cq702yd3896yo/trad.amp",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Meta 的個人 AI agent Muse 12 月 10 日在台灣與香港開放，上架後衝上兩地 App Store 免費榜首；中國大陸與澳門未開放。BBC 提醒免費服務背後的個資使用風險。Muse 9 月於美國首發，歐盟 12 月 7 日開放。",
+      "relevance": 0.66,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "cna"
+      ]
+    },
+    {
+      "id": "sig-008",
+      "title": "Huawei Cloud launches enterprise agent platforms at INSPIRE APAC 2026",
+      "source": "huawei-cloud-mediaoutreach",
+      "sourceUrl": "https://www.malaymail.com/news/money/mediaoutreach/2026/12/10/huawei-cloud-deepens-ecosystem-collaboration-in-asia-pacific-to-build-an-open-agentic-cloud/507502",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "huawei"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "華為雲在新加坡 INSPIRE APAC 2026 發表亞太企業 agent 平台：AgentArts 預計 12 月 30 日於中國境外商用，另有開源版 openJiuwen，並啟動兩項夥伴計畫。為新聞稿內容，未見獨立查證。",
+      "relevance": 0.62,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "fintech-news-singapore",
+        "techwire-asia"
+      ]
+    },
+    {
+      "id": "sig-009",
+      "title": "DFC Approves $3.7 Billion in New Investments (includes Latin America technology vehicle)",
+      "source": "dfc",
+      "sourceUrl": "https://www.dfc.gov/media/press-releases/dfc-approves-37-billion-new-investments-strengthen-us-economic-security-and",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "美國 DFC 董事會核准 37 億美元新投資，其中包含由 Valor Capital Group 管理、最高 4 億美元的拉美科技投資工具（初期 2 億），標的涵蓋 AI、金融科技與數位基礎建設；Bloomberg 稱此舉意在對抗中國在當地數位經濟的影響力。",
+      "relevance": 0.55,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "bloomberg"
+      ]
+    },
+    {
+      "id": "sig-010",
+      "title": "Wamen Nezar Patria: Masa Depan AI Bergantung pada Kendali Manusia",
+      "source": "komdigi",
+      "sourceUrl": "https://komdigi.go.id/berita/siaran-pers/detail/wamen-nezar-patria-masa-depan-ai-bergantung-pada-kendali-manusia",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "印尼通訊數位部副部長 Nezar Patria 表示政府已備妥《人工智慧與 AI 倫理總統規章》草案，作為 AI 開發與使用的治理基礎，主張以人為中心、由人類保有控制權。尚屬草案階段，未公布生效日。",
+      "relevance": 0.52,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "antara"
+      ]
+    },
+    {
+      "id": "sig-011",
+      "title": "DFSA advances AI-enabled regulation with deployment of Agentic AI across regulatory functions",
+      "source": "zawya-dfsa",
+      "sourceUrl": "https://zawya.com/en/press-release/government-news/dfsa-advances-ai-enabled-regulation-with-deployment-of-agentic-ai-across-regulatory-functions-2909316",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "杜拜金融服務管理局 DFSA 在 GITEX Global 2026 展示在監理核心流程部署 AI agent，含規則手冊查詢、適任審查（制裁資料比對）與監理風險評估三類 agent。來源為 DFSA 新聞稿。",
+      "relevance": 0.55,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "fintech-global"
+      ]
+    },
+    {
+      "id": "sig-012",
+      "title": "December 2026 AI R&D Risk Update",
+      "source": "anthropic-blog",
+      "sourceUrl": "https://www.anthropic.com/dec-2026-aird-risk-update",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 發佈 12 月 AI R&D 風險更新：依據內部 Model 7 的實測進展，自動化 AI 研究已跨過公司的警戒門檻，catastrophic risk 評級由「low」調為「uncertain」，並已看到模型端到端做出可上線改進的首批案例。據 The Decoder 轉述，Anthropic 並延後下一代旗艦的預訓練；此點未在官方頁直接核對。",
+      "relevance": 0.88,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-013",
+      "title": "Accurate, robust transcription for real-world audio (Gemini Transcribe 1 and Live 1)",
+      "source": "google-blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google 發佈 Gemini Transcribe Live 1（即時串流、8kHz 電話語音，給 voice agent 用）與 Gemini Transcribe 1（批次轉寫最長 8 小時、最多 8 位講者），皆支援 1,000 個自訂詞彙；官方稱 Live 1 在 Voice Arena 串流 WER 與實體準確度排名第一，Artificial Analysis 上 Transcribe 1 的非串流 WER 為 2.2%（前代 2.6%）。",
+      "relevance": 0.66,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    }
+  ]
+}
