@@ -16,7 +16,7 @@ description: "3Blue1Brown 與 manim 的組織篇：Grant Sanderson 2024 年公�
 
 [3Blue1Brown](https://www.3blue1brown.com/about/) 是 Grant Sanderson 經營的數學解說 YouTube 頻道，有線性代數、微積分、神經網路等系列。畫面上的向量、座標平面、一個個變形的公式，幾乎都是他用自己寫的 Python 函式庫 [manim](https://github.com/3b1b/manim) 一行一行寫出來的。他在 about 頁寫，頻道和 manim 都是他在 Stanford 快畢業時開始的業餘專案。畢業後他在 [Khan Academy](https://www.khanacademy.org/) 做過多變數微積分的影片，2016 年底起全職經營 3Blue1Brown。
 
-AI 工程師常問：讓 agent 寫程式畫圖，和讓它直接生一張圖，差在哪裡？manim 剛好是很好的觀察對象。3Blue1Brown 十年來幾乎把解說畫面都寫成程式，程式碼全部公開。2025 年，Sanderson 還在存放影片程式碼的 repo 裡放了一份給 [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) 讀的說明檔。這兩年也已經有研究團隊讓 agent 寫 manim 程式產生整支解說影片，並量出它們錯在哪。
+AI 工程師常問：讓 agent 寫程式畫圖，和讓它直接生一張圖，差在哪裡？（兩條路在評測裡各錯在哪，見〈[AI 畫的資訊圖錯在哪](/posts/design/2026-12-10-infographic-ai-infographic-errors)〉。）manim 剛好是很好的觀察對象。3Blue1Brown 十年來幾乎把解說畫面都寫成程式，程式碼全部公開。2025 年，Sanderson 還在存放影片程式碼的 repo 裡放了一份給 [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) 讀的說明檔。這兩年也已經有研究團隊讓 agent 寫 manim 程式產生整支解說影片，並量出它們錯在哪。
 
 讀完你會知道 3Blue1Brown 怎麼把一段動畫寫成程式、Sanderson 給動畫定的規則、這套工具開源後付出的代價。你也會知道讓 agent 畫解說動畫時，哪幾件事可以交給程式檢查，哪一件一定要人看。
 

@@ -4,4 +4,5 @@
 3. 寫完自己接著做三關（.agents/skills/post-verify、post-review、post-polish 的 SKILL.md 照做，問題直接改稿，中英同步）＋冷讀，紀錄寫 .work/reviews/2026-12-10-<slug>.md（含 ## post-verify、## post-review、## post-polish、## 冷讀）。查證紀錄寫 .work/<slug>/evidence.md。
 4. 跑 check:references、check:tw、register-scan、pnpm check:no-emoji。回覆 5 行內。
 已寫完可連結：.work/research/infographic-design/written-posts.txt。
-同批並行（第三批，不放連結，用篇名描述）：order 37、39、40、41、42、44、46、49、78、80、87、88、94、96、97、106、108。
+同批並行（第四批，彼此不放連結；需要提到時只寫主題，不寫成已發佈）：order 50、52、59、60、62、64、73、75、79、81、89、98、102、103、104、107、110、111、112。
+第三批（order 37–108 的 17 篇）已上線，可以連結，見 written-posts.txt。

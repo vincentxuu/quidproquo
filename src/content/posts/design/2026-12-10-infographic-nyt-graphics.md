@@ -131,7 +131,7 @@ Peçanha 2013 年的文章給了另一個例子，說明「查核」在圖表部
 
 投影片也列出部門因此改變的地方：大部分圖改成靜態；寫和編的文字變多；需要動畫時，盡量讓它在讀者往下捲時觸發；互動還是會做，但門檻「非常高」。同時，嵌在文章裡的小圖變少，獨立成篇的圖像報導變多。
 
-第二條規則和[〈[字放哪裡：直接標註、圖例、指引線與標註量](/posts/design/2026-12-10-infographic-annotation-legends)〉](/posts/design/2026-12-10-infographic-annotation-legends)講的直接標註是同一個方向：讀者要知道的數值和名稱，直接寫在圖上。
+第二條規則和〈[字放哪裡：直接標註、圖例、指引線與標註量](/posts/design/2026-12-10-infographic-annotation-legends)〉講的直接標註是同一個方向：讀者要知道的數值和名稱，直接寫在圖上。
 
 ### 常被誤傳的「85% 的人不點」
 
@@ -176,7 +176,7 @@ Peçanha 2013 年的文章給了另一個例子，說明「查核」在圖表部
 
 今晚能做的一件事：打開你下一張要發的圖，寫下它回答的那一個問題，再寫兩個名字，一個幫你看呈現，一個幫你看內容。
 
-同一系列〈[編輯部的規則，哪些有證據](/posts/design/2026-12-10-infographic-newsroom-rules-evidence)〉把紐約時報和 FT、BBC 等編輯部的圖表規則並排，分出哪些有實驗支持、哪些只是慣例；[〈[圖表標題要寫結論嗎：省力好記，也會把讀者帶偏](/posts/design/2026-12-10-infographic-conclusion-titles)〉](/posts/design/2026-12-10-infographic-conclusion-titles)則整理結論式標題的實驗，其中一項就拿紐約時報的新聞折線圖當材料。
+同一系列〈[編輯部的規則，哪些有證據](/posts/design/2026-12-10-infographic-newsroom-rules-evidence)〉把紐約時報和 FT、BBC 等編輯部的圖表規則並排，分出哪些有實驗支持、哪些只是慣例；〈[圖表標題要寫結論嗎：省力好記，也會把讀者帶偏](/posts/design/2026-12-10-infographic-conclusion-titles)〉則整理結論式標題的實驗，其中一項就拿紐約時報的新聞折線圖當材料。
 
 ## 參考資料
 

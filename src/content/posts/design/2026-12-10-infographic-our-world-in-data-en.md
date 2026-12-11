@@ -156,7 +156,7 @@ Try it tonight with a chart you made recently:
 3. **Add a check**: write a short script that confirms every column the spec mentions exists in the CSV, the breaks cover the data's minimum and maximum, and the title is not empty.
 4. **Have the agent change only the spec**: next time you ask an agent to revise the chart, ask for a new `chart.json`. Review the diff between the two versions, not the two images.
 
-Once you have done this, decisions that used to hide inside a tool (where the bins break, which year fills a gap) become a few visible lines of text. This is the claim the series [overview](/posts/design/2026-12-10-infographic-design-series-intro-en) makes about AI-generated charts: keep the data and text in the code layer so the chart can be checked. OWID shows with 14,000 charts that the approach works, and its 2026 licence change is a reminder that the tools along the way may not stay open.
+Once you have done this, decisions that used to hide inside a tool (where the bins break, which year fills a gap) become a few visible lines of text. This is the claim the series [overview](/posts/design/2026-12-10-infographic-design-series-intro-en) makes about AI-generated charts: keep the data and text in the code layer so the chart can be checked (the benchmark evidence is in "[Where AI-Made Infographics Go Wrong](/posts/design/2026-12-10-infographic-ai-infographic-errors-en)"). OWID shows with 14,000 charts that the approach works, and its 2026 licence change is a reminder that the tools along the way may not stay open.
 
 ## References
 

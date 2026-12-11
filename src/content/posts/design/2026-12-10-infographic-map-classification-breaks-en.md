@@ -69,7 +69,7 @@ People who make maps and people who read them both run into two questions: how s
 | Maps in a series | One set of breaks and one legend for the whole series | :green-circle: Experiment |
 | What the caption says | Where the breaks come from, hourly or daily values, average or maximum | :orange-circle: Author's claim |
 
-The three markers are explained in the [series overview](/posts/design/2026-12-10-infographic-design-series-intro-en). The problems with choropleth maps (maps that shade administrative areas by value) themselves, such as big areas dominating and counts being painted onto area, are covered in the series post on area not being people: choropleths, cartograms and dot maps.
+The three markers are explained in the [series overview](/posts/design/2026-12-10-infographic-design-series-intro-en). The problems with choropleth maps (maps that shade administrative areas by value) themselves, such as big areas dominating and counts being painted onto area, are covered in the series post "[Area on a Map Is Not People: Choropleths, Cartograms and Dot Maps](/posts/design/2026-12-10-infographic-map-area-not-people-en)".
 
 ## What classification is: cutting continuous numbers into a few colours
 
@@ -132,7 +132,7 @@ Nobody faked anything in these three examples. An aggregation rule is an editori
 5. **Dark means more.** Use a single-hue scale from light to dark; how to choose one is in [Five Colour Decisions for a Chart](/posts/design/2026-12-10-infographic-color-decisions-en). Where the legend goes, and whether to switch to direct labels, is in [Where the Words Go](/posts/design/2026-12-10-infographic-annotation-legends-en).
 6. **Reverse the process when reading other people's maps.** When two maps look very different, find the legends, copy both sets of breaks onto one number line, and only then compare colours.
 
-In the same article Monmonier suggests that interactive web maps could let readers drag the breaks themselves, with a number line alongside. Readers then have to make the judgment themselves, so I would offer it as an extra for people who want to dig into the data, and keep one fixed, sourced set of breaks on the news graphic itself. His book's wider argument will be covered in a later series post on Monmonier's *How to Lie with Maps*.
+In the same article Monmonier suggests that interactive web maps could let readers drag the breaks themselves, with a number line alongside. Readers then have to make the judgment themselves, so I would offer it as an extra for people who want to dig into the data, and keep one fixed, sourced set of breaks on the news graphic itself.
 
 ## Check yourself
 

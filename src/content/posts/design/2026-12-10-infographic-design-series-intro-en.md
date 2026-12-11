@@ -78,14 +78,14 @@ The series has 113 articles in eight parts. The first seven are for people who m
 
 This part answers: what kinds of goals a graphic can have and what research measured for each, and how much to trust a "research shows." The first article also covers a fourth goal, getting readers to act, measured through real behavior such as vaccination rates.
 
-- [Clicked, remembered, understood: three different things](/posts/design/2026-12-10-infographic-click-remember-understand-en)
+- [Clicked, Remembered, Understood Are Three Different Goals](/posts/design/2026-12-10-infographic-click-remember-understand-en)
 - Further reading: [Borkin 2013/2016 on memorability](/posts/design/2026-12-10-infographic-borkin-memorability-en); [Kosara & Haroz 2018 on how much to trust "research shows"](/posts/design/2026-12-10-infographic-kosara-haroz-replication-en)
 
 ### 2. Choosing the form
 
 This part answers: what to draw from a given dataset, and when not to draw at all. Where the classic "position beats angle" comes from and which tasks it holds for, and whether readers today can still read the graphics held up as classics.
 
-- [Write down the reader's judgment first, then choose the form](/posts/design/2026-12-10-infographic-task-before-form-en)
+- [Write Down the Reader's Judgment Before Choosing a Form](/posts/design/2026-12-10-infographic-task-before-form-en)
 - [When to use a table instead of a chart](/posts/design/2026-12-10-infographic-when-to-use-tables-en)
 - [Table layout: the evidence on alignment, numeric fonts, and zebra stripes](/posts/design/2026-12-10-infographic-table-typesetting-en)
 - [What's wrong with pie charts, 3D, and area icons](/posts/design/2026-12-10-infographic-pie-3d-area-en)
@@ -95,7 +95,7 @@ This part answers: what to draw from a given dataset, and when not to draw at al
 
 This part answers: how to make readers see the right place first, how to choose colors, how to write titles and annotations. The second half covers readers who can't see the graphic, and which newsroom rules have evidence and which are just habit.
 
-- [Make the point stand out: focus beats decluttering](/posts/design/2026-12-10-infographic-focus-over-declutter-en)
+- [Make the Point Pop Out: Focus Beats Decluttering](/posts/design/2026-12-10-infographic-focus-over-declutter-en)
 - [Five decisions about color (including color blindness)](/posts/design/2026-12-10-infographic-color-decisions-en)
 - [Should a chart title state the conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)
 - [Write the slide title as a conclusion: the assertion–evidence experiments, the counter-evidence, and how to revise a deck](/posts/design/2026-12-10-infographic-assertion-evidence-slides-en)
@@ -118,40 +118,40 @@ This part answers: why area on a map misleads, how to choose class breaks, and h
 
 This part answers: how to draw graphics without numbers. What boxes, lines, and arrows mean, when decoration and illustration help and when they get in the way, and whether readers understand an icon the first time they see it.
 
-- Boxes, lines, and arrows are not decoration
-- Decoration isn't a sin: icons and pictographs
-- Can readers understand the icon? Recognizability, labels, and comprehension testing
-- Illustration, metaphor, and key visuals
-- Further reading: Tversky's *Mind in Motion*, Bateman's "Useful Junk?" and its four replications, Neurath and Isotype, McCandless and the criticism he drew, Taiwan's 2020 pandemic graphics, Korea's patient-movement disclosures and China's health codes
+- [Boxes, Lines and Arrows Are Not Decoration](/posts/design/2026-12-10-infographic-boxes-lines-arrows-en)
+- [Decoration Is Not the Sin: Illustrations Beside the Chart, Bars Left Unshaped, Icons as Data Units](/posts/design/2026-12-10-infographic-icons-pictographs-en)
+- [Will Readers Understand Your Icons? Recognition, Text Labels, and Comprehension Testing](/posts/design/2026-12-10-infographic-icon-comprehension-en)
+- [Illustration, Metaphor and Hero Images](/posts/design/2026-12-10-infographic-illustration-metaphor-en)
+- Further reading: [Larkin & Simon 1987 on when a diagram saves effort](/posts/design/2026-12-10-infographic-larkin-simon-diagrams-en), Tversky's *Mind in Motion*, [Bateman's "Useful Junk?" and its four replications](/posts/design/2026-12-10-infographic-bateman-useful-junk-en), Neurath and Isotype, McCandless and the criticism he drew, Taiwan's 2020 pandemic graphics, Korea's patient-movement disclosures and China's health codes
 
 ### 6. Sequences of frames and video
 
 This part answers: once one graphic becomes a sequence of frames, how to order them, whether to make it scrolling or a video, and whether narration should also appear as on-screen text.
 
-- How to order explainer cards and multi-panel frames
-- Scrolling, clicking, or one static graphic
-- Frames in explainer videos
-- Further reading: Segel & Heer's seven genres of data stories, McCloud's *Understanding Comics*, the 2014 Cross-Strait Service Trade Agreement explainer, [Simpleinfo and 志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77-en), Mayer's *Multimedia Learning*, Rosling, [Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt-en), [3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim-en)
+- [Sequencing Explainer Packs and Multi-Panel Graphics](/posts/design/2026-12-10-infographic-explainer-panels-en)
+- [Scroll, Click, or One Static Chart](/posts/design/2026-12-10-infographic-scroll-click-static-en)
+- [Designing Explainer Video Frames](/posts/design/2026-12-10-infographic-explainer-video-frames-en)
+- Further reading: [Segel & Heer's seven genres of data stories](/posts/design/2026-12-10-infographic-segel-heer-narrative-en), McCloud's *Understanding Comics*, the 2014 Cross-Strait Service Trade Agreement explainer, [Simpleinfo and 志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77-en), Mayer's *Multimedia Learning*, Rosling, [Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt-en), [3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim-en)
 
 ### 7. Reading conditions and workflow
 
 This part answers: what to change when the same graphic appears on a phone, a projector, or in captions, and what rules govern Chinese typesetting. The second half looks at where studios and newsrooms place their checkpoints between topic and publication.
 
-- Phones and Chinese: type size, layout, typesetting
-- How information design studios and newsrooms make a graphic
+- [Fixing charts for phones and Chinese text](/posts/design/2026-12-10-infographic-mobile-cjk-type-en)
+- [How Studios and Newsrooms Make a Graphic](/posts/design/2026-12-10-infographic-studio-newsroom-workflow-en)
 - Further reading: Lupton's *Thinking with Type*, 《字型散步 Next》 (a Taiwanese guide to Chinese typefaces), Japanese 図解 books, [RE:LAB](/posts/design/2026-12-10-infographic-relab-en), [The Reporter (報導者)](/posts/design/2026-12-10-infographic-twreporter-en), [SCMP](/posts/design/2026-12-10-infographic-scmp-graphics-en), Beck's Tube map, how to read data visualization manifestos
 
 ### 8. Turning it into an agent skill
 
 This part answers: when you hand the judgments from the first seven parts to an agent, which can become code checks, which need examples, and which have to stay with people. It assumes you already know what an agent skill is; if not, start with this site's [Agent Skills: A Skill Framework That Makes AI Agents Work Like Senior Engineers](/posts/ai/2026-04-10-agent-skills-engineering-workflows-en).
 
-- What AI-made infographics get wrong
-- What the AI features in design tools actually do
-- Why AI-made designs all look the same
-- Splitting design judgment four ways: scripts, knowledge, examples, people
-- Diverge first, then converge
-- This site's case: every gate passed, and the output still lost
-- Further reading: Mackinlay's 1986 APT, Wilke's *Fundamentals of Data Visualization*, [Datawrapper and Flourish](/posts/design/2026-12-10-infographic-datawrapper-flourish-en), [the vanishing graphics teams](/posts/design/2026-12-10-infographic-disappearing-graphics-teams-en)
+- [Where AI-Made Infographics Go Wrong](/posts/design/2026-12-10-infographic-ai-infographic-errors-en)
+- [What AI Changes in Design Tools](/posts/design/2026-12-10-infographic-design-tool-ai-en)
+- [Why AI-Made Designs All Look Alike](/posts/design/2026-12-10-infographic-ai-design-sameness-en)
+- [Split Design Judgment into Four Kinds: Scripts, Knowledge, Examples, People](/posts/design/2026-12-10-infographic-four-kinds-of-judgment-en)
+- [Diverge, Then Converge](/posts/design/2026-12-10-infographic-diverge-then-converge-en)
+- This site's case: [Every Gate Passed, the Drawing Still Lost](/posts/design/2026-12-10-infographic-site-case-gates-passed-en)
+- Further reading: [Mackinlay's 1986 APT](/posts/design/2026-12-10-infographic-mackinlay-apt-en), Wilke's *Fundamentals of Data Visualization*, [Datawrapper and Flourish](/posts/design/2026-12-10-infographic-datawrapper-flourish-en), [the vanishing graphics teams](/posts/design/2026-12-10-infographic-disappearing-graphics-teams-en)
 
 ## How to read the five kinds of articles
 
@@ -165,7 +165,7 @@ The 113 articles mix five kinds. Topic articles give rules and evidence; the oth
 | Classics | 16 | What a work, essay, video, or product did at the time, how it was passed on, how evidence revised it |
 | Organizations | 12 | A team's published process and checkpoints, and which checklist you can take away |
 
-If you're short on time, read the first five: this overview, [Clicked, remembered, understood](/posts/design/2026-12-10-infographic-click-remember-understand-en), [Borkin](/posts/design/2026-12-10-infographic-borkin-memorability-en), [Kosara & Haroz](/posts/design/2026-12-10-infographic-kosara-haroz-replication-en), and "[Write down the reader's judgment first, then choose the form](/posts/design/2026-12-10-infographic-task-before-form-en)." After those, each part can be read on its own.
+If you're short on time, read the first five: this overview, [Clicked, remembered, understood](/posts/design/2026-12-10-infographic-click-remember-understand-en), [Borkin](/posts/design/2026-12-10-infographic-borkin-memorability-en), [Kosara & Haroz](/posts/design/2026-12-10-infographic-kosara-haroz-replication-en), and "[Write Down the Reader's Judgment Before Choosing a Form](/posts/design/2026-12-10-infographic-task-before-form-en)." After those, each part can be read on its own.
 
 ## Three evidence labels
 
@@ -183,11 +183,11 @@ You don't need to read front to back. Pick a path that matches the work in front
 
 **Topic articles only.** Skip every guide and organization article, and read the titles listed in each of the eight parts above, excluding the "Further reading" lines, in order: 32 articles including this one. Each topic article links to the books and papers behind it when you want to go deeper.
 
-**Making data charts.** For people who make charts for technical articles, reports, and slides. Read the topic articles in parts 1, 2, and 3, plus "Why error bars are so often misread" and "Phones and Chinese." To go deeper, start with Cleveland & McGill, Cairo's *How Charts Lie*, Knaflic's *Storytelling with Data*, and Schwabish's *Better Data Visualizations*.
+**Making data charts.** For people who make charts for technical articles, reports, and slides. Read the topic articles in parts 1, 2, and 3, plus "Why Error Bars Get Misread" and "Fixing charts for phones and Chinese text." To go deeper, start with Cleveland & McGill, Cairo's *How Charts Lie*, Knaflic's *Storytelling with Data*, and Schwabish's *Better Data Visualizations*.
 
-**Making explainer cards and videos.** For people who make social cards, explainers, and explainer videos. Start with "Clicked, remembered, understood: three different things," "Write down the reader's judgment first, then choose the form," "Make the point stand out," and "Should the title state the conclusion?" Then read the topic articles in parts 5 and 6, and finish with "Phones and Chinese." For guides, start with the 2014 trade-agreement explainer, Simpleinfo and 志祺七七, Mayer's *Multimedia Learning*, and Taiwan's 2020 pandemic graphics.
+**Making explainer cards and videos.** For people who make social cards, explainers, and explainer videos. Start with "Clicked, Remembered, Understood Are Three Different Goals," "Write Down the Reader's Judgment Before Choosing a Form," "Make the Point Pop Out," and "Should a Chart Title State the Conclusion?" Then read the topic articles in parts 5 and 6, and finish with "Fixing charts for phones and Chinese text." For guides, start with the 2014 trade-agreement explainer, Simpleinfo and 志祺七七, Mayer's *Multimedia Learning*, and Taiwan's 2020 pandemic graphics.
 
-**Having an agent make graphics.** For AI engineers writing skills that make or review graphics. Read part 1 first (including the Borkin and Kosara & Haroz paper guides), then "Write down the reader's judgment first, then choose the form," "Make the point stand out," and "Boxes, lines, and arrows are not decoration," so you know what judgments the agent has to make. Then read all of part 8.
+**Having an agent make graphics.** For AI engineers writing skills that make or review graphics. Read part 1 first (including the Borkin and Kosara & Haroz paper guides), then "Write Down the Reader's Judgment Before Choosing a Form," "Make the Point Pop Out," and "Boxes, Lines and Arrows Are Not Decoration," so you know what judgments the agent has to make. Then read all of part 8.
 
 ## What you'll know after the whole series
 

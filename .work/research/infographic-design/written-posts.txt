@@ -34,3 +34,22 @@
 97|2026-12-10-infographic-scmp-graphics|"SCMP 圖表組怎麼排流程：研究有時占一半時間、先畫草圖給記者看、手繪插畫與發布前測試"
 106|2026-12-10-infographic-datawrapper-flourish|"Datawrapper 與 Flourish：圖表規則怎麼變成工具預設值，被收購後又變了什麼"
 108|2026-12-10-infographic-disappearing-graphics-teams|"消失的圖表團隊（2021–2026）：得獎團隊被裁、停更、改授權之後，判斷落在誰身上"
+50|2026-12-10-infographic-boxes-lines-arrows|框、線、箭頭不是裝飾：箭頭讀成運作、框讀成同一組，線上要寫字，什麼時候拆成兩張
+52|2026-12-10-infographic-larkin-simon-diagrams|圖什麼時候比文字省力：Larkin & Simon 1987〈Why a Diagram is (Sometimes) Worth Ten Thousand Words〉、後來的實驗與反證
+59|2026-12-10-infographic-icons-pictographs|裝飾不是原罪：插畫放旁邊、長條不改形、圖示當資料單位
+60|2026-12-10-infographic-bateman-useful-junk|裝飾圖表比較好記嗎：Bateman 2010〈Useful Junk?〉的 20 人實驗、Few 的批評與四次重做
+62|2026-12-10-infographic-icon-comprehension|圖示看得懂嗎：辨識度、文字標籤與理解度測試
+64|2026-12-10-infographic-illustration-metaphor|插畫、隱喻與主視覺：值不值得畫，要看畫的是什麼
+73|2026-12-10-infographic-explainer-panels|懶人包與多格畫面怎麼排：說故事的證據、起承轉合、每格只變一件事與跨格一致
+75|2026-12-10-infographic-segel-heer-narrative|資料故事選哪種結構：Segel & Heer 2010 的七種類型、馬丁尼杯，以及後來哪些有實驗支持
+79|2026-12-10-infographic-scroll-click-static|捲動、點擊，還是一張靜態圖：五個實驗的理解結果、讀者不點也不捲到底，與三選一的判斷
+81|2026-12-10-infographic-explainer-video-frames|解說影片的畫面怎麼做：畫面字只放關鍵字、動畫只給變化、每段講一件事
+89|2026-12-10-infographic-mobile-cjk-type|手機與中文版面的圖怎麼改：用視角換算字級、先刪再縮、標點禁則與從右往左讀的時間軸
+98|2026-12-10-infographic-studio-newsroom-workflow|工作室與編輯部怎麼做一張圖：九個團隊的流程並排，誰看過才發布、樣板還是從零做、時間花在哪
+102|2026-12-10-infographic-mackinlay-apt|把選圖準則寫成程式：Mackinlay 1986 APT 的表達力、有效性，與一張沒驗證過的排名
+103|2026-12-10-infographic-ai-infographic-errors|AI 畫的資訊圖錯在哪：寫程式會選錯欄位、直接生圖會寫錯字，資料、文字、裝飾各交給誰
+104|2026-12-10-infographic-design-tool-ai|設計工具的 AI 改了什麼：Figma、Canva、Flourish、Datawrapper，與 agent 出圖的三條路
+107|2026-12-10-infographic-ai-design-sameness|為什麼 AI 做的設計都長一樣：機率最高的中心、會過期的反模式清單，與讓人來挑
+110|2026-12-10-infographic-four-kinds-of-judgment|把設計判斷拆成四種：腳本、知識、範例、人——哪些交給 lint、哪些查準則、哪些看範例、哪些只能人來挑
+111|2026-12-10-infographic-diverge-then-converge|先發散，再收斂：AI 一次只出一張圖就精修為什麼常做不好，與沿維度出小稿的做法
+112|2026-12-10-infographic-site-case-gates-passed|關卡全過，成品卻輸了：本站資訊圖表 skill 四輪盲選的關卡、畫法與參考

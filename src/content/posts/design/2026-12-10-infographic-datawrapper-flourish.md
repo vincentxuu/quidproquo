@@ -85,7 +85,7 @@ Flourish 的做法幾乎相反。它的[說明中心](https://helpcenter.flouris
 
 - **2025 年 4 月：先給資料，工具推薦圖型。** [「Start with data」](https://flourish.studio/blog/start-with-data/)讓使用者先上傳資料，Flourish 用比對演算法建議適合的圖型。以前要先選範本、再放資料；公告說，這對新手像是在猜。同時改版 Canva 裡的 Flourish 外掛，可以直接用 Canva 帳號登入。
 - **2025 年 11 月 17 日：新方案改由 Canva 訂閱提供。** [Presenter 方案說明](https://helpcenter.flourish.studio/hc/en-us/articles/14229060854543-Presenter-plan-FAQ)寫明，新的 Presenter 方案只能透過 Canva Business 取得。這天以後建立的新作品，下載圖片要 Presenter 方案；免費版的新作品發佈後，任何人都能複製。另一方面，3D 地球等原本付費的進階範本改為免費。
-- **AI 助手。** [Flourish Assistant](https://flourish.studio/product/ai-assistant/) 讓使用者用一句話改樣式、標題、版面，或要它檢查無障礙；每一個改動都直接寫進圖表設定，看得到也能復原。產品頁寫明它建立在 Anthropic 的 Claude 上。設計工具的 AI 功能各改了什麼，系列之後會在〈設計工具的 AI 功能在做什麼〉另外整理。
+- **AI 助手。** [Flourish Assistant](https://flourish.studio/product/ai-assistant/) 讓使用者用一句話改樣式、標題、版面，或要它檢查無障礙；每一個改動都直接寫進圖表設定，看得到也能復原。產品頁寫明它建立在 Anthropic 的 Claude 上。設計工具的 AI 功能各改了什麼，見〈[設計工具的 AI 改了什麼](/posts/design/2026-12-10-infographic-design-tool-ai)〉。
 
 收購後 Flourish 沒有關掉，免費版的範本反而變多。改變的是重心：往 Canva 的使用者移動，讓人在做簡報、做報告時順手插入互動圖，付費入口也搬到 Canva。對新聞編輯部來說，實際的影響是方案和授權條件要重新看，例如新作品預設可以被複製。
 

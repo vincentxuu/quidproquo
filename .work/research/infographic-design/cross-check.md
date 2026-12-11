@@ -263,3 +263,42 @@ zh＋en 各一：order 4、5、15、19、23、24、30、31；只改 zh：order 2
 - 3blue1brown-manim：Kurzgesagt 補連結
 - 邊界案例未改：conclusion-titles 重述 Kong 2019 條件（Kong 不是論文導讀主論文；保留）
 - 同批互相引用與總覽清單：腳本補 77 處篇名連結＋總覽 31 處（含前兩批遺留的未連結篇名）
+
+## 第四批（2026-12-12）
+
+範圍：第四批 19 篇彼此、以及對已上線 36 篇。依據以論文導讀篇與各篇 `.work/<slug>/evidence.md` 為準；本輪沒有需要回原文才能裁決的衝突（衝突的一方都已有導讀篇的全文紀錄），所以沒有新增網頁抓取。
+
+### (a) 說法不一致 — 已修
+- **Bateman 四次重做的長期記憶**：icons-pictographs 寫「研究者在場、口頭作答的兩次大致重現原結果」。依 bateman-useful-junk 與其 evidence（Syeda 2023 Study 2 長期只有價值訊息顯著，其他三題不顯著；只有 Study 4 大致重現「兩三週後較好」），改為「別的團隊四次重做只在一次裡大致重現」。改：icons-pictographs（zh/en）
+- **The Pudding 時程**：studio-newsroom-workflow 表格寫「一篇通常幾個月」，the-pudding 原文是外稿（7,200 美元委託）通常要花幾個月。改成「外稿一篇通常幾個月」。改：studio-newsroom-workflow（zh/en）
+
+核對後一致、未改：Larkin & Simon（計算模型、非受試者實驗）、Heijstek 2011（47 人、多數非英語母語、正確率與時間無顯著差）、Segel & Heer（58 件、七類）、Boy 2015（三個田野實驗、探索時間約一半）、Shao 2024（103 人、單一重點題較快、查值不較快）、Hullman 2013（42 件、73 位碩士生、平行結構幫記順序不幫比較題）、Mackinlay 引 Cleveland & McGill 排名、Draco 2018／Draco 2、VisEval（GPT-4V 判溢出不準→改量邊界框）、VisEditBench（約 56%→68%）、Raiven（讀不進資料就捏造）、Flourish Assistant（Claude／Claude Haiku）、Flourish 2022-02 併入 Canva、studio 表格裡 NYT／SCMP／報導者／RE:LAB 的流程與各組織篇一致。
+
+### (b) 主題篇重複論文導讀的實驗細節 — 已修（一句結論＋連導讀）
+- icons-pictographs：Bateman 實驗（Holmes 圖、四題、結果、Few 兩點批評、四次重做逐項）四段 → 一段結論＋連 bateman-useful-junk；後段「Bateman 的實驗請讀者口頭描述⋯⋯」改成回指。順帶刪掉 Tufte 1990 鑽石圖那句（只為介紹實驗而存在）。
+- explainer-panels：Boy 2015、Shao 2024 的實驗設計與數字 → 各一句結論，並連 segel-heer-narrative（該導讀有完整交代）。
+- boxes-lines-arrows：Larkin & Simon 的模擬方法（滑輪題、幾何題）→ 一句「用電腦模擬，不是受試者實驗」＋連 larkin-simon-diagrams。
+- 邊界未改：boxes-lines-arrows 的 Heijstek 段、scroll-click-static 的 McKenna 列、explainer-panels 的 Hullman／Wang 段——這些不是導讀篇的主論文（比照第三批 Kong 2019 的處理）。
+
+### (c) 未寫篇寫成已發佈／規劃句 — 已修
+- countable-probability：「系列有一篇 Gigerenzer《機率陷阱》的書籍導讀會專門談」（未寫）→ 刪句（zh/en）
+- map-classification-breaks：「系列之後會在〈Monmonier《How to Lie with Maps》〉導讀」（未寫）→ 刪句（zh/en）
+- minard-nightingale-playfair：「系列裡談⋯⋯Bertin 的視覺變數那兩篇」（Bertin 未寫）→ 只留已上線的〈先寫讀者要做的判斷，再選形式〉並連結（zh/en）
+- click-remember-understand：三處「留給系列裡專講 Borkin 的導讀」「系列後面有一篇專門談」「系列接下來會先讀⋯⋯」→ 改成連到已上線的 borkin-memorability、conclusion-titles、kosara-haroz-replication、task-before-form（zh/en）
+- datawrapper-flourish、disappearing-graphics-teams：「系列之後會在〈⋯〉」→ 第四批已上線，改連結（zh/en）
+- design-tool-ai：「系列另一篇〈AI 畫的資訊圖錯在哪〉專門整理」→ 連結（zh/en）
+- 第四批 19 篇本身 grep「之後會／後面會／系列接下來／這篇先」無命中。
+
+### (d) 篇名與實際 title 不符 — 已修
+- datawrapper-flourish〈設計工具的 AI 功能在做什麼〉→〈設計工具的 AI 改了什麼〉；design-tool-ai-en "What AI-drawn infographics get wrong" → "Where AI-Made Infographics Go Wrong"
+- 總覽第五～八段清單：〈裝飾不是原罪：圖示與象形圖〉〈圖示看得懂嗎：辨識度、標籤⋯⋯〉〈解說影片的畫面〉〈手機與中文：字級、版面、排版〉〈資訊設計工作室與編輯部怎麼做一張圖〉〈設計工具的 AI 功能在做什麼〉→ 改照實際 title（可取冒號前）；閱讀路線段「標題要寫結論嗎」「手機與中文」同步改。總覽 en 的清單與閱讀路線段裡第一批篇名（Write down the reader's judgment first…、Make the point stand out、Clicked, remembered, understood…）一併改成實際 en title。
+- 總覽第五段「延伸」漏列 Larkin & Simon 論文導讀（論文導讀 8 篇的其中一篇），補上。
+
+### 順帶修的格式錯誤
+- 第三批補連結腳本留下的巢狀連結 `[〈[篇名](url)〉](url)`，共 12 處：map-classification-breaks 3、nyt-graphics 2＋en 2、simpleinfo-shasha77 2＋en 1、minard-nightingale-playfair 1＋en 1。改回 `〈[篇名](url)〉`。
+
+### 補連結數（每處中英各一，下面以「處」計一組）
+- 第四批內：22 處（icons→bateman、icon-comprehension；explainer-panels→segel；boxes→larkin；larkin→boxes；bateman→icons；icon-comprehension→icons；illustration-metaphor→icons；segel→explainer-panels、scroll-click-static；mobile-cjk→explainer-video；explainer-video→mobile-cjk；mackinlay→four-kinds；four-kinds→relab、mackinlay、ai-infographic-errors、site-case、diverge；ai-design-sameness→diverge；site-case→diverge；diverge→ai-design-sameness；design-tool-ai→ai-infographic-errors）
+- 舊篇指向第四批：10 處（click-remember→boxes、datawrapper→design-tool-ai、disappearing→ai-infographic-errors、cleveland→mackinlay、kosara→bateman、scmp→icons、newsroom-rules→boxes、3blue1brown→ai-infographic-errors、our-world-in-data→ai-infographic-errors、borkin→bateman）
+- 總覽：第四批 19 篇全部連上（zh、en 各 19 條，含補列的 Larkin 導讀）
+- 舊篇之間（順帶）：click-remember 規劃句改連結 4 條、minard→task-before-form、misleading-chart-regulation zh→pie-3d-area；en 版缺、zh 版已有的 11 條補齊（borkin→kosara、countable→error-bars、pie／task／zacks→cleveland、tufte→assertion-evidence、tufte→conclusion-titles、conclusion-titles→assertion-evidence、map 兩篇互連、nyt→newsroom-rules）。補完後 zh／en 每篇的系列連結集合一致（linkdiff 0 差異）。

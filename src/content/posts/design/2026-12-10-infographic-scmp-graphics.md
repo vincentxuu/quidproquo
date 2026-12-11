@@ -123,7 +123,7 @@ Arranz 也提醒順序。他說工作裡最重要的是蒐集資料、建構故�
 
 第二條是插畫的精確度有範圍。Arranz 2024 年接受 [《El País》訪問](https://elpais.com/comunicacion/2024-06-03/adolfo-arranz-ilustrador-e-infografista-lo-importante-es-dar-al-lector-la-cantidad-de-informacion-justa.html)時說，資料要「contrastarlos mil veces」（反覆比對上千次），但畫本身不一定完全精確：你可能不知道新聞主角穿的是不是牛仔褲，那不重要，重要的是畫出事情怎麼發生。他說這種圖是「precisas entre comillas」，打了引號的精確。
 
-這裡有一個做圖的人要自己處理的落差。讀者看到一張畫得很細的插畫，很容易以為每個細節都經過查證。SCMP 的做法是靠研究把「事情怎麼發生」查實，細節交給畫家判斷；但讀者分不出哪些是查過的、哪些是示意。Scarr 的團隊 2011 年拒絕潑血滴，其實是同一條線的另一側：裝飾不能讓讀者以為多了資訊。如果你的圖會混用資料和插畫，至少在圖說寫出哪些部分是示意。裝飾什麼時候有用、什麼時候誤導，可以參考〈[圓餅、3D 與面積圖示錯在哪](/posts/design/2026-12-10-infographic-pie-3d-area)〉和〈[讓重點跳出來](/posts/design/2026-12-10-infographic-focus-over-declutter)〉。
+這裡有一個做圖的人要自己處理的落差。讀者看到一張畫得很細的插畫，很容易以為每個細節都經過查證。SCMP 的做法是靠研究把「事情怎麼發生」查實，細節交給畫家判斷；但讀者分不出哪些是查過的、哪些是示意。Scarr 的團隊 2011 年拒絕潑血滴，其實是同一條線的另一側：裝飾不能讓讀者以為多了資訊。如果你的圖會混用資料和插畫，至少在圖說寫出哪些部分是示意。裝飾什麼時候有用、什麼時候誤導，可以參考〈[圓餅、3D 與面積圖示錯在哪](/posts/design/2026-12-10-infographic-pie-3d-area)〉、〈[讓重點跳出來](/posts/design/2026-12-10-infographic-focus-over-declutter)〉和〈[裝飾不是原罪](/posts/design/2026-12-10-infographic-icons-pictographs)〉。
 
 ## 證據在哪：都是自述，測試細節沒有公開
 

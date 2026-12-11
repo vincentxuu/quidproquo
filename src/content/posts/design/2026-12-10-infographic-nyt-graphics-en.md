@@ -131,7 +131,7 @@ His three rules:
 
 The slides also list how the department changed: most visuals are static; they write and edit a lot more text; if animation is needed, they try to trigger it as the reader scrolls; they still do interactives, but the bar is now "VERY high." Alongside that came fewer small graphics embedded in articles and more standalone visual stories.
 
-Rule 2 points the same way as the direct labeling discussed in ["[Where the Words Go: Direct Labels, Legends, Leader Lines and How Much to Annotate](/posts/design/2026-12-10-infographic-annotation-legends-en)"](/posts/design/2026-12-10-infographic-annotation-legends-en): put the values and names readers need on the chart itself.
+Rule 2 points the same way as the direct labeling discussed in "[Where the Words Go: Direct Labels, Legends, Leader Lines and How Much to Annotate](/posts/design/2026-12-10-infographic-annotation-legends-en)": put the values and names readers need on the chart itself.
 
 ### The misquoted "85% don't click"
 
@@ -176,7 +176,7 @@ Scaled down to a team of one or two, the practices above look like this:
 
 One thing you can do tonight: open the next chart you plan to publish, write down the one question it answers, then write two names, one person to check how it reads and one to check whether it is right.
 
-Elsewhere in this series, the article on which newsroom chart rules have evidence lines up the chart rules of The Times, the FT, the BBC and other newsrooms and separates what experiments support from what is just convention; ["[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)"](/posts/design/2026-12-10-infographic-conclusion-titles-en) reviews the experiments on conclusion-style titles, one of which used news line charts from The Times as material.
+Elsewhere in this series, "[Which Newsroom Chart Rules Have Evidence](/posts/design/2026-12-10-infographic-newsroom-rules-evidence-en)" lines up the chart rules of The Times, the FT, the BBC and other newsrooms and separates what experiments support from what is just convention; "[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)" reviews the experiments on conclusion-style titles, one of which used news line charts from The Times as material.
 
 ## References
 
