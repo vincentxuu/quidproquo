@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="927" viewBox="0 0 720 927" font-family="PingFang TC, Noto Sans TC, sans-serif">
+<rect width="720" height="927" fill="#e6e2da"/>
+<text x="40.0" y="52.0" font-size="26" fill="#1a1918" font-weight="800" text-anchor="start">Memory type and storage location</text>
+<text x="40.0" y="86.0" font-size="26" fill="#1a1918" font-weight="800" text-anchor="start">are two separate questions</text>
+<text x="40.0" y="114.0" font-size="14" fill="#58544e" font-weight="400" text-anchor="start">Slides 14–22</text>
+<text x="40.0" y="158.0" font-size="15.12" fill="#67635d" font-weight="700" text-anchor="start">Question 1</text>
+<text x="40.0" y="184.2" font-size="21" fill="#1a1918" font-weight="800" text-anchor="start">What kind is it?</text>
+<rect x="40" y="194.25" width="56" height="5" fill="#1d6b4c"/>
+<rect x="96" y="194.25" width="584" height="5" fill="#cfc9bf"/>
+<rect x="44" y="224" width="640" height="321" fill="#d3cec4"/>
+<rect x="40" y="220" width="640" height="321" fill="#fffdf8" stroke="#1a1918" stroke-width="2"/>
+<text x="64.0" y="246.0" font-size="13" fill="#67635d" font-weight="700" text-anchor="start">Type</text>
+<text x="290.0" y="246.0" font-size="13" fill="#67635d" font-weight="700" text-anchor="start">What it holds</text>
+<text x="440.0" y="246.0" font-size="13" fill="#67635d" font-weight="700" text-anchor="start">Example</text>
+<line x1="56" y1="260" x2="664" y2="260" stroke="#d9d4ca" stroke-width="1.2"/>
+<g transform="translate(64,273.0) scale(1.0)"><rect x="0" y="2" width="40" height="32" rx="3" fill="#1a1918"/><rect x="4" y="10" width="32" height="20" fill="#fffdf8"/><rect x="8" y="15" width="18" height="3" fill="#1a1918"/><rect x="8" y="22" width="12" height="3" fill="#1a1918"/></g>
+<text x="120.0" y="298.0" font-size="18" fill="#1a1918" font-weight="800" text-anchor="start">Working</text>
+<text x="290.0" y="287.0" font-size="15" fill="#1a1918" font-weight="500" text-anchor="start">Current working</text>
+<text x="290.0" y="307.0" font-size="15" fill="#1a1918" font-weight="500" text-anchor="start">context</text>
+<line x1="56" y1="324" x2="664" y2="324" stroke="#d9d4ca" stroke-width="1.2"/>
+<g transform="translate(64,337.0) scale(1.0)"><rect x="0" y="3" width="40" height="30" fill="#1a1918"/><g fill="#fffdf8"><rect x="3" y="6" width="4" height="4"/><rect x="3" y="26" width="4" height="4"/><rect x="11" y="6" width="4" height="4"/><rect x="11" y="26" width="4" height="4"/><rect x="19" y="6" width="4" height="4"/><rect x="19" y="26" width="4" height="4"/><rect x="27" y="6" width="4" height="4"/><rect x="27" y="26" width="4" height="4"/><rect x="4" y="13" width="14" height="10"/><rect x="21" y="13" width="14" height="10"/></g></g>
+<text x="120.0" y="362.0" font-size="18" fill="#1a1918" font-weight="800" text-anchor="start">Episodic</text>
+<text x="290.0" y="361.0" font-size="15" fill="#1a1918" font-weight="500" text-anchor="start">Past trajectories</text>
+<rect x="443" y="334.9" width="124.80000000000003" height="48.199999999999996" fill="#d3cec4"/>
+<rect x="440" y="331.9" width="124.80000000000003" height="48.199999999999996" fill="#fffdf8" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="440" y="331.9" width="5" height="48.199999999999996" fill="#1a1918"/>
+<text x="453.0" y="352.5" font-size="14" fill="#1a1918" font-weight="700" text-anchor="start">The full</text>
+<text x="453.0" y="370.7" font-size="14" fill="#1a1918" font-weight="700" text-anchor="start">conversation</text>
+<line x1="56" y1="388" x2="664" y2="388" stroke="#d9d4ca" stroke-width="1.2"/>
+<g transform="translate(64,401.0) scale(1.0)"><path d="M0 6 Q0 0 6 0 H34 Q40 0 40 6 V26 Q40 32 34 32 H16 L8 40 L10 32 H6 Q0 32 0 26 Z" fill="#1a1918"/><g fill="#fffdf8"><rect x="7" y="8" width="26" height="3"/><rect x="7" y="15" width="20" height="3"/><rect x="7" y="22" width="14" height="3"/></g></g>
+<text x="120.0" y="426.0" font-size="18" fill="#1a1918" font-weight="800" text-anchor="start">Semantic</text>
+<text x="290.0" y="415.0" font-size="15" fill="#1a1918" font-weight="500" text-anchor="start">Facts and</text>
+<text x="290.0" y="435.0" font-size="15" fill="#1a1918" font-weight="500" text-anchor="start">preferences</text>
+<rect x="443" y="398.9" width="208.80000000000007" height="48.199999999999996" fill="#d3cec4"/>
+<rect x="440" y="395.9" width="208.80000000000007" height="48.199999999999996" fill="#fffdf8" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="440" y="395.9" width="5" height="48.199999999999996" fill="#1a1918"/>
+<text x="453.0" y="416.5" font-size="14" fill="#1a1918" font-weight="700" text-anchor="start">User prefers replies</text>
+<text x="453.0" y="434.7" font-size="14" fill="#1a1918" font-weight="700" text-anchor="start">in Traditional Chinese</text>
+<line x1="56" y1="452" x2="664" y2="452" stroke="#d9d4ca" stroke-width="1.2"/>
+<g transform="translate(64,474.5) scale(1.0)"><circle cx="20" cy="18" r="13" fill="#1a1918"/><g fill="#1a1918"><rect x="17" y="0" width="6" height="7" transform="rotate(0 20 18)"/><rect x="17" y="0" width="6" height="7" transform="rotate(45 20 18)"/><rect x="17" y="0" width="6" height="7" transform="rotate(90 20 18)"/><rect x="17" y="0" width="6" height="7" transform="rotate(135 20 18)"/><rect x="17" y="0" width="6" height="7" transform="rotate(180 20 18)"/><rect x="17" y="0" width="6" height="7" transform="rotate(225 20 18)"/><rect x="17" y="0" width="6" height="7" transform="rotate(270 20 18)"/><rect x="17" y="0" width="6" height="7" transform="rotate(315 20 18)"/></g><circle cx="20" cy="18" r="5" fill="#fffdf8"/></g>
+<text x="120.0" y="499.5" font-size="18" fill="#1a1918" font-weight="800" text-anchor="start">Procedural</text>
+<text x="290.0" y="498.5" font-size="15" fill="#1a1918" font-weight="500" text-anchor="start">How to do things</text>
+<rect x="443" y="463.3" width="225.60000000000008" height="66.39999999999999" fill="#d3cec4"/>
+<rect x="440" y="460.3" width="225.60000000000008" height="66.39999999999999" fill="#fffdf8" stroke="#1a1918" stroke-width="1.8"/>
+<rect x="440" y="460.3" width="5" height="66.39999999999999" fill="#1a1918"/>
+<text x="453.0" y="480.9" font-size="14" fill="#1a1918" font-weight="700" text-anchor="start">Steps used last time to</text>
+<text x="453.0" y="499.1" font-size="14" fill="#1a1918" font-weight="700" text-anchor="start">prepare a quote may</text>
+<text x="453.0" y="517.3" font-size="14" fill="#1a1918" font-weight="700" text-anchor="start">become procedural memory</text>
+<text x="40.0" y="587.0" font-size="15.12" fill="#67635d" font-weight="700" text-anchor="start">Question 2</text>
+<text x="40.0" y="613.2" font-size="21" fill="#1a1918" font-weight="800" text-anchor="start">How does the model access this information?</text>
+<rect x="40" y="623.25" width="56" height="5" fill="#e07a2e"/>
+<rect x="96" y="623.25" width="584" height="5" fill="#cfc9bf"/>
+<text x="40.0" y="657.0" font-size="16" fill="#1a1918" font-weight="700" text-anchor="start">A separate axis: both get called memory, but don't lump them together</text>
+<rect x="44" y="683" width="312" height="136" fill="#d3cec4"/>
+<rect x="40" y="679" width="312" height="136" fill="#fffdf8" stroke="#1a1918" stroke-width="2"/>
+<g transform="translate(60,706.2) scale(0.85)"><rect x="0" y="10" width="76" height="76" rx="7" fill="#1a1918"/><g stroke="#1a1918" stroke-width="3"><path d="M16 10 v-9 M16 86 v9"/><path d="M38 10 v-9 M38 86 v9"/><path d="M60 10 v-9 M60 86 v9"/></g><circle cx="14" cy="24" r="3.6" fill="#fffdf8"/><circle cx="30" cy="24" r="3.6" fill="#fffdf8"/><circle cx="46" cy="24" r="3.6" fill="#fffdf8"/><circle cx="62" cy="24" r="3.6" fill="#fffdf8"/><circle cx="14" cy="40" r="3.6" fill="#fffdf8"/><circle cx="30" cy="40" r="3.6" fill="#fffdf8"/><circle cx="46" cy="40" r="3.6" fill="#fffdf8"/><circle cx="62" cy="40" r="3.6" fill="#fffdf8"/><circle cx="14" cy="56" r="3.6" fill="#fffdf8"/><circle cx="30" cy="56" r="3.6" fill="#fffdf8"/><circle cx="46" cy="56" r="3.6" fill="#fffdf8"/><circle cx="62" cy="56" r="3.6" fill="#fffdf8"/><circle cx="14" cy="72" r="3.6" fill="#fffdf8"/><circle cx="30" cy="72" r="3.6" fill="#fffdf8"/><circle cx="46" cy="72" r="3.6" fill="#fffdf8"/><circle cx="62" cy="72" r="3.6" fill="#fffdf8"/></g>
+<text x="168.0" y="723.0" font-size="18" fill="#1a1918" font-weight="800" text-anchor="start">Parametric</text>
+<text x="168.0" y="749.0" font-size="14" fill="#1a1918" font-weight="500" text-anchor="start">Knowledge learned</text>
+<text x="168.0" y="769.0" font-size="14" fill="#1a1918" font-weight="500" text-anchor="start">in the weights</text>
+<rect x="372" y="683" width="312" height="136" fill="#d3cec4"/>
+<rect x="368" y="679" width="312" height="136" fill="#fffdf8" stroke="#1a1918" stroke-width="2"/>
+<g transform="translate(388,706.2) scale(0.85)"><rect x="0" y="22" width="46" height="58" fill="#fffdf8" stroke="#1a1918" stroke-width="2.4"/><g fill="#1a1918"><rect x="8" y="34" width="28" height="4"/><rect x="8" y="44" width="22" height="4"/><rect x="8" y="54" width="26" height="4"/></g><path d="M52 51 h18 M62 42 l9 9 l-9 9" stroke="#e07a2e" stroke-width="3.5" fill="none" stroke-linejoin="round"/><rect x="76" y="12" width="40" height="78" fill="none" stroke="#1a1918" stroke-width="2.4" stroke-dasharray="5 4"/><rect x="84" y="30" width="24" height="30" fill="#1a1918"/><g fill="#fffdf8"><rect x="88" y="37" width="16" height="3"/><rect x="88" y="44" width="12" height="3"/></g></g>
+<text x="496.0" y="723.0" font-size="18" fill="#1a1918" font-weight="800" text-anchor="start">Context</text>
+<text x="496.0" y="749.0" font-size="14" fill="#1a1918" font-weight="500" text-anchor="start">Data retrieved from</text>
+<text x="496.0" y="769.0" font-size="14" fill="#1a1918" font-weight="500" text-anchor="start">outside, passed in as</text>
+<text x="496.0" y="789.0" font-size="14" fill="#1a1918" font-weight="500" text-anchor="start">the current input</text>
+<rect x="0" y="849" width="720" height="78" fill="#33302d"/>
+<g transform="translate(40,871)" fill="none" stroke="#fffdf8" stroke-width="2.2"><ellipse cx="14" cy="5" rx="14" ry="5"/><path d="M0 5 v24 a14 5 0 0 0 28 0 v-24"/><path d="M0 17 a14 5 0 0 0 28 0"/></g>
+<text x="86.0" y="885.0" font-size="16" fill="#fffdf8" font-weight="700" text-anchor="start">Know which memory you need before deciding on a vector database</text>
+<text x="86.0" y="907.0" font-size="13" fill="#cfc9bf" font-weight="500" text-anchor="start">The storage tool doesn't answer that question</text>
+</svg>

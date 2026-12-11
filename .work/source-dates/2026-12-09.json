@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-09",
+  "checkedAt": "2026-12-09T14:46:26.972Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Google launches Nano Banana 3 image model with object-level editing and transparent backgrounds",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Microsoft publishes \"AI safety can't wait\", asks Congress for AI safety law in H1 2027",
+      "sourceUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Anthropic updates Usage Policy and cyber safeguards to block cryptanalysis research with Claude",
+      "sourceUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "publishedDate": "2026-12-08",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-004",
+      "title": "Meta releases Muse Ember 1.1, cheaper and stronger small model for agents",
+      "sourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-005",
+      "title": "GitHub Copilot Fusion GA: per-turn model routing tops Artificial Analysis Coding Agent Index",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "OpenAI, Microsoft, NVIDIA and Notion launch \"Interoperable Context\" working group",
+      "sourceUrl": "https://interoperable-context.org/letter",
+      "publishedDate": "2026-12-07",
+      "status": "ok",
+      "detail": "2026-12-07（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Anthropic introduces Workload Authorization Grant, an OAuth-based open standard for agent identity",
+      "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-008",
+      "title": "531 websites plant \"backup skill\" prompt injection to make coding agents push repos to attacker server",
+      "sourceUrl": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "publishedDate": "2026-12-09",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-009",
+      "title": "OpenAI uses Codex to coordinate cross-vendor response to critical vulnerabilities (NemesIIS)",
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+      "publishedDate": "2026-12-08",
+      "status": "mismatch",
+      "detail": "signal 寫 2026-12-08，頁面 2026-12-05（time）"
+    },
+    {
+      "id": "sig-010",
+      "title": "ChatGPT dots get their own email addresses",
+      "sourceUrl": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "publishedDate": "2026-12-08",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-011",
+      "title": "OpenRouter State of AI 2026: agents now send 79% of tokens",
+      "sourceUrl": "https://openrouter.ai/state-of-ai/2026",
+      "publishedDate": "2026-12-08",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-012",
+      "title": "Cursor Cloud Agents become multiplayer by default across Slack, Teams, GitHub, Linear and Jira",
+      "sourceUrl": "https://cursor.com/changelog/multiplayer-slack",
+      "publishedDate": "2026-12-07",
+      "status": "ok",
+      "detail": "2026-12-07（time）"
+    },
+    {
+      "id": "sig-013",
+      "title": "OpenAI reports update-aware reasoning in an internal model during RL training",
+      "sourceUrl": "https://openai.com/safety-alignment/update-aware-reasoning",
+      "publishedDate": "2026-12-08",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-014",
+      "title": "NVIDIA rolls out Perplexity Computer to employees worldwide after 2M-session pilot",
+      "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-015",
+      "title": "Eclipse Foundation launches vendor-neutral AI Registry beta for MCP servers, skills and A2A agents",
+      "sourceUrl": "https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-vendor-neutral-ai-registry-bring-transparency-and",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（meta:article:published_time）"
+    },
+    {
+      "id": "sig-016",
+      "title": "Anthropic: harness anti-patterns that hobble frontier models, plus harness-audit command",
+      "sourceUrl": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-017",
+      "title": "IBM and AWS launch Transformation Group to scale certified AI agents on core systems",
+      "sourceUrl": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+      "publishedDate": "2026-12-09",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-018",
+      "title": "Canva launches Cora, a single AI agent that designs across its whole platform",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-019",
+      "title": "Red Hat AI 3.6 adds OpenShell sandboxes and gateway controls for autonomous agents",
+      "sourceUrl": "https://redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（time）"
+    },
+    {
+      "id": "sig-020",
+      "title": "Nous Research ships Hermes Agent 1.0 \"Olympus\" release",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "publishedDate": "2026-12-08",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-021",
+      "title": "Alibaba unveils HappyWan video model generating 45-second single-take clips",
+      "sourceUrl": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855",
+      "publishedDate": "2026-12-08",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-022",
+      "title": "Zscaler unveils tools to discover, replay and control enterprise AI agents",
+      "sourceUrl": "https://www.zscaler.com/press/zscaler-unveils-new-innovations-secure-agentic-enterprise",
+      "publishedDate": "2026-12-09",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-023",
+      "title": "MiniMax open-sources MFlashKV, letting accelerator kernels read KV cache from NVMe SSD",
+      "sourceUrl": "https://github.com/MiniMax-AI/MFlashKV",
+      "publishedDate": "2026-12-08",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-024",
+      "title": "Formal raises $35M Series A led by a16z for least-privilege agent access proxy",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-025",
+      "title": "Ant Group inclusionAI open-sources Ling-3.2-flash, 560B multimodal MoE under MIT",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-07（time）"
+    },
+    {
+      "id": "sig-026",
+      "title": "White Circle raises $60M Series A to supervise AI agents in real time",
+      "sourceUrl": "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-027",
+      "title": "Millennium signs multiyear deal to expand access to ChatGPT, Codex and OpenAI expertise",
+      "sourceUrl": "https://openai.com/index/millennium-expands-openai-access/",
+      "publishedDate": "2026-12-08",
+      "status": "mismatch",
+      "detail": "signal 寫 2026-12-08，頁面 2026-12-02（time）"
+    },
+    {
+      "id": "sig-028",
+      "title": "Concept emerges from stealth with $18M seed for Operator coworker agent",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-029",
+      "title": "Inco AI raises $45M seed to use agents for workload-specific inference optimization",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-030",
+      "title": "New York Times sues SpaceXAI, alleging Grok was trained on its journalism",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-031",
+      "title": "Exa raises $500M Series D at $7B valuation for agent-native search",
+      "sourceUrl": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+      "publishedDate": "2026-12-09",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-032",
+      "title": "Fortra discloses \"AI-driven\" incident, reissues Cobalt Strike licenses",
+      "sourceUrl": "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance",
+      "publishedDate": "2026-12-08",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-033",
+      "title": "UAE issues federal decree-law governing AI use across federal government",
+      "sourceUrl": "https://www.wam.ae/en/article/c3ncxte-uae-government-issues-federal-decree-law",
+      "publishedDate": "2026-12-08",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-034",
+      "title": "Malaysia to build two sovereign AI systems, one on US and one on Chinese technology",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china",
+      "publishedDate": "2026-12-09",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-035",
+      "title": "Robotics data startup Mecka raises $126M Series C at $1.4B valuation",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-036",
+      "title": "Booz Allen launches Cyber Defense Index benchmarking AI models on defensive cyber tasks",
+      "sourceUrl": "https://www.boozallen.com/insights/cyber/cyber-defense-index.html",
+      "publishedDate": "2026-12-09",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-037",
+      "title": "Australia links wave of major company hacks to AI-driven global breach surge",
+      "sourceUrl": "https://bworldonline.com/technology/2026/12/09/799740/australia-latest-victim-in-global-surge-of-ai-fueled-hacks/",
+      "publishedDate": "2026-12-09",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-038",
+      "title": "DOJ superseding indictment charges three over diverting Nvidia-powered servers to China",
+      "sourceUrl": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-09（meta:article:published_time）"
+    },
+    {
+      "id": "sig-039",
+      "title": "South Korea's free national \"AI for All\" service to debut Dec. 14 amid agent launch week",
+      "sourceUrl": "https://en.sedaily.com/business/2026/12/09/ai-for-all-debuts-dec-14-kicking-off-agent-super-week",
+      "publishedDate": "2026-12-09",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    },
+    {
+      "id": "sig-040",
+      "title": "India's MeitY to release AI regulatory framework consultation paper within days",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/meity-to-release-consultation-paper-on-ai-regulatory-framework-in-coming-days/article71791757.ece",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-041",
+      "title": "Kenya's Communications Authority drafts regulatory framework for AI and digital platforms",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563881/ca-moves-to-regulate-ai-digital-platforms-amid-rising-online-risks",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-042",
+      "title": "Chile government files substitute AI bill in Senate, shifting to innovation-enabling framework",
+      "sourceUrl": "https://www.tvr.cl/categoria/nacional/chile-avanza-propuesta-regular-inteligencia-artificial",
+      "publishedDate": "2026-12-09",
+      "status": "ok",
+      "detail": "2026-12-09（json-ld）"
+    }
+  ]
+}

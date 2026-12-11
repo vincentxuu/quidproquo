@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-08",
+  "checkedAt": "2026-12-07T19:35:32.425Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Meta launches Muse AI assistant in the EU",
+      "sourceUrl": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/",
+      "publishedDate": "2026-12-07",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-002",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "sourceUrl": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "publishedDate": "2026-12-07",
+      "status": "ok",
+      "detail": "2026-12-07（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Viktor raises $100M Series B at $2B valuation for Slack/Teams AI coworker",
+      "sourceUrl": "https://en.wowtale.net/2026/12/08/236320/",
+      "publishedDate": "2026-12-07",
+      "status": "ok",
+      "detail": "2026-12-08（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Cohere releases Transcribe 2 and Transcribe 2 Nano open-weight ASR models",
+      "sourceUrl": "https://cohere.com/blog/transcribe-2",
+      "publishedDate": "2026-12-08",
+      "status": "ok",
+      "detail": "2026-12-07（json-ld）"
+    },
+    {
+      "id": "sig-005",
+      "title": "RBI deputy governor: supervision must adapt as AI agents act on behalf of customers",
+      "sourceUrl": "https://economictimes.indiatimes.com/tech/artificial-intelligence/rbi-needs-to-adapt-supervision-for-agentic-ai-deputy-governor-says/articleshow/136530016.cms",
+      "publishedDate": "2026-12-07",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-006",
+      "title": "Singapore: experts urge consumer safeguards as MAS warns against giving AI agents bank logins",
+      "sourceUrl": "https://www.straitstimes.com/tech/pay-for-goods-or-bills-with-an-ai-agent-improve-consumer-literacy-first-say-experts",
+      "publishedDate": "2026-12-06",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-007",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder, points users to Replit",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "publishedDate": "2026-12-06",
+      "status": "ok",
+      "detail": "2026-12-07（json-ld）"
+    }
+  ]
+}

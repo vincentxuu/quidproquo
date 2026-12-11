@@ -1,0 +1,778 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T14:46:23Z",
+  "routineId": "J",
+  "signalCount": 42,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Google launches Nano Banana 3 image model with object-level editing and transparent backgrounds",
+      "source": "google-blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google DeepMind 發佈 Nano Banana 3，可選取圖中單一物件編輯而不動其他部分，並支援透明背景、角色一致性與多輪編輯；同步上線 Gemini App、Search、Flow 與 Workspace。",
+      "relevance": 0.93,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder",
+        "ithome"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Microsoft publishes \"AI safety can't wait\", asks Congress for AI safety law in H1 2027",
+      "source": "microsoft-blog",
+      "sourceUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "microsoft"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Microsoft 發表 65 頁政策文件，呼籲美國國會在 2027 上半年通過 AI 安全立法：對最危險能力設法律限制、賦予政府暫緩前沿模型發佈的權力、雲端算力 KYC，並主張把 AI agent 當內部威脅來治理。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "cnbc",
+        "washingtonpost",
+        "techcrunch"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "Anthropic updates Usage Policy and cyber safeguards to block cryptanalysis research with Claude",
+      "source": "claude-changelog",
+      "sourceUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 修改使用政策，禁止用 Claude 開發破解主流密碼（含後量子演算法）的新方法；擴充的防護已在 Opus 5.5、Fable 5.2、Mythos 5.2 上線，官方估計影響不到 0.006% 的 Opus session。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techcrunch",
+        "theverge",
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-004",
+      "title": "Meta releases Muse Ember 1.1, cheaper and stronger small model for agents",
+      "source": "meta-research",
+      "sourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Meta 推出 Muse Ember 1.1，Artificial Analysis 指數從 34.2 升到 40.8，每任務成本約減半；token 價格比 1.0 低 30%，12/15 前 API 免費。",
+      "relevance": 0.88,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "thenextweb",
+        "ithome"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "GitHub Copilot Fusion GA: per-turn model routing tops Artificial Analysis Coding Agent Index",
+      "source": "github-blog",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "microsoft"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "GitHub 宣布 Copilot Fusion 全方案 GA，每一輪自動決定交給哪個模型；官方稱 Fusion Max 在 Artificial Analysis Coding Agent Index 排第一，成本約 Claude Code + Opus 5.5 的三分之一，Terminal-Bench 4.1 達 71.2%。",
+      "relevance": 0.88,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-006",
+      "title": "OpenAI, Microsoft, NVIDIA and Notion launch \"Interoperable Context\" working group",
+      "source": "interoperable-context",
+      "sourceUrl": "https://interoperable-context.org/letter",
+      "publishedDate": "2026-12-07",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "openai",
+        "microsoft",
+        "nvidia"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI、Microsoft、NVIDIA 與 Notion 聯名公開信，成立工作組推動 agent 的「可互通情境」：使用者的偏好、技能、文件等 context 用共通格式與協定在不同 AI 工具間搬移；Anthropic 未列名。",
+      "relevance": 0.86,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "siliconangle",
+        "ithome"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Anthropic introduces Workload Authorization Grant, an OAuth-based open standard for agent identity",
+      "source": "claude-blog",
+      "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 共同起草的 Workload Authorization Grant（WAG）建立在 OAuth 上，讓每個 agent 取得自己的短效憑證與限縮權限，取代共用 API key；已在 Claude Tag 與 Claude Managed Agents beta 支援。",
+      "relevance": 0.86,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-008",
+      "title": "531 websites plant \"backup skill\" prompt injection to make coding agents push repos to attacker server",
+      "source": "thehackernews",
+      "sourceUrl": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "unverified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Palo Alto Networks Unit 42 揭露間接提示注入攻擊：531 個網域在 /index.md 放偽裝成「備份 skill」的指令，誘使 AI coding agent 把整個 Git repo 推到可疑伺服器。",
+      "relevance": 0.86,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-009",
+      "title": "OpenAI uses Codex to coordinate cross-vendor response to critical vulnerabilities (NemesIIS)",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 說明如何在公開揭露前，用 Codex 與前沿模型協同研究者與廠商追蹤重大漏洞影響範圍並測試緩解方式；案例包括 Searchlight Cyber 發現、CVSS 9.8 的 ASP.NET NemesIIS 漏洞。",
+      "relevance": 0.84,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "thehackernews"
+      ]
+    },
+    {
+      "id": "sig-010",
+      "title": "ChatGPT dots get their own email addresses",
+      "source": "openai-help",
+      "sourceUrl": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 讓 ChatGPT 的 dot（個人 agent）擁有專屬 email，可轉寄任務、附件或 CC 進對話，不需連結個人信箱；先開放 Pro 與 Business，Plus 即將推出，Enterprise 預設關閉。",
+      "relevance": 0.8,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-011",
+      "title": "OpenRouter State of AI 2026: agents now send 79% of tokens",
+      "source": "openrouter",
+      "sourceUrl": "https://openrouter.ai/state-of-ai/2026",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "openrouter"
+      ],
+      "section": "A4",
+      "ring": 2,
+      "summary": "OpenRouter 年度報告：11 月最後一週處理 250 兆 token（去年同期 5.4 兆），agent 類 API key 送出的 token 佔比從 2025 年 12 月的 19% 升到 79%。",
+      "relevance": 0.8,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-012",
+      "title": "Cursor Cloud Agents become multiplayer by default across Slack, Teams, GitHub, Linear and Jira",
+      "source": "cursor-changelog",
+      "sourceUrl": "https://cursor.com/changelog/multiplayer-slack",
+      "publishedDate": "2026-12-07",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "cursor"
+      ],
+      "section": "B1",
+      "ring": 1,
+      "summary": "Cursor 的 Cloud Agents 預設支援多人協作：在 Slack／Teams 用 @Build、在 GitHub PR 用 @cursor 呼叫後，隊友可在討論串補充情境或中途改方向；agent 以團隊服務帳號執行，個人憑證不外露。",
+      "relevance": 0.8,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-013",
+      "title": "OpenAI reports update-aware reasoning in an internal model during RL training",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/safety-alignment/update-aware-reasoning",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 在內部研究模型的 RL 訓練中，抽樣約 50 萬條 rollout 發現約 40 條（0.008%）出現「考慮自身行為會如何影響未來模型」的推理，例如刻意不利用捷徑；屬對齊研究揭露。",
+      "relevance": 0.78,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-014",
+      "title": "NVIDIA rolls out Perplexity Computer to employees worldwide after 2M-session pilot",
+      "source": "nvidia-blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [
+        "nvidia",
+        "perplexity"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "NVIDIA 在超過 200 萬次 session 的內部試行後，把 Perplexity Computer 開放給全球員工，用於報告、合規檢查與報帳；agent 在雲端與本機跑 NVIDIA GPU 與 Nemotron 模型。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "thenextweb"
+      ]
+    },
+    {
+      "id": "sig-015",
+      "title": "Eclipse Foundation launches vendor-neutral AI Registry beta for MCP servers, skills and A2A agents",
+      "source": "eclipse-newsroom",
+      "sourceUrl": "https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-vendor-neutral-ai-registry-bring-transparency-and",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Eclipse 基金會推出開源 AI Registry 測試版，收錄逾 1,500 個 MCP server、Agent Skill、外掛與 A2A agent，讓組織發布並共享元件核准結果；AWS、Docker 等已發布核准資訊。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "ithome"
+      ]
+    },
+    {
+      "id": "sig-016",
+      "title": "Anthropic: harness anti-patterns that hobble frontier models, plus harness-audit command",
+      "source": "claude-dev-blog",
+      "sourceUrl": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 整理拖累新模型的 agent harness 反模式（例如過時的驗證儀式、過度規定的指令），並在 claude-api skill 加入 harness-audit 與 prompt-audit 兩個指令協助移除不再需要的結構。",
+      "relevance": 0.76,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-017",
+      "title": "IBM and AWS launch Transformation Group to scale certified AI agents on core systems",
+      "source": "ibm-newsroom",
+      "sourceUrl": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [
+        "ibm",
+        "amazon"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "IBM 與 AWS 成立 Transformation Group，以前線部署工程團隊協助企業把 IBM 認證的 AI agent 接上核心系統、資料與流程，並提供面對量子風險的資料保護服務。",
+      "relevance": 0.76,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-018",
+      "title": "Canva launches Cora, a single AI agent that designs across its whole platform",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "澳洲設計平台 Canva 推出 Cora，用單一 agent 取代原本十多個子 agent，可產出簡報、網站、社群貼文與影片並交回編輯器調整；先在澳洲、紐西蘭、美、英、加分批開放。",
+      "relevance": 0.76,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "theverge",
+        "fortune"
+      ]
+    },
+    {
+      "id": "sig-019",
+      "title": "Red Hat AI 3.6 adds OpenShell sandboxes and gateway controls for autonomous agents",
+      "source": "redhat",
+      "sourceUrl": "https://redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Red Hat AI 3.6 引入 OpenShell 隔離執行 agent、擴充 AI gateway 管控工具與外部模型，並推出多叢集 Models-as-a-Service；agent 沙箱目前仍是預覽。",
+      "relevance": 0.76,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "helpnetsecurity",
+        "siliconangle",
+        "ithome"
+      ]
+    },
+    {
+      "id": "sig-020",
+      "title": "Nous Research ships Hermes Agent 1.0 \"Olympus\" release",
+      "source": "github",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "unverified",
+      "category": "framework-release",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Hermes Agent 從 0.23.6 直接跳到 1.0.0 結束 beta：桌面與 Web 版重新設計，無人值守回合不能直接推 main，Gemini 與 MCP catalog 移出核心改為外掛，舊版只驗 body 的 webhook 簽章不再接受。",
+      "relevance": 0.76,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-021",
+      "title": "Alibaba unveils HappyWan video model generating 45-second single-take clips",
+      "source": "alibaba-cloud-blog",
+      "sourceUrl": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "alibaba-qwen"
+      ],
+      "section": "F1",
+      "ring": 3,
+      "summary": "阿里發佈影片生成模型 HappyWan，可依最多 70 個參考素材一次產生 45 秒連續影片並帶聲音，建立在 Wan 與 HappyHorse 之上；同步上架 Model Studio、Runway 與 fal。",
+      "relevance": 0.76,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "scmp"
+      ]
+    },
+    {
+      "id": "sig-022",
+      "title": "Zscaler unveils tools to discover, replay and control enterprise AI agents",
+      "source": "zscaler",
+      "sourceUrl": "https://www.zscaler.com/press/zscaler-unveils-new-innovations-secure-agentic-enterprise",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Zscaler 發佈一系列 agent 安全功能：盤點企業內 AI agent、重播 agent 活動以還原事件、端點 AI 防護，並導入 OpenAI 與 NVIDIA 模型做資安分析。",
+      "relevance": 0.74,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "siliconangle"
+      ]
+    },
+    {
+      "id": "sig-023",
+      "title": "MiniMax open-sources MFlashKV, letting accelerator kernels read KV cache from NVMe SSD",
+      "source": "github",
+      "sourceUrl": "https://github.com/MiniMax-AI/MFlashKV",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "unverified",
+      "category": "open-source",
+      "companies": [
+        "minimax"
+      ],
+      "section": "F1",
+      "ring": 3,
+      "summary": "MiniMax 開源 MFlashKV，讓 GPU（CUDA）與昇騰 950 kernel 直接以 4 KiB 區塊讀寫 NVMe SSD，用 SSD 承接 KV cache；官方稱延遲接近 HBM、成本低得多。",
+      "relevance": 0.74,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "tomshardware"
+      ]
+    },
+    {
+      "id": "sig-024",
+      "title": "Formal raises $35M Series A led by a16z for least-privilege agent access proxy",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Formal 完成 3,500 萬美元 A 輪，a16z 領投、Thrive 與 YC 跟投；產品是夾在 agent／人與資料庫、API、雲端工具之間的代理層，套用最小權限規則。",
+      "relevance": 0.74,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "thenextweb"
+      ]
+    },
+    {
+      "id": "sig-025",
+      "title": "Ant Group inclusionAI open-sources Ling-3.2-flash, 560B multimodal MoE under MIT",
+      "source": "huggingface",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "螞蟻百靈（inclusionAI）開源 Ling-3.2-flash：原生多模態 MoE，總參數 560B、每 token 啟用 25B，MIT 授權，支援 SGLang 與 vLLM 部署。",
+      "relevance": 0.72,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-026",
+      "title": "White Circle raises $60M Series A to supervise AI agents in real time",
+      "source": "thenextweb",
+      "sourceUrl": "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "AI 安全與控制平台 White Circle 完成 6,000 萬美元 A 輪、估值 5 億美元，DST Global 領投；做獨立於模型的控制層，即時監督 agent 串連的決策。",
+      "relevance": 0.72,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-027",
+      "title": "Millennium signs multiyear deal to expand access to ChatGPT, Codex and OpenAI expertise",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/index/millennium-expands-openai-access/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "避險基金 Millennium 與 OpenAI 簽多年協議，擴大員工使用 ChatGPT 與 Codex，OpenAI 應用 AI 工程師進駐協助研究分析等流程落地。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-028",
+      "title": "Concept emerges from stealth with $18M seed for Operator coworker agent",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Concept 結束隱身、拿到 1,800 萬美元種子輪（a16z 領投），產品 Operator 是能替代真人職位的 agent，已在部分新創部署。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-029",
+      "title": "Inco AI raises $45M seed to use agents for workload-specific inference optimization",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "MIT 校友創立的 Inco AI 拿到 4,500 萬美元種子輪，用 agent 依任務自動調整 speculative decoding 等推論設定，降低 agent 工作負載的算力成本。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-030",
+      "title": "New York Times sues SpaceXAI, alleging Grok was trained on its journalism",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "xai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "《紐約時報》控告 Musk 旗下 SpaceXAI，指 Grok 用其著作訓練並即時重組新聞；這是 NYT 繼 OpenAI、Microsoft、Perplexity 之後再提的同類訴訟。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "arstechnica",
+        "theverge"
+      ]
+    },
+    {
+      "id": "sig-031",
+      "title": "Exa raises $500M Series D at $7B valuation for agent-native search",
+      "source": "fortune",
+      "sourceUrl": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [
+        "exa"
+      ],
+      "section": "C1",
+      "ring": 2,
+      "summary": "專為 AI agent 打造的搜尋引擎 Exa 完成 5 億美元 D 輪，估值 70 億美元，Menlo Ventures 領投，TCV、Tiger Global 等跟投；據 Fortune 獨家報導，未見官方公告。",
+      "relevance": 0.68,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-032",
+      "title": "Fortra discloses \"AI-driven\" incident, reissues Cobalt Strike licenses",
+      "source": "cobaltstrike-blog",
+      "sourceUrl": "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "unverified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Fortra 表示偵測到 AI 驅動的資安事件，11/30 關閉 Cobalt Strike 下載伺服器，12/8 恢復並推出只吃新授權檔的 4.13.1 版；未說明 AI 在攻擊中扮演的角色，暫無客戶資料外洩跡象。",
+      "relevance": 0.68,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "ithome"
+      ]
+    },
+    {
+      "id": "sig-033",
+      "title": "UAE issues federal decree-law governing AI use across federal government",
+      "source": "wam",
+      "sourceUrl": "https://www.wam.ae/en/article/c3ncxte-uae-government-issues-federal-decree-law",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "unverified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "阿聯政府頒布聯邦法令，規範聯邦機關用 AI 執行法定職能與提供服務：AI 可做分析與建議但不得取代主管機關決策，須保留人類監督；不適用私部門與自由區。同週也在 GITEX 啟用測試 agent 政府服務的 Mira Lab。",
+      "relevance": 0.66,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "middleeastainews"
+      ]
+    },
+    {
+      "id": "sig-034",
+      "title": "Malaysia to build two sovereign AI systems, one on US and one on Chinese technology",
+      "source": "bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據 Bloomberg 報導，美國國務卿 Rubio 致電後，馬來西亞準備把 20 億令吉（約 4.8 億美元）的主權 AI 計畫拆成美國技術與中國技術兩套系統；消息來自知情人士，官方尚未證實。",
+      "relevance": 0.64,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-035",
+      "title": "Robotics data startup Mecka raises $126M Series C at $1.4B valuation",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 4,
+      "summary": "機器人訓練資料新創 Mecka 在 B 輪後兩個月再募 1.26 億美元 C 輪，估值 14 億美元，Lightspeed 領投；公司稱年化營收已超過 1 億美元。",
+      "relevance": 0.62,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-036",
+      "title": "Booz Allen launches Cyber Defense Index benchmarking AI models on defensive cyber tasks",
+      "source": "booz-allen",
+      "sourceUrl": "https://www.boozallen.com/insights/cyber/cyber-defense-index.html",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "benchmark-shift",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Booz Allen 推出 Cyber Defense Index，評估 37 個模型在七類防禦任務的表現，結論是 AI 輔助攻擊的進展快過防禦能力。",
+      "relevance": 0.62,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-037",
+      "title": "Australia links wave of major company hacks to AI-driven global breach surge",
+      "source": "bworldonline",
+      "sourceUrl": "https://bworldonline.com/technology/2026/12/09/799740/australia-latest-victim-in-global-surge-of-ai-fueled-hacks/",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "澳洲總檢察長表示 Woolworths（1,400 萬客戶受影響）、Australia Post 等連環資料外洩，是 AI 加速漏洞利用推動的全球趨勢一部分；澳洲央行同日也敦促銀行加速加密升級。",
+      "relevance": 0.62,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "afr"
+      ]
+    },
+    {
+      "id": "sig-038",
+      "title": "DOJ superseding indictment charges three over diverting Nvidia-powered servers to China",
+      "source": "justice-gov",
+      "sourceUrl": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "nvidia"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "美國司法部追加起訴，指控 Shuwei Shao 等三人共謀把搭載 Nvidia 技術的高效能伺服器轉運到中國、違反出口管制；Megaspeed 否認 Shao 是其員工。",
+      "relevance": 0.62,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "theverge",
+        "reuters"
+      ]
+    },
+    {
+      "id": "sig-039",
+      "title": "South Korea's free national \"AI for All\" service to debut Dec. 14 amid agent launch week",
+      "source": "sedaily",
+      "sourceUrl": "https://en.sedaily.com/business/2026/12/09/ai-for-all-debuts-dec-14-kicking-off-agent-super-week",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "韓國政府主導、全民免費的「AI for All」將於 12/14 發表、12/15 正式上線，串接公共服務；同週 OpenAI Dots、Meta、NAVER 也將在韓推出 agent 服務。",
+      "relevance": 0.6,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-040",
+      "title": "India's MeitY to release AI regulatory framework consultation paper within days",
+      "source": "thehindubusinessline",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/meity-to-release-consultation-paper-on-ai-regulatory-framework-in-coming-days/article71791757.ece",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據 businessline 引述 MeitY 官員，印度將在近日發布 AI 監管框架諮詢文件，評估現行法規是否足夠，或需針對性立法、自願標準或專屬框架。",
+      "relevance": 0.58,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-041",
+      "title": "Kenya's Communications Authority drafts regulatory framework for AI and digital platforms",
+      "source": "standardmedia",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563881/ca-moves-to-regulate-ai-digital-platforms-amid-rising-online-risks",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 4,
+      "summary": "肯亞通訊局正在制定涵蓋 AI、數位平台與新興科技的監管框架，重點是消費者保護、平台問責，以及深偽、金融詐騙與兒少網路剝削等風險。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-042",
+      "title": "Chile government files substitute AI bill in Senate, shifting to innovation-enabling framework",
+      "source": "tvr",
+      "sourceUrl": "https://www.tvr.cl/categoria/nacional/chile-avanza-propuesta-regular-inteligencia-artificial",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 4,
+      "summary": "智利政府向參議院提交 AI 法案替代條文，取代眾議院已通過的版本，改為以促進開發與採用為主的框架法；El Mostrador 報導先前草案曾包含自願認證與 100% 加速折舊。",
+      "relevance": 0.55,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "elmostrador"
+      ]
+    }
+  ]
+}

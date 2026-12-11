@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-07",
+  "checkedAt": "2026-12-06T19:36:49.146Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "publishedDate": "2026-12-06",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-002",
+      "title": "Apple discusses an App Store for AI agents (Bloomberg Power On)",
+      "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+      "publishedDate": "2026-12-06",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-003",
+      "title": "Meta's Muse puts UK banks on the offensive over AI agents",
+      "sourceUrl": "https://ca.finance.yahoo.com/news/meta-muse-puts-britain-banks-121500921.html",
+      "publishedDate": "2026-12-06",
+      "status": "fetch-failed",
+      "detail": "fetch failed"
+    },
+    {
+      "id": "sig-004",
+      "title": "openai/mcpfs: expose MCP servers as a read-only filesystem",
+      "sourceUrl": "https://github.com/openai/mcpfs",
+      "publishedDate": "2026-12-05",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-005",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses (Microsoft)",
+      "sourceUrl": "https://microsoft.github.io/FreeHand/",
+      "publishedDate": "2026-12-05",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-006",
+      "title": "MiniMax Research: Finance Last Exam (FLE) v1.0",
+      "sourceUrl": "https://www.minimax.io/blog/finance-last-exam",
+      "publishedDate": "2026-12-05",
+      "status": "ok",
+      "detail": "2026-12-05（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Make Me a Million-Bench: AIs start real businesses (Andon Labs)",
+      "sourceUrl": "https://andonlabs.com/evals/mmm-bench",
+      "publishedDate": "2026-12-05",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-008",
+      "title": "Introducing Chronos-3: Steering forecasts with natural language (Amazon Science)",
+      "sourceUrl": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "publishedDate": "2026-12-04",
+      "status": "ok",
+      "detail": "2026-12-05（json-ld）"
+    },
+    {
+      "id": "sig-009",
+      "title": "Claude is now available on Apple Watch",
+      "sourceUrl": "https://claude.com/changelog/claude-comes-to-apple-watch",
+      "publishedDate": "2026-12-05",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-010",
+      "title": "Cubic and Link Datacenter launch WORX AI 720, Egypt's first end-to-end sovereign AI ecosystem for BFSI",
+      "sourceUrl": "https://www.zawya.com/en/press-release/companies-news/cubic-information-systems-and-link-datacenter-introduce-egypts-first-end-to-end-sovereign-ai-powered-bfsi-ecosystem-2825557",
+      "publishedDate": "2026-12-06",
+      "status": "ok",
+      "detail": "2026-12-06（json-ld）"
+    }
+  ]
+}

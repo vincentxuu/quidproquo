@@ -167,7 +167,8 @@ function median(values: number[]): number {
 
 function buildLlm(candidate: ProbeCandidate, maxTokens: number, ctx: ProbeContext): LlmModel {
   const route = { provider: candidate.provider as RagProvider, model: candidate.model, fallback: false }
-  return createRawModel(maxTokens, { route, apiKeys: ctx.apiKeys }) as unknown as LlmModel
+  // 每個測試當一段對話：OpenCode Go 沒有 session ID 的請求不收。
+  return createRawModel(maxTokens, { route, apiKeys: ctx.apiKeys, sessionId: crypto.randomUUID() }) as unknown as LlmModel
 }
 
 async function invokeLlm(model: LlmModel, messages: BaseMessageLike[], timeoutMs = DEFAULT_TIMEOUT_MS) {

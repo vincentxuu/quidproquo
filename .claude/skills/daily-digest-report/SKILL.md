@@ -19,10 +19,23 @@ git checkout main
 git pull origin main
 TODAY=$(TZ=Asia/Taipei date +%Y-%m-%d)
 
-# Step 2: 冪等檢查——已有非 draft 版就不重做
-if [ -f "src/content/posts/daily/${TODAY}-ai-agent-daily.md" ]; then
-  grep -q "draft: true" "src/content/posts/daily/${TODAY}-ai-agent-daily.md" || { echo "已產出"; exit 0; }
+# Step 2: 冪等檢查——已有非 draft 版就不重做；例外：上次組稿時缺的上游現在到了，就補組
+LOG=".work/daily-log/${TODAY}/daily-digest-report.md"
+if [ -f "src/content/posts/daily/${TODAY}-ai-agent-daily.md" ] && ! grep -q "draft: true" "src/content/posts/daily/${TODAY}-ai-agent-daily.md"; then
+  ARRIVED=""
+  for f in $(sed -n 's/^- 缺上游：//p' "$LOG" 2>/dev/null); do [ -f "$f" ] && ARRIVED="$ARRIVED $f"; done
+  [ -n "$ARRIVED" ] || { echo "已產出"; exit 0; }
+  echo "補組：上次缺的上游已到 →$ARRIVED"
 fi
+
+# Step 2b: 上游完整性閘門（規則見下方「上游缺漏處理」）
+MISSING=""
+for f in "src/content/posts/daily/${TODAY}-ai-agent-arxiv-digest.md" \
+         "src/content/posts/daily/${TODAY}-ai-agent-github-digest.md" \
+         "src/data/daily-signals/${TODAY}.json"; do
+  [ -f "$f" ] || MISSING="$MISSING $f"
+done
+echo "缺上游：${MISSING:-無}"
 
 # Step 3: 讀 watchlist（用於觀察與洞察段落）
 cat src/data/agent-watchlist.json | jq '.companies | length'
@@ -39,6 +52,27 @@ cat src/data/agent-watchlist.json | jq '.companies | length'
 # E4: targeted verify（check:references + check:lang-parity + check:tw + check:series-order + diagram-preview）
 # E5: git add / commit / push
 ```
+
+---
+
+## 上游缺漏處理
+
+上游 routine 撞到帳號用量上限時，session 顯示 success、repo 不留任何痕跡（escalation Q-029）。日報是唯一每天都會看到上游有沒有到的地方，所以缺漏由這裡記錄，不讓它安靜地變成一份單薄的日報。
+
+| Step 2b 結果 | 處理 |
+|---|---|
+| 三項都在 | 照常組稿 |
+| 三項都缺 | **不組稿、不走 fallback**。這代表上游整批沒跑，硬用 fallback 只會湊出炒冷飯的報告，而且冪等檢查會把當天的完整版鎖死（Q-017 的教訓）。只寫 daily-log（格式見下），commit 這個檔後 push，結束 |
+| 缺一部分 | 照常組稿（signals 缺照舊走 Step 4d fallback）。正文只寫手上有的內容，不寫「今天沒有值得注意的論文」這類把缺漏說成事實的句子 |
+| 補組（Step 2 判定上次缺的已到） | 重組日報，把新到的上游整合進去；檔名、`date`、series order 不變 |
+
+daily-log（E3）在有缺漏時必須多寫一行，路徑用空白分隔、整行不換行，Step 2 的補組判斷靠這一行：
+
+```
+- 缺上游：src/content/posts/daily/2026-12-08-ai-agent-arxiv-digest.md src/data/daily-signals/2026-12-08.json
+```
+
+三項都缺時，第一句寫「未組稿：上游三項皆缺」，並附一句排查方式：用 `RemoteTrigger get_run_log` 查該 routine 的 run（trigger_id 在 `docs/daily-digest-routines.json`），看到 `rate_limit` 就是撞額度。補組後還有缺就更新這一行，全部到齊就刪掉，改寫「補組：已納入 <新到的檔>」。
 
 ---
 

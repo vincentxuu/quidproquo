@@ -25,13 +25,12 @@
 | 條目 | 目前狀態 |
 |---|---|
 | Q-002 | 0010b 已進 `migrations/`，但 soak 門檻檔不存在，PRD 仍列未套用（Tier 2） |
-| Q-003 | `0020_drop_admin_jobs.sql` 存在，但 flag 仍是 `true`、無 28 天零寫入紀錄（Tier 2） |
+| Q-003 | ⚠️ 舊系統收尾：production 已無 `admin_jobs` 表，flow_runs 停更於 2026-08-25 且無 pipeline 記錄；dead caller＋五個 flag 待拍板清除（Tier 2） |
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
-| Q-009 | RAG production sync／embed／20 題 live eval 仍待授權 |
-| Q-017 根因 | 日報實例已解決，但 Stage 3 排程早於 Stage 1/2 的順序問題未修 |
+| Q-009 | 文章區塊向量積壓 80,647 筆（2026-12-08 22:58 查 D1；主因 11/20 `9d1e584d0` 改 6,740 篇）；每次部署 100 批＝2,000 筆，約 1–2 週清完；200 批會撞 embed-sync 10 分鐘上限而判失敗；20 題 live eval 仍待授權 |
+| Q-058 | 12-09、12-10 daily-digest 連兩天整天沒跑（帳號用量上限），都已本機補跑；額度重置後要用 RemoteTrigger 確認原因，並決定是否給 routine 獨立額度 |
 | Q-023 | benchmark 官方榜單抓不到已 28 天，資料來源策略未拍板 |
 | Q-057 | behavior auto-PR 引擎不存在（Q-028 拆出），需設計觸發點／權限／branch prefix／失敗處理 |
-| Q-029 | daily-digest 用量上限靜默失敗，屬外部帳號額度層 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
 | Q-034 | 課程標題 85 個既有問題（`--audit` 實測，原 138） |
 | Q-035 | 播放器仍在文末來源區 529 篇；Wang × Founders 那條（同號）人工耳聽未做，建議改號 |
@@ -39,9 +38,17 @@
 
 ### 已結案
 
-Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
+Q-001、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
 
 ---
+
+## Q-058 2026-12-09 daily-digest 整天沒跑：帳號用量上限（out of usage credits），已本機補跑
+- 登錄：2026-12-09（來源：對話，使用者回報「今天日報沒跑」）
+- 做什麼：12-09 的 Stage 1～3 在 origin/main 完全沒有產出（文章、`src/data/daily-signals/2026-12-09.json`、`.work/daily-log/2026-12-09/` 都不存在），12-08 那批是正常的。22:30 台北在本機用 `claude -p` 呼叫 RemoteTrigger 查 run log，直接被擋：`You've hit your 5-hour limit · resets 1:20am (Asia/Taipei) · out of usage credits`，所以這次沒辦法拿到 session log。雲端 routine 跟本機 Claude Code 是同一個帳號，判斷是 Q-029 的同一類問題：撞到用量上限，routine 0 輪就結束，repo 這邊看不到任何痕跡。不同的地方是這次整條產線都沒跑，而且訊息寫的是 credits 用完，不只是 5 小時窗。
+- 已做：在 OpenCode（另一組模型額度）開 worktree，平行補跑 11 支 Stage 1（含 ai-interview／product-interview）+ signals，再接 report，照一般流程 commit 到 main。各支 daily-log 都註明「本機補跑」。
+- 為什麼現在不能做：要查確切原因，得等額度重置後用 RemoteTrigger `list_runs`／`get_run_log` 看 12-08 18:33Z 之後的 run（trigger_id 在 `docs/daily-digest-routines.json`）；要不要給 routine 另開獨立額度，或在晚上大量使用時避開凌晨的排程，需要使用者決定。
+- 接手第一步：額度重置後跑 `RemoteTrigger list_runs trig_01S4euViSzrH53cTLwH1XLqv`，確認 12-09 那次 run 的錯誤類型（`rate_limit five_hour` 還是 credits／billing）。如果是 credits 用完，12-10 凌晨的排程也可能失敗，要先確認額度已經恢復。
+- 2026-12-10 再發生（來源：對話，使用者回報「今天日報沒有跑」）：12-10 一樣整條產線在 origin/main 沒有任何產出。20:10 台北用 `claude -p` 呼叫 RemoteTrigger 查 run log，再次被擋：`You've hit your 5-hour limit · resets 11:20pm (Asia/Taipei) · out of usage credits`，仍然拿不到 run log。連續兩天，表示不是偶發，額度沒有在凌晨排程前恢復。已照 12-09 的方式在 OpenCode worktree 補跑 Stage 1～3。現在更需要使用者決定：routine 改用獨立額度／帳號，或調整排程時段。
 
 ## Q-054 ✅ 已結案（2026-12-06）：既有紅燈擋住 2026-11-25 arxiv digest commit：understanding-benchmarks 系列缺規劃表 + 2 篇文章缺審稿紀錄
 - 2026-12-06 體檢覆核：commit 6c1f5169e 補上 `.work/series-plans/understanding-benchmarks.md` 與兩份審稿紀錄，`check:series-plan` 全站 0 error。
@@ -181,8 +188,13 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 - 為什麼現在不能做：Tier 2（D1 migration）。0010 於 2026-05-17 上線，0010b 明確標記 "gated on soak"——需要人確認 soak 期觀察無異常。
 - 接手第一步：讀 `docs/schema-audit.md` 與 `migrations/` 裡 0010b 的內容，向使用者確認 soak 結論。
 
-## Q-003 drop_admin_jobs migration（agent-pipelines-unify 收尾）
-- 2026-12-06 體檢：仍開著 — `0020_drop_admin_jobs.sql` 存在，但 `ADMIN_JOBS_WRITES_ENABLED=true`、無 28 天零寫入紀錄，`job-store.ts` 仍讀寫。
+## Q-003 ⚠️ 狀態反轉（2026-12-09）：drop table 已發生，但 caller 未清，production 可能正在報錯
+- 2026-12-09 查證（唯讀，未改任何東西）：production D1（`quidproquo-db`）**已沒有 `admin_jobs` 表**（`SELECT name FROM sqlite_master WHERE name LIKE '%job%' OR name LIKE '%flow%'` 只回 flow_definitions／flow_presets／flow_run_state／flow_runs／flow_step_runs／flow_versions）；直接查 `admin_jobs` 回 `no such table: admin_jobs`。也就是 drop 已經生效（0020 已套用或表從未建立），先前體檢用的「迁移未套用」前提是錯的。
+- 但 code 沒跟著收尾：`src/lib/pipeline/job-store.ts` 仍對 `admin_jobs` INSERT／UPDATE／SELECT（runner.ts、admin site 的 pipelines/jobs API 都還 import），`src/pages/api/admin/site/stats/{pipelines,export}.ts` 也還查這張表；`wrangler.jsonc:160-162` 仍是 `PIPELINES_PORTED_TO_FLOW=false`、`ADMIN_JOBS_WRITES_ENABLED=true`。這些路徑若在 production 被打到，會拋 "no such table"。
+- 流量查證（2026-12-09，唯讀）：無 request log 表也無 logpush，`wrangler tail` 只即時，改查資料面。production `flow_runs` 共 3000 筆，全部集中在 2026-08-25 約 6 小時內（oldest 1787626587244／newest 1787648362333 = 2026-08-25T08:59Z），之後零新增；`parent_kind` 只有 `null`（3000 筆），**沒有任何 `parent_kind='pipeline'`** — 0019 的 pipeline 資料遷移看來沒跑過，pipeline 系統 8 月底就停了。Admin nav 仍連到 `/admin/settings/site/pipelines`，但背後查的是已不存在的表，點了只會拿到空／錯。
+- 建議（待拍板）：這是舊系統死掉的收尾，不是「要不要 drop table」。方向是移除 dead caller（`job-store.ts`、pipelines/jobs／stats API、nav 連結）並關掉 wrangler 的五個 pipeline flag（`PIPELINES_PORTED_TO_FLOW`／`ADMIN_PIPELINES_REDIRECT_TO_FLOW`／`ADMIN_JOBS_WRITES_ENABLED`／`PIPELINE_CONTENT_OPS_USE_FLOW`／`PIPELINE_POST_QUALITY_USE_FLOW`）；屬 Tier 2 程式碼＋設定改動，需確認無其他 admin 流程依賴後由人同意才動。
+- 教訓：`scripts/observe-admin-jobs-writes.mjs` 的第 1 行註解寫「Usage: ... <write-count>」，它**不是查詢腳本**，而是把外部 wrangler 查詢結果寫進 observation 檔的腳本；不帶參數直接用會以預設 0 記一筆假資料。本次第一步誤跑已立即刪除還原（`.omc/` 已清除），正確查法是 `wrangler d1 execute --remote` 下 SELECT。
+- 2026-12-06 體檢（已更正）：仍開著 — `0020_drop_admin_jobs.sql` 存在，但 `ADMIN_JOBS_WRITES_ENABLED=true`、無 28 天零寫入紀錄，`job-store.ts` 仍讀寫。
 - 登錄：2026-07-06（來源：progress.txt agent-pipelines-unify）
 - 做什麼：確認 admin_jobs 已 28 天零寫入後，套用 drop_admin_jobs migration，並清掉 caller 檔案上的 TODO 標記。
 - 為什麼現在不能做：Tier 2（D1 migration + 刪表不可逆）。前置條件：28 天零寫入觀察窗。
@@ -222,6 +234,8 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 
 ## Q-009 RAG P0 production rollout 與 live baseline
 - 2026-12-06 體檢：仍開著 — `.work/rag-qwen3-rollout-plan.md:31` 的 20 題 live eval 未勾；production sync／embed 需使用者授權。
+- **2026-12-08 唯讀實測（新發現，優先於 20 題 eval）**：production `post_chunks` 142,469 筆，`embedded_hash` 與目前內容相符只有 55,026（39%），87,443 筆 NULL（7,943 篇裡 7,530 篇有），stale 0（模型版本沒有混用）。Vectorize 132,786 個向量。chunk id＝`sha256(slug::index)`，所以 NULL 的區塊多半還留著舊內容的向量，約 9.7k 個區塊完全沒有向量。成因：每次部署的 embed-sync 上限 20 批×20 筆＝400 筆，而每天新增約 400 筆區塊（12/01–12/08 每日 263–492），全站改稿會把整篇區塊重設成 NULL，積壓清不掉。要處理的是吞吐量（調高 `embedding_max_batches`、加排程專跑 embed-sync，或手動 `workflow_dispatch` 補跑），都是 production 寫入，要使用者授權。
+- **2026-12-08 已處理吞吐量**：使用者同意後把 `deploy.yml`／`content-index.yml` 的 `embedding_max_batches` 調成 200（d44671014）。驗收：每天跑 `SELECT COUNT(*), SUM(embedded_hash = desired_embedding_hash) FROM post_chunks`，相符比例應從 39% 升到 95% 以上、Vectorize 向量數接近區塊總數；達標後再跑 20 題 live eval。
 - 登錄：2026-08-16（來源：企業知識庫問答品質優化）
 - 做什麼：部署 RAG P0 程式碼後執行 production D1 sync、完整 embed-sync，確認 posts/post_chunks/chunks_fts/Vectorize 數量與新鮮度，再以 20 題 golden dataset 跑真正 `/api/chat` matrix 並保存 top-k、來源與失敗案例。
 - 為什麼現在不能做：Tier 2（deploy、`sync:prod`、production embedding 都會改正式環境並可能產生 Workers AI 費用），需要使用者明確同意。
@@ -435,6 +449,7 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 - 接手第一步（排程順序本身仍待處理）：(1) 確認各 daily-digest-* routine 目前的排程設定（觸發時間、時區、間隔），評估要不要把 Stage 3 的排程往後移，確保穩定晚於 Stage 1/2 完成時間，減少每天都要人工重跑一次的成本；(2) 若排程無法保證順序，決定是否要在 `daily-digest-report` SKILL.md 加一個「太早（例如 Taipei 時間凌晨且 Stage 1/2 完全空白）就跳過並排定稍後自動重試」的邏輯，而不是永遠依賴使用者記得手動說「重新跑一下」。
 - **復發（2026-08-31）**：本次 `daily-digest-report` routine 於 UTC 2026-08-30 20:14（Taipei 2026-08-31 04:14，凌晨）被排程觸發，`TZ=Asia/Taipei date +%Y-%m-%d` 算出 `TODAY=2026-08-31`。檢查確認 `src/data/daily-signals/2026-08-31.json` 不存在，`src/content/posts/daily/2026-08-31-*.md` 一篇都沒有——最新的仍是 2026-08-30（該日全套 Stage 1→2→3 已於當天 10:30–16:03 Taipei 完成並發佈，`draft: false`）。與 Q-017 當初記錄的情況完全同構：Stage 3 排程時槽早於 Stage 1/2，不是資料蒐集失敗。比對 2026-08-30 的 commit 時間（signals 10:30、日報首版 11:11 Taipei），Stage 1/2 通常要到台北上午才開始產出，凌晨 4 點觸發必然撲空。本次比照 Q-017 先例處置：**不產出 `2026-08-31-ai-agent-daily.md`**，避免硬跑 fallback 湊出單薄報告，也避免觸發 skill 冪等檢查鎖死當天正式版。排程順序問題本身第二次復發，證實 Q-017 原本的警告（「同樣的空跑很可能明天再發生一次」）成立，建議儘快由人拍板 Q-017 接手步驟 (1)(2) 其中一項，否則會持續每隔數日重新消耗一次 session 去做同樣的判斷。
 - **復發後解決經過（2026-08-31，同日稍後）**：排程再次觸發 `daily-digest-report` 時，Stage 1（7 篇）與 Stage 2（`src/data/daily-signals/2026-08-31.json`，30 則信號）皆已由其他 session 產出並在 main 上可見，於是依 skill 正常組裝並發佈 `2026-08-31-ai-agent-daily.md`＋英文版（series order 16），`pnpm verify` 全綠，push 到 `claude/eager-hamilton-a8isdk`。與 08-29 那次一樣，「跳過不硬產出」的判斷再次證明是對的、也沒有被冪等鎖死。**排程順序問題本身第三次驗證成立、仍未修正**——這已經是連續三天（08-29／08-30／08-31）都要靠某個 session 手動判斷「現在該不該跳過」，建議不要再等人一次性拍板，直接照步驟 (2) 在 `daily-digest-report` SKILL.md 補上「Taipei 凌晨且 Stage 1/2 全空就跳過並排定稍後自動重試」的邏輯，把這個每天都在發生的判斷從人力／session 判斷改成 skill 自身的規則。
+- **2026-12-08 根因結案**：2026-09-19 排程全部 +30 分鐘後（Q-029），11-23～12-08 共 16 天第 1 階段 02:40–03:11、第 2 階段 03:43–03:52、日報 04:36–04:50，順序全部正確（11-25 那天三者同時在 11-26 補 commit，是 Q-054 紅燈擋 commit，不是排程）。萬一再撲空，`daily-digest-report` Step 2b 遇三項上游全缺會跳過不組稿，Step 2 會在上游到齊後補組，不再靠人判斷。
 
 ## 內文 H1：177 篇用了，但頁面已經有一個 H1
 
@@ -612,6 +627,7 @@ Q-001、Q-004、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、
 
 ## Q-029 daily-digest routine 撞帳號 5 小時用量上限會靜默失敗——session 顯示 success、repo 側零痕跡，日報在缺 Stage 1 素材下照常組稿
 - 2026-12-06 體檢：仍開著 — daily-digest-* SKILL.md 仍無心跳／rate_limit 失敗可見邏輯；屬外部帳號額度層，repo 內無解。
+- **2026-12-08 repo 側結案**：`daily-digest-report` 新增 Step 2b 上游完整性閘門：缺的上游寫進 daily-log `- 缺上游：` 一行（可 `grep -r "缺上游" .work/daily-log/` 一次查出），三項全缺不組稿，上游補跑後下次觸發自動補組。額度本身（routine 改獨立帳號）仍是外部層，同一個月內「缺上游」出現兩次以上再提。
 - 登錄：2026-09-19（來源：使用者問「9/19 日報為什麼缺」的排查 session）
 - 做什麼：9/19 缺 arxiv／github digest。用 `RemoteTrigger get_run_log` 看兩支 routine 的 session（`cse_01VLC2VrocecuSuc9Xm18cX8`、`cse_01MGXA2a2nLwHEToxDH9SPES`）：沙箱 02:03／02:07 啟動，固定約 10 分鐘後首次呼叫模型（02:13／02:17），直接被 `rate_limit: rejected (five_hour) resets_at=02:20` 拒絕，`result: success is_error=true turns=1`，0 輪結束。第三支 model-card 02:11 啟動、02:21 首次呼叫剛好過 reset，之後全部正常。5 小時窗（21:20–02:20 台北）與使用者週五晚間兩筆大量寫作 commit 重疊；9/12（同為週六）arxiv／github 同樣缺、同樣無紀錄，判斷同一模式。
   - 症狀特徵：routines 頁面與 `list_runs` 都顯示 `success`，只有 `get_run_log` 能看到 `rate_limit` 事件；不會 commit、不會寫 progress.txt、不會登錄本檔，所以從 repo 端完全查不出「排程有跑但被拒」跟「排程沒觸發」的差別。Stage 3 日報 skill 對缺 Stage 1 素材沒有硬性阻擋，會照常組稿並在 progress.txt 寫「當日無 arxiv／github digest」。

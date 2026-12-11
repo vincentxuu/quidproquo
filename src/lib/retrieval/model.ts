@@ -107,7 +107,7 @@ function adapt(model: InvokableModel): ChatModel {
  * fields we actually need.
  */
 type OpenAIConstructorFields =
-  Omit<ChatOpenAIFields, 'model'> & { apiKey?: string; maxTokens?: number; configuration?: { baseURL?: string } }
+  Omit<ChatOpenAIFields, 'model'> & { apiKey?: string; maxTokens?: number; configuration?: { baseURL?: string; defaultHeaders?: Record<string, string> } }
 
 /**
  * The `@langchain/openai` 1.4.x published `Omit<ChatOpenAIFields, 'model'>`
@@ -140,6 +140,8 @@ export function createRawModel(
     stage?: string
     route?: ModelRoute
     apiKeys?: ProviderApiKeys
+    /** 一段對話的固定 ID；OpenCode Go 要求每段對話帶同一個 `x-opencode-session` */
+    sessionId?: string
   }
 ): InvokableModel {
   const e = env as unknown as Env
@@ -165,7 +167,7 @@ export function createRawModel(
   if (route.provider === 'opencode') {
     // The deployed secret is OPENCODE_ZEN_API_KEY (shared with the agent-flow workflow).
     const apiKey = apiKeys.opencode || apiKeys.OPENCODE_API_KEY || e.OPENCODE_API_KEY || e.OPENCODE_ZEN_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.opencode)
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.opencode, opencodeHeaders(options?.sessionId))
   }
 
   if (route.provider === 'nvidia') {
@@ -340,7 +342,7 @@ function createRawCloudflareAiModel(
  * 其他 provider 與 createRawModel 相同；Workers AI 的工具呼叫走 OpenAI 相容 REST 端點，
  * 與 createRawModel 的 bindTools 是同一條路，需要後台的 CLOUDFLARE_API_TOKEN／CLOUDFLARE_ACCOUNT_ID。
  */
-export function createToolCallingChatModel(maxTokens: number, options: { route: ModelRoute; apiKeys?: ProviderApiKeys }): InvokableModel {
+export function createToolCallingChatModel(maxTokens: number, options: { route: ModelRoute; apiKeys?: ProviderApiKeys; sessionId?: string }): InvokableModel {
   const apiKeys = options.apiKeys ?? {}
   if (options.route.provider === 'cloudflare') {
     const token = apiKeys.CLOUDFLARE_API_TOKEN
@@ -348,12 +350,20 @@ export function createToolCallingChatModel(maxTokens: number, options: { route: 
     if (!token || !accountId) throw new Error('Workers AI tool calling needs the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID provider keys')
     return createRawOpenAiCompatibleModel(options.route.model, token, maxTokens, workersAiOpenAiBaseUrl(accountId))
   }
-  return createRawModel(maxTokens, { route: options.route, apiKeys })
+  return createRawModel(maxTokens, { route: options.route, apiKeys, sessionId: options.sessionId })
 }
 
-function createRawOpenAiCompatibleModel(model: string, apiKey: string | undefined, maxTokens: number, baseURL: string): InvokableModel {
+/**
+ * OpenCode Go 只接受自報身分的 coding agent 流量：自己的 User-Agent，加上每段對話固定的
+ * `x-opencode-session`（https://opencode.ai/docs/go/ 「Where can I use it?」）；沒帶 session 的請求用不了 Go 模型。
+ */
+function opencodeHeaders(sessionId?: string): Record<string, string> {
+  return { 'User-Agent': 'quidproquo-agent/1.0', ...(sessionId ? { 'x-opencode-session': sessionId } : {}) }
+}
+
+function createRawOpenAiCompatibleModel(model: string, apiKey: string | undefined, maxTokens: number, baseURL: string, defaultHeaders?: Record<string, string>): InvokableModel {
   if (!apiKey) throw new Error(`API key is missing for OpenAI-compatible provider at ${baseURL}`)
-  const fields: OpenAIConstructorFields = { apiKey, maxTokens, configuration: { baseURL } }
+  const fields: OpenAIConstructorFields = { apiKey, maxTokens, configuration: { baseURL, ...(defaultHeaders ? { defaultHeaders } : {}) } }
   return new ChatOpenAI(model, asOpenAIFields(fields)) as unknown as InvokableModel
 }
 

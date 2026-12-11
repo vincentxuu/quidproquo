@@ -1,3 +1,20 @@
+## 2026-12-08 封存：標成「未 commit／只在分支」但核對後已入庫的條目
+
+- **各國影劇導讀（world-tv-drama-guide，2026-11-30）**：0–21 全部寫完，中英都已提交（只在分支、未部署；總覽地圖 0–21 已連結）。部署屬 Tier 2，等使用者明確要求。
+  - 2026-12-08 核對：已在 main（44 篇帶 world-tv-drama-guide）。
+- **post(daily) AI 日報 2026-11-16 寬表格改垂直列表（未 commit，待使用者 OK）**：使用者回饋日報表格要橫向捲動；中英兩版「今日動態」六表＋「關鍵數字」共 32 列改成 bullet list，內容與來源連結零改動（轉換前後 links／bold 集合比對一致），兩版各補更新紀錄。verify／check:references／lint／astro check／diagram-preview 全綠。根因記錄：`daily-digest-report` 模板 2026-11-03 起强制「每條用表格一行」，其餘日報未動，是否改模板等使用者拍板。
+  - 2026-12-08 核對：日報 2026-11-16 已無表格列，改條列已入庫。
+- **義大利岩場擴充 2026-10-19（未 commit，待使用者同意）**：使用者選「核心＋區域代表」，新增 58 岩場中英 116 檔（`2026-10-19-italy-crag-*`）＋58 研究筆記＋58 審稿紀錄（作者自審，非獨立審稿）；總覽擴為 70 岩場並加「出發前先查：封閉／限制」一節；規劃表已補 58 列；事實索引與 recheck 基準已更新（492 volatile，13 抓不到）；修 `build-crag-fact-index.mjs` URL_RE 排除全形「：（」。verify、build 皆過。
+  - 2026-12-08 核對：main 已有 142 個 italy-crag 檔。
+In progress — **大堂海岸模板優化 2026-10-26**：中英文章重整與來源複查完成，未提交；驗證見 `.work/odo-kaigan/verify-final.log`，紀錄 `.work/odo-kaigan/plan.md`。 **品味修煉／口說產品 2026-10-26**：依go拆成「持續練習」order2與「臨場找詞組句」order3，4份中英稿draft true；跨案例各自論證/審查、verify通過，英文互鏈已修。舊合併稿撤至discarded。SSOT `.work/research/taste-speaking-products/research-note.md`；未實測／未發布。
+  - 2026-12-08 核對：大堂海岸與品味修煉 order 2/3 文章皆已入庫。
+- **系列防護＋資安獵人重寫（2026-10-15，防護已做未 commit）**：根因＝無規劃表、事件文升格第 0 篇、只跑 post-verify 沒跑 review／polish、🟡「標成作者判斷」造成但書堆疊、雲端一批四篇無人看。已加：check-process-leak 歸因但書上限 3、新 `check:series-plan`（新系列要 `.work/series-plans/<slug>.md`＋每篇 `.work/reviews/<slug>.md` 三節；既有 103 系列在 baseline）、post／post-verify／series-curriculum-design／writing-guide／anti-shortcuts 規則；pnpm verify 全綠。注意：另一 session 未提交的「教學文章怎麼寫」16 檔會被新但書規則擋。下一步：重寫 bug-bounty-from-zero（先規劃表、從 baseline 移除、總覽＋1–4 篇給使用者看）。
+  - 2026-12-08 核對：系列規劃表檢查已在 verify（Q-051/053 那批紅燈即為此檢查）。
+- **`zero-11` 報告篇補完（2026-10-16，未 commit）**：兩篇未入庫草稿 `tech/2026-10-16-bug-bounty-write-report-and-triage{,-en}.md` 擋 `check:references`＋`check:series-order`（Q-038）。使用者決定不發表，改把草稿獨有內容整合進已發佈的 `tech/2026-10-14-bug-bounty-zero-11-reports-and-expected-value{,-en}.md`（slug／`date` 不動）：模板加「嚴重度」欄、新增「送出之後：分流狀態與聲望」（HackerOne 開啟／結案狀態表＋重複對策，聲望數字歸 HackerOne Reputation 頁）、「交件前的自我檢查」、「系列流程圖」、`## 更新紀錄`、HackerOne 兩筆參考資料；`限制` 的來源範圍一併更新。草稿移 `.work/bug-bounty-from-zero/retired/` 保留不刪。`pnpm verify` 27 項全綠；diff 待使用者過目後 commit。
+  - 2026-12-08 核對：草稿已不存在，內容依使用者決定整併。
+- **搜尋頁「沒有找到結果」假空結果修復（2026-09-19，未 commit）**：`/search/?q=rag` 顯示無結果，實際是 d1Keyword（LIKE `%q%` 全表掃 3995 篇，348ms 貼 500ms 預算）與 vectorize（embedding 1.2–2s+，2500ms 預算 3/5 次逾時）同時逾時→空陣列，前端只看 `results.length` 誤報。系統性修法：(1) 新模組 `src/lib/retrieval/tools/keyword-posts.ts` 改走既有 `posts_fts`（bm25 欄位權重 10/3/5/2）＋`chunks_fts`（rowid DESC 截 2000 chunk）trigram FTS，production 實測 28–90ms，2 字元（AI／微調）退 posts_fts 逐欄 LIKE 16ms；(2) `searchBlogPosts` 新增 `deadlineAt`，向量段逾時只丟向量、保留 BM25＋metadata（metrics `vector_timed_out`）；(3) `search.ts` 全來源皆空且 keyword 逾時時用 3000ms 重跑 keyword（`search-degradation.ts` 純函式判定）；(4) API 回 `degraded`／`degradedSources`，SearchWidget 逾時顯示警示＋重試鈕而非「沒有找到結果」；(5) 順手修 hybrid 分頁 offset 傳兩次的 bug；d1Keyword 預設 timeout 500→800（admin defaults 同步）。21 個新單測＋lint＋verify 全綠，已 commit／push `5fae083c`、Deploy run 35438667060 成功。線上驗證：rag／AI／微調／模型家族／AI agent／Self-RAG 皆兩來源正常，向量段偶發逾時時 BM25 保留（`partial`）不再假空。冷啟動第一發 d1Keyword 仍超 800ms → 經使用者同意直接寫 production `admin_settings.search_page_source_d1_keyword_timeout_ms=1500`（原本線上有一筆明確的 500 蓋掉程式預設，故 commit 裡的 800 從未生效；hybrid 頁面延遲由 vectorize 2500 主導，拉高不影響體感），API 已回報 1500。後續可選：query embedding cache（Cache API）縮向量段延遲；`searchBm25Posts` 的 `ORDER BY bm25` 全量 join 形狀（~250ms）也可比照截斷。
+  - 2026-12-08 核對：keyword-posts.ts／search-degradation.ts 已在 main（後續還有 d8ade0f60 修正）。
+
 ## 2026-11-05 封存：2026-09-17 條目（各國影劇導讀 order 0 壓回 90 行上限）
 
 - **內容販售商業模式系列群（2026-09-17）**：母系列總覽已重寫；B2B orders 0–6、創作者平台 orders 1–7、免費內容 orders 1–8、AI 搜尋 orders 0–6 及三個子系列導讀，合計 66 個中英文章檔（33 組）均完成。交叉審稿必修已修；完成度稽核確認雙向語言連結、References、Mermaid、表格、orders 與內鏈無 blocking gap。`pnpm verify` 於整合後全綠；待使用者 review 才依 scoped paths commit／push，CUA 無可用 browser，Mermaid／手機視覺仍未取得瀏覽器證據。SSOT：`.work/content-business-series-plan.md`。

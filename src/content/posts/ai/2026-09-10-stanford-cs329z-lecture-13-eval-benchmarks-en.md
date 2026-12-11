@@ -177,7 +177,7 @@ Calibrate subset error against full evaluation, use small runs for iteration, an
 
 ## Where it sits in the course
 
-Lecture 13 writes the evaluation specification in full. Next week opens with an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) on Monday (Nov 9), and on Wednesday (Nov 11) [Lecture 15](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en) handles asking a model to judge when there is no reference answer. HW2 asks for benchmark tasks built on the 4-tuple, and this lecture's checklist works as a self-review.
+Lecture 13 writes the evaluation specification in full. Next week opens with an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) on Monday (Nov 9), and on Wednesday (Nov 11) [Lecture 15](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en) handles asking a model to judge when there is no reference answer. HW2 asks for benchmark tasks built on the 4-tuple, and this lecture's checklist works as a self-review.
 
 ## Course material for this lecture
 
@@ -210,6 +210,6 @@ Lecture 13 writes the evaluation specification in full. Next week opens with an 
 
 ## References
 
-- On this site: [Lecture 12: Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection-en), [Lecture 15: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+- On this site: [Lecture 12: Data Selection & Quality](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection-en), [Lecture 15: LLM-as-Judge & Evaluation Infrastructure](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en), [Stanford CS329Z course overview](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 - Course: [CS329Z schedule](https://cs329z.stanford.edu/)
 - Sources: [Shankar et al., Who Validates the Validators?](https://arxiv.org/abs/2404.12272), [Zhu et al., Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825)

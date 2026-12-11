@@ -29,15 +29,19 @@ export interface RouteChatModelOptions {
   controller: AgentRouteController
   maxTokens: number
   apiKeys: ProviderApiKeys
+  /** 一段執行固定的 ID（OpenCode Go 的 `x-opencode-session`）；沒給就每個實例產生一個 */
+  sessionId?: string
 }
 
 export class RouteChatModel extends BaseChatModel<RouteChatCallOptions> {
   private readonly route: RouteChatModelOptions
   private readonly clients = new Map<string, EntryModel>()
+  private readonly sessionId: string
 
   constructor(options: RouteChatModelOptions) {
     super({})
     this.route = options
+    this.sessionId = options.sessionId ?? crypto.randomUUID()
   }
 
   _llmType(): string {
@@ -54,7 +58,7 @@ export class RouteChatModel extends BaseChatModel<RouteChatCallOptions> {
     if (!client) {
       const { entry, key } = target
       const apiKeys = key ? withProviderKey(this.route.apiKeys, entry.provider, key) : this.route.apiKeys
-      client = createToolCallingChatModel(this.route.maxTokens, { route: { ...entry, fallback: target.entryIndex > 0 }, apiKeys }) as EntryModel
+      client = createToolCallingChatModel(this.route.maxTokens, { route: { ...entry, fallback: target.entryIndex > 0 }, apiKeys, sessionId: this.sessionId }) as EntryModel
       this.clients.set(cacheKey, client)
     }
     return client

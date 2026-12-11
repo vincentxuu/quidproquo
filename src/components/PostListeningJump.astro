@@ -1,0 +1,46 @@
+---
+// 文章開頭的「英文聽力練習」快捷按鈕：練習在文章最底部，這顆按鈕讓讀者不用滑到底就知道有、點了直接跳過去。
+import type { ListeningItem } from '../data/listening';
+
+interface Props {
+  item: ListeningItem;
+}
+
+const { item } = Astro.props;
+---
+
+<a class="listening-jump" href="#listening">
+  <span class="label">英文聽力練習</span>
+  <span class="dur">{item.duration}</span>
+  <span class="arrow" aria-hidden="true">↓</span>
+</a>
+
+<style>
+  .listening-jump {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 44px;
+    margin: 0 var(--space-2) var(--space-5) 0;
+    padding: 0 var(--space-4);
+    border: 1px solid var(--brand-300);
+    border-radius: var(--corner-pill);
+    background: var(--bg-subtle);
+    color: var(--brand-700);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .listening-jump:hover {
+    border-color: var(--brand-500);
+  }
+  .listening-jump:focus-visible {
+    outline: 2px solid var(--brand-500);
+    outline-offset: 2px;
+  }
+  .dur {
+    color: var(--text-muted);
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+</style>

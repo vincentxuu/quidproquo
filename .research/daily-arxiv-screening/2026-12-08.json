@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-08",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.CL/cs.MA new batch announced Monday 2026-12-07 (new batch; 276 unique entries parsed, 122 passed keyword gate, seen IDs excluded)",
+    "layerB": [
+      "HF Daily Papers API (read; 2612.07857 has paper page)",
+      "Semantic Scholar: 429 for all three selected; paper_lookup also rate limited"
+    ],
+    "layerC": "lookback: 2612.04613, 2612.05742 (watch from 2026-12-07) re-entered, not selected"
+  },
+  "generatedAt": "2026-12-07T18:37:06.113606Z",
+  "toolDegradation": "none for web fetch; arXiv/HF read via curl and Groundlane web_fetch; Semantic Scholar rate limited",
+  "candidates": [
+    {
+      "arxivId": "2612.06816",
+      "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "AAAI-27 Workshop on Agentic Software Engineering (author-stated)",
+      "decision": "selected",
+      "reason": "選入：預註冊檢定與完整產物，直接影響排行榜解讀",
+      "citationCount": null,
+      "citationVelocity": "1 day, S2 429",
+      "institution": "Phi Labs, Quantiphi",
+      "communitySignals": [],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec 6.1 real 30-step test, four 95% CIs exclude 0; Sec 6.4 robustness"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "pre-registered, 150 tasks, 2 harnesses; real-limit comparison only for 2 models",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "make reproduce regenerates 61 outputs"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "narrow claim backed by pre-registered results",
+      "primaryLimitation": "SWE-bench Verified only; usability of stopped patches untested",
+      "hiddenAssumption": "passing hidden tests means a cut-off patch is a useful solution",
+      "hiddenAssumptionImpact": "ranking flip still holds as a statement about scoring rules, but practical value of stopped-state code is unclear",
+      "presentation": "clear",
+      "presentationReason": "scoring rules and registered tests stated explicitly",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.06911",
+      "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "selected",
+      "reason": "選入：harness 設定敏感度，與論文一互補",
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 4.1-4.5 effect sizes vs rerun noise; Limitations"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "one main benchmark, 11 models, LLM-validated behavior coders",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "effect sizes clear; transfer to live tools unverified",
+      "primaryLimitation": "deterministic read-only tools; some faults stronger than deployments",
+      "hiddenAssumption": "SOP-Bench deterministic lookup tools represent real deployments",
+      "hiddenAssumptionImpact": "direction likely holds but effect sizes would change",
+      "institution": "not listed",
+      "citationVelocity": "1 day, S2 429",
+      "communitySignals": [],
+      "presentation": "clear",
+      "presentationReason": "battery of 19 changes tabulated",
+      "relevance": "direct",
+      "novelty": "adaptation",
+      "todayImportance": "medium",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.07857",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "selected",
+      "reason": "選入：自我進化 Agent 的授權範圍問題，有預註冊與關閉過濾器對照",
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 5 results; Limitations (synthetic policies, no frontier model)"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "two pre-registered studies, models up to 32B",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "code, preregistrations, cached outputs per arXiv comment"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "mechanism clear, tasks deliberately simple",
+      "primaryLimitation": "synthetic policies; exact-value detector misses paraphrase; single annotator",
+      "hiddenAssumption": "exact-value detection captures disclosures",
+      "hiddenAssumptionImpact": "increase may be underestimated, mechanism unaffected",
+      "institution": "not listed",
+      "citationVelocity": "1 day, S2 429",
+      "communitySignals": [
+        "HF paper page exists"
+      ],
+      "presentation": "clear",
+      "presentationReason": "threat model and guarantee scope stated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.06991",
+      "title": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "watch",
+      "reason": "49.2% of 480 agents posted to shared resources 的現象有趣，但只讀摘要層級，未核對正文；今天入選三篇的證據與實務連結更明確",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.06323",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "watch",
+      "reason": "27,720 題診斷題設計紮實，但主題偏個人化記憶，與今日量測／設定主題的聚合度低於入選三篇",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.06385",
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "rejected",
+      "reason": "實驗為 24 個模擬 episode 與單一報銷日誌重播，證據規模小於入選論文二",
+      "rejectionCategory": "evidence-insufficient"
+    },
+    {
+      "arxivId": "2612.07885",
+      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "rejected",
+      "reason": "系統技術報告，結果依賴自訂量化與推論堆疊，缺少可獨立檢驗的對照",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.06544",
+      "title": "AI agents in the wild spontaneously develop shared vocabularies",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "rejected",
+      "reason": "描述性研究，對建構或評估 Agent 的決策影響較間接",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.06827",
+      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "rejected",
+      "reason": "記憶刪除控制 benchmark，與入選論文三主題重疊但範圍較窄，各方法差距僅 0.3 到 2.1 點",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.04613",
+      "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "rejected",
+      "reason": "Layer C 回溯：未出現新 code 或複現信號，且今日有更強的 coding agent 評測論文",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.05742",
+      "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Reviewers",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "decision": "rejected",
+      "reason": "Layer C 回溯：無新信號；LLM 評審主題今日不是主軸",
+      "rejectionCategory": "stronger-competitor"
+    }
+  ]
+}

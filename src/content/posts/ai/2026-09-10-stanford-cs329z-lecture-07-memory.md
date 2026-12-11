@@ -55,6 +55,14 @@ Working memory 是當前工作 context，episodic memory 是過往軌跡，seman
 
 例如「使用者偏好繁中回覆」是語意記憶，「上次整理報價的步驟」可能成為程序記憶，完整對話則是情節紀錄。先辨認要用什麼，再決定是否需要向量資料庫；儲存工具本身沒有回答這個問題。
 
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/memory-types-stacked.svg" width="360" height="1179">
+<img src="/images/posts/2026-09-10-cs329z-l07/memory-types.svg" alt="兩個問題的對照圖。問題一「它是哪一類？」：工作記憶存當前工作 context；情節記憶存過往軌跡，例如完整對話；語意記憶存事實與偏好，例如使用者偏好繁中回覆；程序記憶存如何做事，例如上次整理報價的步驟可能成為程序記憶。問題二「模型怎麼用到這些資訊？」：Parametric 是權重裡學到的知識，當次輸入（Context）是從外部取回的資料，兩者都叫記憶但不應混為一談。結論：先確認需要哪種記憶，再決定要不要向量資料庫，儲存工具本身不回答這個問題。" width="720" height="862">
+</picture>
+<figcaption>記憶類型與儲存位置是兩個獨立的問題。</figcaption>
+</figure>
+
 ### 第 23–29 頁：先問 what、when、how
 
 [錄影 21:08–30:56](https://www.youtube.com/watch?v=qh5tP6PBZ6U&t=1268s)
@@ -85,6 +93,14 @@ MemGPT 讓模型用工具寫入、替換與搜尋不同記憶區。Working conte
 
 下方 MemGPT 原論文導讀保留控制流與實驗。讀架構圖時先追一件具體資訊：使用者更新偏好後，舊版本在哪裡，新版本何時會進 context，兩者衝突時由誰處理？
 
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/memory-tiers-stacked.svg" width="360" height="742">
+<img src="/images/posts/2026-09-10-cs329z-l07/memory-tiers.svg" alt="context window 示意圖。上方綠色視窗標有容量上限，Working context 已在視窗裡、不需再搜尋。視窗外有 Recall 與 Archival 兩個儲存，各自經 recall 介面、archival 介面取回，取回結果進入視窗後模型才看得到。模型用寫入、替換、搜尋等工具管理各記憶區。另一種分層：MemoryOS 區分短期記憶、中期記憶與長期 persona。" width="720" height="610">
+</picture>
+<figcaption>MemGPT 管理的是模型看得到哪些資訊，context window 仍然有限。</figcaption>
+</figure>
+
 ### 第 50–66 頁：反思整合與背景維護
 
 [錄影 54:27–67:06](https://www.youtube.com/watch?v=qh5tP6PBZ6U&t=3267s)
@@ -112,6 +128,14 @@ Reflexion 與 Generative Agents 展示從事件形成較高層反思的路徑；
 課堂的標準是 realistic、long-context、challenging、verifiable。LoCoMo 偏長對話，PersonaMem 加入偏好變化，LongMemEval-v2 以 agent 軌跡查細節，MemoryArena 進一步看多階段任務完成。每張結果圖都要連同資料來源、題型與基礎模型讀。投影片特別註記，一項 filesystem 與 retrieval 比較也有模型差異，不能只歸因儲存架構。
 
 能找到正確記憶，仍可能用錯。多步任務失敗也可能來自工具與規劃。自測可分別保留「取回是否正確」與「最後行動是否合規」兩個分數，另測新偏好覆蓋舊偏好的情況。
+
+<figure>
+<picture>
+<source media="(max-width: 640px)" srcset="/images/posts/2026-09-10-cs329z-l07/retrieve-vs-act-stacked.svg" width="360" height="1067">
+<img src="/images/posts/2026-09-10-cs329z-l07/retrieve-vs-act.svg" alt="同一次任務分開計兩個分數。分數一「取回了正確的記憶嗎？」：資料櫃抽出記著某條約束的便條，這次已取回這條約束。分數二「最後行動有遵守約束嗎？」：已取回的便條交給最後行動，但行動單上那一列打紅叉，這次最後行動違反了這條約束。下方補充：多步任務失敗時也檢查記憶、工具與規劃；另測新偏好出現後，下次行動採用哪一個。讀結果圖時連同看資料來源、題型、基礎模型；投影片上那項 filesystem 與 retrieval 的比較，基礎模型也不同，不能只歸因儲存架構。" width="720" height="695">
+</picture>
+<figcaption>找對了記憶，最後仍可能用錯：取回與行動要分開計分。</figcaption>
+</figure>
 
 ### 第 95–103 頁：忘記、信任與過度個人化
 

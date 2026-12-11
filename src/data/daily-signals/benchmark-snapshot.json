@@ -1,31 +1,126 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-11",
   "swebench_verified_top5": [
-    { "rank": 1, "model": "Sonar Foundation Agent + Claude 4.5 Opus", "org": "Sonar", "score": 79.20 },
-    { "rank": 2, "model": "live-SWE-agent + Claude 4.5 Opus medium", "org": "UIUC", "score": 79.20 },
-    { "rank": 3, "model": "TRAE + Doubao-Seed-Code", "org": "ByteDance", "score": 78.80 },
-    { "rank": 4, "model": "live-SWE-agent + Gemini 3 Pro Preview", "org": "UIUC", "score": 77.40 },
-    { "rank": 5, "model": "EPAM AI/Run Developer Agent + Atlassian Rovo Dev + Claude 4.5 Opus（三方並列 76.80）", "org": "EPAM／Atlassian／Anthropic", "score": 76.80 }
+    {
+      "rank": 1,
+      "model": "Sonar Foundation Agent + Claude 4.5 Opus",
+      "org": "Sonar",
+      "score": 79.2
+    },
+    {
+      "rank": 2,
+      "model": "live-SWE-agent + Claude 4.5 Opus medium",
+      "org": "UIUC",
+      "score": 79.2
+    },
+    {
+      "rank": 3,
+      "model": "TRAE + Doubao-Seed-Code",
+      "org": "ByteDance",
+      "score": 78.8
+    },
+    {
+      "rank": 4,
+      "model": "live-SWE-agent + Gemini 3 Pro Preview",
+      "org": "UIUC",
+      "score": 77.4
+    },
+    {
+      "rank": 5,
+      "model": "EPAM AI/Run Developer Agent + Atlassian Rovo Dev + Claude 4.5 Opus（三方並列 76.80）",
+      "org": "EPAM／Atlassian／Anthropic",
+      "score": 76.8
+    }
   ],
   "lmsys_agent_top5": [
-    { "rank": 1, "model": "Claude Fable 5.2 (Max)", "score": 1435, "scale": "Elo" },
-    { "rank": 2, "model": "Claude Opus 5.5 (Max)", "score": 1351, "scale": "Elo" },
-    { "rank": 3, "model": "Gemini 4 Neon (xHigh)", "score": 1313, "scale": "Elo" },
-    { "rank": 4, "model": "Gemini 4 Carbon (High)", "score": 1305, "scale": "Elo" },
-    { "rank": 5, "model": "GPT-6 Astra (Max)", "score": 1283, "scale": "Elo" }
+    {
+      "rank": 1,
+      "model": "Claude Fable 5.2 (Max)",
+      "score": 1432,
+      "scale": "Elo"
+    },
+    {
+      "rank": 2,
+      "model": "Claude Opus 5.5 (Max)",
+      "score": 1359,
+      "scale": "Elo"
+    },
+    {
+      "rank": 3,
+      "model": "Gemini 4 Neon (xHigh)",
+      "score": 1315,
+      "scale": "Elo"
+    },
+    {
+      "rank": 4,
+      "model": "Gemini 4 Carbon (High)",
+      "score": 1307,
+      "scale": "Elo"
+    },
+    {
+      "rank": 5,
+      "model": "Claude Sonnet 5.5 (Max)",
+      "score": 1289,
+      "scale": "Elo"
+    }
   ],
   "aa_agentic_index_top3": [
-    { "rank": 1, "model": "Antigravity CLI + Gemini 4 Neon (xhigh)", "org": "Google", "score": 58.6 },
-    { "rank": 2, "model": "Claude Code + Claude Fable 5.2 (xhigh, default fallback)", "org": "Anthropic", "score": 58.5 },
-    { "rank": 3, "model": "Devin Fusion CLI + Claude Opus 5.5 (max) + GPT-6 Luna (high)", "org": "Cognition", "score": 58.4 }
+    {
+      "rank": 1,
+      "model": "GitHub Copilot - Copilot Fusion (max)",
+      "org": "GitHub",
+      "score": 60.1
+    },
+    {
+      "rank": 2,
+      "model": "Antigravity CLI + Gemini 4 Neon (xhigh)",
+      "org": "Google",
+      "score": 58.6
+    },
+    {
+      "rank": 3,
+      "model": "Claude Code + Claude Fable 5.2 (xhigh, default fallback)",
+      "org": "Anthropic",
+      "score": 58.5
+    }
   ],
   "cursorbench_top5": [
-    { "rank": 1, "model": "Gemini 4 Neon (Extra High)", "org": "Google", "score": 65.4, "version": "4.1" },
-    { "rank": 2, "model": "Gemini 4 Carbon (High)", "org": "Google", "score": 61.5, "version": "4.1" },
-    { "rank": 3, "model": "Gemini 4 Hydrogen (Extra High)", "org": "Google", "score": 61.4, "version": "4.1" },
-    { "rank": 4, "model": "Claude Fable 5.2 (Max)", "org": "Anthropic", "score": 61.3, "version": "4.1" },
-    { "rank": 5, "model": "Claude Opus 5.5 (Max)", "org": "Anthropic", "score": 58.1, "version": "4.1" }
+    {
+      "rank": 1,
+      "model": "Gemini 4 Neon (Extra High)",
+      "org": "Google",
+      "score": 65.4,
+      "version": "4.1"
+    },
+    {
+      "rank": 2,
+      "model": "GPT-6.2 Astra (Max)",
+      "org": "OpenAI",
+      "score": 65.2,
+      "version": "4.1"
+    },
+    {
+      "rank": 3,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 61.5,
+      "version": "4.1"
+    },
+    {
+      "rank": 4,
+      "model": "Gemini 4 Hydrogen (Extra High)",
+      "org": "Google",
+      "score": 61.4,
+      "version": "4.1"
+    },
+    {
+      "rank": 5,
+      "model": "Claude Fable 5.2 (Max)",
+      "org": "Anthropic",
+      "score": 61.3,
+      "version": "4.1"
+    }
   ],
   "morphllm_top3": null,
-  "notes": "2026-12-06：Groundlane MCP web_fetch／web_search 正常。SWE-bench Verified：Bash curl 直連 raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json（4,091,442 bytes，與前日同一位元數），python3 -I 解析出 Verified 180 筆結果：前 5 名 79.20／79.20／78.80／77.40／76.80，與 2026-12-05 快照逐項相同，無異動。LMSYS Agent Arena：web_fetch 直連 benchlm.ai/benchmarks/arena-agent 鏡像，仍是 December 3, 2026 board（與前日同一份快照，Arena 尚未發新 board）：前 5 名 1435／1351／1313／1305／1283 逐項相同，無異動。Artificial Analysis Coding Agent Index：web_fetch 直連 benchlm.ai/benchmarks/aacodingagents，仍是 source captured 2026-12-03 的快照，前 3 名 Antigravity CLI+Gemini 4 Neon(xhigh) 58.6／Claude Code+Fable 5.2(xhigh) 58.5／Devin Fusion CLI+Opus 5.5(max)+GPT-6 Luna(high) 58.4，與前日快照逐項相同，無異動。CursorBench 4.1：benchlm.ai/benchmarks/cursorbench 鏡像，仍是 data verified December 4, 2026 的快照，前 5 名 65.4／61.5／61.4／61.3／58.1 與前日快照逐項相同，版本仍是 4.1（2026-11-18 發布），無新版本。Q1/Q2 補充 web_search（week 範圍）：結果多為第三方聚合站（lmmarketcap、benchleader、llm-stats、metatext、openlm.ai 等）對既有榜單的鏡像或舊資料，無 watchlist 追蹤榜單（SWE-bench／LMSYS Agent Arena／MorphLLM／Open LLM Leaderboard／Terminal-Bench）的新排名或分數異動；SWE-Bench Pro V2（benchleader.com）、FantasticML、Harness Leaderboard 等均非 watchlist 既有榜單。均不構成觸發條件。morphllm.com/leaderboard 本次重新嘗試仍回 429（Vercel Security Checkpoint），維持既有 Q-023 阻塞，無新進展。整體結論：今日無 Benchmark 異動，未產出文章。"
+  "notes": "2026-12-09（本機補跑）：Groundlane web_fetch/web_search 正常。SWE-bench Verified（官方 leaderboards.json）前5名 79.2/79.2/78.8/76.8(三方並列) 無異動。Arena Agent Capability Index（benchlm 鏡像，12-06 board）前3名不變 1432/1359/1315；第4 Gemini 4 Carbon 1307；第5 換成 Claude Sonnet 5.5 (Max) 1289，GPT-6 Astra (Max) 1277 退到第7，未觸發（只有前3名變動才觸發）。AA Coding Agent Index 前5名與 12-08 相同（Copilot Fusion max 60.1 第一）。CursorBench 4.1 前五 65.4/65.2/63.7/63.1/62.8，第1、2名不變（快照記錄以模型為單位，未變）。lmarena.ai 被 browser challenge 擋，改用 benchlm 鏡像。HF Harness Leaderboard（Copilot CLI 52.3 與 OpenCode 52.0 並列第一）原始公告 2026-12-04，超出時間窗未報。morphllm.com 未重試（沿用 Q-023）。 2026-12-10（本機補跑）：CursorBench 4.1（benchlm，資料驗證日 12-09）前三 65.4/65.2/61.5 與快照相同；AA Coding Agent Index 第一名 Copilot Fusion 60.1 為 12-08 已報導事件，本日新聞皆為其 GA 後續，未觸發。SWE-bench 官網 JS 頁面抓不到榜單資料、lmarena.ai 仍為 JS 空頁面（沿用既有限制）；新聞面僅 Nanbeige4.3-3B（自報 SWE-bench Pro 67.85）與 OpenFrogNano（Verified 61.33）等單模型分數，未進入 Verified 前三，無新模型登頂。結論：今日無 Benchmark 異動。 2026-12-11（雲端補跑）：Groundlane 正常。swebench.com 仍為 JS 空頁面、官方 leaderboards.json 超過 2MB 下載上限，Verified 前五無法重驗，沿用快照。arena.ai 被 browser challenge 擋；搜尋摘要的 Coding Index（1459/1394）為不同榜單，前二模型不變，未觸發。結論：今日無 Benchmark 異動。"
 }

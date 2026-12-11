@@ -1,0 +1,202 @@
+---
+// 導讀文章底部的「聽力練習」：AI 語音摘要播放器、中文重點、單字、逐字稿與問答。
+// 由 src/pages/posts/[...slug].astro 依 post id 查 src/data/listening/index.ts，有資料的文章才顯示。
+import type { ListeningItem } from '../data/listening';
+
+interface Props {
+  item: ListeningItem;
+  methodHref?: string;
+}
+
+const { item, methodHref } = Astro.props;
+
+const esc = (s: string) =>
+  s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+const rich = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+---
+
+<section class="listening" id="listening" aria-labelledby="listening-title">
+  <h2 id="listening-title">聽力練習</h2>
+  <p class="meta">{item.lecture}・{item.title}・{item.duration}</p>
+  <p class="lede">
+    一段 1–2 分鐘的英文語音摘要，由 Gemini Notebook（NotebookLM）讀這篇導讀後生成，<strong>是 AI 語音，不是老師原音</strong>，講得比課堂慢、用字也比較常見。
+  </p>
+  <ol class="how">
+    <li>讀中文重點和單字（3 分鐘）</li>
+    <li>只用耳朵聽一次，不看字</li>
+    <li>打開逐字稿，邊看邊再聽一次</li>
+    <li>關掉逐字稿再聽一次，沒聽懂就往回拖</li>
+    <li>回答三個問題，用手機錄 30 秒英文摘要</li>
+  </ol>
+  {methodHref && (
+    <p class="method">為什麼這樣練：<a href={methodHref}>聽英文比聽中文難專注？</a></p>
+  )}
+
+  <div class="card">
+        <div class="body">
+          <audio class="player" controls preload="none" src={item.audio}>
+            <a href={item.audio}>下載音檔</a>
+          </audio>
+          <p class="label">AI 生成語音（Gemini Notebook），來源：這篇導讀</p>
+
+          <h3>1. 中文重點</h3>
+          <ul class="points">
+            {item.points.map((p) => <li set:html={rich(p)} />)}
+          </ul>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>英文</th><th>中文</th><th>聽起來像</th></tr></thead>
+              <tbody>
+                {item.words.map((w) => (
+                  <tr><td lang="en">{w.en}</td><td>{w.zh}</td><td class="sound" lang="en">{w.sound}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <h3>2–4. 聽三次</h3>
+          <p>第一次只用耳朵聽；第二次打開下面的逐字稿邊看邊聽；第三次關掉逐字稿再聽。</p>
+          <details class="sub">
+            <summary>逐字稿（英文）</summary>
+            <div lang="en">
+              {item.transcript.map((para) => (
+                <p class="para"><span class="ts">{para.time}</span><span set:html={rich(para.text)} /></p>
+              ))}
+            </div>
+            <ul class="notes">
+              {item.notes.map((n) => <li>{n}</li>)}
+            </ul>
+          </details>
+
+          <h3>5. 回答＋英文講 30 秒</h3>
+          <ol class="qs" lang="en">
+            {item.qs.map((q) => <li>{q.q}</li>)}
+          </ol>
+          <p>{item.say}</p>
+          <details class="sub">
+            <summary>答案（錄完再看）</summary>
+            <ol class="qs" lang="en">
+              {item.qs.map((q) => <li>{q.a}</li>)}
+            </ol>
+            <p><strong>30 秒範例：</strong><span lang="en">{item.model}</span></p>
+          </details>
+        </div>
+  </div>
+</section>
+
+<style>
+  .listening {
+    margin: var(--space-8) 0;
+    scroll-margin-top: var(--space-6);
+  }
+  .meta {
+    margin: 0 0 var(--space-2);
+    font-size: var(--fs-sm);
+    color: var(--text-muted);
+  }
+  .listening a {
+    color: var(--brand-700);
+    text-decoration-color: var(--brand-300);
+    text-underline-offset: 0.2em;
+  }
+  h2 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--fs-h3);
+    color: var(--text-primary);
+  }
+  .lede,
+  .method {
+    margin: 0 0 var(--space-3);
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  .how {
+    margin: 0 0 var(--space-3);
+    padding-left: var(--space-5);
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  .card {
+    border: 1px solid var(--border);
+    border-radius: var(--corner-md);
+    background: var(--bg-card);
+  }
+  .body {
+    padding: 0 var(--space-4) var(--space-4);
+  }
+  .player {
+    display: block;
+    width: 100%;
+    margin: var(--space-4) 0 var(--space-1);
+  }
+  .label {
+    margin: 0 0 var(--space-3);
+    font-size: var(--fs-xs);
+    color: var(--text-muted);
+  }
+  h3 {
+    margin: var(--space-5) 0 var(--space-2);
+    font-size: var(--fs-md);
+    color: var(--text-primary);
+  }
+  .body p,
+  .points,
+  .qs,
+  .notes {
+    line-height: 1.7;
+    color: var(--text-primary);
+  }
+  .points,
+  .qs,
+  .notes {
+    padding-left: var(--space-5);
+    margin: 0 0 var(--space-3);
+  }
+  .table-scroll {
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--fs-sm);
+  }
+  th,
+  td {
+    padding: var(--space-1) var(--space-2);
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  th {
+    background: var(--bg-subtle);
+    color: var(--text-secondary);
+  }
+  .sound {
+    color: var(--text-muted);
+  }
+  .sub {
+    margin: var(--space-3) 0;
+    border: 1px solid var(--border);
+    border-radius: var(--corner-md);
+    padding: var(--space-2) var(--space-3);
+  }
+  .sub > summary {
+    cursor: pointer;
+    min-height: 32px;
+    color: var(--text-primary);
+  }
+  .sub > summary::marker {
+    color: var(--brand-500);
+  }
+  .para .ts {
+    display: inline-block;
+    min-width: 3em;
+    margin-right: var(--space-2);
+    font-size: var(--fs-xs);
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .notes {
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+  }
+</style>
