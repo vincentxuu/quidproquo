@@ -83,7 +83,7 @@ The third is the hardest to spot. Every word matches the chart, and the author d
 
 ## Readers look at the title first and remember it
 
-When people recall a chart, the element they mention most is the title ([Borkin et al. 2016](http://olivalab.mit.edu/Papers/07192646.pdf)). In a set of government-report charts, the same study also found that titles at the top were looked at and described more often than titles at the bottom. The details of that eye-tracking experiment are in the series paper guide "What Makes a Chart Memorable".
+When people recall a chart, the element they mention most is the title ([Borkin et al. 2016](http://olivalab.mit.edu/Papers/07192646.pdf)). In a set of government-report charts, the same study also found that titles at the top were looked at and described more often than titles at the bottom. The details of that eye-tracking experiment are in the series paper guide "[What Makes a Chart Memorable](/posts/design/2026-12-10-infographic-borkin-memorability-en)".
 
 What level of content the title carries matters too. One experiment asked 302 people to look at line charts and write down their takeaways. When the sentence describing a trend sat in the title, it showed up in readers' takeaways most often; a sentence describing the axes rarely became a takeaway when placed in the title ([Stokes et al. 2022](https://arxiv.org/abs/2208.01780)). The authors therefore recommend putting trends in the title, numbers next to the data point, and external context next to the relevant point.
 
@@ -200,7 +200,7 @@ Overreach: the chart shows only self-ratings, not actual output, and "raised" im
 
 </details>
 
-If you haven't read the series overview, start with the [series overview](/posts/design/2026-12-10-infographic-design-series-intro-en). The point that readers often remember the title rather than the data also comes up in [Clicked, remembered, understood are three different goals](/posts/design/2026-12-10-infographic-click-remember-understand-en). The title carries the trend; for how numbers and context attach to the chart itself, see "Where the Words Go: Direct Labels, Legends, Leader Lines and How Much to Annotate".
+If you haven't read the series overview, start with the [series overview](/posts/design/2026-12-10-infographic-design-series-intro-en). The point that readers often remember the title rather than the data also comes up in [Clicked, remembered, understood are three different goals](/posts/design/2026-12-10-infographic-click-remember-understand-en). The title carries the trend; for how numbers and context attach to the chart itself, see "[Where the Words Go: Direct Labels, Legends, Leader Lines and How Much to Annotate](/posts/design/2026-12-10-infographic-annotation-legends-en)".
 
 ## References
 

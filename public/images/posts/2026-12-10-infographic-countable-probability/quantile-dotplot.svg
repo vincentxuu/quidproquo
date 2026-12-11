@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="PingFang TC, Noto Sans TC, Helvetica, Arial, sans-serif">
+<rect width="640" height="400" fill="#fbfaf7"/>
+<text x="24" y="40" font-size="21" font-weight="700" fill="#1a1918">現在出門，20 次裡大約 3 次會錯過公車</text>
+<text x="24" y="66" font-size="14" fill="#5c5853">公車預估還要幾分鐘到站，每個點代表 20 種可能結果之一（虛構資料）</text>
+<line x1="60" y1="320" x2="600" y2="320" stroke="#5c5853" stroke-width="1"/>
+<text x="60.0" y="342" font-size="14" fill="#5c5853" text-anchor="middle">3</text>
+<text x="127.5" y="342" font-size="14" fill="#5c5853" text-anchor="middle">5</text>
+<text x="195.0" y="342" font-size="14" fill="#5c5853" text-anchor="middle">7</text>
+<text x="228.8" y="342" font-size="14" fill="#5c5853" text-anchor="middle">8</text>
+<text x="262.5" y="342" font-size="14" fill="#5c5853" text-anchor="middle">9</text>
+<text x="330.0" y="342" font-size="14" fill="#5c5853" text-anchor="middle">11</text>
+<text x="397.5" y="342" font-size="14" fill="#5c5853" text-anchor="middle">13</text>
+<text x="465.0" y="342" font-size="14" fill="#5c5853" text-anchor="middle">15</text>
+<text x="532.5" y="342" font-size="14" fill="#5c5853" text-anchor="middle">17</text>
+<text x="600.0" y="342" font-size="14" fill="#5c5853" text-anchor="middle">19</text>
+<text x="600" y="364" font-size="14" fill="#5c5853" text-anchor="end">分鐘</text>
+<circle cx="127.5" cy="308.0" r="11" fill="#c2410c"/>
+<circle cx="161.2" cy="308.0" r="11" fill="#c2410c"/>
+<circle cx="195.0" cy="308.0" r="11" fill="#c2410c"/>
+<circle cx="262.5" cy="308.0" r="11" fill="#2f5d8a"/>
+<circle cx="262.5" cy="284.0" r="11" fill="#2f5d8a"/>
+<circle cx="262.5" cy="260.0" r="11" fill="#2f5d8a"/>
+<circle cx="296.2" cy="308.0" r="11" fill="#2f5d8a"/>
+<circle cx="296.2" cy="284.0" r="11" fill="#2f5d8a"/>
+<circle cx="296.2" cy="260.0" r="11" fill="#2f5d8a"/>
+<circle cx="296.2" cy="236.0" r="11" fill="#2f5d8a"/>
+<circle cx="330.0" cy="308.0" r="11" fill="#2f5d8a"/>
+<circle cx="330.0" cy="284.0" r="11" fill="#2f5d8a"/>
+<circle cx="330.0" cy="260.0" r="11" fill="#2f5d8a"/>
+<circle cx="363.8" cy="308.0" r="11" fill="#2f5d8a"/>
+<circle cx="363.8" cy="284.0" r="11" fill="#2f5d8a"/>
+<circle cx="397.5" cy="308.0" r="11" fill="#2f5d8a"/>
+<circle cx="397.5" cy="284.0" r="11" fill="#2f5d8a"/>
+<circle cx="431.2" cy="308.0" r="11" fill="#2f5d8a"/>
+<circle cx="465.0" cy="308.0" r="11" fill="#2f5d8a"/>
+<circle cx="532.5" cy="308.0" r="11" fill="#2f5d8a"/>
+<line x1="228.8" y1="110" x2="228.8" y2="320" stroke="#1a1918" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="236.8" y="118" font-size="14" fill="#1a1918">你需要 8 分鐘走到站牌</text>
+<text x="60.0" y="236" font-size="14" fill="#c2410c" font-weight="700">這 3 點：公車先到</text>
+<text x="370.5" y="200" font-size="14" fill="#2f5d8a" font-weight="700">其餘 17 點：趕得上</text>
+</svg>

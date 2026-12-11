@@ -1,0 +1,377 @@
+
+- Pricing | Flourish
+- 
+- 
+- 
+
+- Product
+Create
+
+- 
+
+Data visualization
+Create interactive charts and maps using no-code templates
+
+- 
+
+Flourish stories
+Build multi-step explainers with charts and captions
+
+- 
+
+Interactive content
+Visualize text, images and audio with interactive templates
+
+AI-powered
+
+- 
+
+Flourish Assistant
+Refine your charts faster with AI guidance
+
+- 
+
+Flourish Connector
+Connect Flourish to MCP-compatible AI tools
+
+- Examples
+
+- Solutions
+Industry
+
+- Financial services
+
+- Professional services
+
+- Newsrooms
+
+- Marketing
+
+- Nonprofits
+
+- Government
+
+- Education
+
+Use cases
+
+- Elections and polling
+
+- Sports and competitions
+
+- Maps
+
+- Survey responses
+
+- Scrollytelling
+
+- AI-powered workflows
+
+- Case studies
+
+Case studies
+
+- How teams tell data stories → Discover how organizations, agencies and newsrooms use Flourish
+
+- Resources
+
+- Master data storytelling → Build stronger data communication skills with our 5-step framework
+
+Get started
+
+- Master data storytelling
+
+- Help center
+
+- Chart guides
+
+- Webinars
+
+- Training
+
+- Flourish for developers
+
+Explore
+
+- Blog
+
+- What's new
+
+- Experts network
+
+- Datasets
+
+- Accessibility
+
+- Pricing
+Log in Sign up
+
+# Pricing
+
+## Explore flexible options for individuals, teams, and enterprises. Designed to help you publish faster, collaborate better, and stay on brand.
+
+## Free
+For learning Flourish and exploring interactive data storytelling
+Get started now
+
+Includes:
+
+- Unlimited projects, including visualizations and stories
+
+- Full range of templates for charts, maps and interactive content
+
+- Full privacy for unpublished projects and data
+
+- Public publishing and embedding, with attribution
+
+- Responsive graphics optimized for every screen size
+
+Assistant allowance:
+
+- Starter
+
+## Presenter
+For individuals crafting presentations and reports
+Get via Canva
+
+Available with a Canva Business or Enterprise plan. All in Free, plus:
+
+- Add interactive Flourish charts to any Canva design
+
+- Browse and search projects inside the Canva editor
+
+- Embed in Canva without Flourish attribution
+
+- Add interactive charts to PowerPoint
+
+- Image and SVG export
+
+Assistant allowance:
+
+- Standard
+
+## Publisher
+For professionals and teams publishing data stories online
+Get in touch
+
+All in Presenter, plus:
+
+- Team features for easy collaboration
+
+- Embed on websites without Flourish attribution
+
+- Scrollytelling for immersive narratives
+
+- Custom theme with one font, colors, and logos
+
+- Live data updates via Google Sheets or CSV
+
+- HTML export for self-hosting and full publishing control
+
+Assistant allowance:
+
+- Extended
+See all features →
+
+## Enterprise
+For enterprise-grade security, control and support
+Get in touch
+
+All in Publisher, plus:
+
+- Advanced security and access controls
+
+- SSO and password management policies
+
+- Custom themes (multiple) with hosted fonts and branding
+
+- Live rendering API to integrate visualizations into 3rd party systems
+
+- Dedicated account manager and priority support
+
+- SLAs, invoicing, and enterprise compliance
+
+Assistant allowance:
+
+- Maximum
+See all features →
+
+Compare featuresFree
+Get started nowPresenter
+Get Canva BusinessPublisher
+Get in touchEnterprise
+Get in touch
+Publishing
+Access to all templatesUse 50+ templates, including charts, maps, timelines, and more.
+Privacy for unpublished projectsYour data remains private until you choose to publish.
+Website embedsAdd interactive visuals to any website (attribution on Free and Presenter).
+Canva embedsAdd interactive visualizations to any Canva design.
+PowerPoint embedsAdd interactive visualizations to PowerPoint presentations.
+Duplication controlsDecide if your public projects can be duplicated by others and featured by Flourish.
+Attribution removalHides Flourish attribution. With a Presenter plan, the attribution is not displayed in Canva or PowerPoint.In Canva and PowerPoint
+Export optionsDownload as PNG, JPEG, SVG, or HTML to host or share anywhere.ImageImage, HTMLImage, HTML, Video
+ScrollytellingBuild immersive, scrollable stories directly in the Flourish editor.
+Password-protected publishingRestrict access to published visualizations.
+
+Editing
+Custom brandingApply your company’s branding to every visualization by default.One theme with custom color palette and a Google fontMultiple themes with custom palettes and fonts
+Logo uploadAdd your logo to the top or bottom of your visualizations.
+Team collaborationWork with teammates using shared folders and access controls.
+Approval workflowsLet admins review and approve visualizations before publishing.
+
+AI-powered
+Flourish AssistantUse plain-language prompts in the editor to refine your charts.Starter limitStandard limitExtended limitMaximum limit
+Flourish ConnectorConnect Flourish to AI tools that support the Model Context Protocol (MCP).
+
+Integration
+Live data connectionLink to a Google Sheet or public CSV to auto-update your charts.
+API connectionProgrammatically create, update, and manage visualizations at scale.
+Private SDK templatesBuild and upload your own custom templates.
+Analytics connectorTrack events like clicks, hovers, and story progression in your analytics platform.
+
+Company
+Customer supportGet responsive support and onboarding help when you need it.Priority supportPriority support,
+Account manager,
+Bespoke training
+Billing and paymentUse flexible billing options including annual invoicing and legal support.InvoicingLegals, Invoicing
+SLA and MLAAccess Service Level and Master Service Agreements for compliance.
+
+Advanced security
+Single sign-on (SSO) loginUse SSO for secure login and easier account management.
+Password policiesSet your own password policy, e.g. required combinations of characters.
+Session duration controlSet how long people stay signed in before they need to log in again.
+Inactivity suspensionAutomatically suspend accounts after a set period without a login.
+Standalone downloadsDownload self-contained HTML with assets bundled in.
+Audit loggingKeep an immutable, exportable record of account activity. Available on request.
+Private storageKeep uploaded files in private storage only your company can access. Available on request.
+Dedicated encryptionEncrypt your content with a key that exists only for your company. Available on request.
+Select a plan to compare: FreePresenterPublisherEnterprise
+
+https://public.flourish.studio/visualisation/26029352/visualisation.json?ref=embed-script
+
+https://public.flourish.studio/visualisation/26029758/visualisation.json?ref=embed-script
+
+https://public.flourish.studio/visualisation/26030198/visualisation.json?ref=embed-script
+
+https://public.flourish.studio/visualisation/26030265/visualisation.json?ref=embed-script
+
+## Frequently asked questions
+What is Flourish?Flourish is a data visualization and storytelling tool for creating on-brand, interactive graphs, fast and code-free. With 50+ chart types, extensive customization, and features like live data, scrollytelling, and API integration, it helps teams at enterprise organizations, financial institutions, newsrooms, and public sector bodies create engaging, shareable content for reports, presentations, and the web. Flourish is part of Canva, supporting easy integration into any design workflow.
+
+Is Flourish secure?Yes. Flourish is ISO 27001-certified and built with security at its core. We have a dedicated security team and features like SSO, role-based permissions, and session control help organizations stay secure and compliant. Enterprise customers also get session timeouts and standalone downloads, and can enable audit logging, private storage and dedicated encryption.
+
+To learn more about our security standards, visit our security page or get in touch.
+
+How does billing work?Our premium plans are handled through custom contracts and invoicing to meet your organization’s needs. Reach out to our sales team to learn more.
+
+An exception is the Presenter plan, which is included with Canva for Business and billed directly via Canva.
+
+How can I use Flourish and Canva together?Flourish and Canva work hand in hand. If you’re on the Canva Business plan, you’ll find Flourish built right in – perfect for creating and embedding interactive charts directly in your Canva designs.
+
+Publisher and Enterprise users also get access to the Flourish app in Canva, so you can search for projects, drop them into slides or social posts, and keep everything on brand and interactive without ever leaving Canva.
+
+How does team collaboration work?Publisher and Enterprise plans include team features such as shared folders, flexible sharing permissions, and approval workflows. Users within the same organization can view, duplicate, and edit each other’s work, while admins can control who can publish or require editorial sign-off.
+
+Do you offer training or onboarding support?Publisher and Enterprise teams receive a live onboarding session and access to advanced training videos. Enterprise customers also benefit from tailored sessions led by a Flourish specialist, plus a dedicated customer success manager for ongoing support.
+
+All users also get access to our Flourish Beginner course, live webinars, and our YouTube channel full of tutorials and walkthroughs.
+
+#### Company
+
+- About us
+
+- Careers
+
+- Security
+
+- Pricing
+
+- Terms
+
+- Privacy policy
+
+- FAQs
+
+#### Product
+
+- Data visualization
+
+- Flourish stories
+
+- Interactive content
+
+- Flourish Assistant
+
+- Flourish Connector
+
+- Powerpoint
+
+#### Explore
+
+- Examples
+
+- Elections & polls
+
+- Sports & competitions
+
+- Interactive maps
+
+- Survey responses
+
+- Scrollytelling
+
+- Chart guides
+
+- AI-powered workflows
+
+- Blog
+
+#### Solutions
+
+- Financial services
+
+- Professional services
+
+- Newsrooms
+
+- Marketing
+
+- Nonprofits
+
+- Government
+
+- Education
+
+- Case studies
+
+#### Resources
+
+- Master data storytelling
+
+- What's new
+
+- Help docs
+
+- Training
+
+- Webinars
+
+- Datasets
+
+- Accessibility
+
+- Experts network
+
+- For developers
+
+#### Flourish
+Flourish is a registered trademark of Canva UK Operations Ltd, UK
+company 08825531
+33 Hoxton Square
+London N1 6NN
+
+#### Stay in touch
+Subscribe to our newsletter
+
+© 2026 Flourish, a Canva UK Operations Limited brand. All rights reserved.
+

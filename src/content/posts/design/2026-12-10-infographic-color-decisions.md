@@ -47,7 +47,7 @@ description: "替一張圖做配色的五個決定：用幾種類別色、哪個
 
 圖上一切都有顏色時，沒有東西會跳出來。編輯部的共同做法是先全灰、再上色。Datawrapper 的[〈Emphasize what you want readers to see with color〉](https://www.datawrapper.de/blog/emphasize-with-color-in-data-visualizations)第二條就是「Make everything gray except what's important」。文中說明讀者的視線順序：先看對比最高、最飽和的顏色，再看較淡的，最後才看灰色。次要類別不要換新色相，用同一色相降飽和度或不透明度。
 
-這條規則有一部分實驗支持。[Ajani 等人 2021](https://par.nsf.gov/servlets/purl/10350268) 比較雜亂版、去雜訊版、去雜訊加聚焦版。聚焦版用獨特顏色突顯一部分資料，再加一句說出結論的標註。看過聚焦版的讀者，事後比較常寫出與故事相關的結論；只去雜訊沒有這個效果。顏色是和那句標註一起測的，單獨的效果沒有拆出來，細節見系列〈讓重點跳出來：聚焦勝過去雜訊〉。
+這條規則有一部分實驗支持。[Ajani 等人 2021](https://par.nsf.gov/servlets/purl/10350268) 比較雜亂版、去雜訊版、去雜訊加聚焦版。聚焦版用獨特顏色突顯一部分資料，再加一句說出結論的標註。看過聚焦版的讀者，事後比較常寫出與故事相關的結論；只去雜訊沒有這個效果。顏色是和那句標註一起測的，單獨的效果沒有拆出來，細節見系列〈[讓重點跳出來：聚焦勝過去雜訊](/posts/design/2026-12-10-infographic-focus-over-declutter)〉。
 
 顏色也不是最強的強調。[Mairena 等人](https://hci.usask.ca/wp-content/cache/mendeley-file-cache/668cb985-b192-30ca-84de-31114a9bce59.pdf)比較模糊／聚焦、大小、顏色三種強調，結論是模糊最醒目、顏色最不醒目，而且每種強調都是差距越大越明顯。強調色和灰的差距要夠大，淺灰配淡藍等於沒強調。
 
@@ -78,7 +78,7 @@ description: "替一張圖做配色的五個決定：用幾種類別色、哪個
 
 ![同一張折線圖分別用 3、6、10 種顏色，下面兩列是綠色盲與紅色盲模擬：3 類在紅色盲模擬下有 1 組撞色，6 類兩種模擬各 2 組，10 類綠色盲 4 組、紅色盲 3 組](/images/posts/2026-12-10-infographic-color-decisions/palette-cvd-3-6-10.svg)
 
-網頁無障礙規範也是同一個方向。WCAG 的[成功準則 1.4.1](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) 要求顏色不能是傳達資訊的唯一方式，[1.4.11](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) 要求看懂圖所需的圖形部分和相鄰顏色至少 3:1 的對比。數位發展部修正的《網站無障礙規範》2026 年 11 月 30 日生效，參考標準已改為 WCAG 2.2。整篇文章的無障礙要求，站上[教學文章的無障礙](/posts/learning/2026-10-14-accessibility-in-teaching-articles)一文有逐條整理。要給螢幕閱讀器、低視能讀者什麼，見系列〈替代文字之外：讓看不到圖的人也讀到重點〉。
+網頁無障礙規範也是同一個方向。WCAG 的[成功準則 1.4.1](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) 要求顏色不能是傳達資訊的唯一方式，[1.4.11](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) 要求看懂圖所需的圖形部分和相鄰顏色至少 3:1 的對比。數位發展部修正的《網站無障礙規範》2026 年 11 月 30 日生效，參考標準已改為 WCAG 2.2。整篇文章的無障礙要求，站上[教學文章的無障礙](/posts/learning/2026-10-14-accessibility-in-teaching-articles)一文有逐條整理。要給螢幕閱讀器、低視能讀者什麼，見系列〈[替代文字之外：讓看不到圖的人也讀到重點](/posts/design/2026-12-10-infographic-accessibility-beyond-alt)〉。
 
 **今晚能做的事**：
 - 每條線在尾端直接寫名字，拿掉圖例；散佈圖的類別再加形狀，折線再加實線／虛線。

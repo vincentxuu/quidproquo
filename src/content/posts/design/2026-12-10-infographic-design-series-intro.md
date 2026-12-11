@@ -79,40 +79,40 @@ draft: false
 這一段回答：一張圖的目標有哪幾種，研究分別量到什麼；以及看到「研究顯示」時，該信幾分。第 1 篇也談第四種目標「讓人照做」，量的是接種率這類實際行為。
 
 - [被點開、被記住、被看懂是三件事](/posts/design/2026-12-10-infographic-click-remember-understand)
-- 延伸：Borkin 2013／2016 的記憶度研究、Kosara & Haroz 2018 談「研究顯示」能信幾分
+- 延伸：[Borkin 2013／2016 的記憶度研究](/posts/design/2026-12-10-infographic-borkin-memorability)、[Kosara & Haroz 2018 談「研究顯示」能信幾分](/posts/design/2026-12-10-infographic-kosara-haroz-replication)
 
 ### 二、選形式
 
 這一段回答：同一份資料該畫成什麼，什麼時候不用畫。經典的「位置比角度準」從哪裡來、在什麼任務下成立，被奉為經典的圖今天的讀者還讀不讀得懂。
 
-- 先寫讀者要做的判斷，再選形式
-- 什麼時候該用表格，不要畫圖
-- 表格排版：對齊、數字字型、斑馬紋的證據
-- 圓餅、3D 與面積圖示錯在哪
-- 延伸：Cleveland & McGill 的排序實驗、Bertin《圖形符號學》、Munzner、Minard 與 Nightingale 重考、Cairo 三本書
+- [先寫讀者要做的判斷，再選形式](/posts/design/2026-12-10-infographic-task-before-form)
+- [什麼時候該用表格，不要畫圖](/posts/design/2026-12-10-infographic-when-to-use-tables)
+- [表格排版：對齊、數字字型、斑馬紋的證據](/posts/design/2026-12-10-infographic-table-typesetting)
+- [圓餅、3D 與面積圖示錯在哪](/posts/design/2026-12-10-infographic-pie-3d-area)
+- 延伸：[Cleveland & McGill 的排序實驗](/posts/design/2026-12-10-infographic-cleveland-mcgill-heer-bostock)、Bertin《圖形符號學》、Munzner、[Minard 與 Nightingale 重考](/posts/design/2026-12-10-infographic-minard-nightingale-playfair)、Cairo 三本書
 
 ### 三、重點、顏色、字
 
 這一段回答：怎麼讓讀者先看到對的地方，顏色怎麼選，標題和標註怎麼寫。後半談看不到圖的讀者，以及哪些編輯部規則有證據、哪些只是習慣。
 
-- 讓重點跳出來：聚焦勝過去雜訊
-- 配色的五個決定（含色盲）
-- 圖表標題要寫結論嗎
-- 投影片標題寫一句結論：assertion–evidence 的實驗、反證與改稿做法
-- 字放哪裡：直接標註、圖例、指引線與標註量
-- 替代文字之外：讓看不到圖的人也讀到重點
-- 編輯部的規則，哪些有證據
-- 延伸：Tufte 的三本書、Knaflic《Storytelling with Data》、Minto《金字塔原理》、PowerPoint 與哥倫比亞號、FT 與 NYT 的圖表團隊
+- [讓重點跳出來：聚焦勝過去雜訊](/posts/design/2026-12-10-infographic-focus-over-declutter)
+- [配色的五個決定（含色盲）](/posts/design/2026-12-10-infographic-color-decisions)
+- [圖表標題要寫結論嗎](/posts/design/2026-12-10-infographic-conclusion-titles)
+- [投影片標題寫一句結論：assertion–evidence 的實驗、反證與改稿做法](/posts/design/2026-12-10-infographic-assertion-evidence-slides)
+- [字放哪裡：直接標註、圖例、指引線與標註量](/posts/design/2026-12-10-infographic-annotation-legends)
+- [替代文字之外：讓看不到圖的人也讀到重點](/posts/design/2026-12-10-infographic-accessibility-beyond-alt)
+- [編輯部的規則，哪些有證據](/posts/design/2026-12-10-infographic-newsroom-rules-evidence)
+- 延伸：Tufte 的三本書、Knaflic《Storytelling with Data》、Minto《金字塔原理》、[PowerPoint 與哥倫比亞號](/posts/design/2026-12-10-infographic-tufte-powerpoint-columbia)、[FT](/posts/design/2026-12-10-infographic-ft-visual-data) 與 [NYT](/posts/design/2026-12-10-infographic-nyt-graphics) 的圖表團隊
 
 ### 四、地圖與不確定性
 
 這一段回答：地圖上的面積為什麼會騙人、分級怎麼選，誤差線與機率怎麼畫，讀者才不會把「可能」讀成「確定」。
 
-- 地圖上的面積不是人：面量圖、卡托圖、點圖
-- 分級決定結論：同一份空污資料為什麼一邊黃一邊紫
-- 誤差線為什麼常被讀錯
-- 把機率畫成可以數的東西
-- 延伸：Monmonier《How to Lie with Maps》、Spiegelhalter、颶風錐與颱風潛勢圖、Our World in Data
+- [地圖上的面積不是人：面量圖、卡托圖、點圖](/posts/design/2026-12-10-infographic-map-area-not-people)
+- [分級決定結論：同一份空污資料為什麼一邊黃一邊紫](/posts/design/2026-12-10-infographic-map-classification-breaks)
+- [誤差線為什麼常被讀錯](/posts/design/2026-12-10-infographic-error-bars-misread)
+- [把機率畫成可以數的東西](/posts/design/2026-12-10-infographic-countable-probability)
+- 延伸：Monmonier《How to Lie with Maps》、Spiegelhalter、颶風錐與颱風潛勢圖、[Our World in Data](/posts/design/2026-12-10-infographic-our-world-in-data)
 
 ### 五、概念圖、圖示、插畫
 
@@ -131,7 +131,7 @@ draft: false
 - 懶人包與多格畫面怎麼排
 - 捲動、點擊，還是一張靜態圖
 - 解說影片的畫面
-- 延伸：Segel & Heer 的資料故事七種結構、McCloud《Understanding Comics》、2014 服貿懶人包、簡訊設計與志祺七七、Mayer《Multimedia Learning》、Rosling、Kurzgesagt、3Blue1Brown
+- 延伸：Segel & Heer 的資料故事七種結構、McCloud《Understanding Comics》、2014 服貿懶人包、[簡訊設計與志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77)、Mayer《Multimedia Learning》、Rosling、[Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt)、[3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim)
 
 ### 七、讀者條件與工作流程
 
@@ -139,7 +139,7 @@ draft: false
 
 - 手機與中文：字級、版面、排版
 - 資訊設計工作室與編輯部怎麼做一張圖
-- 延伸：Lupton《Thinking with Type》、《字型散步 Next》、日本図解書、RE:LAB、報導者、SCMP、Beck 地鐵圖、資料視覺化宣言怎麼讀
+- 延伸：Lupton《Thinking with Type》、《字型散步 Next》、日本図解書、[RE:LAB](/posts/design/2026-12-10-infographic-relab)、[報導者](/posts/design/2026-12-10-infographic-twreporter)、[SCMP](/posts/design/2026-12-10-infographic-scmp-graphics)、Beck 地鐵圖、資料視覺化宣言怎麼讀
 
 ### 八、做成 agent skill
 
@@ -151,7 +151,7 @@ draft: false
 - 把設計判斷拆成四種：腳本、知識、範例、人
 - 先發散，再收斂
 - 本站個案：關卡全過，成品卻輸了
-- 延伸：Mackinlay 1986 APT、Wilke《Fundamentals of Data Visualization》、Datawrapper 與 Flourish、消失的圖表團隊
+- 延伸：Mackinlay 1986 APT、Wilke《Fundamentals of Data Visualization》、[Datawrapper 與 Flourish](/posts/design/2026-12-10-infographic-datawrapper-flourish)、[消失的圖表團隊](/posts/design/2026-12-10-infographic-disappearing-graphics-teams)
 
 ## 五種篇目怎麼讀
 
@@ -165,7 +165,7 @@ draft: false
 | 經典導讀 | 16 | 一件作品、文章、影片或產品當時做了什麼，後來怎麼被傳，證據怎麼修正它 |
 | 組織篇 | 12 | 一個團隊公開的流程與檢查點，你能搬走哪一張檢查表 |
 
-時間少的話，先讀前五篇：這篇總覽、[被點開、被記住、被看懂是三件事](/posts/design/2026-12-10-infographic-click-remember-understand)、Borkin、Kosara & Haroz，以及「先寫讀者要做的判斷，再選形式」。讀完這幾篇之後，各段可以各自跳讀。
+時間少的話，先讀前五篇：這篇總覽、[被點開、被記住、被看懂是三件事](/posts/design/2026-12-10-infographic-click-remember-understand)、[Borkin](/posts/design/2026-12-10-infographic-borkin-memorability)、[Kosara & Haroz](/posts/design/2026-12-10-infographic-kosara-haroz-replication)，以及〈[先寫讀者要做的判斷，再選形式](/posts/design/2026-12-10-infographic-task-before-form)〉。讀完這幾篇之後，各段可以各自跳讀。
 
 ## 證據的三種標示
 

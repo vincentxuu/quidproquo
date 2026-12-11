@@ -1,0 +1,294 @@
+
+- Flourish Assistant: AI Help For Data Visualization | Flourish
+- 
+- 
+- 
+
+- Product
+Create
+
+- 
+
+Data visualization
+Create interactive charts and maps using no-code templates
+
+- 
+
+Flourish stories
+Build multi-step explainers with charts and captions
+
+- 
+
+Interactive content
+Visualize text, images and audio with interactive templates
+
+AI-powered
+
+- 
+
+Flourish Assistant
+Refine your charts faster with AI guidance
+
+- 
+
+Flourish Connector
+Connect Flourish to MCP-compatible AI tools
+
+- Examples
+
+- Solutions
+Industry
+
+- Financial services
+
+- Professional services
+
+- Newsrooms
+
+- Marketing
+
+- Nonprofits
+
+- Government
+
+- Education
+
+Use cases
+
+- Elections and polling
+
+- Sports and competitions
+
+- Maps
+
+- Survey responses
+
+- Scrollytelling
+
+- AI-powered workflows
+
+- Case studies
+
+Case studies
+
+- How teams tell data stories → Discover how organizations, agencies and newsrooms use Flourish
+
+- Resources
+
+- Master data storytelling → Build stronger data communication skills with our 5-step framework
+
+Get started
+
+- Master data storytelling
+
+- Help center
+
+- Chart guides
+
+- Webinars
+
+- Training
+
+- Flourish for developers
+
+Explore
+
+- Blog
+
+- What's new
+
+- Experts network
+
+- Datasets
+
+- Accessibility
+
+- Pricing
+Log in Sign up
+
+# Flourish Assistant
+
+## AI-powered guidance to help you refine your visualizations as you create – in plain language, with every change in your control.
+Try it now
+
+Available on all plans. Learn more →
+
+## Data visualization, refined with AI
+Go from good chart to a great story in a few prompts. Ask for edits, a final check, or a clearer way to tell the story. Flourish Assistant helps you refine the details, sharpen the message, and stay in control of every change.
+
+## Stay in control
+Your data, your judgment and your final chart stay in your hands. The Assistant shows you every change it suggests, and every edit is something you can see and undo.
+
+## Make edits faster
+Skip the settings search. Ask the Assistant to handle styling, layout and polish, and get to a finished chart faster.
+
+## Bring in best practice
+Find ways to highlight what matters, sharpen the story and improve clarity — with every suggestion grounded in data visualization best practice.
+
+## See what the Assistant can do
+Pick a prompt and watch it transform the chart
+
+ Assistant Replay
+ Try asking:
+
+Send
+
+## For every skill level. For every team.
+
+#### For those getting started
+Create clearer charts while you learn. The Assistant helps you apply good data visualization practice as you go.
+
+#### For data professionals
+Describe the change, see it applied. Refinements done in minutes, without compromising your output.
+
+#### For data teams
+Help everyone create clearer, on-brand charts — and make consistent quality the standard.
+
+## What you get with the Assistant
+
+#### Built-in guidance
+Improvements surface as you work, in fewer steps.
+
+#### Brand kit respected
+Your brand colors, fonts and styles are applied by default.
+
+#### Easy to undo
+Every change is fully reversible — undo and try another direction.
+
+#### Powered by Claude
+Built on Claude to support plain-language editing.
+
+## Get started
+Explore prompts, guides, and support to help you make the most of Flourish Assistant
+
+## 5 prompts for better charts
+Copy and adapt these prompts to clean up your charts, highlight key insights, and work faster
+Read the guide →
+
+## Help and troubleshooting
+Technical docs, setup guides and answers to common questions
+Visit the help center →
+
+## Frequently asked questions
+What can the Assistant do?The AI-powered Assistant helps you edit Flourish visualizations using plain-language prompts. You can ask it to make styling changes, update titles or labels, add sources, adjust layout settings, check accessibility, and suggest ways to improve your visualization.
+
+For example, you could ask it to “make the bars blue”, “remove the legend”, or “improve contrast”. The AI-powered Assistant applies changes directly to your visualization settings, so you can see what changed and undo it if needed.
+
+How do I access the Assistant?To access the Assistant, choose a template from the Flourish template chooser and open it in the editor. You’ll see the Assistant panel there.
+
+If you’re part of a company account, your admin may need to enable AI-powered features for your organization first. You also won’t see the Assistant if AI-powered features are disabled at either the account or company level.
+
+Please note that custom templates don’t have Assistant support yet.
+
+Is any personal data shared with AI providers?No customer data is retained by AI providers. The Assistant uses AI to understand your request and apply changes in the Flourish editor, with processing handled through Canva's infrastructure and zero data retention at the provider level.
+
+Are there usage limits tied to a plan?Yes. Assistant usage is based on credits, and the limit depends on your Flourish plan.
+
+Free plans include a starter use limit, Presenter plans include a standard use limit, Publisher plans include an extended use limit, and Enterprise plans include a maximum use limit. If you’re close to running out of credits, Flourish will let you know in the Assistant panel.
+
+Which AI model powers the Flourish Assistant?The Assistant is powered by Claude Haiku.
+
+## Try the Assistant today
+
+### Explore and explain your data with stunning visualizations and stories. Publish, present or download. No need to code or install software.
+Get started now
+
+#### Company
+
+- About us
+
+- Careers
+
+- Security
+
+- Pricing
+
+- Terms
+
+- Privacy policy
+
+- FAQs
+
+#### Product
+
+- Data visualization
+
+- Flourish stories
+
+- Interactive content
+
+- Flourish Assistant
+
+- Flourish Connector
+
+- Powerpoint
+
+#### Explore
+
+- Examples
+
+- Elections & polls
+
+- Sports & competitions
+
+- Interactive maps
+
+- Survey responses
+
+- Scrollytelling
+
+- Chart guides
+
+- AI-powered workflows
+
+- Blog
+
+#### Solutions
+
+- Financial services
+
+- Professional services
+
+- Newsrooms
+
+- Marketing
+
+- Nonprofits
+
+- Government
+
+- Education
+
+- Case studies
+
+#### Resources
+
+- Master data storytelling
+
+- What's new
+
+- Help docs
+
+- Training
+
+- Webinars
+
+- Datasets
+
+- Accessibility
+
+- Experts network
+
+- For developers
+
+#### Flourish
+Flourish is a registered trademark of Canva UK Operations Ltd, UK
+company 08825531
+33 Hoxton Square
+London N1 6NN
+
+#### Stay in touch
+Subscribe to our newsletter
+
+© 2026 Flourish, a Canva UK Operations Limited brand. All rights reserved.
+

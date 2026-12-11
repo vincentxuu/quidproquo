@@ -1,0 +1,168 @@
+
+- Big news: Two new ways to tell better stories with your data 🎉 | Flourish
+- 
+- 
+- Data visualization and storytelling
+
+Log in Sign up
+
+Sign up
+
+# Big news: Two new ways to tell better stories with your data 🎉
+
+## Introducing ‘Start with data’ and a refreshed Flourish app in Canva
+Posted on 11 April 2025 by Flourish team
+
+Ever since joining the Canva family back in 2022, we’ve been on a mission to empower everyone to tell better stories with data. Every day, seeing people around the world use our platform to turn data into a meaningful story – that informs, persuades, and connects – is what motivates us to keep building and improving.
+But we also know that working with data isn’t always simple. For many, it feels intimidating, time-consuming, or just a little out of reach. That’s why, as part of this year’s Canva Create, we’re launching two exciting updates designed to make data storytelling faster, easier, and more intuitive for everyone:
+
+- Start with data – the quickest way to go from data to story and get started in Flourish
+
+- A refreshed Flourish app inside Canva – now with smoother, more powerful access to beautiful, interactive charts right where you design
+
+## Start with data: your story, just a few clicks away
+Until now, creating charts in Flourish meant choosing a template first, then uploading your data to see how it fits. For experienced users, that worked just fine, but for many others – especially those new to data visualization – it can feel like a bit of a guessing game. “Is this the right chart type?”, “Does my data need reformatting?”, “Where do I even begin?”.
+That’s where Start with data comes in.
+From today, all you need to do is upload your dataset. Flourish will do the rest – using data pattern matching and scoring algorithms to analyze your data and suggest suitable chart types that fit its structure. It even handles some of the behind-the-scenes prep to make sure the templates work for your dataset – so you spend less time guessing, more time creating.
+
+### What this means for you:
+
+- No need to know the “right” chart type before you start
+
+- Basic data formatting happens automatically
+
+- Preview suggested charts instantly
+
+- Go from spreadsheet to shareable visualization in just a few clicks
+
+- Custom branding applies automatically on business plans
+Whether you’re a marketer, analyst, educator, or a journalist on a tight deadline, Start with data helps you skip the hard part and jump straight to the magic. It’s currently in Beta, with more templates on the way – so this is just the beginning. Want to see what it can do? Give it a go and let us know what you think, or dive into our help guide to learn more.
+Get started now
+
+## A smoother Flourish experience inside Canva
+We’ve also given the Flourish app in Canva a major glow up to make your experience simpler, faster, and more powerful. Available on Presenter plans and above, the app gives you a quicker access to your projects, right when you need them.
+So whether you’re building a presentation, crafting a report, or designing a social post, you can easily bring data to life with interactive Flourish visualizations, all without breaking your Canva workflow.
+
+### What’s new:
+
+- One simple login: Log into Flourish using your Canva account – no extra steps, no hassle
+
+- Discover more, faster: Jump into templates or revisit past projects in just a few clicks
+
+- Stress-free editing: Make changes without the fear of losing work or making accidental edits
+
+## What’s next
+These updates are just the beginning. They’re part of a bigger mission: to make data storytelling more accessible, more intuitive, and empowering for everyone.
+Because we believe that anyone - no matter the background - should be able to transform raw data into a beautiful, clear and compelling. So whether you’re simply exploring or racing toward a deadline, Flourish and Canva are here to help you start – and finish – with confidence.
+Get started now
+
+https://public.flourish.studio/visualisation/20696883/visualisation.json?ref=embed-script
+
+### Enjoyed this blog post? Get the newsletter!
+
+By clicking "Subscribe", you agree to receive news and updates about Flourish products and services (unsubscribe any time). Read our Privacy Policy. Newsletter powered by Mailchimp (privacy).
+
+Next Eurovision through the years: a charted history of music’s biggest contest
+ PreviousLinear vs logarithmic: choosing the right scale for your story
+
+≪ Blog home 
+
+#### Company
+
+- About us
+
+- Careers
+
+- Security
+
+- Pricing
+
+- Terms
+
+- Privacy policy
+
+- FAQs
+
+#### Product
+
+- Data visualization
+
+- Flourish stories
+
+- Interactive content
+
+- Flourish Assistant
+
+- Flourish Connector
+
+- Powerpoint
+
+#### Explore
+
+- Examples
+
+- Elections & polls
+
+- Sports & competitions
+
+- Interactive maps
+
+- Survey responses
+
+- Scrollytelling
+
+- Chart guides
+
+- AI-powered workflows
+
+- Blog
+
+#### Solutions
+
+- Financial services
+
+- Professional services
+
+- Newsrooms
+
+- Marketing
+
+- Nonprofits
+
+- Government
+
+- Education
+
+- Case studies
+
+#### Resources
+
+- Master data storytelling
+
+- What's new
+
+- Help docs
+
+- Training
+
+- Webinars
+
+- Datasets
+
+- Accessibility
+
+- Experts network
+
+- For developers
+
+#### Flourish
+Flourish is a registered trademark of Canva UK Operations Ltd, UK
+company 08825531
+33 Hoxton Square
+London N1 6NN
+
+#### Stay in touch
+Subscribe to our newsletter
+
+© 2026 Flourish, a Canva UK Operations Limited brand. All rights reserved.
+

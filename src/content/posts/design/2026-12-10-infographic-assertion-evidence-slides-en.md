@@ -85,7 +85,7 @@ Here is the evidence turned into revision steps, each tagged with how strong its
 2. **Find every bullet you would read aloud, and delete it or cut it to a three-to-five-word keyword.** (Several studies agree: long text identical to the narration hurts understanding; short keywords are mostly harmless.) The test is simple: rehearse once in front of the slides, and any sentence you say that matches the screen word for word is a line to change.
 3. **Make the visual evidence, not decoration.** (Good visuals were present in every condition that did well; one of the two explanations the 2012 authors offered is that the control group had equally good visuals.) Ask of each visual: without the title, would it lead someone to the title's claim? Replace layout-filling illustrations with visuals that show a mechanism, data or a comparison. If you cannot make one for a slide, keep text there; do not force a picture in.
 4. **Put the numbers you want remembered on the screen.** (In the 2011 experiment, numbers written only on the bullet slides were remembered better by the bullet group.) Assertion–evidence does not mean removing every word.
-5. **If the deck will be forwarded and read without a speaker, write a separate document.** (All three experiments had narration; nobody has measured what happens without a speaker.) What goes wrong when slides replace written reports is covered in this series' "Does PowerPoint Make Us Stupid?"
+5. **If the deck will be forwarded and read without a speaker, write a separate document.** (All three experiments had narration; nobody has measured what happens without a speaker.) What goes wrong when slides replace written reports is covered in this series' "[Does PowerPoint Make Us Stupid?](/posts/design/2026-12-10-infographic-tufte-powerpoint-columbia-en)"
 
 If you only have time for one thing, do step 3. Of the three changes, "the visual proves the title" is the one most consistently present when results were good.
 
@@ -94,7 +94,7 @@ If you only have time for one thing, do step 3. Of the three changes, "the visua
 | Claim | Evidence |
 |---|---|
 | The assertion–evidence package is easier to understand than the default layout | Experiments, but only by its advocates, one MRI topic, engineering students, recorded narration; one large effect out of three, the other two non-significant or partly significant |
-| A sentence title on its own helps | Never isolated in slide research; for research on data-chart titles, see "Should a Chart Title State the Conclusion?" in this series |
+| A sentence title on its own helps | Never isolated in slide research; for research on data-chart titles, see "[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)" in this series |
 | Every slide needs a visual | The advocates' rule; the critic sees no need. When the control slides had equally good visuals, the gap was not significant |
 | Bullets are always bad | Too simple. Long text that repeats the narration hurts; short keywords are mostly harmless; numbers on screen are easier to remember |
 | Switching to PowerPoint makes students learn more or less | A 48-study meta-analysis: no effect on average |

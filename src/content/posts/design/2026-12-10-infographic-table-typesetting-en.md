@@ -20,7 +20,7 @@ The paper contains no experiments, though. A figure caption credits the guidelin
 
 This post matches each guideline against the experiments that exist. It also adds zebra striping, which the ten rules never mention but which is argued about more than anything else in table design. The short version: right alignment and tabular figures have a clear mechanical rationale, backed by a single small experiment. Zebra stripes have five studies, and the outcome depends on what the reader is doing. On phones, the evidence runs against the instinct to add white space. At the end there is CSS you can paste and a before/after markdown table.
 
-Whether the same numbers should be a chart or a table is covered in "When to Use a Table Instead of a Chart" in this series; what follows assumes you have already decided on a table.
+Whether the same numbers should be a chart or a table is covered in "[When to Use a Table Instead of a Chart](/posts/design/2026-12-10-infographic-when-to-use-tables-en)" in this series; what follows assumes you have already decided on a table.
 
 ## The ten guidelines against the evidence
 
@@ -259,7 +259,7 @@ Questions 1 and 2 are about right alignment and tabular figures, which are the c
 
 </details>
 
-This post is part of the [Infographic Design series](/posts/design/2026-12-10-infographic-design-series-intro-en). For choosing between a table and a chart, see the previous post, "When to use a table instead of a chart".
+This post is part of the [Infographic Design series](/posts/design/2026-12-10-infographic-design-series-intro-en). For choosing between a table and a chart, see the previous post, "[When to use a table instead of a chart](/posts/design/2026-12-10-infographic-when-to-use-tables-en)".
 
 ## References
 

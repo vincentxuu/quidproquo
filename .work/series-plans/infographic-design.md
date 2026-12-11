@@ -665,7 +665,7 @@ Order 35：Alan Smith《How Charts Work》（書籍）
 ```
 Order 39：FT Visual & Data（組織）
   聚焦問題：Chart Doctor 與 Visual Vocabulary 怎麼用在日常？
-  講：公開規範、Chart Doctor 專欄、開源 repo；哪些規則有證據（接 26）
+  講：公開規範、Chart Doctor 專欄、開源 repo；哪些規則有證據（接 37〈編輯部的規則，哪些有證據〉）
   讀完後讀者能：套用 FT 的改圖步驟修一張自己的圖
   前置：37
 ```
