@@ -18,7 +18,7 @@ Say you need to show six models' scores on four benchmarks. The reflex is a grou
 
 That doesn't make tables better. If you want readers to see that "the new model beats the old one on every benchmark," a table makes them subtract cell by cell, while a chart shows it at once. Tables and charts are good at different things. The trouble is that people who make graphics often treat "I have numbers" as "I need a chart."
 
-An earlier post in this series, "[Write Down the Reader's Judgment Before Choosing a Form,](/posts/design/2026-12-10-infographic-task-before-form-en)" argued that you should first write down what judgment the reader has to make, then pick the form. One option is not to draw a chart at all. Which judgments does a table handle better? What does the research say? And one paper on this is routinely misquoted.
+An earlier post in this series, "[Write Down the Reader's Judgment Before Choosing a Form](/posts/design/2026-12-10-infographic-task-before-form-en)," argued that you should first write down what judgment the reader has to make, then pick the form. One option is not to draw a chart at all. Which judgments does a table handle better? What does the research say? And one paper on this is routinely misquoted.
 
 ## Three questions: table, chart, or both
 

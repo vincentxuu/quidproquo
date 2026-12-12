@@ -14,7 +14,7 @@ description: "Which research measures correspond to the four goals of an infogra
 
 > :globe: [中文版](/posts/design/2026-12-10-infographic-click-remember-understand)
 
-Early in the 2020 pandemic, Taiwan's Ministry of Health and Welfare posted many COVID messages on Facebook with pictures of a Shiba Inu, and the campaign is often cited as proof that cute graphics work. A study of 925 posts from that page did find that [posts with animal images got significantly more likes than text-only posts](https://pmc.ncbi.nlm.nih.gov/articles/PMC8127018/). The same table shows no difference in shares between formats, and the data say nothing about whether readers understood more or washed their hands more.
+Early in the 2020 pandemic, Taiwan's Ministry of Health and Welfare posted many [COVID messages on Facebook with pictures of a Shiba Inu](/posts/design/2026-12-10-infographic-taiwan-2020-pandemic-graphics-en), and the campaign is often cited as proof that cute graphics work. A study of 925 posts from that page did find that [posts with animal images got significantly more likes than text-only posts](https://pmc.ncbi.nlm.nih.gov/articles/PMC8127018/). The same table shows no difference in shares between formats, and the data say nothing about whether readers understood more or washed their hands more.
 
 Now a different scene. A US health system randomised 22,233 patients into three groups: a video recorded by their physician, a flu vaccine infographic, or usual care. Between the infographic and usual-care groups, [vaccination rates were 47.5% versus 46.9%](https://pmc.ncbi.nlm.nih.gov/articles/PMC12351418/), no statistically significant difference.
 

@@ -20,7 +20,7 @@ One experiment tested exactly that. Researchers made three versions of the same 
 
 By the end you will have an order of operations: pick one point, gray everything, color only that point and write one annotation, and decide what to delete last.
 
-It follows "[Write down the reader's judgment before choosing a form](/posts/design/2026-12-10-infographic-task-before-form-en)" in this series: once the form is chosen, the next job is getting readers to look at the right place first. If you haven't decided whether the chart should get clicked, remembered, or understood, read [Clicked, Remembered, Understood Are Three Different Goals](/posts/design/2026-12-10-infographic-click-remember-understand-en) first.
+It follows "[Write Down the Reader's Judgment Before Choosing a Form](/posts/design/2026-12-10-infographic-task-before-form-en)" in this series: once the form is chosen, the next job is getting readers to look at the right place first. If you haven't decided whether the chart should get clicked, remembered, or understood, read [Clicked, Remembered, Understood Are Three Different Goals](/posts/design/2026-12-10-infographic-click-remember-understand-en) first.
 
 ## Where the declutter advice comes from
 

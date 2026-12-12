@@ -302,3 +302,35 @@ zh＋en 各一：order 4、5、15、19、23、24、30、31；只改 zh：order 2
 - 舊篇指向第四批：10 處（click-remember→boxes、datawrapper→design-tool-ai、disappearing→ai-infographic-errors、cleveland→mackinlay、kosara→bateman、scmp→icons、newsroom-rules→boxes、3blue1brown→ai-infographic-errors、our-world-in-data→ai-infographic-errors、borkin→bateman）
 - 總覽：第四批 19 篇全部連上（zh、en 各 19 條，含補列的 Larkin 導讀）
 - 舊篇之間（順帶）：click-remember 規劃句改連結 4 條、minard→task-before-form、misleading-chart-regulation zh→pie-3d-area；en 版缺、zh 版已有的 11 條補齊（borkin→kosara、countable→error-bars、pie／task／zacks→cleveland、tufte→assertion-evidence、tufte→conclusion-titles、conclusion-titles→assertion-evidence、map 兩篇互連、nyt→newsroom-rules）。補完後 zh／en 每篇的系列連結集合一致（linkdiff 0 差異）。
+
+## 第五批（2026-12-12）
+
+範圍：第五批 13 篇經典導讀彼此、以及對已上線 55 篇。方法：腳本抽出人名／研究／事件關鍵字（Tufte、挑戰者號、Robertson、Zikmund-Fisher、ISO 9186、Kurzgesagt、3Blue1Brown、OWID、Bateman、Heer、Bostock、Ajani、Kosara、Lupi、Meeks、Victor、Guo、Schneider、Lien & Wu、Shibuya、Kindersley、中村功等）在 68 篇的出現位置，逐句對照；依據以論文導讀篇、各篇 `.work/<slug>/evidence.md` 為準。本輪衝突都能由 evidence 或導讀篇裁決，沒有新增網頁抓取。
+
+### (a) 說法不一致 — 已修
+- **2014 服貿懶人包的圖文版是誰做的**：simpleinfo-shasha77 寫「網友 killbonra 的筆記圖文版」。依 taiwan-2014-explainers 與其 evidence（E3 聯合新聞網、PTT 原文轉錄）：killbonra 寫晚會筆記，QAOa 改編成 4 張圖文。改成「網友 QAOa 根據 killbonra 晚會筆記改編的圖文版」。改：simpleinfo-shasha77（zh/en）
+- **法國超市 1/17 的主詞**（冷讀抓到，屬同篇內不一致）：nutrition-front-of-pack 開頭寫「表現最好的那一種……約 1/17」，正文與 evidence E1 是四種平均 17 倍、Nutri-Score 18.6 倍。開頭改「四種標示的效果平均只剩約 1/17」。改：nutrition-front-of-pack（zh/en）
+- **旺報「500 萬」的引申**：taiwan-2014-explainers 寫「等於假設這些人全部會被取代」，evidence E17 旺報原文只說是開放產業勞動人口加總；刪掉引申。改：taiwan-2014-explainers（zh/en）
+
+核對後一致、未改：Kindersley 247／Kinneir 240 ft、三種字差不到 3%、同面積讓大寫高出至少 25%（public-symbols ↔ road-sign-typefaces）；DOT 研究的 60%／85% 門檻與 ISO 9186 的 66–67%、ANSI 85%（public-symbols ↔ icon-comprehension，是不同研究的不同門檻）；Lien & Wu 925 則、讚數有差分享數沒差、Shibuya 效果只在大學畢業率高的區域（taiwan-2020 ↔ click-remember-understand）；中村功 2007 的 74.1% 對 55%（public-symbols ↔ click-remember-understand）；Ajani 2021 去雜訊無顯著差、加聚焦才有效（dataviz-manifestos ↔ focus-over-declutter、color-decisions、ft-visual-data）；颱風潛勢圖第 70 百分位、約七成（hurricane ↔ countable-probability）；Bateman 的結論方向（explainer-video-classics ↔ bateman-useful-junk）；Tufte 的挑戰者號散佈圖只在 snow-cholera-challenger 出現，tufte-powerpoint-columbia 只談哥倫比亞號，無衝突。Guo（beck 是 Zhan Guo 2011；explainer-video-classics 是 Philip Guo 2014）、Schneider（2018 統合分析 vs 2023 白板實驗）、Brehmer（2019 範圍圖 vs 2020 手機動畫）是不同論文，不是衝突。
+
+### (b) 經典篇重複別篇的實驗細節 — 已修（一句結論＋連過去）
+- public-symbols「英國路標」一節：RRL 跑道實驗的地點、247／240 英尺、25% 字高 → 一段結論（差不到 3%、研究者說沒有明顯優勢、同面積讓大寫占便宜、靠委員會不是靠實驗）＋連 road-sign-typefaces（該篇是這個實驗的導讀）。
+- public-symbols「喜歡的畫面，跟看完會做的事」：中村功 2007 的 8 種畫面、347 人、74.1%／55.0% → 一句結論＋連 click-remember-understand（第一批已講過這個實驗）。
+- 邊界未改：taiwan-2020-pandemic-graphics 的 Lien & Wu、Shibuya 細節——它是這兩份研究的導讀本家，click-remember-understand 只引結論，方向正確。
+
+### (c) 未寫篇寫成已發佈／規劃句 — 已修
+- countable-probability：「系列之後會有一篇〈颶風錐與颱風潛勢圖〉專門談」（en：A later post in this series… will cover）→ 已上線，改成連結（zh/en）。
+- 第五批 13 篇 grep「系列之後／後面會／這篇先／later in this series／will cover」：無指向未寫篇（書籍導讀）的句子。public-symbols「後面會用到」指的是同篇後文，保留。冷讀改稿時順帶把 taiwan-2014 的「這篇是系列裡的台灣經典導讀」「把這件事放回系列的問題」改掉。
+
+### (d) 篇名與實際 title 不符 — 已修
+- 腳本比對全系列 68 篇 zh／en 所有 `〈[篇名](連結)〉`、`"[Title](link)"`：zh 0 處不符；en 14 處，全是大小寫、引號（'Research Shows'、'Position Beats Angle'、'Useful Junk?' 應為雙引號）、`\"` 跳脫或逗號被包進連結文字。改：annotation-legends-en（2）、borkin-memorability-en、scmp-graphics-en、larkin-simon-diagrams-en、road-sign-typefaces-en、explainer-video-classics-en、pie-3d-area-en、task-before-form-en、zacks-tversky-bars-lines-en、focus-over-declutter-en、table-typesetting-en、error-bars-misread-en、when-to-use-tables-en。修完複跑 0 處。
+
+### 冷讀改稿（步驟 0，記錄在各篇 .work/reviews）
+- hurricane-cone-typhoon 8 處、nutrition-front-of-pack 9 處、taiwan-2014-explainers 8 處（zh；en 同步，個別原句自然的不動）。
+
+### 補連結數（每處中英各一，以「處」計一組）
+- 第五批內：2 處（public-symbols → road-sign-typefaces；public-symbols → click-remember-understand，取代刪掉的實驗細節）。其餘第五批提到的同系列篇名，原稿第一次出現處都已有連結；腳本複查 13 篇×2 語言，無未連結的篇名或主題關鍵字。
+- 舊篇指向第五批：6 處（countable-probability → hurricane-cone-typhoon；click-remember-understand → taiwan-2020-pandemic-graphics；task-before-form → dataviz-manifestos；icon-comprehension → public-symbols；segel-heer-narrative → rosling-bubbles；simpleinfo-shasha77 → taiwan-2014-explainers）
+- 總覽：第五批 13 篇全部連上（zh、en 各 13 條，延伸清單第四、五、六、七段；原本沒列的 Snow、公共圖記號、營養標示、檢驗報告與登機證、解說影片經典、路標字體 6 篇依規劃表 order 補進所屬段落）。另外「做懶人包與影片」路線補 3 條（服貿、簡訊設計、2020 防疫圖卡）、偏誤段補 3 條（颶風預報圖、路標字體、倫敦地鐵圖）。
+- 補完後 zh／en 每篇的系列連結集合一致（linkdiff 0 差異）；`\[〈\[` 0 處。

@@ -259,7 +259,7 @@ Questions 1 and 2 are about right alignment and tabular figures, which are the c
 
 </details>
 
-This post is part of the [Infographic Design series](/posts/design/2026-12-10-infographic-design-series-intro-en). For choosing between a table and a chart, see the previous post, "[When to use a table instead of a chart](/posts/design/2026-12-10-infographic-when-to-use-tables-en)".
+This post is part of the [Infographic Design series](/posts/design/2026-12-10-infographic-design-series-intro-en). For choosing between a table and a chart, see the previous post, "[When to Use a Table Instead of a Chart](/posts/design/2026-12-10-infographic-when-to-use-tables-en)".
 
 ## References
 

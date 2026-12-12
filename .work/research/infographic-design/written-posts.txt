@@ -53,3 +53,16 @@
 110|2026-12-10-infographic-four-kinds-of-judgment|把設計判斷拆成四種：腳本、知識、範例、人——哪些交給 lint、哪些查準則、哪些看範例、哪些只能人來挑
 111|2026-12-10-infographic-diverge-then-converge|先發散，再收斂：AI 一次只出一張圖就精修為什麼常做不好，與沿維度出小稿的做法
 112|2026-12-10-infographic-site-case-gates-passed|關卡全過，成品卻輸了：本站資訊圖表 skill 四輪盲選的關卡、畫法與參考
+48|2026-12-10-infographic-hurricane-cone-typhoon|颶風錐與颱風潛勢圖：二十年被讀錯的官方圖
+57|2026-12-10-infographic-snow-cholera-challenger|「一張圖救了倫敦」是真的嗎：Snow 霍亂地圖、挑戰者號散佈圖，與圖在決策裡真正的位置
+63|2026-12-10-infographic-public-symbols|公共圖記號是誰發明、怎麼選出來的：1964 東京的說法、非常口的煙霧實驗、美國 DOT 符號與台灣 CNS 16282
+68|2026-12-10-infographic-taiwan-2020-pandemic-graphics|總柴與口罩地圖有效嗎：2020 年台灣防疫圖卡的讚數、分享數、搶購量與理解，各有什麼證據
+69|2026-12-10-infographic-korea-routes-health-code|公開資訊什麼時候會變成指認：韓國確診者動線、改成地點清單的 2020 年指引，與中國健康碼紅碼事件
+71|2026-12-10-infographic-nutrition-front-of-pack|營養標示改版後，消費者比較懂嗎：1994 年 Nutrition Facts、包裝正面標示，與超市裡只剩 1/17 的效果
+72|2026-12-10-infographic-lab-reports-boarding-passes|檢驗報告與登機證怎麼畫：得獎重設計沒測過，數線加參考點有三個實驗
+77|2026-12-10-infographic-taiwan-2014-explainers|「懶人包」怎麼變成政治文體：2014 服貿懶人包的來源、兩方版本，與讀者點名的三個缺口
+83|2026-12-10-infographic-explainer-video-classics|解說影片好看就學得到嗎：Powers of Ten、RSA 白板動畫、Khan 手寫與 Veritasium 先講錯再更正
+85|2026-12-10-infographic-rosling-bubbles|Rosling 的動畫氣泡圖，觀眾看懂了嗎：TED 2006 演講、Robertson 2008 實驗與 2025 年資料影片重測
+91|2026-12-10-infographic-road-sign-typefaces|路標換字體會比較好讀嗎：英國 Transport 的跑道實驗，與美國 Clearview 的核准、撤銷、恢復和終止
+100|2026-12-10-infographic-beck-tube-map|Beck 地鐵圖：喜歡的圖不等於好用的圖——倫敦 18,894 筆旅次、專家評分實驗，與紐約、首爾、香港、台北的改版
+101|2026-12-10-infographic-dataviz-manifestos|資料視覺化宣言怎麼讀：Meeks 三波說、Lupi〈Data Humanism〉、Victor〈Explorable Explanations〉，與兩個互動解說實驗

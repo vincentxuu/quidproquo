@@ -46,7 +46,7 @@ description: "導讀 Segel 與 Heer 的〈Narrative Visualization: Telling Stori
 | 類型 | 畫面數 | 順序 | 論文的例子或說明 |
 |---|---|---|---|
 | 雜誌式（magazine style） | 一個 | 跟著文章 | 一張圖嵌在文章裡；靜態圖最常見的形式 |
-| 註解圖（annotated chart） | 一個 | 由註解引導 | 一張圖直接標出重點，例如 Gapminder 每張投影片裡的圖 |
+| 註解圖（annotated chart） | 一個 | 由註解引導 | 一張圖直接標出重點，例如 [Gapminder](/posts/design/2026-12-10-infographic-rosling-bubbles) 每張投影片裡的圖 |
 | 分區海報（partitioned poster） | 多個、同時出現 | 鬆散 | 紐約時報 Barry Bonds 全壘打那張：大圖、插圖、一排小圖各講一段 |
 | 流程圖（flow chart） | 多個、同時出現 | 用箭頭或色帶指路 | Bonds 那張也用了：陰影路徑把視線從主圖帶到插圖 |
 | 連環漫畫（comic strip） | 多個 | 嚴格線性 | 一格接一格 |
