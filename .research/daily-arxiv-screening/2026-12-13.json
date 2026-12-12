@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-13",
+  "status": "published",
+  "selectedCount": 2,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.MA /new batch Fri 2026-12-11 (same batch as 12-12 digest; Saturday has no new announcement; cs.CL /new not scanned)",
+    "layerB": [
+      "HF Daily Papers API (first page)",
+      "OpenAlex via paper_lookup (Semantic Scholar not queried)"
+    ],
+    "layerC": "lookback from 2026-12-12 only, 3 watch candidates re-entered"
+  },
+  "generatedAt": "2026-12-12T19:30:00Z",
+  "toolDegradation": [
+    "Groundlane web_fetch worked; web_search Q1-Q3 not run",
+    "titles from export.arxiv.org API (first ~34 of 100 entries parsed)",
+    "Semantic Scholar replaced by OpenAlex through paper_lookup",
+    "cs.CL /new skipped; full 14-day Layer C skipped"
+  ],
+  "candidates": [
+    {
+      "arxivId": "2612.17171",
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+      "decision": "selected",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "institution": "MIT; Stanford; University of Chicago",
+      "communitySignals": [],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec.3 method; Sec.4.2 main results Table 1; Sec.4.3 ablation Table 2, Fig.6; Limitations"
+      ],
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "medium",
+      "presentation": "clear",
+      "primaryLimitation": "needs environment restorable from logged prefix; 4 interactive benchmarks only",
+      "hiddenAssumption": "failure-state ranking from few repeated runs reflects real failure causes",
+      "hiddenAssumptionImpact": "paired test still valid but proposer gets weaker cases",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "reason": "入選：驗收證據改成狀態層級成對對照，直接影響自動改 harness 的流程"
+    },
+    {
+      "arxivId": "2612.17231",
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "decision": "selected",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "institution": "IIIT Hyderabad (course final report)",
+      "communitySignals": [],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Abstract; Sec.5.3 cost/failure cases; Sec.7 conclusion; App.H configs. Results tables not fully read"
+      ],
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "partial-artifacts",
+      "editorialConfidence": "low",
+      "presentation": "mixed",
+      "primaryLimitation": "per-benchmark tuned settings; reviewer still edits correct plans",
+      "hiddenAssumption": "Reinforced Agent baseline numbers comparable under same setup",
+      "hiddenAssumptionImpact": "9.5x call reduction holds; parity claim weakens",
+      "relevance": "direct",
+      "novelty": "application-rewrite",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "reason": "入選：與 ASSAY 形成兩層驗證角度；證據僅有條件通過，文章已降低語氣"
+    },
+    {
+      "arxivId": "2612.17228",
+      "title": "AgentOpt v0.2 Technical Report",
+      "decision": "watch",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "reason": "軟體技術報告，Pareto 搜尋的成果來自配套研究；本篇多為使用說明，方法證據不在本文，今日重要性低於入選兩篇",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "offline replay matrices represent live workloads",
+      "hiddenAssumptionImpact": "precision 82-100% at 30% cost may not transfer"
+    },
+    {
+      "arxivId": "2612.17319",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "decision": "rejected",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "reason": "僅讀標題，屬推理模型訓練方法，與 Agent 建構距離較遠，未與入選兩篇的正文證據比較",
+      "rejectionCategory": "off-topic"
+    },
+    {
+      "arxivId": "2612.15592",
+      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "decision": "rejected",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "reason": "12-12 已列 watch；本輪無新信號，評測仍是作者自建的模擬工具 ScopeBench，今日重要性低於入選兩篇",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.08451",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "decision": "rejected",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "source": [
+        "layerB",
+        "layerC"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 8,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "communitySignals": [
+        "HF Daily Papers 2 upvotes",
+        "repo 1 star"
+      ],
+      "reason": "12-12 已列 watch；本輪仍僅讀摘要，成本節省限於 GUI／文件基準，且已超過 7 天衰減",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.14114",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "decision": "rejected",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "source": [
+        "layerB",
+        "layerC"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 4,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "communitySignals": [
+        "HF Daily Papers 1 upvote",
+        "repo 2 stars"
+      ],
+      "reason": "12-12 已列 watch；Qwen API-Bank +4.61pp 屬訓練方法，與入選兩篇的驗證主題相比今日重要性較低",
+      "rejectionCategory": "stronger-competitor"
+    }
+  ]
+}
