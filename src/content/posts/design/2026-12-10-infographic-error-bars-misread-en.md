@@ -179,7 +179,7 @@ Take a recent chart of yours that has error bars and work through it in order:
 6. **Do not make readers judge significance from overlap.** If the conclusion depends on whether there is a difference, put the difference and its p-value or confidence interval in a sentence just below the title.
 7. **Test one question on someone who has not seen the chart.** Ask: "If you pick one person from group B at random, how likely are they to do better than someone from group A?" If the answer is clearly too high, your chart is making the effect look more reliable than it is.
 
-For where to place captions and labels and how to keep them close to the data, see [Where the Words Go: Direct Labels, Legends, Leader Lines and How Much to Annotate](/posts/design/2026-12-10-infographic-annotation-legends-en). To let readers literally count chances, another post in this series, "[Drawing probability as something you can count,](/posts/design/2026-12-10-infographic-countable-probability-en)" covers showing probability as 100 dots.
+For where to place captions and labels and how to keep them close to the data, see [Where the Words Go: Direct Labels, Legends, Leader Lines and How Much to Annotate](/posts/design/2026-12-10-infographic-annotation-legends-en). To let readers literally count chances, another post in this series, "[Drawing Probability as Something You Can Count](/posts/design/2026-12-10-infographic-countable-probability-en)," covers showing probability as 100 dots.
 
 ## Self-check
 

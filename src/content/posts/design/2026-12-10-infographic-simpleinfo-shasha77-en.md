@@ -22,7 +22,7 @@ Below is the timeline of how they moved from explainer cards to daily video, fol
 
 ## From volunteer explainers to a daily channel
 
-One common mix-up first: the explainers about the cross-strait services trade agreement that spread during the 2014 Sunflower Movement were not made by Simpleinfo, which did not exist yet. The most widely shared ones included the Citizen Awakening Alliance's "Black-box Services Trade Explainer" and an illustrated version of user killbonra's notes on the agreement. Supporters of the agreement made their own explainers as well ([United Daily News roundup, 2014-03-21](https://web.archive.org/web/20140322010850/http://udn.com/NEWS/NATIONAL/NATS6/8557380.shtml), in Chinese).
+One common mix-up first: [the explainers about the cross-strait services trade agreement](/posts/design/2026-12-10-infographic-taiwan-2014-explainers-en) that spread during the 2014 Sunflower Movement were not made by Simpleinfo, which did not exist yet. The most widely shared ones included the Citizen Awakening Alliance's "Black-box Services Trade Explainer" and an illustrated version that user QAOa adapted from user killbonra's rally notes on the agreement. Supporters of the agreement made their own explainers as well ([United Daily News roundup, 2014-03-21](https://web.archive.org/web/20140322010850/http://udn.com/NEWS/NATIONAL/NATS6/8557380.shtml), in Chinese).
 
 Their own timeline, from public interviews and their own accounts:
 

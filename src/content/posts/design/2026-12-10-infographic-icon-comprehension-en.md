@@ -62,7 +62,7 @@ A manual is also different from a single icon. It is a sequence of steps, each p
 
 ## How ISO 9186-1 tests icons
 
-To find out whether an icon works on its own, the standard method is the comprehension test in [ISO 9186-1:2014](https://www.iso.org/standard/59226.html). The standard is mainly used for public information and safety signs (airports, stations, worksites), and its procedure can be borrowed to test icons in explainers. ISO lists the 2014 edition as "to be revised", and a new draft, ISO/DIS 9186-1, is under review; what follows is the 2014 procedure.
+To find out whether an icon works on its own, the standard method is the comprehension test in [ISO 9186-1:2014](https://www.iso.org/standard/59226.html). The standard is mainly used for [public information](/posts/design/2026-12-10-infographic-public-symbols-en) and safety signs (airports, stations, worksites), and its procedure can be borrowed to test icons in explainers. ISO lists the 2014 edition as "to be revised", and a new draft, ISO/DIS 9186-1, is under review; what follows is the 2014 procedure.
 
 1. **Each person sees one variant.** If you have three drawings for the same meaning, split people into three groups, one drawing each, so nobody sees version A and then already knows the answer for version B.
 2. **Give context, not the answer.** Tell people where the symbol would appear, such as "at an airport" or "on the wall of a public building". The standard prefers a photo of the setting, provided the photo does not give away the meaning.

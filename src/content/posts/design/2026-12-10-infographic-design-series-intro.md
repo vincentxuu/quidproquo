@@ -112,7 +112,7 @@ draft: false
 - [分級決定結論：同一份空污資料為什麼一邊黃一邊紫](/posts/design/2026-12-10-infographic-map-classification-breaks)
 - [誤差線為什麼常被讀錯](/posts/design/2026-12-10-infographic-error-bars-misread)
 - [把機率畫成可以數的東西](/posts/design/2026-12-10-infographic-countable-probability)
-- 延伸：Monmonier《How to Lie with Maps》、Spiegelhalter、颶風錐與颱風潛勢圖、[Our World in Data](/posts/design/2026-12-10-infographic-our-world-in-data)
+- 延伸：Monmonier《How to Lie with Maps》、Spiegelhalter、[颶風錐與颱風潛勢圖](/posts/design/2026-12-10-infographic-hurricane-cone-typhoon)、[Our World in Data](/posts/design/2026-12-10-infographic-our-world-in-data)
 
 ### 五、概念圖、圖示、插畫
 
@@ -122,7 +122,7 @@ draft: false
 - [裝飾不是原罪：插畫放旁邊、長條不改形、圖示當資料單位](/posts/design/2026-12-10-infographic-icons-pictographs)
 - [圖示看得懂嗎：辨識度、文字標籤與理解度測試](/posts/design/2026-12-10-infographic-icon-comprehension)
 - [插畫、隱喻與主視覺](/posts/design/2026-12-10-infographic-illustration-metaphor)
-- 延伸：[Larkin & Simon 1987 談圖什麼時候比文字省力](/posts/design/2026-12-10-infographic-larkin-simon-diagrams)、Tversky《Mind in Motion》、[Bateman〈Useful Junk?〉與四次重做](/posts/design/2026-12-10-infographic-bateman-useful-junk)、Neurath 與 Isotype、McCandless 與它受到的批評、2020 防疫圖卡、韓國確診者動線與中國健康碼
+- 延伸：[Larkin & Simon 1987 談圖什麼時候比文字省力](/posts/design/2026-12-10-infographic-larkin-simon-diagrams)、Tversky《Mind in Motion》、[Bateman〈Useful Junk?〉與四次重做](/posts/design/2026-12-10-infographic-bateman-useful-junk)、[Snow 霍亂地圖與挑戰者號](/posts/design/2026-12-10-infographic-snow-cholera-challenger)、Neurath 與 Isotype、[公共圖記號是誰發明、怎麼選出來的](/posts/design/2026-12-10-infographic-public-symbols)、McCandless 與它受到的批評、[2020 防疫圖卡：總柴與口罩地圖](/posts/design/2026-12-10-infographic-taiwan-2020-pandemic-graphics)、[韓國確診者動線與中國健康碼](/posts/design/2026-12-10-infographic-korea-routes-health-code)、[營養標示與包裝正面標示](/posts/design/2026-12-10-infographic-nutrition-front-of-pack)、[檢驗報告與登機證怎麼畫](/posts/design/2026-12-10-infographic-lab-reports-boarding-passes)
 
 ### 六、一串畫面與影片
 
@@ -131,7 +131,7 @@ draft: false
 - [懶人包與多格畫面怎麼排](/posts/design/2026-12-10-infographic-explainer-panels)
 - [捲動、點擊，還是一張靜態圖](/posts/design/2026-12-10-infographic-scroll-click-static)
 - [解說影片的畫面怎麼做](/posts/design/2026-12-10-infographic-explainer-video-frames)
-- 延伸：[Segel & Heer 的資料故事七種結構](/posts/design/2026-12-10-infographic-segel-heer-narrative)、McCloud《Understanding Comics》、2014 服貿懶人包、[簡訊設計與志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77)、Mayer《Multimedia Learning》、Rosling、[Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt)、[3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim)
+- 延伸：[Segel & Heer 的資料故事七種結構](/posts/design/2026-12-10-infographic-segel-heer-narrative)、McCloud《Understanding Comics》、[2014 服貿懶人包](/posts/design/2026-12-10-infographic-taiwan-2014-explainers)、[簡訊設計與志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77)、Mayer《Multimedia Learning》、[解說影片經典：Powers of Ten、白板動畫、Khan、Veritasium](/posts/design/2026-12-10-infographic-explainer-video-classics)、[Rosling 的動畫氣泡圖](/posts/design/2026-12-10-infographic-rosling-bubbles)、[Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt)、[3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim)
 
 ### 七、讀者條件與工作流程
 
@@ -139,7 +139,7 @@ draft: false
 
 - [手機與中文版面的圖怎麼改](/posts/design/2026-12-10-infographic-mobile-cjk-type)
 - [工作室與編輯部怎麼做一張圖](/posts/design/2026-12-10-infographic-studio-newsroom-workflow)
-- 延伸：Lupton《Thinking with Type》、《字型散步 Next》、日本図解書、[RE:LAB](/posts/design/2026-12-10-infographic-relab)、[報導者](/posts/design/2026-12-10-infographic-twreporter)、[SCMP](/posts/design/2026-12-10-infographic-scmp-graphics)、Beck 地鐵圖、資料視覺化宣言怎麼讀
+- 延伸：Lupton《Thinking with Type》、《字型散步 Next》、日本図解書、[RE:LAB](/posts/design/2026-12-10-infographic-relab)、[報導者](/posts/design/2026-12-10-infographic-twreporter)、[SCMP](/posts/design/2026-12-10-infographic-scmp-graphics)、[路標字體：英國 Transport 與美國 Clearview](/posts/design/2026-12-10-infographic-road-sign-typefaces)、[Beck 地鐵圖](/posts/design/2026-12-10-infographic-beck-tube-map)、[資料視覺化宣言怎麼讀](/posts/design/2026-12-10-infographic-dataviz-manifestos)
 
 ### 八、做成 agent skill
 
@@ -185,7 +185,7 @@ draft: false
 
 **做數據圖。** 適合寫技術文章配圖、做報表和簡報的人。讀一、二、三段的主題篇，再加上「誤差線為什麼常被讀錯」與「手機與中文版面的圖怎麼改」。要深入，優先讀 Cleveland & McGill、Cairo《How Charts Lie》、Knaflic《Storytelling with Data》、Schwabish《Better Data Visualizations》。
 
-**做懶人包與影片。** 適合做社群圖卡、懶人包、解說影片的人。先讀「被點開、被記住、被看懂是三件事」「先寫讀者要做的判斷，再選形式」「讓重點跳出來」「圖表標題要寫結論嗎」。接著讀第五段與第六段的主題篇，最後讀「手機與中文版面的圖怎麼改」。導讀優先讀服貿懶人包、簡訊設計與志祺七七、Mayer《Multimedia Learning》、2020 防疫圖卡。
+**做懶人包與影片。** 適合做社群圖卡、懶人包、解說影片的人。先讀「被點開、被記住、被看懂是三件事」「先寫讀者要做的判斷，再選形式」「讓重點跳出來」「圖表標題要寫結論嗎」。接著讀第五段與第六段的主題篇，最後讀「手機與中文版面的圖怎麼改」。導讀優先讀[服貿懶人包](/posts/design/2026-12-10-infographic-taiwan-2014-explainers)、[簡訊設計與志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77)、Mayer《Multimedia Learning》、[2020 防疫圖卡](/posts/design/2026-12-10-infographic-taiwan-2020-pandemic-graphics)。
 
 **讓 agent 出圖。** 適合要寫出圖或審圖 skill 的 AI 工程師。先讀第一段，包含 Borkin 與 Kosara & Haroz 兩篇論文導讀。再讀「先寫讀者要做的判斷，再選形式」「讓重點跳出來」「框、線、箭頭不是裝飾」，知道 agent 要做的判斷是什麼。最後讀第八段全部。
 
@@ -204,7 +204,7 @@ draft: false
 - **語言**：實證幾乎都來自英語讀者。中文圖表上的標籤好不好讀，中文讀者怎麼看結論式標題和標註，目前都沒有直接研究。系列裡談中文排版時，依據是 [W3C 的中文排版需求](https://www.w3.org/TR/clreq/)這類規範，不是讀者實驗。
 - **受試者**：多數是大學生和線上受試平台的參與者，做的是短而抽象的任務。健康傳播的隨機試驗是少數在真實場景量的。
 - **時間**：經典研究集中在 1984 到 2016 年。每個子題都補了 2024 年以後的研究，但記憶度還沒有近年的嚴謹重做。
-- **地區**：有讀者實驗的經典集中在英美，例如颶風預報圖、路標字體、倫敦地鐵圖。非英語圈的做法只找到台灣的 RE:LAB 與日本的図解書，韓國和中國大陸沒有找到可用的一手方法論。
+- **地區**：有讀者實驗的經典集中在英美，例如[颶風預報圖](/posts/design/2026-12-10-infographic-hurricane-cone-typhoon)、[路標字體](/posts/design/2026-12-10-infographic-road-sign-typefaces)、[倫敦地鐵圖](/posts/design/2026-12-10-infographic-beck-tube-map)。非英語圈的做法只找到台灣的 RE:LAB 與日本的図解書，韓國和中國大陸沒有找到可用的一手方法論。
 - **AI 段**：研究量的是模型輸出跟參考答案或評審的一致程度，還沒有一篇量讀者看了 AI 做的圖之後懂了多少。
 - **本站個案**：第八段最後一篇記錄本站 skill 的四輪盲測，每輪一位評審、一張圖、題目不同，是個案，不是實驗。
 

@@ -16,7 +16,7 @@ description: "Evidence and use cases for direct labels, legends and leader lines
 
 At the 1900 Paris Exposition, the sociologist W. E. B. Du Bois and his students showed a set of hand-drawn statistical charts on the population, education and work of Black Americans. One of them, "City and Rural Population. 1890", draws Georgia's rural population as a long red band wound into a spiral, with the city populations as short diagonal strokes beside it. Nobody can compare the lengths of a spiral and a diagonal by eye. Elijah Meeks, commenting on the chart, put it this way: Du Bois knew readers could not compare those lengths, [so he wrote the numbers next to them](https://nightingaledvs.com/exploring-the-craft-and-design-of-w-e-b-du-bois-data-visualizations-part-3/).
 
-More than a century later, chart makers face the same questions. Do series names go in a legend or next to the lines? Should the numbers be written out? How many sentences should one chart carry? Below I separate three ways of placing words, look at how far the evidence supports each, and end with steps for turning a legend chart into a directly labelled one. How to write the title itself has its own article in this series, "[Should a chart title state the conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)"; this one focuses on the words on the chart, outside the title.
+More than a century later, chart makers face the same questions. Do series names go in a legend or next to the lines? Should the numbers be written out? How many sentences should one chart carry? Below I separate three ways of placing words, look at how far the evidence supports each, and end with steps for turning a legend chart into a directly labelled one. How to write the title itself has its own article in this series, "[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)"; this one focuses on the words on the chart, outside the title.
 
 ## Three ways to place words
 
@@ -97,7 +97,7 @@ For leader lines, the BBC approach is enough. The [BBC's R graphics cookbook](ht
 Take a recent line or bar chart of yours that has a legend and work through these steps in order:
 
 1. **Cover the legend and look again.** If you cannot tell the lines apart, write each name at the end of its line in the line's colour. When line ends crowd together, nudge the labels apart and draw a short line back.
-2. **Put one trend sentence in the title.** Say only what the chart visibly shows; for details see "[Should a chart title state the conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)" in this series.
+2. **Put one trend sentence in the title.** Say only what the chart visibly shows; for details see "[Should a Chart Title State the Conclusion?](/posts/design/2026-12-10-infographic-conclusion-titles-en)" in this series.
 3. **Pick one number readers should remember.** Put a dot on that point and write the number with its unit next to it ("1,240 tickets", not just "1,240").
 4. **Find one outside event that explains a turn.** Draw a dashed line at that moment and add one line of text.
 5. **Count the annotations.** Above three, cut the one that restates an axis first. For non-English charts, keep two and move the rest into the caption.

@@ -46,7 +46,7 @@ The authors sorted the 58 works into seven genres. The sorting looks at only two
 | Genre | Frames | Order | Example or description in the paper |
 |---|---|---|---|
 | Magazine style | One | Follows the article | A graphic embedded in an article; the most common form for static graphics |
-| Annotated chart | One | Guided by annotations | One chart that marks its own key points, such as the chart in each Gapminder slide |
+| Annotated chart | One | Guided by annotations | One chart that marks its own key points, such as the chart in each [Gapminder](/posts/design/2026-12-10-infographic-rosling-bubbles-en) slide |
 | Partitioned poster | Several, shown at once | Loose | The New York Times Barry Bonds home run graphic: a main chart, an inset, and a row of small charts, each telling a sub-story |
 | Flow chart | Several, shown at once | Arrows or shaded paths point the way | Also used in the Bonds graphic: a shaded path leads the eye from the main chart to the inset |
 | Comic strip | Several | Strictly linear | One panel after another |

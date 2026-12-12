@@ -61,7 +61,7 @@ description: "同一份資料該畫成什麼、什麼時候不用畫：讀值、
 
 **表格也有輸的時候。** 讀者要判斷趨勢時，[Katsarava 與 Gaschler 2025](https://link.springer.com/article/10.1007/s43545-025-01165-y) 的實驗發現圖和表的正確率沒有顯著差別，但看圖的人答得較快，也比較有信心。趨勢是圖的地盤。
 
-**只有一兩個數字時，寫成一句話。** 「延遲從 800 毫秒降到 200 毫秒」不需要兩根長條。要做成醒目的大數字也可以，但一定附上比較對象：只寫「200 ms」，讀者無從判斷好不好。設計師 Giorgia Lupi 在[〈Data Humanism〉](https://www.printmag.com/article/data-humanism-future-of-data-visualization/)批評過「幾個圖示加幾個大數字就能簡化複雜」的想法。大數字適合答案本來就只有一個數字的情況，不適合拿來代替比較。
+**只有一兩個數字時，寫成一句話。** 「延遲從 800 毫秒降到 200 毫秒」不需要兩根長條。要做成醒目的大數字也可以，但一定附上比較對象：只寫「200 ms」，讀者無從判斷好不好。設計師 Giorgia Lupi 在[〈Data Humanism〉](https://www.printmag.com/article/data-humanism-future-of-data-visualization/)批評過「幾個圖示加幾個大數字就能簡化複雜」的想法（這篇宣言怎麼讀，見〈[資料視覺化宣言怎麼讀](/posts/design/2026-12-10-infographic-dataviz-manifestos)〉）。大數字適合答案本來就只有一個數字的情況，不適合拿來代替比較。
 
 **同一份資料，讀者不同，判斷也不同。** 日本中央部會常用的一頁式簡報（俗稱霞が関ポンチ絵）幾次被顧問、設計師重畫得「更好懂」，網路上反而吵起來。反對的一方指出，行政文件的首要目標是不留誤解空間，刪掉的字對某些讀者有利害關係（[Togetter 2021](https://togetter.com/li/1766292)、[はてな 2023](https://b.hatena.ne.jp/entry/s/togetter.com/li/2249060)）。這是輿論，不是研究，但它說明了同一件事：要逐條查條件的官員，和要知道大意的民眾，做的是不同的判斷。先寫下是誰在讀、要判斷什麼，才知道哪些字能刪。
 

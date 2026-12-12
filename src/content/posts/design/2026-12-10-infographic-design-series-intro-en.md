@@ -112,7 +112,7 @@ This part answers: why area on a map misleads, how to choose class breaks, and h
 - [Class breaks decide the conclusion: why the same air-pollution data turns yellow on one map and purple on another](/posts/design/2026-12-10-infographic-map-classification-breaks-en)
 - [Why error bars are so often misread](/posts/design/2026-12-10-infographic-error-bars-misread-en)
 - [Drawing probability as something you can count](/posts/design/2026-12-10-infographic-countable-probability-en)
-- Further reading: Monmonier's *How to Lie with Maps*, Spiegelhalter, the hurricane cone and Taiwan's typhoon threat maps, [Our World in Data](/posts/design/2026-12-10-infographic-our-world-in-data-en)
+- Further reading: Monmonier's *How to Lie with Maps*, Spiegelhalter, [the hurricane cone and Taiwan's typhoon threat maps](/posts/design/2026-12-10-infographic-hurricane-cone-typhoon-en), [Our World in Data](/posts/design/2026-12-10-infographic-our-world-in-data-en)
 
 ### 5. Concept diagrams, icons, illustration
 
@@ -122,7 +122,7 @@ This part answers: how to draw graphics without numbers. What boxes, lines, and 
 - [Decoration Is Not the Sin: Illustrations Beside the Chart, Bars Left Unshaped, Icons as Data Units](/posts/design/2026-12-10-infographic-icons-pictographs-en)
 - [Will Readers Understand Your Icons? Recognition, Text Labels, and Comprehension Testing](/posts/design/2026-12-10-infographic-icon-comprehension-en)
 - [Illustration, Metaphor and Hero Images](/posts/design/2026-12-10-infographic-illustration-metaphor-en)
-- Further reading: [Larkin & Simon 1987 on when a diagram saves effort](/posts/design/2026-12-10-infographic-larkin-simon-diagrams-en), Tversky's *Mind in Motion*, [Bateman's "Useful Junk?" and its four replications](/posts/design/2026-12-10-infographic-bateman-useful-junk-en), Neurath and Isotype, McCandless and the criticism he drew, Taiwan's 2020 pandemic graphics, Korea's patient-movement disclosures and China's health codes
+- Further reading: [Larkin & Simon 1987 on when a diagram saves effort](/posts/design/2026-12-10-infographic-larkin-simon-diagrams-en), Tversky's *Mind in Motion*, [Bateman's "Useful Junk?" and its four replications](/posts/design/2026-12-10-infographic-bateman-useful-junk-en), [Snow's cholera map and the Challenger chart](/posts/design/2026-12-10-infographic-snow-cholera-challenger-en), Neurath and Isotype, [who invented public symbols and how they were chosen](/posts/design/2026-12-10-infographic-public-symbols-en), McCandless and the criticism he drew, [Taiwan's 2020 pandemic graphics](/posts/design/2026-12-10-infographic-taiwan-2020-pandemic-graphics-en), [Korea's patient-movement disclosures and China's health codes](/posts/design/2026-12-10-infographic-korea-routes-health-code-en), [nutrition and front-of-pack labels](/posts/design/2026-12-10-infographic-nutrition-front-of-pack-en), [designing lab reports and boarding passes](/posts/design/2026-12-10-infographic-lab-reports-boarding-passes-en)
 
 ### 6. Sequences of frames and video
 
@@ -131,7 +131,7 @@ This part answers: once one graphic becomes a sequence of frames, how to order t
 - [Sequencing Explainer Packs and Multi-Panel Graphics](/posts/design/2026-12-10-infographic-explainer-panels-en)
 - [Scroll, Click, or One Static Chart](/posts/design/2026-12-10-infographic-scroll-click-static-en)
 - [Designing Explainer Video Frames](/posts/design/2026-12-10-infographic-explainer-video-frames-en)
-- Further reading: [Segel & Heer's seven genres of data stories](/posts/design/2026-12-10-infographic-segel-heer-narrative-en), McCloud's *Understanding Comics*, the 2014 Cross-Strait Service Trade Agreement explainer, [Simpleinfo and 志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77-en), Mayer's *Multimedia Learning*, Rosling, [Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt-en), [3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim-en)
+- Further reading: [Segel & Heer's seven genres of data stories](/posts/design/2026-12-10-infographic-segel-heer-narrative-en), McCloud's *Understanding Comics*, [the 2014 Cross-Strait Service Trade Agreement explainers](/posts/design/2026-12-10-infographic-taiwan-2014-explainers-en), [Simpleinfo and 志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77-en), Mayer's *Multimedia Learning*, [explainer-video classics: Powers of Ten, whiteboard animation, Khan, Veritasium](/posts/design/2026-12-10-infographic-explainer-video-classics-en), [Rosling's animated bubble charts](/posts/design/2026-12-10-infographic-rosling-bubbles-en), [Kurzgesagt](/posts/design/2026-12-10-infographic-kurzgesagt-en), [3Blue1Brown](/posts/design/2026-12-10-infographic-3blue1brown-manim-en)
 
 ### 7. Reading conditions and workflow
 
@@ -139,7 +139,7 @@ This part answers: what to change when the same graphic appears on a phone, a pr
 
 - [Fixing charts for phones and Chinese text](/posts/design/2026-12-10-infographic-mobile-cjk-type-en)
 - [How Studios and Newsrooms Make a Graphic](/posts/design/2026-12-10-infographic-studio-newsroom-workflow-en)
-- Further reading: Lupton's *Thinking with Type*, 《字型散步 Next》 (a Taiwanese guide to Chinese typefaces), Japanese 図解 books, [RE:LAB](/posts/design/2026-12-10-infographic-relab-en), [The Reporter (報導者)](/posts/design/2026-12-10-infographic-twreporter-en), [SCMP](/posts/design/2026-12-10-infographic-scmp-graphics-en), Beck's Tube map, how to read data visualization manifestos
+- Further reading: Lupton's *Thinking with Type*, 《字型散步 Next》 (a Taiwanese guide to Chinese typefaces), Japanese 図解 books, [RE:LAB](/posts/design/2026-12-10-infographic-relab-en), [The Reporter (報導者)](/posts/design/2026-12-10-infographic-twreporter-en), [SCMP](/posts/design/2026-12-10-infographic-scmp-graphics-en), [road-sign typefaces: Transport and Clearview](/posts/design/2026-12-10-infographic-road-sign-typefaces-en), [Beck's Tube map](/posts/design/2026-12-10-infographic-beck-tube-map-en), [how to read data visualization manifestos](/posts/design/2026-12-10-infographic-dataviz-manifestos-en)
 
 ### 8. Turning it into an agent skill
 
@@ -185,7 +185,7 @@ You don't need to read front to back. Pick a path that matches the work in front
 
 **Making data charts.** For people who make charts for technical articles, reports, and slides. Read the topic articles in parts 1, 2, and 3, plus "Why Error Bars Get Misread" and "Fixing charts for phones and Chinese text." To go deeper, start with Cleveland & McGill, Cairo's *How Charts Lie*, Knaflic's *Storytelling with Data*, and Schwabish's *Better Data Visualizations*.
 
-**Making explainer cards and videos.** For people who make social cards, explainers, and explainer videos. Start with "Clicked, Remembered, Understood Are Three Different Goals," "Write Down the Reader's Judgment Before Choosing a Form," "Make the Point Pop Out," and "Should a Chart Title State the Conclusion?" Then read the topic articles in parts 5 and 6, and finish with "Fixing charts for phones and Chinese text." For guides, start with the 2014 trade-agreement explainer, Simpleinfo and 志祺七七, Mayer's *Multimedia Learning*, and Taiwan's 2020 pandemic graphics.
+**Making explainer cards and videos.** For people who make social cards, explainers, and explainer videos. Start with "Clicked, Remembered, Understood Are Three Different Goals," "Write Down the Reader's Judgment Before Choosing a Form," "Make the Point Pop Out," and "Should a Chart Title State the Conclusion?" Then read the topic articles in parts 5 and 6, and finish with "Fixing charts for phones and Chinese text." For guides, start with [the 2014 trade-agreement explainers](/posts/design/2026-12-10-infographic-taiwan-2014-explainers-en), [Simpleinfo and 志祺七七](/posts/design/2026-12-10-infographic-simpleinfo-shasha77-en), Mayer's *Multimedia Learning*, and [Taiwan's 2020 pandemic graphics](/posts/design/2026-12-10-infographic-taiwan-2020-pandemic-graphics-en).
 
 **Having an agent make graphics.** For AI engineers writing skills that make or review graphics. Read part 1 first (including the Borkin and Kosara & Haroz paper guides), then "Write Down the Reader's Judgment Before Choosing a Form," "Make the Point Pop Out," and "Boxes, Lines and Arrows Are Not Decoration," so you know what judgments the agent has to make. Then read all of part 8.
 
@@ -204,7 +204,7 @@ As you read the series, keep in mind where the evidence comes from:
 - **Language**: the empirical work comes almost entirely from English-speaking readers. There is no direct research on how readable labels are on Chinese charts, or on how Chinese readers respond to conclusion titles and annotations. Where the series discusses Chinese typesetting, it relies on specifications such as the [W3C Requirements for Chinese Text Layout](https://www.w3.org/TR/clreq/), not reader experiments.
 - **Participants**: mostly university students and participants on online research platforms, doing short, abstract tasks. Randomized trials in health communication are among the few measured in real settings.
 - **Time**: the classic studies cluster between 1984 and 2016. Every subtopic has been supplemented with work from 2024 onward, but memorability still has no rigorous recent replication.
-- **Region**: classics with reader experiments are concentrated in the US and UK, such as the hurricane forecast cone, road-sign typefaces, and the London Tube map. Outside the English-speaking world, the only methods found were Taiwan's RE:LAB and Japanese 図解 books; no usable first-hand methodology turned up for Korea or mainland China.
+- **Region**: classics with reader experiments are concentrated in the US and UK, such as [the hurricane forecast cone](/posts/design/2026-12-10-infographic-hurricane-cone-typhoon-en), [road-sign typefaces](/posts/design/2026-12-10-infographic-road-sign-typefaces-en), and [the London Tube map](/posts/design/2026-12-10-infographic-beck-tube-map-en). Outside the English-speaking world, the only methods found were Taiwan's RE:LAB and Japanese 図解 books; no usable first-hand methodology turned up for Korea or mainland China.
 - **The AI part**: studies measure how well model output agrees with reference answers or judges; none yet measures how much readers understand after seeing an AI-made graphic.
 - **This site's case**: the last article in part 8 records four rounds of blind testing of this site's skill, each round with one judge, one graphic, and a different prompt. It is a case, not an experiment.
 
