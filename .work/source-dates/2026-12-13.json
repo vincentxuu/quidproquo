@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-13",
+  "checkedAt": "2026-12-12T19:37:18.831Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Governor Newsom issues executive order N-16-26: emergency shutoff guidance for 'rogue AI', RSI disclosure metrics, stronger encryption",
+      "sourceUrl": "https://gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-12（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-11（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Cade instaura processo administrativo contra a Meta por restrições à oferta de serviços de inteligência artificial no WhatsApp",
+      "sourceUrl": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-12（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Naver confirms 'Bird' as name of personal AI agent, standalone app due by year-end",
+      "sourceUrl": "https://news1.kr/en/industry/1000021297",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-11（json-ld）"
+    },
+    {
+      "id": "sig-005",
+      "title": "MeitY draft consultation paper 'Regulatory Framework for Artificial Intelligence in India'",
+      "sourceUrl": "https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-11（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "Australia MYEFO 2026-27 funds Office of Artificial Intelligence to design national AI standards",
+      "sourceUrl": "https://budget.gov.au/content/myefo/download/myefo-2026-27.pdf",
+      "publishedDate": "2026-12-11",
+      "status": "fetch-failed",
+      "detail": "不是 HTML（application/pdf）"
+    },
+    {
+      "id": "sig-007",
+      "title": "White House weighs new industry-funded AI safety institute",
+      "sourceUrl": "https://politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240",
+      "publishedDate": "2026-12-11",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-008",
+      "title": "Release v0.3.346 · anthropics/claude-agent-sdk-typescript",
+      "sourceUrl": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.346",
+      "publishedDate": "2026-12-11",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-009",
+      "title": "OpenAI SDKs add agent session expiration support (Python 3.68.0 and siblings)",
+      "sourceUrl": "https://github.com/openai/openai-python/releases",
+      "publishedDate": "2026-12-12",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-010",
+      "title": "LangSmith Managed Agents 0.11.1 (managed-deepagents CLI and SDKs)",
+      "sourceUrl": "https://docs.langchain.com/langsmith/python/managed-agents-changelog",
+      "publishedDate": "2026-12-11",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-011",
+      "title": "GitLab's Hidden Agent Instructions: Vendor Prompts as a Supply Chain Channel",
+      "sourceUrl": "https://labs.cloudsecurityalliance.org/research/csa-research-note-gitlab-hidden-agent-instructions-20261212/",
+      "publishedDate": "2026-12-12",
+      "status": "ok",
+      "detail": "2026-12-12（meta:article:published_time）"
+    },
+    {
+      "id": "sig-012",
+      "title": "Oolka raises $45M Series B led by Bessemer to scale AI personal finance agent Dhruva",
+      "sourceUrl": "https://entrepreneur.economictimes.indiatimes.com/news/funding/oolka-raises-45-mn-series-b-funding-led-by-bessemer-venture-partners/136613622",
+      "publishedDate": "2026-12-11",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-013",
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "sourceUrl": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "publishedDate": "2026-12-11",
+      "status": "ok",
+      "detail": "2026-12-12（json-ld）"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-12T19:37:16Z",
+  "routineId": "J",
+  "signalCount": 13,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Governor Newsom issues executive order N-16-26: emergency shutoff guidance for 'rogue AI', RSI disclosure metrics, stronger encryption",
+      "source": "gov-ca",
+      "sourceUrl": "https://gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "加州州長 Newsom 簽署行政命令 N-16-26：Cal OES 要在司法部協助下擬定前沿 AI 開發商的風險圍堵與緊急關機指引，GovOps 草擬自動化 AI 研發（RSI）揭露指標，並要求州府機關 72 小時內汰換弱加密。實際限制與關機權限仍需立法授權。",
+      "relevance": 0.74,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "cbs-news"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Meta 12/14 起限制通用型 AI agent 使用 WhatsApp，Instinct 與 Twin 被要求下架；Instinct 僅在歐洲、巴西、土耳其（監管介入處）保留，並改推 RCS、Android app 與 iOS 測試版。對靠訊息平台分發的 agent 產品，通路風險變成實際事件。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "bloomberg"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "Cade instaura processo administrativo contra a Meta por restrições à oferta de serviços de inteligência artificial no WhatsApp",
+      "source": "cade-gov-br",
+      "sourceUrl": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "巴西反壟斷機關 Cade 對 Meta 旗下 WhatsApp 正式立案，調查其 Business 條款禁止第三方 AI 助理（如 Luzia、Zapia）、卻保留自家 Meta AI 是否濫用市場地位；Meta 有 30 天提出答辯。",
+      "relevance": 0.72,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "valor-economico",
+        "estadao"
+      ]
+    },
+    {
+      "id": "sig-004",
+      "title": "Naver confirms 'Bird' as name of personal AI agent, standalone app due by year-end",
+      "source": "news1-korea",
+      "sourceUrl": "https://news1.kr/en/industry/1000021297",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "naver"
+      ],
+      "section": "F3",
+      "ring": 3,
+      "summary": "Naver 確認個人 AI agent 定名 Bird，將以獨立 app 於年底前上線（韓媒稱最快下週），串接搜尋、購物、訂位與支付；未直接整合的外部服務會在隔離瀏覽器環境代操作，直接對標 Meta Muse、OpenAI Dots 與 Pickle。",
+      "relevance": 0.62,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "mk-co-kr",
+        "edaily"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "MeitY draft consultation paper 'Regulatory Framework for Artificial Intelligence in India'",
+      "source": "theprint",
+      "sourceUrl": "https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據 ThePrint 報導，印度 MeitY 的 AI 監管諮詢草案提出：IndiaAI Safety Institute 可能取得即時存取 AI 系統與日誌的權限、公司不得以 AI「機率性」卸責、高風險系統需指定高階問責人，並詢問是否需要專門 AI 法。尚未見 MeitY 官方頁面，屬媒體報導。",
+      "relevance": 0.62,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-006",
+      "title": "Australia MYEFO 2026-27 funds Office of Artificial Intelligence to design national AI standards",
+      "source": "budget-gov-au",
+      "sourceUrl": "https://budget.gov.au/content/myefo/download/myefo-2026-27.pdf",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "unverified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "澳洲年中財政展望（MYEFO）編列 2026-27 年度 $11.3M（AI Capability and Adoption 措施四年共 $19.3M），由 PM&C 設立 Office of AI，落實 7 月宣布的 AI 標準：大型資料中心強制要求與前沿 AI 訓練投資條件。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-007",
+      "title": "White House weighs new industry-funded AI safety institute",
+      "source": "politico",
+      "sourceUrl": "https://politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "據 Politico 引述知情人士，白宮正審視由科技公司出資成立獨立 AI 安全機構的方案：制定基本安全標準、聘工程師評估最強模型的開發與測試，並在國會立法前作為過渡。尚未有官方公告。",
+      "relevance": 0.65,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-008",
+      "title": "Release v0.3.346 · anthropics/claude-agent-sdk-typescript",
+      "source": "github-anthropics",
+      "sourceUrl": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.346",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "framework-release",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Claude Agent SDK（TypeScript）v0.3.346：新增 sandbox.allowNewRepositories、Read 工具輸出欄位，修正 MCP tools/list_changed 未更新與 sessionStore 登入過期的 resume 失敗，並調整 sandbox 選項與 control message 處理（含行為變更）。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-009",
+      "title": "OpenAI SDKs add agent session expiration support (Python 3.68.0 and siblings)",
+      "source": "github-openai",
+      "sourceUrl": "https://github.com/openai/openai-python/releases",
+      "publishedDate": "2026-12-12",
+      "dateConfidence": "unverified",
+      "category": "framework-release",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI Python／Node／Go／Java／Ruby SDK 新版加入 agent session expiration 的 API 支援（Python v3.68.0、Node v7.74.0 等）；前一版 3.67.0 剛加入 GPT-6.3 Astra、persistent reasoning 與音訊輸入。發佈日期由聚合站推得，頁面未見明確日期。",
+      "relevance": 0.58,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-010",
+      "title": "LangSmith Managed Agents 0.11.1 (managed-deepagents CLI and SDKs)",
+      "source": "langchain-docs",
+      "sourceUrl": "https://docs.langchain.com/langsmith/python/managed-agents-changelog",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "framework-release",
+      "companies": [
+        "langchain"
+      ],
+      "section": "B2",
+      "ring": 2,
+      "summary": "LangSmith Managed Agents 0.11.1 發佈於 PyPI／npm：部署後可連到 Studio chat、Channel Service 支援 Slack interrupt 卡片與表單，並修正 handler thread、轉寄 Slack 訊息檔案暫存等問題。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-011",
+      "title": "GitLab's Hidden Agent Instructions: Vendor Prompts as a Supply Chain Channel",
+      "source": "cloud-security-alliance",
+      "sourceUrl": "https://labs.cloudsecurityalliance.org/research/csa-research-note-gitlab-hidden-agent-instructions-20261212/",
+      "publishedDate": "2026-12-12",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "CSA 研究筆記指出，GitLab 自 19.2 起在 work item 頁面對 AI agent 夾帶隱藏指示區塊（12/10 由研究者揭露），內容指向第三方 CLI 維護者可隨時更改的文字，等同未釘版的相依；GitLab 正討論實例層級關閉開關，尚無正式安全公告。",
+      "relevance": 0.6,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-012",
+      "title": "Oolka raises $45M Series B led by Bessemer to scale AI personal finance agent Dhruva",
+      "source": "economic-times",
+      "sourceUrl": "https://entrepreneur.economictimes.indiatimes.com/news/funding/oolka-raises-45-mn-series-b-funding-led-by-bessemer-venture-partners/136613622",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "unverified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "印度 fintech Oolka 完成 $45M B 輪（Bessemer 領投，Prosus、Accel、Lightspeed、Z47 跟投），用於擴充個人理財 AI agent Dhruva 與印度境內 GPU 自建模型能力；8 個月內第二輪募資。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-013",
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "publishedDate": "2026-12-11",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據 The Decoder 報導，Midjourney 將全體用戶升級到 V9：可處理更長提示、生成文字段落與簡單圖表，新增 Thinking 模式、保持人臉一致的編輯模型與 4K upscaler，並改版網頁介面。官方更新頁（midjourney.com/updates/version-9）需瀏覽器渲染，未能直接讀取。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    }
+  ]
+}
