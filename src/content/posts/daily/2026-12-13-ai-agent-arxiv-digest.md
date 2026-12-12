@@ -109,7 +109,7 @@ Akshat Pandey, Aryan Jain, Sarwari Mallela et al.（IIIT Hyderabad）　·　arx
 | Venue | arXiv preprint（未經同行審查；封面標示為課程期末報告） |
 | 引用速度 | 發布 3 天，OpenAlex 尚無引用資料 |
 | 機構 | IIIT Hyderabad |
-| 社群反應 | 無社群信號 |
+| 社群反應 | 無社群訊號 |
 | 可信度 | 有條件通過 — 實驗涵蓋四個基準並回報失敗案例，但各基準使用不同調校設定 |
 | 證據成熟度 | 初步 — 主結果以 BFCL 為主，與基線的比較設定需再核對 |
 | 可復現性 | 部分產物 — 附錄列出各基準最終設定與提示詞，未確認程式碼與資料是否公開 |
