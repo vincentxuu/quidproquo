@@ -210,7 +210,8 @@
   ],
   "aleph-alpha": [
     "aleph-alpha.com",
-    "github.com/aleph-alpha"
+    "github.com/aleph-alpha",
+    "huggingface.co/aleph-alpha"
   ],
   "reka-ai": [
     "reka.ai"

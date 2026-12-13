@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "checkedAt": "2026-12-13T19:37:06.203Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "AI agent Instinct gets its own app ahead of WhatsApp ban on third-party AI agents",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/ai-agent-instinct-gets-its-own-app-ahead-of-whatsapp-ban-ceo-noah-shinn-says-its-so-important-for-us-to-be-able-to-allow-users-to-choose-/articleshow/136708123.cms",
+      "publishedDate": "2026-12-13",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-002",
+      "title": "Competition Authority Targets Meta, Seeks to Halt Blocking of AI Agents on WhatsApp",
+      "sourceUrl": "https://tv10.news/news/tech/ai/128641/competition-authority-seeks-halt-to-meta-ai-agent-blocking",
+      "publishedDate": "2026-12-13",
+      "status": "ok",
+      "detail": "2026-12-13（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "South Korea to Launch Free Nationwide AI Agent 'AI for Everyone' on Dec. 15",
+      "sourceUrl": "https://globaleconomictimes.kr/article/1065584250553758",
+      "publishedDate": "2026-12-13",
+      "status": "ok",
+      "detail": "2026-12-13（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Naver readies Bird AI agent to defend its grip on Korean internet",
+      "sourceUrl": "https://koreaherald.com/article/10967822",
+      "publishedDate": "2026-12-13",
+      "status": "ok",
+      "detail": "2026-12-13（json-ld）"
+    },
+    {
+      "id": "sig-005",
+      "title": "Aleph Alpha releases Bienenelfe-Mini, an open English-German research model with every training-stage checkpoint",
+      "sourceUrl": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+      "publishedDate": "2026-12-12",
+      "status": "ok",
+      "detail": "2026-12-12（time）"
+    },
+    {
+      "id": "sig-006",
+      "title": "PM demands AI companies help solve hacking wave ahead of G20",
+      "sourceUrl": "https://abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938",
+      "publishedDate": "2026-12-13",
+      "status": "ok",
+      "detail": "2026-12-13（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "OpenAI releases 12 new math manuscripts, including a ~150-page proposed proof of the extended Riemann hypothesis",
+      "sourceUrl": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "publishedDate": "2026-12-12",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    }
+  ]
+}
