@@ -86,6 +86,6 @@ AdamW 在梯度更新之外，另外直接對權重做衰減。Loshchilov 與 Hu
 
 ## 參考資料
 
-- [Overfitting & Regularization Interview Questions — Natively](https://heynatively.com/interview-questions/overfitting-and-regularization) — 對應 L1／L2 差異、特徵標準化、「weight decay 是否等於 L2」的追問，以及 early stopping 的做法。
+- [Overfitting & Regularization Interview Questions — Natively](https://heynatively.com/interview-questions/overfitting-and-regularization) — 對應 ML Fundamentals 面試的正則化主題：L1／L2 差異、特徵標準化、「weight decay 是否等於 L2」的追問，以及 early stopping 的做法。
 - [Gradient Descent Interview Questions — Natively](https://heynatively.com/interview-questions/gradient-descent) — 對應 Adam 的動差、偏差修正與 PyTorch AdamW 預設值（weight decay 1e-2）。
 - [Decoupled Weight Decay Regularization — Loshchilov and Hutter](https://arxiv.org/abs/1711.05101) — 對應「L2 與 weight decay 在 Adam 不等價」與 AdamW 的設計；摘要證實「把衰減與損失梯度步驟脫鉤」、改善 Adam 泛化、衰減係數較不依賴學習率（讀的是 arXiv 摘要頁，未讀全文）。
