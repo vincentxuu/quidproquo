@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "status": "published",
+  "selectedCount": 2,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI /new batch Mon 2026-12-14 (117 new submissions); cs.CL/cs.MA not rescanned",
+    "layerB": ["HF Daily Papers API (first page only; no agent candidate)"],
+    "layerC": "lookback 12-12 to 12-14; no watch candidate gained new signals"
+  },
+  "generatedAt": "2026-12-14T18:50:00Z",
+  "toolDegradation": ["curl to arxiv blocked by proxy; used Groundlane web_fetch/web_extract. Semantic Scholar/OpenAlex lookup returned not found for new papers; Groundlane web_search Q1-Q3 not run"],
+  "candidates": [
+    {"arxivId": "2612.17897", "title": "When Local Progress Misleads", "source": ["layerA"], "sourceCount": 1, "topicGate": "pass", "venue": "arXiv preprint", "citationCount": 0, "institution": "USTC + Shanghai AI Lab", "communitySignals": ["code repo avabench-release"], "credibility": "conditional", "credibilityEvidence": ["Table 2 behavioral results, 5 models x 7,160 episodes; Sec 4 mechanistic; Sec 7 limitations"], "evidenceMaturity": "preliminary", "reproducibility": "partial-artifacts", "editorialConfidence": "medium", "primaryLimitation": "mechanistic analysis only on two small Qwen models", "hiddenAssumption": "synthetic fixed-template enterprise tasks represent real tool-calling noise", "hiddenAssumptionImpact": "behavioral finding remains for synthetic settings; prevalence in real tools unknown", "presentation": "clear", "relevance": "direct", "novelty": "substantive", "todayImportance": "medium", "practicalLink": "clear", "decision": "selected"},
+    {"arxivId": "2612.17637", "title": "ToolVisor", "source": ["layerA"], "sourceCount": 1, "topicGate": "pass", "venue": "arXiv preprint", "citationCount": 0, "institution": "Microsoft", "communitySignals": [], "credibility": "conditional", "credibilityEvidence": ["Sec 5 exact reconstruction, Sec 7.1 tuning tables, Sec 7.3 fidelity"], "evidenceMaturity": "preliminary", "reproducibility": "not-provided", "editorialConfidence": "medium", "primaryLimitation": "tuning gains from 12 tasks / 10 scenarios, authors' own handlers", "hiddenAssumption": "tool-level fidelity on internal benchmarks transfers to agent-level utility on other services", "hiddenAssumptionImpact": "system design still valid; headline tuning gains would shrink or not generalize", "presentation": "clear", "relevance": "direct", "novelty": "substantive", "todayImportance": "medium", "practicalLink": "clear", "decision": "selected"},
+    {"arxivId": "2612.17463", "title": "When Should Agents Build Reusable Tools?", "source": ["layerA"], "sourceCount": 1, "topicGate": "pass", "venue": "arXiv preprint", "institution": "CMU", "credibility": "conditional", "evidenceMaturity": "proof-of-concept", "reproducibility": "not-assessed", "editorialConfidence": "low", "primaryLimitation": "single API-migration benchmark, 6.7% modeled (not measured) cost reduction", "hiddenAssumption": "recurrence/quality priors estimated online match the frozen candidate pool", "hiddenAssumptionImpact": "theory result stands; empirical cost gain may not transfer", "decision": "watch", "rejectionCategory": "stronger-competitor", "reason": "證據只有單一 API 遷移基準的 modeled cost（-6.7%），不是實測成本，比入選的兩篇（五模型 7,160 episode 行為實驗；713 工具生產部署）弱，若有 code 或跨任務複現再回頭。"},
+    {"arxivId": "not-resolved", "title": "How Much Delegation State Must LM Agents Carry Across CLI and MCP Calls?; Flag or Proceed; Illusion of Progress; VEL; Beyond Recall", "decision": "rejected", "rejectionCategory": "stronger-competitor", "reason": "題目相關但今天只讀標題，未讀正文也未解出 arXiv ID，無法判定可信度，未進入入選評估；列為後續回溯時再查。"}
+  ]
+}
