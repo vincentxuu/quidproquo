@@ -3,6 +3,7 @@ title: "AI 日報 — 2026-12-14"
 date: 2026-12-14
 category: daily
 tags: [ai-agent, daily]
+type: digest
 lang: zh-TW
 description: "agent 的戰場從模型分數移到「誰握著入口與交易」：Meta 關上 WhatsApp、南韓用國家基礎建設自建入口、Naver 靠支付網路防守，第三方 agent 只能搬家或找監管撐腰"
 tldr: "WhatsApp 12/14 起擋第三方 agent，以色列競爭主管機關同日聲請暫時禁制令；南韓 12/15 推出免費全民 agent，Naver 的 Bird 也將上線；Cloudflare Clef 2、GPT-6.3 Astra 登 Agent Arena 第二、OpenAI 自助微調 12/15 關閉；Kong MCP server 注入漏洞提醒工具輸出要當不可信輸入"

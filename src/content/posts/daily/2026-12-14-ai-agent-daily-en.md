@@ -3,6 +3,7 @@ title: "AI Daily — 2026-12-14"
 date: 2026-12-14
 category: daily
 tags: [ai-agent, daily]
+type: digest
 lang: en
 description: "The agent fight has moved from model scores to who holds the user's entry point and transactions: Meta shuts WhatsApp, South Korea builds a national front door, Naver defends with its payment network"
 tldr: "WhatsApp blocks third-party agents from 12/14 and Israel's competition authority sought an injunction the same day; South Korea launches a free national agent on 12/15 and Naver's Bird is next; Cloudflare Clef 2, GPT-6.3 Astra at #2 on Agent Arena, OpenAI self-serve fine-tuning closes 12/15; the Kong MCP injection flaw says treat tool output as untrusted"
