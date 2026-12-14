@@ -165,6 +165,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'llm-auto-model-routing',
+    category: 'ai-agents',
+    names: { 'zh-TW': 'AI Auto Model——自動選模與 LLM 路由', en: 'AI Auto Model: Automatic Model Selection and LLM Routing' },
+    descriptions: {
+      'zh-TW': '按下 Auto 之後，系統替每個請求決定模型、推理強度、供應商與失敗後換誰。從十個產品怎麼做，到規則、學習式與級聯三條路線，再到怎麼判斷值不值得、長對話裡換模型的代價與上線後看不見的失效；每篇都回到同一個問題：對照的基線是什麼。',
+      en: 'After you click Auto, the system decides the model, reasoning effort, provider, and fallback for every request. From how ten products do it, through rules, learned routers, and cascades, to judging whether routing pays off, the cost of switching models in long conversations, and the failures that never show up in error rates; every post comes back to one question: what is the baseline?',
+    },
+  },
+  {
     slug: 'ask-ai-practice',
     category: 'ai-agents',
     names: { 'zh-TW': 'Ask AI 實戰', en: 'Ask AI in Practice' },
