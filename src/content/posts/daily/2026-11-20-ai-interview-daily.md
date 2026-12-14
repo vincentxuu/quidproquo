@@ -47,24 +47,27 @@ Naive 實作每次 merge 完都重新掃一遍全部語料算 pair 頻率,對小
   "title": "BPE 訓練迴圈：count → merge → repeat",
   "lang": "zh-TW",
   "width": 640,
-  "height": 460,
+  "height": 560,
   "nodes": [
     {"id": "init", "label": "初始化\n每個詞拆成最小符號序列\n（byte-level：0–255）", "x": 230, "y": 50, "w": 300, "h": 70},
     {"id": "count", "label": "統計相鄰 pair 頻率\n（依詞頻加權）", "x": 230, "y": 160, "w": 300, "h": 70},
     {"id": "merge", "label": "合併出現最多次的 pair\n記錄這條 merge 規則", "x": 230, "y": 270, "w": 300, "h": 70, "tone": "accent"},
-    {"id": "stop", "label": "停止條件：vocab size 到門檻\n或 merge 次數到上限？", "x": 230, "y": 380, "w": 300, "h": 60}
+    {"id": "stop", "label": "停止條件：vocab size 到門檻\n或 merge 次數到上限？", "x": 230, "y": 380, "w": 300, "h": 60},
+    {"id": "done", "label": "輸出 merge 規則（依記錄順序）\n與 vocab", "x": 230, "y": 490, "w": 300, "h": 60}
   ],
   "edges": [
     {"from": "init", "to": "count", "step": 1},
     {"from": "count", "to": "merge", "step": 2},
     {"from": "merge", "to": "stop", "step": 3},
-    {"from": "stop", "to": "count", "step": 4, "label": "未達門檻，\n回頭統計頻率", "via": [[420, 380], [420, 160]], "labelAt": [420, 320], "tone": "warn"}
+    {"from": "stop", "to": "count", "step": 4, "label": "未達門檻，\n回頭統計頻率", "via": [[420, 380], [420, 160]], "labelAt": [420, 320], "tone": "warn"},
+    {"from": "stop", "to": "done", "step": 5, "label": "達到"}
   ],
   "steps": [
     "先把語料裡每個詞拆成最小符號序列；byte-level BPE 固定從 UTF-8 的 256 個 byte 值出發，保證任何輸入都有起始符號可用。",
     "統計整個語料裡所有相鄰符號 pair 的出現頻率，這一步用到的是詞頻加權後的全域統計，不是只看單一詞。",
     "把出現頻率最高的 pair 合併成一個新符號，並依照發現順序把這條 merge 規則記錄下來——這個順序之後 encode 階段要原樣重現。",
-    "檢查是否達到 vocab size 門檻或 merge 次數上限；沒達到就回到統計頻率，繼續下一輪合併，直到停止條件成立。"
+    "檢查是否達到 vocab size 門檻或 merge 次數上限；沒達到就回到統計頻率，繼續下一輪合併，直到停止條件成立。",
+    "達到門檻就停止，輸出依記錄順序排好的 merge 規則與 vocab；encode 階段照這個順序套用，不重新統計頻率。"
   ],
   "caption": "簡化示意：省略 tie-breaking 規則與正規化細節，重點是「train 時全域統計 + 依序記錄」跟「encode 時套用固定順序、不重新算頻率」兩段要分開。"
 }

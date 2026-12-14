@@ -14,6 +14,14 @@
 // 中文與全形字 1.0、全形標點 0.84、小寫 0.53、大寫 0.63、數字 0.56、半形標點 0.34、+=<> 0.58、空白 0.25、其他符號 0.75；
 // 粗體再乘 1.04。字高沿用 getBoundingClientRect 的行框：基線上 1.16em、下 0.29em。
 // 只處理 <svg> 內的 <text>（含多行 <tspan>）；有 transform 的整張略過（站上目前沒有）。flow-diagram 先用站上渲染器產生 SVG 再檢查。
+//
+// TITLE-NUMBER：圖的標題（```diagram 的 title:，渲染成 <title>；flow-diagram 的 title）是結論句，裡面的數字要找得到出處：
+// 圖內文字（含 desc、caption、flow-diagram 的標籤與 steps）、圖內兩個數字的差／比／變化率（容許四捨五入），或文章正文。
+// 為什麼要有：標題寫「快 3 倍」、資料畫的是 2.4 倍，字與線都沒問題、所有檢查全綠，讀者只看標題就帶走錯的數字
+// （MaiGPT 報告用的 infographic 規則「標題數字不在資料區、也不是兩個資料值的差或比就 FAIL」搬過來）。
+// 不算主張的數字直接略過：年份、日期與時間、版本與型號（黏在英文字或 . - / 後面）、範圍（20–29）、序號（第 3、Step 1、exit code 3）。
+// 圖說（caption）不檢查：它是註與來源列，換算式、樣本數這類數字本來就只寫在那裡一次；全站量測 835 張圖，
+// 查 caption 有 7 張誤報、查標題 0 張，所以只查標題。
 
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
@@ -149,6 +157,57 @@ export function lintText(svg) {
   return issues;
 }
 
+// ------------------------------------------------------- title numbers ---
+
+const UNIT_MULT = { '萬': 1e4, '万': 1e4, '億': 1e8, '千': 1e3, k: 1e3, K: 1e3, M: 1e6, B: 1e9 };
+const UNIT_AFTER = /^(?:%|x|×|倍|k|K|M|B|ms|s|GB|MB|TB|px|pp)(?![A-Za-z])/;
+const ORDINAL_BEFORE = /(?:第|步驟|階段|Step|Phase|Top|Day|Lesson|Week|Part|No\.?|code|exit|HTTP|Table|Figure|Fig\.|Section|Sec\.|Chapter|表|圖|附錄)\s*$/i;
+const toHalf = (s) => s.replace(/[０-９．％]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0));
+
+/** 字串裡的數字；`claims` 時略過年份、日期、版本、範圍、序號這類不是數量主張的數字。 */
+export function numbersIn(str, { claims = false } = {}) {
+  const s = toHalf(str);
+  const out = [];
+  for (const m of s.matchAll(/\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?/g)) {
+    const raw = m[0];
+    const before = s.slice(0, m.index), after = s.slice(m.index + raw.length);
+    if (claims) {
+      if (/[A-Za-z_.\-–—/#:~]$/.test(before)) continue; // GPT-4、v1.2、Q3、20–29 的後段、11/25、#3
+      if (/^[-–—/:.~]\d/.test(after)) continue; // 20–29 的前段、11-25、10:30
+      if (/^\s*[月日點时時号號]/.test(after)) continue;
+      if (ORDINAL_BEFORE.test(before)) continue;
+      if (/^\s?[A-Za-z]/.test(after) && !UNIT_AFTER.test(after.trimStart())) continue; // 35B 留下，4o、3rd 略過
+      if (/^\d{4}$/.test(raw) && +raw >= 1900 && +raw <= 2100 && !/^\s*%/.test(after)) continue; // 年份
+    }
+    const v = Number(raw.replace(/,/g, ''));
+    const unit = /^\s*([萬万億千kKMB%])/.exec(after)?.[1];
+    const vals = [v];
+    if (unit && UNIT_MULT[unit]) vals.push(v * UNIT_MULT[unit]);
+    if (unit === '%') vals.push(v / 100);
+    out.push({ raw, v, dec: (raw.split('.')[1] ?? '').length, vals });
+  }
+  return out;
+}
+
+/** 標題裡找不到出處的數字（原字串）。data＝圖內文字，可以做差與比；body＝正文，只比對原值。 */
+export function unsupportedTitleNumbers(title, data, body = '') {
+  const claims = numbersIn(title, { claims: true });
+  if (!claims.length) return [];
+  const inData = numbersIn(data);
+  const pool = [...inData, ...numbersIn(body)].flatMap((d) => d.vals);
+  const derived = [];
+  for (const a of inData) for (const b of inData) {
+    if (a === b) continue;
+    derived.push(Math.abs(a.v - b.v));
+    if (b.v) derived.push(a.v / b.v, Math.abs(((a.v - b.v) / b.v) * 100));
+  }
+  // 容許四捨五入到標題寫的位數：標題「2.4 倍」接受 2.35–2.45
+  const near = (x, n) => n.vals.some((nv) => Math.abs(x - nv) <= 0.5 * 10 ** -n.dec * (nv / n.v || 1) + 1e-9);
+  return claims.filter((n) => !pool.some((x) => near(x, n)) && !derived.some((x) => near(x, n))).map((n) => n.raw);
+}
+
+const plain = (svg) => decode(svg.replace(/<[^>]+>/g, ' '));
+
 const walk = (dir) => readdirSync(dir).flatMap((n) => {
   const p = join(dir, n);
   return statSync(p).isDirectory() ? walk(p) : p.endsWith('.md') ? [p] : [];
@@ -161,8 +220,10 @@ async function flowDiagramsIn(text) {
   if (!fences.length) return [];
   flowRenderer ??= await import('../src/plugins/remarkFlowDiagram.ts');
   return fences.map((m, i) => {
-    const html = flowRenderer.renderFlowDiagram(flowRenderer.parseFlowDiagram(m[1]), i);
-    return { title: /<figcaption[^>]*>([^<]*)/.exec(html)?.[1] ?? '?', svg: /<svg[\s\S]*<\/svg>/.exec(html)?.[0] ?? '' };
+    const spec = flowRenderer.parseFlowDiagram(m[1]);
+    const html = flowRenderer.renderFlowDiagram(spec, i);
+    const data = [...spec.nodes.map((n) => n.label), ...spec.edges.map((e) => e.label ?? ''), ...spec.steps, spec.caption ?? ''].join(' ');
+    return { title: spec.title, data, svg: /<svg[\s\S]*<\/svg>/.exec(html)?.[0] ?? '' };
   });
 }
 
@@ -170,15 +231,19 @@ async function run(files) {
   let blocks = 0, errors = 0;
   for (const f of files) {
     const text = readFileSync(f, 'utf8');
+    const body = text.replace(/^```(?:diagram|flow-diagram)\n[\s\S]*?\n```$/gm, '');
     for (const d of [...diagramsIn(text), ...(await flowDiagramsIn(text))]) {
       blocks++;
-      for (const r of lintText(d.svg)) {
+      const data = d.data ?? [plain(d.svg), d.desc, d.caption].join(' ');
+      const titleIssues = unsupportedTitleNumbers(d.title, data, body)
+        .map((n) => ({ code: 'TITLE-NUMBER', msg: `標題的「${n}」不在圖內文字、不是圖內兩數的差或比，正文也沒有` }));
+      for (const r of [...titleIssues, ...lintText(d.svg)]) {
         errors++;
         console.log(`✗ ${relative(process.cwd(), f)} [${d.title}] ${r.code}: ${r.msg}`);
       }
     }
   }
-  console.log(`check:diagram-text: ${files.length} 篇、${blocks} 張圖，${errors} 個錯誤${errors ? '（修法：小字移到標題下一行、縮短文字或加寬框；pnpm exec tsx scripts/diagram-preview.ts <post> 看實際渲染）' : ''}`);
+  console.log(`check:diagram-text: ${files.length} 篇、${blocks} 張圖，${errors} 個錯誤${errors ? '（修法：小字移到標題下一行、縮短文字或加寬框；pnpm exec tsx scripts/diagram-preview.ts <post> 看實際渲染。TITLE-NUMBER：標題數字依資料改正，或把數字與算法寫進圖內或正文）' : ''}`);
   return errors === 0;
 }
 
@@ -199,8 +264,25 @@ function selfTest() {
     ['線從字下方經過通過', wrap('<text class="dg-label" x="100" y="100" dominant-baseline="central">Label</text><line class="dg-rule" x1="40" y1="116" x2="600" y2="116"/>'), []],
     ['上下兩行間距 20px 通過', wrap('<text class="dg-sub" x="40" y="260" dominant-baseline="central">共同落差：追責機制還沒接上</text><text class="dg-sub" x="40" y="280" dominant-baseline="central">市場補位的速度還跟不上</text>'), []],
   ];
+  // 標題數字：[名稱, 標題, 圖內文字, 正文, 期望找不到出處的數字]
+  const titleCases = [
+    ['標題倍數與資料不符（資料是 2.4 倍）', 'GPT-X 比前代快 3 倍', '前代 10 秒 GPT-X 4.2 秒', '', ['3']],
+    ['標題倍數是兩數之比（四捨五入）', 'GPT-X 比前代快 2.4 倍', '前代 10 秒 GPT-X 4.2 秒', '', []],
+    ['標題差值是兩數之差', 'B 八個月追到只差 200 人', 'A 1,450 人 B 1,250 人', '', []],
+    ['百分比與千分位正規化', '採用率 45％、樣本 1,679 人', '0.45 1679', '', []],
+    ['正文寫了就算有出處', '13 部的總集數', '16 12 20', '本文整理 13 部韓劇。', []],
+    ['年份、日期、版本、範圍、序號不算主張', '2026 年 11/25 前 GPT-6.1 的 PM2.5 20–29 第 3 步', '', '', []],
+    ['百分點差與變化率', '價格降 20%，準確率多 5.2 個百分點', '舊價 50 新價 40 舊 80.1% 新 85.3%', '', []],
+    ['標題寫錯百分比', '價格降 30%', '舊價 50 新價 40', '', ['30']],
+  ];
+  for (const [name, title, data, body, want] of titleCases) cases.push([name, { title, data, body }, want]);
   let bad = 0;
   for (const [name, svg, want] of cases) {
+    if (typeof svg === 'object') {
+      const got = unsupportedTitleNumbers(svg.title, svg.data, svg.body);
+      if (got.join() !== want.join()) { bad++; console.log(`✗ ${name}: 期望 [${want}]，實際 [${got}]`); }
+      continue;
+    }
     const got = codes(svg);
     const ok = want.every((c) => got.includes(c)) && (want.length || !got.length);
     if (!ok) { bad++; console.log(`✗ ${name}: 期望含 [${want}]，實際 [${got}]`); }

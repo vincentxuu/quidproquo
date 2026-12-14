@@ -47,24 +47,27 @@ A naive implementation rescans the entire corpus and recounts pair frequencies a
   "title": "The BPE training loop: count, merge, repeat",
   "lang": "en",
   "width": 640,
-  "height": 460,
+  "height": 560,
   "nodes": [
     {"id": "init", "label": "Initialize\nSplit each word into base symbols\n(byte-level: 0-255)", "x": 210, "y": 50, "w": 300, "h": 70},
     {"id": "count", "label": "Count adjacent pair frequencies\n(weighted by word frequency)", "x": 210, "y": 160, "w": 300, "h": 70},
     {"id": "merge", "label": "Merge the most frequent pair\nRecord this merge rule", "x": 210, "y": 270, "w": 300, "h": 70, "tone": "accent"},
-    {"id": "stop", "label": "Stop condition: vocab-size target\nor merge-count limit reached?", "x": 210, "y": 380, "w": 300, "h": 60}
+    {"id": "stop", "label": "Stop condition: vocab-size target\nor merge-count limit reached?", "x": 210, "y": 380, "w": 300, "h": 60},
+    {"id": "done", "label": "Output merge rules (in recorded order)\nand vocab", "x": 210, "y": 490, "w": 300, "h": 60}
   ],
   "edges": [
     {"from": "init", "to": "count", "step": 1},
     {"from": "count", "to": "merge", "step": 2},
     {"from": "merge", "to": "stop", "step": 3},
-    {"from": "stop", "to": "count", "step": 4, "label": "Not reached yet,\nback to counting", "via": [[400, 380], [400, 160]], "labelAt": [400, 320], "tone": "warn"}
+    {"from": "stop", "to": "count", "step": 4, "label": "Not reached yet,\nback to counting", "via": [[400, 380], [400, 160]], "labelAt": [400, 320], "tone": "warn"},
+    {"from": "stop", "to": "done", "step": 5, "label": "Reached"}
   ],
   "steps": [
     "First split each word in the corpus into base symbols. Byte-level BPE always starts from the 256 UTF-8 byte values, guaranteeing a starting symbol for any input.",
     "Count the frequency of every adjacent symbol pair across the whole corpus. This is a global, word-frequency-weighted count, not a per-word one.",
     "Merge the single most frequent pair into a new symbol, and record this merge rule in discovery order — this order has to be replayed exactly during encoding later.",
-    "Check whether the vocab-size target or merge-count limit has been reached. If not, loop back to counting frequencies and run another merge round until the stop condition holds."
+    "Check whether the vocab-size target or merge-count limit has been reached. If not, loop back to counting frequencies and run another merge round until the stop condition holds.",
+    "Once the target is reached, stop and output the merge rules in their recorded order, plus the vocab. Encoding replays this order and never recounts frequencies."
   ],
   "caption": "Simplified for clarity: tie-breaking rules and normalization details are omitted. The point that matters is keeping \"training counts globally and records in order\" separate from \"encoding applies a fixed order and never recounts.\""
 }
