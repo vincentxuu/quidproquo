@@ -44,3 +44,5 @@
 - 2026-12-12 第三批部署成功（run 48832468266）。第四批 19 篇初稿全完成；Codex 冷讀：10 篇已依回饋改稿，另 7 篇也已改稿完成；icon-comprehension 冷讀答案在 scratchpad/cold/ans/ 尚未改稿；bateman 由寫稿 agent 自跑 codex。62 改稿、跨篇核對約 20 項、補連結 43 處＋總覽、verify 綠、dev 看圖完成；待使用者確認後 commit
 - 2026-12-12 第四批已 push（11e91b592）。第五批經典 13 篇派工中（11、27、32 早已上線，誤派已停）：48 57 63 68 69 71 72 77 83 85 91 100 101
 - 2026-12-12 第五批 13 篇完成：Codex 冷讀全數改稿、跨篇核對 7 類、補連結（總覽連上 13 篇）、verify 綠、dev 看圖（Snow 篇 NASA 圖改用全尺寸）；待使用者確認後 commit。剩書籍導讀 45 篇（需書正文）
+- 2026-12-14 第六批（書籍導讀，授權公開正文可讀者）派工：61 neurath-isotype、66 dear-data、67 data-sketches、70 data-feminism、109 wilke-fundamentals。公開全文盤點見 books-public-text.md；其餘 40 本只有部分樣章或無公開正文，等使用者決定。
+- 2026-12-14 第六批 5 篇完成：三關＋Codex 冷讀改稿、跨篇核對（cross-check.md 第六批）、written-posts 73 行、dev 截圖正常。pnpm verify 只剩 check:course-videos（CS2680 checkedAt 過期，非本系列）紅。待使用者確認 commit。

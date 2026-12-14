@@ -122,7 +122,7 @@ draft: false
 - [裝飾不是原罪：插畫放旁邊、長條不改形、圖示當資料單位](/posts/design/2026-12-10-infographic-icons-pictographs)
 - [圖示看得懂嗎：辨識度、文字標籤與理解度測試](/posts/design/2026-12-10-infographic-icon-comprehension)
 - [插畫、隱喻與主視覺](/posts/design/2026-12-10-infographic-illustration-metaphor)
-- 延伸：[Larkin & Simon 1987 談圖什麼時候比文字省力](/posts/design/2026-12-10-infographic-larkin-simon-diagrams)、Tversky《Mind in Motion》、[Bateman〈Useful Junk?〉與四次重做](/posts/design/2026-12-10-infographic-bateman-useful-junk)、[Snow 霍亂地圖與挑戰者號](/posts/design/2026-12-10-infographic-snow-cholera-challenger)、Neurath 與 Isotype、[公共圖記號是誰發明、怎麼選出來的](/posts/design/2026-12-10-infographic-public-symbols)、McCandless 與它受到的批評、[2020 防疫圖卡：總柴與口罩地圖](/posts/design/2026-12-10-infographic-taiwan-2020-pandemic-graphics)、[韓國確診者動線與中國健康碼](/posts/design/2026-12-10-infographic-korea-routes-health-code)、[營養標示與包裝正面標示](/posts/design/2026-12-10-infographic-nutrition-front-of-pack)、[檢驗報告與登機證怎麼畫](/posts/design/2026-12-10-infographic-lab-reports-boarding-passes)
+- 延伸：[Larkin & Simon 1987 談圖什麼時候比文字省力](/posts/design/2026-12-10-infographic-larkin-simon-diagrams)、Tversky《Mind in Motion》、[Bateman〈Useful Junk?〉與四次重做](/posts/design/2026-12-10-infographic-bateman-useful-junk)、[Snow 霍亂地圖與挑戰者號](/posts/design/2026-12-10-infographic-snow-cholera-challenger)、[Neurath 與 Isotype](/posts/design/2026-12-10-infographic-neurath-isotype)、[公共圖記號是誰發明、怎麼選出來的](/posts/design/2026-12-10-infographic-public-symbols)、McCandless 與它受到的批評、[Lupi 與 Posavec《Dear Data》](/posts/design/2026-12-10-infographic-dear-data)、[Bremer 與 Wu《Data Sketches》](/posts/design/2026-12-10-infographic-data-sketches)、[2020 防疫圖卡：總柴與口罩地圖](/posts/design/2026-12-10-infographic-taiwan-2020-pandemic-graphics)、[韓國確診者動線與中國健康碼](/posts/design/2026-12-10-infographic-korea-routes-health-code)、[D'Ignazio 與 Klein《Data Feminism》](/posts/design/2026-12-10-infographic-data-feminism)、[營養標示與包裝正面標示](/posts/design/2026-12-10-infographic-nutrition-front-of-pack)、[檢驗報告與登機證怎麼畫](/posts/design/2026-12-10-infographic-lab-reports-boarding-passes)
 
 ### 六、一串畫面與影片
 
@@ -151,7 +151,7 @@ draft: false
 - [把設計判斷拆成四種：腳本、知識、範例、人](/posts/design/2026-12-10-infographic-four-kinds-of-judgment)
 - [先發散，再收斂](/posts/design/2026-12-10-infographic-diverge-then-converge)
 - 本站個案：[關卡全過，成品卻輸了](/posts/design/2026-12-10-infographic-site-case-gates-passed)
-- 延伸：[Mackinlay 1986 APT](/posts/design/2026-12-10-infographic-mackinlay-apt)、Wilke《Fundamentals of Data Visualization》、[Datawrapper 與 Flourish](/posts/design/2026-12-10-infographic-datawrapper-flourish)、[消失的圖表團隊](/posts/design/2026-12-10-infographic-disappearing-graphics-teams)
+- 延伸：[Mackinlay 1986 APT](/posts/design/2026-12-10-infographic-mackinlay-apt)、[Wilke《Fundamentals of Data Visualization》](/posts/design/2026-12-10-infographic-wilke-fundamentals)、[Datawrapper 與 Flourish](/posts/design/2026-12-10-infographic-datawrapper-flourish)、[消失的圖表團隊](/posts/design/2026-12-10-infographic-disappearing-graphics-teams)
 
 ## 五種篇目怎麼讀
 

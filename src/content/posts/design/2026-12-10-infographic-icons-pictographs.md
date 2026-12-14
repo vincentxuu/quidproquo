@@ -58,7 +58,7 @@ Tufte 對插畫最硬的一句，是 [Bateman 等人 2010 年的論文](https://
 
 **圖示不表示任何數值時，會分心。** 長條圖後面加一張背景圖，讀者記數值的誤差比其他版本大了將近一半，回答「哪個比較多」也比較慢。這張背景圖跟資料屬於同一類主題，只是不表示任何數值，仍然造成干擾。把軸上的類別名稱換成圖示，誤差也比用文字高。作者的建議是：圖示只用來表示資料；類別名稱用文字。
 
-這跟 [Isotype](https://en.wikipedia.org/wiki/Isotype_(picture_language)) 的第一條規則一致。Otto Neurath 1925 年起在維也納發展這套圖像統計，規則是一個圖示代表固定的數量，數量多就多排幾個同樣大小的圖示。單一圖示不放大，因為放大之後讀者不知道該比高度還是面積。系列裡的〈[把機率畫成可以數的東西](/posts/design/2026-12-10-infographic-countable-probability)〉用的圖示陣列，也是同一個原則：一格代表一個人。
+這跟 [Isotype](https://en.wikipedia.org/wiki/Isotype_(picture_language)) 的第一條規則一致。Otto Neurath 1925 年起在維也納發展這套圖像統計，規則是一個圖示代表固定的數量，數量多就多排幾個同樣大小的圖示（他的規則書導讀見〈[象形圖為什麼是一排小人](/posts/design/2026-12-10-infographic-neurath-isotype)〉）。單一圖示不放大，因為放大之後讀者不知道該比高度還是面積。系列裡的〈[把機率畫成可以數的東西](/posts/design/2026-12-10-infographic-countable-probability)〉用的圖示陣列，也是同一個原則：一格代表一個人。
 
 ## 兩題判準
 

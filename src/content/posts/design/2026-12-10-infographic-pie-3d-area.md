@@ -68,7 +68,7 @@ Hill 的結論可以直接拿來用：長條比較「有彈性」，部分占整
 
 這跟 [Heer 與 Bostock 2010](https://vis.stanford.edu/files/2010-MTurk-CHI.pdf) 的發現一致：比較矩形面積時，正方形最難判斷，作者推測讀者是拿邊長來代替面積。
 
-人形圖示本身沒有問題，問題在用「大小」表示數量。[Burns 等人 2021](https://groups.cs.umass.edu/hci-vis/wp-content/uploads/sites/33/2021/06/DesigningWithPictos_TVCG21.pdf) 比較用重複圖示計數的版本和用幾何面積的版本，讀者讀出數字、看出結論的準確度整體沒有差異。重複而不是放大，正是 Isotype 圖示系統一開始的原則。想用人形圖示，就讓一個人代表固定的數量，用個數表示多寡。
+人形圖示本身沒有問題，問題在用「大小」表示數量。[Burns 等人 2021](https://groups.cs.umass.edu/hci-vis/wp-content/uploads/sites/33/2021/06/DesigningWithPictos_TVCG21.pdf) 比較用重複圖示計數的版本和用幾何面積的版本，讀者讀出數字、看出結論的準確度整體沒有差異。重複而不是放大，正是 Isotype 圖示系統一開始的原則（見〈[象形圖為什麼是一排小人](/posts/design/2026-12-10-infographic-neurath-isotype)〉）。想用人形圖示，就讓一個人代表固定的數量，用個數表示多寡。
 
 地圖上的行政區面積也是同一類問題：面積大的區不代表人多。
 

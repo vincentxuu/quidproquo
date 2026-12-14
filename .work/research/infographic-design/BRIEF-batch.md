@@ -4,6 +4,7 @@
 3. 寫完自己接著做三關（.agents/skills/post-verify、post-review、post-polish 的 SKILL.md 照做，問題直接改稿，中英同步）＋冷讀，紀錄寫 .work/reviews/2026-12-10-<slug>.md（含 ## post-verify、## post-review、## post-polish、## 冷讀）。查證紀錄寫 .work/<slug>/evidence.md。
 4. 跑 check:references、check:tw、register-scan、pnpm check:no-emoji。回覆 5 行內。
 已寫完可連結：.work/research/infographic-design/written-posts.txt。
-同批並行（第五批：經典導讀，彼此不放連結；需要提到時只寫主題，不寫成已發佈）：order 48、57、63、68、69、71、72、77、83、85、91、100、101。
-第一到四批共 55 篇已上線，可以連結，見 written-posts.txt。
-經典篇：照範圍卡回答聚焦問題；原始作品／文件／判決／報告要找一手來源；流傳說法（如「一張圖救了倫敦」）要查證並分清事實與神話；台灣案例要附日期與出處。
+同批並行（第六批：書籍導讀，彼此不放連結；需要提到時只寫書名，不寫成已發佈）：order 61 neurath-isotype、66 dear-data、67 data-sketches、70 data-feminism、109 wilke-fundamentals（slug 照這個，檔名 2026-12-10-infographic-<slug>.md／-en.md）。
+第一到五批共 68 篇已上線，可以連結，見 written-posts.txt。
+書籍篇：照 book-guide-contract.md 正文先後（1→1a→2→…→7），tags 加 reading-guide。書的正文一定要讀：授權公開全文的網址見 books-public-text.md 該 order 那一行，從那裡讀，引原文附章節。不用 archive.org 借閱本或盜版 PDF。Dear Data 讀官網明信片、Data Sketches 讀官網 24 篇長文時，正文要說明讀的是官網版本、與紙本書不完全相同。
+冷讀：你不能派子 agent，冷讀先自己做；主 session 之後會另用 Codex 做獨立冷讀，審稿紀錄照實寫「獨立冷讀由主 session 另以 Codex 補做」，不要寫使用者同意任何事。
