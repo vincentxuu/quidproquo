@@ -68,7 +68,7 @@ Encoding quantity as circle size, square size or an enlarged person icon is comm
 
 This fits a finding from [Heer and Bostock 2010](https://vis.stanford.edu/files/2010-MTurk-CHI.pdf): when comparing rectangle areas, squares were the hardest, which the authors read as viewers using side length as a proxy for area.
 
-Person icons are not the problem; using their size to show quantity is. [Burns et al. 2021](https://groups.cs.umass.edu/hci-vis/wp-content/uploads/sites/33/2021/06/DesigningWithPictos_TVCG21.pdf) compared infographics that counted repeated icons with versions that used geometric area, and accuracy for reading off numbers and drawing conclusions did not differ overall. Repetition rather than enlargement was a founding principle of the Isotype system. If you use person icons, let each icon stand for a fixed quantity and show amounts by count.
+Person icons are not the problem; using their size to show quantity is. [Burns et al. 2021](https://groups.cs.umass.edu/hci-vis/wp-content/uploads/sites/33/2021/06/DesigningWithPictos_TVCG21.pdf) compared infographics that counted repeated icons with versions that used geometric area, and accuracy for reading off numbers and drawing conclusions did not differ overall. Repetition rather than enlargement was a founding principle of the Isotype system (see "[Why Pictographs Come in Rows of Little People](/posts/design/2026-12-10-infographic-neurath-isotype-en)"). If you use person icons, let each icon stand for a fixed quantity and show amounts by count.
 
 Administrative areas on a map are the same kind of problem: a large district does not mean many people.
 

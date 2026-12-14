@@ -334,3 +334,41 @@ zh＋en 各一：order 4、5、15、19、23、24、30、31；只改 zh：order 2
 - 舊篇指向第五批：6 處（countable-probability → hurricane-cone-typhoon；click-remember-understand → taiwan-2020-pandemic-graphics；task-before-form → dataviz-manifestos；icon-comprehension → public-symbols；segel-heer-narrative → rosling-bubbles；simpleinfo-shasha77 → taiwan-2014-explainers）
 - 總覽：第五批 13 篇全部連上（zh、en 各 13 條，延伸清單第四、五、六、七段；原本沒列的 Snow、公共圖記號、營養標示、檢驗報告與登機證、解說影片經典、路標字體 6 篇依規劃表 order 補進所屬段落）。另外「做懶人包與影片」路線補 3 條（服貿、簡訊設計、2020 防疫圖卡）、偏誤段補 3 條（颶風預報圖、路標字體、倫敦地鐵圖）。
 - 補完後 zh／en 每篇的系列連結集合一致（linkdiff 0 差異）；`\[〈\[` 0 處。
+
+## 第六批（2026-12-14）
+
+範圍：第六批 5 篇書籍導讀（neurath-isotype、dear-data、data-sketches、data-feminism、wilke-fundamentals）彼此、以及對已上線 68 篇。方法同第五批：腳本抽出人名／研究／數字關鍵字（Tufte、data-ink／資料墨水、Lupi、Data Humanism、peak infographics、Isotype、Neurath、Arntz、Haroz 2015、Burns 2021、Bateman／Syeda、Borkin、Wilke、Correll、Skau & Kosara、Franconeri 2021、D'Ignazio、Boy／Morais／Dhawka、Periscopic、Bremer、Wu、Bigelow、Dow、Peck、McCandless、Meeks 等）在 73 篇 zh／en 的出現位置，逐句對照；依據以各篇 `.work/<slug>/evidence.md`、`.work/infographic-<slug>/evidence.md` 與論文導讀篇為準。本輪衝突都能由 evidence 或導讀篇裁決，沒有新增網頁抓取。
+
+### (a) 說法不一致 — 已修
+- **Bateman 重做「長期記憶優勢在哪一版消失」**：data-feminism、wilke-fundamentals 寫「在線上版消失」。依 bateman-useful-junk（論文導讀本家）重做表：四次重做全部在線上做（研究 2、4 是 Zoom 視訊），優勢消失的是「線上表單版」（研究 1）；該篇 tldr 與 wilke evidence 第 45 行也寫「線上表單版」。改成「線上表單版」／online-form version。改：data-feminism（zh/en）、wilke-fundamentals（zh/en）
+- **Lupi 的「pictograms and a few big numbers」**：dear-data tldr 寫「兩個圖示加一個大數字」，正文引文與 dataviz-manifestos 引文都是 a few big numbers。tldr 改「幾個大數字」（en：a few big numbers）。改：dear-data（zh/en）
+- dataviz-manifestos 的小節標題也寫「反對兩個圖示加一個大數字」（en：pictograms and a big number），屬意譯；改標題會動錨點，未改，記錄在此。
+
+核對後一致、未改：Haroz 2015 的五項結果（疊圖示只在每列四五個以內較好記、範圍到 10／15 好處消失；背景圖誤差約大 45%＝「將近一半」；類別名稱換圖示記錯更多；象形圖最先被點開；雙圖記憶誤差略小）neurath-isotype ↔ icons-pictographs ↔ neurath evidence Exp1–5；Burns 2021 準確度整體無差（neurath-isotype ↔ pie-3d-area，pie evidence 原句）；Neurath 1925 維也納（icons-pictographs ↔ neurath-isotype）；Dear Data 2014 秋起一年、52 週、第 1 週看時間（dear-data ↔ data-sketches ↔ dataviz-manifestos）；Lupi「慢下來」只有作者推論、沒量過讀者（dear-data ↔ dataviz-manifestos）；Boy 2017「效果非常相似」、Morais 2021「至多很小」、Dhawka 2022 同質小人（data-feminism ↔ illustration-metaphor ↔ dataviz-manifestos，兩份 evidence 原句）；Correll 2020 折線也被截斷誇大、斷軸記號救不回來（wilke-fundamentals ↔ newsroom-rules-evidence ↔ ft-visual-data）；Skau & Kosara 2016 角度最不重要（wilke-fundamentals ↔ pie-3d-area）；Tufte 1983、data-ink ratio「within reason」（wilke-fundamentals ↔ focus-over-declutter ↔ tufte-powerpoint-columbia ↔ bateman-useful-junk）；Franconeri 2021 去雜訊證據（wilke ↔ focus-over-declutter）；Dow 2010 平行組較好（data-sketches ↔ diverge-then-converge）；Periscopic 2025 結束營業（data-feminism ↔ disappearing-graphics-teams）；Polygraph 與 The Pudding（data-sketches ↔ the-pudding）。Bigelow（data-sketches 的 Bigelow 2014 設計師研究 vs mobile-cjk-type 的 Legge & Bigelow 2011 字體回顧）、Wu（Shirley Wu vs Lan、Wu & Cao 2023 vs Lien & Wu）、Peck（dear-data 的 Peck 2019 只出現在 rosling-bubbles 參考資料，不同引用）是不同人或不同論文，不是衝突。
+
+### (b) 書籍篇重複別篇的細節 — 已修（一句結論＋連過去）
+- dear-data「Lupi 的 Data Humanism」一段：PRINT 原文引文、「把設計當化妝／也承認讓讀者熟悉新圖表語言」與 dataviz-manifestos（宣言導讀本家）重複 → 縮成一句（副標＋批評＋四個方向）＋連 dataviz-manifestos，保留本篇獨有的「宣言主張 vs 明信片」對照表（zh/en）。
+- 邊界未改：
+  - neurath-isotype 的 Haroz 2015 對照表：實驗方法已交給 icons-pictographs（「實驗怎麼做的…有完整介紹」）；表格是「Neurath 規則 ↔ 結果」的逐條對照，加上後面「兩條要修正」的論證，是本書篇獨有的角度，數字只有「將近一半」一個，保留。
+  - data-feminism 的 Boy 2017／Morais 2021 段：illustration-metaphor 也只是引結論，沒有一篇是這兩個實驗的導讀本家；data-feminism 用它來修正書中「情緒化的圖讓人學得更多」，保留，補連結到 illustration-metaphor。
+  - wilke-fundamentals 的 Correll 2020 段：已寫「實驗細節在 newsroom-rules-evidence 有更完整的說明」；本篇獨有的是「讀者讀對數字仍被帶偏 → bad 不比 wrong 輕」的論證，保留。
+  - Bateman 在 data-feminism、wilke-fundamentals 都只一句結論＋連 bateman-useful-junk，方向正確。
+
+### (c) 未寫篇寫成已發佈／規劃句
+- 5 篇 grep「系列之後／後面會／之後會／未發佈／撰寫中／later in this series／will cover／forthcoming」：0 處。5 篇中所有不帶連結的〈…〉都是書名、章名或作品名，沒有指向未寫篇。提到的未寫書籍（McCandless《Information is Beautiful》、Cairo 序文）只寫書名、沒有連結。
+- 舊 68 篇：指向這 5 本書的地方都是純文字（總覽「Neurath 與 Isotype」「Wilke《Fundamentals…》」、pie-3d-area 的 Isotype、icons-pictographs 的 Neurath、dataviz-manifestos 的 Dear Data），沒有「之後會寫」句；全部改成連結，見 (e)。
+
+### (d) 篇名與實際 title 不符 — 已修
+- 腳本比對全系列 73 篇 zh／en 所有 `〈[篇名](連結)〉`、`"[Title](link)"`、`“[Title](link)”`（允許在 `：`、`，`、`?` 等斷點截短）：zh 0 處；en 2 處，都在 neurath-isotype-en：`How 'Position Beats Angle' Was Measured` 單引號 → 改成雙引號，與實際 title 及站上其他 6 處寫法一致。修完複跑 0 處。
+
+### 補連結數（每處中英各一，以「處」計一組）
+- 第六批內：6 處（neurath-isotype → public-symbols〔Arntz 影響公共場所圖記號〕；data-sketches → dear-data、the-pudding；data-feminism → illustration-metaphor〔anthropographics〕；wilke-fundamentals → color-decisions〔Okabe–Ito 與色覺〕、diverge-then-converge〔ugly 列「出兩三張小稿讓人挑」〕）。其餘提到的同系列篇名，原稿第一次出現處都已有連結；腳本複查 5 篇×2 語言，無未連結的篇名或主題關鍵字。
+- 舊篇指向第六批：3 處（pie-3d-area → neurath-isotype；icons-pictographs → neurath-isotype；dataviz-manifestos → dear-data）。
+- 總覽：第六批 5 篇全部連上（zh、en 各 5 條）。第五段延伸：「Neurath 與 Isotype」改成連結；McCandless（order 65，未寫，保留純文字）後補 Dear Data（66）、Data Sketches（67）；韓國動線（69）後補 Data Feminism（70）。第八段延伸：Wilke（109）改成連結。
+- 連結格式沿用站上慣例：en 連到 `/posts/design/<slug>-en`（不加 `/en/` 前綴；全系列 483 個 en 內部連結都是這個格式）。
+- 補完後 zh／en 每篇的系列連結集合一致（linkdiff 0 差異）；`\[〈\[` 0 處；所有系列連結指到的檔案都存在、都在 written-posts.txt 內。
+
+### 驗證
+- `pnpm check:references`：0 error（218 warning 都是全站既有的「參考資料可能不足」，本輪改的 9 篇 zh 沒有出現在 warning 清單）。
+- `pnpm check:tw`（改過的 9 個 zh 檔：neurath-isotype、dear-data、data-sketches、data-feminism、wilke-fundamentals、pie-3d-area、icons-pictographs、dataviz-manifestos、design-series-intro）：0 blocking、0 to review。
+- 未 commit。kosara-haroz-replication（zh/en）在本輪開始前已有別的 session 的未提交改動，本輪沒有碰。
