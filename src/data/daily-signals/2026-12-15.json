@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T03:40:00Z",
+  "routineId": "J",
+  "signalCount": 11,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "source": "google-blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google 推出新版 Gemini agent：App 內新增 Agent 分頁，把問答、長期計畫與背景代辦收在同一條持續對話，可打電話、訂位、監控價格、登入網站。免費在美國、加拿大、澳洲、南韓上線，Gemini Live 的 agent 功能同步擴到 70 多種語言。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "cnbc",
+        "ars-technica"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "source": "huggingface-deepseek-ai",
+      "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "deepseek"
+      ],
+      "section": "F1",
+      "ring": 1,
+      "summary": "DeepSeek 在 Hugging Face 以 MIT 授權釋出 V4.1-Flash-1214 權重，模型卡自家基準顯示 Terminal-Bench 4.1 從 1017 版的 39.2 升到 61.1（以 Claude Code harness 跑）。據二手報導，新版支援平行 tool call，API 的 deepseek-flash 別名與價格不變；官方模型卡自述仍落後頂級閉源模型。",
+      "relevance": 0.92,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-003",
+      "title": "Make your own phone widgets with Claude",
+      "source": "claude-com",
+      "sourceUrl": "https://claude.com/resources/articles/make-widgets",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 讓 Claude 直接生成 iPhone、iPad、Android 主畫面的自訂 widget，可串接已連結的 App 取資料（如會議準備、發佈倒數、商店訂單），Pro、Max、Ultra 方案以 beta 提供。",
+      "relevance": 0.72,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-004",
+      "title": "OpenAI Agents SDK for Python v1.0.0-alpha.7",
+      "source": "github-openai-agents-python",
+      "sourceUrl": "https://github.com/openai/openai-agents-python/releases",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "unverified",
+      "category": "framework-release",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "OpenAI Agents SDK Python 發佈 1.0.0-alpha.7：Code Mode 支援已儲存的 Responses，可讓指定函式不進 code cell。破壞性變更是指令重試需重新審批，升級時要移除依 command 或 call ID 快取審批結果的邏輯。",
+      "relevance": 0.78,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-005",
+      "title": "Qwen Code v0.30.0",
+      "source": "github-qwenlm",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "publishedDate": "2026-12-13",
+      "dateConfidence": "unverified",
+      "category": "open-source",
+      "companies": [
+        "alibaba-qwen"
+      ],
+      "section": "F1",
+      "ring": 3,
+      "summary": "阿里 Qwen 團隊發佈開源終端 coding agent Qwen Code v0.30.0：qwen serve 把 session 分散到多個 ACP 子程序（預設每個 8 個），本地子 session 可用 git worktree 隔離編輯，hook 可個別停用並有 session 範圍斷路器。",
+      "relevance": 0.65,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-006",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "source": "lupovis",
+      "sourceUrl": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+      "publishedDate": "2026-12-13",
+      "dateConfidence": "unverified",
+      "category": "security-incident",
+      "companies": [
+        "anthropic",
+        "openai",
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Lupovis 發現攻擊者利用 Vite 開發伺服器漏洞 CVE-2026-140097（CVSS 9.1，需 dev server 對外開放）植入後門，優先竊取 Claude Code、Codex、Gemini CLI 與 Antigravity 的登入憑證。開發者機器上的 AI 編碼工具憑證成為直接目標。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-hacker-news",
+        "csoonline"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "source": "reuters",
+      "sourceUrl": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "microsoft"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "路透獨家：兩名駭客利用 Microsoft IIS 漏洞（CVE-2026-142748，CVSS 9.8）並以 AI 工具輔助，入侵 NASA、能源部、專利局等近 80 個美國聯邦與地方機關。資安業者表示 AI 讓攻擊速度快上許多；受害規模由路透檢視外洩資料得出，嚴重度尚未確認。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "securityweek"
+      ]
+    },
+    {
+      "id": "sig-008",
+      "title": "South Korea to Offer AI Agent Access via Text, Calls and Apps",
+      "source": "bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "南韓政府啟動全國性 agentic AI 服務「AI for All」，SK Telecom、Kakao、KT 負責提供，12 月 15 日起約 5,200 萬人可透過電話、簡訊、App、KakaoTalk 甚至電視使用 AI agent。（據彭博報導，頁面對抓取端有擋，內容取自搜尋摘要）",
+      "relevance": 0.65,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-009",
+      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+      "source": "the-guardian",
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 3,
+      "summary": "澳洲總理 Albanese 與 OpenAI、Anthropic 高層會面討論 AI 驅動的網路攻擊，綠黨要求立即管制；報導指工黨的 AI 立法預計 2027 年初提出，上個月政府已宣布設立盯著前沿 AI 公司的新監管機構。",
+      "relevance": 0.6,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-010",
+      "title": "CBK Bars AI-Only Account Approvals Under New Payments Onboarding Rules",
+      "source": "kenyan-wall-street",
+      "sourceUrl": "https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據肯亞媒體報導，肯亞央行發布支付業者開戶指令：客戶與商戶分四級身分驗證，並禁止僅憑 AI 判定建立或維持客戶關係，AI 系統須經獨立測試，高風險、被拒或有爭議的申請要有人工覆核。未見央行原文，細節以指令全文為準。",
+      "relevance": 0.55,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-011",
+      "title": "How EchoStar put AI in every employee's hands with AWS Quick",
+      "source": "aws-blog",
+      "sourceUrl": "https://aws.amazon.com/blogs/industries/how-echostar-put-ai-in-every-employees-hands-with-aws-quick",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "unverified",
+      "category": "enterprise-deployment",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "AWS 案例：受管制的電信業者 EchoStar 經 538 項標準的 RFI 後選用 AWS Quick，整合 50 多個內部系統的企業搜尋與無程式碼 agent builder，並要求集中治理、可觀測與稽核軌跡。屬廠商自述案例，未見獨立數據。",
+      "relevance": 0.5,
+      "crossValidated": false
+    }
+  ]
+}
