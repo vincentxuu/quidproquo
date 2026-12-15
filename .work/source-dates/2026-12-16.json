@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-16",
+  "checkedAt": "2026-12-15T19:36:33.199Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Meet Skydive: ChatGPT sees and operates your Mac in real time",
+      "sourceUrl": "https://openai.com/index/meet-skydive/",
+      "publishedDate": "2026-12-14",
+      "status": "stale",
+      "detail": "頁面發佈於 2026-09-03，比 2026-12-16 早 104 天"
+    },
+    {
+      "id": "sig-002",
+      "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
+      "sourceUrl": "https://www.calcalistech.com/ctechnews/article/peki3qp7w",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-15（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler SVM Flaw in Six-Hour Attack",
+      "sourceUrl": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-15（meta:datepublished）"
+    },
+    {
+      "id": "sig-004",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "sourceUrl": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "publishedDate": "2026-12-15",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-005",
+      "title": "India weighs existing laws to regulate AI, may avoid standalone legislation",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/aiq/india-weighs-existing-laws-to-regulate-ai-may-avoid-standalone-legislation/articleshow/136729625.cms",
+      "publishedDate": "2026-12-15",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-006",
+      "title": "Sea's View on the Future of Agentic Software Development with Codex",
+      "sourceUrl": "https://openai.com/index/sea-david-chen",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（time）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Advancing coding in low-resource programming languages",
+      "sourceUrl": "https://openai.com/index/low-resource-programming-languages",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-16（time）"
+    },
+    {
+      "id": "sig-008",
+      "title": "Introducing a model router for Claude Enterprise",
+      "sourceUrl": "https://claude.com/resources/articles/auto-model-router",
+      "publishedDate": "2026-12-14",
+      "status": "ok",
+      "detail": "2026-12-14（json-ld）"
+    },
+    {
+      "id": "sig-009",
+      "title": "Bringing Chat and Work together in ChatGPT",
+      "sourceUrl": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+      "publishedDate": "2026-12-14",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-010",
+      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+      "sourceUrl": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-15（json-ld）"
+    }
+  ]
+}
