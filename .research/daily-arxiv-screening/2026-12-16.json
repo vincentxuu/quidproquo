@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-16",
+ "status": "published",
+ "selectedCount": 2,
+ "candidateSources": {
+  "layerA": "arXiv cs.AI /new batch Tue 2026-12-15 (206 new submissions); cs.CL/cs.MA not rescanned",
+  "layerB": [
+   "HF Daily Papers API (first page only)"
+  ],
+  "layerC": "lookback 12-02 to 12-15: not re-evaluated (2612.17463 watch from 12-15 gained no new signals)"
+ },
+ "generatedAt": "2026-12-16T02:50:00+08:00",
+ "candidates": [
+  {
+   "arxivId": "2612.19734",
+   "title": "The Safety Tax Squeeze",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data, published days ago",
+   "institution": "BUPT",
+   "communitySignals": [],
+   "credibility": "conditional",
+   "credibilityEvidence": [
+    "Abstract, Fig 2, Sec 4-6: paired MSR/RS-Gate controls, cluster-bootstrap CI"
+   ],
+   "evidenceMaturity": "preliminary",
+   "evidenceMaturityReason": "main effect CI lower bound +1.3; change vs original model not significant",
+   "reproducibility": "partial-artifacts",
+   "reproducibilityEvidence": [
+    "Table 3 manifest of 18 splits; code link not confirmed"
+   ],
+   "editorialConfidence": "medium",
+   "editorialConfidenceReason": "small open backbones, LLM judged violations",
+   "primaryLimitation": "three open backbones, three blind attack sets",
+   "hiddenAssumption": "Blind attack suites with LLM judges represent attacks met in deployment",
+   "hiddenAssumptionImpact": "Gap may shrink or change sign on other attacks or human-labelled violations; gate-passing-but-weaker pattern remains for tested suites",
+   "presentation": "clear",
+   "presentationReason": "design and estimands clearly stated",
+   "relevance": "direct",
+   "novelty": "substantive",
+   "todayImportance": "high",
+   "practicalLink": "clear",
+   "decision": "selected",
+   "reason": "selected"
+  },
+  {
+   "arxivId": "2612.19499",
+   "title": "Just Redefine the Portal",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data, published days ago",
+   "institution": "SJTU + China Telecom TeleAI",
+   "communitySignals": [],
+   "credibility": "conditional",
+   "credibilityEvidence": [
+    "Sec 6.1-6.5, Tables 1-3, Table 5, Fig 12"
+   ],
+   "evidenceMaturity": "preliminary",
+   "evidenceMaturityReason": "serving speed on two replayed traces, SGLang only",
+   "reproducibility": "partial-artifacts",
+   "reproducibilityEvidence": [
+    "software versions and hardware listed; code link not confirmed"
+   ],
+   "editorialConfidence": "medium",
+   "editorialConfidenceReason": "author-run numbers traceable to tables",
+   "primaryLimitation": "SGLang, four open models, two traces",
+   "hiddenAssumption": "Masking tokens via visibility gives the same task quality as deleting them, though later tokens' KV was computed while hidden tokens were visible",
+   "hiddenAssumptionImpact": "Speedups stand, but quality parity would rest only on the reported benchmarks",
+   "presentation": "clear",
+   "presentationReason": "interface and setup well specified",
+   "relevance": "direct",
+   "novelty": "substantive",
+   "todayImportance": "medium",
+   "practicalLink": "clear",
+   "decision": "selected",
+   "reason": "selected"
+  },
+  {
+   "arxivId": "2612.20191",
+   "title": "HaltBench",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data",
+   "institution": "single author",
+   "communitySignals": [],
+   "credibility": "not-assessed",
+   "evidenceMaturity": "proof-of-concept",
+   "reproducibility": "not-assessed",
+   "editorialConfidence": "not-assessed",
+   "primaryLimitation": "16 live trials, one agent configuration, 4 trials per condition",
+   "hiddenAssumption": "not-assessed",
+   "hiddenAssumptionImpact": "not-assessed",
+   "presentation": "not-assessed",
+   "relevance": "direct",
+   "novelty": "substantive",
+   "todayImportance": "medium",
+   "practicalLink": "speculative",
+   "decision": "watch",
+   "rejectionCategory": "stronger-competitor",
+   "reason": "Stop/permission-withdrawal question is relevant, but evidence is 4 trials per condition with one configuration and an unconfirmed paired prediction; Safety Tax Squeeze has 455 runs with CIs."
+  },
+  {
+   "arxivId": "2612.20037",
+   "title": "Deterring Machines",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "institution": "not-assessed",
+   "communitySignals": [],
+   "credibility": "not-assessed",
+   "hiddenAssumption": "not-assessed",
+   "decision": "watch",
+   "rejectionCategory": "stronger-competitor",
+   "reason": "Preregistered 44-model design is interesting, but only the abstract was read; today's selected papers had body evidence checked and more direct engineering links."
+  },
+  {
+   "arxivId": "2612.17933",
+   "title": "MinCPSD",
+   "source": [
+    "layerB"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 1,
+   "topicGate": "reject",
+   "decision": "rejected",
+   "rejectionCategory": "off-topic",
+   "reason": "Reasoning-model distillation training method, not directly about agent construction.",
+   "hiddenAssumption": "not-assessed"
+  }
+ ]
+}
