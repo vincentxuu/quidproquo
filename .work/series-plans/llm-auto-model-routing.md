@@ -2,7 +2,7 @@
 
 日期：2026-12-11
 狀態：已確認，開寫 order 0＋1。
-使用者確認：2026-12-14（原話「ok」，當時同時掛著弧線範圍、實作收尾、reasoning effort、圖表規則四題，依 `user-approval` 不算逐題核准；agent 照四題的建議記錄如下，待使用者逐題確認：9 篇弧線、範圍卡與斷崖處理；實作收尾併入 order 5 附錄；reasoning effort 分在 order 1 與 order 6）
+使用者確認：2026-12-15（D2–D5；原話「D2–D4 照建議，D5 可以」。D2：9 篇弧線、範圍卡與斷崖處理照草案；D3：實作收尾併入 order 5 附錄；D4：reasoning effort 分在 order 1 與 order 6；D5：已上線的 order 0、1 核可。2026-12-14 的「ok」同時掛四題，依 `user-approval` 不算逐題核准）；2026-12-16 D6（order 2 發佈）核可，原話「ok」，當時只有 D6 一題待決
 category：`ai-agents`
 研究筆記：`.work/research/llm-auto-model-routing/research-note.md`（精讀抽取紀錄在同資料夾 `deep-read/`，來源登錄 `sources.jsonl`）
 
