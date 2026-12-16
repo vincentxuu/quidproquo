@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-17",
+  "signals": 15,
+  "referenceItems": 418,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Reuters reported",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-has-43-000-ai-agents-at-work"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "tldr-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "DeepSeek V4.1-Flash",
+      "url": "https://onthewire.ai/article/deepseek-moves-its-flash-api-to-v4-1-flash-1214-and-releases-mit-licensed-weight?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-s-new-skydive-runs-your-mac"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+      "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "the-ai-daily-in",
+        "itmedia-aiplus",
+        "opentrends"
+      ],
+      "title": "Google opens background Computer Use to free Gemini Mac users",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "Anthropic's economic research",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-has-43-000-ai-agents-at-work"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "post about keeping people in the loop",
+      "url": "https://openai.com/index/preserving-human-understanding/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-s-new-skydive-runs-your-mac"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Multiverse Computing",
+      "url": "https://multiversecomputing.com/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=watch-run-more-ai-with-less-computer"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai",
+        "ithome-ai"
+      ],
+      "title": "模型发布 Google 发布 Lyria 4 音乐模型，支持歌曲编辑",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI 介绍 dynamic weird machine programming 漏洞利用技术",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "url": "https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "heise-ki",
+        "itmedia-aiplus"
+      ],
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "began driverless runs",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-s-new-skydive-runs-your-mac"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "found testing gaps",
+      "url": "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-s-new-skydive-runs-your-mac"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "产品应用 Google 推出重新设计的 Flow agent，最长可制作 60 秒视频",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "Google 发布《AI 与经济图谱 2.0》报告",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "相关链接： https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "AI isn't killing US jobs yet, Anthropic says",
+      "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+      "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+      "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring (Valida Pau/The Information)",
+      "url": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel (Thomas Brewster/Forbes)",
+      "url": "http://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzOTM0OSwiZXhwIjoxNzk4MDQ0MTQ5LCJhcnRpY2xlSWQiOiJUUTVCM01LSzNOWUEwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.7jWWTPt7h0mgLpt0GrqC36zdFo0jSMZ64kc6FweM9ss"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Despite Anthropic being potentially the best VC investment ever, Dario Amodei faces intense animosity from many VCs, who cite issues like regulatory capture (Dan Primack/Axios)",
+      "url": "https://www.axios.com/2026/12/16/dario-amodei-venture-capitalists"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "US-listed companies raised a record $318B in 2026 via share sales alone, driven by tech's AI spending plans, passing the prior record of $285B set in 2020 (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/tech-s-318-billion-us-share-sale-record-sets-high-bar-for-2027"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "ithome-ai"
+      ],
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents (8 minute read)",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "AI Is Reshaping the Software Industry—What Was Discussed at This Shenzhen Forum?",
+      "url": "https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "\"Fully resolved JEPA\" goes viral: 24 hours later—traffic explosion or China's AI's GPT moment?",
+      "url": "https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Just now, Seedance 2.6 officially launched! Most competitive week in video model history; 3.0 already on the way",
+      "url": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Not Building Robots, Just Selling Data to Reach $1.4 Billion Valuation! 27-Year-Old Sci-Fi Fan Finds New Opportunity",
+      "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "What You Should Know About Post-Quantum Cryptography",
+      "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Amazon Launches Ergo: A 1.1 Trillion Parameter Open-Weight Agent Model",
+      "url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "OpenAI Launches AI-Powered Performance Factory to Ensure Fast and Stable Operation of ChatGPT",
+      "url": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Four months to reach industry No.1, Dou Bao Work has no magic",
+      "url": "https://www.tmtpost.com/8243539.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "First Hands-On Test: Domestic Apple AI Full Version – iPhone and Mac Both Supported, Half Delight, Half Concern",
+      "url": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+  ],
+  "noHits": [
+    "sig-003",
+    "sig-008",
+    "sig-010",
+    "sig-011",
+    "sig-014"
+  ],
+  "regionItems": {
+    "china": 98,
+    "us": 105,
+    "middle-east": 7,
+    "europe": 45,
+    "india": 52,
+    "japan": 20,
+    "korea": 11,
+    "taiwan": 30,
+    "global": 50
+  },
+  "regionMatchedItems": {
+    "us": 20,
+    "china": 11,
+    "india": 2,
+    "japan": 1,
+    "taiwan": 1,
+    "global": 1
+  },
+  "regionCoveredSignals": {
+    "us": 10,
+    "global": 2,
+    "china": 5,
+    "india": 2,
+    "japan": 1,
+    "taiwan": 1
+  }
+}
