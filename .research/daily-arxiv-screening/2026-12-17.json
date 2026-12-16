@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-17",
+ "status": "published",
+ "selectedCount": 3,
+ "candidateSources": {
+  "layerA": "arXiv cs.AI/cs.CL/cs.MA /new batch Wed 2026-12-16 (185 new submissions)",
+  "layerB": [
+   "HF Daily Papers API (first page)",
+   "Semantic Scholar (429 rate limited for 2 of 3; one lookup ok)"
+  ],
+  "layerC": "lookback 12-03 to 12-16: not re-evaluated"
+ },
+ "generatedAt": "2026-12-17T03:10:00+08:00",
+ "candidates": [
+  {
+   "arxivId": "2612.24280",
+   "title": "More Agents, More Echo",
+   "source": [
+    "layerA",
+    "layerB"
+   ],
+   "sourceCount": 2,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "institution": "Zhejiang U + NTU + PolyU",
+   "credibility": "conditional",
+   "decision": "selected",
+   "reason": "selected",
+   "communitySignals": [
+    "HF Daily Papers 6 votes",
+    "GitHub repo"
+   ],
+   "citationVelocity": "no data, published 2 days ago",
+   "credibilityEvidence": [
+    "Sec 4.1 setup, Table 1, Sec 4.4 scaling, Limitations"
+   ],
+   "evidenceMaturity": "preliminary",
+   "reproducibility": "full-artifacts",
+   "editorialConfidence": "medium",
+   "primaryLimitation": "truthful agents, nameable fact units, English only",
+   "hiddenAssumption": "HiddenBench-style tasks with discrete nameable facts represent real multi-agent work",
+   "hiddenAssumptionImpact": "Echo mechanism stands; gains on messy knowledge unknown",
+   "presentation": "clear",
+   "relevance": "direct",
+   "novelty": "substantive",
+   "todayImportance": "high",
+   "practicalLink": "clear"
+  },
+  {
+   "arxivId": "2612.24625",
+   "title": "CertMem",
+   "source": [
+    "layerA",
+    "layerB"
+   ],
+   "sourceCount": 2,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "institution": "Zhejiang U + NTU + PolyU",
+   "credibility": "conditional",
+   "decision": "selected",
+   "reason": "selected",
+   "communitySignals": [
+    "HF Daily Papers 7 votes",
+    "GitHub repo"
+   ],
+   "citationVelocity": "no data, published 2 days ago",
+   "credibilityEvidence": [
+    "Sec 5.1, Table 1, App D judge validation, App F error analysis"
+   ],
+   "evidenceMaturity": "preliminary",
+   "reproducibility": "full-artifacts",
+   "editorialConfidence": "medium",
+   "primaryLimitation": "FC-PO built by authors with their own undetermined labels",
+   "hiddenAssumption": "Partially ordered evidence in author-built FC-PO matches real conversations",
+   "hiddenAssumptionImpact": "MEME gains on dependency/deletion remain; FC-PO edge may shrink",
+   "presentation": "clear",
+   "relevance": "direct",
+   "novelty": "substantive",
+   "todayImportance": "medium",
+   "practicalLink": "clear"
+  },
+  {
+   "arxivId": "2612.23685",
+   "title": "When Redaction Breaks Debugging",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "institution": "Independent researchers",
+   "credibility": "conditional",
+   "decision": "selected",
+   "reason": "selected",
+   "citationCount": 0,
+   "citationVelocity": "0 citations, published 2 days ago",
+   "communitySignals": [
+    "GitHub + Zenodo only"
+   ],
+   "credibilityEvidence": [
+    "Abstract, Sec 5.2-5.6, Limitations"
+   ],
+   "evidenceMaturity": "proof-of-concept",
+   "reproducibility": "full-artifacts",
+   "editorialConfidence": "low",
+   "primaryLimitation": "synthetic tasks; 73 of 79 natural mistakes from one agent",
+   "hiddenAssumption": "One small agent family and templated PII represent production traces",
+   "hiddenAssumptionImpact": "Placeholder-severing mechanism plausible; sizes of effect unknown elsewhere",
+   "presentation": "clear",
+   "relevance": "direct",
+   "novelty": "adaptation",
+   "todayImportance": "medium",
+   "practicalLink": "clear"
+  },
+  {
+   "arxivId": "2612.24421",
+   "title": "ClosurePlan",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "institution": "unknown",
+   "credibility": "not-assessed",
+   "decision": "watch",
+   "reason": "Tool-set compilation is solid (NP-hardness proof, 5 catalogs) but it is a planning-layer optimization with less cross-agent relevance than the three selected; abstract read only, body not checked",
+   "rejectionCategory": "stronger-competitor",
+   "hiddenAssumption": "not-assessed"
+  },
+  {
+   "arxivId": "2612.24075",
+   "title": "Measurable planning signals rarely govern action in CoT agents",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "institution": "unknown",
+   "credibility": "not-assessed",
+   "decision": "watch",
+   "reason": "Interesting but a cognitive-style fit on a two-step drifting task with four open models; practical link to agent builds weaker than selected; body not read",
+   "rejectionCategory": "stronger-competitor"
+  },
+  {
+   "arxivId": "2612.23635",
+   "title": "SkillSkepticBench",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "institution": "unknown",
+   "credibility": "not-assessed",
+   "decision": "rejected",
+   "reason": "Primary pre-registered hypothesis not confirmed and secondary effects failed replication, so no actionable finding yet; evidence-insufficient",
+   "rejectionCategory": "evidence-insufficient"
+  },
+  {
+   "arxivId": "2612.23859",
+   "title": "Hinge",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "institution": "unknown",
+   "credibility": "not-assessed",
+   "decision": "watch",
+   "reason": "RL training method for SWE agents; training-methodology focus, only abstract read, result gains modest relative to selected agents-in-flow topics",
+   "rejectionCategory": "stronger-competitor"
+  },
+  {
+   "arxivId": "2612.25039",
+   "title": "Lossless Is Not a Benchmark Score",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "institution": "single author",
+   "credibility": "not-assessed",
+   "decision": "rejected",
+   "reason": "Single-plugin audit of one author's own LCM-X on Hermes; too narrow to generalize",
+   "rejectionCategory": "evidence-insufficient"
+  }
+ ]
+}
