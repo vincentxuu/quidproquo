@@ -57,7 +57,7 @@
 | 93 | 木村博之《インフォグラフィックス》 | ❌ | https://www.seibundo-shinkosha.net/book/art/18543/ | — | 出版社頁面只有目錄 |
 | 93 | 櫻田潤《インフォグラフィック制作ガイド》 | ❌ | https://bookwalker.jp/de1a7fcdd9-13bf-4035-bd9f-8cc973a97256/ | — | 只有 BOOK☆WALKER 的通路試讀（有但不算） |
 | 95 | RE:LAB《人人都能上手的資訊圖表設計術》 | ❌ | https://www.kingstone.com.tw/basic/freeread/2800000086734/ | — | 金石堂試閱有 1-5 節等片段，屬通路試閱（有但不算）。relab.cc 的書籍頁回 406 |
-| 99 | Kirk《Data Visualisation: A Handbook for Data Driven Design》 | 🟡（邊界，約 10%） | https://in.sagepub.com/sites/default/files/upm-assets/146110_book_item_146110.pdf | SAGE 官方樣章（第 3 版） | 42 頁 ÷ 全書約 400 頁（頁數推測）。第 1 版的 SAGE 樣章網址 au.sagepub.com 已經下載不到 |
+| 99 | Kirk《Data Visualisation: A Handbook for Data Driven Design》 | 🟡（邊界，約 10%） | https://in.sagepub.com/sites/default/files/upm-assets/146110_book_item_146110.pdf | SAGE 官方樣章（第 3 版） | 42 頁 ÷ 全書 320 頁（Sage 商品頁），約 13%。第 1 版的 SAGE 樣章網址 au.sagepub.com 已經下載不到 |
 | 105 | Yau《Visualize This》2 版 | ❌（樣章約 5%） | https://media.wiley.com/product_data/excerpt/63/13942148/1394214863-8.pdf | Wiley 官方 excerpt | 第 1 章 20 頁 ÷ 約 430 頁。book.flowingdata.com 只放程式碼和資料 |
 | 109 | Wilke《Fundamentals of Data Visualization》 | ✅ | https://clauswilke.com/dataviz/ | CC BY-NC-ND 4.0（作者網站註明） | 全書線上版，原始碼在 https://github.com/clauswilke/dataviz |
 

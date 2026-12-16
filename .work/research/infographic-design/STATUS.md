@@ -46,3 +46,5 @@
 - 2026-12-12 第五批 13 篇完成：Codex 冷讀全數改稿、跨篇核對 7 類、補連結（總覽連上 13 篇）、verify 綠、dev 看圖（Snow 篇 NASA 圖改用全尺寸）；待使用者確認後 commit。剩書籍導讀 45 篇（需書正文）
 - 2026-12-14 第六批（書籍導讀，授權公開正文可讀者）派工：61 neurath-isotype、66 dear-data、67 data-sketches、70 data-feminism、109 wilke-fundamentals。公開全文盤點見 books-public-text.md；其餘 40 本只有部分樣章或無公開正文，等使用者決定。
 - 2026-12-14 第六批 5 篇完成：三關＋Codex 冷讀改稿、跨篇核對（cross-check.md 第六批）、written-posts 73 行、dev 截圖正常。pnpm verify 只剩 check:course-videos（CS2680 checkedAt 過期，非本系列）紅。待使用者確認 commit。
+- 2026-12-15 第六批已上線 e4f5ca6ff，5 篇頁面確認。剩 40 本書，已提三組建議（樣章單章導讀／使用者提供電子書／改列延伸閱讀），等使用者回覆。
+- 2026-12-15 第七批 9 篇單章導讀完成：三關＋Codex 冷讀改稿、跨篇核對（cross-check.md 第七批）、written-posts 82 行、verify 全綠、dev 截圖正常。待使用者確認 commit。

@@ -40,7 +40,7 @@ description: "導讀檢驗報告與登機證兩組著名的重設計：Wired 201
 
 比賽分整體設計、用藥、病史、檢驗摘要四個獎項（[比賽頁](https://healthdesign.devpost.com/)）。參賽規則只要求交出設計圖或網頁，「不需要負責寫出可運作的版本」，只要做得出來、欄位照臨床摘要的標準格式就好。ONC 隔年 1 月在[部落格](https://healthit.gov/blog/consumer/winners-patient-health-record-graphic-design-contest-announced/)公布結果，說參賽件數創下紀錄。首獎是芝加哥設計公司 gravitytank 團隊的「Nightingale」，[獎金 1.6 萬美元](https://www.vitallaw.com/news/agency-news-winner-of-the-ehr-contest-announced/hld01860c96507bba1000acabd8d385ad169407b)。
 
-[Nightingale 的提案](http://healthdesignchallenge.com/showcase/nightingale/nightingale.pdf)裡，檢驗結果那一頁的說明寫著：結果畫在「doing well」到「concerning」的色帶上，而不是只給「病人看不懂的數字」。每個項目旁邊還有歷次結果的小折線、白話解說和改善建議。這個色帶的想法，和後來實驗裡效果最好的漸層數線很接近。但整份提案裡看不到使用者訪談或測試，ONC 的公告也只說評審和策展人「受到啟發」。
+[Nightingale 的提案](http://healthdesignchallenge.com/showcase/nightingale/nightingale.pdf)裡，檢驗結果那一頁的說明寫著：結果畫在「doing well」到「concerning」的色帶上，而不是只給「病人看不懂的數字」。每個項目旁邊還有歷次結果的[小折線](/posts/design/2026-12-10-infographic-tufte-beautiful-evidence)、白話解說和改善建議。這個色帶的想法，和後來實驗裡效果最好的漸層數線很接近。但整份提案裡看不到使用者訪談或測試，ONC 的公告也只說評審和策展人「受到啟發」。
 
 公告當時說，策展人會從得獎作品挑出元素，做成開源框架放上 GitHub，讓病歷系統廠商直接套用。後來的成果是 [bbClear](https://github.com/blue-button/bbClear)，作者是檢驗摘要類第二名的 M. Jackson Wilkinson。它的最後一筆程式碼提交停在 2013 年 6 月。這次查證沒找到任何得獎作品或 bbClear 的使用者測試、上線評估或被哪家廠商採用的紀錄。
 
