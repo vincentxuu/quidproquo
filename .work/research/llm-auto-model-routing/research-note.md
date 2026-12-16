@@ -204,7 +204,7 @@
 | 12 | Bedrock IPR：同家族兩模型，預測品質，fallback model 是決策錨點不是故障轉移；只對英文最佳化；不依應用資料調整 | AWS docs ✅ | 官方 |
 | 13 | Gemini Apps Auto 在 Hydrogen 與輕量模型間選，並選 thinking level | Gemini Help ✅ | 官方 |
 | 14 | 百煉智能路由 `auto-model-xxxx`：效果優先／成本優先、至少 2 個備選、回應標注實際模型、僅文本 | 百煉 docs 🟡 | 官方 |
-| 15 | RouteLLM：學 P(強模型贏)，門檻 α 越高越偏弱模型；MF 在 MT Bench（Arena＋GPT-4 judge 擴增）CPT(50%)=13.40%、CPT(80%)=31.31%，random 為 49.03%／79.93% | RouteLLM Table 1 ✅ | 作者實證 |
+| 15 | RouteLLM：學 P(強模型贏)，門檻 α 越高越偏弱模型；MF 在 MT Bench（Arena＋GPT-4 judge 擴增）CPT(50%)=13.40%、CPT(80%)=31.31%，random 為 49.03%／78.08%（2026-12-16 更正：79.93% 是 Table 2 MMLU 的值） | RouteLLM Table 1 ✅ | 作者實證 |
 | 16 | RouteLLM 只用 Arena 資料時，MMLU 各 router ≈ random、GSM8K 全部比 random 差；作者歸因分佈外 | RouteLLM Table 2–3 ✅ | 作者實證（自承限制） |
 | 17 | 部落格「85%／45%／35%」相對「全用 GPT-4」、只算 GPT-4 呼叫數；論文 Table 6 的倍數相對 random（3.66×／1.41×／1.49×，品質 95%／92%／87%） | 部落格 ✅、論文 ✅ | 兩個基準不能混用 |
 | 18 | Hybrid LLM：「40% 少呼叫大模型、品質不降」只在 Llama-2 7b／13b 這種差距小的模型對成立；差距大時 40% 對應 10.3% 品質下降 | Hybrid LLM Table 1 ✅ | 作者實證 |
@@ -248,7 +248,7 @@
 | RouteLLM「五種 router」 | 4 種訓練出來的 router＋random 基線 |
 | LLMRouterBench「混合或成本優先情境省約 32%、準確率不降」 | 31.7%；是「performance-cost 設定（13 個旗艦模型）中最佳方法、在追平 GPT-5 準確率時的最大降幅」；「混合／成本優先」不是原文 |
 | LLMRouterBench「HybridLLM、FrugalGPT、OpenRouter 沒勝過最佳單一模型」 | 二元 router 被限定在 Qwen3-235B↔GPT-5；OpenRouter 用的是 2025-12 當時的平台池、不支援 τ²-Bench |
-| 綜述「MF 只需 30% 強模型呼叫達 80% 品質增益」 | 80% 是 PGR（補回強弱差距的 80%），不是「80% 品質」；只在 MT Bench＋GPT-4 judge 擴增資料成立（CPT(80%)=31.31%）；random 是 79.93% 不是綜述寫的 78% |
+| 綜述「MF 只需 30% 強模型呼叫達 80% 品質增益」 | 80% 是 PGR（補回強弱差距的 80%），不是「80% 品質」；只在 MT Bench＋GPT-4 judge 擴增資料成立（CPT(80%)=31.31%）；random 是 78.08%（2026-12-16 重讀 Table 1 更正；原記 79.93% 是 Table 2 MMLU 的值），綜述的「78%」反而接近正確值 |
 | FrugalGPT「最高 98%」 | 只在 HEADLINES 一個資料集 |
 | RouterBench「有效路由器應優於任何單一模型」 | RouterBench 的門檻更嚴：要贏 Zero router（單一模型的機率混合凸包），而 KNN／MLP 沒做到 |
 | RouterEval「router 能超越最佳單一模型」 | 是 oracle 模擬上限，實測 router 多數沒做到 |

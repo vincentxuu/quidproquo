@@ -370,7 +370,7 @@ The rule: unsupported modality, insufficient context (input + reserved output + 
 
 ## Next: once you have data
 
-In the first version, the qualified lists and thresholds are set by people, and the granularity stops at the category: hard and easy questions in the same category get the same list. If you've accumulated preference data ("on this question, did the strong or the weak model answer better"), you can have a model learn "will the strong model win on this one" directly, pushing the decision down to each request. Order 3 covers that route: what RouteLLM learns, how its threshold is set, and why a different batch of traffic can push it back to random.
+In the first version, the qualified lists and thresholds are set by people, and the granularity stops at the category: hard and easy questions in the same category get the same list. If you've accumulated preference data ("on this question, did the strong or the weak model answer better"), you can have a model learn "will the strong model win on this one" directly, pushing the decision down to each request. [Order 3](/posts/ai/2026-12-16-llm-auto-model-learned-routing-en) covers that route: what RouteLLM learns, how its threshold is set, and why a different batch of traffic can push it back to random.
 
 ## References
 

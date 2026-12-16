@@ -2,7 +2,7 @@
 
 日期：2026-12-11
 狀態：已確認，開寫 order 0＋1。
-使用者確認：2026-12-15（D2–D5；原話「D2–D4 照建議，D5 可以」。D2：9 篇弧線、範圍卡與斷崖處理照草案；D3：實作收尾併入 order 5 附錄；D4：reasoning effort 分在 order 1 與 order 6；D5：已上線的 order 0、1 核可。2026-12-14 的「ok」同時掛四題，依 `user-approval` 不算逐題核准）；2026-12-16 D6（order 2 發佈）核可，原話「ok」，當時只有 D6 一題待決
+使用者確認：2026-12-15（D2–D5；原話「D2–D4 照建議，D5 可以」。D2：9 篇弧線、範圍卡與斷崖處理照草案；D3：實作收尾併入 order 5 附錄；D4：reasoning effort 分在 order 1 與 order 6；D5：已上線的 order 0、1 核可。2026-12-14 的「ok」同時掛四題，依 `user-approval` 不算逐題核准）；2026-12-16 D6（order 2 發佈）核可，原話「ok」，當時只有 D6 一題待決；2026-12-16 D7（order 3 發佈）核可，原話「ok」，當時只有 D7 一題待決
 category：`ai-agents`
 研究筆記：`.work/research/llm-auto-model-routing/research-note.md`（精讀抽取紀錄在同資料夾 `deep-read/`，來源登錄 `sources.jsonl`）
 
@@ -37,10 +37,10 @@ category：`ai-agents`
 
 | order | 主題 | 聚焦問題 | 狀態 | 對應來源（✅／🟡，詳見研究筆記 §6–§7） |
 |---|---|---|---|---|
-| 0 | 系列導讀：按下 Auto 之後 | 使用者選 Auto 時系統做了哪幾個決定？每篇回答哪一段？ | 待寫 | Introducing GPT-5 ✅、OpenRouter docs ✅、AgentCore ✅、Bedrock IPR ✅ |
-| 1 | 十個產品的 Auto 怎麼選模 | 各家 Auto 看什麼訊號、讓你控制什麼、告訴你什麼、怎麼收費？ChatGPT 為什麼把自動切換收回？ | 待寫 | ChatGPT release notes 🟡、Copilot docs／Fusion ✅、Grok Build Router ✅、OpenRouter blog ×3 ✅、Foundry ✅、Bedrock ✅、Gemini ✅、Windsurf ✅、Kiro 🟡、百煉 🟡 |
-| 2 | 沒有標註資料的第一版 | 沒有任何標註資料時，怎麼做出可控、可解釋、不會比固定用強模型差的 Auto？ | 待寫 | semantic-router 原始碼 ✅、Foundry ✅、Bedrock ✅、vLLM SR ✅、LiteLLM 🟡、Misguided 🟡 |
-| 3 | 學習式路由：從偏好資料學勝率 | 學習式路由器學的是什麼、門檻怎麼定，為什麼換一批流量就可能退回 random？ | 待寫 | RouteLLM 論文／部落格／repo ✅、Hybrid LLM ✅、kNN 2505.12601 🟡、RouterArena 🟡 |
+| 0 | 系列導讀：按下 Auto 之後 | 使用者選 Auto 時系統做了哪幾個決定？每篇回答哪一段？ | 已發佈 | Introducing GPT-5 ✅、OpenRouter docs ✅、AgentCore ✅、Bedrock IPR ✅ |
+| 1 | 十個產品的 Auto 怎麼選模 | 各家 Auto 看什麼訊號、讓你控制什麼、告訴你什麼、怎麼收費？ChatGPT 為什麼把自動切換收回？ | 已發佈 | ChatGPT release notes 🟡、Copilot docs／Fusion ✅、Grok Build Router ✅、OpenRouter blog ×3 ✅、Foundry ✅、Bedrock ✅、Gemini ✅、Windsurf ✅、Kiro 🟡、百煉 🟡 |
+| 2 | 沒有標註資料的第一版 | 沒有任何標註資料時，怎麼做出可控、可解釋、不會比固定用強模型差的 Auto？ | 已發佈 | semantic-router 原始碼 ✅、Foundry ✅、Bedrock ✅、vLLM SR ✅、LiteLLM 🟡、Misguided 🟡 |
+| 3 | 學習式路由：從偏好資料學勝率 | 學習式路由器學的是什麼、門檻怎麼定，為什麼換一批流量就可能退回 random？ | 已發佈 | RouteLLM 論文／部落格／repo ✅、Hybrid LLM ✅、kNN 2505.12601 🟡、RouterArena 🟡 |
 | 4 | 級聯：先答再驗，不夠好才升級 | 什麼時候「先生成再驗證」比「事先預測」划算？驗證器多不準就開始賠？ | 待寫 | FrugalGPT ✅、AutoMix ✅、RouterBench ✅、Copilot Fusion docs／blog ✅ |
 | 5 | 路由器值不值得 | 怎麼判斷一個路由器真的比固定用一個模型、或在兩個選好的模型間隨機挑更好？ | 待寫 | RouterBench ✅、LLMRouterBench ✅、Misguided 🟡、Task-type gap 🟡、RouterEval 🟡、Cost-of-Pass 🟡 |
 | 6 | 多輪對話裡換模型的代價 | agent 長對話中每輪重新選模為什麼常更貴？什麼時候才該換？ | 待寫 | GitHub Fusion blog ✅、Anthropic caching／preserved thinking ✅、OpenAI caching／reasoning 🟡、OpenRouter docs ✅、LiteLLM 🔎 |
@@ -93,7 +93,7 @@ category：`ai-agents`
 - 讀完後讀者能：判斷手上的路由器訓練資料和自家流量差多遠，並用「強模型呼叫比例」為門檻選一個操作點。
 - 例子：貫穿情境——拿 RouteLLM 預訓練的 MF 直接用在文件問答流量，校準在 30% 強模型呼叫，為什麼仍要先抽一百題人工對照。
 - 自我檢查：給一張 RouteLLM Table 1 的節選，問「用 13.4% 強模型呼叫補回一半差距」相對 random 省多少、相對全用 GPT-4 省多少。答案：random 要 49.03%，所以相對 random 約省 3.66 倍呼叫；相對全用強模型省約 86.6% 強模型呼叫。判準：先說清楚基準是什麼再報節省率。
-- 主圖：成本－品質曲線，回答「學習式路由器比 random 好多少」。x＝強模型呼叫比例，y＝PGR；畫 random 對角線與 MF 曲線，標 CPT(50%)、CPT(80%) 兩點。數字出處：RouteLLM arXiv 2406.18665 v4 Table 1（MT Bench，Arena＋GPT-4 judge 擴增；MF 13.40%／31.31%，random 49.03%／79.93%）。只能標這四點，曲線形狀用示意，圖說寫明。
+- 主圖：成本－品質曲線，回答「學習式路由器比 random 好多少」。x＝強模型呼叫比例，y＝PGR；畫 random 對角線與 MF 曲線，標 CPT(50%)、CPT(80%) 兩點。數字出處：RouteLLM arXiv 2406.18665 v4 Table 1（MT Bench，Arena＋GPT-4 judge 擴增；MF 13.40%／31.31%，random 49.03%／78.08%；79.93% 是 Table 2 MMLU 的值，2026-12-16 更正）。只能標這四點，曲線形狀用示意，圖說寫明。
 - 前置：order 2。
 - 連結：偏好資料與 Bradley-Terry → CS224N post-training 篇；成本與 Pareto → Agent 資源理性篇。
 
