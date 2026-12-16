@@ -289,7 +289,7 @@ The rule: name the baseline before reporting a savings rate. The same router at 
 
 ## Next: answer first, then check
 
-A learned router decides before any model is called, based on a prediction about the distribution; if the prediction is wrong, there's no recovery. The other route is to let the cheap model answer first, check whether the answer is good enough, and escalate only if not: escalated requests pay twice, but the decision is made on the actual answer. Order 4 covers that route: when a cascade beats predicting up front, and how inaccurate the verifier can be before you start losing money.
+A learned router decides before any model is called, based on a prediction about the distribution; if the prediction is wrong, there's no recovery. The other route is to let the cheap model answer first, check whether the answer is good enough, and escalate only if not: escalated requests pay twice, but the decision is made on the actual answer. [Order 4](/posts/ai/2026-12-17-llm-auto-model-cascade-en) covers that route: when a cascade beats predicting up front, and how inaccurate the verifier can be before you start losing money.
 
 This post only covers binary choice. For pools of three or more models, or decisions made step by step over a multi-turn conversation, there is research that trains routers with reinforcement learning (for example [Router-R1](https://arxiv.org/abs/2506.09033)), but the evidence is still limited to public benchmarks. For how to view the cost-quality trade-off as a Pareto curve, the site's [Resource Rationality for Agents post](/posts/ai/2026-06-04-agent-resource-rational-decisions-en) has an overview.
 

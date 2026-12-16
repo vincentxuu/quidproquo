@@ -2,8 +2,8 @@
 
 日期：2026-12-11
 狀態：已確認，開寫 order 0＋1。
-使用者確認：2026-12-15（D2–D5；原話「D2–D4 照建議，D5 可以」。D2：9 篇弧線、範圍卡與斷崖處理照草案；D3：實作收尾併入 order 5 附錄；D4：reasoning effort 分在 order 1 與 order 6；D5：已上線的 order 0、1 核可。2026-12-14 的「ok」同時掛四題，依 `user-approval` 不算逐題核准）；2026-12-16 D6（order 2 發佈）核可，原話「ok」，當時只有 D6 一題待決；2026-12-16 D7（order 3 發佈）核可，原話「ok」，當時只有 D7 一題待決
-category：`ai-agents`
+使用者確認：2026-12-15（D2–D5；原話「D2–D4 照建議，D5 可以」。D2：9 篇弧線、範圍卡與斷崖處理照草案；D3：實作收尾併入 order 5 附錄；D4：reasoning effort 分在 order 1 與 order 6；D5：已上線的 order 0、1 核可。2026-12-14 的「ok」同時掛四題，依 `user-approval` 不算逐題核准）；2026-12-16 D6（order 2 發佈）核可，原話「ok」，當時只有 D6 一題待決；2026-12-16 D7（order 3 發佈）核可，原話「ok」，當時只有 D7 一題待決；2026-12-16 D8（order 4 發佈）核可，原話「ok」，當時只有 D8 一題待決
+category：`ai`（2026-12-16 更正：已發佈各篇實際用 `ai`）
 研究筆記：`.work/research/llm-auto-model-routing/research-note.md`（精讀抽取紀錄在同資料夾 `deep-read/`，來源登錄 `sources.jsonl`）
 
 ## 目標讀者
@@ -41,7 +41,7 @@ category：`ai-agents`
 | 1 | 十個產品的 Auto 怎麼選模 | 各家 Auto 看什麼訊號、讓你控制什麼、告訴你什麼、怎麼收費？ChatGPT 為什麼把自動切換收回？ | 已發佈 | ChatGPT release notes 🟡、Copilot docs／Fusion ✅、Grok Build Router ✅、OpenRouter blog ×3 ✅、Foundry ✅、Bedrock ✅、Gemini ✅、Windsurf ✅、Kiro 🟡、百煉 🟡 |
 | 2 | 沒有標註資料的第一版 | 沒有任何標註資料時，怎麼做出可控、可解釋、不會比固定用強模型差的 Auto？ | 已發佈 | semantic-router 原始碼 ✅、Foundry ✅、Bedrock ✅、vLLM SR ✅、LiteLLM 🟡、Misguided 🟡 |
 | 3 | 學習式路由：從偏好資料學勝率 | 學習式路由器學的是什麼、門檻怎麼定，為什麼換一批流量就可能退回 random？ | 已發佈 | RouteLLM 論文／部落格／repo ✅、Hybrid LLM ✅、kNN 2505.12601 🟡、RouterArena 🟡 |
-| 4 | 級聯：先答再驗，不夠好才升級 | 什麼時候「先生成再驗證」比「事先預測」划算？驗證器多不準就開始賠？ | 待寫 | FrugalGPT ✅、AutoMix ✅、RouterBench ✅、Copilot Fusion docs／blog ✅ |
+| 4 | 級聯：先答再驗，不夠好才升級 | 什麼時候「先生成再驗證」比「事先預測」划算？驗證器多不準就開始賠？ | 已發佈 | FrugalGPT ✅、AutoMix ✅、RouterBench ✅、Copilot Fusion docs／blog ✅ |
 | 5 | 路由器值不值得 | 怎麼判斷一個路由器真的比固定用一個模型、或在兩個選好的模型間隨機挑更好？ | 待寫 | RouterBench ✅、LLMRouterBench ✅、Misguided 🟡、Task-type gap 🟡、RouterEval 🟡、Cost-of-Pass 🟡 |
 | 6 | 多輪對話裡換模型的代價 | agent 長對話中每輪重新選模為什麼常更貴？什麼時候才該換？ | 待寫 | GitHub Fusion blog ✅、Anthropic caching／preserved thinking ✅、OpenAI caching／reasoning 🟡、OpenRouter docs ✅、LiteLLM 🔎 |
 | 7 | 從離線到真實流量 | 離線評測過關後，怎麼在真實流量上確認路由器沒有讓品質悄悄下降？ | 待寫 | Databricks ✅、Ramp ✅、GitHub Fusion blog ✅、ChatGPT release notes 🟡、MixLLM／ParetoBandit 🟡、Cursor 方法文 🔎（動筆前補） |
