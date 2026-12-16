@@ -89,7 +89,7 @@ draft: false
 - [什麼時候該用表格，不要畫圖](/posts/design/2026-12-10-infographic-when-to-use-tables)
 - [表格排版：對齊、數字字型、斑馬紋的證據](/posts/design/2026-12-10-infographic-table-typesetting)
 - [圓餅、3D 與面積圖示錯在哪](/posts/design/2026-12-10-infographic-pie-3d-area)
-- 延伸：[Cleveland & McGill 的排序實驗](/posts/design/2026-12-10-infographic-cleveland-mcgill-heer-bostock)、Bertin《圖形符號學》、Munzner、[Minard 與 Nightingale 重考](/posts/design/2026-12-10-infographic-minard-nightingale-playfair)、Cairo 三本書
+- 延伸：[Cleveland & McGill 的排序實驗](/posts/design/2026-12-10-infographic-cleveland-mcgill-heer-bostock)、Bertin《圖形符號學》、Munzner、[Minard 與 Nightingale 重考](/posts/design/2026-12-10-infographic-minard-nightingale-playfair)、[Cairo《How Charts Lie》](/posts/design/2026-12-10-infographic-cairo-how-charts-lie)、[Cairo《The Functional Art》](/posts/design/2026-12-10-infographic-cairo-functional-art)、[Cairo《The Truthful Art》](/posts/design/2026-12-10-infographic-cairo-truthful-art)
 
 ### 三、重點、顏色、字
 
@@ -102,7 +102,7 @@ draft: false
 - [字放哪裡：直接標註、圖例、指引線與標註量](/posts/design/2026-12-10-infographic-annotation-legends)
 - [替代文字之外：讓看不到圖的人也讀到重點](/posts/design/2026-12-10-infographic-accessibility-beyond-alt)
 - [編輯部的規則，哪些有證據](/posts/design/2026-12-10-infographic-newsroom-rules-evidence)
-- 延伸：Tufte 的三本書、Knaflic《Storytelling with Data》、Minto《金字塔原理》、[PowerPoint 與哥倫比亞號](/posts/design/2026-12-10-infographic-tufte-powerpoint-columbia)、[FT](/posts/design/2026-12-10-infographic-ft-visual-data) 與 [NYT](/posts/design/2026-12-10-infographic-nyt-graphics) 的圖表團隊
+- 延伸：Tufte《The Visual Display of Quantitative Information》與《Envisioning Information》、Knaflic《Storytelling with Data》、Minto《金字塔原理》、[PowerPoint 與哥倫比亞號](/posts/design/2026-12-10-infographic-tufte-powerpoint-columbia)、[Tufte《Beautiful Evidence》與走勢小圖](/posts/design/2026-12-10-infographic-tufte-beautiful-evidence)、[Reynolds《簡報禪》與 Duarte《slide:ology》](/posts/design/2026-12-10-infographic-presentation-zen)、[FT](/posts/design/2026-12-10-infographic-ft-visual-data) 與 [NYT](/posts/design/2026-12-10-infographic-nyt-graphics) 的圖表團隊
 
 ### 四、地圖與不確定性
 
@@ -112,7 +112,7 @@ draft: false
 - [分級決定結論：同一份空污資料為什麼一邊黃一邊紫](/posts/design/2026-12-10-infographic-map-classification-breaks)
 - [誤差線為什麼常被讀錯](/posts/design/2026-12-10-infographic-error-bars-misread)
 - [把機率畫成可以數的東西](/posts/design/2026-12-10-infographic-countable-probability)
-- 延伸：Monmonier《How to Lie with Maps》、Spiegelhalter、[颶風錐與颱風潛勢圖](/posts/design/2026-12-10-infographic-hurricane-cone-typhoon)、[Our World in Data](/posts/design/2026-12-10-infographic-our-world-in-data)
+- 延伸：Monmonier《How to Lie with Maps》、[Spiegelhalter 談不確定性](/posts/design/2026-12-10-infographic-spiegelhalter-uncertainty)、[颶風錐與颱風潛勢圖](/posts/design/2026-12-10-infographic-hurricane-cone-typhoon)、[Our World in Data](/posts/design/2026-12-10-infographic-our-world-in-data)
 
 ### 五、概念圖、圖示、插畫
 
@@ -122,7 +122,7 @@ draft: false
 - [裝飾不是原罪：插畫放旁邊、長條不改形、圖示當資料單位](/posts/design/2026-12-10-infographic-icons-pictographs)
 - [圖示看得懂嗎：辨識度、文字標籤與理解度測試](/posts/design/2026-12-10-infographic-icon-comprehension)
 - [插畫、隱喻與主視覺](/posts/design/2026-12-10-infographic-illustration-metaphor)
-- 延伸：[Larkin & Simon 1987 談圖什麼時候比文字省力](/posts/design/2026-12-10-infographic-larkin-simon-diagrams)、Tversky《Mind in Motion》、[Bateman〈Useful Junk?〉與四次重做](/posts/design/2026-12-10-infographic-bateman-useful-junk)、[Snow 霍亂地圖與挑戰者號](/posts/design/2026-12-10-infographic-snow-cholera-challenger)、[Neurath 與 Isotype](/posts/design/2026-12-10-infographic-neurath-isotype)、[公共圖記號是誰發明、怎麼選出來的](/posts/design/2026-12-10-infographic-public-symbols)、McCandless 與它受到的批評、[Lupi 與 Posavec《Dear Data》](/posts/design/2026-12-10-infographic-dear-data)、[Bremer 與 Wu《Data Sketches》](/posts/design/2026-12-10-infographic-data-sketches)、[2020 防疫圖卡：總柴與口罩地圖](/posts/design/2026-12-10-infographic-taiwan-2020-pandemic-graphics)、[韓國確診者動線與中國健康碼](/posts/design/2026-12-10-infographic-korea-routes-health-code)、[D'Ignazio 與 Klein《Data Feminism》](/posts/design/2026-12-10-infographic-data-feminism)、[營養標示與包裝正面標示](/posts/design/2026-12-10-infographic-nutrition-front-of-pack)、[檢驗報告與登機證怎麼畫](/posts/design/2026-12-10-infographic-lab-reports-boarding-passes)
+- 延伸：[Christiansen《Building Science Graphics》](/posts/design/2026-12-10-infographic-christiansen-science-graphics)、[Larkin & Simon 1987 談圖什麼時候比文字省力](/posts/design/2026-12-10-infographic-larkin-simon-diagrams)、Tversky《Mind in Motion》、[Bateman〈Useful Junk?〉與四次重做](/posts/design/2026-12-10-infographic-bateman-useful-junk)、[Snow 霍亂地圖與挑戰者號](/posts/design/2026-12-10-infographic-snow-cholera-challenger)、[Neurath 與 Isotype](/posts/design/2026-12-10-infographic-neurath-isotype)、[公共圖記號是誰發明、怎麼選出來的](/posts/design/2026-12-10-infographic-public-symbols)、McCandless 與它受到的批評、[Lupi 與 Posavec《Dear Data》](/posts/design/2026-12-10-infographic-dear-data)、[Bremer 與 Wu《Data Sketches》](/posts/design/2026-12-10-infographic-data-sketches)、[2020 防疫圖卡：總柴與口罩地圖](/posts/design/2026-12-10-infographic-taiwan-2020-pandemic-graphics)、[韓國確診者動線與中國健康碼](/posts/design/2026-12-10-infographic-korea-routes-health-code)、[D'Ignazio 與 Klein《Data Feminism》](/posts/design/2026-12-10-infographic-data-feminism)、[營養標示與包裝正面標示](/posts/design/2026-12-10-infographic-nutrition-front-of-pack)、[檢驗報告與登機證怎麼畫](/posts/design/2026-12-10-infographic-lab-reports-boarding-passes)
 
 ### 六、一串畫面與影片
 
@@ -139,7 +139,7 @@ draft: false
 
 - [手機與中文版面的圖怎麼改](/posts/design/2026-12-10-infographic-mobile-cjk-type)
 - [工作室與編輯部怎麼做一張圖](/posts/design/2026-12-10-infographic-studio-newsroom-workflow)
-- 延伸：Lupton《Thinking with Type》、《字型散步 Next》、日本図解書、[RE:LAB](/posts/design/2026-12-10-infographic-relab)、[報導者](/posts/design/2026-12-10-infographic-twreporter)、[SCMP](/posts/design/2026-12-10-infographic-scmp-graphics)、[路標字體：英國 Transport 與美國 Clearview](/posts/design/2026-12-10-infographic-road-sign-typefaces)、[Beck 地鐵圖](/posts/design/2026-12-10-infographic-beck-tube-map)、[資料視覺化宣言怎麼讀](/posts/design/2026-12-10-infographic-dataviz-manifestos)
+- 延伸：[Lupton《Thinking with Type》](/posts/design/2026-12-10-infographic-lupton-thinking-with-type)、《字型散步 Next》、日本図解書、[RE:LAB](/posts/design/2026-12-10-infographic-relab)、[報導者](/posts/design/2026-12-10-infographic-twreporter)、[SCMP](/posts/design/2026-12-10-infographic-scmp-graphics)、[路標字體：英國 Transport 與美國 Clearview](/posts/design/2026-12-10-infographic-road-sign-typefaces)、[Kirk《Data Visualisation》的需求單](/posts/design/2026-12-10-infographic-kirk-dataviz-handbook)、[Beck 地鐵圖](/posts/design/2026-12-10-infographic-beck-tube-map)、[資料視覺化宣言怎麼讀](/posts/design/2026-12-10-infographic-dataviz-manifestos)
 
 ### 八、做成 agent skill
 

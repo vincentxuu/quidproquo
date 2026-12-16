@@ -37,7 +37,7 @@ The left column lists Schwabish's ten rules; the right column lists the experime
 | 7 | Don't repeat units in every cell | None |
 | 8 | Highlight outliers | Indirect: colour scales in cells made finding the maximum faster |
 | 9 | Group similar data and increase white space | None |
-| 10 | Add small visuals where appropriate (bars, heatmaps, sparklines) | Yes: colour and bars help find extremes, but not complex comparisons |
+| 10 | Add small visuals where appropriate (bars, heatmaps, [sparklines](/posts/design/2026-12-10-infographic-tufte-beautiful-evidence-en)) | Yes: colour and bars help find extremes, but not complex comparisons |
 
 An audit of style guides points the same way. Remshard and Queenborough (2023) turned the published guidelines into a checklist, then counted tables actually printed in ecology and evolution journals. [Of 1,068 tables, only about a quarter right-aligned their numeric columns](https://doi.org/10.1002/ece3.10062); most of the rest were left-aligned. They also admit that whether a table used tabular figures was hard to judge objectively from the finished product. The guidelines agree with each other, few tables follow them, and fewer still have been tested.
 

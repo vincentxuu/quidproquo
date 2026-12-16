@@ -372,3 +372,44 @@ zh＋en 各一：order 4、5、15、19、23、24、30、31；只改 zh：order 2
 - `pnpm check:references`：0 error（218 warning 都是全站既有的「參考資料可能不足」，本輪改的 9 篇 zh 沒有出現在 warning 清單）。
 - `pnpm check:tw`（改過的 9 個 zh 檔：neurath-isotype、dear-data、data-sketches、data-feminism、wilke-fundamentals、pie-3d-area、icons-pictographs、dataviz-manifestos、design-series-intro）：0 blocking、0 to review。
 - 未 commit。kosara-haroz-replication（zh/en）在本輪開始前已有別的 session 的未提交改動，本輪沒有碰。
+
+## 第七批（2026-12-15）
+
+範圍：第七批 9 篇單章書籍導讀（cairo-how-charts-lie、cairo-functional-art、cairo-truthful-art、tufte-beautiful-evidence、presentation-zen、spiegelhalter-uncertainty、christiansen-science-graphics、lupton-thinking-with-type、kirk-dataviz-handbook）彼此、以及對已上線 73 篇（全系列 82 篇）。方法同第六批：腳本抽出人名／研究／數字關鍵字（Cairo 三本書與五個特質、Tufte／data-ink／sparkline／走勢小圖／PowerPoint／挑戰者號、Kidd & Castano、Garner／Alley／Trypke／Baker、Spiegelhalter／van der Bles／Gustafson、誤差線／區間／信賴區間、Bringhurst 行長、clreq、Munzner、Kirk、Burns 2021、Bateman 重做、Harrison 2015、Cleveland 任務、Aisch／Tse、visual abstract 試驗、seductive details、Pandey／Rho／截斷軸等）在 82 篇 zh／en 的出現位置，逐句對照；依據以各篇 `.work/<slug>/evidence.md`、`.work/infographic-<slug>/evidence.md` 與論文導讀篇為準。另抓 functional-art 官方樣章 PDF（pdftotext）核對專訪名單一處。
+
+### (a) 說法不一致 — 已修
+- **Bateman 重做「長期記憶優勢在哪一版消失」**：cairo-functional-art 寫「在線上版消失」，與第六批已統一的說法不同。依 bateman-useful-junk（本家）tldr 改成「線上表單版」／online-form version。改：cairo-functional-art（zh/en）
+- **Cleveland & McGill 後續研究換了什麼任務**：cairo-functional-art 寫「任務換成找最大值或看趨勢，排序就會變」；cleveland-mcgill-heer-bostock（本家）列的是找最大值、比平均、看相關，沒有「看趨勢」。改成「找最大值或看相關」／judging correlation。改：cairo-functional-art（zh/en）
+- **Cairo 五個特質的第五項譯名**：cairo-functional-art 寫「有啟發」，cairo-truthful-art（五特質本家，tldr、表格、打分卡）全篇用「讓人更明白」。改成「讓人更明白」；en 兩篇都是 enlightening，不用改。改：cairo-functional-art（zh）
+
+核對後一致、未改：Cairo 生平（邁阿密大學、El Mundo／Época、2012 → 2016 順序）三篇一致；「真實排第一、Functional Art 先出是順序反了」functional-art ↔ truthful-art 與兩份 evidence 一致；functional-art「書中專訪過的 Gregor Aisch」查官方樣章索引（Aisch, Gregor, 326–341，Part IV Profiles）成立，「重要內容不要藏在點擊之後」與 nyt-graphics、scroll-click-static 的 Aisch 2017 更正一致；Burns 等 2021（Cairo 共同作者，functional-art evidence 第 46 行）讀取準確度無差 functional-art ↔ neurath-isotype ↔ pie-3d-area；Bateman 重做「最穩定是讀出立場」kirk ↔ bateman-useful-junk；Harrison 2015 半秒形成好不好看判斷 truthful-art ↔ click-remember-understand ↔ illustration-metaphor ↔ 總覽；Wilke ugly／bad／wrong 對應 truthful-art ↔ wilke-fundamentals；Wilke 推薦書目對 Truthful Art 的評語（truthful evidence 第 63 行原句）；Kidd & Castano 2013 五個實驗只有實驗 1 用非小說、2018 三次預先登記重做「一次成功、兩次無法判斷」（truthful evidence 第 64–65 行，只有本篇提到）；Tufte 生平與 PowerPoint 章（beautiful-evidence「大部分是 2003 年小冊」、Engelhardt 指的史達林閱兵照）↔ tufte-powerpoint-columbia；走勢小圖每列各用自己的 y 軸 beautiful-evidence ↔ when-to-use-tables；截斷軸「放大印象但不太讀錯數字」how-charts-lie（Pandey／Rho）↔ newsroom-rules-evidence、wilke-fundamentals（Correll 2020）↔ datawrapper-flourish（Pandey 2015）；Trypke 2023 63 個研究、Baker 2018 48 個研究 presentation-zen ↔ assertion-evidence-slides；seductive details「扣分比早期估計小、一直留在畫面上的扣比較多」presentation-zen ↔ christiansen ↔ illustration-metaphor；visual abstract 外科期刊與 JAMA 隨機試驗、互動多來自醫療人員 christiansen ↔ click-remember-understand；Larkin「記號要另外學的圖幫不上忙」christiansen ↔ larkin-simon-diagrams；箭頭讀成運作 christiansen、beautiful-evidence ↔ boxes-lines-arrows；clreq 中西間距不多於四分之一字、手機字高約 2.3 公釐 lupton ↔ mobile-cjk-type；NYT 2016 起少做互動 kirk ↔ nyt-graphics；捲動／點擊實驗理解多半打平 kirk ↔ scroll-click-static；誤差線、信賴區間、區間帶的用法 how-charts-lie、truthful-art、spiegelhalter ↔ error-bars-misread ↔ countable-probability（countable-probability 的「文字摘要一樣受信任」與 spiegelhalter 的「加數字範圍不傷信任」量的是不同問題，不衝突）。Spiegelhalter、van der Bles、Gustafson、Lisnic、Seeing Data、Munzner 巢狀模型、Bringhurst 行長只出現在本批各自一篇，沒有可對照的別篇。Bauer（beautiful-evidence 的 Bauer 2010 臨床實驗 vs larkin-simon-diagrams 的 Bauer）是不同研究，不是衝突。
+
+### (b) 書籍篇重複別篇的細節 — 已修（一句結論＋連過去）
+- presentation-zen「後來的研究支持哪些」：Alley 團隊三個實驗的本家是 assertion-evidence-slides（主題篇，三實驗對照表）。刪掉重複的 Wolfe 2012 分數（滿分 23.5、9.8 對 9.2）與 Garner 2011 的 69% 對 39%，各縮成一句結論（「兩組分數很接近」「條列組記得明顯比較多」）；同段已有「三次實驗的細節見〈投影片標題寫一句結論〉」的連結（zh/en）。
+- 邊界未改：
+  - presentation-zen 的 Trypke 2023、Baker 2018 各只一句結論，是用來把《簡報禪》的主張分成「有證據／美學」的論證，保留。
+  - how-charts-lie 的 Pandey 2015、Rho 2024 倒置軸實驗：站上沒有以這兩個實驗為本家的篇（datawrapper-flourish 只引一句 Pandey 結論），保留，並在結尾補連到 newsroom-rules-evidence 的截斷軸實驗。
+  - beautiful-evidence 的 Bauer、Torsvik、Goffin、christiansen 的圖表摘要原始研究、spiegelhalter 的 van der Bles／BBC 實驗、kirk 的 Seeing Data：都只出現在本篇，本篇就是本家。
+  - functional-art 與 truthful-art 對 Cleveland、Bateman、Borkin、Burns、捲動點擊的後續研究都已是一句結論＋連結。
+
+### (c) 未寫篇寫成已發佈／規劃句
+- 9 篇 grep「系列之後／後面會／之後會／未發佈／撰寫中／另一篇／later in this series／will cover／forthcoming」：只有 functional-art「導論還有一個主張，後面會用到」（指同篇後文）與 how-charts-lie「系列另一篇〈地圖上的面積不是人〉」（已連結、已上線），都不是規劃句。9 篇沒有任何指向未寫篇的連結（links.py 的 UNWRITTEN 0）；提到的未寫書（Munzner、Bringhurst《The Elements of Typographic Style》、Duarte《slide:ology》、Made to Stick、Tufte 其他三本）只寫書名。
+- 舊 73 篇：指向這 9 本的地方只有總覽的延伸清單（「Cairo 三本書」「Tufte 的三本書」「Spiegelhalter」「Lupton《Thinking with Type》」，純文字、沒有「之後會寫」句），以及 3 篇談走勢小圖的段落；全部改成連結，見 (e)。
+
+### (d) 篇名與實際 title 不符 — 已修
+- 腳本比對全系列 82 篇 zh／en 所有 `〈[篇名](連結)〉`、`"[Title](link)"`、`“[Title](link)”`（允許在 `：`、`，`、`?` 等斷點截短），修前 2 處：
+  - kirk-dataviz-handbook（zh）：`〈[系列總覽]〉` → `〈[資訊圖表設計：系列總覽]〉`，與站上其他 3 處一致。
+  - christiansen-science-graphics-en：Larkin 篇名裡的論文名用了單引號 `'Why a Diagram is (Sometimes) Worth Ten Thousand Words'`。正文那處外層已是雙引號，改用冒號前的短標題 "[When a Diagram Saves Effort]"（與其他篇引用此篇的寫法一致）；參考資料那處改成雙引號，與實際 title 相同。
+- 修完複跑 0 處。
+
+### 補連結數（每處中英各一，以「處」計一組）
+- 第七批內：12 處。同批互連 2 處（functional-art → truthful-art；truthful-art → functional-art）。連到已上線篇 10 處：how-charts-lie → our-world-in-data、newsroom-rules-evidence〔截斷軸其他實驗〕；functional-art → neurath-isotype〔Neurath 首次出現〕、rosling-bubbles、nyt-graphics〔Grimwade 舉的紐約時報互動圖〕、pie-3d-area〔用功能刪圖型那步〕；truthful-art → wilke-fundamentals〔Wilke 首次出現〕；spiegelhalter → pie-3d-area〔圓餅圖為什麼難比較〕；kirk → datawrapper-flourish、click-remember-understand〔被點開、被記住、被看懂〕。其餘 9 篇裡提到的同系列篇名，原稿第一次出現處都已有連結。其他 7 篇之間彼此沒有互相提到，不硬加。
+- 舊篇指向第七批：3 處，都連到 tufte-beautiful-evidence（when-to-use-tables 的走勢小圖、table-typesetting 規範表第 10 列的走勢小圖、lab-reports-boarding-passes 的 Nightingale 提案「小折線」／sparkline）。
+- 總覽：第七批 9 篇全部連上（zh、en 各 9 條）。第二段延伸：「Cairo 三本書」拆成三條連結（16、17、18）。第三段延伸：「Tufte 的三本書」改成 Tufte《VDQI》與《Envisioning Information》（20、21，未寫，純文字），PowerPoint 與哥倫比亞號（27）後補 Tufte《Beautiful Evidence》（28）、Reynolds《簡報禪》與 Duarte《slide:ology》（29）。第四段延伸：「Spiegelhalter」改成連結（45）。第五段延伸：Larkin（52）前補 Christiansen（51）。第七段延伸：「Lupton《Thinking with Type》」改成連結（90）；Kirk（99）補在路標字體之後、Beck 地鐵圖（100）之前。
+- 連結格式沿用站上慣例：en 連到 `/posts/design/<slug>-en`（不加 `/en/` 前綴）。
+- 補完後 zh／en 每篇的系列連結集合一致（linkdiff 0 差異）；`\[〈\[` 0 處；所有系列連結指到的檔案都存在、都在 written-posts.txt 內。
+
+### 驗證
+- `pnpm check:references`：0 error（218 warning 都是全站既有的「參考資料可能不足」，本輪改的檔案沒有出現在 warning 清單）。
+- `pnpm check:tw`（改過的 10 個 zh 檔：cairo-how-charts-lie、cairo-functional-art、cairo-truthful-art、presentation-zen、spiegelhalter-uncertainty、kirk-dataviz-handbook、when-to-use-tables、table-typesetting、lab-reports-boarding-passes、design-series-intro）：0 blocking、0 to review。
+- 未 commit。kosara-haroz-replication（zh/en）在本輪開始前已有別的 session 的未提交改動，本輪沒有碰。
