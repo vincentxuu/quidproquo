@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-18",
+ "status": "published",
+ "selectedCount": 3,
+ "candidateSources": {
+  "layerA": "arXiv /new batch 2026-12-17 (cs.AI 74, cs.CL 54, cs.MA 1 new submissions + cross-lists)",
+  "layerB": [
+   "HF Daily Papers (fetched, none of selected present)",
+   "Semantic Scholar (429 rate limited)"
+  ],
+  "layerC": "lookback from 2026-12-04 to 2026-12-17 reviewed; watch items not re-promoted (no new signals)"
+ },
+ "generatedAt": "2026-12-17T18:37:07.815960Z",
+ "candidates": [
+  {
+   "arxivId": "2612.26127",
+   "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "selected",
+   "reason": "Delegation as manipulated variable; preregistered 576 runs on 36 real repos",
+   "institution": "Veyon Solutions",
+   "communitySignals": [
+    "not on HF Daily Papers"
+   ],
+   "credibilityEvidence": [
+    "Sec 3 Table 1; Sec 6 Table 4 + preregistered full run; Sec 9 defences"
+   ],
+   "primaryLimitation": "LLM judges (two also victims) decide whether user would want the change",
+   "hiddenAssumption": "LLM judges' view of what the user would want reflects real users",
+   "hiddenAssumptionImpact": "Attack effect stays; the 'forgery is indistinguishable' framing weakens",
+   "credibility": "conditional",
+   "evidenceMaturity": "substantial",
+   "reproducibility": "not-provided",
+   "editorialConfidence": "medium",
+   "presentation": "clear",
+   "relevance": "direct",
+   "novelty": "substantive",
+   "todayImportance": "high",
+   "practicalLink": "clear"
+  },
+  {
+   "arxivId": "2612.25397",
+   "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "selected",
+   "reason": "Measured replay with witnesses on 21,902 real changes; 17 defenses replayed",
+   "institution": "Meta",
+   "communitySignals": [
+    "not on HF Daily Papers"
+   ],
+   "credibilityEvidence": [
+    "Sec 2.2 Table 1; Sec 4.1 (6,306/21,902); Sec 9 limitations"
+   ],
+   "primaryLimitation": "No real calls in data; counts are lower bounds; labels exploratory",
+   "hiddenAssumption": "The approved input schema bounds what the user approved",
+   "hiddenAssumptionImpact": "Counts of 'stale' approvals shrink if users approved intent not schema",
+   "credibility": "pass",
+   "evidenceMaturity": "preliminary",
+   "reproducibility": "partial-artifacts",
+   "editorialConfidence": "medium",
+   "presentation": "clear",
+   "relevance": "direct",
+   "novelty": "substantive",
+   "todayImportance": "medium",
+   "practicalLink": "clear"
+  },
+  {
+   "arxivId": "2612.25697",
+   "title": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "selected",
+   "reason": "Separates applicability from repair on 74 PRs; kappa 0.87",
+   "institution": "ETS Montreal + NYU",
+   "communitySignals": [
+    "not on HF Daily Papers"
+   ],
+   "credibilityEvidence": [
+    "Abstract/Sec 4 counts; Sec 6 limitations"
+   ],
+   "primaryLimitation": "Small sample; both coders are authors",
+   "hiddenAssumption": "Authors' 'likely inapplicable' judgments are correct",
+   "hiddenAssumptionImpact": "Claim that most unsupported fixes answer inapplicable warnings weakens; 15/55 supported stays",
+   "credibility": "conditional",
+   "evidenceMaturity": "proof-of-concept",
+   "reproducibility": "not-provided",
+   "editorialConfidence": "medium",
+   "presentation": "clear",
+   "relevance": "direct",
+   "novelty": "substantive",
+   "todayImportance": "medium",
+   "practicalLink": "clear"
+  },
+  {
+   "arxivId": "2612.26947",
+   "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "watch",
+   "reason": "Same delegation/injection theme as selected 26127 but one hotel-selection task with two 7-8B models; body not read beyond abstract",
+   "rejectionCategory": "stronger-competitor",
+   "credibility": "not-assessed",
+   "hiddenAssumption": "not-assessed"
+  },
+  {
+   "arxivId": "2612.26529",
+   "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "watch",
+   "reason": "Critical review (150 benchmarks, Kendall W=0.10) is position/survey style; no new experiment to check vs selected measurement papers",
+   "rejectionCategory": "stronger-competitor",
+   "credibility": "not-assessed",
+   "hiddenAssumption": "not-assessed"
+  },
+  {
+   "arxivId": "2612.25781",
+   "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "watch",
+   "reason": "Abstract shows 4.7%->72.2% retrieval with schema parameter, five LLMs/90 tasks; overlaps tool-definition trust theme of 25397, body not read",
+   "rejectionCategory": "stronger-competitor",
+   "credibility": "not-assessed",
+   "hiddenAssumption": "not-assessed"
+  },
+  {
+   "arxivId": "2612.25673",
+   "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "watch",
+   "reason": "Preregistered 120-pair benchmark on three memory systems, abstract only; memory topic less tied to today's trust theme",
+   "rejectionCategory": "stronger-competitor",
+   "credibility": "not-assessed",
+   "hiddenAssumption": "not-assessed"
+  },
+  {
+   "arxivId": "2612.25888",
+   "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "watch",
+   "reason": "Judge-evaluation benchmark; abstract only, no evidence read",
+   "rejectionCategory": "stronger-competitor",
+   "credibility": "not-assessed",
+   "hiddenAssumption": "not-assessed"
+  },
+  {
+   "arxivId": "2612.26296",
+   "title": "Cross-Client Skill Poisoning in Federated Agent Systems",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "rejected",
+   "reason": "Abstract only; threat study on self-built FedAgent testbed, weaker evidence than selected",
+   "rejectionCategory": "evidence-insufficient",
+   "credibility": "not-assessed"
+  },
+  {
+   "arxivId": "2612.25827",
+   "title": "Recovering Tool Caches from Mutable Contexts via Projection Steering",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "reject",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "no data (Semantic Scholar 429)",
+   "decision": "rejected",
+   "reason": "KV-cache serving optimization; inference-systems rather than agent construction/safety",
+   "rejectionCategory": "off-topic",
+   "credibility": "not-assessed"
+  }
+ ],
+ "toolDegradation": "Groundlane not used; arXiv/HF/curl direct (egress allowed); Semantic Scholar 429 so venue/citation = arXiv preprint, no data"
+}
