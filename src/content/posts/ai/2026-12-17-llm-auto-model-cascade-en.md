@@ -209,7 +209,7 @@ Criterion: the cost formula has to include the first generation and the verifica
 
 All three approaches are now covered: rule and semantic routing without data in order 2, learning win rates from preference data in order 3, and answer-then-verify here. Each post ran into the same pattern: the paper's numbers look great, and they change with a different dataset, a different batch of traffic, or a different verifier.
 
-Order 5 deals with that: how do you tell whether a router or a cascade actually beats using one fixed model, or picking randomly between two well-chosen models? RouterBench's Zero router, cost-matched random baselines, and confidence intervals all get proper treatment there. For an overview of how cascades and routers compare on a single cost-quality chart, see the site's [post on resource-rational agents](/posts/ai/2026-06-04-agent-resource-rational-decisions-en).
+[Order 5](/posts/ai/2026-12-18-llm-auto-model-router-evaluation-en) deals with that: how do you tell whether a router or a cascade actually beats using one fixed model, or picking randomly between two well-chosen models? RouterBench's Zero router, cost-matched random baselines, and confidence intervals all get proper treatment there. For an overview of how cascades and routers compare on a single cost-quality chart, see the site's [post on resource-rational agents](/posts/ai/2026-06-04-agent-resource-rational-decisions-en).
 
 ## References
 

@@ -2,7 +2,7 @@
 
 日期：2026-12-11
 狀態：已確認，開寫 order 0＋1。
-使用者確認：2026-12-15（D2–D5；原話「D2–D4 照建議，D5 可以」。D2：9 篇弧線、範圍卡與斷崖處理照草案；D3：實作收尾併入 order 5 附錄；D4：reasoning effort 分在 order 1 與 order 6；D5：已上線的 order 0、1 核可。2026-12-14 的「ok」同時掛四題，依 `user-approval` 不算逐題核准）；2026-12-16 D6（order 2 發佈）核可，原話「ok」，當時只有 D6 一題待決；2026-12-16 D7（order 3 發佈）核可，原話「ok」，當時只有 D7 一題待決；2026-12-16 D8（order 4 發佈）核可，原話「ok」，當時只有 D8 一題待決
+使用者確認：2026-12-15（D2–D5；原話「D2–D4 照建議，D5 可以」。D2：9 篇弧線、範圍卡與斷崖處理照草案；D3：實作收尾併入 order 5 附錄；D4：reasoning effort 分在 order 1 與 order 6；D5：已上線的 order 0、1 核可。2026-12-14 的「ok」同時掛四題，依 `user-approval` 不算逐題核准）；2026-12-16 D6（order 2 發佈）核可，原話「ok」，當時只有 D6 一題待決；2026-12-16 D7（order 3 發佈）核可，原話「ok」，當時只有 D7 一題待決；2026-12-16 D8（order 4 發佈）核可，原話「ok」，當時只有 D8 一題待決；2026-12-17 D9（order 5 發佈）核可，原話「繼續」，當時只有 D9 一題待決
 category：`ai`（2026-12-16 更正：已發佈各篇實際用 `ai`）
 研究筆記：`.work/research/llm-auto-model-routing/research-note.md`（精讀抽取紀錄在同資料夾 `deep-read/`，來源登錄 `sources.jsonl`）
 
@@ -42,7 +42,7 @@ category：`ai`（2026-12-16 更正：已發佈各篇實際用 `ai`）
 | 2 | 沒有標註資料的第一版 | 沒有任何標註資料時，怎麼做出可控、可解釋、不會比固定用強模型差的 Auto？ | 已發佈 | semantic-router 原始碼 ✅、Foundry ✅、Bedrock ✅、vLLM SR ✅、LiteLLM 🟡、Misguided 🟡 |
 | 3 | 學習式路由：從偏好資料學勝率 | 學習式路由器學的是什麼、門檻怎麼定，為什麼換一批流量就可能退回 random？ | 已發佈 | RouteLLM 論文／部落格／repo ✅、Hybrid LLM ✅、kNN 2505.12601 🟡、RouterArena 🟡 |
 | 4 | 級聯：先答再驗，不夠好才升級 | 什麼時候「先生成再驗證」比「事先預測」划算？驗證器多不準就開始賠？ | 已發佈 | FrugalGPT ✅、AutoMix ✅、RouterBench ✅、Copilot Fusion docs／blog ✅ |
-| 5 | 路由器值不值得 | 怎麼判斷一個路由器真的比固定用一個模型、或在兩個選好的模型間隨機挑更好？ | 待寫 | RouterBench ✅、LLMRouterBench ✅、Misguided 🟡、Task-type gap 🟡、RouterEval 🟡、Cost-of-Pass 🟡 |
+| 5 | 路由器值不值得 | 怎麼判斷一個路由器真的比固定用一個模型、或在兩個選好的模型間隨機挑更好？ | 已發佈 | RouterBench ✅、LLMRouterBench ✅、Misguided 🟡、Task-type gap 🟡、RouterEval 🟡、Cost-of-Pass 🟡 |
 | 6 | 多輪對話裡換模型的代價 | agent 長對話中每輪重新選模為什麼常更貴？什麼時候才該換？ | 待寫 | GitHub Fusion blog ✅、Anthropic caching／preserved thinking ✅、OpenAI caching／reasoning 🟡、OpenRouter docs ✅、LiteLLM 🔎 |
 | 7 | 從離線到真實流量 | 離線評測過關後，怎麼在真實流量上確認路由器沒有讓品質悄悄下降？ | 待寫 | Databricks ✅、Ramp ✅、GitHub Fusion blog ✅、ChatGPT release notes 🟡、MixLLM／ParetoBandit 🟡、Cursor 方法文 🔎（動筆前補） |
 | 8 | 上線後看不見的失效 | 路由器上線後，哪些失效不會出現在錯誤率上？怎麼設計才能早點看到？ | 待寫 | AgentCore ✅、SRE Book ✅、AWS Builders' Library ✅、Tail at Scale 🟡、Rerouting 🟡、Robust Router-LLMs 🟡 |
@@ -115,6 +115,7 @@ category：`ai`（2026-12-16 更正：已發佈各篇實際用 `ai`）
 - 不講：線上實驗（7）；各基準的完整排行榜。
 - 讀完後讀者能：為自己的路由器設計一份離線評估——選基線、選指標、決定「贏多少才算贏」。
 - 例子：貫穿情境——同一週的三種流量各抽樣，跑固定 S、固定 L、S/L 隨機、路由器四組，畫在同一張成本－品質圖上。
+- 2026-12-17 實寫偏離：只用翻譯與文件問答兩種流量，修 bug 流量多回合、要沙箱重播，留給 order 6、7；模型池簡化為 S/L，文中說明擴成三模型的做法。
 - 自我檢查：給一個路由器的結果「準確率比固定用 L 低 1 點、成本省 40%，兩次重跑的配對分數有 5% 變動」，問能不能宣稱它划算。答案：不能直接宣稱；要先和同成本的兩模型隨機比、算差值的信賴區間，並確認 1 點落差在事先定的非劣界內。判準：基線、變動幅度、事先定的門檻三件都要有。
 - 主圖：點圖（含 95% 信賴區間），回答「商用路由器比『兩個選好的模型隨機挑』好還是差」。每列一個路由器設定，x＝與隨機基線的準確率差（百分點）。數字出處：Dynamic LLM Routers are Often Misguided（arXiv 2610.02762）Table 1，例：Azure balanced −8.4±2.6、Azure quality −2.2±1.9、Not Diamond cost −8.8±2.7、vLLM SR −1.0±1.8、Orca adaptive −10.5±2.8；圖說寫明 OpenRouter 為 2026-08 的 7 日花費版本、題目是 800 題公開基準。動筆前補讀 §5–§7 並確認所有列。
 - 前置：order 3、4。

@@ -209,7 +209,7 @@ GitHub 在同一篇文章也寫了什麼時候不用 cascade。在長、多步�
 
 到這裡，三條路線都講完了：order 2 不用資料的規則與語意路由、order 3 從偏好資料學勝率、這一篇先答再驗。每一篇都看到同一個模式：論文的數字很漂亮，換一個資料集、一批流量或一個驗證器，數字就變了。
 
-order 5 處理這件事：怎麼判斷一個路由器或級聯，真的比固定用一個模型、或在兩個選好的模型之間隨機挑更好？RouterBench 的 Zero router、配對成本的隨機基線、信賴區間，都會在那裡正式登場。級聯和路由放在同一張成本－品質圖上怎麼比，站上的 [Agent 的資源理性篇](/posts/ai/2026-06-04-agent-resource-rational-decisions)有一段概述。
+[order 5](/posts/ai/2026-12-18-llm-auto-model-router-evaluation) 處理這件事：怎麼判斷一個路由器或級聯，真的比固定用一個模型、或在兩個選好的模型之間隨機挑更好？RouterBench 的 Zero router、配對成本的隨機基線、信賴區間，都會在那裡正式登場。級聯和路由放在同一張成本－品質圖上怎麼比，站上的 [Agent 的資源理性篇](/posts/ai/2026-06-04-agent-resource-rational-decisions)有一段概述。
 
 ## 參考資料
 
