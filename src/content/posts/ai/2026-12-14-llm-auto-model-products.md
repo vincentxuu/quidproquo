@@ -34,7 +34,7 @@ series:
 - **揭露**：回應或介面上看不看得到實際用了哪個模型。沒有揭露，你無法稽核，也無法拿它跟固定用一個模型比。
 - **計價**：依實際選到的模型收費、有沒有另收路由費、有沒有折扣，或乾脆用固定費率。
 
-另外記一件事：**Auto 會不會同時選 reasoning effort**。reasoning effort 是推理模型「想多久」的旋鈕（low、medium、high 之類），換 effort 比換模型便宜，因為不用丟掉已建立的 prompt 快取。快取在多輪對話裡的代價留到 order 6 細講；這一篇只會在 Copilot 與 OpenRouter 的段落提到它們「沿快取邊界」或「傾向不換模型」。
+另外記一件事：**Auto 會不會同時選 reasoning effort**。reasoning effort 是推理模型「想多久」的旋鈕（low、medium、high 之類），換 effort 通常比換模型便宜，但不是一律不破快取：Anthropic 文件寫明改 `output_config.effort` 可能讓快取的訊息區塊失效，OpenAI 也把 reasoning effort 列為會影響快取比對的設定；要保住快取，得用 Anthropic 的逐則訊息 effort（beta）或 OpenAI 的 `configuration_update`。快取在多輪對話裡的代價留到 order 6 細講；這一篇只會在 Copilot 與 OpenRouter 的段落提到它們「沿快取邊界」或「傾向不換模型」。
 
 ## 十家一張圖
 
@@ -329,6 +329,10 @@ OpenRouter 的 Auto 換過三次做法：2025-01 [測試 Not Diamond 的 meta mo
 ## 如果要自己做
 
 看完十家，會發現多數產品的核心是同一件事：先用硬性條件篩掉不能用的模型，再依任務類別或難度挑最便宜的合格模型。這個第一版不需要任何標註資料，規則與語意比對就能做，也比較容易解釋與稽核。order 2 從這裡開始。
+
+## 更新紀錄
+
+- 2026-12-17：修正「換 effort 不用丟掉 prompt 快取」一句。依 [Anthropic prompt caching 文件](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)與 [OpenAI prompt caching 文件](https://developers.openai.com/api/docs/guides/prompt-caching)，直接改 effort 也可能讓快取失效，只有逐則訊息 effort 或 `configuration_update` 才保得住。其餘內容未重新查證。
 
 ## 參考資料
 

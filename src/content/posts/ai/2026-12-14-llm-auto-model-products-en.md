@@ -34,7 +34,7 @@ Product behavior follows each vendor's official docs as of 2026-12-14. These pag
 - **Disclosure**: whether the response or UI shows which model actually answered. Without disclosure you can't audit it or compare it against a fixed model.
 - **Billing**: charged by the model actually selected, with or without a routing fee or discount, or at a flat rate.
 
-One more thing is tracked: **whether Auto also picks the reasoning effort**. Reasoning effort is the "how long to think" knob on reasoning models (low, medium, high, and so on). Changing effort is cheaper than changing models because it keeps the prompt cache already built. The cost of caches in multi-turn conversations is order 6's topic; here it only comes up where Copilot routes "along natural cache boundaries" and OpenRouter prefers not to switch models.
+One more thing is tracked: **whether Auto also picks the reasoning effort**. Reasoning effort is the "how long to think" knob on reasoning models (low, medium, high, and so on). Changing effort is usually cheaper than changing models, but it does not always keep the cache: Anthropic's docs say changing `output_config.effort` can invalidate cached message blocks, and OpenAI lists reasoning effort among the settings that affect cache matching. To keep the cache you need Anthropic's per-message effort (beta) or OpenAI's `configuration_update`. The cost of caches in multi-turn conversations is order 6's topic; here it only comes up where Copilot routes "along natural cache boundaries" and OpenRouter prefers not to switch models.
 
 ## All ten in one chart
 
@@ -329,6 +329,10 @@ Answers:
 ## If you build your own
 
 Across the ten, most products share one core: first filter out unusable models with hard constraints, then pick the cheapest qualifying model by task category or difficulty. That first version needs no labeled data; rules and semantic matching can do it, and it's easier to explain and audit. Order 2 starts there.
+
+## Update log
+
+- 2026-12-17: Corrected the claim that changing effort keeps the prompt cache. Per the [Anthropic prompt caching docs](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) and the [OpenAI prompt caching docs](https://developers.openai.com/api/docs/guides/prompt-caching), changing effort directly can also invalidate the cache; only per-message effort or `configuration_update` preserves it. The rest of the post was not re-verified.
 
 ## References
 
