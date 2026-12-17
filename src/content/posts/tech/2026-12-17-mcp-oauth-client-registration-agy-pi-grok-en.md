@@ -113,52 +113,180 @@ Five errors that look unrelated are one problem: the pre-registered client pins 
 
 ## Fix
 
-Line up every field with the registered values; whatever the CLI can't change, hand to a bridge that can.
+Line up every field with the registered values; whatever the CLI can't change, hand to a bridge that can. Below is the complete config for all three CLIs connecting to Notion, Asana, and Slack.
 
-**pi**: override the default host with a full `callbackUrl` (`~/.pi/agent/mcp.json`).
+First, the two pre-registered clients:
+
+| | Asana | Slack |
+|---|---|---|
+| client_id | Create an MCP app in the [Asana developer console](https://app.asana.com/0/my-apps) | `1601185624273.8899143856786` (the official Claude Code Slack plugin's client) |
+| Client secret | Required; keep it in the macOS keychain or an environment variable, never in a config file | Not needed |
+| Registered redirect URI | You choose it when creating the app; this post uses `http://localhost:8080/callback` | `http://localhost:3118/callback` |
+| Scope | `default` | 34 scopes, from `scopes_supported` at `https://mcp.slack.com/.well-known/oauth-protected-resource` |
+
+Replace `<ASANA_CLIENT_ID>`, `<keychain-service>`, and `<you>` with your own values. Store the Asana secret in the keychain with `security add-generic-password -s <keychain-service> -a "$USER" -w` (with no value it prompts, so nothing lands in shell history).
+
+### pi (`~/.pi/agent/mcp.json`)
+
+pi has the most complete settings: `callbackUrl` takes a full URL that overrides the default `127.0.0.1`; `clientSecret` supports `!command` to read from the keychain; and it picks up scopes from `scopes_supported` on its own.
 
 ```json
-"slack": {
-  "url": "https://mcp.slack.com/mcp",
-  "oauth": {
-    "clientId": "1601185624273.8899143856786",
-    "callbackUrl": "http://localhost:3118/callback"
+{
+  "mcpServers": {
+    "notion": {
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "asana": {
+      "url": "https://mcp.asana.com/v2/mcp",
+      "oauth": {
+        "clientId": "<ASANA_CLIENT_ID>",
+        "clientSecret": "!security find-generic-password -s <keychain-service> -w",
+        "callbackUrl": "http://localhost:8080/callback"
+      }
+    },
+    "slack": {
+      "url": "https://mcp.slack.com/mcp",
+      "oauth": {
+        "clientId": "1601185624273.8899143856786",
+        "callbackUrl": "http://localhost:3118/callback"
+      }
+    }
   }
 }
 ```
 
-Asana works the same way: `clientId`, `clientSecret` (pi supports `!command`, so it can read from the macOS keychain instead of storing plaintext), and `callbackUrl` set to the URL registered for the Asana app.
+### grok (`~/.grok/config.toml`)
 
-**grok**: set host and port to localhost:3118 and list the scopes by hand (`~/.grok/config.toml`). The list comes from `scopes_supported` at `https://mcp.slack.com/.well-known/oauth-protected-resource`; abbreviated here:
+grok has `redirectHost` and `callbackPort`, and reads the secret from an environment variable via `clientSecretEnvVar`. It doesn't read `scopes_supported`, so Slack's scopes must be listed in full; Asana's `scopes_supported` is just `default`, and sign-in works without listing it; grok loads 52 Asana tools.
 
 ```toml
+[mcp_servers.notion]
+url = "https://mcp.notion.com/mcp"
+
+[mcp_servers.asana]
+url = "https://mcp.asana.com/v2/mcp"
+oauth = { clientId = "<ASANA_CLIENT_ID>", clientSecretEnvVar = "ASANA_MCP_CLIENT_SECRET", callbackPort = 8080, redirectHost = "localhost" }
+
 [mcp_servers.slack]
 url = "https://mcp.slack.com/mcp"
-oauth = { clientId = "1601185624273.8899143856786", callbackPort = 3118, redirectHost = "localhost",
-          scopes = ["channels:history", "channels:read", "chat:write", "search:read.public", "users:read"] }
+
+[mcp_servers.slack.oauth]
+clientId = "1601185624273.8899143856786"
+callbackPort = 3118
+redirectHost = "localhost"
+scopes = [
+  "canvases:read",
+  "canvases:write",
+  "channels:history",
+  "channels:read",
+  "channels:write",
+  "chat:write",
+  "emoji:read",
+  "files:read",
+  "files:write",
+  "groups:history",
+  "groups:read",
+  "groups:write",
+  "im:history",
+  "im:read",
+  "im:write",
+  "lists:read",
+  "lists:write",
+  "mpim:history",
+  "mpim:read",
+  "mpim:write",
+  "pins:read",
+  "pins:write",
+  "reactions:read",
+  "reactions:write",
+  "search:read.files",
+  "search:read.im",
+  "search:read.mpim",
+  "search:read.private",
+  "search:read.public",
+  "search:read.users",
+  "todos:read",
+  "todos:write",
+  "users:read",
+  "users:read.email",
+]
 ```
 
-**agy**: hand OAuth to mcp-remote, so agy only sees a stdio server (`~/.gemini/config/mcp_config.json`).
+### agy (`~/.gemini/config/mcp_config.json`)
+
+agy's callback can't be changed, so both Asana and Slack hand OAuth to [mcp-remote](https://github.com/geelen/mcp-remote) and agy only sees stdio servers. Notion supports dynamic registration, so its native http entry stays as is.
 
 ```json
-"slack": {
-  "command": "npx",
-  "args": [
-    "-y", "mcp-remote@0.18.3", "https://mcp.slack.com/mcp", "3118",
-    "--callback-path", "/callback",
-    "--host", "localhost",
-    "--static-oauth-client-info", "{\"client_id\": \"1601185624273.8899143856786\"}",
-    "--static-oauth-client-metadata", "{\"scope\": \"channels:history channels:read chat:write ...\"}"
-  ]
+{
+  "mcpServers": {
+    "notion": {
+      "serverUrl": "https://mcp.notion.com/mcp"
+    },
+    "asana": {
+      "command": "/Users/<you>/.local/bin/mcp-remote-asana"
+    },
+    "slack": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@0.18.3",
+        "https://mcp.slack.com/mcp",
+        "3118",
+        "--callback-path",
+        "/callback",
+        "--host",
+        "localhost",
+        "--static-oauth-client-info",
+        "{\"client_id\": \"1601185624273.8899143856786\"}",
+        "--static-oauth-client-metadata",
+        "{\"scope\": \"canvases:read canvases:write channels:history channels:read channels:write chat:write emoji:read files:read files:write groups:history groups:read groups:write im:history im:read im:write lists:read lists:write mpim:history mpim:read mpim:write pins:read pins:write reactions:read reactions:write search:read.files search:read.im search:read.mpim search:read.private search:read.public search:read.users todos:read todos:write users:read users:read.email\"}"
+      ]
+    }
+  }
 }
 ```
 
-With that, all three CLIs load Slack's 36 tools.
+Asana needs a secret, and `--static-oauth-client-info` only accepts it as an argument, so a wrapper script reads it from the keychain at launch and the config file never holds it in plaintext. Save it as `~/.local/bin/mcp-remote-asana` and `chmod 700` it:
+
+```zsh
+#!/bin/zsh
+secret=$(security find-generic-password -s <keychain-service> -w) || { echo "keychain secret missing" >&2; exit 1; }
+info=$(python3 -c 'import json,sys;print(json.dumps({"client_id":"<ASANA_CLIENT_ID>","client_secret":sys.argv[1]}))' "$secret")
+exec npx -y mcp-remote@0.18.3 https://mcp.asana.com/v2/mcp 8080 \
+  --host localhost --callback-path /callback \
+  --static-oauth-client-info "$info" \
+  --static-oauth-client-metadata '{"scope":"default"}'
+```
+
+While mcp-remote runs, the secret appears in its process arguments, visible to other processes on the same machine via `ps`; that's a limit of mcp-remote taking client info only as arguments.
+
+### Sign in and verify
+
+```bash
+# pi
+pi mcp login asana
+pi mcp login slack
+pi mcp list
+
+# grok (ASANA_MCP_CLIENT_SECRET must be set in the environment)
+grok mcp login asana
+grok mcp login slack
+grok mcp doctor
+
+# agy: mcp-remote opens the browser on first run; keep stdin open
+tail -f /dev/null | ~/.local/bin/mcp-remote-asana
+tail -f /dev/null | npx -y mcp-remote@0.18.3 https://mcp.slack.com/mcp 3118 --callback-path /callback --host localhost \
+  --static-oauth-client-info '{"client_id": "1601185624273.8899143856786"}' \
+  --static-oauth-client-metadata '{"scope": "canvases:read canvases:write channels:history channels:read channels:write chat:write emoji:read files:read files:write groups:history groups:read groups:write im:history im:read im:write lists:read lists:write mpim:history mpim:read mpim:write pins:read pins:write reactions:read reactions:write search:read.files search:read.im search:read.mpim search:read.private search:read.public search:read.users todos:read todos:write users:read users:read.email"}'
+agy mcp list
+```
+
+With this, all three CLIs can use Slack's 36 tools and the Asana tools; in agy, calling Asana `get_me` and reading the Slack user profile both returned the right results.
 
 Two more traps unrelated to OAuth made the errors look even more confusing:
 
-- All three CLIs share port 3118. After a previous login's parent process was killed, pi's child was orphaned and kept the port, so the next login failed with `EADDRINUSE`. Find it with `lsof -nP -iTCP:3118 -sTCP:LISTEN`, kill it, and sign in one CLI at a time.
-- mcp-remote shuts down as soon as stdin hits EOF. To complete sign-in by running it once in a terminal, don't pipe `< /dev/null`; keep stdin open until the browser shows `Authorization successful!`. The token is stored under `~/.mcp-auth/` and reused when agy launches it.
+- Slack uses port 3118 and Asana 8080 in all three CLIs. After a previous login's parent process was killed, pi's child was orphaned and kept the port, so the next login failed with `EADDRINUSE`. Find it with `lsof -nP -iTCP:3118 -sTCP:LISTEN`, kill it, and sign in one CLI at a time.
+- mcp-remote shuts down as soon as stdin hits EOF. When completing sign-in by hand, don't pipe `< /dev/null`; keep stdin open with `tail -f /dev/null |` as above until the browser shows `Authorization successful!`, then Ctrl+C. The token is stored under `~/.mcp-auth/` and reused when agy launches it.
 
 ## Takeaway
 

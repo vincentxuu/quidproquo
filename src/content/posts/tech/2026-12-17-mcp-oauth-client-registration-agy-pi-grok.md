@@ -113,52 +113,180 @@ Slack 的 401 只帶 `resource_metadata`，沒帶 scope，所以 client 應該�
 
 ## 解法
 
-原則是照登記值逐欄對齊；CLI 本身改不了的，交給能改的轉接器。
+原則是照登記值逐欄對齊；CLI 本身改不了的，交給能改的轉接器。下面是三個 CLI 接 Notion、Asana、Slack 的完整設定。
 
-**pi**：用完整的 `callbackUrl` 蓋掉預設 host（`~/.pi/agent/mcp.json`）。
+先準備兩組預先註冊的 client：
+
+| | Asana | Slack |
+|---|---|---|
+| client_id | 自己在 [Asana 開發者主控台](https://app.asana.com/0/my-apps)建立 MCP app 取得 | `1601185624273.8899143856786`（Claude Code 官方 Slack 外掛的 client） |
+| client secret | 要，放 macOS 鑰匙圈或環境變數，不寫進設定檔 | 不用 |
+| 登記的 redirect URI | 建 app 時自己填，本文用 `http://localhost:8080/callback` | `http://localhost:3118/callback` |
+| scope | `default` | 34 個，取自 `https://mcp.slack.com/.well-known/oauth-protected-resource` 的 `scopes_supported` |
+
+文中的 `<ASANA_CLIENT_ID>`、`<keychain-service>`、`<you>` 換成自己的值。Asana secret 存進鑰匙圈：`security add-generic-password -s <keychain-service> -a "$USER" -w`（不帶值會提示輸入，不會留在 shell 歷史）。
+
+### pi（`~/.pi/agent/mcp.json`）
+
+pi 的欄位最完整：`callbackUrl` 直接給完整網址蓋掉預設的 `127.0.0.1`；`clientSecret` 支援 `!command`，從鑰匙圈讀；scope 會自己從 `scopes_supported` 帶，不用列。
 
 ```json
-"slack": {
-  "url": "https://mcp.slack.com/mcp",
-  "oauth": {
-    "clientId": "1601185624273.8899143856786",
-    "callbackUrl": "http://localhost:3118/callback"
+{
+  "mcpServers": {
+    "notion": {
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "asana": {
+      "url": "https://mcp.asana.com/v2/mcp",
+      "oauth": {
+        "clientId": "<ASANA_CLIENT_ID>",
+        "clientSecret": "!security find-generic-password -s <keychain-service> -w",
+        "callbackUrl": "http://localhost:8080/callback"
+      }
+    },
+    "slack": {
+      "url": "https://mcp.slack.com/mcp",
+      "oauth": {
+        "clientId": "1601185624273.8899143856786",
+        "callbackUrl": "http://localhost:3118/callback"
+      }
+    }
   }
 }
 ```
 
-Asana 也是同樣做法：`clientId`、`clientSecret`（pi 支援 `!command`，可以從 macOS 鑰匙圈讀，不必寫明文）、`callbackUrl` 填 Asana app 登記的網址。
+### grok（`~/.grok/config.toml`）
 
-**grok**：host、port 設成 localhost:3118，scope 手動列（`~/.grok/config.toml`）。清單取自 `https://mcp.slack.com/.well-known/oauth-protected-resource` 的 `scopes_supported`，這裡節錄：
+grok 有 `redirectHost` 和 `callbackPort`，secret 用 `clientSecretEnvVar` 從環境變數讀。它不會自己讀 `scopes_supported`，Slack 的 scope 要整份列出來；Asana 的 `scopes_supported` 只有 `default`，不列 scope 也能登入，grok 接上後載入 52 個工具。
 
 ```toml
+[mcp_servers.notion]
+url = "https://mcp.notion.com/mcp"
+
+[mcp_servers.asana]
+url = "https://mcp.asana.com/v2/mcp"
+oauth = { clientId = "<ASANA_CLIENT_ID>", clientSecretEnvVar = "ASANA_MCP_CLIENT_SECRET", callbackPort = 8080, redirectHost = "localhost" }
+
 [mcp_servers.slack]
 url = "https://mcp.slack.com/mcp"
-oauth = { clientId = "1601185624273.8899143856786", callbackPort = 3118, redirectHost = "localhost",
-          scopes = ["channels:history", "channels:read", "chat:write", "search:read.public", "users:read"] }
+
+[mcp_servers.slack.oauth]
+clientId = "1601185624273.8899143856786"
+callbackPort = 3118
+redirectHost = "localhost"
+scopes = [
+  "canvases:read",
+  "canvases:write",
+  "channels:history",
+  "channels:read",
+  "channels:write",
+  "chat:write",
+  "emoji:read",
+  "files:read",
+  "files:write",
+  "groups:history",
+  "groups:read",
+  "groups:write",
+  "im:history",
+  "im:read",
+  "im:write",
+  "lists:read",
+  "lists:write",
+  "mpim:history",
+  "mpim:read",
+  "mpim:write",
+  "pins:read",
+  "pins:write",
+  "reactions:read",
+  "reactions:write",
+  "search:read.files",
+  "search:read.im",
+  "search:read.mpim",
+  "search:read.private",
+  "search:read.public",
+  "search:read.users",
+  "todos:read",
+  "todos:write",
+  "users:read",
+  "users:read.email",
+]
 ```
 
-**agy**：把 OAuth 交給 mcp-remote，agy 只看到一個 stdio server（`~/.gemini/config/mcp_config.json`）。
+### agy（`~/.gemini/config/mcp_config.json`）
+
+agy 的 callback 改不動，Asana 和 Slack 都交給 [mcp-remote](https://github.com/geelen/mcp-remote) 處理 OAuth，agy 只看到 stdio server。Notion 支援動態註冊，維持原生 http 設定就好。
 
 ```json
-"slack": {
-  "command": "npx",
-  "args": [
-    "-y", "mcp-remote@0.18.3", "https://mcp.slack.com/mcp", "3118",
-    "--callback-path", "/callback",
-    "--host", "localhost",
-    "--static-oauth-client-info", "{\"client_id\": \"1601185624273.8899143856786\"}",
-    "--static-oauth-client-metadata", "{\"scope\": \"channels:history channels:read chat:write ...\"}"
-  ]
+{
+  "mcpServers": {
+    "notion": {
+      "serverUrl": "https://mcp.notion.com/mcp"
+    },
+    "asana": {
+      "command": "/Users/<you>/.local/bin/mcp-remote-asana"
+    },
+    "slack": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@0.18.3",
+        "https://mcp.slack.com/mcp",
+        "3118",
+        "--callback-path",
+        "/callback",
+        "--host",
+        "localhost",
+        "--static-oauth-client-info",
+        "{\"client_id\": \"1601185624273.8899143856786\"}",
+        "--static-oauth-client-metadata",
+        "{\"scope\": \"canvases:read canvases:write channels:history channels:read channels:write chat:write emoji:read files:read files:write groups:history groups:read groups:write im:history im:read im:write lists:read lists:write mpim:history mpim:read mpim:write pins:read pins:write reactions:read reactions:write search:read.files search:read.im search:read.mpim search:read.private search:read.public search:read.users todos:read todos:write users:read users:read.email\"}"
+      ]
+    }
+  }
 }
 ```
 
-設定完，三個 CLI 都載入 Slack 的 36 個工具。
+Asana 要 secret，`--static-oauth-client-info` 只能從參數傳，所以多包一層腳本，執行時才從鑰匙圈讀，設定檔裡不留明文。存成 `~/.local/bin/mcp-remote-asana`，`chmod 700`：
+
+```zsh
+#!/bin/zsh
+secret=$(security find-generic-password -s <keychain-service> -w) || { echo "keychain secret missing" >&2; exit 1; }
+info=$(python3 -c 'import json,sys;print(json.dumps({"client_id":"<ASANA_CLIENT_ID>","client_secret":sys.argv[1]}))' "$secret")
+exec npx -y mcp-remote@0.18.3 https://mcp.asana.com/v2/mcp 8080 \
+  --host localhost --callback-path /callback \
+  --static-oauth-client-info "$info" \
+  --static-oauth-client-metadata '{"scope":"default"}'
+```
+
+mcp-remote 執行期間，secret 會出現在程序參數裡，同一台機器的其他程序用 `ps` 看得到；這是 mcp-remote 只收參數的限制。
+
+### 登入與確認
+
+```bash
+# pi
+pi mcp login asana
+pi mcp login slack
+pi mcp list
+
+# grok（ASANA_MCP_CLIENT_SECRET 要先在環境變數裡）
+grok mcp login asana
+grok mcp login slack
+grok mcp doctor
+
+# agy：mcp-remote 第一次啟動時會開瀏覽器，stdin 要保持開著
+tail -f /dev/null | ~/.local/bin/mcp-remote-asana
+tail -f /dev/null | npx -y mcp-remote@0.18.3 https://mcp.slack.com/mcp 3118 --callback-path /callback --host localhost \
+  --static-oauth-client-info '{"client_id": "1601185624273.8899143856786"}' \
+  --static-oauth-client-metadata '{"scope": "canvases:read canvases:write channels:history channels:read channels:write chat:write emoji:read files:read files:write groups:history groups:read groups:write im:history im:read im:write lists:read lists:write mpim:history mpim:read mpim:write pins:read pins:write reactions:read reactions:write search:read.files search:read.im search:read.mpim search:read.private search:read.public search:read.users todos:read todos:write users:read users:read.email"}'
+agy mcp list
+```
+
+設定完，三個 CLI 都能用 Slack 的 36 個工具和 Asana 的工具，agy 實際呼叫 Asana `get_me` 和 Slack 讀使用者資料都有正確回應。
 
 設定過程還有兩個跟 OAuth 無關、但會讓錯誤看起來更混亂的坑：
 
-- 三個 CLI 共用 3118 port。前一次 login 的父程序被殺掉後，pi 的子程序變成孤兒還佔著 port，下一次 login 直接 `EADDRINUSE`。用 `lsof -nP -iTCP:3118 -sTCP:LISTEN` 找出來殺掉，登入要一個接一個做。
-- mcp-remote 收到 stdin EOF 就會直接 shutdown。想在終端機先手動跑一次完成登入，不能接 `< /dev/null`，要讓 stdin 保持開著，等瀏覽器顯示 `Authorization successful!` 再結束；token 存在 `~/.mcp-auth/`，之後 agy 啟動時直接沿用。
+- 三個 CLI 的 Slack 共用 3118、Asana 共用 8080。前一次 login 的父程序被殺掉後，pi 的子程序變成孤兒還佔著 port，下一次 login 直接 `EADDRINUSE`。用 `lsof -nP -iTCP:3118 -sTCP:LISTEN` 找出來殺掉，登入要一個接一個做。
+- mcp-remote 收到 stdin EOF 就會直接 shutdown。手動先跑一次完成登入時不能接 `< /dev/null`，要像上面用 `tail -f /dev/null |` 讓 stdin 保持開著，等瀏覽器顯示 `Authorization successful!` 再 Ctrl+C；token 存在 `~/.mcp-auth/`，之後 agy 啟動時直接沿用。
 
 ## 學到的事
 
