@@ -1,0 +1,119 @@
+{
+  "end": "2026-12-17",
+  "days": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "missingDays": [
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "poolSize": 68,
+  "items": [
+    {
+      "key": "2026-12-12/sig-006",
+      "signalDate": "2026-12-12",
+      "title": "President Lai announces Taiwan Smart Nation Action Plan",
+      "summary": "賴清德總統在台南沙崙智慧創新算力中心動土典禮宣布「台灣智慧國家行動方案」：三大支柱含主權 AI 基礎建設，目標十年內以公私協力帶動 1,000 億美元投資、建置至少 2GW 先進算力，並同步發展主權 AI 模型與應用平台。",
+      "source": "focus-taiwan",
+      "sourceUrl": "https://focustaiwan.tw/business/202612110015",
+      "publishedDate": "2026-12-11",
+      "category": "region-news"
+    },
+    {
+      "key": "2026-12-11/sig-015",
+      "signalDate": "2026-12-11",
+      "title": "CVE-2026-144411: Hermes Agent messaging gateway lets allowed chat users run host shell commands",
+      "summary": "開源 Hermes Agent 訊息閘道漏洞：任何被允許的聊天使用者可用 /goal gate add 加入指令，後續以 shell=True 在閘道程序執行，繞過終端後端設定與核准。",
+      "source": "gitlab-advisory",
+      "sourceUrl": "https://advisories.gitlab.com/pypi/hermes-agent/CVE-2026-144411",
+      "publishedDate": "2026-12-10",
+      "category": "security-incident"
+    },
+    {
+      "key": "2026-12-14/sig-005",
+      "signalDate": "2026-12-14",
+      "title": "Aleph Alpha releases Bienenelfe-Mini, an open English-German research model with every training-stage checkpoint",
+      "summary": "Aleph Alpha 在 Hugging Face 以 Apache 2.0 釋出 Bienenelfe-Mini：英德雙語 MoE，總參數約 11.9B、每 token 啟用 0.65B，原生 262K context，並公開預訓練、SFT、RL 各階段 checkpoint。官方明講僅供語言模型研究，不建議用於生產；benchmark 為廠商自報。",
+      "source": "aleph-alpha",
+      "sourceUrl": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+      "publishedDate": "2026-12-12",
+      "category": "model-release"
+    },
+    {
+      "key": "2026-12-15/sig-006",
+      "signalDate": "2026-12-15",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "summary": "Lupovis 發現攻擊者利用 Vite 開發伺服器漏洞 CVE-2026-140097（CVSS 9.1，需 dev server 對外開放）植入後門，優先竊取 Claude Code、Codex、Gemini CLI 與 Antigravity 的登入憑證。開發者機器上的 AI 編碼工具憑證成為直接目標。",
+      "source": "lupovis",
+      "sourceUrl": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+      "publishedDate": "2026-12-13",
+      "category": "security-incident"
+    },
+    {
+      "key": "2026-12-11/sig-026",
+      "signalDate": "2026-12-11",
+      "title": "World Mechanics launches with $30M to open the black box of physical AI",
+      "summary": "World Mechanics 現身並募得 $3,000 萬，主打檢視驅動機器人的 AI 模型內部運作。",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "publishedDate": "2026-12-09",
+      "category": "funding"
+    },
+    {
+      "key": "2026-12-13/sig-010",
+      "signalDate": "2026-12-13",
+      "title": "LangSmith Managed Agents 0.11.1 (managed-deepagents CLI and SDKs)",
+      "summary": "LangSmith Managed Agents 0.11.1 發佈於 PyPI／npm：部署後可連到 Studio chat、Channel Service 支援 Slack interrupt 卡片與表單，並修正 handler thread、轉寄 Slack 訊息檔案暫存等問題。",
+      "source": "langchain-docs",
+      "sourceUrl": "https://docs.langchain.com/langsmith/python/managed-agents-changelog",
+      "publishedDate": "2026-12-11",
+      "category": "framework-release"
+    },
+    {
+      "key": "2026-12-11/sig-003",
+      "signalDate": "2026-12-11",
+      "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+      "summary": "英國 CMA 對 Meta 展開競爭法調查，指其禁止第三方 AI agent 在 WhatsApp 使用、卻讓自家 Meta AI 與 Muse 優先曝光，並表示傾向採取暫時性措施。",
+      "source": "uk-cma",
+      "sourceUrl": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+      "publishedDate": "2026-12-09",
+      "category": "regulation"
+    },
+    {
+      "key": "2026-12-13/sig-002",
+      "signalDate": "2026-12-13",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary": "Meta 12/14 起限制通用型 AI agent 使用 WhatsApp，Instinct 與 Twin 被要求下架；Instinct 僅在歐洲、巴西、土耳其（監管介入處）保留，並改推 RCS、Android app 與 iOS 測試版。對靠訊息平台分發的 agent 產品，通路風險變成實際事件。",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "publishedDate": "2026-12-11",
+      "category": "vendor-update"
+    },
+    {
+      "key": "2026-12-13/sig-008",
+      "signalDate": "2026-12-13",
+      "title": "Release v0.3.346 · anthropics/claude-agent-sdk-typescript",
+      "summary": "Claude Agent SDK（TypeScript）v0.3.346：新增 sandbox.allowNewRepositories、Read 工具輸出欄位，修正 MCP tools/list_changed 未更新與 sessionStore 登入過期的 resume 失敗，並調整 sandbox 選項與 control message 處理（含行為變更）。",
+      "source": "github-anthropics",
+      "sourceUrl": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.346",
+      "publishedDate": "2026-12-11",
+      "category": "framework-release"
+    },
+    {
+      "key": "2026-12-15/sig-003",
+      "signalDate": "2026-12-15",
+      "title": "Make your own phone widgets with Claude",
+      "summary": "Anthropic 讓 Claude 直接生成 iPhone、iPad、Android 主畫面的自訂 widget，可串接已連結的 App 取資料（如會議準備、發佈倒數、商店訂單），Pro、Max、Ultra 方案以 beta 提供。",
+      "source": "claude-com",
+      "sourceUrl": "https://claude.com/resources/articles/make-widgets",
+      "publishedDate": "2026-12-14",
+      "category": "vendor-update"
+    }
+  ]
+}
