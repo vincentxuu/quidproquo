@@ -13,6 +13,7 @@ export function isPublishedAt(date: Date, now = new Date()): boolean {
     taipeiNow.getUTCDate(),
     23,
     59,
+    59,
     999,
   ))
   return date.getTime() <= taipeiToday.getTime()
