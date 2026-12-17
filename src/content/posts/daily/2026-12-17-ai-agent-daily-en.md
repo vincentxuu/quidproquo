@@ -3,6 +3,7 @@ title: "AI Daily — 2026-12-17"
 date: 2026-12-17
 category: daily
 tags: [ai-agent, daily]
+type: digest
 lang: en
 description: "The bottleneck for agents is moving from 'can it do it' to 'who checks it': Anthropic runs about 8x more internal agents than employees, Google and OpenAI put agents on consumer desktops, and Taiwan wrote human sign-off into workplace guidance"
 tldr: "Anthropic's internal platform runs about 43,000 concurrent agents against roughly 5,300 employees; Google's new Gemini agent and OpenAI's Skydive bring computer and phone operation to ordinary users; Gemini Decision 2 and Nemotron 3.5 Decision 8B make agent checkpoints cheaper; the Okta MCP server flaw shows logs are untrusted input; Taiwan requires a human final decision for hiring, evaluation and dismissal."

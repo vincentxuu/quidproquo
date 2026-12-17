@@ -3,6 +3,7 @@ title: "AI 日報 — 2026-12-17"
 date: 2026-12-17
 category: daily
 tags: [ai-agent, daily]
+type: digest
 lang: zh-TW
 description: "Agent 的瓶頸正從「能不能做」移到「誰來把關」：Anthropic 內部 agent 數量是員工的 8 倍，Google 與 OpenAI 同週把 agent 放進消費者桌面，台灣則先把人工把關寫進職場指引"
 tldr: "Anthropic 內部平台同時跑約 43,000 個 agent、員工約 5,300 人；Google 的新 Gemini agent 與 OpenAI 的 Skydive 把操作電腦與手機推向一般使用者；Gemini Decision 2 與 Nemotron 3.5 Decision 8B 讓 agent 的把關節點變便宜；Okta MCP server 漏洞示範日誌也是不可信輸入；台灣數發部與勞動部要求涉及錄取、考核、解僱的 AI 決策由人員最終判斷"
