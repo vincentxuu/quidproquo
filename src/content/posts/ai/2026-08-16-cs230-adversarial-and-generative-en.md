@@ -202,7 +202,7 @@ Classroom joke: "Are you ready to protect the models in your own projects? **The
 
 ---
 
-# Part two: generative models
+## Part two: generative models
 
 ## Discriminative vs. generative
 
@@ -388,8 +388,6 @@ Course and recording entries:
 - [Stanford CS230 Autumn 2025 playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X)
 
 Checked: 2026-10-10.
-
-# Part one: adversarial robustness
 
 ## Update Log
 

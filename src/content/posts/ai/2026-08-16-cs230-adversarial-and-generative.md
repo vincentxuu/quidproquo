@@ -202,7 +202,7 @@ x̄ = x + ε · sign(∇ₓ J)
 
 ---
 
-# 第二部分：生成模型
+## 第二部分：生成模型
 
 ## 判別式 vs 生成式
 
@@ -388,8 +388,6 @@ title: Stanford CS230 | Autumn 2025 | Lecture 4: Adversarial Robustness and Gene
 - [Stanford CS230 Autumn 2025 playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X)
 
 查核日期：2026-10-10。
-
-# 第一部分：對抗式穩健性
 
 ## 更新紀錄
 

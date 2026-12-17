@@ -43,7 +43,7 @@ There is a course on Coursera whose [official page](https://www.coursera.org/lea
 
 This is an audit: take each component the course teaches, check it against the evidence, and return a verdict.
 
-# 1. What the course is
+## 1. What the course is
 
 Four modules, one to two hours each:
 
@@ -54,7 +54,7 @@ Four modules, one to two hours each:
 
 The narrative deserves some credit for the reach. Oakley describes herself as bad at math as a child, a linguistics major, a former army signals technician who went back to mathematics and engineering at twenty-six. "I'm not a genius, I just got the method right" persuades adult self-learners far more than any citation does.
 
-## Its actual proposition: fluency lies
+### Its actual proposition: fluency lies
 
 One claim runs through all four weeks: **when you feel like you're learning, you usually aren't.**
 
@@ -64,7 +64,7 @@ Rereading is exactly what gets rated low utility below. Students are not lazy �
 
 Hence the field's core proposition: **the subjective fluency of learning is inversely related to long-term retention.** Nearly every evidence-backed technique amounts to making the present moment harder.
 
-## The verdicts at a glance
+### The verdicts at a glance
 
 | Component | Verdict | In one line |
 |---|---|---|
@@ -78,7 +78,7 @@ Hence the field's core proposition: **the subjective fluency of learning is inve
 
 Some effect sizes appear below (numbers like 0.3, 0.5). Two things up front: **0.2 is not small in education research** (by [Kraft's benchmarks](https://doi.org/10.3102/0013189X20912798)), and **the same study can be both 0.51 and 0.93** — the only difference is whether the control group reread or did nothing. Secondary write-ups pick the bigger one and don't tell you. Full reconciliation in the appendix.
 
-# 2. Component by component
+## 2. Component by component
 
 In 2013, [Dunlosky and four co-authors](https://journals.sagepub.com/doi/abs/10.1177/1529100612453266) picked 10 techniques students can use on their own without supervision, and assessed whether each one's benefits generalize across students, materials, and test formats. The result is a fairly brutal tiering:
 
@@ -90,7 +90,7 @@ In 2013, [Dunlosky and four co-authors](https://journals.sagepub.com/doi/abs/10.
 
 Only two made the top tier, on the grounds that they help learners of all ages and abilities and hold up in real classrooms. Taking them one at a time.
 
-## Self-testing ✓
+### Self-testing ✓
 
 **What the course teaches**: the assignments are literally named "Retrieval Practice".
 
@@ -104,7 +104,7 @@ Only two made the top tier, on the grounds that they help learners of all ages a
 - **A gap of one to six days between practice and the real test clearly beats same-day.**
 - **Multiple-choice practice outperformed short-answer** — which cuts against this field's usual advice that free recall beats recognition. Treat it as **an unreconciled disagreement**, not a settled finding.
 
-## Spacing ✓
+### Spacing ✓
 
 **What the course teaches**: spaced repetition; don't cram.
 
@@ -112,7 +112,7 @@ Only two made the top tier, on the grounds that they help learners of all ages a
 
 **The evidence**: the other high-utility entry, and the only one validated against real-world data at scale — [Kim et al. reproduced it outside the lab](https://www.yorku.ca/ncepeda/publications/KWWR2019.pdf).
 
-## Interleaving :warning:
+### Interleaving :warning:
 
 **What the course teaches**: don't do twenty of the same problem type in a row; mix them.
 
@@ -120,7 +120,7 @@ Only two made the top tier, on the grounds that they help learners of all ages a
 
 **The evidence**: rated moderate. [Brunmair and Richter's review](https://doi.org/10.1037/bul0000209) says it in the title — *Similarity matters*: it helps for visual materials like paintings and for mathematical problem types, shows no advantage for expository text, and may actively hurt when learning words across conceptual categories. Treating "interleave everything" as general advice misreads the paper.
 
-## Chunking △
+### Chunking △
 
 **What the course teaches**: compress scattered steps into one callable unit — usually paired with "working memory holds 7±2 items".
 
@@ -128,7 +128,7 @@ Only two made the top tier, on the grounds that they help learners of all ages a
 
 **The evidence**: the concept is fine, the number is outdated. Miller's 1956 seven-plus-or-minus-two measured capacity *after* chunking was possible; [Cowan's 4±1](https://nschwartz.yourweb.csuchico.edu/4.%20Magical%20mystery%204%20cowan.pdf) measures the number of chunks themselves, and modern consensus favours the latter ([the two reconcile](https://journalofcognition.org/articles/10.5334/joc.387) once you notice they depend on whether the task lets you chunk).
 
-## Focused/diffuse mode △
+### Focused/diffuse mode △
 
 **What the course teaches**: the brain alternates between two modes, so a problem you cannot crack should be left alone for the diffuse mode to work on in the background. Sites like [Farnam Street](https://fs.blog/focused-diffuse-thinking) have spread it widely, usually prefaced with "neuroscience shows".
 
@@ -142,7 +142,7 @@ Oakley appears to have addressed this tension herself. The passage below circula
 
 Strip the quote out entirely and the conclusion survives on the DMN literature alone.
 
-## Pomodoro △
+### Pomodoro △
 
 **What the course teaches**: 25 minutes of focus, 5 minutes off — and focus on the process, not the product, because product anxiety is what drives procrastination.
 
@@ -150,15 +150,15 @@ Strip the quote out entirely and the conclusion survives on the DMN literature a
 
 **The evidence**: [a 2023 controlled study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12532815) compared fixed breaks (24 minutes on, 6 off) against letting people break whenever they wanted. The fixed-break groups reported more concentration and motivation, less fatigue, and finished sooner — **but the two conditions put in the same mental effort and completed the same amount of work.**
 
-## Four components out of scope
+### Four components out of scope
 
 The procrastination habit loop, sleep and memory consolidation, memory palaces and mnemonics, and the hard start–jump to easy exam tactic get no verdict here. Not because anything is wrong with them, but because they lack the large-scale evidence base this piece needs to say anything stronger than "probably useful".
 
-# 3. Two problems that cut across everything
+## 3. Two problems that cut across everything
 
 The verdicts above are per component. Two things cut across all of them, and both matter more than any single verdict.
 
-## A. The assumption in the course's name doesn't hold
+### A. The assumption in the course's name doesn't hold
 
 "Learning how to learn" presupposes that once you have the skills, they carry over. That assumption has been tested. It does not test well.
 
@@ -176,7 +176,7 @@ The same pattern shows up one level up. [Donker et al. reviewed 95 interventions
 
 **So what**: every technique marked ✓ above is bound to what you practised far more tightly than you'd like. If you want transfer, you have to deliberately shape the practice to resemble the thing you actually want to do — which incidentally explains why "grinding LeetCode" and "designing systems" are two different skills.
 
-## B. The effect sizes are being revised downward
+### B. The effect sizes are being revised downward
 
 That tiering table now gets cited everywhere. The ground under it has shifted three times in the past decade, and almost nobody writing about this has kept up.
 
@@ -188,7 +188,7 @@ That tiering table now gets cited everywhere. The ground under it has shifted th
 
 **So what**: not "stop", but **revise your expected effect downward — and the harder the material, the less you can lean on self-testing alone.**
 
-# 4. Three dead claims in this field
+## 4. Three dead claims in this field
 
 They are not in the course, but they show up in the same articles and the same training days.
 
@@ -205,7 +205,7 @@ The thing to notice is that **the authors still don't recommend adopting it**: t
 
 **The shared structure is worth memorizing**: too intuitively plausible, spreading far faster than it was verified, and small enough that you need statistical machinery to see it at all. Discount the next educational claim that fits all three.
 
-# 5. An adjacent fight: 10,000 hours
+## 5. An adjacent fight: 10,000 hours
 
 [Macnamara et al.'s 2014 review](https://hhs.purdue.edu/skill-learning-and-performance-lab/wp-content/uploads/sites/43/2024/08/macnamara-et-al-2014-deliberate-practice-and-performance-in-music-games-sports-education-and-professions-a-meta-analysis.pdf) is routinely used to dismiss the 10,000-hour rule. Deliberate practice explained 26% of performance differences in games, 21% in music, 18% in sports, 4% in education, and under 1% in professional work.
 
@@ -213,7 +213,7 @@ The Ericsson camp's [rebuttal](https://www.frontiersin.org/journals/psychology/a
 
 The two sets of numbers are not comparable because they measure different things. The takeaway that survives: practice volume matters but is far from everything, and **the more structured and predictable the domain (instrument, running), the more practice explains; the more open-ended the domain (professional work), the less.** The uncomfortable implication for engineers is that software work sits in that last column.
 
-# 6. Overall
+## 6. Overall
 
 If you take one thing: **the course's value is not its neuroscience, it is that it turns "don't trust your own sense of fluency" into a repeatable daily process.** The assignments are literally named "Retrieval Practice" — that matters more than any neuroscience in it.
 
@@ -221,9 +221,9 @@ One limitation worth carrying: this field's research almost all uses "how much y
 
 What happens to these principles once LLMs arrive — and why the most-cited piece of evidence in AI education was retracted in April 2026 — is [part 2](/posts/learning/2026-08-04-generative-ai-and-learning-en).
 
-# Appendix and sources
+## Appendix and sources
 
-## Appendix: the full numbers, and my reservations
+### Appendix: the full numbers, and my reservations
 
 The body keeps one figure per claim to stay readable. This section carries the full ledger, because this article's whole thesis is "don't take secondary write-ups as fact".
 
@@ -265,7 +265,7 @@ Two sets of numbers come from different analyses — don't mix them. **Random-ef
 
 **Dietrichson et al. 2026 has not been peer reviewed** (EdWorkingPaper). Say so when you cite it.
 
-## Changelog
+### Changelog
 
 - 2026-08-20: Register rewrite. The body was packed with sample sizes, confidence intervals, I² values and screening counts, plus nine block quotations of academic abstracts — it read like a literature review. Now the body keeps at most one figure per claim, with everything else moved to the appendix; block quotations are down from nine to three (keeping only the passages where the author's own words land harder than my paraphrase); and every technique has a concrete "what to do". Nothing was removed, only relocated and rephrased.
 - 2026-08-19 (2): Rebuilt on a single spine. The article previously ran three competing organizing principles at once, producing interruptions and orphan sections. The transfer section moved from ninth position to a part of its own.

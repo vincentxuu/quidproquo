@@ -16,7 +16,7 @@ draft: false
 
 [CS25: Transformers United](https://web.stanford.edu/class/cs25/) is a Stanford seminar, now in its sixth season as of Spring 2026. It does not teach you how Transformers work — that's what CS224N and CS336 are for. What it does is put someone who is currently building this stuff on stage every week and let students raise their hands. This post breaks down what each of the nine V6 talks actually covered, which ones are worth your time, and three threads the speakers connected to each other that the official schedule never mentions.
 
-# What the course is
+## What the course is
 
 The structure is deliberately lightweight: 1 unit, graded Satisfactory/No Credit, and the [official course page](https://web.stanford.edu/class/cs25/) says it plainly — **the only homework is weekly attendance**. No exams, no project, no assessment.
 
@@ -28,11 +28,11 @@ One structural change in V6 is worth noting: the course is now cross-listed as *
 
 The nine V6 sessions ran on Thursday afternoons, sponsored by AGI House, [Modal](https://modal.com), and MongoDB, with sponsor segments included in the recordings.
 
-# The nine V6 talks
+## The nine V6 talks
 
 I read the full transcripts for all nine sessions.
 
-## Apr 2 — Overview (instructors)
+### Apr 2 — Overview (instructors)
 
 Nominally an introduction, but half of it covers the teaching team's own research, all circling one theme: how you use data matters more than how much of it you have. Training small models on individual children's transcripts showed a positive but noisy scaling trend with data amount, with differences between families also tied to semantic diversity, number of conversations and interaction richness; the speaker's takeaway is that quality matters more than quantity at such small scales. A bilingual BabyLM showed that adding a second language doesn't degrade the first, and that the interleaving scheme barely matters. RAG scaling laws showed small models gain far more from retrieval than large ones do.
 
@@ -42,7 +42,7 @@ The most memorable line is the self-deprecating close:
 
 > Ironically, our first two speakers will not be talking about transformers, but alternative architectures.
 
-## Apr 9 — JEPA and world models (Hazel Nam, Lucas Maes)
+### Apr 9 — JEPA and world models (Hazel Nam, Lucas Maes)
 
 Two separate pieces of work. Causal-JEPA slices the frame into objects rather than patches, then **masks an entire object at a time** — because masking a small region lets the model cheat by interpolating, and it never learns interactions. The speaker's framing is a monkey eating a banana: a model that genuinely understands the mechanism should infer the banana is getting shorter even when the banana is covered and only the chewing is visible.
 
@@ -50,7 +50,7 @@ LeWorldModel goes the other way, collapsing JEPA's six anti-collapse loss terms 
 
 The nicest part is the validation: make a cube suddenly change colour mid-trajectory, then make it suddenly teleport, and watch the prediction error. Colour barely registers; teleportation spikes hard. The world model really does only care about what it should care about.
 
-## Apr 16 — Tradeoffs of SSMs and Transformers ([Albert Gu](https://www.youtube.com/watch?v=OyimE74UMF8)) ← densest talk
+### Apr 16 — Tradeoffs of SSMs and Transformers ([Albert Gu](https://www.youtube.com/watch?v=OyimE74UMF8)) ← densest talk
 
 Mamba's author. He first surveys the SSM family and hybrid models, then in his summary rejects the usual framing: **efficiency is a red herring**. His argument isn't that SSMs are faster, it's that the two families have fundamentally different inductive biases.
 
@@ -60,11 +60,11 @@ A database writes down every token verbatim, so it can retrieve precisely. A bra
 
 The strongest evidence is an H-Net ablation. Even when the entire pipeline runs on BPE tokens — data that's already been compressed — swapping the outer encoder to Mamba still beats an all-Transformer variant. His reading: compression isn't just cheaper, it *is* an inductive bias toward building abstractions.
 
-## Apr 23 — Ultra-Scale: training on thousands of GPUs (Nouamane Tazi, Hugging Face)
+### Apr 23 — Ultra-Scale: training on thousands of GPUs (Nouamane Tazi, Hugging Face)
 
 The opening framing is problem scale: a trillion parameters, fifteen trillion tokens, every step squeezed into about one second. He covers five dimensions of parallelism with deliberate asymmetry — data and tensor parallelism in depth, pipeline/context/expert quickly. The one trick used everywhere: split an all-reduce into reduce-scatter plus all-gather, same communication volume but far less memory, which is what all three ZeRO stages and sequence parallelism rest on. The criterion for tensor parallelism is one sentence: after splitting, activations must look exactly like the unsplit case — so attention splits along heads, never along the hidden dim. The two most memorable warnings: if ZeRO-1 fits, don't reflexively reach for FSDP, because "ZeRO-3 is just trading communication for memory"; and MoE's all-to-all dispatch has a hard CPU-GPU sync bottleneck — "most labs doing MoE trainings have very slow trainings just because of this hardware problem." One reassuring Q&A answer: as long as the implementation is correct, your choice of parallelism doesn't change the scaling-law curve.
 
-## Apr 30 — The future of pretraining ([Shrimai Prabhumoye](https://www.youtube.com/watch?v=e_H_tkpCAK4), Mistral AI)
+### Apr 30 — The future of pretraining ([Shrimai Prabhumoye](https://www.youtube.com/watch?v=e_H_tkpCAK4), Mistral AI)
 
 The whole talk is framed around four children named after NVIDIA architectures (Pascal, Volta, Ampere, Hopper), comparing three strategies stacked on top of each other: a two-phase curriculum (diversity first, quality second), front-loading reasoning data into pretraining, and RLP.
 
@@ -72,21 +72,21 @@ RLP is the newest piece: let the model generate an explicit thought before predi
 
 She also gives the counter-examples: swapping the two phases (quality first, then diversity) performs worse, and RLP's tokens are chosen at random, with no entropy-based selection.
 
-## May 7 — Distinct modes of generalization from parameters and context (Andrew Lampinen, Anthropic)
+### May 7 — Distinct modes of generalization from parameters and context (Andrew Lampinen, Anthropic)
 
 The experimental design is clean: take one dataset, either fine-tune it into parameters or stuff the whole thing into context, then ask the same generalization questions. The starkest gap is on a reversal-curse dataset — a fine-tuned model answers reversed questions *below* chance, while the same data placed in context gets them right 99% of the time. The control makes it structural: a small model trained from scratch on 20,000 relations with 1% held-out reversals generalizes to those reversals from its parameters at exactly zero. So this isn't a fine-tuning artifact; it's a structural flaw of next-token prediction on relational data. He offers three ways to close the gap: offline augmentation (place the dataset in context, generate reasoning traces per document, add them back to training — on syllogism tasks this even beats in-context learning); online episodic memory attached at test time (he admits his oracle retrieval is "totally cheating"); and RL-trained implicit retrieval — the only route that generalized to non-overlapping datasets. He closes by mapping the two systems onto complementary learning systems in neuroscience: cortex learns statistical structure slowly, the hippocampus stores single experiences quickly, and replay connects them.
 
-## May 14 — Collaborative AI agents for science (Vivek Natarajan, DeepMind)
+### May 14 — Collaborative AI agents for science (Vivek Natarajan, DeepMind)
 
 In practice this talk has one subject: the AI co-scientist — AMIE, which the abstract lists alongside it, comes up once, by name only. The origin story runs through Stanford: when he came to speak about Med-PaLM in 2023, Stanford's Gary Peltz approached him afterwards asking whether LLMs could generate scientific hypotheses, and that conversation became this project. The architecture is a while loop around four asynchronous functions — generate, critique, rank, evolve — all running on Gemini models with division of labour done purely through system prompts; the ranking agent stages hypothesis-vs-hypothesis debates scored like a chess tournament with Elo. The validation cases are beyond demo grade: the system reproduced Imperial College's unpublished antibiotic-resistance findings in two days (the PI suspected they had read his email), and on Alzheimer's it not only recapitulated a nine-step mechanism cascade but filled in a bradykinin–B2R step the scientists had missed — the same question put to Claude and GPT-5 produced only a first-step hypothesis. He's candid about limits: good hypotheses will soon outnumber validation capacity, and asked what happens to peer review, his answer was "honestly, I don't have a good answer to that." Worth noting: he also gave the "Biomedical Transformers" talk in V2 back in 2023, making him one of the few repeat speakers.
 
-## May 21 — From language models to native multimodal intelligence ([Victoria Lin](https://www.youtube.com/watch?v=NDdc39KYqDU), Thinking Machines)
+### May 21 — From language models to native multimodal intelligence ([Victoria Lin](https://www.youtube.com/watch?v=NDdc39KYqDU), Thinking Machines)
 
 The first half is a clean architectural walkthrough of three generations: Chameleon discretises images into codebook tokens and throws everything into one autoregressive objective; Transfusion switches to autoregression for text and diffusion for images inside a single transformer; Mixture-of-Transformers gives each modality its own projection and feed-forward parameters while keeping attention shared. The MoT section has a genuinely useful consequence: you can freeze an existing text model and train only the new modality's parameters, effectively bolting generation onto a model you already have.
 
 The valuable part is what she says *doesn't* hold. Better understanding drives better generation, but there's almost no evidence for the reverse — training a model hard on image generation doesn't make it better at reading images. Asked whether text could be rendered as images to unify the modalities, her answer was direct: if you're going to unify, align everything else onto text rather than aligning text onto everything else.
 
-## May 28 — Serving transformers in production ([Charles Frye](https://www.youtube.com/watch?v=ZUdIsRZhWXI), Modal) ← most practical
+### May 28 — Serving transformers in production ([Charles Frye](https://www.youtube.com/watch?v=ZUdIsRZhWXI), Modal) ← most practical
 
 The only talk that sits entirely on the deployment side, and it's dense. He splits LLM applications into three archetypes with different figures of merit: interactive chat cares about output tokens per second per user, background agents care about time-to-last-token, and batch data processors care about tokens per dollar.
 
@@ -96,7 +96,7 @@ Other things worth keeping: optimise in order — speculative decoding and quant
 
 > Models and deployments have turned out to be pretty temporary. Evals are forever.
 
-# Three threads the schedule doesn't mention
+## Three threads the schedule doesn't mention
 
 There's no official narrative connecting the nine sessions, but three threads show up once you read the transcripts.
 
@@ -106,7 +106,7 @@ There's no official narrative connecting the nine sessions, but three threads sh
 
 **3. Whether language should be the reasoning backbone is unsettled.** The JEPA pair argue for predicting in latent space and routing around symbols. Victoria Lin argues explicitly for aligning other modalities onto text. The two talks are six weeks apart and nobody puts them side by side — which is what the format determines: nine independent sessions, and nobody responsible for converging them.
 
-# Views: the topic decides, not the slot
+## Views: the topic decides, not the slot
 
 Earlier seasons peaked at the opener and declined. V6 broke that pattern:
 
@@ -126,7 +126,7 @@ Earlier seasons peaked at the opener and declined. V6 broke that pattern:
 
 Hot topics clear a hundred thousand; engineering topics don't reach two thousand. There's a practical implication: **the lowest-traffic sessions have nothing to do with quality.** Albert Gu's talk is the densest of the season and sits fourth from bottom.
 
-# How to actually use this course
+## How to actually use this course
 
 **If you have three hours**: watch Albert Gu, Charles Frye, and Victoria Lin (links at the end). What they share is that all three are describing things they built themselves, and all three spend real time on what still doesn't work. Watch Gu before Frye — Frye cites Gu, so they connect.
 
@@ -136,7 +136,7 @@ Hot topics clear a hundred thousand; engineering topics don't reach two thousand
 
 **What this course can't give you**: no assignments, no assessment, no feedback. After a full season you'll know what this crowd was arguing about, but you won't be better at doing any of it. For that, the same group runs [CS336](https://stanford-cs336.github.io/): an implementation-heavy course taking you from a tokenizer through FlashAttention to RLVR, with hourly GPU rental prices listed on the page for people following along at home. CS25 and CS336 aren't a beginner-to-advanced ladder; they're two different things the same department offers for two different needs.
 
-# Appendix: season list and verification scope
+## Appendix: season list and verification scope
 
 Seasons so far: V1 (Fall 2021), V2 (Winter 2023), V3 (Fall 2023), V4 (Spring 2024), V5 (Spring 2025), V6 (Spring 2026). V7 is scheduled for Spring 2027.
 

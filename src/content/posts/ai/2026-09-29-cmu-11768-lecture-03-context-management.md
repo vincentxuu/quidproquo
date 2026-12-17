@@ -77,7 +77,7 @@ Neubig 在 OpenRouter 上指給大家看：同一個模型，不同 provider 的
 
 ---
 
-# 模型層：讓模型吃得下百萬 token
+## 模型層：讓模型吃得下百萬 token
 
 ## 直覺：限制每一步要比較幾次
 
@@ -309,7 +309,7 @@ Neubig 分享一個團隊衝突：做模型的人說「我要 Kimi Delta Attenti
 
 ---
 
-# Harness 層：寫 agent 的人每天要管的事
+## Harness 層：寫 agent 的人每天要管的事
 
 ## Prompt cache：前綴一樣就不用重算
 

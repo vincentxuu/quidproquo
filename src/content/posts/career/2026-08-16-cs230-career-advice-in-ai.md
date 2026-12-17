@@ -118,7 +118,7 @@ draft: false
 
 ---
 
-# 第二部分：Laurence Moroney
+## 第二部分：Laurence Moroney
 
 ## 開場：投了 300 份履歷都失敗的 10x 工程師
 
@@ -465,8 +465,6 @@ title: Stanford CS230 | Autumn 2025 | Lecture 9: Career Advice in AI
 - [官方課程／講次來源](https://cs230.stanford.edu/syllabus/)
 
 查核日期：2026-10-10。
-
-# 第一部分：Andrew Ng
 
 ## 更新紀錄
 

@@ -221,7 +221,7 @@ PPO 有 **expected advantage** 的概念：不是告訴你這個動作多好，�
 
 ---
 
-# 後半：RLHF
+## 後半：RLHF
 
 > 「這是把你記憶中的 **GPT-2 和 ChatGPT** 分開的那個躍進。」
 

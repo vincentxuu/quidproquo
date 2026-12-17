@@ -73,16 +73,30 @@ function isValidDateValue(value) {
 function getContentOutsideCodeFences(content) {
   const lines = content.split('\n');
   const kept = [];
-  let inFence = false;
+  let fenceChar = null;
+  let fenceLen = 0;
 
   for (const line of lines) {
-    if (/^```/.test(line.trim())) {
-      inFence = !inFence;
+    const trimmed = line.trim();
+    if (!fenceChar) {
+      const open = trimmed.match(/^(`{3,}|~{3,})/);
+      if (open) {
+        fenceChar = open[1][0];
+        fenceLen = open[1].length;
+        kept.push('');
+        continue;
+      }
+      kept.push(line);
+    } else {
+      const closeRe = fenceChar === '`'
+        ? new RegExp(`^\`{${fenceLen},}\\s*$`)
+        : new RegExp(`^~{${fenceLen},}\\s*$`);
+      if (closeRe.test(trimmed)) {
+        fenceChar = null;
+        fenceLen = 0;
+      }
       kept.push('');
-      continue;
     }
-
-    kept.push(inFence ? '' : line);
   }
 
   return kept;

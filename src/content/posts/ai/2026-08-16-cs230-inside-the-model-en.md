@@ -56,7 +56,7 @@ That last one is worth recording:
 
 ---
 
-# Part one: opening up a CNN
+## Part one: opening up a CNN
 
 The scenario: you built an animal classifier for a zoo, and they **won't use it without human supervision** because they don't understand its decision process.
 
@@ -179,7 +179,7 @@ He plays a video of [Yosinski's Deep Visualization Toolbox](https://arxiv.org/ab
 
 ---
 
-# Part two: frontier models
+## Part two: frontier models
 
 ## CNNs vs. modern models
 

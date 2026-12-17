@@ -118,7 +118,7 @@ Then a passage he flags himself as politically incorrect:
 
 ---
 
-# Part two: Laurence Moroney
+## Part two: Laurence Moroney
 
 ## Opening: the 10x engineer who failed 300 applications
 
@@ -462,8 +462,6 @@ Course and recording entries:
 - [Official course / lecture source](https://cs230.stanford.edu/syllabus/)
 
 Checked: 2026-10-10.
-
-# Part one: Andrew Ng
 
 ## Update Log
 

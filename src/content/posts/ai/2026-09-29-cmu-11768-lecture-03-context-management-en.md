@@ -77,7 +77,7 @@ Neubig pointed to OpenRouter: for the same model, output speed ranges from about
 
 ---
 
-# The model layer: fitting a million tokens
+## The model layer: fitting a million tokens
 
 ## Intuition: cap the comparisons per step
 
@@ -309,7 +309,7 @@ Neubig shared a team tension: modeling people say "I want Kimi Delta Attention,"
 
 ---
 
-# The harness layer: what agent builders manage every day
+## The harness layer: what agent builders manage every day
 
 ## Prompt caching: same prefix, no recompute
 

@@ -125,7 +125,7 @@ Not every generation is equally mature. When choosing, consider the production-r
 
 ---
 
-# Part 1: Ten Generations of RAG Evolution
+## Part 1: Ten Generations of RAG Evolution
 
 ## Gen 1-3: Naive -> Advanced -> Modular
 
@@ -341,7 +341,7 @@ In practice, the biggest challenge of multimodal RAG isn't model capability but 
 
 ---
 
-# Part 2: Retrieval Strategies
+## Part 2: Retrieval Strategies
 
 Retrieval is the heart of a RAG system. Use the wrong strategy, and no amount of LLM power downstream can save you. Below are the main retrieval strategies and the problems each one solves.
 
@@ -439,7 +439,7 @@ Some questions have answers in structured data (databases), where vector search 
 
 ---
 
-# Part 3: Infrastructure
+## Part 3: Infrastructure
 
 Half of RAG's effectiveness depends on infrastructure choices — how to chunk, which embedding to use, which vector database to choose. These decisions are made early in the project, and changing them later is costly.
 
@@ -492,7 +492,7 @@ Let the RAG system remember user preferences — language style, frequently aske
 
 ---
 
-# Part 4: Quality and Operations
+## Part 4: Quality and Operations
 
 Launching a RAG system is just the beginning. The real challenges are: How do you know if it's performing well? How do you prevent it from failing? How do you continuously improve while controlling costs?
 
@@ -565,7 +565,7 @@ Not all problems should be solved with RAG. If knowledge is static, query patter
 
 ---
 
-# How to Choose a RAG Generation?
+## How to Choose a RAG Generation?
 
 Facing ten generations, the most common question is: "Which generation should I use?"
 
@@ -600,7 +600,7 @@ Important reminder: **Generations are not linear upgrades**. Gen 10 isn't necess
 
 ---
 
-# Recommended Reading Paths
+## Recommended Reading Paths
 
 Based on your goal, pick a path:
 

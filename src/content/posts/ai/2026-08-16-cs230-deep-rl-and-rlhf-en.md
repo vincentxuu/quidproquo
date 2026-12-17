@@ -221,7 +221,7 @@ PPO has the notion of **expected advantage**: not how good this action is, but *
 
 ---
 
-# Second half: RLHF
+## Second half: RLHF
 
 > "This is the leap that separates **GPT-2 and ChatGPT** in your memory."
 
