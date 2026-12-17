@@ -181,6 +181,7 @@ Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-02
 
 ## Q-002 Migration 0010b（settings tables 收尾）
 - 2026-12-06 體檢：仍開著 — 0010b 已進 `migrations/`，但 soak 門檻檔 `.omc/research/0010_legacy_settings_soak.md` 不存在，PRD 仍列未套用。
+- 2026-12-17 唯讀盤點：code 已無任何 legacy `settings` table 呼叫點（`rg "FROM settings|INTO settings|UPDATE settings|DELETE FROM settings" src/ tests/ scripts/` 全無結果；`src/lib/db/settings-store.ts` 只用 `admin_settings`），`0010` 已把 legacy 行搬入 `admin_settings`；但 soak 紀錄與 production 查證仍缺，套用仍需你確認。另注意：0010 的註解寫錯路徑 `migrations/gated/0010b_drop_legacy_settings.sql`，實際檔在 `migrations/0010b_drop_legacy_settings.sql`。
 - 登錄：2026-07-06（來源：progress.txt agent-foundation）
 - 做什麼：套用 gated 的 0010b migration。
 - 為什麼現在不能做：Tier 2（D1 migration）。0010 於 2026-05-17 上線，0010b 明確標記 "gated on soak"——需要人確認 soak 期觀察無異常。
@@ -451,19 +452,13 @@ Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-02
 - **2026-12-08 根因結案**：2026-09-19 排程全部 +30 分鐘後（Q-029），11-23～12-08 共 16 天第 1 階段 02:40–03:11、第 2 階段 03:43–03:52、日報 04:36–04:50，順序全部正確（11-25 那天三者同時在 11-26 補 commit，是 Q-054 紅燈擋 commit，不是排程）。萬一再撲空，`daily-digest-report` Step 2b 遇三項上游全缺會跳過不組稿，Step 2 會在上游到齊後補組，不再靠人判斷。
 
 ## 內文 H1 ✅ 已結案（2026-12-17）：全站清除重複 H1（原 18 篇真 H1＋2 篇 `~~~` code fence 誤報）
-- **2026-12-17 結案**（使用者確認：原話「ok」）：修 `scripts/check-post-quality.mjs` 支援 tilde code fence（`~~~`，消除 `team-docs-templates-adr{,-en}` 2 篇誤報），並清除剩餘 9 組中英共 18 篇的內文 H1（3 組整篇 `#` 體系順移一層，6 組分部 `#` 降為 `##` 並移除 2 組 cs230 文末殘留的空 `# 第一部分` 與 1 組 `zh-tw-terminology-linters-tested` 重複的 `# 來源`）。重跑 `check-post-quality` 掃描全站 8,344 篇，內文 H1 WARN 歸零。
-
-**現況**：`src/pages/posts/[...slug].astro:163` 已經把文章標題渲染成 `<h1>`，而 177 篇文章在內文用 `#` 分部（cs230、rag-patterns、Learning How to Learn 等長文），等於每頁有兩個以上 H1。`PostLayout.astro:512` 又特地為 `.content h1` 定了樣式，代表這是刻意支援的排版，不是意外。
-
-**影響**：重複 H1 對 SEO 與螢幕閱讀器的文件大綱不理想，但不會壞掉。
-
-**目前處置**：`check:post-quality` 對內文 H1 只發 WARN 不擋（2026-08-21）。標題層級跳級（H1→H3）仍然是 ERROR，已修。
-
-**要人決定的**：
-1. 維持現狀（長文可用 `#` 分部，接受重複 H1）；或
-2. 全站把內文 `#` 降成 `##`、其下各層順移，並把「分部」改用 `##`——影響 177 篇，需要一次性腳本與抽樣人工複核。
-
-選 2 的話要連 `post` skill 的體裁閘門與 `writing-guide.md#長文的體裁與語域` 一起改（目前那裡寫「長文可以用 `#` 分部」）。
+- 2026-12-17 結案：選 option 2（內文 `#` 全降一層，其下各層順移），因為 `check:post-quality` 的內文 H1 檢查已有 WARN 不擋，且 177 篇長文逐篇改動需一次性腳本＋抽樣複核，屬使用者拍板事項。
+- 已做（commit ed782d674 前的一致工作，2026-12-17 一併完成）：
+  1. `scripts/check-post-quality.mjs` 的 `getContentOutsideCodeFences` 支援 tilde code fence（`~~~`），消除 `2026-10-22-team-docs-templates-adr{,-en}.md` 的 2 篇誤報。
+  2. 清除 9 組中英共 18 篇的內文 H1：3 組整篇 `#` 體系順移一層（`rag-patterns-complete-guide`、`cs230-adversarial-and-generative`、`cs230-inside-the-model`）；6 組分部 `#` 降為 `##`（`cs230-deep-rl-and-rlhf`、`cmu11768-lecture-03-context-management`、`cs230-career-advice-in-ai`、`learning-how-to-learn`、`zh-tw-terminology-linters-tested` 等）；並移除 2 組 cs230 文末殘留的空 `# 第一部分` 與 1 組 `zh-tw-terminology-linters-tested` 重複的 `# 來源`。
+  3. 修正 `src/lib/english-content.test.ts` 預期筆數 34→35、`methods` 區塊 3→4（對應 2026-12-06 新增的 `learning/2026-12-06-english-listening-focus`，order 34）。
+- 驗證：`check:post-quality` 掃描全站 8,344 篇，內文 H1 WARN 歸零；`pnpm test` 167 檔全過；`pnpm verify` 全綠。
+- 注意：此處置使內文 `#` 降一層，可能影響 `writing-guide.md#長文的體裁與語域` 的書寫慣例（「長文可以用 `#` 分部」仍有待同步），如後續被寫作時需一起改。
 
 ## Q-023 daily-digest-benchmark 連續 8 天（09-03～09-10）抓不到 swebench.com／arena.ai／morphllm.com 排行榜原始資料，Groundlane 瀏覽器渲染已停用
 - 2026-12-06 體檢：仍開著 — 來源策略仍未拍板；12-06 snapshot 仍靠 GitHub raw＋聚合站鏡像，五個官方榜單頁面抓不到。

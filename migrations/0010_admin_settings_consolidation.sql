@@ -43,7 +43,6 @@ SELECT COUNT(*) AS admin_settings_count_after_copy FROM admin_settings;
 --      AND key NOT IN (<keys-known-to-preexist-in-admin_settings>);
 -- 3. The settings table is not dropped by this migration, so rollback preserves
 --    the legacy source rows for the full soak window.
--- 4. The gated drop recipe lives at migrations/gated/0010b_drop_legacy_settings.sql.
---    Move it into the active migrations directory or apply it manually only after
---    .omc/research/0010_legacy_settings_soak.md documents one week of zero legacy
---    reads/writes.
+-- 4. The gated drop recipe lives at migrations/0010b_drop_legacy_settings.sql.
+--    Apply it manually only after .omc/research/0010_legacy_settings_soak.md
+--    documents one week of zero legacy reads/writes.
