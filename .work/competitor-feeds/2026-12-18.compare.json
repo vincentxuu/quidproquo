@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-18",
+  "signals": 17,
+  "referenceItems": 425,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "tldr-ai",
+        "juya",
+        "the-decoder",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI's Dynamic Weird Machine Programming (9 minute read)",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Krisp's new Voice Isolation API",
+      "url": "https://krisp.ai/blog/introducing-voice-isolation-api/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-s-cyber-ai-found-100-zero-days-in-48-hours"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "juya"
+      ],
+      "title": "Anthropic's economic research",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-has-43-000-ai-agents-at-work"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "火山引擎发布豆包座舱助手双擎版，首搭 AIVA ME7 亮相",
+      "url": "https://mp.weixin.qq.com/s/jxeUv48KE21a8ouXYOiJRA"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "FROM OUR PARTNERS About 25% of visitors to Fingerprint's own site are bots, and some customers see over 50%.",
+      "url": "https://fingerprint.com/blog/how-to-detect-ai-agents/?utm_campaign=Secondary121726&utm_source=theneuron&utm_medium=newsletter"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Reuters reported",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-has-43-000-ai-agents-at-work"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "juya"
+      ],
+      "title": "Lies, Damned Lies, and AI Benchmarks (32 minute read)",
+      "url": "https://hamel.dev/blog/posts/benchmarks/index.html?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "juya"
+      ],
+      "title": "Let users sign up and connect to your plugin with their Claude account (3 minute read)",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "juya"
+      ],
+      "title": "How scientists really use AI, according to new data (4 minute read)",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "产品应用 Google 推出重新设计的 Flow agent，最长可制作 60 秒视频",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "Google 发布《AI 与经济图谱 2.0》报告",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Pocket says it sold 600K+ AI note-taking devices, almost 5x the number it shared in June, and its annualized run-rate hit $200M, up from $100M earlier in 2026 (Ivan Mehta/TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: Microsoft ended September with ~38M Microsoft 365 Copilot paid seats, but withheld the number in its October report as growth slowed sharply to 15% QoQ (Aaron Holmes/The Information)",
+      "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures and Salesforce (Will Maddox/Axios)",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Lutnick says Nvidia's internal no-sale list, which included Megaspeed, was \"identical in effect\" to Commerce's Entity List; senators in both parties disagree (Axios)",
+      "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Vertical, which is developing an \"AI teammate\" for engineers in aerospace, defense, energy, and robotics, raised a $15M seed led by Founders Fund and Creandum (Ingrid Lunden/Resilience Media)",
+      "url": "https://resiliencemedia.co/londons-vertical-exits-stealth-with-15m-to-build-ai-teammates-for-engineers/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+      "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+      "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+    },
+    {
+      "feeds": [
+        "itmedia-aiplus",
+        "the-ai-daily-in"
+      ],
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "feeds": [
+        "itmedia-aiplus",
+        "the-ai-daily-in"
+      ],
+      "title": "The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends-cn"
+      ],
+      "title": "California police nab more than $200 million in stolen Nvidia chips",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Coverage of 250M+ real codebases, AnySearch significantly upgrades code search capabilities",
+      "url": "https://www.qbitai.com/2026/12/517687.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Tencent Hunyuan launches Hy Image3.5, enabling precise and controllable professional workflows",
+      "url": "https://www.qbitai.com/2026/12/517675.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "OpenAI Skydive Soars, Advancing Embodied Intelligence; Unitree Is the 'Deep Sleep Theory' Wall-Breaker",
+      "url": "https://www.qbitai.com/2026/12/517765.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Toward the Physical AI Era: Weiyun Chuangda explores new pathways for spatial intelligence and computing power synergy",
+      "url": "https://www.qbitai.com/2026/12/517786.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Google will allow U.S. schools to opt out of AI Mode",
+      "url": "https://www.solidot.org/story?sid=86191"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Meta's video model Muse Video 2 is dominant! Generates top three rankings in video generation",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Adobe adds a generative AI off switch to its apps",
+      "url": "https://www.solidot.org/story?sid=86197"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Google suddenly launches two voice large models! Gemini achieves simultaneous viewing, listening, and speaking for the first time",
+      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "From steel mill oxygen supply to flight scheduling, DouBao Work and Feishu AI Pioneer Competition showcases new AI application solutions",
+      "url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "How did Douyin Work enter noodle processing workshops, stores, and ranches behind 12 million daily active users?",
+      "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Still using AI as a typewriter? Civilization singularity enters reality, your AI can now autonomously research quantum physics",
+      "url": "https://www.qbitai.com/2026/12/517821.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "From AI Pilots to Sales Impact: A Revenue Leader's Perspective on Expedition 2026 Recap | Tech Trends",
+      "url": "https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends"
+      ],
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    }
+  ],
+  "noHits": [
+    "sig-002",
+    "sig-003",
+    "sig-005",
+    "sig-008",
+    "sig-009",
+    "sig-010",
+    "sig-011",
+    "sig-012",
+    "sig-013",
+    "sig-014"
+  ],
+  "regionItems": {
+    "china": 97,
+    "us": 94,
+    "middle-east": 11,
+    "europe": 52,
+    "korea": 8,
+    "japan": 20,
+    "india": 63,
+    "taiwan": 30,
+    "global": 50
+  },
+  "regionMatchedItems": {
+    "us": 21,
+    "china": 10,
+    "europe": 2,
+    "japan": 3,
+    "india": 6,
+    "taiwan": 2,
+    "global": 5
+  },
+  "regionCoveredSignals": {
+    "china": 3,
+    "us": 6,
+    "global": 1,
+    "india": 3,
+    "europe": 1,
+    "japan": 2,
+    "taiwan": 1
+  }
+}
