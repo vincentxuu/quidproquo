@@ -29,11 +29,6 @@ import '@/styles/globals.css';
     </section>
 
     <section class="stats-section">
-      <h2>Pipeline Health</h2>
-      <div id="pipeline-health" class="stats-content">Loading...</div>
-    </section>
-
-    <section class="stats-section">
       <h2>RAG Usage</h2>
       <div id="rag-usage" class="stats-content">Loading...</div>
     </section>
@@ -123,7 +118,6 @@ import '@/styles/globals.css';
     await Promise.all([
       loadContentVolume(),
       loadKnowledgeBase(),
-      loadPipelineHealth(),
       loadRagUsage(),
       loadContentQuality(),
       loadGlossaryStats(),
@@ -168,24 +162,6 @@ import '@/styles/globals.css';
       note.className = 'metric-note';
       note.textContent = `Last embed: ${data.lastEmbed ? formatDate(data.lastEmbed) : 'Never'}`;
       el.replaceChildren(grid, note);
-    } catch {
-      setLoadingError(el, 'Unable to load');
-    }
-  }
-
-  async function loadPipelineHealth() {
-    const el = document.getElementById('pipeline-health');
-    try {
-      const res = await fetch(`/api/admin/site/stats/pipelines?days=${currentRange}`);
-      if (!res.ok) throw new Error('Failed');
-      const data = await res.json();
-      const grid = createMetricGrid([
-        { value: `${data.successRate ?? 0}%`, label: 'Success Rate' },
-        { value: `${data.avgDuration ?? 0}ms`, label: 'Avg Duration' },
-        { value: data.pending ?? 0, label: 'Pending' },
-        { value: data.failed ?? 0, label: 'Failed' },
-      ]);
-      el.replaceChildren(grid);
     } catch {
       setLoadingError(el, 'Unable to load');
     }

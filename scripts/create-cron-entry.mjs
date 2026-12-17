@@ -87,22 +87,12 @@ export default {
     const baseUrl = normalizeCronBaseUrl(env.APP_BASE_URL || env.CRAWL_BASE_URL || env.WORKER_URL || env.CF_PAGES_URL || 'https://quidproquo.cc')
     const retentionUrl = baseUrl + '/api/admin/site/traces/retention'
     const crawlUrl = baseUrl + '/api/crawl/sync'
-    const pipelineUrl = baseUrl + '/api/admin/site/pipelines/scheduled'
     const agentScheduledUrl = baseUrl + '/api/admin/sessions/scheduled'
 
     const isWeeklyCrawl = event.cron === '0 2 * * SUN'
     // 後台建立的 routine 存在 D1，每 15 分鐘檢查一次哪些到期
     const isRoutineTick = event.cron === '*/15 * * * *'
-    const scheduledPipelineTasks = {
-      '0 4 * * SUN': [
-        { pipelineId: 'series-suggestions' },
-      ],
-      '0 5 * * SUN': [
-        { pipelineId: 'knowledge-graph-prototype' },
-      ],
-    }
 
-    const scheduledPipelines = scheduledPipelineTasks[event.cron] ?? []
     const scheduledAgents = scheduledAgentEntries.filter((entry) => entry.cron === event.cron)
     const tasks = []
 
@@ -116,13 +106,6 @@ export default {
       }
       if (isRoutineTick) {
         tasks.push(postWithSecret(agentScheduledUrl, secret, { routinesOnly: true }))
-      }
-      for (const task of scheduledPipelines) {
-        tasks.push(postWithSecret(pipelineUrl, secret, {
-          pipelineId: task.pipelineId,
-          source: 'cron',
-          cron: event.cron,
-        }))
       }
       // Non-staged agents dispatch immediately
       const immediateAgents = scheduledAgents.filter((e) => !e.stage)
@@ -144,7 +127,6 @@ export default {
       retention: Boolean(secret),
       crawl: isWeeklyCrawl,
       routines: isRoutineTick,
-      pipelines: scheduledPipelines.map((pipeline) => pipeline.pipelineId),
       agents: scheduledAgents.map((entry) => entry.agentId),
       stages: stages.length,
       tasks: tasks.length,

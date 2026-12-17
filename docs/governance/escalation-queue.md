@@ -25,7 +25,6 @@
 | 條目 | 目前狀態 |
 |---|---|
 | Q-002 | 0010b 已進 `migrations/`，但 soak 門檻檔不存在，PRD 仍列未套用（Tier 2） |
-| Q-003 | ⚠️ 舊系統收尾：production 已無 `admin_jobs` 表，flow_runs 停更於 2026-08-25 且無 pipeline 記錄；dead caller＋五個 flag 待拍板清除（Tier 2） |
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
 | Q-009 | 文章區塊向量積壓 80,647 筆（2026-12-08 22:58 查 D1；主因 11/20 `9d1e584d0` 改 6,740 篇）；每次部署 100 批＝2,000 筆，約 1–2 週清完；200 批會撞 embed-sync 10 分鐘上限而判失敗；20 題 live eval 仍待授權 |
 | Q-058 | 12-09、12-10 daily-digest 連兩天整天沒跑（帳號用量上限），都已本機補跑；額度重置後要用 RemoteTrigger 確認原因，並決定是否給 routine 獨立額度 |
@@ -38,7 +37,7 @@
 
 ### 已結案
 
-Q-001、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
+Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
 
 ---
 
@@ -188,7 +187,8 @@ Q-001、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-0
 - 為什麼現在不能做：Tier 2（D1 migration）。0010 於 2026-05-17 上線，0010b 明確標記 "gated on soak"——需要人確認 soak 期觀察無異常。
 - 接手第一步：讀 `docs/schema-audit.md` 與 `migrations/` 裡 0010b 的內容，向使用者確認 soak 結論。
 
-## Q-003 ⚠️ 狀態反轉（2026-12-09）：drop table 已發生，但 caller 未清，production 可能正在報錯
+## Q-003 ✅ 已結案（2026-12-17）：清除 `admin_jobs` dead caller 與舊 pipeline flags
+- 2026-12-17 結案（使用者確認：原話「好」，對單一建議組合拍板）：移除整個 dead `src/lib/pipeline/` 目錄、`/api/admin/site/{pipelines,jobs}`、`/api/admin/site/stats/pipelines.ts`、`/admin/settings/site/{pipelines,jobs,ops}.astro`、兩個一次性腳本（`observe-admin-jobs-writes.mjs`、`verify-0019-dry-run.mjs`）、`wrangler.jsonc` 裡 16 個舊 `PIPELINE*`/`ADMIN_JOBS*` vars 與 2 個已停用週日 cron（`0 4 * * SUN`、`0 5 * * SUN`）、`env.ts`/`flags.ts`/`create-cron-entry.mjs`/`access-routes.ts` 對應設定；`stats/export.ts` 移除 `admin_jobs` 查詢並隔離各段 try/catch（修復先前因 `no such table` 連帶跳過 `rag_queries`/`glossary_lookups` 匯出的 bug）；`rag.astro` 的 `#run-embed` 改打 `/api/embed/sync`。
 - 2026-12-09 查證（唯讀，未改任何東西）：production D1（`quidproquo-db`）**已沒有 `admin_jobs` 表**（`SELECT name FROM sqlite_master WHERE name LIKE '%job%' OR name LIKE '%flow%'` 只回 flow_definitions／flow_presets／flow_run_state／flow_runs／flow_step_runs／flow_versions）；直接查 `admin_jobs` 回 `no such table: admin_jobs`。也就是 drop 已經生效（0020 已套用或表從未建立），先前體檢用的「迁移未套用」前提是錯的。
 - 但 code 沒跟著收尾：`src/lib/pipeline/job-store.ts` 仍對 `admin_jobs` INSERT／UPDATE／SELECT（runner.ts、admin site 的 pipelines/jobs API 都還 import），`src/pages/api/admin/site/stats/{pipelines,export}.ts` 也還查這張表；`wrangler.jsonc:160-162` 仍是 `PIPELINES_PORTED_TO_FLOW=false`、`ADMIN_JOBS_WRITES_ENABLED=true`。這些路徑若在 production 被打到，會拋 "no such table"。
 - 流量查證（2026-12-09，唯讀）：無 request log 表也無 logpush，`wrangler tail` 只即時，改查資料面。production `flow_runs` 共 3000 筆，全部集中在 2026-08-25 約 6 小時內（oldest 1787626587244／newest 1787648362333 = 2026-08-25T08:59Z），之後零新增；`parent_kind` 只有 `null`（3000 筆），**沒有任何 `parent_kind='pipeline'`** — 0019 的 pipeline 資料遷移看來沒跑過，pipeline 系統 8 月底就停了。Admin nav 仍連到 `/admin/settings/site/pipelines`，但背後查的是已不存在的表，點了只會拿到空／錯。

@@ -7,7 +7,7 @@ const NAME = 'QuidProQuo Personal';
 const POLICY = 'Personal owner';
 const DEFAULT_EMAIL = 'vincent.xu.work@gmail.com';
 const PATHS = ['/vocabulary', '/en/vocabulary', '/api/vocabulary', '/auth', '/admin', '/api/admin', '/api/personal', '/api/deep-research', '/account', '/api/auth/logout'];
-const ADMIN_MACHINE_PATHS = ['/api/admin/webhooks/github', '/api/admin/webhooks/discord-interactions', '/api/admin/sessions/runner/ws', '/api/admin/sessions/scheduled', '/api/admin/site/pipelines/scheduled', '/api/admin/routines/*/fire'];
+const ADMIN_MACHINE_PATHS = ['/api/admin/webhooks/github', '/api/admin/webhooks/discord-interactions', '/api/admin/sessions/runner/ws', '/api/admin/sessions/scheduled', '/api/admin/routines/*/fire'];
 const HOSTS = ['quidproquo.cc', 'www.quidproquo.cc'];
 const SCOPES = ['Access: Apps and Policies Write', 'Access: Organizations, Identity Providers, and Groups Read'];
 

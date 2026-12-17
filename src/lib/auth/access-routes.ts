@@ -1,6 +1,6 @@
 /** Machine ingress retains its own signature/bearer/cron-secret verification. */
 export function accessMachineRoute(path: string): boolean {
-  return ['/api/admin/webhooks/github', '/api/admin/webhooks/discord-interactions', '/api/admin/sessions/runner/ws', '/api/admin/sessions/scheduled', '/api/admin/site/pipelines/scheduled'].includes(path.replace(/\/$/, ''))
+  return ['/api/admin/webhooks/github', '/api/admin/webhooks/discord-interactions', '/api/admin/sessions/runner/ws', '/api/admin/sessions/scheduled'].includes(path.replace(/\/$/, ''))
     || /^\/api\/admin\/routines\/[^/]+\/fire\/?$/.test(path)
     || /^\/api\/admin\/sessions\/[^/]+\/runner\/?$/.test(path);
 }

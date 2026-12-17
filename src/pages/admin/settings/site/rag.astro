@@ -408,12 +408,12 @@ import { AGENT_FRAMEWORKS } from '@/lib/agent-runtime/types';
 
   document.getElementById('run-embed').addEventListener('click', async () => {
     opsOutput.textContent = '正在執行 embedding 批次...';
-    const res = await fetch('/api/admin/site/pipelines', {
+    const res = await fetch('/api/embed/sync', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        pipelineId: 'embed-sync',
-        input: { sources: ['posts', 'docs'], offset: 0, limit: 50 },
+        sources: ['posts', 'docs'],
+        limit: 50,
       }),
     });
     opsOutput.textContent = JSON.stringify(await res.json(), null, 2);

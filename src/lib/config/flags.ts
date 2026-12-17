@@ -1,23 +1,5 @@
 import type { Env } from './env'
 
-// Map from pipeline id (kebab-case) to the env var key suffix (SCREAMING_SNAKE_CASE)
-const pipelineIdToEnvKey: Record<string, keyof import('./env').Env> = {
-  'content-ops': 'PIPELINE_CONTENT_OPS_USE_FLOW',
-  'post-quality': 'PIPELINE_POST_QUALITY_USE_FLOW',
-  'embed-sync': 'PIPELINE_EMBED_SYNC_USE_FLOW',
-  'crawl-sync': 'PIPELINE_CRAWL_SYNC_USE_FLOW',
-  'translation': 'PIPELINE_TRANSLATION_USE_FLOW',
-  'research-brief': 'PIPELINE_RESEARCH_BRIEF_USE_FLOW',
-  'arxiv-reading': 'PIPELINE_ARXIV_READING_USE_FLOW',
-  'youtube-brief': 'PIPELINE_YOUTUBE_BRIEF_USE_FLOW',
-  'glossary-gap': 'PIPELINE_GLOSSARY_GAP_USE_FLOW',
-  'freshness-review': 'PIPELINE_FRESHNESS_REVIEW_USE_FLOW',
-  'series-suggestions': 'PIPELINE_SERIES_SUGGESTIONS_USE_FLOW',
-  'knowledge-graph-prototype': 'PIPELINE_KNOWLEDGE_GRAPH_PROTOTYPE_USE_FLOW',
-  'metadata-suggestions': 'PIPELINE_METADATA_SUGGESTIONS_USE_FLOW',
-  'internal-links': 'PIPELINE_INTERNAL_LINKS_USE_FLOW',
-}
-
 export interface Flags {
   providers: {
     enabled: boolean
@@ -51,12 +33,6 @@ export interface Flags {
   }
   agentEvidence: {
     enabled: boolean
-  }
-  pipelinesUnify: {
-    portedToFlow: boolean
-    adminRedirect: boolean
-    adminJobsWritesEnabled: boolean
-    useFlow: (pipelineId: string) => boolean
   }
   agentConsole: {
     enabled: boolean
@@ -148,16 +124,6 @@ export function readFlags(env: Env): Flags {
     },
     agentEvidence: {
       enabled: readBoolean(env.AGENT_EVIDENCE_ENABLED),
-    },
-    pipelinesUnify: {
-      portedToFlow: readBoolean(env.PIPELINES_PORTED_TO_FLOW),
-      adminRedirect: readBoolean(env.ADMIN_PIPELINES_REDIRECT_TO_FLOW),
-      adminJobsWritesEnabled: readBoolean(env.ADMIN_JOBS_WRITES_ENABLED ?? 'true'),
-      useFlow: (pipelineId: string): boolean => {
-        const key = pipelineIdToEnvKey[pipelineId]
-        if (!key) return false
-        return readBoolean(env[key])
-      },
     },
     agentConsole: {
       enabled: readBoolean(env.AGENT_CONSOLE_ENABLED),
