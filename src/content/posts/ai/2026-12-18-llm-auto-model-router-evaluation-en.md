@@ -348,7 +348,7 @@ Rule: a baseline, the variability, and a threshold set in advance; all three are
 
 ## Next: moving to multi-turn
 
-All the evidence in this post comes from single-turn settings: one question in, one model answers. Misguided's authors also state in their limitations that they evaluated only single turn, and that applying this kind of routing turn by turn in a multi-turn conversation would be penalized by KV caching, because switching models is not free. Order 6 takes this up: when an agent re-chooses its model at every turn of a long conversation, what happens to the cache, the reasoning state and tool calls, and when a switch is actually worth it.
+All the evidence in this post comes from single-turn settings: one question in, one model answers. Misguided's authors also state in their limitations that they evaluated only single turn, and that applying this kind of routing turn by turn in a multi-turn conversation would be penalized by KV caching, because switching models is not free. [Order 6](/posts/ai/2026-12-19-llm-auto-model-multi-turn-switching-en) takes this up: when an agent re-chooses its model at every turn of a long conversation, what happens to the cache, the reasoning state and tool calls, and when a switch is actually worth it.
 
 ## Appendix: a minimal offline evaluation script
 
