@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-19",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.CL/cs.MA /new batch announced Fri 2026-12-18 (cs.AI 129, cs.CL 89, cs.MA 6 new submissions; 224 unique; ~133 passed keyword gate after seen-ID dedup)",
+    "layerB": [
+      "HF Daily Papers (fetched; none of selected on list)",
+      "Semantic Scholar (429 rate-limited / not found)"
+    ],
+    "layerC": "lookback from 2026-12-05 to 2026-12-18; no watch candidates re-entered (new batch judged stronger)"
+  },
+  "generatedAt": "2026-12-19T02:50:00+08:00",
+  "toolDegradation": "Groundlane web_fetch worked; arXiv list pages and API fetched with curl (API ok); alphaxiv/GitHub repo not checked; Q1-Q3 web_search not run",
+  "candidates": [
+    {
+      "arxivId": "2612.28759",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "decision": "selected",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "under 1 day; Semantic Scholar not found",
+      "institution": "Google Cloud AI Research + University of Cambridge",
+      "communitySignals": [
+        "not on HF Daily Papers"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec 3 paired differences with 95% CI and Holm correction",
+        "App A.3 BrowseComp-Plus grader: 58/60 manual agreement"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "four task families, four models, published MAS baselines; no external replication",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "no code link found in abstract page or passages read"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "claim limited to Sonnet 5 / Gemini 3.8 Flash and five benchmarks",
+      "primaryLimitation": "SAS and MAS both tuned by optimizer under finite search budget",
+      "hiddenAssumption": "optimizer search effort is comparable for SAS and MAS and benchmarks represent real workloads",
+      "hiddenAssumptionImpact": "if MAS designs are harder to optimize, the SAS advantage shrinks; the matched-compute single-context result would still stand",
+      "presentation": "clear",
+      "presentationReason": "setup, budgets and statistics reported",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "reason": "selected: cleanest evidence on a common architecture default"
+    },
+    {
+      "arxivId": "2612.28783",
+      "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "decision": "selected",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "under 1 day; Semantic Scholar rate-limited (429)",
+      "institution": "not listed on abstract/HTML page",
+      "communitySignals": [
+        "not on HF Daily Papers"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 4-6 ablation/decodability/attention probes",
+        "Table 12 FLOPs",
+        "Sec 7 limitations"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "four public implementations, small-to-mid models for trained channel",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "authors state github.com/zqinglin/latent-audit; repo not openable from this session (scope)"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "holds for tested implementations",
+      "primaryLimitation": "only four implementations; trained channel only on small-to-mid pairs",
+      "hiddenAssumption": "the three LCU probes are a valid proxy for usable information",
+      "hiddenAssumptionImpact": "if probes miss usable signal, inert verdict weakens, but matched-accuracy ablations still show no gain",
+      "presentation": "clear",
+      "presentationReason": "claims and limits stated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "speculative",
+      "reason": "selected: tests the premise behind latent multi-agent communication; pairs with paper 1"
+    },
+    {
+      "arxivId": "2612.28144",
+      "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "decision": "selected",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "under 1 day; Semantic Scholar rate-limited (429)",
+      "institution": "Vulcan Research AIFT; Keio Global Research Institute; Standard Chartered",
+      "communitySignals": [
+        "not on HF Daily Papers"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Table 5 identifier screening",
+        "Sec 3.3 error definitions",
+        "Sec 5 limitations"
+      ],
+      "evidenceMaturity": "proof-of-concept",
+      "evidenceMaturityReason": "40 two-source cases with planted exact identifiers; Graphiti only 20 of 40 evaluable",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "no code/data link found in text read"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "limited to tested versions and scenarios",
+      "primaryLimitation": "fix assumes source sets known at write time; untested for paraphrased claims",
+      "hiddenAssumption": "a claim's supporting source set is obtainable at write time",
+      "hiddenAssumptionImpact": "if not, the support-set fix fails and only delete-by-writer remains",
+      "presentation": "clear",
+      "presentationReason": "error taxonomy and limits explicit",
+      "relevance": "direct",
+      "novelty": "adaptation",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "reason": "selected: concrete, deployable memory-compliance finding on shipped systems"
+    },
+    {
+      "arxivId": "2612.28115",
+      "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "abstract only; body not read"
+      ],
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "position-style framing; weaker than 2612.28144 which measures shipped systems under a fixed policy; Layer C eligible"
+    },
+    {
+      "arxivId": "2612.28206",
+      "title": "Identifiable but Not Followed: History-Based Source Reliance in LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "abstract only; body not read"
+      ],
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "probing-based study of controlled task; less direct deployment link than the selected papers"
+    },
+    {
+      "arxivId": "2612.28658",
+      "title": "Agents Recognize Source Inconsistency but Rarely Act on It",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "abstract only; body not read"
+      ],
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "recognition-behavior gap in controlled web-agent settings; overlaps selected memory-provenance theme with weaker practical link to agent builders"
+    },
+    {
+      "arxivId": "2612.27331",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "abstract only; body not read"
+      ],
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "interesting RCT design but lab-economics claims (pricing power) outside the day's architecture theme; body not read"
+    },
+    {
+      "arxivId": "2612.28038",
+      "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "abstract only; body not read"
+      ],
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "strong systems-style result (7,215 sessions) but a cost-scheduling topic; competes weakly on today importance vs paper 1"
+    },
+    {
+      "arxivId": "2612.27996",
+      "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "abstract only; body not read"
+      ],
+      "decision": "rejected",
+      "rejectionCategory": "off-topic",
+      "reason": "process-RAM management, not agent capability; deployed-design report, 12 environments"
+    },
+    {
+      "arxivId": "2612.28362",
+      "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "abstract only; body not read"
+      ],
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "fine-tuned backdoor study on on-chain agents; narrower audience than selected papers"
+    }
+  ]
+}
