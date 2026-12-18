@@ -14,6 +14,7 @@ lang: zh-TW
 description: "Agent 生態的價值正在從模型層移向基礎設施層——Baseten 估值超過多數模型公司，Cursor 的護城河不是模型而是 IDE 整合"
 tldr: "Anthropic Agent SDK 2.0 加深 MCP 編排的轉換成本；Cursor $500M ARR 證明 coding agent 價值在 IDE 整合不在模型；Baseten $13B 估值說明推理基礎設施比訓練模型更值錢；台智雲企業 Agent 平台主打資料主權"
 draft: false
+type: digest
 series:
   name: "AI 日報"
   order: 2

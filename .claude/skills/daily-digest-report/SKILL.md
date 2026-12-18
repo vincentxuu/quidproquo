@@ -224,6 +224,7 @@ lang: zh-TW
 description: "一句話判斷，不是事件列表"
 tldr: "3-5 行的今日重點，用分號隔開"
 draft: false
+type: digest
 series:
   name: "AI 日報"
   order: N

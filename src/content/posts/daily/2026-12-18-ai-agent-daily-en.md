@@ -7,6 +7,7 @@ lang: en
 description: "Agents now buy, call tools and install skills, so 'who is this agent and what may it do' is a new transaction cost, and money is flowing to the identity and data-security layers that charge for it"
 tldr: "Adobe lets brands recognize shopping agents; Palo Alto buys Clutch and Cyera raises $1B, both betting on agent identity and data governance; papers and skill rotsquatting show authorization and provenance checks still have gaps; four state AGs sue AI labs to pause high-risk models; Gemini 4 cache writes cost 25% more from 2027-01-12"
 draft: false
+type: digest
 series:
   name: "AI 日報"
   order: 125

@@ -7,6 +7,7 @@ lang: zh-TW
 description: "Agent 開始替人下單、呼叫工具、安裝 skill，「這個 agent 是誰、被授權做什麼」變成新的交易成本，錢正流向收這筆成本的身分與資料安全層"
 tldr: "Adobe 讓品牌辨識代購 agent；Palo Alto 收購 Clutch、Cyera 募資 $10 億，都押 agent 身分與資料治理；論文與 skill rotsquatting 顯示授權和來源檢查仍有縫；四州檢察長起訴 AI 公司要求暫停高風險模型；Gemini 4 快取寫入 2027-01-12 起加收 25%"
 draft: false
+type: digest
 series:
   name: "AI 日報"
   order: 125
