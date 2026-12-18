@@ -1,0 +1,70 @@
+# 研究筆記：Claude 訂閱 + OpenCode Go 分層用法（Ultra 降 Max）
+
+- 日期：2026-12-18
+- 題目來源：使用者轉述的做法——OpenCode Go $10 + Claude Remote Control；Opus High 做執行計畫與審查、Claude Duet（Fable）做企劃與系統設計、OpenCode 上 DeepSeek V4.1 Flash 當資深工程師、帶 Muse Ember 1.1 做雜活。
+- 狀態：查證完成，尚未發文；研究池（research-pool）未匯入。
+
+## 子問題
+1. 每個元件是否存在、價格與額度？
+2. 「OpenCode Go 接上 Claude Remote Control」技術上怎麼接、哪種接法會壞？
+3. Ultra → Max 實際少了什麼？Duet 的 Fable 算不算 Claude 額度？
+4. DeepSeek 帶 Ember 這層在 OpenCode 裡做得到嗎？額度怎麼算？
+5. 條款風險與實務陷阱？
+
+## 交叉表（只記來源說了什麼）
+
+| 事實 | 來源 | 狀態 |
+|---|---|---|
+| Max $100：每 5 小時與每週都是 Pro 的 5 倍；Ultra $200：每週 Pro 的 10 倍，已驗證帳號沒有 5 小時上限 | claude.com/pricing；support.claude.com Ultra 文章 | ✅ |
+| Max、Ultra 都含 Fable，上限為每週額度的一半；Ultra 另有獨立的 Fable 週上限 | pricing；Ultra 文章 | ✅ |
+| Max 每月附 $100 API 額度，Ultra 附 $200；不能拿來抵 Claude Code 互動用量 | pricing；SSD Nodes（二手） | ✅/🟡 |
+| Ultra 就是舊的 Max 20x（2026-10 底改名） | Ultra 文章 | ✅ |
+| Claude Duet 跟方案其他功能共用用量上限（含 5 小時與每週上限） | Duet 說明文章 | ✅ |
+| Duet 預設 Opus 5.5；Max/Ultra 可在設定改成 Fable 5.2，官方只說「上限用得比較快」 | tsukatte-ai（引官方說明截圖，2026-12-11） | 🟡 轉引 |
+| Duet 可以開 Claude Code session、在 project 發更新 | Duet 說明文章 | ✅ |
+| Remote Control 需要訂閱登入；ANTHROPIC_BASE_URL 指向非 api.anthropic.com（閘道、代理）時無法使用 | code.claude.com/docs/en/remote-control | ✅ |
+| OpenCode 官方教 Claude Code 接 Go 的方式就是設 ANTHROPIC_BASE_URL 並先 /logout | opencode.ai/docs/console/harnesses/claude-code | ✅ |
+| Go：$10/月，所有付費模型共用一份額度；5 小時上限＝月額度 20%，週上限＝50% | opencode.ai/docs/console/go | ✅ |
+| DeepSeek V4.1 Flash 1214 在 Go：$0.15/$0.60 每百萬 token，快取讀 $0.003；平日 UTC 01–04、06–10 價格 ×2；只用它時月額度相當 $100；約 43,300 次/5 小時 | Go models API；console/go 頁 | ✅ |
+| DeepSeek 在 Go 要到 Settings › Privacy 把 Regions 設成 Global 才能用；ZDR 合約逐月續約，現行到 2026-12-31 | Go 文件 | ✅ |
+| Muse Ember 1.1 在 Go：$0.07/$0.35；只用它時月額度相當 $60；約 41,200 次/5 小時；限區域（Meta 地理政策）；資料保留 30 天、非 ZDR | Go models API；Go 文件 | ✅ |
+| Meta 自稱 Ember 1.1 適合當子代理、大模型負責規劃 | Meta 官方 X 貼文 | ✅（廠商自述） |
+| OpenCode 子代理可在 frontmatter 指定 `model`，沒指定就繼承父 session | opencode.ai/docs/agents | ✅ |
+| Anthropic 禁止把 Claude 訂閱的 OAuth 登入接到第三方 harness | The Register 2026-02；qcode.cc 2026-12 | 🟡 二手，條款原文未重讀 |
+| 實務案例：Claude Code 用 `opencode run ... --format json` 在背景派工給 DeepSeek，用 `--session` 回饋審查；24 天 136 個 session、零 rate limit，快取約佔輸入 99% | dev.to Petr Tcoi 2026-12-05 | ✅（單一作者經驗） |
+| 社群已有 opencode-subagent-mcp 讓 Claude Code 把子代理丟給 opencode-go 模型 | glama.ai 條目 | 🔎 摘要層級 |
+
+## 推論
+
+- [推論] 「省多少」：帳面上 $200 → $100 + $10，每月省 $90；但 API 額度也從 $200 降到 $100。若你原本會用掉那 $200 API 額度，實際只省 −$10。依據：pricing 頁。
+- [推論] 能降級的關鍵不是「Go 很便宜」，而是 Claude 那邊只剩規劃、審查與設計，token 大頭（讀檔、跑測試、改碼的長迴圈）移到 Go。dev.to 案例的數字支持這點：執行端的輸入幾乎都是快取讀取，Go 的 DeepSeek 快取讀價格是 $0.003。
+- [推論] 降到 Max 最大的新風險是 **5 小時上限回來了**。Opus High 的規劃與審查是集中爆發的用量；Duet 切 Fable 又跟它搶同一個池子。
+- [推論] 拓撲只能是「Claude Code（訂閱登入，Remote Control 正常）→ 透過 shell/MCP 呼叫 `opencode run`（Go key）→ OpenCode 內 DeepSeek 主代理 → Ember 子代理」。若照 OpenCode 文件把 Claude Code 本身接到 Go，Remote Control 會失效，Opus 也不再走訂閱。
+- [推論] Go 是一份共用額度：DeepSeek 和 Ember 不是各自 $100、$60，而是按比例扣同一池。Ember 單價約 DeepSeek 的一半，雜活丟 Ember 主要是讓額度撐更久。
+- [推論] 台灣時間平日 09–12、14–18 剛好落在 DeepSeek 雙倍計價時段，白天上班時段額度消耗會是晚上的兩倍。
+
+## 適合／不適合
+- 適合：任務能寫成明確規格、結果能用測試或腳本驗收（頁面、翻譯、測試補齊、批次重構）。
+- 不適合：規格寫不清的探索型工作、需要大量判斷的除錯；便宜模型會自信地補洞。
+- 不適合：機密程式碼想送 Ember（保留 30 天、非 ZDR）；DeepSeek 的 ZDR 是逐月續約。
+
+## 待確認（⚪ / ✉️）
+- ⚪ Anthropic 消費者條款原文對「Claude Code 透過 shell 呼叫其他 agent」沒有特別規定；本筆記只確認了「訂閱 OAuth 不得接第三方 harness」這條，且是二手來源轉述。
+- ⚪ Muse Ember 的 Meta 地理政策是否涵蓋台灣：未查。
+- 使用者原始說法裡「Claude Duet Fable」的實際操作：是 Duet 設定切 Fable，還是只是說用 Fable 做設計，需要問本人。
+
+## 來源
+- https://claude.com/pricing
+- https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan
+- https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+- https://tsukatte-ai.com/claude/claude-duet-model
+- https://code.claude.com/docs/en/remote-control
+- https://opencode.ai/docs/console/go/
+- https://opencode.ai/console/go
+- https://opencode.ai/inference/go/v1/models
+- https://opencode.ai/docs/console/harnesses/claude-code/
+- https://opencode.ai/docs/agents/
+- https://deepseek.com/news/deepseek-v4-1-flash
+- https://x.com/AIatMeta/status/2130332900449001661
+- https://dev.to/petrtcoi/my-hack-claude-thinks-deepseek-in-opencode-does-the-work-8d1
+- https://www.theregister.com/software/2026/02/20/anthropic-clarifies-ban-on-third-party-tool-access-to-claude/5014546
