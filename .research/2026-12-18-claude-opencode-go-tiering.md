@@ -90,3 +90,19 @@
 - [推論] 使用者做法裡「Opus High 執行計畫」若是逐步監督而非一次交接，較接近 Reddit 那個沒省到的情境。
 - [推論] 快取：Claude 端 5 分鐘 prompt cache 在長時間委派後會過期（HN 留言者自述，未獨立驗證）。
 - ⚪ Reddit 三則原文與 Muse Code 完整文件未讀；Reddit 試過 Groundlane、Firecrawl，皆失敗。
+
+## 第三輪補查（2026-12-18）：實測數字與地區限制
+
+| 項目 | 發現 | 讀取程度 |
+|---|---|---|
+| Meta 地理使用政策（2026-12-17 更新） | 受限地區清單（Restricted Territories）沒有台灣；Muse Ember 1.1 屬 Standard Services，沒有模型專屬地區限制（只有 Wonder/Video 有）。透過 Coding Harness 訂閱預設算 Contributor Services | ✅ 全文。⚪ OpenCode Go 頁標「Limited regions」的實際擋法未公布 |
+| yuting0624/antigravity-for-claude-code README | 8 個真實 PR 重播，每格 n=2：Claude 逐檔讀規格、再派工，成本是單做的 1.33–1.68 倍；整個任務一次交出去、只靠跑測試驗收，0.58 倍（95% CI 0.39–0.96），大任務 0.43 倍、小任務 1.20 倍；盲測評審給的程式品質低 0.6/5（死碼、重複 helper）；以實際計費的 Gemini 單價，整體節省消失，大任務剩 0.77 倍 | ✅ 讀 8/51 段（關鍵段落），作者自測、樣本小 |
+| dev.to Hybrid Assist（70 個實測 session） | 第一版比 Claude 單做貴 19–43%（Claude 不信任結果，重讀整份 log）；修好後大輸入任務省 47–73%；小任務不划算；「把 Claude Code 本身換成免費模型」只通過 1–3/4 個任務、兩次卡死。結論：便宜模型適合當 worker、不適合當 orchestrator | ✅ 全文，作者自測、每格 2–3 次 |
+| arXiv 2611.33098 Delegent | Claude Code 當主導、把「查程式、跑測試、搜尋」這類苦工丟給小模型：長程寫碼前沿成本 −67%、搜尋 −59%，品質無損；2B 小模型也省 66%；省下大部分來自一句「主要寫碼留給前沿模型」的短指令 | 🟡 只讀摘要 |
+| MakeUseOf 三模型實測（經 Archyde 轉述） | `opusplan`（Opus 規劃、Sonnet 實作）加 `CLAUDE_CODE_SUBAGENT_MODEL=haiku` 與 `..._FORCE=1`：4 次執行、成本約 −42%（$1.29–1.46 → $0.75–0.85）；Opus 輸出 token 約 20,000 → 3,500；Sonnet 有一次無視 CLAUDE.md 自己跑測試；另引述 XDA：`/advisor opus` 每次諮詢都重讀整段對話且沒有快取，可能比單做更貴 | 🟡 二手轉述，原文與官方文件未核對 |
+
+### 這輪推論
+- [推論] 三份獨立的自測（antigravity、Hybrid Assist、Reddit 那則）指向同一件事：**逐步往返委派常常不划算，整包交出去加機器驗收才划算**，小任務更是倒貼。
+- [推論] Delegent 與使用者的做法分工相反：Delegent 讓便宜模型做「查找、跑測試」，主要寫碼留給貴模型；使用者是讓便宜模型寫碼。兩者省的來源不同，不能直接拿 Delegent 的 67% 套到使用者身上。
+- [推論] 若只想省 Claude 額度、不一定要走 OpenCode：把 Claude Code 自己的子代理指定到 Haiku 也是一條路（MakeUseOf），但該結論只有二手來源。
+- ⚪ Reddit 三則（r/opencode 1x6umgy、1xmcdjo；r/DeepSeek 1yeu3zo）：Groundlane 遇人機驗證；Firecrawl 不支援；Jina 回「blocked by network security」；Exa、Tavily 的擷取呼叫被權限分類器拒絕，未重試或繞過。維持摘要層級。
