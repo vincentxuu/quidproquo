@@ -68,3 +68,25 @@
 - https://x.com/AIatMeta/status/2130332900449001661
 - https://dev.to/petrtcoi/my-hack-claude-thinks-deepseek-in-opencode-does-the-work-8d1
 - https://www.theregister.com/software/2026/02/20/anthropic-clarifies-ban-on-third-party-tool-access-to-claude/5014546
+
+## 補充：競品、開源專案與社群做法（2026-12-18）
+
+| 類型 | 項目 | 做法 | 讀取程度 |
+|---|---|---|---|
+| 開源 | aashahin/claude-opencode-delegate | MCP＋Claude Code plugin，Claude 當 orchestrator，透過 `opencode run` 派工，支援 worktree 隔離、背景任務、session 續接 | ✅ 讀 README 約 12000/14382 字元 |
+| 開源 | putuandy/claude-opencode-mcp | 同類 MCP，預設 DeepSeek | 🔎 摘要 |
+| 開源 | sebstaq/opencode-subagent-mcp | 同類，預設 opencode-go/deepseek-v4.1-flash | 🔎 摘要 |
+| 開源 | sohryuu101/opencode-executor-mcp | `ask_opencode` 工具 | 🔎 摘要 |
+| 競品 | JetBrains Junie Eco Mode（2026-10-28） | 貴模型出計畫（約 15 步、唯讀），一次交接給便宜模型（GPT-6 Luna）實作；內部基準成本降 48–57%，解題率變動不到 1 個百分點；Opus 5.5 max 單任務 $4.91→$1.81 | ✅ 全文；廠商自測 |
+| 競品 | Meta Muse Code | Wonder/Spark 規劃、Ember 當 worker；官方範例 16 個 Ember 並行處理 10,000 張照片共 $1.33 | 🔎 摘要（廠商自述） |
+| 社群 | HN 50919572 | Claude 規劃、派 N 個 DeepSeek Flash 實作、Claude 審查，自稱省很多 Claude 額度；另有人指出 DeepSeek 任務常超過 5 分鐘，Claude 的 5 分鐘 prompt cache 會過期，每輪委派等於整段重寫快取 | ✅ 讀到 6/7 段 |
+| 社群 | Reddit r/opencode 1x6umgy「DeepSeek 4.1 Flash implementer subagent that didn't save any Claude usage」 | Opus 5.5 單做 8%，Opus 驅動 DeepSeek 子代理也 8%，驅動 Sonnet 5.5 子代理 4%（5 小時額度）；作者推測 Opus 的編排開銷抵銷了節省 | 🔎 摘要層級，Reddit 擋抓取（Groundlane 人機驗證、Firecrawl 不支援），未讀全文 |
+| 社群 | Reddit r/opencode 1xmcdjo、r/DeepSeek 1yeu3zo | Claude 訂閱編排 DeepSeek 的工作流討論 | 🔎 摘要層級，同上 |
+| 社群 | YouTube「New DeepSeek Is 33x Cheaper…」（2026-12-16） | 105 個 bug fix：Opus 約 $58，1214 $3.25；Go 內含 $100 DeepSeek 用量，Max 等級的月用量非尖峰時段才放得下，尖峰需要 Go Plus | 🔎 摘要 |
+| 社群 | dev.to Petr Tcoi | 已列在上表 | ✅ |
+
+### 這輪補查的推論
+- [推論] 證據分歧：廠商自測（Junie）與單人經驗文（HN、dev.to）說有省；Reddit 一則實測說 Claude 用量沒降。分歧的合理解釋是「編排開銷」：每次委派都要寫自足的規格、讀回報告和 diff、跑驗證，若任務小，這些開銷會吃掉省下的實作 token。依據：Junie 設計成「只交接一次」、dev.to 把規格寫到 617 行再一次交付，兩者都避開反覆往返。
+- [推論] 使用者做法裡「Opus High 執行計畫」若是逐步監督而非一次交接，較接近 Reddit 那個沒省到的情境。
+- [推論] 快取：Claude 端 5 分鐘 prompt cache 在長時間委派後會過期（HN 留言者自述，未獨立驗證）。
+- ⚪ Reddit 三則原文與 Muse Code 完整文件未讀；Reddit 試過 Groundlane、Firecrawl，皆失敗。
