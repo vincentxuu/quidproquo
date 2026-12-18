@@ -1,0 +1,30 @@
+// OpenCode Go 建議全域設定模板(2026-12-18 基準)
+// 用法:合併進 ~/.config/opencode/opencode.jsonc,保留用戶既有設定(尤其 MCP/secrets)。
+// 模型清單與額度是可變事實:套用前跑 scripts/go-models.mjs 確認模型仍在、額度級未變。
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // 日常主力:最高額度級($200),每 $1 用量只吃 0.5% 月額度。
+  // root model 不保留 #variant;要 deep reasoning 在 session /models 選,或用 agent/command。
+  "model": "opencode-go/glm-5.3",
+
+  "agents": {
+    // 壓縮摘要用 flash 級,省主力額度(agents.compaction.model 官方支援)。
+    "compaction": { "model": "opencode-go/glm-5.3-flash" },
+
+    // explore 掃描類 subagent:高頻大量讀取。
+    // 公開 repo 可用 muse-ember-1.1#low(單價最低、effort 六段);
+    // 私有 repo 改用 glm-5.3-flash(Muse 非 ZDR、保留 30 天)。
+    "explore": { "model": "opencode-go/glm-5.3-flash" },
+
+    // general 研究/多步工作:與主力同級保品質。
+    // 注意:未設 model 的 subagent 會繼承 parent session 模型,苦工角色要明確指定。
+    "general": { "model": "opencode-go/glm-5.3" }
+  }
+
+  // 刻意不設:
+  // - warming:預設關。它是真實請求會吃 allowance;cache read 本來就便宜。
+  // - cache ttl:Go 多數模型 implicit cache 自動生效;顯式 cache 的 1h 寫入費 2×,不划算。
+  // - 難題精銳(kimi-k3.1-pro#max):手動 /models 或 F2 切換,不設預設。
+  // - DeepSeek 預設:平日尖峰 ×2(台北 09–12/14–18),晚上再手動切。
+}

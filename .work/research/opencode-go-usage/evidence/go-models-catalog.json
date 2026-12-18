@@ -1,0 +1,716 @@
+{
+ "providers": [
+  {
+   "id": "opencode-go",
+   "name": "OpenCode Go",
+   "models": [
+    {
+     "id": "opencode-go/muse-ember-1.1",
+     "name": "Muse Ember 1.1",
+     "released": 1797379200000,
+     "variants": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.07,
+       "output": 0.35,
+       "cache": {
+        "read": 0.002,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/deepseek-v4.1-flash-fast",
+     "name": "DeepSeek V4.1 Flash 1214 Fast",
+     "released": 1797292800000,
+     "variants": [
+      "low",
+      "high",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.3,
+       "output": 1.2,
+       "cache": {
+        "read": 0.006,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/deepseek-v4.1-flash",
+     "name": "DeepSeek V4.1 Flash 1214",
+     "released": 1797206400000,
+     "variants": [
+      "low",
+      "high",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.15,
+       "output": 0.6,
+       "cache": {
+        "read": 0.003,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/subq-savant-1.4-free",
+     "name": "SubQ Savant 1.4 Free",
+     "released": 1796515200000,
+     "variants": [
+      "low",
+      "high",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0,
+       "output": 0,
+       "cache": {
+        "read": 0,
+        "write": 0
+       }
+      }
+     ],
+     "status": "beta"
+    },
+    {
+     "id": "opencode-go/minimax-m4",
+     "name": "MiniMax M4",
+     "released": 1796256000000,
+     "variants": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.8,
+       "output": 3.1,
+       "cache": {
+        "read": 0.05,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/glm-5.4",
+     "name": "GLM-5.4",
+     "released": 1796256000000,
+     "variants": [
+      "low",
+      "high",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 1.4,
+       "output": 4.4,
+       "cache": {
+        "read": 0.26,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/beam-contributor",
+     "name": "Beam Contributor",
+     "released": 1796083200000,
+     "variants": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0,
+       "output": 0,
+       "cache": {
+        "read": 0,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/step-5",
+     "name": "Step 5",
+     "released": 1796083200000,
+     "variants": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 1,
+       "output": 2.7,
+       "cache": {
+        "read": 0.1,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/hy4-flash",
+     "name": "Hy4 flash",
+     "released": 1795996800000,
+     "variants": [
+      "none",
+      "high"
+     ],
+     "cost": [
+      {
+       "input": 0.07,
+       "output": 0.281,
+       "cache": {
+        "read": 0.003,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/qwen4-max",
+     "name": "Qwen4 Max",
+     "released": 1794787200000,
+     "variants": [
+      "none",
+      "low",
+      "high",
+      "xhigh"
+     ],
+     "cost": [
+      {
+       "input": 1.5,
+       "output": 4.5,
+       "cache": {
+        "read": 0.075,
+        "write": 1.875
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/hy4",
+     "name": "Hy4",
+     "released": 1793750400000,
+     "variants": [
+      "none",
+      "high"
+     ],
+     "cost": [
+      {
+       "input": 0.834,
+       "output": 2.501,
+       "cache": {
+        "read": 0.042,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/longcat-2.5",
+     "name": "LongCat-2.5",
+     "released": 1793577600000,
+     "variants": [],
+     "cost": [
+      {
+       "input": 0.3,
+       "output": 1.2,
+       "cache": {
+        "read": 0.006,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/iceman-contributor-free",
+     "name": "Iceman Contributor Free",
+     "released": 1792800000000,
+     "variants": [],
+     "cost": [
+      {
+       "input": 0,
+       "output": 0,
+       "cache": {
+        "read": 0,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/kimi-k3.1-pro",
+     "name": "Kimi K3.1 Pro",
+     "released": 1792713600000,
+     "variants": [
+      "low",
+      "high",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 2,
+       "output": 10,
+       "cache": {
+        "read": 0.2,
+        "write": 2
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/minimax-m3.1-flash",
+     "name": "MiniMax M3.1 Flash",
+     "released": 1792368000000,
+     "variants": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.15,
+       "output": 0.6,
+       "cache": {
+        "read": 0.015,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/gemini-4-argon",
+     "name": "Gemini 4 Argon",
+     "released": 1791849600000,
+     "variants": [
+      "low",
+      "medium",
+      "high"
+     ],
+     "cost": [
+      {
+       "input": 4,
+       "output": 20,
+       "cache": {
+        "read": 0.2,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/claude-haiku-5-5",
+     "name": "Claude Haiku 5.5",
+     "released": 1791331200000,
+     "variants": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.1,
+       "output": 0.5,
+       "cache": {
+        "read": 0.01,
+        "write": 0.125
+       }
+      },
+      {
+       "tier": {
+        "type": "context",
+        "size": 100000
+       },
+       "input": 0.5,
+       "output": 2.5,
+       "cache": {
+        "read": 0.05,
+        "write": 0.625
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "released": 1790035200000,
+     "variants": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.1,
+       "output": 0.5,
+       "cache": {
+        "read": 0.01,
+        "write": 0.125
+       }
+      },
+      {
+       "tier": {
+        "type": "context",
+        "size": 272000
+       },
+       "input": 0.2,
+       "output": 0.75,
+       "cache": {
+        "read": 0.02,
+        "write": 0.25
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/mimo-v2.6-flash",
+     "name": "MiMo-V2.6-Flash",
+     "released": 1790035200000,
+     "variants": [],
+     "cost": [
+      {
+       "input": 0.14,
+       "output": 0.28,
+       "cache": {
+        "read": 0.0028,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/mimo-v2.6-pro",
+     "name": "MiMo-V2.6-Pro",
+     "released": 1790035200000,
+     "variants": [],
+     "cost": [
+      {
+       "input": 0.435,
+       "output": 0.87,
+       "cache": {
+        "read": 0.003625,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/grok-4.7",
+     "name": "Grok 4.7",
+     "released": 1789948800000,
+     "variants": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+     ],
+     "cost": [
+      {
+       "input": 2,
+       "output": 6,
+       "cache": {
+        "read": 0.5,
+        "write": 0
+       }
+      },
+      {
+       "tier": {
+        "type": "context",
+        "size": 200000
+       },
+       "input": 4,
+       "output": 12,
+       "cache": {
+        "read": 1,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/glm-5.3-flash",
+     "name": "GLM-5.3-Flash",
+     "released": 1787702400000,
+     "variants": [
+      "low",
+      "high",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.15,
+       "output": 0.5,
+       "cache": {
+        "read": 0.03,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/qwen3.8-flash",
+     "name": "Qwen3.8 Flash",
+     "released": 1787702400000,
+     "variants": [
+      "none",
+      "low",
+      "medium",
+      "xhigh"
+     ],
+     "cost": [
+      {
+       "input": 0.15,
+       "output": 0.47,
+       "cache": {
+        "read": 0.016,
+        "write": 0.2
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/glm-5.3",
+     "name": "GLM-5.3",
+     "released": 1786665600000,
+     "variants": [
+      "low",
+      "high",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 1.4,
+       "output": 4.4,
+       "cache": {
+        "read": 0.26,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/qwen3.8-max",
+     "name": "Qwen3.8 Max",
+     "released": 1785715200000,
+     "variants": [
+      "none",
+      "low",
+      "medium",
+      "xhigh"
+     ],
+     "cost": [
+      {
+       "input": 2,
+       "output": 6,
+       "cache": {
+        "read": 0.25,
+        "write": 2.5
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/kimi-k3",
+     "name": "Kimi K3",
+     "released": 1784160000000,
+     "variants": [
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 3,
+       "output": 15,
+       "cache": {
+        "read": 0.3,
+        "write": 3
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/gpt-5.6-luna",
+     "name": "GPT-5.6 Luna",
+     "released": 1783555200000,
+     "variants": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.2,
+       "output": 1.2,
+       "cache": {
+        "read": 0.02,
+        "write": 0.25
+       }
+      },
+      {
+       "tier": {
+        "type": "context",
+        "size": 272000
+       },
+       "input": 0.4,
+       "output": 1.8,
+       "cache": {
+        "read": 0.04,
+        "write": 0.5
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/qwen3.7-plus",
+     "name": "Qwen3.7 Plus",
+     "released": 1780358400000,
+     "variants": [
+      "none",
+      "high",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.4,
+       "output": 1.6,
+       "cache": {
+        "read": 0.04,
+        "write": 0.5
+       }
+      },
+      {
+       "tier": {
+        "type": "context",
+        "size": 256000
+       },
+       "input": 1.2,
+       "output": 4.8,
+       "cache": {
+        "read": 0.12,
+        "write": 1.5
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/minimax-m3",
+     "name": "MiniMax-M3",
+     "released": 1780272000000,
+     "variants": [
+      "none",
+      "thinking"
+     ],
+     "cost": [
+      {
+       "input": 0.3,
+       "output": 1.2,
+       "cache": {
+        "read": 0.06,
+        "write": 0
+       }
+      },
+      {
+       "tier": {
+        "type": "context",
+        "size": 512000
+       },
+       "input": 0.6,
+       "output": 2.4,
+       "cache": {
+        "read": 0.12,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    },
+    {
+     "id": "opencode-go/deepseek-v4-pro",
+     "name": "DeepSeek V4 Pro",
+     "released": 1776988800000,
+     "variants": [
+      "high",
+      "max"
+     ],
+     "cost": [
+      {
+       "input": 0.66,
+       "output": 1.98,
+       "cache": {
+        "read": 0.022,
+        "write": 0
+       }
+      }
+     ],
+     "status": "active"
+    }
+   ]
+  }
+ ],
+ "total": 30,
+ "next": null
+}
