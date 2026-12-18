@@ -38,7 +38,7 @@
 
 - [推論] 「省多少」：帳面上 $200 → $100 + $10，每月省 $90；但 API 額度也從 $200 降到 $100。若你原本會用掉那 $200 API 額度，實際只省 −$10。依據：pricing 頁。
 - [推論] 能降級的關鍵不是「Go 很便宜」，而是 Claude 那邊只剩規劃、審查與設計，token 大頭（讀檔、跑測試、改碼的長迴圈）移到 Go。dev.to 案例的數字支持這點：執行端的輸入幾乎都是快取讀取，Go 的 DeepSeek 快取讀價格是 $0.003。
-- [推論] 降到 Max 最大的新風險是 **5 小時上限回來了**。Opus High 的規劃與審查是集中爆發的用量；Duet 切 Fable 又跟它搶同一個池子。
+- [推論] 降到 Max 最大的新風險是 **5 小時上限回來了**。Opus High 的規劃與審查是集中爆發的用量；Duet 設定為 Fable（使用者已確認）又跟它搶同一個池子，而且 Fable 還有「每週額度一半」的獨立上限，設計密集的週要留意。
 - [推論] 拓撲只能是「Claude Code（訂閱登入，Remote Control 正常）→ 透過 shell/MCP 呼叫 `opencode run`（Go key）→ OpenCode 內 DeepSeek 主代理 → Ember 子代理」。若照 OpenCode 文件把 Claude Code 本身接到 Go，Remote Control 會失效，Opus 也不再走訂閱。
 - [推論] Go 是一份共用額度：DeepSeek 和 Ember 不是各自 $100、$60，而是按比例扣同一池。Ember 單價約 DeepSeek 的一半，雜活丟 Ember 主要是讓額度撐更久。
 - [推論] 台灣時間平日 09–12、14–18 剛好落在 DeepSeek 雙倍計價時段，白天上班時段額度消耗會是晚上的兩倍。
@@ -51,7 +51,7 @@
 ## 待確認（⚪ / ✉️）
 - ⚪ Anthropic 消費者條款原文對「Claude Code 透過 shell 呼叫其他 agent」沒有特別規定；本筆記只確認了「訂閱 OAuth 不得接第三方 harness」這條，且是二手來源轉述。
 - ⚪ Muse Ember 的 Meta 地理政策是否涵蓋台灣：未查。
-- 使用者原始說法裡「Claude Duet Fable」的實際操作：是 Duet 設定切 Fable，還是只是說用 Fable 做設計，需要問本人。
+- ✅ 已釐清（使用者 2026-12-18 確認）：「Claude Duet Fable」指在 Duet 設定把模型切成 Fable 5.2。因此企劃與系統設計的用量同時扣 Max 的總週額度與 Fable 上限（每週額度的一半），且跟 Opus High 的規劃、審查共用 5 小時上限。
 
 ## 來源
 - https://claude.com/pricing
