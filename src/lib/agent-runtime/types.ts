@@ -15,6 +15,59 @@ export const AGENT_FRAMEWORKS = ['native', 'ai-sdk', 'cf-agents', 'mastra', 'lan
 export type AgentFramework = (typeof AGENT_FRAMEWORKS)[number]
 export const DEFAULT_AGENT_FRAMEWORK: AgentFramework = 'native'
 
+export interface AgentAdapterMeta {
+  /** 顯示在後台／比較面板的名稱 */
+  label: string
+  /** 一句話說明這套迴圈的學習重點 */
+  summary: string
+  /** AI SDK 系走 `AI` binding；LangChain 系走 OpenAI 相容 REST 端點 */
+  workersAiAccess: 'binding' | 'rest'
+  kind: 'builtin' | 'framework' | 'custom'
+}
+
+/**
+ * 每個框架的靜態描述表（單一真相）。
+ * 新增自建框架時：1) 加到 AGENT_FRAMEWORKS 2) 補這張表 3) 在 index.ts 加 loader。
+ */
+export const AGENT_ADAPTER_META: Record<AgentFramework, AgentAdapterMeta> = {
+  native: {
+    label: 'Native Loop',
+    summary: '手寫線性 while 迴圈（零框架依賴，預設基準）',
+    workersAiAccess: 'rest',
+    kind: 'builtin',
+  },
+  'ai-sdk': {
+    label: 'Vercel AI SDK',
+    summary: 'LanguageModel v4 + generateText/stepCountIs 工具迴圈',
+    workersAiAccess: 'binding',
+    kind: 'framework',
+  },
+  'cf-agents': {
+    label: 'Cloudflare Agents',
+    summary: 'Durable Object 內執行，跨 RPC 同步路由狀態',
+    workersAiAccess: 'binding',
+    kind: 'framework',
+  },
+  mastra: {
+    label: 'Mastra',
+    summary: 'TypeScript-first Agent 與型別化工作流',
+    workersAiAccess: 'binding',
+    kind: 'framework',
+  },
+  langchain: {
+    label: 'LangChain',
+    summary: 'BaseChatModel + ToolMessage 傳統迴圈',
+    workersAiAccess: 'rest',
+    kind: 'framework',
+  },
+  langgraph: {
+    label: 'LangGraph',
+    summary: 'StateGraph 節點與條件邊編排',
+    workersAiAccess: 'rest',
+    kind: 'framework',
+  },
+}
+
 /** admin_settings 的 key：全站預設框架。 */
 export const AGENT_FRAMEWORK_SETTING_KEY = 'agent_framework'
 

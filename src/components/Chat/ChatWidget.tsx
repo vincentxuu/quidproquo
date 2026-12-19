@@ -7,6 +7,7 @@ import { QuotaIndicator } from './QuotaIndicator'
 import { ChatHeader, ChatHeaderToolbar } from './ChatHeader'
 import { chatT, SUGGESTED_QUESTIONS_EN } from '@/i18n/chat'
 import { buildVisibleSuggestions } from './suggestions'
+import { readDailyQuota, writeDailyQuota } from './quota'
 import { defaultLang, type Lang } from '@/i18n/ui'
 import { ChatLocaleProvider } from './locale'
 import {
@@ -164,7 +165,9 @@ const ChatWidget = forwardRef<{ focusInput: () => void }, ChatWidgetProps>(({
   const suggestionPool = lang === 'en' ? SUGGESTED_QUESTIONS_EN : SUGGESTED_QUESTIONS
   const [messages, setMessages] = useState<Message[]>(() => [welcome])
   const [loading, setLoading] = useState(false)
-  const [remaining, setRemaining] = useState<number | null>(null)
+  const [remaining, setRemaining] = useState<number | null>(() =>
+    typeof localStorage !== 'undefined' ? readDailyQuota(localStorage) : null,
+  )
   const [suggestionPage, setSuggestionPage] = useState(0)
   const abortRef = useRef<AbortController | null>(null)
   const inputRef = useRef<HTMLTextAreaElement>(null)
@@ -220,7 +223,6 @@ const ChatWidget = forwardRef<{ focusInput: () => void }, ChatWidgetProps>(({
     // 「新對話」同時是使用者手上的清除控制項：畫面與存檔一起清掉
     clearTranscript(browserStorage())
     setMessages([welcome])
-    setRemaining(null)
     setSuggestionPage(0)
     setPageDismissed(false)
   }
@@ -268,6 +270,10 @@ const ChatWidget = forwardRef<{ focusInput: () => void }, ChatWidgetProps>(({
 
       if (!resp.ok) {
         const err = await resp.json().catch(() => ({})) as { error?: string; message?: string }
+        if (resp.status === 429 || err.error === 'rate_limit') {
+          setRemaining(0)
+          if (typeof localStorage !== 'undefined') writeDailyQuota(localStorage, 0)
+        }
         setMessages(prev => prev.map(m =>
           m.id === assistantId
             ? { ...m, content: err.message ?? t('chat.error.generic'), streaming: false, error: err.error !== 'rate_limit' }
@@ -319,7 +325,10 @@ const ChatWidget = forwardRef<{ focusInput: () => void }, ChatWidgetProps>(({
             setMessages(prev => prev.map(m =>
               m.id === assistantId ? { ...m, streaming: false } : m
             ))
-            if (typeof data.remaining === 'number') setRemaining(data.remaining)
+            if (typeof data.remaining === 'number') {
+              setRemaining(data.remaining)
+              if (typeof localStorage !== 'undefined') writeDailyQuota(localStorage, data.remaining)
+            }
           } else if (eventType === 'error') {
             terminated = true
             // 伺服器的 message 可能夾整段 stack trace，氣泡只給第一行，全文放進展開的步驟
@@ -346,11 +355,12 @@ const ChatWidget = forwardRef<{ focusInput: () => void }, ChatWidgetProps>(({
         }
       }
       if (buffer.trim()) processBlock(buffer)
-      if (!terminated && !gotText) {
-        const errorStep: StepEvent = { id: 'error', kind: 'check', label: t('chat.error.short'), status: 'error', reasoning: t('chat.error.disconnected') }
+      if (!terminated) {
+        const reason = gotText ? t('chat.error.interrupted') : t('chat.error.disconnected')
+        const errorStep: StepEvent = { id: 'error', kind: 'check', label: t('chat.error.short'), status: 'error', reasoning: reason }
         setMessages(prev => prev.map(m =>
           m.id === assistantId
-            ? { ...m, content: t('chat.error.disconnected'), streaming: false, error: true, steps: applyStepEvent(m.steps, errorStep) }
+            ? { ...m, content: gotText ? m.content : reason, streaming: false, error: true, steps: applyStepEvent(m.steps, errorStep) }
             : m
         ))
       }
@@ -503,7 +513,7 @@ const ChatWidget = forwardRef<{ focusInput: () => void }, ChatWidgetProps>(({
         composerTop={pageChip}
         footerNote={
           <>
-            <span>{t('chat.disclaimer')}</span>
+            <span>{remaining === 0 ? t('chat.quota.exhausted') : t('chat.disclaimer')}</span>
             {remaining !== null && (
               <div className="ml-auto w-40 shrink-0">
                 <QuotaIndicator remaining={remaining} limit={DAILY_LIMIT} />
@@ -512,6 +522,7 @@ const ChatWidget = forwardRef<{ focusInput: () => void }, ChatWidgetProps>(({
           </>
         }
         inputRef={inputRef}
+        quotaExhausted={remaining === 0}
       />
     </div>
     </ChatLocaleProvider>

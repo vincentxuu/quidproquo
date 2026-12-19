@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { bindRuntimeTools, TOOL_BUDGET_EXHAUSTED } from './tools'
 import { hasToolBudget } from './adapter'
-import { AGENT_FRAMEWORKS, parseAgentFramework, type AgentRuntimeStep, type AgentRuntimeTool } from './types'
+import { AGENT_ADAPTER_META, AGENT_FRAMEWORKS, parseAgentFramework, type AgentRuntimeStep, type AgentRuntimeTool } from './types'
 
 const echo: AgentRuntimeTool = {
   name: 'echo',
@@ -55,6 +55,16 @@ describe('parseAgentFramework', () => {
     for (const framework of AGENT_FRAMEWORKS) expect(parseAgentFramework(framework)).toBe(framework)
     expect(parseAgentFramework('crewai')).toBe('native')
     expect(parseAgentFramework(undefined)).toBe('native')
+  })
+
+  it('has complete adapter metadata for every registered framework', () => {
+    expect(Object.keys(AGENT_ADAPTER_META).sort()).toEqual([...AGENT_FRAMEWORKS].sort())
+    for (const framework of AGENT_FRAMEWORKS) {
+      const meta = AGENT_ADAPTER_META[framework]
+      expect(meta.label.trim().length).toBeGreaterThan(0)
+      expect(meta.summary.trim().length).toBeGreaterThan(0)
+      expect(['binding', 'rest']).toContain(meta.workersAiAccess)
+    }
   })
 })
 

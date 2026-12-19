@@ -55,17 +55,30 @@ export function ChatMessageRow({ message: msg, onRetry }: { message: ChatMessage
 
 function MessageActions({ content, onRetry }: { content: string; onRetry?: () => void }) {
   const { t } = useChatLocale()
-  const [copied, setCopied] = useState(false)
+  const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle')
 
   useEffect(() => {
-    if (!copied) return
-    const timer = setTimeout(() => setCopied(false), 1500)
+    if (copyState === 'idle') return
+    const timer = setTimeout(() => setCopyState('idle'), 1800)
     return () => clearTimeout(timer)
-  }, [copied])
+  }, [copyState])
 
   const copy = () => {
-    navigator.clipboard.writeText(content).then(() => setCopied(true)).catch(() => {})
+    if (!navigator.clipboard?.writeText) {
+      setCopyState('failed')
+      return
+    }
+    navigator.clipboard.writeText(content).then(
+      () => setCopyState('copied'),
+      () => setCopyState('failed'),
+    )
   }
+
+  const copyStatusText = copyState === 'copied'
+    ? t('chat.action.copied')
+    : copyState === 'failed'
+      ? t('chat.action.copyFailed')
+      : ''
 
   return (
     <div className="chat-message-actions">
@@ -80,14 +93,14 @@ function MessageActions({ content, onRetry }: { content: string; onRetry?: () =>
           type="button"
           className="chat-message-action"
           onClick={copy}
-          aria-label={copied ? t('chat.action.copied') : t('chat.action.copyAnswer')}
-          title={t('chat.action.copyAnswer')}
+          aria-label={copyStatusText || t('chat.action.copyAnswer')}
+          title={copyStatusText || t('chat.action.copyAnswer')}
         >
-          {copied ? <CheckIcon className="size-3.5" aria-hidden="true" /> : <CopyIcon className="size-3.5" aria-hidden="true" />}
-          {copied && <span>{t('chat.action.copied')}</span>}
+          {copyState === 'copied' ? <CheckIcon className="size-3.5" aria-hidden="true" /> : <CopyIcon className="size-3.5" aria-hidden="true" />}
+          {copyStatusText && <span>{copyStatusText}</span>}
         </button>
       )}
-      <span className="sr-only" role="status">{copied ? t('chat.action.copied') : ''}</span>
+      <span className="sr-only" role="status">{copyStatusText}</span>
     </div>
   )
 }

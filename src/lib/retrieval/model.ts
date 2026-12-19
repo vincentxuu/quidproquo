@@ -214,8 +214,11 @@ export function createResilientModel(
   }
 ): InvokableModel {
   const e = env as unknown as Env
+  const disableFallback = options?.config?.disableFallback === true
   const route = options?.route ?? resolveRoute(options?.config, options?.stage)
-  const fallbackProviders = options?.fallbackProviders ?? DEFAULT_FALLBACK_CHAIN.filter(p => p !== route.provider)
+  const fallbackProviders = disableFallback
+    ? []
+    : (options?.fallbackProviders ?? DEFAULT_FALLBACK_CHAIN.filter(p => p !== route.provider))
   const maxRetries = options?.maxRetries ?? 2
 
   const primary = createRawModelSafe(route.provider, route.model, maxTokens, { ...options, apiKeys: options?.apiKeys ?? {} })
@@ -226,12 +229,18 @@ export function createResilientModel(
     if (fb) fallbacks.push(fb)
   }
 
-  if (e.AI) {
+  if (!disableFallback && e.AI) {
     fallbacks.push(createRawCloudflareAiModel(e.AI, CLOUDFLARE_FALLBACK_MODEL, maxTokens, options?.apiKeys ?? {}))
   }
 
   if (!primary) {
-    if (fallbacks.length === 0) throw new Error(`No working provider available (tried ${route.provider} + ${fallbackProviders.join(', ')})`)
+    if (fallbacks.length === 0) {
+      throw new Error(
+        disableFallback
+          ? `Pinned provider unavailable (disableFallback=true, tried ${route.provider}/${route.model})`
+          : `No working provider available (tried ${route.provider} + ${fallbackProviders.join(', ')})`,
+      )
+    }
     return attachFallbackChain(fallbacks[0], fallbacks.slice(1), maxRetries)
   }
 

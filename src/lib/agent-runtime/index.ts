@@ -4,34 +4,36 @@ import { runNativeAgent } from './adapters/native'
 import { AgentRouteController, DEFAULT_MAX_MODEL_ATTEMPTS } from './route'
 import { createRouteKeysFor, type WorkersAiAccess } from './route-keys'
 import { bindRuntimeTools } from './tools'
-import type { AgentFramework, AgentRuntimeStep, RunAgentInput, RunAgentResult } from './types'
+import {
+  AGENT_ADAPTER_META,
+  type AgentFramework,
+  type AgentRuntimeStep,
+  type RunAgentInput,
+  type RunAgentResult,
+} from './types'
 
 export * from './types'
 
 /**
  * native 靜態載入（不帶新框架）；其他框架在被選到時才 dynamic import，
- * Worker 啟動時不評估它們的模組。
+ * Worker 啟動時不評估它們的模組。用 Record<AgentFramework, ...> 確保新增框架時編譯期檢查齊全。
  */
-async function loadAdapter(framework: AgentFramework): Promise<AgentAdapter> {
-  switch (framework) {
-    case 'native':
-      return runNativeAgent
-    case 'ai-sdk':
-      return (await import('./adapters/ai-sdk')).runAiSdkAgent
-    case 'cf-agents':
-      return (await import('./adapters/cf-agents')).runCfAgentsAgent
-    case 'mastra':
-      return (await import('./adapters/mastra')).runMastraAgent
-    case 'langchain':
-      return (await import('./adapters/langchain')).runLangChainAgent
-    case 'langgraph':
-      return (await import('./adapters/langgraph')).runLangGraphAgent
-  }
+const AGENT_ADAPTER_LOADERS: Record<AgentFramework, () => Promise<AgentAdapter>> = {
+  native: async () => runNativeAgent,
+  'ai-sdk': async () => (await import('./adapters/ai-sdk')).runAiSdkAgent,
+  'cf-agents': async () => (await import('./adapters/cf-agents')).runCfAgentsAgent,
+  mastra: async () => (await import('./adapters/mastra')).runMastraAgent,
+  langchain: async () => (await import('./adapters/langchain')).runLangChainAgent,
+  langgraph: async () => (await import('./adapters/langgraph')).runLangGraphAgent,
 }
 
-/** AI SDK 系的 Workers AI 項目走 `AI` binding；LangChain 系走 OpenAI 相容 REST 端點。 */
+async function loadAdapter(framework: AgentFramework): Promise<AgentAdapter> {
+  return AGENT_ADAPTER_LOADERS[framework]()
+}
+
+/** 由 AGENT_ADAPTER_META 統一決定該框架呼叫 Workers AI 的方式。 */
 export function workersAiAccessFor(framework: AgentFramework): WorkersAiAccess {
-  return framework === 'ai-sdk' || framework === 'cf-agents' || framework === 'mastra' ? 'binding' : 'rest'
+  return AGENT_ADAPTER_META[framework].workersAiAccess
 }
 
 /**
