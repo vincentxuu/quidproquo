@@ -48,7 +48,6 @@
     "berkeley-cs285-spring-2026",
     "cmu-10301-machine-learning",
     "cmu-11785-deep-learning",
-    "taste-cultivation",
     "learning-how-to-learn",
     "articles-that-teach",
     "openclaw",
@@ -106,7 +105,8 @@
     "cmu-11-768-ai-agents"
   ],
   "rewriting": [
-    "bug-bounty-from-zero"
+    "bug-bounty-from-zero",
+    "taste-cultivation"
   ],
   "researchExempt": [
     "bug-bounty-from-zero",
