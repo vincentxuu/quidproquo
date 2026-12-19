@@ -10,7 +10,7 @@ series:
   order: 3
 tldr: "辨認、照念、回想與自己組句，是不同的任務。我會看產品留了哪些決定讓人自己做，再用換題後能否保留原意來校準，不能只從一段對話完成得順不順下判斷。"
 description: "從同事閒聊與面試經驗中找不到字、組不出句子的困難出發，跨案例分析口說任務、卡住時的支援與自主表達的判準。"
-draft: true
+draft: false
 ---
 
 > :globe: [English version](/posts/learning/2026-10-26-speaking-word-retrieval-en)

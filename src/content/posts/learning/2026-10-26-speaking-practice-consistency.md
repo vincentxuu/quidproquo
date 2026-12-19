@@ -10,7 +10,7 @@ series:
   order: 2
 tldr: "我會優先肯定能省下重新開始工作的設計：打開時知道練什麼，停幾天也知道接哪裡。路徑、連勝與人際約定提供不同的回訪理由，是否適合自己，要看真正回來的時刻。"
 description: "從同理心、人性與時間體驗，跨案例拆解英文口說產品的開始門檻、回訪理由與中斷後的接續安排。"
-draft: true
+draft: false
 ---
 
 > :globe: [English version](/posts/learning/2026-10-26-speaking-practice-consistency-en)

@@ -77,7 +77,7 @@ Paul Graham 在 2002 年寫了 [Taste for Makers](https://paulgraham.com/taste.h
 | **超線性思維** | 回報曲線是凸的嗎？會 compound 嗎？ |
 | **時間體驗** | 第 1 天 vs 第 30 天 vs 第 365 天，體驗加深還是劣化？ |
 
-六個方向的思考工具：系統往外看、二階往前推、反演從終點回推、第一性原理往下挖、超線性看曲線形狀、時間體驗看展開。[Farnam Street 整理的 Munger 心智模型](https://fs.blog/inversion/)裡，反演（Invert, always invert）是殺掉爛注最有效的工具。[Gary Klein 在 HBR 寫的 pre-mortem](https://hbr.org/2007/09/performing-a-project-premortem)——假設專案已經失敗，逆推原因——讓辨識未來失敗原因的能力提高 30%。Paul Graham 的 [Superlinear Returns](https://paulgraham.com/superlinear.html) 點出多數人用線性思考，但最重要的結果是超線性的。
+六個方向的思考工具：系統往外看、二階往前推、反演從終點回推、第一性原理往下挖、超線性看曲線形狀、時間體驗看展開。[Farnam Street 整理的 Munger 心智模型](https://fs.blog/inversion/)裡，反演（Invert, always invert）是殺掉爛注最有效的工具。[Gary Klein 在 HBR 寫的 pre-mortem](https://hbr.org/2007/09/performing-a-project-premortem)——假設專案已經失敗，逆推原因——讓人產出的失敗理由數量約增加三成（原研究量的是理由數量，不是判斷正確率）。Paul Graham 的 [Superlinear Returns](https://paulgraham.com/superlinear.html) 點出多數人用線性思考，但最重要的結果是超線性的。
 
 ### 上層建築——品味的品味
 
@@ -141,6 +141,7 @@ Rory Sutherland 在[《Alchemy》](https://www.harriman-house.com/alchemy)裡的
 
 ## 更新紀錄
 
+- 2026-12-19：更正 premortem 的 30% 措辭——原研究量的是產出理由數量，非辨識正確率。
 - 2026-10-25：品味框架的引用改為余鎮文 Substack 原文（原先引用的經理人雜誌版本是轉載）。
 
 ## 參考資料
