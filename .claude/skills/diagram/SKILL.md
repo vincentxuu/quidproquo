@@ -1,6 +1,6 @@
 ---
 name: diagram
-description: 在 quidproquo 文章裡畫圖：依內容從 46 種圖型選型，用 ```diagram 區塊手寫 SVG，跟著網站深淺色、可逐步播放，並用預覽腳本截圖驗證。觸發詞：畫圖、加圖、圖解、畫成圖、示意圖、架構圖、流程圖、循序圖、象限圖、時間軸、diagram、visualize；寫文章或 daily-digest 要放圖也走這裡。互動式或大量資料改用 dataviz。
+description: 在 quidproquo 文章裡畫技術結構圖：依內容從 46 種圖型選型，用 ```diagram 區塊手寫 SVG，跟著網站深淺色、可逐步播放，並用預覽腳本截圖驗證。適用架構、部署、流程、循序、狀態機、資料流、依賴、時間軸、泳道等「誰連誰、什麼順序」的圖；占比、風險、排序、概念隱喻、主視覺與插畫改走 infographic-design。觸發詞：架構圖、流程圖、循序圖、狀態機、資料流、部署圖、象限圖、時間軸、diagram；寫文章或 daily-digest 要畫技術圖也走這裡。互動式或大量資料改用 dataviz。
 ---
 
 # diagram skill
@@ -8,6 +8,8 @@ description: 在 quidproquo 文章裡畫圖：依內容從 46 種圖型選型，
 在文章裡加一張「讀者看了比讀一段文字更快懂」的圖。設計規則改寫自 [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)（MIT，見 `ATTRIBUTION.md`），改成網站內嵌版：顏色走網站色票、深淺色自動切換、手機可讀、可逐步播放。
 
 ## 先問：需不需要圖？
+
+**先確認路由：本 skill 只畫技術結構圖。** 內容主體是架構、部署、流程、循序、狀態、資料流、依賴、時間軸、泳道這類「誰連誰、什麼順序」才用這裡。若主要目的是占比、風險、排序、比較、地圖、概念隱喻、主視覺、插畫或視覺故事，請停下來交回 `../infographic-design/SKILL.md`（獨立 SVG／HTML／插畫或重點圖流程），不要硬塞進 `dg-box` 框線圖。
 
 **最好的一步通常是刪掉。** 下筆前問：讀者看這張圖，會比讀一段寫得好的文字學到更多嗎？不會就不要畫。
 

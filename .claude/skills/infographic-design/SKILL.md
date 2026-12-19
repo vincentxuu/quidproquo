@@ -1,11 +1,18 @@
 ---
 name: infographic-design
-description: 資訊圖表的設計判斷：一張畫面要回答什麼問題、用什麼視覺隱喻、怎麼構圖、標題標註怎麼寫、顏色字級怎麼收斂。用在影片畫面（explainer-video）、文章主視覺、單張資訊圖、懶人包、簡報頁。觸發詞：資訊圖表、懶人包、圖解、畫面很醜、不專業、像投影片、字裝在框裡、版面、構圖、視覺隱喻、infographic、information design。畫文章內嵌 SVG 的線與框交給 diagram；數據圖配色驗證交給 dataviz。
+description: 資訊圖表的設計判斷：一張畫面要回答什麼問題、用什麼視覺隱喻、怎麼構圖、標題標註怎麼寫、顏色字級怎麼收斂。用在影片畫面（explainer-video）、文章圖解選形式、文章主視覺、單張資訊圖、懶人包、簡報頁。觸發詞：資訊圖表、懶人包、圖解、畫面很醜、不專業、像投影片、字裝在框裡、版面、構圖、視覺隱喻、infographic、information design。文章裡真正屬於架構、流程、循序等技術結構的框線圖才交給 diagram；數據圖配色驗證交給 dataviz。
 ---
 
 # infographic-design
 
 把「字裝在圓角框裡」的投影片，改成「看一眼就懂」的資訊圖。規則來自台灣資訊設計公司 RE:LAB 的公開方法與作品、FT／BBC／Reuters／Economist／Datawrapper／Tufte 等編輯部規範，以及 2026-12 站內「資訊圖表設計」系列 113 篇的證據校正；出處與細節在 `references/`。規則依證據分成三級：`[實驗]` 有讀者實驗、`[共識]` 編輯部或業界慣例、`[主張]` 作者判斷。衝突時先回到「讀者要做什麼判斷」，再讓位給有實驗支持的規則。
+
+## 入口與分流
+
+- **文章圖解**：`post` 寫完 visual brief 後，非技術結構的視覺進這裡（比較、占比、機率、地圖、概念隱喻、主視覺、插畫、視覺故事）。若結論是架構、部署、流程、循序、狀態、資料流等技術結構圖，交回 `diagram`。
+- **查值、看名次、只有一句結論**：先考慮表格、大數字或一句話，不一定要畫。
+- **影片畫面**：`explainer-video` 先讀這裡再套模板。
+- **自製 SVG／HTML 或插畫**：照本 skill 的 `form-chooser`、`metaphor-catalog`、`layout-tokens`、`checklist` 走；不要塞進 `diagram` 的框線 fence。
 
 這個 skill 管**決定**（問什麼、用什麼形、怎麼排），不管**畫法**：
 - 文章內嵌圖的 SVG 寫法、連線規則、驗證腳本 → `diagram`
