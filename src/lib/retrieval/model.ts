@@ -6,7 +6,7 @@ import { env } from 'cloudflare:workers'
 import type { RagRuntimeConfig } from './state'
 import type { BaseMessageLike } from '@langchain/core/messages'
 import { gatelaneCapture } from '../gatelane'
-import { OPENAI_COMPATIBLE_BASE_URLS, workersAiOpenAiBaseUrl } from '../model-routes/providers'
+import { OPENAI_COMPATIBLE_BASE_URLS, opencodeHeaders, workersAiOpenAiBaseUrl } from '../model-routes/providers'
 
 /**
  * Structural response type for chat model invocations.
@@ -164,10 +164,10 @@ export function createRawModel(
     return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.openrouter)
   }
 
-  if (route.provider === 'opencode') {
-    // The deployed secret is OPENCODE_ZEN_API_KEY (shared with the agent-flow workflow).
-    const apiKey = apiKeys.opencode || apiKeys.OPENCODE_API_KEY || e.OPENCODE_API_KEY || e.OPENCODE_ZEN_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.opencode, opencodeHeaders(options?.sessionId))
+  if (route.provider === 'opencode' || route.provider === 'opencode-go') {
+    // Both Console (Zen) and Go share the same OPENCODE_API_KEY (or legacy OPENCODE_ZEN_API_KEY).
+    const apiKey = apiKeys[route.provider] || apiKeys.opencode || apiKeys.OPENCODE_API_KEY || e.OPENCODE_API_KEY || e.OPENCODE_ZEN_API_KEY
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS[route.provider], opencodeHeaders(options?.sessionId))
   }
 
   if (route.provider === 'nvidia') {
@@ -268,6 +268,7 @@ function defaultModelForProvider(provider: ModelProvider): string {
     gemini: 'gemini-3.6-flash',
     openrouter: 'nvidia/nemotron-3-ultra-550b-a55b:free',
     opencode: 'deepseek-v4-flash',
+    'opencode-go': 'glm-5.3',
     nvidia: 'nvidia/nemotron-3-ultra-550b-a55b',
     runcrate: 'openai/gpt-oss-120b',
     zai: 'glm-4.5-flash',
@@ -385,14 +386,6 @@ export function createToolCallingChatModel(maxTokens: number, options: { route: 
     return createRawOpenAiCompatibleModel(options.route.model, token, maxTokens, workersAiOpenAiBaseUrl(accountId))
   }
   return createRawModel(maxTokens, { route: options.route, apiKeys, sessionId: options.sessionId })
-}
-
-/**
- * OpenCode Go 只接受自報身分的 coding agent 流量：自己的 User-Agent，加上每段對話固定的
- * `x-opencode-session`（https://opencode.ai/docs/go/ 「Where can I use it?」）；沒帶 session 的請求用不了 Go 模型。
- */
-function opencodeHeaders(sessionId?: string): Record<string, string> {
-  return { 'User-Agent': 'quidproquo-agent/1.0', ...(sessionId ? { 'x-opencode-session': sessionId } : {}) }
 }
 
 function createRawOpenAiCompatibleModel(model: string, apiKey: string | undefined, maxTokens: number, baseURL: string, defaultHeaders?: Record<string, string>): InvokableModel {

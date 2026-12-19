@@ -1,7 +1,7 @@
 import type { LanguageModel } from 'ai'
 import type { ModelRouteEntry } from '../../model-routes/defaults'
 import type { RouteAttempt } from '../../model-routes/failover'
-import { openAiCompatibleBaseUrl } from '../../model-routes/providers'
+import { openAiCompatibleBaseUrl, opencodeHeaders } from '../../model-routes/providers'
 import type { AgentRouteController } from '../route'
 import { asAiSdkModel, createWorkersAiModel } from './workers-ai'
 
@@ -23,6 +23,8 @@ type StreamPart = StreamResult['stream'] extends ReadableStream<infer P> ? P : n
 export interface AiSdkRouteModelContext {
   /** Workers AI binding；沒有就不建 Workers AI 項目（keysFor 已先跳過） */
   binding?: Ai
+  /** 固定 session ID（給 OpenCode Go `x-opencode-session` 用） */
+  sessionId?: string
 }
 
 async function buildEntryModel(target: RouteAttempt<ModelRouteEntry>, ctx: AiSdkRouteModelContext): Promise<AiSdkModelV4> {
@@ -39,7 +41,15 @@ async function buildEntryModel(target: RouteAttempt<ModelRouteEntry>, ctx: AiSdk
   const baseURL = openAiCompatibleBaseUrl(entry.provider)
   if (!baseURL) throw new Error(`Unsupported provider for AI SDK: ${entry.provider}`)
   const { createOpenAICompatible } = await import('@ai-sdk/openai-compatible')
-  return createOpenAICompatible({ name: entry.provider, baseURL, apiKey: key, includeUsage: true })(entry.model)
+  const isOpenCode = entry.provider === 'opencode' || entry.provider === 'opencode-go'
+  const headers = isOpenCode ? opencodeHeaders(ctx.sessionId ?? crypto.randomUUID()) : undefined
+  return createOpenAICompatible({
+    name: entry.provider,
+    baseURL,
+    apiKey: key,
+    includeUsage: true,
+    ...(headers ? { headers } : {}),
+  })(entry.model)
 }
 
 /** 開頭的中繼資料不算輸出；第一個內容 part 之前出現 error 才換下一項。 */

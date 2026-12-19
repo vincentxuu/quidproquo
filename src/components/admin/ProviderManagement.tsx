@@ -54,7 +54,7 @@ export interface ProviderMessages {
 
 const DEFAULT_PROVIDERS = [
   'openai', 'google', 'anthropic', 'gemini', 'cloudflare',
-  'nvidia', 'openrouter', 'opencode', 'runcrate', 'zai',
+  'nvidia', 'openrouter', 'opencode', 'opencode-go', 'runcrate', 'zai',
 ]
 
 const PROVIDER_SECRET_FIELDS = [
