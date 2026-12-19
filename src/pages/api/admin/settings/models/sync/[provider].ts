@@ -181,7 +181,7 @@ async function fetchProviderModels(provider: string, envFallbacks: Partial<Recor
   }
 
   if (provider === 'google' || provider === 'gemini') {
-    return fetchGoogleModels(envFallbacks.GOOGLE_API_KEY)
+    return fetchGoogleModels(envFallbacks.GOOGLE_API_KEY ?? envFallbacks.GEMINI_API_KEY)
   }
 
   if (provider === 'anthropic') {

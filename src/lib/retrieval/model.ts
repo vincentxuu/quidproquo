@@ -275,31 +275,56 @@ function defaultModelForProvider(provider: ModelProvider): string {
   return defaults[provider] ?? 'deepseek-v4-flash'
 }
 
-// [skip-harness] LangChain's withRetry/withFallbacks returns Runnable which has invoke+bindTools
-function attachFallbackChain(primary: InvokableModel, fallbacks: InvokableModel[], maxRetries: number): InvokableModel {
-  const retryFilter = (error: unknown) => {
-    if (error && typeof error === 'object' && 'status' in error) {
-      return RETRYABLE_STATUS_CODES.includes((error as { status: number }).status)
+export function isRetryableModelError(error: unknown): boolean {
+  if (error && typeof error === 'object') {
+    const status = (error as { status?: unknown; statusCode?: unknown }).status
+      ?? (error as { statusCode?: unknown }).statusCode
+    if (typeof status === 'number') {
+      return RETRYABLE_STATUS_CODES.includes(status)
     }
-    const msg = error instanceof Error ? error.message : String(error)
-    return /429|500|502|503|504|rate.limit|timeout|ECONNRESET|ETIMEDOUT/i.test(msg)
   }
+  const msg = error instanceof Error ? error.message : String(error)
+  return /\b(429|500|502|503|504)\b|rate[\s._-]?limit|timeout|ECONNRESET|ETIMEDOUT/i.test(msg)
+}
 
-  const withRetry = (m: InvokableModel) => {
-    const mr = m as Record<string, unknown>
-    if (typeof mr.withRetry === 'function') {
-      return (mr.withRetry as Function).call(m, {
-        stopAfterAttempt: maxRetries,
-        retryIf: retryFilter,
-      }) as InvokableModel
-    }
-    return m
-  }
+function wrapModelWithSelectiveRetry(model: InvokableModel, maxRetries: number): InvokableModel {
+  const maxAttempts = Math.max(1, maxRetries)
+  return new Proxy(model, {
+    get(target, prop, receiver) {
+      if (prop === 'invoke') {
+        return async (...args: unknown[]) => {
+          let lastError: unknown
+          for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+            try {
+              return await (target.invoke as (...a: unknown[]) => Promise<unknown>).apply(target, args)
+            } catch (error) {
+              lastError = error
+              if (attempt >= maxAttempts || !isRetryableModelError(error)) {
+                throw error
+              }
+            }
+          }
+          throw lastError
+        }
+      }
+      if (prop === 'bindTools' && typeof target.bindTools === 'function') {
+        return (...args: unknown[]) => {
+          const bound = (target.bindTools as (...a: unknown[]) => InvokableModel).apply(target, args)
+          return wrapModelWithSelectiveRetry(bound, maxAttempts)
+        }
+      }
+      const value = Reflect.get(target, prop, receiver)
+      return typeof value === 'function' ? value.bind(target) : value
+    },
+  })
+}
 
-  const retriedPrimary = withRetry(primary)
+// [skip-harness] LangChain's withRetry ignores `retryIf`, retrying even 400/401/403; use selective Proxy retry instead.
+export function attachFallbackChain(primary: InvokableModel, fallbacks: InvokableModel[], maxRetries: number): InvokableModel {
+  const retriedPrimary = wrapModelWithSelectiveRetry(primary, maxRetries)
   if (fallbacks.length === 0) return retriedPrimary
 
-  const retriedFallbacks = fallbacks.map(withRetry)
+  const retriedFallbacks = fallbacks.map(fb => wrapModelWithSelectiveRetry(fb, maxRetries))
 
   const rp = retriedPrimary as Record<string, unknown>
   if (typeof rp.withFallbacks === 'function') {
