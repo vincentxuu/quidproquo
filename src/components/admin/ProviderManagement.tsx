@@ -58,7 +58,7 @@ const DEFAULT_PROVIDERS = [
 ]
 
 const PROVIDER_SECRET_FIELDS = [
-  'OPENAI_API_KEY', 'GOOGLE_API_KEY', 'GEMINI_API_KEY',
+  'OPENAI_API_KEY', 'GOOGLE_API_KEY',
   'ANTHROPIC_API_KEY', 'OPENROUTER_API_KEY', 'NVIDIA_API_KEY', 'OPENCODE_API_KEY',
   'RUNCRATE_API_KEY', 'ZAI_API_KEY',
   'CLOUDFLARE_API_TOKEN', 'CLOUDFLARE_ACCOUNT_ID',
@@ -759,7 +759,12 @@ export default function ProviderManagement({ messages: m }: { messages: Provider
                 )}
               >
                 <label htmlFor={inputId} className="min-w-0 flex-1">
-                  <span className="block truncate text-sm font-mono">{key}</span>
+                  <span className="block truncate text-sm font-mono">
+                    {key}
+                    {key === 'GOOGLE_API_KEY' && (
+                      <span className="ml-1.5 font-sans text-xs text-muted-foreground">(google / gemini)</span>
+                    )}
+                  </span>
                   <span className="sr-only">{fmt(m.secretInputLabel, { key })}</span>
                 </label>
                 <Badge variant={sl === 'missing' ? 'destructive' : 'secondary'} className="shrink-0 text-(length:--fs-2xs)">{sl}</Badge>

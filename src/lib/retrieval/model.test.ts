@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
 import { ChatOpenAI } from '@langchain/openai'
-import { MAX_REASONING_CHARS, extractReasoningText, createModel } from './model'
+import { MAX_REASONING_CHARS, attachFallbackChain, createModel, extractReasoningText, isRetryableModelError } from './model'
 import type { ChatModelResponse } from './model'
 
 function makeResponse(extra: Record<string, unknown>, content: ChatModelResponse['content'] = ''): ChatModelResponse {
@@ -38,6 +38,42 @@ describe('extractReasoningText', () => {
   })
 })
 
+
+describe('isRetryableModelError and attachFallbackChain', () => {
+  it('classifies retryable vs non-retryable errors accurately', () => {
+    expect(isRetryableModelError({ status: 429 })).toBe(true)
+    expect(isRetryableModelError({ statusCode: 503 })).toBe(true)
+    expect(isRetryableModelError(new Error('network timeout'))).toBe(true)
+    expect(isRetryableModelError({ status: 400 })).toBe(false)
+    expect(isRetryableModelError({ status: 401 })).toBe(false)
+    expect(isRetryableModelError(new Error('Invalid API key'))).toBe(false)
+  })
+
+  it('does not retry non-retryable 400/401 errors', async () => {
+    const invoke = vi.fn().mockRejectedValue(Object.assign(new Error('Bad request'), { status: 400 }))
+    const wrapped = attachFallbackChain({ invoke } as never, [], 3)
+    await expect(wrapped.invoke(['hi'])).rejects.toThrow('Bad request')
+    expect(invoke).toHaveBeenCalledTimes(1)
+  })
+
+  it('retries 429 errors up to maxRetries and succeeds when recovered', async () => {
+    const invoke = vi.fn()
+      .mockRejectedValueOnce(Object.assign(new Error('Rate limit'), { status: 429 }))
+      .mockResolvedValueOnce({ content: 'ok' })
+    const wrapped = attachFallbackChain({ invoke } as never, [], 3)
+    await expect(wrapped.invoke(['hi'])).resolves.toEqual({ content: 'ok' })
+    expect(invoke).toHaveBeenCalledTimes(2)
+  })
+
+  it('preserves selective retry on bindTools output', async () => {
+    const boundInvoke = vi.fn().mockRejectedValue(Object.assign(new Error('Unauthorized'), { status: 401 }))
+    const base = { invoke: vi.fn(), bindTools: vi.fn(() => ({ invoke: boundInvoke })) }
+    const wrapped = attachFallbackChain(base as never, [], 3)
+    const bound = (wrapped as { bindTools: (tools: unknown[]) => { invoke: (m: unknown[]) => Promise<unknown> } }).bindTools([])
+    await expect(bound.invoke(['hi'])).rejects.toThrow('Unauthorized')
+    expect(boundInvoke).toHaveBeenCalledTimes(1)
+  })
+})
 
 describe('createModel cancellation', () => {
   it('forwards the caller abort signal through the adapter to the provider', async () => {
