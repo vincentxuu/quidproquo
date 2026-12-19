@@ -83,6 +83,10 @@ function normalizeProviderApiKeys(values: ProviderApiKeys): ProviderApiKeys {
   }
   if (values.ANTHROPIC_API_KEY && !values.anthropic) normalized.anthropic = values.ANTHROPIC_API_KEY
   if (values.OPENROUTER_API_KEY && !values.openrouter) normalized.openrouter = values.OPENROUTER_API_KEY
+  if (values.OPENCODE_API_KEY) {
+    if (!values.opencode) normalized.opencode = values.OPENCODE_API_KEY
+    if (!values['opencode-go']) normalized['opencode-go'] = values.OPENCODE_API_KEY
+  }
   if (values.NVIDIA_API_KEY && !values.nvidia) normalized.nvidia = values.NVIDIA_API_KEY
   if (values.RUNCRATE_API_KEY && !values.runcrate) normalized.runcrate = values.RUNCRATE_API_KEY
   if (values.ZAI_API_KEY && !values.zai) normalized.zai = values.ZAI_API_KEY
@@ -126,6 +130,7 @@ export const PROVIDER_KEY_NAMES: Record<string, readonly string[]> = {
   anthropic: ['ANTHROPIC_API_KEY'],
   openrouter: ['OPENROUTER_API_KEY'],
   opencode: ['OPENCODE_API_KEY'],
+  'opencode-go': ['OPENCODE_API_KEY'],
   nvidia: ['NVIDIA_API_KEY'],
   runcrate: ['RUNCRATE_API_KEY'],
   zai: ['ZAI_API_KEY'],

@@ -7,6 +7,7 @@ export const SUPPORTED_PROVIDERS = [
   'nvidia',
   'openrouter',
   'opencode',
+  'opencode-go',
   'runcrate',
   'zai',
 ] as const

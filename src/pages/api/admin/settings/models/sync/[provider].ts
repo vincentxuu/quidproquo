@@ -208,6 +208,14 @@ async function fetchProviderModels(provider: string, envFallbacks: Partial<Recor
     )
   }
 
+  if (provider === 'opencode-go') {
+    return fetchOpenAiLikeModels(
+      'https://opencode.ai/inference/go/openai/v1/models',
+      envFallbacks.OPENCODE_API_KEY ?? envFallbacks.OPENCODE_ZEN_API_KEY,
+      provider,
+    )
+  }
+
   if (provider === 'runcrate') {
     return fetchOpenAiLikeModels(
       'https://api.runcrate.ai/v1/models',
