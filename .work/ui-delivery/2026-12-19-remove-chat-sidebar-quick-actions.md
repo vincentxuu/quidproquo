@@ -21,13 +21,14 @@ Use pass / fail / pending / not applicable. Attach commands, artifacts, or obser
 | Gate | Status | Evidence / revision | Remaining work |
 | --- | --- | --- | --- |
 | Source and automated checks | pass | `pnpm lint`（0 errors / 0 warnings）、`pnpm check:chat-style`（0 blocking）、`vitest run src/components/Chat/`（52/52 pass，含新增 `floatingCorner.test.ts` 6 題）、`astro check`（1179 files: 0 errors, 0 warnings；已同步移除 `navigator.platform` deprecated hint）。 | 無（變更位於 `wt-corner-polish`，尚未 commit / push） |
-| Interaction | pending | 尚未於瀏覽器實測 `⌘/Ctrl+I`、反白選取「問 AI」帶入引用、同頁重整無閃爍、`ChatFloating` 展開/收合。 | 需於瀏覽器或 PR CI `visual` job 驗證 |
-| Visual review | pending | 未執行 `pnpm test:visual` / `pnpm test:visual:screenshots`；已同步更新 `three-column.spec.ts`、`personal-chat.spec.ts`、`chat.spec.ts` 的 `Ask AI` button selector。 | 需確認深淺色與各斷點截圖（特別是圓形進度環、`ChatFloating` 統一膠囊與 `.chat-selection-ask`） |
-| Deployment confirmation | not applicable | 準備 commit & push 至 `ui/remove-chat-sidebar-quick-actions`（同一個 PR 分支，未推 `main`）。 | 依 PR CI `visual` / `screenshots` 確認後由使用者決定 merge |
+| Interaction | pending | 尚未於瀏覽器實測 `⌘/Ctrl+I`、反白選取「問 AI」帶入引用、同頁重整無閃爍、`ChatFloating` 展開/收合。已補 `chat.spec.ts` 與 `three-column.spec.ts` 邊界斷言確保 `.chat-floating-panel` 不覆蓋關閉鈕、`Ask AI` 貼齊右下角。 | 需於瀏覽器或 PR CI `visual` job 驗證 |
+| Visual review | fail → fixing | CI `Screenshot diff`（run `50494383387`）檢視 `visual-diff` artifact 時抓到真實版面 bug：`#floating-corner` 用了 `flex-direction: column-reverse`，但 `#scroll-top` 是 DOM 第一個子元素，頁面頂部隱藏時仍佔用底部 52px，導致 `Ask AI` 被往上推 52px，且開啟 `ChatFloating` 時 `×` 按鈕被 `.chat-floating-panel` 整個蓋住。已改為 `flex-direction: column`、`.scroll-top` 隱藏時加 `visibility: hidden`、`.chat-floating-panel` 底部改 `4.5rem`（`<= 1139px` 為 `4.25rem`）。 | 推上 PR #274 等新 CI 截圖 diff 確認後，再決定是否更新 `-linux` 視覺基線 |
+| Deployment confirmation | not applicable | 修正將推送至 `ui/remove-chat-sidebar-quick-actions`（PR #274）。 | 依 PR CI `visual` / `screenshots` 確認後由使用者決定 merge |
 
 ## Review findings
 
 - **CSS stacking context**：`#floating-corner` 為 `z-index: 100`，僅透過 `createPortal` 放入 `.scroll-top` 與 trigger 按鈕；`.chat-sidebar-panel`（`z-index: 200`）與 `.chat-floating-panel`（`z-index: 1000`）保留在 portal 外，避免被困在較低 stacking context。
+- **`#floating-corner` 排布方向（CI 截圖實測抓到）**：原用 `flex-direction: column-reverse` 會把 DOM 第一個子元素 `#scroll-top` 排在最底部，導致位於頁面頂部時 `Ask AI` 浮在空中 52px、`ChatFloating` 開啟時 `×` 按鈕被 `.chat-floating-panel` 遮住。改回 `flex-direction: column`，讓視覺與 DOM／鍵盤順序一致（上 `#scroll-top`、下 `Ask AI`／`×`），並在隱藏狀態加 `visibility: hidden`。
 - **Sibling selector 相容性**：`ChatFloating` 觸發鈕移入 `#floating-corner` 後，原本的 `.chat-floating-panel:has(textarea:focus) ~ .chat-float-button` 不再成立，已改為 `body:has(.chat-floating-panel textarea:focus) .chat-float-button`。
 - **External consumer 相容性**：保留 `.chat-float-button` 與 `.is-open` 類別，確保 `EnglishSpeaking.css` 在手機練習頁隱藏按鈕的規則繼續生效。
 - **Aria 名稱區隔**：`chat.sidebar.open` 移除了 `✦`（改為 `'Ask AI'`）；`.chat-selection-ask` 使用獨立的 `aria-label`（`問 AI 解釋選取內容` / `Ask AI about selection`），避免英文頁選取文字時與主觸發鈕撞名，也避免破壞 `exact: true` 的既有視覺測試。

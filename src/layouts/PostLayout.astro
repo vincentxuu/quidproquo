@@ -404,14 +404,14 @@ const pageTitle =
     z-index: 1000;
   }
 
-  /* ── Shared bottom-right floating corner (scroll-to-top + Ask AI trigger) ── */
+  /* ── Shared bottom-right floating corner (scroll-to-top above Ask AI trigger) ── */
   .floating-corner {
     position: fixed;
     right: 1.25rem;
     bottom: 1.25rem;
     z-index: 100;
     display: flex;
-    flex-direction: column-reverse;
+    flex-direction: column;
     align-items: flex-end;
     gap: 0.75rem;
     pointer-events: none;
@@ -440,13 +440,15 @@ const pageTitle =
     color: var(--text-muted);
     cursor: pointer;
     opacity: 0;
+    visibility: hidden;
     transform: translateY(8px);
-    transition: opacity 0.2s, transform 0.2s, color 0.15s, border-color 0.15s, background-color 0.15s;
+    transition: opacity 0.2s, visibility 0.2s, transform 0.2s, color 0.15s, border-color 0.15s, background-color 0.15s;
     pointer-events: none;
     box-shadow: var(--shadow-floating);
   }
   .scroll-top.visible {
     opacity: 1;
+    visibility: visible;
     transform: translateY(0);
     pointer-events: auto;
   }

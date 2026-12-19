@@ -51,8 +51,13 @@ test.describe('Ask AI three-column layout visual regression', () => {
         await page.setViewportSize({ width, height: 900 });
         await gotoWithTheme(page, POST_URL, theme);
         await expect(page.getByRole('heading', { level: 1, name: POST_TITLE, exact: true })).toBeVisible();
-        // 面板關閉時不應有 .chat-sidebar-panel
+        // 面板關閉時不應有 .chat-sidebar-panel，且 Ask AI 觸發鈕須貼齊右下角（不被隱藏的 #scroll-top 往上推）
         await expect(page.locator('.chat-sidebar-panel')).not.toBeVisible();
+        const trigger = page.getByRole('button', { name: 'Ask AI', exact: true });
+        await expect(trigger).toBeVisible();
+        const triggerBox = await trigger.boundingBox();
+        expect(triggerBox, 'Expected Ask AI trigger bounding box').toBeTruthy();
+        expect(900 - (triggerBox!.y + triggerBox!.height), 'Ask AI trigger must sit anchored near the bottom edge').toBeLessThanOrEqual(24);
         await expectNoHorizontalOverflow(page);
         await expectReadableText(page.getByRole('heading', { level: 1, name: POST_TITLE, exact: true }));
         await compareScreenshot(page, `three-col-${width}-closed-${theme}.png`);

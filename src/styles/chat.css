@@ -526,10 +526,10 @@ body.has-chat-sidebar {
 /* Floating chat panel (non-article pages) */
 .chat-floating-panel {
   position: fixed;
-  bottom: 4.25rem;
+  bottom: 4.5rem;
   right: 1.25rem;
   width: min(520px, calc(100vw - 2rem));
-  height: min(680px, calc(100vh - 7.5rem));
+  height: min(680px, calc(100vh - 7.75rem));
   z-index: 1000;
   border-radius: 14px;
   box-shadow: var(--shadow-floating);
@@ -628,7 +628,7 @@ body.has-chat-sidebar {
   }
   .chat-floating-panel {
     right: 1rem;
-    bottom: 4rem;
+    bottom: 4.25rem;
   }
 }
 
