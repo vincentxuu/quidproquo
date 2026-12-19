@@ -98,7 +98,7 @@ The third row is this site's "cold read": a separate subagent gets only the scre
 
 ## Example: sorting a checklist item by item
 
-The [delivery checklist](https://github.com/vincentxuu/quidproquo/blob/main/.agents/skills/infographic-design/references/checklist.md) in this site's infographic-design skill has 21 items, all written as "each must be a yes," and the agent ticks them itself. Here are some of them, re-sorted into the four kinds (translated from Chinese):
+The [delivery checklist](https://github.com/vincentxuu/quidproquo/blob/main/.agents/skills/infographic-design/references/checklist.md) in this site's infographic-design skill has 26 items, each tagged for whether a script, knowledge check, example, or a person should verify it. Here are some of them, sorted into the four kinds (translated from Chinese):
 
 | Checklist item | Kind | New check |
 |---|---|---|

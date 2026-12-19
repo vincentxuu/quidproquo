@@ -98,7 +98,7 @@ description: "給要讓 agent 出圖或審圖的人：把設計規範分成腳�
 
 ## 例子：把一份檢查表逐條分類
 
-本站 infographic-design skill 的[交件檢查表](https://github.com/vincentxuu/quidproquo/blob/main/.agents/skills/infographic-design/references/checklist.md)有 21 條，全部寫成「每項答是才過」，由 agent 自己勾。挑其中幾條，照上面的四類重分一次：
+本站 infographic-design skill 的[交件檢查表](https://github.com/vincentxuu/quidproquo/blob/main/.agents/skills/infographic-design/references/checklist.md)有 26 條，每條已標出由腳本、知識、範例或人驗收。挑其中幾條，照上面的四類對一次：
 
 | 檢查表原文 | 類型 | 改成什麼驗收 |
 |---|---|---|
