@@ -130,7 +130,7 @@
 .video-float__resize:focus-visible { outline: 2px solid var(--brand-500); outline-offset: 2px; }
 
 /* ── Mini player: a playing embed scrolled out of view (≥700px; the JS decides when).
-   Default corner is bottom-left: bottom-right already holds Ask AI, scroll-to-top and the summary buttons.
+   Default corner is bottom-left: bottom-right already holds Ask AI and scroll-to-top.
    The reader can drag it anywhere (--mini-left/--mini-top, set by the JS) and resize it (--mini-width);
    data-corner names the quadrant it is in, so its controls sit on the side facing the middle. ── */
 .video-float__bar,
@@ -202,11 +202,10 @@ html.video-dragging--move, html.video-dragging--move * { cursor: grabbing !impor
    Text on the left. On the right one 16:9 stage: the large item fills it, the small one (30%) sits in a
    spot the reader drags it to (--pip-x/--pip-y, set by the JS). Below: swap / next corner / hide controls,
    then the TOC filling the rest.
-   The column stops above Ask AI; its quick-action pills and scroll-to-top step aside meanwhile. */
+   The column stops above Ask AI; scroll-to-top steps aside meanwhile. */
 @media (min-width: 1000px) {
   /* Use the whole window: the centred page width would leave both margins empty. */
   html.has-docked-slides body.is-article { max-width: none; }
-  html.has-docked-slides .chat-sidebar-quick-actions,
   html.has-docked-slides .scroll-top { display: none !important; }
 }
 body.is-article .post-grid .post-sidebar.post-sidebar--slides {

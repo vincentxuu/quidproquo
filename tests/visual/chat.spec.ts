@@ -38,6 +38,14 @@ test.describe('Ask AI visual', () => {
       await expect(launcher).toBeVisible();
       await launcher.click();
       await expect(page.getByText('可以這樣問')).toBeVisible();
+      const closeBtn = page.getByRole('button', { name: /關閉 AI 對話/ });
+      await expect(closeBtn).toBeVisible();
+      await expect.poll(async () => {
+        const panelBox = await page.locator('.chat-floating-panel').boundingBox();
+        const closeBox = await closeBtn.boundingBox();
+        if (!panelBox || !closeBox) return false;
+        return panelBox.y + panelBox.height <= closeBox.y;
+      }, { message: 'Floating panel must stay above the close trigger' }).toBe(true);
       const widget = page.locator('.chat-widget');
       await expectReadableText(widget);
       await expectInsideViewport(widget.getByRole('textbox'), 'Chat input');
@@ -49,7 +57,7 @@ test.describe('Ask AI visual', () => {
     test(`article sidebar open (${theme})`, async ({ page }) => {
       await gotoWithTheme(page, POST_URL, theme);
       await expect(page.getByRole('heading', { level: 1, name: POST_TITLE, exact: true })).toBeVisible();
-      const launcher = page.getByRole('button', { name: '✦ Ask AI', exact: true });
+      const launcher = page.getByRole('button', { name: 'Ask AI', exact: true });
       await expect(launcher).toBeVisible();
       await launcher.click();
       const sidebar = page.getByRole('complementary', { name: '關於這篇文章', exact: true });
