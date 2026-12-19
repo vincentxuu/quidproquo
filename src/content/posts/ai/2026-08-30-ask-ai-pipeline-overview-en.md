@@ -1,6 +1,7 @@
 ---
 title: "How a Question Moves Through Ask AI: UI, API, Agents, and Source Cards"
 date: 2026-08-30
+updated: 2026-12-20
 category: ai
 type: guide
 tags: [rag, ai-agent, langgraph, sse, retrieval, cloudflare-workers]
@@ -26,20 +27,20 @@ This opening article maps those responsibilities. Later entries will inspect ind
 [`ChatWidget`](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/ChatWidget.tsx) posts the question, the `thread_id`, and the last few turns from the reader's browser transcript to `/api/chat`, then parses the SSE stream block by block. Each event updates a different part of the message:
 
 - `token` appends answer text.
-- `agent_step` exposes progress such as Planner, Research, and Writer.
+- `step` (with `agent_step` kept for evaluation scripts) exposes progress such as Planner, Research, and Writer.
 - `sources` becomes the displayed reference list.
 - `related` becomes the related-reading list.
 - `done` closes the stream and carries confidence, usage, and remaining quota.
 
-[`MessageList`](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/MessageList.tsx) renders those fields as Markdown and two link sections. A missing source section therefore does not necessarily mean Research found zero chunks. A later quality gate may have withheld the links. Likewise, a related-reading card does not prove that the Writer saw that post as evidence; the Related stage runs a separate query.
+[`ChatMessageRow`](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/ChatMessageRow.tsx) renders those fields as Markdown and two link sections. A missing source section therefore does not necessarily mean Research found zero chunks. A later quality gate may have withheld the links. Likewise, a related-reading card does not prove that the Writer saw that post as evidence; the Related stage runs a separate query.
 
 ## The API applies request policy before running RAG
 
 [`src/pages/api/chat.ts`](https://github.com/vincentxuu/quidproquo/blob/main/src/pages/api/chat.ts) is the boundary between HTTP and the RAG lifecycle. It validates the message, admin session, public quota, and cache policy before loading RAG settings, provider keys, and the conversation checkpoint. It also truncates the recent turns to a cap and uses them as prompt background.
 
-When the semantic cache hits, the API returns the cached response and a `done` event. It does not rerun Research, and that path does not emit fresh `sources` or `agent_step` events. A retrieval evaluation must therefore avoid treating a cache hit as evidence from a new retrieval run.
+When the semantic cache hits, the API returns the cached response and a `done` event. It does not rerun Research, and that path does not emit fresh `sources`, `step`, or `agent_step` events. A retrieval evaluation must therefore avoid treating a cache hit as evidence from a new retrieval run.
 
-Without a hit, the API calls the shared [`runPipeline`](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/conversation/pipeline.ts) facade. The facade selects the configured `langgraph`, `manual`, or `llamaindex` engine and normalizes the result into one `GraphState`. It suppresses draft tokens emitted inside an engine and publishes only `final_response`. That boundary prevents retries from concatenating several Writer drafts into one apparently coherent answer.
+Without a hit, the API calls the shared [`runPipeline`](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/conversation/pipeline.ts) facade. The facade selects the configured `langgraph`, `manual`, or `agent` engine and normalizes the result into one `GraphState`. It suppresses draft tokens emitted inside an engine and publishes only `final_response`. That boundary prevents retries from concatenating several Writer drafts into one apparently coherent answer.
 
 ## The agents a question can pass through
 
@@ -113,6 +114,6 @@ The next article moves upstream: how one Markdown post becomes searchable throug
 - [Conversation pipeline facade](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/conversation/pipeline.ts)
 - [LangGraph pipeline](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/conversation/graph.ts)
 - [ChatWidget SSE consumer](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/ChatWidget.tsx)
-- [MessageList answer and link sections](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/MessageList.tsx)
+- [ChatMessageRow answer and link sections](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/ChatMessageRow.tsx)
 - [Retrieved-link presentation gate](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/retrieval/presentation.ts)
 - [Related-posts node](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/retrieval/agents/related-posts.ts)
