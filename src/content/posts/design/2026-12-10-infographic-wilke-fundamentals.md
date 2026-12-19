@@ -118,7 +118,7 @@ Tufte 的原話其實是「Maximize the data–ink ratio, within reason」。Wil
 用第 24 章的字級當例子。字小到讀不清楚，讀者瞇眼看會很吃力，但把圖放大，刻度上的數字都是對的，所以第一題的答案是「拿得到」，不是 wrong。照一般的閱讀距離看，很多人會讀錯或乾脆放棄，所以是 bad。字讀得到、只是跟圖比起來偏小，讀者不會因此讀錯，就是 ugly。
 
 <figure>
-  <img src="/images/posts/2026-12-10-infographic-wilke-fundamentals/rule-levels.svg" alt="兩個問題的圖表規則分級岔路圖：wrong 寫成腳本擋下、bad 發警告並註明證據、ugly 出小稿讓人挑。" width="760" height="1083">
+  <img src="/images/posts/2026-12-10-infographic-wilke-fundamentals/rule-levels.svg" alt="兩個問題的圖表規則分級岔路圖：wrong 寫成腳本擋下、bad 發警告並註明證據、ugly 出小稿讓人挑。" width="480" height="684">
   <figcaption>依 Wilke 第 1 章的三級定義整理成判斷流程；處理方式是本站建議，不是書裡的內容。</figcaption>
 </figure>
 

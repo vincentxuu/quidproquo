@@ -90,3 +90,5 @@
 ### 2026-12-19 圖表改版
 
 依「文章圖解路由」把本節舊版 `diagram` 框線流程圖換成 `infographic-design` 規則產出的獨立 SVG（`public/images/posts/2026-12-10-infographic-wilke-fundamentals/rule-levels.svg` 與 `-en.svg`）：兩個編號站點、單一綠色續行路線、三個出口各接處理動作，中英同步。同一節的盲選測試舊版 19/30、新版 28/30（單篇文章、一位 AI 評審，僅作方向性訊號；檔案在 `.work/article-trial-20261219/wilke/`）。新版 SVG 以 760px 與 375px 寬、淺色與深色檢查文字外框無越界與重疊；圖說改放 `<figcaption>`，SVG 不再重複一次來源句。
+
+2026-12-19 顯示比例修正：SVG 原本 `width="760"` 配 `viewBox 376`，字級被放大約兩倍、圖高 1083px 佔滿欄寬；改為顯示寬 480px（中文 480×684、英文 480×712），與正文比例對照後修正，圖文內容未變。

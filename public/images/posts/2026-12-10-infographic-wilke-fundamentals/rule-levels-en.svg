@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1128" viewBox="0 0 376 558" xml:lang="en" role="img" aria-labelledby="wilke-title-en" aria-describedby="wilke-desc-en">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="712" viewBox="0 0 376 558" xml:lang="en" role="img" aria-labelledby="wilke-title-en" aria-describedby="wilke-desc-en">
 <title id="wilke-title-en">How should a broken chart rule be graded?</title>
 <desc id="wilke-desc-en">Follow the path and ask the first question: if readers zoomed in and took their time, could they still get the correct numbers? If not, the rule is wrong: write a script that blocks the figure. If they could, ask whether ordinary readers are likely to misread, misunderstand, or give up. If yes, it is bad: warn and state whether the rule rests on an experiment or the author's judgment. If no, it is merely ugly: do not block; show drafts and let a person pick. The three levels follow Wilke's Chapter 1; the handling is this site's recommendation.</desc>
 <style>

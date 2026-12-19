@@ -118,7 +118,7 @@ To rate a rule, ask two questions in order:
 Take font size from Chapter 24 as the example. With labels too small to read, readers have to squint, but zoom in and every tick number is correct, so the answer to the first question is "yes, they could"; it isn't wrong. At a normal reading distance many people will misread or give up, so it's bad. Labels that are readable but a little small for the figure won't cause misreading; that's ugly.
 
 <figure>
-  <img src="/images/posts/2026-12-10-infographic-wilke-fundamentals/rule-levels-en.svg" alt="Two-question decision path for grading a broken chart rule: wrong is blocked by a script, bad gets a warning with its evidence, ugly gets drafts for a person to pick." width="760" height="1128">
+  <img src="/images/posts/2026-12-10-infographic-wilke-fundamentals/rule-levels-en.svg" alt="Two-question decision path for grading a broken chart rule: wrong is blocked by a script, bad gets a warning with its evidence, ugly gets drafts for a person to pick." width="480" height="712">
   <figcaption>Decision flow built from the three definitions in Wilke's Chapter 1; the handling for each level is this site's recommendation, not the book's.</figcaption>
 </figure>
 
