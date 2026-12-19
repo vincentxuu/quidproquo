@@ -15,6 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       required: ${{ steps.scope.outputs.required }}
+      rag_required: ${{ steps.scope.outputs.rag_required }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -49,6 +50,8 @@ jobs:
 
   rag-eval:
     name: Promptfoo RAG contract (non-blocking)
+    needs: ui-scope
+    if: needs.ui-scope.outputs.rag_required == 'true'
     continue-on-error: true
     runs-on: ubuntu-latest
     steps:
