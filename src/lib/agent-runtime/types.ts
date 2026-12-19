@@ -11,7 +11,7 @@ import type { RouteFailoverSkip } from '../model-routes/failover'
 import type { ProviderApiKeyLists } from '../retrieval/provider-key-store'
 
 /** 可切換的工具迴圈實作。`native` 是站上原本手寫的迴圈，也是預設值。 */
-export const AGENT_FRAMEWORKS = ['native', 'ai-sdk', 'cf-agents', 'mastra', 'langchain', 'langgraph'] as const
+export const AGENT_FRAMEWORKS = ['native', 'plan-execute', 'ai-sdk', 'cf-agents', 'mastra', 'langchain', 'langgraph'] as const
 export type AgentFramework = (typeof AGENT_FRAMEWORKS)[number]
 export const DEFAULT_AGENT_FRAMEWORK: AgentFramework = 'native'
 
@@ -35,6 +35,12 @@ export const AGENT_ADAPTER_META: Record<AgentFramework, AgentAdapterMeta> = {
     summary: '手寫線性 while 迴圈（零框架依賴，預設基準）',
     workersAiAccess: 'rest',
     kind: 'builtin',
+  },
+  'plan-execute': {
+    label: 'Plan & Execute',
+    summary: '自建兩階段迴圈：先產出計畫步驟、依序執行工具、最後綜整（零框架依賴）',
+    workersAiAccess: 'rest',
+    kind: 'custom',
   },
   'ai-sdk': {
     label: 'Vercel AI SDK',

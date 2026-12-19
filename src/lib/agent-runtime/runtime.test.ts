@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { bindRuntimeTools, TOOL_BUDGET_EXHAUSTED } from './tools'
 import { hasToolBudget } from './adapter'
+import { parsePlanSteps } from './adapters/plan-execute'
 import { AGENT_ADAPTER_META, AGENT_FRAMEWORKS, parseAgentFramework, type AgentRuntimeStep, type AgentRuntimeTool } from './types'
 
 const echo: AgentRuntimeTool = {
@@ -77,5 +78,23 @@ describe('hasToolBudget', () => {
   it('stops on tool count and deadline', () => {
     expect(hasToolBudget({ turns: 0, toolCalls: 2, elapsedMs: 0 }, limits)).toBe(false)
     expect(hasToolBudget({ turns: 0, toolCalls: 0, elapsedMs: 1_000 }, limits)).toBe(false)
+  })
+})
+
+describe('parsePlanSteps', () => {
+  it('parses fenced JSON object plans and caps length', () => {
+    expect(parsePlanSteps('```json\n{"steps":["搜尋文章","讀全文","總結"]}\n```', 2)).toEqual(['搜尋文章', '讀全文'])
+  })
+
+  it('falls back to numbered or bulleted lists when output is prose', () => {
+    expect(parsePlanSteps('1. 查 RAG 成本\n2. 查快取策略\n- 比較優缺點', 3)).toEqual([
+      '查 RAG 成本',
+      '查快取策略',
+      '比較優缺點',
+    ])
+  })
+
+  it('returns an empty list for blank input', () => {
+    expect(parsePlanSteps('   ', 3)).toEqual([])
   })
 })
