@@ -2,7 +2,7 @@
 
 ## Scope and design
 
-- Task / source revision: 移除文章頁右下角 `ChatSidebar` 快捷提問浮動按鈕後，進一步完成浮動角落整體優化：`scroll-top` 圓形進度環、`1024px → 1140px` 斷點對齊、單一 `#floating-corner` flex 容器（`createPortal`）、統一 `ChatFloating` 與 `ChatSidebar` 觸發鈕樣式與 `title` 提示、移除 `aria-label` 裡的 `✦`、修正 `sessionStorage` 還原閃爍、`⌘/Ctrl + I` 快捷鍵切換，以及文章反白選取浮出「問 AI」膠囊（branch `ui/remove-chat-sidebar-quick-actions`，接續 `0489e1fff`）。
+- Task / source revision: 移除文章頁右下角 `ChatSidebar` 快捷提問浮動按鈕後，完成全部浮動角落與伴讀體驗優化：`scroll-top` 圓形進度環、`1024px → 1140px` 斷點對齊、單一 `#floating-corner` flex 容器（`createPortal`）、統一 `ChatFloating` 與 `ChatSidebar` 觸發鈕樣式與 `title` 提示、移除 `aria-label` 裡的 `✦`、修正 `sessionStorage` 還原閃爍、`⌘/Ctrl + I` 快捷鍵切換、文章反白選取浮出「問 AI」膠囊、空狀態建議問題依捲動章節動態調整，並依 CI 實測修正 `#floating-corner` 方向 bug 與更新 14 張 `-linux` 視覺基線（PR #274，`ui/remove-chat-sidebar-quick-actions`）。
 - Design source and controls reused: 沿用 [chat.css](../../src/styles/chat.css) 與 `src/styles/tokens.css` 的既有 `--bg-card`、`--bg-subtle`、`--border`、`--brand-500`、`--shadow-floating`、`--shadow-raised`；共用元件抽至 [floatingCorner.tsx](../../src/components/Chat/floatingCorner.tsx)。
 - Tool restrictions: 本次未執行瀏覽器視覺測試（`pnpm test:visual` 需另起瀏覽器／dev server，待 PR CI 或使用者本機驗證）。
 
@@ -20,10 +20,10 @@ Use pass / fail / pending / not applicable. Attach commands, artifacts, or obser
 
 | Gate | Status | Evidence / revision | Remaining work |
 | --- | --- | --- | --- |
-| Source and automated checks | pass | `pnpm lint`（0 errors / 0 warnings）、`pnpm check:chat-style`（0 blocking）、`vitest run src/components/Chat/`（52/52 pass，含新增 `floatingCorner.test.ts` 6 題）、`astro check`（1179 files: 0 errors, 0 warnings；已同步移除 `navigator.platform` deprecated hint）。 | 無（變更位於 `wt-corner-polish`，尚未 commit / push） |
-| Interaction | pending | 尚未於瀏覽器實測 `⌘/Ctrl+I`、反白選取「問 AI」帶入引用、同頁重整無閃爍、`ChatFloating` 展開/收合。已補 `chat.spec.ts` 與 `three-column.spec.ts` 邊界斷言確保 `.chat-floating-panel` 不覆蓋關閉鈕、`Ask AI` 貼齊右下角。 | 需於瀏覽器或 PR CI `visual` job 驗證 |
-| Visual review | fail → fixing | CI `Screenshot diff`（run `50494383387`）檢視 `visual-diff` artifact 時抓到真實版面 bug：`#floating-corner` 用了 `flex-direction: column-reverse`，但 `#scroll-top` 是 DOM 第一個子元素，頁面頂部隱藏時仍佔用底部 52px，導致 `Ask AI` 被往上推 52px，且開啟 `ChatFloating` 時 `×` 按鈕被 `.chat-floating-panel` 整個蓋住。已改為 `flex-direction: column`、`.scroll-top` 隱藏時加 `visibility: hidden`、`.chat-floating-panel` 底部改 `4.5rem`（`<= 1139px` 為 `4.25rem`）。 | 推上 PR #274 等新 CI 截圖 diff 確認後，再決定是否更新 `-linux` 視覺基線 |
-| Deployment confirmation | not applicable | 修正將推送至 `ui/remove-chat-sidebar-quick-actions`（PR #274）。 | 依 PR CI `visual` / `screenshots` 確認後由使用者決定 merge |
+| Source and automated checks | pass | `pnpm lint`、`pnpm check:chat-style`、`vitest run src/components/Chat/`（含 `floatingCorner.test.ts` 與新增 `suggestions.test.ts` 章節偵測案例）、完整 `pnpm verify` 全綠。 | 無 |
+| Interaction | pending | CI `Visual regression`（run `50495914819`）已通過含新增邊界斷言（關閉鈕不被面板遮擋、`Ask AI` 貼齊右下角）；尚未在瀏覽器手動實測 `⌘/Ctrl+I`、反白選取帶入引用、捲動章節更新建議問題與同頁重整無閃爍。 | 使用者或 preview 環境點測互動流程 |
+| Visual review | pass | 已目視檢視 CI `Screenshot diff`（run `50495914819`）的 `visual-diff` artifact：`floating-{light,dark}` 的 `40px` 卡片風 `×` 關閉鈕與面板間距正確；`three-col-*-closed-{light,dark}` 的 `Ask AI` 膠囊貼齊右下角，僅反映移除快捷提問與改用 Sparkle SVG。已同步更新 14 張 `-chromium-linux.png` 基線。 | 推送後確認 CI `Screenshot diff` 轉綠 |
+| Deployment confirmation | not applicable | 準備推送至 `ui/remove-chat-sidebar-quick-actions`（PR #274）。 | 確認 CI 全綠後由使用者決定 merge |
 
 ## Review findings
 

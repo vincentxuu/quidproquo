@@ -67,6 +67,8 @@ export interface ChatPage {
   title: string
   /** 這篇 frontmatter 的第一個 glossary 詞，用來產生「解釋〈詞〉」建議問題 */
   term?: string
+  /** 目前捲動到的文章章節（純前端建議問題用，不送給 /api/chat） */
+  section?: string
 }
 
 interface PendingMessage {
@@ -409,7 +411,11 @@ const ChatWidget = forwardRef<{ focusInput: () => void }, ChatWidgetProps>(({
   const pageQuestions = activePage
     ? [
         t('chat.page.q.summary'),
-        activePage.term ? t('chat.page.q.term', { term: activePage.term }) : t('chat.page.q.audience'),
+        activePage.section
+          ? t('chat.page.q.section', { section: activePage.section })
+          : activePage.term
+            ? t('chat.page.q.term', { term: activePage.term })
+            : t('chat.page.q.audience'),
         t('chat.page.q.related'),
       ]
     : []

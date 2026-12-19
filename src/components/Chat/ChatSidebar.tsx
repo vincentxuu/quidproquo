@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { ChatWidget, type ChatPage } from './ChatWidget'
+import { pickActiveSection } from './suggestions'
 import {
   ASK_AI_STORAGE_KEY,
   CornerPortal,
@@ -30,6 +31,7 @@ export function ChatSidebar({ lang = defaultLang, page }: { lang?: Lang; page?: 
   const [open, setOpen] = useState<boolean>(() => readInitialOpen(page?.slug))
   const [pendingMessage, setPendingMessage] = useState<{ id: number; text: string } | undefined>()
   const [selectionPopup, setSelectionPopup] = useState<{ text: string; left: number; top: number } | null>(null)
+  const [activeSection, setActiveSection] = useState<string | undefined>()
   const triggerRef = useRef<HTMLButtonElement | null>(null)
   const panelRef = useRef<HTMLDivElement | null>(null)
   const chatWidgetRef = useRef<{ focusInput: () => void } | null>(null)
@@ -159,6 +161,37 @@ export function ChatSidebar({ lang = defaultLang, page }: { lang?: Lang; page?: 
     }
   }, [page?.slug])
 
+  // ── 依目前捲動章節動態調整空狀態建議問題 ──
+  useEffect(() => {
+    if (!page) {
+      setActiveSection(undefined)
+      return
+    }
+    let raf = 0
+    const updateActiveSection = () => {
+      raf = 0
+      const nodes = Array.from(document.querySelectorAll('.post-main .content h2, .post-main .content h3'))
+      const next = pickActiveSection(
+        nodes.map(el => ({
+          text: el.textContent ?? '',
+          top: el.getBoundingClientRect().top,
+        })),
+      )
+      setActiveSection(prev => (prev === next ? prev : next))
+    }
+    const schedule = () => {
+      if (!raf) raf = window.requestAnimationFrame(updateActiveSection)
+    }
+    updateActiveSection()
+    window.addEventListener('scroll', schedule, { passive: true })
+    window.addEventListener('resize', schedule)
+    return () => {
+      if (raf) window.cancelAnimationFrame(raf)
+      window.removeEventListener('scroll', schedule)
+      window.removeEventListener('resize', schedule)
+    }
+  }, [page?.slug])
+
   const askAboutSelection = useCallback(() => {
     if (!selectionPopup) return
     const prompt = buildSelectionPrompt(t('chat.selection.prompt'), selectionPopup.text)
@@ -216,7 +249,7 @@ export function ChatSidebar({ lang = defaultLang, page }: { lang?: Lang; page?: 
             pendingMessage={pendingMessage}
             onClose={close}
             lang={lang}
-            page={page}
+            page={page ? { ...page, section: activeSection } : undefined}
           />
         </aside>
       )}
