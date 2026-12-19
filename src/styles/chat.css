@@ -462,7 +462,7 @@ body.has-chat-sidebar {
 }
 
 /* Trigger button — capsule style, fixed bottom-right.
-   Keep it compact and clearly separated from quick actions + scroll-top. */
+   Keep it compact and clearly separated from scroll-top. */
 .chat-sidebar-trigger {
   position: fixed;
   bottom: 1.25rem;
@@ -517,60 +517,8 @@ body.has-chat-sidebar {
   to   { transform: translateX(0); }
 }
 
-/* Quick action buttons — suggested questions shown beside the article.
-   Stacked above the trigger button so they don't compete with scroll-top. */
-.chat-sidebar-quick-actions {
-  position: fixed;
-  bottom: 3.25rem;   /* above the trigger button */
-  right: 1.25rem;
-  z-index: 100;
-  display: none;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-@media (min-width: 1140px) {
-  .chat-sidebar-quick-actions {
-    display: flex;
-  }
-}
-.chat-sidebar-quick-actions button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  width: 200px;
-  padding: 0.55rem 0.85rem;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--bg-card);
-  color: var(--text-secondary);
-  font: 500 0.8rem/1.4 var(--font-sans, inherit);
-  white-space: normal;
-  text-align: left;
-  cursor: pointer;
-  box-shadow: var(--shadow-hairline);
-  transition: border-color 0.15s, color 0.15s, background-color 0.15s, transform 0.1s;
-}
-.chat-sidebar-quick-actions button:hover {
-  border-color: var(--brand-500);
-  color: var(--brand-700);
-  background: var(--bg-subtle);
-  transform: translateX(2px);
-}
-.chat-sidebar-quick-actions button:active {
-  transform: translateX(0);
-}
-.chat-sidebar-quick-actions svg {
-  flex-shrink: 0;
-  color: var(--brand-500);
-}
-
-/* Desktop: quick actions & sidebar panel appear beside the article (>= 1140).
+/* Desktop: sidebar panel appears beside the article (>= 1140).
    Below 1140 the panel is a bottom sheet; TOC is suppressed while open. */
-@media (min-width: 1140px) {
-  .chat-sidebar-quick-actions {
-    display: flex;
-  }
-}
 /* Mobile: bottom sheet instead of sidebar (< 1140) */
 @media (max-width: 1139px) {
   .chat-sidebar-panel {
@@ -609,13 +557,17 @@ body.has-chat-sidebar {
   body.has-chat-sidebar { transition: none; }
 }
 
-/* The scroll-to-top button (PostLayout) shares this corner: it sits above the quick actions instead of on them,
-   and steps beside the open sidebar instead of hiding under it. */
+/* The scroll-to-top button (PostLayout) shares this corner: align it right above Ask AI,
+   and step beside the open sidebar instead of hiding under it. */
+body:has(.chat-sidebar-trigger) .scroll-top {
+  right: 1.25rem;
+  bottom: 4rem;
+}
 @media (min-width: 1140px) {
-  body:has(.chat-sidebar-quick-actions) .scroll-top { bottom: 9.5rem; }
   body.has-chat-sidebar .scroll-top { right: calc(var(--ask-ai-sidebar-width) + var(--page-gutter, 1.5rem)); bottom: 1.5rem; }
 }
 @media (max-width: 1139px) {
+  body:has(.chat-sidebar-trigger) .scroll-top { right: 1rem; bottom: 3.75rem; }
   body.has-chat-sidebar .scroll-top { display: none; }
 }
 

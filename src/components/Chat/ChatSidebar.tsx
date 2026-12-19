@@ -9,7 +9,6 @@ const STORAGE_KEY = 'chat_sidebar_open' // sessionStorage：關標籤即忘，�
 export function ChatSidebar({ lang = defaultLang, page }: { lang?: Lang; page?: ChatPage }) {
   const t = chatT(lang)
   const [open, setOpen] = useState(false)
-  const [pendingMessage, setPendingMessage] = useState<{ id: number; text: string } | undefined>()
   const triggerRef = useRef<HTMLButtonElement | null>(null)
   const panelRef = useRef<HTMLDivElement | null>(null)
   const chatWidgetRef = useRef<{ focusInput: () => void } | null>(null)
@@ -68,11 +67,6 @@ export function ChatSidebar({ lang = defaultLang, page }: { lang?: Lang; page?: 
     return () => document.removeEventListener('mousedown', onClick)
   }, [open])
 
-  const sendQuick = useCallback((text: string) => {
-    setOpen(true)
-    setPendingMessage({ id: Date.now(), text })
-  }, [])
-
   const close = useCallback(() => {
     setOpen(false)
     // 關閉時焦點回到觸發鈕，避免鍵盤使用者「丟失」焦點
@@ -108,26 +102,11 @@ export function ChatSidebar({ lang = defaultLang, page }: { lang?: Lang; page?: 
           <ChatWidget
             ref={chatWidgetRef}
             embedded
-            pendingMessage={pendingMessage}
             onClose={close}
             lang={lang}
             page={page}
           />
         </aside>
-      )}
-
-      {/* Quick actions — only when sidebar is closed and on desktop */}
-      {!open && page && (
-        <div className="chat-sidebar-quick-actions">
-          <button type="button" onClick={() => sendQuick(t('chat.page.q.summary'))}>
-            <SummaryIcon />
-            {t('chat.sidebar.q.summary')}
-          </button>
-          <button type="button" onClick={() => sendQuick(t('chat.page.q.related'))}>
-            <RelatedIcon />
-            {t('chat.sidebar.q.related')}
-          </button>
-        </div>
       )}
     </>
   )
@@ -139,24 +118,5 @@ export function ChatSidebar({ lang = defaultLang, page }: { lang?: Lang; page?: 
     } catch {
       return null
     }
-  }
-
-  function SummaryIcon() {
-    return (
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
-        <line x1="4" y1="6" x2="20" y2="6" />
-        <line x1="4" y1="12" x2="14" y2="12" />
-        <line x1="4" y1="18" x2="18" y2="18" />
-      </svg>
-    )
-  }
-
-  function RelatedIcon() {
-    return (
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-      </svg>
-    )
   }
 }
