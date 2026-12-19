@@ -19,3 +19,5 @@
 - 無 process-leak（研究過程不進正文）。
 
 補充（2026-12-19 第二輪）：補 CHI 2025（arXiv:2502.08554，解釋/來源分辨效果）與 Anthropic 2026 學習研究（n=52，標 preliminary），參考資料加 Kreimer；post-verify 對照同上兩篇原文段落，check:tw 0 blocking，verify 全綠。
+
+補圖（2026-12-20）：infographic-design 定問題「建議先到時剩什麼」→ before-after 左右同構（建議先到 vs 先答後看），accent 僅「自己的判斷」，核准框用 warn；geometry/text/preview（三視圖）全過，眼睛看過淺色/深色截圖。

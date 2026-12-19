@@ -39,6 +39,46 @@ Paul Graham 在 2002 年寫了 [Taste for Makers](https://paulgraham.com/taste.h
 
 不是每篇都用全部——每篇挑 2–3 個最切題的維度切入。這張表是掃描用的檢查清單，不是考試。
 
+```diagram
+title: 31 個維度分七層：由下往上練
+desc: 由下而上是基本功、人與市場、後果思考、上層建築、創業者視角、行銷與感知，最上層是 AI 時代的新盲區。
+caption: 維度清單見下方各表；每篇只挑 2–3 個維度切入。
+---
+<svg viewBox="0 0 440 472">
+  <path class="dg-axis" d="M36 440V48" marker-end="url(#arrow)"/>
+  <text class="dg-sub" x="36" y="32" text-anchor="middle" dominant-baseline="central">上層</text>
+  <text class="dg-sub" x="36" y="456" text-anchor="middle" dominant-baseline="central">基礎</text>
+  <rect class="dg-box dg-box--accent" x="72" y="16" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="44" dominant-baseline="central">L7</text>
+  <text class="dg-label" x="124" y="32" dominant-baseline="central">AI 時代</text>
+  <text class="dg-sub" x="124" y="56" dominant-baseline="central">認知投降偵測</text>
+  <rect class="dg-box" x="72" y="80" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="108" dominant-baseline="central">L6</text>
+  <text class="dg-label" x="124" y="96" dominant-baseline="central">行銷與感知</text>
+  <text class="dg-sub" x="124" y="120" dominant-baseline="central">感知重構・心智可得性・定位判斷</text>
+  <rect class="dg-box" x="72" y="144" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="172" dominant-baseline="central">L5</text>
+  <text class="dg-label" x="124" y="160" dominant-baseline="central">創業者視角</text>
+  <text class="dg-sub" x="124" y="184" dominant-baseline="central">髒活盲區・反直覺・手工・執念・獨立思考</text>
+  <rect class="dg-box" x="72" y="208" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="236" dominant-baseline="central">L4</text>
+  <text class="dg-label" x="124" y="224" dominant-baseline="central">上層建築</text>
+  <text class="dg-sub" x="124" y="248" dominant-baseline="central">克制・文化・創造力・連貫性・校準</text>
+  <rect class="dg-box" x="72" y="272" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="300" dominant-baseline="central">L3</text>
+  <text class="dg-label" x="124" y="288" dominant-baseline="central">後果思考</text>
+  <text class="dg-sub" x="124" y="312" dominant-baseline="central">系統・二階・反演・第一性原理・超線性・時間</text>
+  <rect class="dg-box" x="72" y="336" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="364" dominant-baseline="central">L2</text>
+  <text class="dg-label" x="124" y="352" dominant-baseline="central">人與市場</text>
+  <text class="dg-sub" x="124" y="376" dominant-baseline="central">人性・反人性・倫理・市場・訊號感知</text>
+  <rect class="dg-box" x="72" y="400" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="428" dominant-baseline="central">L1</text>
+  <text class="dg-label" x="124" y="416" dominant-baseline="central">基本功</text>
+  <text class="dg-sub" x="124" y="440" dominant-baseline="central">工藝・同理心・領域知識・本能・在意・喜悅</text>
+</svg>
+```
+
 ### 基本功——看懂東西
 
 | 維度 | 問什麼 |
@@ -141,6 +181,7 @@ Rory Sutherland 在[《Alchemy》](https://www.harriman-house.com/alchemy)裡的
 
 ## 更新紀錄
 
+- 2026-12-20：補入 31 維度七層分層圖。
 - 2026-12-19：更正 premortem 的 30% 措辭——原研究量的是產出理由數量，非辨識正確率。
 - 2026-10-25：品味框架的引用改為余鎮文 Substack 原文（原先引用的經理人雜誌版本是轉載）。
 

@@ -41,6 +41,44 @@ I split approval into three forms. They all look like "using AI," and the work t
 | Nod at the explanation | Read the model's rationale and find it reasonable | An impression of the rationale, easily confused with having thought |
 | Answer, then compare | Write your judgment and reason first, then see where the suggestion differs | Two judgments to compare; the difference itself is information |
 
+```diagram
+title: Suggestion first leaves only approval; answer first gives you something to compare
+desc: When the suggestion arrives first, only an approve-or-reject impression remains; writing your judgment first gives two judgments to compare.
+caption: Same tools, only the order changes: judgment exists before the suggestion, and the difference itself is information.
+---
+<svg viewBox="0 0 640 452">
+  <text class="dg-heading" x="52" y="28" dominant-baseline="central">Suggestion first</text>
+  <text class="dg-heading" x="372" y="28" dominant-baseline="central">Answer first</text>
+  <line class="dg-rule" x1="320" y1="16" x2="320" y2="308"/>
+  <path class="dg-line" d="M160 100V132" marker-end="url(#arrow)"/>
+  <path class="dg-line dg-line--accent" d="M480 100V132" marker-end="url(#arrow-accent)"/>
+  <path class="dg-line" d="M480 188V220" marker-end="url(#arrow)"/>
+  <rect class="dg-box" x="52" y="56" width="216" height="44" rx="6"/>
+  <text class="dg-label" x="160" y="78" text-anchor="middle" dominant-baseline="central">Model suggestion</text>
+  <rect class="dg-box dg-box--warn" x="52" y="136" width="216" height="56" rx="6"/>
+  <text class="dg-label" x="160" y="158" text-anchor="middle" dominant-baseline="central">Approve / reject</text>
+  <text class="dg-sub" x="160" y="178" text-anchor="middle" dominant-baseline="central">No version of your own</text>
+  <rect class="dg-box dg-box--accent" x="372" y="56" width="216" height="44" rx="6"/>
+  <text class="dg-label" x="480" y="78" text-anchor="middle" dominant-baseline="central">Your judgment</text>
+  <rect class="dg-box" x="372" y="136" width="216" height="44" rx="6"/>
+  <text class="dg-label" x="480" y="158" text-anchor="middle" dominant-baseline="central">Model suggestion</text>
+  <rect class="dg-box" x="372" y="224" width="216" height="56" rx="6"/>
+  <text class="dg-label" x="480" y="246" text-anchor="middle" dominant-baseline="central">Compare</text>
+  <text class="dg-sub" x="480" y="266" text-anchor="middle" dominant-baseline="central">What changed, and why</text>
+  <g class="dg-badge"><circle cx="36" cy="164" r="10"/><text x="36" y="164" text-anchor="middle" dominant-baseline="central">−</text></g>
+  <g class="dg-badge dg-badge--accent"><circle cx="356" cy="78" r="10"/><text x="356" y="78" text-anchor="middle" dominant-baseline="central">+</text></g>
+  <g class="dg-badge"><circle cx="356" cy="252" r="10"/><text x="356" y="252" text-anchor="middle" dominant-baseline="central">+</text></g>
+  <line class="dg-rule" x1="52" y1="308" x2="588" y2="308"/>
+  <text class="dg-tag" x="52" y="332" dominant-baseline="central">CHANGES</text>
+  <g class="dg-badge dg-badge--accent"><circle cx="64" cy="364" r="10"/><text x="64" y="364" text-anchor="middle" dominant-baseline="central">+</text></g>
+  <text class="dg-sub" x="84" y="364" dominant-baseline="central">Add Your judgment: write it before the suggestion</text>
+  <g class="dg-badge"><circle cx="64" cy="396" r="10"/><text x="64" y="396" text-anchor="middle" dominant-baseline="central">+</text></g>
+  <text class="dg-sub" x="84" y="396" dominant-baseline="central">Add Compare: the gap between judgments is new info</text>
+  <g class="dg-badge"><circle cx="64" cy="428" r="10"/><text x="64" y="428" text-anchor="middle" dominant-baseline="central">−</text></g>
+  <text class="dg-sub" x="84" y="428" dominant-baseline="central">Remove Approve / reject: no nod-only ending</text>
+</svg>
+```
+
 The second form is the easiest to misjudge. In a 2021 experiment (N=199), Buçinca and colleagues found that adding explanations next to suggestions did not reduce following wrong suggestions; some studies even found explanations made adoption more likely. An explanation makes you feel you understood, but understanding a rationale and producing one are different things.[^1]
 
 In the same experiment, what worked was "cognitive forcing": making people judge first, delaying the suggestion, or requiring a human reason before showing the model's. Those designs significantly reduced overreliance. The cost is just as clear: the designs that reduced overreliance most received the lowest subjective ratings, and benefits concentrated among people higher in need for cognition. Answering first works, and it is more tiring. How tiring, and for whom, has no one-size answer.
@@ -88,3 +126,7 @@ Essays 2 and 3 asked the same question of speaking products—which decisions do
 [^1]: Buçinca et al.'s forcing designs included delaying the suggestion and requiring a human judgment first. They reduced overreliance, scored lowest subjectively, and effects were moderated by need for cognition.
 [^2]: Lee et al.'s survey is self-reported: the confidence association is correlational, not causal evidence that AI use reduces ability.
 [^3]: Lincoln's three-part account is a first-person argument used here to name the practice, not cited as evidence.
+
+## Update Log
+
+- 2026-12-20: Added the suggestion-first vs answer-first before/after diagram.

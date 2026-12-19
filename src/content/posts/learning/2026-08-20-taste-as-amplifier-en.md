@@ -39,6 +39,46 @@ Taste is not one faculty but a combination of judgments. I compared eleven frame
 
 No essay uses all of them. Each selects the two or three most relevant dimensions. This table is a scanning checklist, not an exam.
 
+```diagram
+title: 31 dimensions in seven layers, built bottom-up
+desc: Bottom-up: fundamentals, people and markets, consequences, superstructure, founder's view, marketing and perception; the top layer is the AI era's new blind spot.
+caption: Full dimension lists in the tables below; each essay uses only 2-3 dimensions.
+---
+<svg viewBox="0 0 620 472">
+  <path class="dg-axis" d="M36 440V48" marker-end="url(#arrow)"/>
+  <text class="dg-sub" x="36" y="32" text-anchor="middle" dominant-baseline="central">Top</text>
+  <text class="dg-sub" x="36" y="456" text-anchor="middle" dominant-baseline="central">Base</text>
+  <rect class="dg-box dg-box--accent" x="72" y="16" width="532" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="44" dominant-baseline="central">L7</text>
+  <text class="dg-label" x="124" y="32" dominant-baseline="central">The AI Era</text>
+  <text class="dg-sub" x="124" y="56" dominant-baseline="central">Detecting cognitive surrender</text>
+  <rect class="dg-box" x="72" y="80" width="532" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="108" dominant-baseline="central">L6</text>
+  <text class="dg-label" x="124" y="96" dominant-baseline="central">Marketing &amp; Perception</text>
+  <text class="dg-sub" x="124" y="120" dominant-baseline="central">Reframing · mental availability · positioning</text>
+  <rect class="dg-box" x="72" y="144" width="532" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="172" dominant-baseline="central">L5</text>
+  <text class="dg-label" x="124" y="160" dominant-baseline="central">The Founder's View</text>
+  <text class="dg-sub" x="124" y="184" dominant-baseline="central">Schlep · contrarian · handwork · obsession · independent</text>
+  <rect class="dg-box" x="72" y="208" width="532" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="236" dominant-baseline="central">L4</text>
+  <text class="dg-label" x="124" y="224" dominant-baseline="central">Superstructure</text>
+  <text class="dg-sub" x="124" y="248" dominant-baseline="central">Restraint · culture · creativity · coherence · calibration</text>
+  <rect class="dg-box" x="72" y="272" width="532" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="300" dominant-baseline="central">L3</text>
+  <text class="dg-label" x="124" y="288" dominant-baseline="central">Consequences</text>
+  <text class="dg-sub" x="124" y="312" dominant-baseline="central">Systems · 2nd-order · inversion · 1st principles · superlinear</text>
+  <rect class="dg-box" x="72" y="336" width="532" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="364" dominant-baseline="central">L2</text>
+  <text class="dg-label" x="124" y="352" dominant-baseline="central">People &amp; Markets</text>
+  <text class="dg-sub" x="124" y="376" dominant-baseline="central">Human nature · anti-nature · ethics · market · signals</text>
+  <rect class="dg-box" x="72" y="400" width="532" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="428" dominant-baseline="central">L1</text>
+  <text class="dg-label" x="124" y="416" dominant-baseline="central">Fundamentals</text>
+  <text class="dg-sub" x="124" y="440" dominant-baseline="central">Craft · empathy · knowledge · instinct · care · delight</text>
+</svg>
+```
+
 ### Fundamentals: Understanding the Thing
 
 | Dimension | Question |
@@ -141,6 +181,7 @@ Every essay practices the same thing: see an object, form a clear judgment, stat
 
 ## Update Log
 
+- 2026-12-20: Added the seven-layer diagram of the 31 dimensions.
 - 2026-12-19: Corrected the premortem 30% wording—the original study measured the count of reasons generated, not identification accuracy.
 - 2026-10-25: The taste framework now cites Vincent Cheng-Wen Yu's original Substack essay; the Manager Today version cited before was a repost.
 

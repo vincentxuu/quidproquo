@@ -41,6 +41,44 @@ Anthropic 2026 年的研究把這件事量給學習場景看：52 名工程師�
 | 看解釋就點頭 | 讀了模型的理由，覺得合理就過 | 對理由的印象，容易和「想過了」混淆 |
 | 先答後對照 | 先寫自己的判斷與理由，再看建議差在哪 | 可對照的兩份判斷，差異本身就是資訊 |
 
+```diagram
+title: 建議先到只剩核准，先答才有東西對照
+desc: 建議先到時人只剩核准或否決的印象；先寫自己的判斷再看建議，才有兩份判斷可以對照差異。
+caption: 同一套工具，只改順序：判斷在建議之前存在，差異本身就是資訊。
+---
+<svg viewBox="0 0 640 452">
+  <text class="dg-heading" x="52" y="28" dominant-baseline="central">建議先到</text>
+  <text class="dg-heading" x="372" y="28" dominant-baseline="central">先答後看</text>
+  <line class="dg-rule" x1="320" y1="16" x2="320" y2="308"/>
+  <path class="dg-line" d="M160 100V132" marker-end="url(#arrow)"/>
+  <path class="dg-line dg-line--accent" d="M480 100V132" marker-end="url(#arrow-accent)"/>
+  <path class="dg-line" d="M480 188V220" marker-end="url(#arrow)"/>
+  <rect class="dg-box" x="52" y="56" width="216" height="44" rx="6"/>
+  <text class="dg-label" x="160" y="78" text-anchor="middle" dominant-baseline="central">模型建議</text>
+  <rect class="dg-box dg-box--warn" x="52" y="136" width="216" height="56" rx="6"/>
+  <text class="dg-label" x="160" y="158" text-anchor="middle" dominant-baseline="central">核准或否決</text>
+  <text class="dg-sub" x="160" y="178" text-anchor="middle" dominant-baseline="central">沒有自己的版本可對照</text>
+  <rect class="dg-box dg-box--accent" x="372" y="56" width="216" height="44" rx="6"/>
+  <text class="dg-label" x="480" y="78" text-anchor="middle" dominant-baseline="central">自己的判斷</text>
+  <rect class="dg-box" x="372" y="136" width="216" height="44" rx="6"/>
+  <text class="dg-label" x="480" y="158" text-anchor="middle" dominant-baseline="central">模型建議</text>
+  <rect class="dg-box" x="372" y="224" width="216" height="56" rx="6"/>
+  <text class="dg-label" x="480" y="246" text-anchor="middle" dominant-baseline="central">對照差異</text>
+  <text class="dg-sub" x="480" y="266" text-anchor="middle" dominant-baseline="central">改了哪裡、為什麼改</text>
+  <g class="dg-badge"><circle cx="36" cy="164" r="10"/><text x="36" y="164" text-anchor="middle" dominant-baseline="central">−</text></g>
+  <g class="dg-badge dg-badge--accent"><circle cx="356" cy="78" r="10"/><text x="356" y="78" text-anchor="middle" dominant-baseline="central">+</text></g>
+  <g class="dg-badge"><circle cx="356" cy="252" r="10"/><text x="356" y="252" text-anchor="middle" dominant-baseline="central">+</text></g>
+  <line class="dg-rule" x1="52" y1="308" x2="588" y2="308"/>
+  <text class="dg-tag" x="52" y="332" dominant-baseline="central">變更清單</text>
+  <g class="dg-badge dg-badge--accent"><circle cx="64" cy="364" r="10"/><text x="64" y="364" text-anchor="middle" dominant-baseline="central">+</text></g>
+  <text class="dg-sub" x="84" y="364" dominant-baseline="central">新增 自己的判斷：建議到達前先寫下來</text>
+  <g class="dg-badge"><circle cx="64" cy="396" r="10"/><text x="64" y="396" text-anchor="middle" dominant-baseline="central">+</text></g>
+  <text class="dg-sub" x="84" y="396" dominant-baseline="central">新增 對照差異：兩份判斷的差就是新資訊</text>
+  <g class="dg-badge"><circle cx="64" cy="428" r="10"/><text x="64" y="428" text-anchor="middle" dominant-baseline="central">−</text></g>
+  <text class="dg-sub" x="84" y="428" dominant-baseline="central">移除 核准或否決：不再只剩點頭</text>
+</svg>
+```
+
 第二種最容易誤判。Harvard 的 Buçinca 等人在 2021 年的實驗（N=199）發現，只在建議旁附上解釋，並不能降低人們跟著錯誤建議走的機率；有研究甚至發現解釋會讓人更敢採納。原因是解釋讓人覺得自己「看懂了」，但看懂一個理由和自己想出理由，是兩回事。[^1]
 
 同一個實驗裡，真正有效的是「認知強制」：讓人先自己判斷、或延遲顯示建議、或要求人先給理由再看模型的。這類設計顯著減少了過度依賴。但代價也很誠實：減少最多的設計，使用者主觀評價最低；而且好處主要落在認知動機較高的人身上。
@@ -90,3 +128,7 @@ Logan Lincoln 在 2026 年談 AI 時代的品味時，把品味拆成三個成�
 [^1]: Buçinca 等人的三種強制設計包括延遲顯示建議、要求使用者先判斷等。實驗結論為減少過度依賴但主觀評價最低，且效果受認知動機調節。
 [^2]: Lee 等人的調查為自陳資料（self-reported）：信心與批判思考的關聯是相關，不是「用 AI 導致能力下降」的因果證據。
 [^3]: Lincoln 的三成分說法為一手論述，用來命名做法，不當實證引用。
+
+## 更新紀錄
+
+- 2026-12-20：補入「建議先到 vs 先答後看」前後對照圖。

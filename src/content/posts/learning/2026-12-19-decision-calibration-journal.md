@@ -30,6 +30,30 @@ draft: false
 
 更危險的是另一格：爛決策配上好結果。它教錯的東西最多，因為它讓人複製錯誤還帶著成功背書。
 
+```diagram
+title: 決策品質和結果品質要分開評
+desc: 四格是決策品質與結果品質的組合；右下「僥倖成功」最危險，因為它會把好運誤記成好方法。
+caption: 一碼線傳球的例子來自 Annie Duke《Thinking in Bets》：可辯護的決策配上壞結果。
+---
+<svg viewBox="0 0 640 456">
+  <line class="dg-rule" x1="352" y1="40" x2="352" y2="420"/>
+  <line class="dg-rule" x1="88" y1="230" x2="616" y2="230"/>
+  <path class="dg-axis" d="M88 420V36" marker-end="url(#arrow)"/>
+  <path class="dg-axis" d="M88 420H620" marker-end="url(#arrow)"/>
+  <text class="dg-small" x="76" y="48" text-anchor="end" dominant-baseline="central">決策品質 高</text>
+  <text class="dg-small" x="76" y="408" text-anchor="end" dominant-baseline="central">決策品質 低</text>
+  <text class="dg-small" x="96" y="440" dominant-baseline="central">結果品質 低</text>
+  <text class="dg-small" x="616" y="440" text-anchor="end" dominant-baseline="central">結果品質 高</text>
+  <text class="dg-tag" x="104" y="60" dominant-baseline="central">好決策 × 壞運氣：留流程</text>
+  <text class="dg-tag" x="600" y="60" text-anchor="end" dominant-baseline="central">應得成功</text>
+  <text class="dg-tag" x="104" y="400" dominant-baseline="central">應得失敗：修流程</text>
+  <text class="dg-tag dg-text--warn" x="600" y="400" text-anchor="end" dominant-baseline="central">僥倖成功：最危險</text>
+  <circle class="dg-dot dg-dot--accent" cx="156" cy="118" r="7"/>
+  <text class="dg-label dg-text--accent" x="172" y="118" dominant-baseline="central">一碼線那次傳球</text>
+  <text class="dg-sub" x="172" y="140" dominant-baseline="central">可辯護的決策，壞結果</text>
+</svg>
+```
+
 所以我的做法是：**決定當下寫下機率、理由與回看日期；到期只對帳——機率準不準、理由有沒有被新資訊推翻——不回頭改寫當時的判斷。** 改寫當時的想法是最順手的自我安慰，也是校準永遠練不起來的關鍵原因。
 
 ## 校準：說 70%，就要有約七成真的發生
@@ -101,3 +125,7 @@ Duke 的 resulting 要防的是事後；Gary Klein 的 premortem 防的是事前
 [^2]: Brier score 有 0–1 與 0–2 兩種刻度（是否把事件與非事件一起算），比較數字前先確認刻度。本文用 0–1 刻度。
 [^3]: Tetlock 等人對預測訓練的研究顯示有回饋的機率訓練改善校準；本文只用定性結論，不引單一研究的效應量數字。
 [^4]: Mitchell, Russo & Pennington (1989) 量的是理由產出數量；premortem 的正確率效果另需證據，本文不主張。
+
+## 更新紀錄
+
+- 2026-12-20：補入決策品質 × 結果品質象限圖。

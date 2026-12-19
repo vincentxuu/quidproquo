@@ -12,3 +12,5 @@
 
 ## post-polish
 - 更正句已換自然中文（「產出的失敗理由數量約增加三成」），check:tw 0 blocking（verify 紀錄）。
+
+補圖（2026-12-20）：依 infographic-design 定問題（31 維度如何分層）→ diagram 分層圖，L7 AI 時代為唯一 accent；check:diagram-geometry/text 與 preview（淺/深/手機）全過，ZH 手機全幅、EN 桌機完整（手機橫捲為 620 寬設計）。冷讀：只看圖可說出七層由基礎到 AI 時代。

@@ -30,6 +30,31 @@ The two scores must not lend points to each other. Annie Duke, in *Thinking in B
 
 The more dangerous cell is the opposite: a bad decision with a good outcome. It teaches the wrong lesson most effectively, because it lets you copy the error with a success story attached.
 
+```diagram
+title: Score decision quality and outcome quality separately
+desc: The four cells combine decision quality with outcome quality; dumb luck (bottom right) is the most dangerous, because it records luck as method.
+caption: The one-yard-line pass example is from Annie Duke, Thinking in Bets: a defensible decision with a bad outcome.
+---
+<svg viewBox="0 0 640 456">
+  <line class="dg-rule" x1="384" y1="40" x2="384" y2="420"/>
+  <line class="dg-rule" x1="88" y1="230" x2="616" y2="230"/>
+  <path class="dg-axis" d="M150 420V36" marker-end="url(#arrow)"/>
+  <path class="dg-axis" d="M150 420H620" marker-end="url(#arrow)"/>
+  <text class="dg-small" x="138" y="48" text-anchor="end" dominant-baseline="central">Dec. quality High</text>
+  <text class="dg-small" x="138" y="408" text-anchor="end" dominant-baseline="central">Dec. quality Low</text>
+  <text class="dg-small" x="158" y="440" dominant-baseline="central">Outcome quality Low</text>
+  <text class="dg-small" x="616" y="440" text-anchor="end" dominant-baseline="central">Outcome quality High</text>
+  <text class="dg-tag" x="166" y="60" dominant-baseline="central">Good call, bad luck: keep going</text>
+  <text class="dg-tag" x="600" y="60" text-anchor="end" dominant-baseline="central">Earned success</text>
+  <text class="dg-tag" x="166" y="400" dominant-baseline="central">Earned failure: fix process</text>
+  <text class="dg-tag dg-text--warn" x="600" y="400" text-anchor="end" dominant-baseline="central">Dumb luck: most dangerous</text>
+  <circle class="dg-dot dg-dot--accent" cx="196" cy="118" r="7"/>
+  <text class="dg-label dg-text--accent" x="212" y="118" dominant-baseline="central">One-yard-line call</text>
+  <text class="dg-sub" x="212" y="140" dominant-baseline="central">Defensible call</text>
+  <text class="dg-sub" x="212" y="158" dominant-baseline="central">Bad outcome</text>
+</svg>
+```
+
 So my practice is: **at decision time, write the probability, the reasons, and a review date; when the date arrives, only reconcile—was the probability accurate, which reason did new information overturn—without rewriting the original judgment.** Rewriting what you thought is the easiest self-soothing move, and the key reason calibration never improves.
 
 ## Calibration: things you call 70% should happen about 70% of the time
@@ -101,3 +126,7 @@ The previous essay's answer-first guards against surrender in the moment. This e
 [^2]: Brier scores come in 0–1 and 0–2 scales (whether both outcomes are summed). Check the scale before comparing numbers. This essay uses 0–1.
 [^3]: Tetlock and colleagues' training studies show feedback-based probability training improves calibration; this essay uses only the qualitative finding, not a single study's effect size.
 [^4]: Mitchell, Russo & Pennington (1989) measured the count of reasons generated; claims about premortem accuracy need separate evidence, which this essay does not assert.
+
+## Update Log
+
+- 2026-12-20: Added the decision-quality × outcome-quality quadrant diagram.

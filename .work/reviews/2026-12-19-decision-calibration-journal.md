@@ -19,3 +19,5 @@
 - 無 process-leak。
 
 補充（2026-12-19 第二輪）：補 Stone 2023 遷移限制（受控有效/真實任務無效，片段層級定性）與 Gruetzemacher 2024（摘要定性），工具例 decision-log（README 全文）與 Gothelf rubric（標教學框架）；verify 全綠。
+
+補圖（2026-12-20）：infographic-design 定問題「好結果是決策好還是運氣好」→ quadrant（決策品質 × 結果品質），四格命名依 Duke 框架補齊（原文已定義 resulting 與各格），accent 點為 Duke 的一碼線例子；geometry/text/preview 全過。
