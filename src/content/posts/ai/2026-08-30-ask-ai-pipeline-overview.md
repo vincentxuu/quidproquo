@@ -1,6 +1,7 @@
 ---
 title: "Ask AI 的問題怎麼走完整條 RAG 管線：UI、API、Agent 與來源卡片"
 date: 2026-08-30
+updated: 2026-12-20
 category: ai
 type: guide
 tags: [rag, ai-agent, langgraph, sse, retrieval, cloudflare-workers]
@@ -26,20 +27,20 @@ Ask AI 不是「搜尋幾篇文章，再把結果丟給模型」這麼短的一�
 [ChatWidget](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/ChatWidget.tsx) 把問題、`thread_id` 與最近幾輪對話（讀者瀏覽器裡的逐字稿）送到 `/api/chat`，接著逐段解析 SSE。不同事件會落到訊息的不同欄位：
 
 - `token`：附加到回答文字。
-- `agent_step`：顯示 Planner、Research、Writer 等進度。
+- `step`（並保留 `agent_step` 給評估腳本統計）：顯示 Planner、Research、Writer 等進度。
 - `sources`：存成「參考來源」。
 - `related`：存成「延伸閱讀」。
 - `done`：結束串流，帶回 confidence、用量與剩餘配額。
 
-[MessageList](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/MessageList.tsx) 才把這些欄位畫成 Markdown 回答與兩組卡片。因此，畫面上「沒有參考來源」不必然等於 Research 沒找到任何 chunk；來源也可能在後面的品質門檻被擋下。反過來說，延伸閱讀是另一個節點產生的推薦，不該拿它證明 Writer 看過同一批證據。
+[ChatMessageRow](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/ChatMessageRow.tsx) 才把這些欄位畫成 Markdown 回答與兩組卡片。因此，畫面上「沒有參考來源」不必然等於 Research 沒找到任何 chunk；來源也可能在後面的品質門檻被擋下。反過來說，延伸閱讀是另一個節點產生的推薦，不該拿它證明 Writer 看過同一批證據。
 
 ## API 先處理請求政策，再啟動 pipeline
 
 [`src/pages/api/chat.ts`](https://github.com/vincentxuu/quidproquo/blob/main/src/pages/api/chat.ts) 是 HTTP 與 RAG 之間的邊界。它先驗證訊息、管理員 session、公開使用者配額與 cache policy，再載入 RAG 設定、provider key 與對話 checkpoint，並把最近幾輪對話裁到上限後當成提示背景。
 
-如果 semantic cache 命中，API 直接送出快取回答與 `done`，不會重跑 Research，也不會補送 `sources` 或 `agent_step`。若沒有命中，API 才呼叫共用的 [`runPipeline`](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/conversation/pipeline.ts)。這也是為什麼評估 retrieval 時不能把快取回答當成新一輪檢索證據。
+如果 semantic cache 命中，API 直接送出快取回答與 `done`，不會重跑 Research，也不會補送 `sources` 或 `step`／`agent_step`。若沒有命中，API 才呼叫共用的 [`runPipeline`](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/conversation/pipeline.ts)。這也是為什麼評估 retrieval 時不能把快取回答當成新一輪檢索證據。
 
-Pipeline facade 會依設定選擇 `langgraph`、`manual` 或 `llamaindex` engine，將各 engine 的輸出正規化成同一個 `GraphState`。它刻意壓掉 engine 中途送出的 draft token，最後只把 `final_response` 送給 UI。這個邊界避免重試時把多份 Writer 草稿串成一個看似完整、其實互相重複的回答。
+Pipeline facade 會依設定選擇 `langgraph`、`manual` 或 `agent` engine，將各 engine 的輸出正規化成同一個 `GraphState`。它刻意壓掉 engine 中途送出的 draft token，最後只把 `final_response` 送給 UI。這個邊界避免重試時把多份 Writer 草稿串成一個看似完整、其實互相重複的回答。
 
 ## 一個問題會經過哪些 Agent
 
@@ -113,6 +114,6 @@ SSE 公開事件能看到回答、顯示來源、延伸閱讀與節點狀態，�
 - [Conversation pipeline facade](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/conversation/pipeline.ts)
 - [LangGraph pipeline](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/conversation/graph.ts)
 - [ChatWidget SSE consumer](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/ChatWidget.tsx)
-- [MessageList answer and link sections](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/MessageList.tsx)
+- [ChatMessageRow answer and link sections](https://github.com/vincentxuu/quidproquo/blob/main/src/components/Chat/ChatMessageRow.tsx)
 - [Retrieved-link presentation gate](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/retrieval/presentation.ts)
 - [Related-posts node](https://github.com/vincentxuu/quidproquo/blob/main/src/lib/retrieval/agents/related-posts.ts)
