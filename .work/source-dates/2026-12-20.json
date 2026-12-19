@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-20",
+  "checkedAt": "2026-12-19T19:37:22.332Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-18（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Nemotron-Labs Cascade-3: open 30B MoE (3B active) for agentic coding",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-19（time）"
+    },
+    {
+      "id": "sig-003",
+      "title": "MCP Python SDK v2.4.0: OAuth client, Agent Skills, extensions API and middleware",
+      "sourceUrl": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "publishedDate": "2026-12-18",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-004",
+      "title": "OpenAI Agents SDK for Python v0.28.0",
+      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+      "publishedDate": "2026-12-18",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-005",
+      "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks",
+      "sourceUrl": "https://artificialanalysis.ai/articles/tinkerbench-aa",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-18（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+      "sourceUrl": "https://nodejs.org/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "publishedDate": "2026-12-18",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-007",
+      "title": "Additions and Revisions to the Entity List (47 entities, AI chip diversion)",
+      "sourceUrl": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "publishedDate": "2026-12-18",
+      "status": "fetch-failed",
+      "detail": "不是 HTML（application/pdf）"
+    },
+    {
+      "id": "sig-008",
+      "title": "Announcing Obot Platform v0.30.0: Agent Identities and GitOps Automation for MCP",
+      "sourceUrl": "https://obot.ai/blog/announcing-obot-platform-v0-30-0-agent-identities-and-gitops-automation-for-mcp",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-19（json-ld）"
+    },
+    {
+      "id": "sig-009",
+      "title": "Agenta before 0.133.2 default credentials (CVE-2026-155908)",
+      "sourceUrl": "https://github.com/advisories/GHSA-7fwq-x3gm-f2ph",
+      "publishedDate": "2026-12-18",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-010",
+      "title": "South Korea Plans AI Act Revision Requiring Hospitals and Banks to Disclose AI Use",
+      "sourceUrl": "https://en.fnnews.com/news/202612181532028097",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-18（meta:article:published_time）"
+    },
+    {
+      "id": "sig-011",
+      "title": "Anthropic Rattle: research-preview dependently-typed language for verified programs",
+      "sourceUrl": "https://github.com/anthropics/rattle",
+      "publishedDate": "2026-12-18",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-012",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research/",
+      "publishedDate": "2026-12-18",
+      "status": "mismatch",
+      "detail": "signal 寫 2026-12-18，頁面 2026-12-16（time）"
+    },
+    {
+      "id": "sig-013",
+      "title": "Release v0.3.353 · anthropics/claude-agent-sdk-typescript",
+      "sourceUrl": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.353",
+      "publishedDate": "2026-12-18",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-014",
+      "title": "メタのAI秘書「ミューズ」、韓国では銀行口座やカード明細にアクセス禁止",
+      "sourceUrl": "https://news.yahoo.co.jp/articles/bbad1267b86fffa037fb2faa42f0b088dace537b",
+      "publishedDate": "2026-12-19",
+      "status": "ok",
+      "detail": "2026-12-19（json-ld）"
+    },
+    {
+      "id": "sig-015",
+      "title": "From better models to faster inference with Etched",
+      "sourceUrl": "https://openai.com/index/faster-inference-with-etched/",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-18（time）"
+    },
+    {
+      "id": "sig-016",
+      "title": "Los vacíos del giro de Lincolao a la ley de IA",
+      "sourceUrl": "https://eldesconcierto.cl/reportajes/los-vacios-del-giro-lincolao-la-ley-ia-y-que-expertos-piden-distinguir-riesgos-y-prohibir-usos-abusivos-n5465030",
+      "publishedDate": "2026-12-19",
+      "status": "ok",
+      "detail": "2026-12-19（json-ld）"
+    },
+    {
+      "id": "sig-017",
+      "title": "Dataphyte launches tool to help African publishers track AI use of content",
+      "sourceUrl": "https://dailytrust.com/dataphyte-launches-tool-to-help-african-publishers-track-ai-use-of-content",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-19（json-ld）"
+    }
+  ]
+}
