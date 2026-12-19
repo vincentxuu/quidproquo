@@ -413,3 +413,32 @@ zh＋en 各一：order 4、5、15、19、23、24、30、31；只改 zh：order 2
 - `pnpm check:references`：0 error（218 warning 都是全站既有的「參考資料可能不足」，本輪改的檔案沒有出現在 warning 清單）。
 - `pnpm check:tw`（改過的 10 個 zh 檔：cairo-how-charts-lie、cairo-functional-art、cairo-truthful-art、presentation-zen、spiegelhalter-uncertainty、kirk-dataviz-handbook、when-to-use-tables、table-typesetting、lab-reports-boarding-passes、design-series-intro）：0 blocking、0 to review。
 - 未 commit。kosara-haroz-replication（zh/en）在本輪開始前已有別的 session 的未提交改動，本輪沒有碰。
+
+## 第八批與第九批（2026-12-19）
+
+範圍：第八批 15 篇、第九批 16 篇，共 31 本書的二手材料導讀（皆中英兩篇），補齊系列 order 0–112 共 113 篇。
+
+### (a) 說法不一致與前後矛盾 — 已修
+- **Ajani 2021 聚焦組合**：Kosslyn 篇原寫「結論標題、強調色與標註」，依 Knaflic 篇與 focus-over-declutter 核對的全文改成「強調色與一句同色標註」，並修正對應 evidence；Knaflic 篇同步說明部分圖的標題改寫屬去雜訊步驟。改：kosslyn-graph-design（zh/en）、evidence。
+- **Skau 2015 重複句**：Tufte《VDQI》中文版同一段出現兩次「唯一例外」；刪掉重複句，並把表格「chartjunk 都該刪」補上原文 within reason 但書，免得和正文矛盾。改：tufte-visual-display（zh）。
+- **Tufte《Visual Explanations》挑戰者號資料**：末段「工程師只看有 O 形環問題的飛行」改成「當晚手上只有少數帶問題的飛行資料；Tufte 事後圖也延續這個框架」，避免與前文「當晚拿不到資料」衝突。改：tufte-visual-explanations（zh/en）。
+- **Tversky「後來的研究」**：Heijstek 2011 早於書的 2019 年出版；標題改成「其他研究」，內文補「有些早於本書出版」，並把「全部思考」統一為「所有抽象思考」。改：tversky-mind-in-motion（zh/en）。
+- **Meirelles 結構數**：把「上面六個欄位／six rows」改成「上面列出的六類結構」，修正表格欄數對不上。改：meirelles-design-for-information（zh/en）。
+- **Gigerenzer 算術**：7/77 約 9%、8/107 約 7.5%；原寫「一成一」「稍多於百分之八」，中英都改。改：gigerenzer-risk-savvy（zh/en）。
+- **Schwabish 改圖順序**：統一「先設灰並拿掉無關格線，加聚焦後再檢查搶眼元素」，消除與「最後才刪」的矛盾；「它的位置是」改成「它是一本」。改：schwabish-better-dataviz（zh/en）。
+- **Smith 未讀章節與測試步驟**：移除「第 14 章」斷言改依公開書評；把先遮標題又檢查標題影響的矛盾改成先看完整圖再遮標題的兩段測試。改：smith-how-charts-work（zh/en）。
+- **Knaflic 結尾**：「做完這六步就有一張對照表」改成「把建議套用到自己的一張圖上」。改：knaflic-storytelling-with-data（zh）。
+- **其他小修**：Monmonier 白色謊言加白話、人數面量圖說明與標題；Huff 年份／補充數／半附加數字；Lima 雙重否定、弧線圖統一與試讀任務；Minto 人稱與譯法、補課堂研究非對照實驗；McCloud「就會卡住」改「可能會」；Munzner 檢查題改成「適合這個任務的通道」；Yau 探索段與反駁「讓資料說話」統一；Mayer「保留」歧義；Mccandless 顏色代表用途；Sato「分懂」白話；日本図解書「同年」改 2020、受測者改讀者；Rosling 移除殘留「〔table：五問〕」標記。
+
+### (b) 補連結與總覽
+- 系列總覽 zh／en 的每段延伸補上第八、九批 31 篇，並順手補齊 4 篇既有未連上的條目（Zacks & Tversky、誰在管誤導圖表、Tufte《Visual Explanations》、The Pudding）；兩版各 113 篇全部有連結。
+- 新 31 篇只連既有第一到七批；中英每篇站內系列連結集合一致（linkdiff 0），`check-series-plan` 綠，所有系列連結指向存在的檔案。
+- 中英互連連結檢查修正 2 處：mccandless-information-beautiful、tufte-visual-display 的 en 版多出的站內連結已補到中文版。
+
+### (c) 冷讀
+- 每篇自做冷讀後，主 session 另以 Codex 對 31 篇 zh 渲染正文各做一次獨立冷讀，回答存在 `.work/research/infographic-design/codex-cold/ans/<slug>.md`，摘要與已修項目記在各篇 `.work/reviews/2026-12-10-infographic-<slug>.md` 的「Codex 獨立冷讀」。
+- 冷讀抓到的算術、矛盾、規劃語氣與人稱問題已直接改稿，中英同步。
+
+### 驗證
+- `pnpm verify`：all green（astro check、lint、check:references、check:post-quality、check:tw、check:series-order、check:series-plan、check:lang-parity、diagram geometry/text、no-emoji、skills-sync 等全過）。
+- 未 commit；工作區其他既有未提交改動沒有碰。
