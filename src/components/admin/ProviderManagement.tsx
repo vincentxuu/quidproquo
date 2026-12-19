@@ -531,7 +531,7 @@ export default function ProviderManagement({ messages: m }: { messages: Provider
             <select value={routeEngine} onChange={e => setRouteEngine(e.target.value)} className="w-full min-w-0 rounded-md border border-input bg-background px-2 py-1.5 text-sm text-foreground">
               <option value="langgraph">langgraph</option>
               <option value="manual">manual</option>
-              <option value="llamaindex">llamaindex</option>
+              <option value="agent">agent</option>
             </select>
           </label>
           <label className="grid gap-1 text-xs text-muted-foreground">

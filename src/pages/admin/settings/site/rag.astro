@@ -47,21 +47,21 @@ import { AGENT_FRAMEWORKS } from '@/lib/agent-runtime/types';
         <select id="engine-select" class="select">
           <option value="langgraph">langgraph</option>
           <option value="manual">manual</option>
-          <option value="llamaindex">llamaindex</option>
+          <option value="agent">agent</option>
         </select>
       </label>
       <input id="engine-smoke-query" type="text" value="RAG 的核心步驟是什麼？" />
       <button id="run-engine-smoke" type="button">執行 engine smoke</button>
       <button id="run-engine-index-manual" type="button">執行 manual index probe</button>
       <button id="run-engine-index-langgraph" type="button">執行 langgraph index probe</button>
-      <button id="run-engine-index-llamaindex" type="button">執行 llamaindex index probe</button>
+      <button id="run-engine-index-agent" type="button">執行 agent index probe</button>
     </div>
 
     <div class="matrix-controls">
       <span>執行 eval matrix:</span>
       <label><input type="checkbox" id="eval-manual" checked /> manual</label>
       <label><input type="checkbox" id="eval-langgraph" checked /> langgraph</label>
-      <label><input type="checkbox" id="eval-llamaindex" checked /> llamaindex</label>
+      <label><input type="checkbox" id="eval-agent" checked /> agent</label>
       <input id="eval-cases" type="number" min="1" max="20" value="8" />
       <button id="run-eval-matrix" type="button">執行 eval matrix</button>
     </div>
@@ -86,10 +86,10 @@ import { AGENT_FRAMEWORKS } from '@/lib/agent-runtime/types';
   const runEngineMatrixBtn = document.getElementById('run-eval-matrix');
   const runManualIndexBtn = document.getElementById('run-engine-index-manual');
   const runLangGraphIndexBtn = document.getElementById('run-engine-index-langgraph');
-  const runLlamaIndexBtn = document.getElementById('run-engine-index-llamaindex');
+  const runAgentIndexBtn = document.getElementById('run-engine-index-agent');
   const evalManualCheckbox = document.getElementById('eval-manual');
   const evalLanggraphCheckbox = document.getElementById('eval-langgraph');
-  const evalLlamaindexCheckbox = document.getElementById('eval-llamaindex');
+  const evalAgentCheckbox = document.getElementById('eval-agent');
   const evalCasesInput = document.getElementById('eval-cases');
   const settingsStatus = document.getElementById('settings-status');
 
@@ -465,13 +465,13 @@ import { AGENT_FRAMEWORKS } from '@/lib/agent-runtime/types';
 
   runManualIndexBtn.addEventListener('click', () => void runEngineProbe('manual'));
   runLangGraphIndexBtn.addEventListener('click', () => void runEngineProbe('langgraph'));
-  runLlamaIndexBtn.addEventListener('click', () => void runEngineProbe('llamaindex'));
+  runAgentIndexBtn.addEventListener('click', () => void runEngineProbe('agent'));
 
   runEngineMatrixBtn.addEventListener('click', async () => {
     const selectedEngines = [];
     if (evalManualCheckbox.checked) selectedEngines.push('manual');
     if (evalLanggraphCheckbox.checked) selectedEngines.push('langgraph');
-    if (evalLlamaindexCheckbox.checked) selectedEngines.push('llamaindex');
+    if (evalAgentCheckbox.checked) selectedEngines.push('agent');
     if (!selectedEngines.length) {
       opsOutput.textContent = '請至少選一個 engine 再執行 matrix。';
       return;
