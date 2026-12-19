@@ -67,7 +67,12 @@ const AGENT_ROUTE_NAME = 'agent-tools'
 export function resolveAgentRoute(config: GraphState['config']): ModelRouteEntry[] {
   const override = config.stageOverrides?.agent
   const primary = override && (override.provider || override.model) ? resolveModelRoute(config, 'agent') : null
-  return withPrimaryEntry(getModelRoute(AGENT_ROUTE_NAME), primary ? { provider: primary.provider, model: primary.model } : null)
+  const primaryEntry = primary ? { provider: primary.provider, model: primary.model } : null
+  // 鎖定測試模式：只留指定模型（若未指定就只留路由第一項），避免備援掩蓋真實表現
+  if (config.disableFallback) {
+    return primaryEntry ? [primaryEntry] : getModelRoute(AGENT_ROUTE_NAME).slice(0, 1)
+  }
+  return withPrimaryEntry(getModelRoute(AGENT_ROUTE_NAME), primaryEntry)
 }
 
 /** trace 用：哪個項目回答、送了幾個請求、跳過哪些與原因。 */
@@ -340,7 +345,7 @@ export async function runAgentQueryWithFallback(input: RagLifecycleInput, callba
   try {
     return await runAgentQuery(input, callbacks)
   } catch (err) {
-    if ((input.config.agentFramework ?? 'native') !== 'native') throw err
+    if (input.config.disableFallback || (input.config.agentFramework ?? 'native') !== 'native') throw err
     const reason = err instanceof Error ? err.message : String(err)
     console.warn('[agent-engine] falling back to langgraph:', reason)
     callbacks.onStep('Fallback', { reason, engine: 'langgraph' })

@@ -60,6 +60,8 @@ export interface RagRuntimeConfig {
   pipelineEngine: RagPipelineEngineName
   /** agent 引擎用哪個框架跑工具迴圈（全站設定 agent_framework）；沒給就是 native */
   agentFramework?: AgentFramework
+  /** 測試／比較用（不落 D1）：鎖定指定模型與引擎，失敗不偷換備援 */
+  disableFallback?: boolean
   defaultProvider: RagProvider
   defaultModel: string
   stageOverrides: Record<string, { provider?: RagProvider; model?: string }>

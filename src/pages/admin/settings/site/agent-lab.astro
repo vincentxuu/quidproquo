@@ -1,0 +1,18 @@
+---
+export const prerender = false;
+import AdminV2Layout from '@/layouts/AdminV2Layout.astro';
+import { AgentLab } from '@/components/admin/AgentLab';
+import '@/styles/globals.css';
+
+const breadcrumb = [
+  { label: 'Settings', href: '/admin/settings' },
+  { label: 'Site', href: '/admin/settings/site' },
+];
+---
+
+<AdminV2Layout title="Agent Lab" section="settings" breadcrumb={breadcrumb}>
+  <p class="mb-4 text-sm text-muted-foreground">
+    在同一組問題與模型設定下切換並比較不同 Agent 框架（含未來自建 adapter）。所有覆寫僅作用於單次請求，不改動全域 D1 設定。
+  </p>
+  <AgentLab client:load />
+</AdminV2Layout>

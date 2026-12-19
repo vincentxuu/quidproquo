@@ -53,7 +53,7 @@ const SEARCH_HITS: SearchResult[] = [
   { claim: 'c', evidence_excerpt: '另一段', source_url: 'https://quidproquo.cc/posts/ai/rag-cost', chunk_id: 'k2', date: '', relevance_score: 0.8, images: [], links: [], type: 'post', slug: 'ai/rag-cost', title: 'RAG 成本優化' },
 ]
 
-const { runAgentQuery, runAgentQueryWithFallback, stripDisallowedLinks } = await import('./query')
+const { resolveAgentRoute, runAgentQuery, runAgentQueryWithFallback, stripDisallowedLinks } = await import('./query')
 
 function makeCallbacks() {
   const steps: Array<{ agent: string; extra?: Record<string, unknown> }> = []
@@ -126,6 +126,29 @@ describe('runAgentQuery', () => {
     expect(out.config.pipelineEngine).toBe('agent')
     expect(steps.map((s) => s.agent)).toContain('Fallback')
     expect(out.native_trace?.events[0].stage).toBe('fallback')
+  })
+})
+
+describe('disableFallback and resolveAgentRoute', () => {
+  it('re-throws instead of falling back to langgraph when disableFallback is true', async () => {
+    invokeQueue.push(() => ai('   '), () => ai('   '))
+    const { callbacks } = makeCallbacks()
+    await expect(
+      runAgentQueryWithFallback({ ...input, config: { ...input.config, disableFallback: true } }, callbacks),
+    ).rejects.toThrow('agent loop produced no answer')
+    expect(langgraphSpy).not.toHaveBeenCalled()
+  })
+
+  it('pins the route to a single entry when disableFallback is true', () => {
+    const pinned = resolveAgentRoute({
+      ...input.config,
+      disableFallback: true,
+      stageOverrides: { agent: { provider: 'openrouter', model: 'test-model' } },
+    })
+    expect(pinned).toEqual([{ provider: 'openrouter', model: 'test-model' }])
+
+    const defaultPinned = resolveAgentRoute({ ...input.config, disableFallback: true })
+    expect(defaultPinned).toHaveLength(1)
   })
 })
 

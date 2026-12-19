@@ -28,9 +28,11 @@ interface ChatThreadProps {
   footerNote?: ReactNode
   /** 傳給輸入框 textarea 的 ref，讓父元件可聚焦輸入框（如 Ask AI 面板開啟時） */
   inputRef?: RefObject<HTMLTextAreaElement | null>
+  /** 今日訪客額度已用完時阻止再送出，避免多打一輪 429 */
+  quotaExhausted?: boolean
 }
 
-export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeComposer, composerTop, footerNote, inputRef }: ChatThreadProps) {
+export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeComposer, composerTop, footerNote, inputRef, quotaExhausted = false }: ChatThreadProps) {
   const { t } = useChatLocale()
   const threadMessages: ThreadMessageLike[] = useMemo(
     () =>
@@ -77,17 +79,17 @@ export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeC
   const handleSubmit = useCallback(
     (message: PromptInputMessage) => {
       const text = message.text.trim()
-      if (text && !loading) onSend(text)
+      if (text && !loading && !quotaExhausted) onSend(text)
     },
-    [onSend, loading],
+    [onSend, loading, quotaExhausted],
   )
 
-  // 回答中可以先打下一題，但 Enter 不送出：PromptInput 送出前會清空 textarea，放行會把字吃掉
+  // 回答中或額度已用完時阻擋 Enter 送出：PromptInput 送出前會清空 textarea，放行會把字吃掉
   const handleKeyDown = useCallback(
     (e: KeyboardEvent<HTMLTextAreaElement>) => {
-      if (loading && e.key === 'Enter' && !e.shiftKey) e.preventDefault()
+      if ((loading || quotaExhausted) && e.key === 'Enter' && !e.shiftKey) e.preventDefault()
     },
-    [loading],
+    [loading, quotaExhausted],
   )
 
   return (
@@ -114,7 +116,8 @@ export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeC
           <PromptInput onSubmit={handleSubmit} className="chat-composer-form">
             <PromptInputTextarea
               ref={inputRef}
-              placeholder={t('chat.placeholder')}
+              placeholder={quotaExhausted ? t('chat.quota.exhausted') : t('chat.placeholder')}
+              disabled={quotaExhausted}
               onKeyDown={handleKeyDown}
               enterKeyHint="send"
               // 字級不覆寫：InputGroupTextarea 本來就是 text-base + md:text-sm，
@@ -123,6 +126,7 @@ export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeC
             />
             <PromptInputSubmit
               status={loading ? 'streaming' : 'ready'}
+              disabled={!loading && quotaExhausted}
               onStop={onStop}
               aria-label={loading ? t('chat.action.stop') : t('chat.action.send')}
               className="chat-send-btn rounded-full"
