@@ -17,7 +17,7 @@ async function gotoWithTheme(page: Page, url: string, theme: 'light' | 'dark') {
 }
 
 async function openSidebar(page: Page) {
-  const trigger = page.getByRole('button', { name: '✦ Ask AI' });
+  const trigger = page.getByRole('button', { name: 'Ask AI' });
   await expect(trigger).toBeVisible();
   await trigger.click();
   // 面板滑入動畫 0.3s，等它出現再截圖

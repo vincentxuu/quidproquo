@@ -2,16 +2,17 @@
 
 ## Scope and design
 
-- Task / source revision: 移除文章頁右下角 `ChatSidebar` 快捷提問浮動按鈕（`重點摘要` / `相關文章`），並將 `scroll-top` 對齊至 `Ask AI` 膠囊上方（base revision `943390a20` / `origin/main`，branch `ui/remove-chat-sidebar-quick-actions`）。
-- Design source and controls reused: 沿用 [chat.css](../../src/styles/chat.css) 既有 `.chat-sidebar-trigger` 與 [PostLayout.astro](../../src/layouts/PostLayout.astro) 既有 `.scroll-top` 元件與 tokens；打開側欄後的預設建議問題仍由 [ChatWidget.tsx](../../src/components/Chat/ChatWidget.tsx) 提供。
-- Tool restrictions: 本次未執行瀏覽器視覺測試（`pnpm test:visual` 需另起瀏覽器／dev server，待使用者確認是否執行或於 PR CI 執行）。
+- Task / source revision: 移除文章頁右下角 `ChatSidebar` 快捷提問浮動按鈕後，進一步完成浮動角落整體優化：`scroll-top` 圓形進度環、`1024px → 1140px` 斷點對齊、單一 `#floating-corner` flex 容器（`createPortal`）、統一 `ChatFloating` 與 `ChatSidebar` 觸發鈕樣式與 `title` 提示、移除 `aria-label` 裡的 `✦`、修正 `sessionStorage` 還原閃爍、`⌘/Ctrl + I` 快捷鍵切換，以及文章反白選取浮出「問 AI」膠囊（branch `ui/remove-chat-sidebar-quick-actions`，接續 `0489e1fff`）。
+- Design source and controls reused: 沿用 [chat.css](../../src/styles/chat.css) 與 `src/styles/tokens.css` 的既有 `--bg-card`、`--bg-subtle`、`--border`、`--brand-500`、`--shadow-floating`、`--shadow-raised`；共用元件抽至 [floatingCorner.tsx](../../src/components/Chat/floatingCorner.tsx)。
+- Tool restrictions: 本次未執行瀏覽器視覺測試（`pnpm test:visual` 需另起瀏覽器／dev server，待 PR CI 或使用者本機驗證）。
 
 | Screen / consumer | Relevant state or flow | Viewport / theme | Expected outcome |
 | --- | --- | --- | --- |
-| 文章頁（zh-TW / en，`PostLayout.astro` + `ChatSidebar.tsx`） | 側欄關閉 | `< 1140px`、`>= 1140px`；深淺色 | 不再顯示 `重點摘要` / `相關文章`；`Ask AI` 與上方 `scroll-top` 右緣對齊（桌面 `1.25rem` / `bottom: 4rem`、窄螢幕 `1rem` / `bottom: 3.75rem`），無重疊 |
-| 文章頁（zh-TW / en，`PostLayout.astro` + `ChatSidebar.tsx`） | 側欄開啟 | `< 1140px`、`>= 1140px`；深淺色 | 桌面 `scroll-top` 讓位至側欄左側（`right: calc(var(--ask-ai-sidebar-width) + var(--page-gutter, 1.5rem))`）；窄螢幕隱藏 `scroll-top`；側欄內仍保留文章建議問題 |
-| 影片＋投影片並排模式（`videoChapters.css`） | `html.has-docked-slides`（`>= 1000px`） | 桌面；深淺色 | 移除不存在的 `.chat-sidebar-quick-actions` selector，維持隱藏 `.scroll-top` |
-| 非文章頁（`ChatFloating.tsx`） | 未掛載 `.chat-sidebar-trigger` | 桌面 / 窄螢幕；深淺色 | `scroll-top` 維持 `PostLayout.astro` 原座標（`bottom: 5.5rem; right: 1.5rem`），不受影響 |
+| 文章頁（zh-TW / en，`PostLayout.astro` + `ChatSidebar.tsx`） | 側欄關閉 | `< 1140px`、`>= 1140px`；深淺色 | `#floating-corner` 內 `.scroll-top`（`40px` 圓形進度環）位於 `Ask AI` 膠囊上方 `0.75rem`，右緣對齊；無 `✦` 念讀雜訊；`⌘/Ctrl+I` 可切換開啟 |
+| 文章頁（zh-TW / en，`PostLayout.astro` + `ChatSidebar.tsx`） | 側欄開啟 / 同頁重整 | `< 1140px`、`>= 1140px`；深淺色 | `sessionStorage` 存 `page.slug`，同頁重整於首繪前套用 `has-chat-sidebar` 無閃爍；切到別篇文章保持關閉；桌面 `.floating-corner` 移至側欄左側、窄螢幕隱藏 `.scroll-top` |
+| 文章頁本文區（`.post-main .content`） | 反白選取 `>= 8` 字元 | 桌面 / 窄螢幕；深淺色 | 選取區上方（頂端空間不足時翻至下方）浮出 `.chat-selection-ask`；點擊後帶入引用文字並開啟側欄送出；捲動 / resize / `Esc` 收合 |
+| 非文章頁（`ChatFloating.tsx`） | 關閉 / 開啟 / 展開 / 手機輸入框聚焦 | 桌面 / `<= 640px`；深淺色 | 與文章頁共用相同膠囊 trigger 樣式、置於 `#floating-corner`；支援 `⌘/Ctrl+I` 與 `Esc`；保留 `.chat-float-button` / `.is-open` 相容 `EnglishSpeaking.css`；`<= 640px` 聚焦輸入框時隱藏 `.chat-float-button` |
+| 影片＋投影片並排模式（`videoChapters.css`） | `html.has-docked-slides`（`>= 1000px`） | 桌面；深淺色 | 維持隱藏 `.scroll-top`；`Ask AI` 保留在右下角 |
 
 ## Evidence
 
@@ -19,20 +20,20 @@ Use pass / fail / pending / not applicable. Attach commands, artifacts, or obser
 
 | Gate | Status | Evidence / revision | Remaining work |
 | --- | --- | --- | --- |
-| Source and automated checks | pass | `pnpm lint`（0 errors/warnings）、`pnpm check:chat-style`（0 blocking）、`vitest run src/components/Chat/`（46/46 pass）、`node --test scripts/ui-change-scope.test.mjs`（3/3 pass）、`pnpm exec astro check`（1209 files: 0 errors, 0 warnings, 82 pre-existing hints）；`rg` 確認無殘留 `.chat-sidebar-quick-actions` / `chat.sidebar.q.*` 引用。 | 無（本機未執行全站 `pnpm verify`，因工作區另有其他未提交變更） |
-| Interaction | pending | 尚未以瀏覽器實測點擊 `Ask AI` 開關、焦點回復與側欄內建議問題。 | 需於瀏覽器或 PR CI `visual` job 驗證 |
-| Visual review | pending | 未執行 `pnpm test:visual` / `pnpm test:visual:screenshots`。 | 需確認深淺色與 `<1140px` / `>=1140px` 畫面（`scroll-top` 與 `Ask AI` 實際間距與對齊） |
-| Deployment confirmation | not applicable | 未 commit / push / deploy；工作區另有其他未提交變更，已保持原狀。 | 依專案規則，UI 變更建議開 feature branch 發 PR 跑 CI 後再 merge |
+| Source and automated checks | pass | `pnpm lint`（0 errors / 0 warnings）、`pnpm check:chat-style`（0 blocking）、`vitest run src/components/Chat/`（52/52 pass，含新增 `floatingCorner.test.ts` 6 題）、`astro check`（1179 files: 0 errors, 0 warnings；已同步移除 `navigator.platform` deprecated hint）。 | 無（變更位於 `wt-corner-polish`，尚未 commit / push） |
+| Interaction | pending | 尚未於瀏覽器實測 `⌘/Ctrl+I`、反白選取「問 AI」帶入引用、同頁重整無閃爍、`ChatFloating` 展開/收合。 | 需於瀏覽器或 PR CI `visual` job 驗證 |
+| Visual review | pending | 未執行 `pnpm test:visual` / `pnpm test:visual:screenshots`；已同步更新 `three-column.spec.ts`、`personal-chat.spec.ts`、`chat.spec.ts` 的 `Ask AI` button selector。 | 需確認深淺色與各斷點截圖（特別是圓形進度環、`ChatFloating` 統一膠囊與 `.chat-selection-ask`） |
+| Deployment confirmation | not applicable | 準備 commit & push 至 `ui/remove-chat-sidebar-quick-actions`（同一個 PR 分支，未推 `main`）。 | 依 PR CI `visual` / `screenshots` 確認後由使用者決定 merge |
 
 ## Review findings
 
-- **重複入口確認**：`ChatWidget.tsx`（L410–414）在開啟側欄且尚無對話時已提供文章建議問題（`chat.page.q.summary`、`chat.page.q.term` / `chat.page.q.audience`、`chat.page.q.related`），移除外部按鈕不影響功能。
-- **CSS reachability 與殘留清理**：移除 `ChatSidebar.tsx` 的 `pendingMessage` state、`sendQuick`、`SummaryIcon`、`RelatedIcon` 與 DOM（`ChatWidget` 的 `pendingMessage` prop 仍由 `InlineAsk.tsx` 使用，予以保留）；移除 `chat.css` 兩處重複的 `.chat-sidebar-quick-actions` 規則與 `body:has(.chat-sidebar-quick-actions) .scroll-top`；移除 `videoChapters.css` 的 `.chat-sidebar-quick-actions` selector；移除 `src/i18n/chat.ts` 中中英文已無引用的 `chat.sidebar.q.summary` / `terms` / `related`。
-- **對齊與間距**：`chat-sidebar-trigger` 高約 `32px`（`padding: 0.5rem 0.9rem` + `14px` icon + `2px` border），調整後桌面 `.scroll-top` 設 `right: 1.25rem; bottom: 4rem`（間距約 `12px`），窄螢幕設 `right: 1rem; bottom: 3.75rem`（間距約 `12px`）。
-- **既有視覺測試相容性**：保留 `chat.sidebar.open` 為 `'✦ Ask AI'`，避免破壞 `tests/visual/three-column.spec.ts` 以 `name: '✦ Ask AI'` 查詢觸發鈕的斷言。
+- **CSS stacking context**：`#floating-corner` 為 `z-index: 100`，僅透過 `createPortal` 放入 `.scroll-top` 與 trigger 按鈕；`.chat-sidebar-panel`（`z-index: 200`）與 `.chat-floating-panel`（`z-index: 1000`）保留在 portal 外，避免被困在較低 stacking context。
+- **Sibling selector 相容性**：`ChatFloating` 觸發鈕移入 `#floating-corner` 後，原本的 `.chat-floating-panel:has(textarea:focus) ~ .chat-float-button` 不再成立，已改為 `body:has(.chat-floating-panel textarea:focus) .chat-float-button`。
+- **External consumer 相容性**：保留 `.chat-float-button` 與 `.is-open` 類別，確保 `EnglishSpeaking.css` 在手機練習頁隱藏按鈕的規則繼續生效。
+- **Aria 名稱區隔**：`chat.sidebar.open` 移除了 `✦`（改為 `'Ask AI'`）；`.chat-selection-ask` 使用獨立的 `aria-label`（`問 AI 解釋選取內容` / `Ask AI about selection`），避免英文頁選取文字時與主觸發鈕撞名，也避免破壞 `exact: true` 的既有視覺測試。
 
 ## Delivery decision
 
-- Ready stages and supporting evidence: 程式與樣式靜態檢查全數通過（`lint`、`check:chat-style`、`vitest`、`ui-change-scope`、`astro check`）。
-- Pending acceptance / owner: 瀏覽器互動與視覺驗收（桌面／窄螢幕、深淺色、`scroll-top` 與 `Ask AI` 間距、影片並排模式）待使用者或 PR CI 執行。
-- Published revision, if authorized: 未發佈。
+- Ready stages and supporting evidence: 所有程式與靜態檢查通過（`oxlint`、`check:chat-style`、`vitest`、`astro check`）。
+- Pending acceptance / owner: 瀏覽器互動與視覺驗收待使用者或 PR CI 執行。
+- Published revision, if authorized: 隨本筆 commit 推送至 `ui/remove-chat-sidebar-quick-actions`（接續 `0489e1fff`）。

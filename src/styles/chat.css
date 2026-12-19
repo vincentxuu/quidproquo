@@ -461,16 +461,15 @@ body.has-chat-sidebar {
   body.is-article.has-chat-sidebar .post-main { width: 100%; margin-inline: auto 0; }
 }
 
-/* Trigger button — capsule style, fixed bottom-right.
-   Keep it compact and clearly separated from scroll-top. */
-.chat-sidebar-trigger {
-  position: fixed;
-  bottom: 1.25rem;
-  right: 1.25rem;
-  z-index: 100;
+/* Shared corner trigger — capsule style rendered inside #floating-corner.
+   Used by both ChatSidebar (article pages) and ChatFloating (other pages). */
+.chat-sidebar-trigger,
+.chat-float-button {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.4rem;
+  min-height: 36px;
   padding: 0.5rem 0.9rem;
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -482,16 +481,105 @@ body.has-chat-sidebar {
   box-shadow: var(--shadow-floating);
   transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s, background-color 0.15s;
 }
-.chat-sidebar-trigger:hover {
+.chat-sidebar-trigger:hover,
+.chat-float-button:hover {
   border-color: var(--brand-500);
   transform: translateY(-1px);
   box-shadow: var(--shadow-raised);
   background: var(--bg-subtle);
 }
-.chat-sidebar-trigger:active {
+.chat-sidebar-trigger:active,
+.chat-float-button:active {
   transform: translateY(0);
 }
-.chat-sidebar-trigger svg {
+.chat-sidebar-trigger svg,
+.chat-float-button svg {
+  color: var(--brand-500);
+  flex-shrink: 0;
+}
+.chat-float-button.is-open {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+}
+.chat-float-close {
+  position: relative;
+  width: 1rem;
+  height: 1rem;
+  display: block;
+}
+.chat-float-close::before,
+.chat-float-close::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1rem;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+  transform-origin: center;
+}
+.chat-float-close::before { transform: translate(-50%, -50%) rotate(45deg); }
+.chat-float-close::after { transform: translate(-50%, -50%) rotate(-45deg); }
+
+/* Floating chat panel (non-article pages) */
+.chat-floating-panel {
+  position: fixed;
+  bottom: 4.25rem;
+  right: 1.25rem;
+  width: min(520px, calc(100vw - 2rem));
+  height: min(680px, calc(100vh - 7.5rem));
+  z-index: 1000;
+  border-radius: 14px;
+  box-shadow: var(--shadow-floating);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  animation: chat-pop-in 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  backdrop-filter: blur(8px);
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.chat-floating-panel.is-expanded {
+  inset: 1rem;
+  width: auto;
+  height: auto;
+}
+@keyframes chat-pop-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Text-selection Ask AI popup inside article prose */
+.chat-selection-ask {
+  position: fixed;
+  z-index: 150;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.72rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font: 600 0.78rem/1 var(--font-sans, inherit);
+  cursor: pointer;
+  box-shadow: var(--shadow-raised);
+  transition: border-color 0.15s, background-color 0.15s, transform 0.12s;
+  white-space: nowrap;
+}
+.chat-selection-ask:hover {
+  border-color: var(--brand-500);
+  background: var(--bg-subtle);
+  transform: translateX(-50%) translateY(-1px);
+}
+.chat-selection-ask:active {
+  transform: translateX(-50%);
+}
+.chat-selection-ask svg {
   color: var(--brand-500);
   flex-shrink: 0;
 }
@@ -538,9 +626,9 @@ body.has-chat-sidebar {
     from { transform: translateY(100%); }
     to   { transform: translateY(0); }
   }
-  .chat-sidebar-trigger {
-    bottom: 1rem;
+  .chat-floating-panel {
     right: 1rem;
+    bottom: 4rem;
   }
 }
 
@@ -552,22 +640,24 @@ body.has-chat-sidebar {
     animation: none;
   }
   .chat-activity-chevron { transition: none; }
-  .chat-sidebar-panel { animation: none; }
+  .chat-sidebar-panel,
+  .chat-floating-panel { animation: none; transition: none; }
+  .chat-sidebar-trigger,
+  .chat-float-button,
+  .chat-selection-ask { transition: none; }
   .chat-msg-links > summary::before { transition: none; }
   body.has-chat-sidebar { transition: none; }
 }
 
-/* The scroll-to-top button (PostLayout) shares this corner: align it right above Ask AI,
-   and step beside the open sidebar instead of hiding under it. */
-body:has(.chat-sidebar-trigger) .scroll-top {
-  right: 1.25rem;
-  bottom: 4rem;
-}
+/* When the article sidebar opens, #floating-corner only holds .scroll-top:
+   step it beside the open sidebar on desktop, hide it behind the bottom sheet on narrow screens. */
 @media (min-width: 1140px) {
-  body.has-chat-sidebar .scroll-top { right: calc(var(--ask-ai-sidebar-width) + var(--page-gutter, 1.5rem)); bottom: 1.5rem; }
+  body.has-chat-sidebar .floating-corner {
+    right: calc(var(--ask-ai-sidebar-width) + var(--page-gutter, 1.5rem));
+    bottom: 1.5rem;
+  }
 }
 @media (max-width: 1139px) {
-  body:has(.chat-sidebar-trigger) .scroll-top { right: 1rem; bottom: 3.75rem; }
   body.has-chat-sidebar .scroll-top { display: none; }
 }
 
@@ -586,6 +676,6 @@ body:has(.chat-sidebar-trigger) .scroll-top {
   .chat-widget textarea { font-size: 16px; }
   .chat-widget:has(textarea:focus) .chat-suggestions { display: none; }
   .chat-floating-panel { top: calc(var(--chat-viewport-top, 0px) + 8px) !important; bottom: auto !important; left: 8px !important; right: 8px !important; width: auto !important; height: calc(var(--chat-viewport-height, 100dvh) - 16px) !important; max-height: calc(var(--chat-viewport-height, 100dvh) - 16px); }
-  .chat-floating-panel:has(textarea:focus) ~ .chat-float-button { display: none !important; }
+  body:has(.chat-floating-panel textarea:focus) .chat-float-button { display: none !important; }
   .chat-sidebar-panel { top: auto; bottom: max(0px, calc(100dvh - var(--chat-viewport-height, 100dvh) - var(--chat-viewport-top, 0px))); height: min(80dvh, var(--chat-viewport-height, 100dvh)); max-height: var(--chat-viewport-height, 100dvh); }
 }

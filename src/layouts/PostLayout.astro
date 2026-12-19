@@ -116,6 +116,15 @@ const pageTitle =
   <SiteAnalytics />
 </head>
 <body class:list={{ "is-article": isArticle, ...(bodyClass ? { [bodyClass]: true } : {}) }}>
+  {articleSlug && (
+    <script is:inline define:vars={{ articleSlug }}>
+      try {
+        if (sessionStorage.getItem('chat_sidebar_open') === articleSlug) {
+          document.body.classList.add('has-chat-sidebar');
+        }
+      } catch {}
+    </script>
+  )}
   <div class="progress-bar" id="progress-bar"></div>
   <a href="#main-content" class="skip-nav">Skip to content</a>
   <header>
@@ -156,16 +165,37 @@ const pageTitle =
     </a>
   </footer>
 
+  <!-- Shared floating corner (scroll-to-top + portaled Ask AI trigger) -->
+  <div class="floating-corner" id="floating-corner">
+    <button
+      class="scroll-top"
+      id="scroll-top"
+      type="button"
+      aria-label={lang === 'en' ? 'Scroll to top' : '回到頂部'}
+      title="0%"
+    >
+      <svg class="scroll-ring" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <circle class="scroll-ring-track" cx="20" cy="20" r="17" />
+        <circle
+          class="scroll-ring-progress"
+          id="scroll-ring-progress"
+          cx="20"
+          cy="20"
+          r="17"
+          stroke-dasharray="106.814"
+          stroke-dashoffset="106.814"
+        />
+      </svg>
+      <svg class="scroll-top-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+  </div>
+
   {articleSlug
     ? <ChatSidebar client:only="react" lang={lang} page={{ slug: articleSlug, title, term: articleTerm }} />
     : <ChatFloating client:only="react" lang={lang} />
   }
-
-  <!-- Floating scroll-to-top -->
-  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
-    <span class="scroll-pct" id="scroll-pct">0%</span>
-  </button>
 </body>
 </html>
 
@@ -374,27 +404,45 @@ const pageTitle =
     z-index: 1000;
   }
 
-  /* ── Floating scroll-to-top ── */
-  .scroll-top {
+  /* ── Shared bottom-right floating corner (scroll-to-top + Ask AI trigger) ── */
+  .floating-corner {
     position: fixed;
-    bottom: 5.5rem;
-    right: 1.5rem;
-    width: 48px;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 100;
     display: flex;
-    flex-direction: column;
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    gap: 0.75rem;
+    pointer-events: none;
+  }
+  .floating-corner > * { pointer-events: auto; }
+  .floating-corner > .scroll-top:not(.visible) { pointer-events: none; }
+  @media (max-width: 1139px) {
+    .floating-corner {
+      right: 1rem;
+      bottom: 1rem;
+    }
+  }
+
+  /* ── Circular scroll-to-top with SVG progress ring ── */
+  .scroll-top {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: inline-flex;
     align-items: center;
-    gap: 2px;
+    justify-content: center;
     background: var(--bg-card);
     border: 1px solid var(--border);
-    border-radius: var(--corner-md);
-    padding: var(--space-2) 0.35rem;
+    border-radius: 50%;
     color: var(--text-muted);
     cursor: pointer;
     opacity: 0;
-    transform: translateY(10px);
-    transition: opacity 0.2s, transform 0.2s, color 0.15s;
+    transform: translateY(8px);
+    transition: opacity 0.2s, transform 0.2s, color 0.15s, border-color 0.15s, background-color 0.15s;
     pointer-events: none;
-    z-index: 100;
     box-shadow: var(--shadow-floating);
   }
   .scroll-top.visible {
@@ -402,11 +450,39 @@ const pageTitle =
     transform: translateY(0);
     pointer-events: auto;
   }
-  .scroll-top:hover { color: var(--brand-500); }
-  .scroll-pct {
-    font-size: 0.6rem;
-    font-weight: 700;
-    line-height: 1;
+  .scroll-top:hover {
+    color: var(--brand-500);
+    border-color: var(--brand-500);
+    background: var(--bg-subtle);
+  }
+  .scroll-ring {
+    position: absolute;
+    inset: -1px;
+    width: calc(100% + 2px);
+    height: calc(100% + 2px);
+    transform: rotate(-90deg);
+    pointer-events: none;
+  }
+  .scroll-ring-track,
+  .scroll-ring-progress {
+    fill: none;
+    stroke-width: 2;
+  }
+  .scroll-ring-track {
+    stroke: transparent;
+  }
+  .scroll-ring-progress {
+    stroke: var(--brand-500);
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.12s linear;
+  }
+  .scroll-top-arrow {
+    position: relative;
+    z-index: 1;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .scroll-top,
+    .scroll-ring-progress { transition: none; }
   }
 
   /* ── Footer ── */
@@ -1622,25 +1698,29 @@ const pageTitle =
     localStorage.setItem('theme', isDark ? 'light' : 'dark');
   });
 
-  // Reading progress bar + scroll-to-top with percentage
+  // Reading progress bar + circular scroll-to-top ring
   const bar = document.getElementById('progress-bar');
   const scrollBtn = document.getElementById('scroll-top');
-  const scrollPct = document.getElementById('scroll-pct');
+  const scrollRing = document.getElementById('scroll-ring-progress');
+  const RING_CIRCUMFERENCE = 2 * Math.PI * 17;
   const SCROLL_VISIBLE_THRESHOLD = 300;
 
   // On narrow screens the button sits on top of the text, so it shows only while the reader scrolls back up.
-  const roomyCorner = window.matchMedia('(min-width: 1024px)');
+  // Align with chat.css sidebar breakpoint (1140px).
+  const roomyCorner = window.matchMedia('(min-width: 1140px)');
   let lastScrollY = window.scrollY;
   let scrollingUp = false;
 
   function updateScroll() {
     const max = document.body.scrollHeight - window.innerHeight;
     if (max <= 0) return;
-    const pct = Math.round((window.scrollY / max) * 100);
+    const ratio = Math.min(1, Math.max(0, window.scrollY / max));
+    const pct = Math.round(ratio * 100);
     if (bar) bar.style.width = `${pct}%`;
-    if (scrollPct) scrollPct.textContent = `${pct}%`;
+    if (scrollRing) scrollRing.setAttribute('stroke-dashoffset', String(RING_CIRCUMFERENCE * (1 - ratio)));
     if (Math.abs(window.scrollY - lastScrollY) > 4) { scrollingUp = window.scrollY < lastScrollY; lastScrollY = window.scrollY; }
     if (scrollBtn) {
+      scrollBtn.title = `${pct}%`;
       scrollBtn.classList.toggle('visible', window.scrollY > SCROLL_VISIBLE_THRESHOLD && (roomyCorner.matches || scrollingUp));
     }
   }
