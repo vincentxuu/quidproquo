@@ -1,33 +1,113 @@
 ---
 export const prerender = false;
 import AdminV2Layout from '@/layouts/AdminV2Layout.astro';
+import Icons from '@/components/Icons.astro';
+import type { IconName } from '@/components/icons/koboyo';
 import '@/styles/globals.css';
 
-const pages = [
-  { href: '/admin/settings/site/content', label: '內容' },
-  { href: '/admin/settings/site/stats', label: '統計' },
-  { href: '/admin/settings/site/analytics', label: '讀者分析' },
-  { href: '/admin/settings/site/rag', label: 'RAG' },
-  { href: '/admin/settings/site/agent-lab', label: 'Agent Lab（框架比較）' },
-  { href: '/admin/settings/site/traces', label: 'RAG 追蹤' },
-  { href: '/admin/settings/site/deep-research', label: 'Deep Research' },
-  { href: '/admin/settings/site/system', label: '系統設定' },
+interface SiteItem {
+  href: string;
+  label: string;
+  desc: string;
+  icon: IconName;
+}
+
+const groups: { title: string; items: SiteItem[] }[] = [
+  {
+    title: 'AI 與檢索',
+    items: [
+      {
+        href: '/admin/settings/site/agent-lab',
+        label: 'Agent Lab',
+        desc: '並排切換 Agent 框架與模型，比較耗時、工具呼叫與回答',
+        icon: 'brain-circuit',
+      },
+      {
+        href: '/admin/settings/site/rag',
+        label: 'RAG',
+        desc: '管理檢索策略、引擎／Provider、fallback 與評估開關',
+        icon: 'search',
+      },
+      {
+        href: '/admin/settings/site/traces',
+        label: 'RAG 追蹤',
+        desc: '檢視問答 trace timeline、步驟耗時與模型用量',
+        icon: 'activity',
+      },
+      {
+        href: '/admin/settings/site/deep-research',
+        label: 'Deep Research',
+        desc: '管理深度研究報告、保留政策與執行設定',
+        icon: 'compass',
+      },
+    ],
+  },
+  {
+    title: '內容與數據',
+    items: [
+      {
+        href: '/admin/settings/site/content',
+        label: '內容',
+        desc: '管理文章索引、同步狀態與發布檢查',
+        icon: 'file-text',
+      },
+      {
+        href: '/admin/settings/site/stats',
+        label: '統計',
+        desc: '檢視文章分類、發布量與基礎流量統計',
+        icon: 'bar-chart-3',
+      },
+      {
+        href: '/admin/settings/site/analytics',
+        label: '讀者分析',
+        desc: '檢視閱讀行為、熱門主題與詞彙查詢',
+        icon: 'target',
+      },
+    ],
+  },
+  {
+    title: '系統',
+    items: [
+      {
+        href: '/admin/settings/site/system',
+        label: '系統設定',
+        desc: '站台層級參數與全域開關',
+        icon: 'settings',
+      },
+    ],
+  },
 ];
 
 const breadcrumb = [{ label: 'Settings', href: '/admin/settings' }];
 ---
 
 <AdminV2Layout title="Site" section="settings" breadcrumb={breadcrumb}>
-  <ul class="grid list-none gap-2 p-0">
-    {pages.map(p => (
-      <li>
-        <a
-          href={p.href}
-          class="block rounded-lg border border-border bg-card px-4 py-3 text-foreground no-underline transition-colors hover:border-primary"
-        >
-          {p.label}
-        </a>
-      </li>
+  <div class="space-y-8">
+    {groups.map(group => (
+      <section class="space-y-3">
+        <h2 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          {group.title}
+        </h2>
+        <div class="grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-4">
+          {group.items.map(item => (
+            <a
+              href={item.href}
+              class="group flex flex-col gap-2 rounded-xl border border-border bg-card p-5 text-card-foreground no-underline shadow-sm transition-all hover:border-primary hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              <div class="flex items-center justify-between gap-2">
+                <span class="shrink-0 text-muted-foreground transition-colors group-hover:text-primary" aria-hidden="true">
+                  <Icons name={item.icon} size={20} />
+                </span>
+                <span class="text-muted-foreground opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true">
+                  <Icons name="arrow-up-right" size={16} />
+                </span>
+              </div>
+              <strong class="block text-base font-semibold leading-snug">{item.label}</strong>
+              <p class="m-0 text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
+            </a>
+          ))}
+        </div>
+      </section>
     ))}
-  </ul>
+  </div>
 </AdminV2Layout>

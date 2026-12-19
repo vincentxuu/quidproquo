@@ -1,6 +1,23 @@
-import { useCallback, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AGENT_ADAPTER_META, AGENT_FRAMEWORKS, type AgentFramework } from '@/lib/agent-runtime/types'
 import { SUPPORTED_PROVIDERS, type RagProvider } from '@/lib/retrieval/providers'
+
+interface CatalogModel {
+  provider: string
+  model: string
+  displayName?: string
+  enabled?: boolean
+}
+
+const CUSTOM_MODEL_OPTION = '__custom__'
+
+function matchesSelectedProvider(modelProvider: string, selected: RagProvider | ''): boolean {
+  if (!selected) return true
+  if (selected === 'google' || selected === 'gemini') {
+    return modelProvider === 'google' || modelProvider === 'gemini'
+  }
+  return modelProvider === selected
+}
 
 interface RunMeta {
   engine: string
@@ -52,10 +69,41 @@ export function AgentLab() {
   const [selected, setSelected] = useState<AgentFramework[]>(['native', 'ai-sdk'])
   const [provider, setProvider] = useState<RagProvider | ''>('')
   const [model, setModel] = useState('')
+  const [customModelMode, setCustomModelMode] = useState(false)
+  const [catalogModels, setCatalogModels] = useState<CatalogModel[]>([])
+  const [catalogLoading, setCatalogLoading] = useState(true)
   const [disableFallback, setDisableFallback] = useState(true)
   const [running, setRunning] = useState(false)
   const [results, setResults] = useState<LabResult[]>([])
   const abortRef = useRef<AbortController | null>(null)
+
+  useEffect(() => {
+    let cancelled = false
+    fetch('/api/admin/settings/models')
+      .then(resp => (resp.ok ? resp.json() : null) as Promise<{ catalog?: { models?: CatalogModel[] } } | null>)
+      .then(payload => {
+        if (cancelled || !Array.isArray(payload?.catalog?.models)) return
+        setCatalogModels(payload.catalog.models)
+      })
+      .catch(() => { /* keep custom input available */ })
+      .finally(() => {
+        if (!cancelled) setCatalogLoading(false)
+      })
+    return () => { cancelled = true }
+  }, [])
+
+  const modelOptions = useMemo(() => {
+    const seen = new Set<string>()
+    const list: CatalogModel[] = []
+    const sorted = [...catalogModels].sort((a, b) => Number(b.enabled !== false) - Number(a.enabled !== false))
+    for (const item of sorted) {
+      if (!matchesSelectedProvider(item.provider, provider)) continue
+      if (seen.has(item.model)) continue
+      seen.add(item.model)
+      list.push(item)
+    }
+    return list
+  }, [catalogModels, provider])
 
   const toggleFramework = (fw: AgentFramework) => {
     setSelected(prev =>
@@ -248,7 +296,11 @@ export function AgentLab() {
             <select
               id="agent-lab-provider"
               value={provider}
-              onChange={e => setProvider(e.target.value as RagProvider | '')}
+              onChange={e => {
+                setProvider(e.target.value as RagProvider | '')
+                setModel('')
+                setCustomModelMode(false)
+              }}
               className="w-full rounded-md border border-border bg-background px-2.5 py-2 text-sm text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
             >
               <option value="">依路由預設</option>
@@ -257,20 +309,47 @@ export function AgentLab() {
               ))}
             </select>
           </div>
-          <div>
-            <label htmlFor="agent-lab-model" className="mb-1 block text-xs font-medium text-muted-foreground">
+          <div className="space-y-2">
+            <label htmlFor="agent-lab-model" className="block text-xs font-medium text-muted-foreground">
               指定 Model（選填）
             </label>
-            <input
+            <select
               id="agent-lab-model"
-              type="text"
-              value={model}
-              onChange={e => setModel(e.target.value)}
-              placeholder="例如 gemini-3.8-flash"
+              value={customModelMode ? CUSTOM_MODEL_OPTION : model}
+              onChange={e => {
+                const value = e.target.value
+                if (value === CUSTOM_MODEL_OPTION) {
+                  setCustomModelMode(true)
+                  return
+                }
+                setCustomModelMode(false)
+                setModel(value)
+              }}
               className="w-full rounded-md border border-border bg-background px-2.5 py-2 text-sm text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
-            />
+            >
+              <option value="">{catalogLoading ? '載入模型清單中…' : '依 Provider 預設'}</option>
+              {modelOptions.map(item => (
+                <option key={`${item.provider}:${item.model}`} value={item.model}>
+                  {item.displayName && item.displayName !== item.model
+                    ? `${item.displayName} (${item.model})`
+                    : item.model}
+                  {item.enabled === false ? ' [停用]' : ''}
+                </option>
+              ))}
+              <option value={CUSTOM_MODEL_OPTION}>自訂模型 ID…</option>
+            </select>
+            {customModelMode && (
+              <input
+                type="text"
+                aria-label="自訂 Model ID"
+                value={model}
+                onChange={e => setModel(e.target.value)}
+                placeholder="例如 gemini-3.8-flash"
+                className="w-full rounded-md border border-border bg-background px-2.5 py-2 text-sm text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+              />
+            )}
           </div>
-          <div className="flex items-end pb-2">
+          <div className="flex items-start sm:pt-6">
             <label className="flex cursor-pointer items-center gap-2 text-sm text-foreground">
               <input
                 type="checkbox"
