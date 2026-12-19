@@ -20,6 +20,7 @@ export * from './types'
  */
 const AGENT_ADAPTER_LOADERS: Record<AgentFramework, () => Promise<AgentAdapter>> = {
   native: async () => runNativeAgent,
+  'plan-execute': async () => (await import('./adapters/plan-execute')).runPlanExecuteAgent,
   'ai-sdk': async () => (await import('./adapters/ai-sdk')).runAiSdkAgent,
   'cf-agents': async () => (await import('./adapters/cf-agents')).runCfAgentsAgent,
   mastra: async () => (await import('./adapters/mastra')).runMastraAgent,
