@@ -117,50 +117,10 @@ To rate a rule, ask two questions in order:
 
 Take font size from Chapter 24 as the example. With labels too small to read, readers have to squint, but zoom in and every tick number is correct, so the answer to the first question is "yes, they could"; it isn't wrong. At a normal reading distance many people will misread or give up, so it's bad. Labels that are readable but a little small for the figure won't cause misreading; that's ugly.
 
-```diagram
-title: Two questions sort a rule into three levels
-desc: First ask whether readers, zooming in and taking their time, could still get the correct numbers from the figure when the rule is broken. If not, it is wrong: write a script that blocks the figure. If they can, ask whether readers are likely to misread or misunderstand it. If yes, it is bad: warn and state the evidence. If no, it is ugly: don't block, produce a few drafts, and let a person pick.
-caption: Decision flow built from the three definitions in Wilke's Chapter 1; the handling for each level is this site's recommendation, not the book's.
----
-<svg viewBox="0 0 640 330">
-  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
-  <path class="dg-line" d="M200 70H250" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M110 110V200" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M450 70H476" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M350 110V200" marker-end="url(#arrow)"/>
-  <g>
-    <rect class="dg-box" x="20" y="30" width="180" height="80" rx="6"/>
-    <text class="dg-label" x="110" y="58" text-anchor="middle" dominant-baseline="central">Zoomed in, can readers</text>
-    <text class="dg-label" x="110" y="82" text-anchor="middle" dominant-baseline="central">still get the numbers?</text>
-  </g>
-  <text class="dg-small" x="225" y="56" text-anchor="middle" dominant-baseline="central">yes</text>
-  <text class="dg-small" x="120" y="155" text-anchor="start" dominant-baseline="central">no</text>
-  <g>
-    <rect class="dg-box" x="250" y="30" width="200" height="80" rx="6"/>
-    <text class="dg-label" x="350" y="58" text-anchor="middle" dominant-baseline="central">Are they likely to</text>
-    <text class="dg-label" x="350" y="82" text-anchor="middle" dominant-baseline="central">misread it?</text>
-  </g>
-  <text class="dg-small" x="463" y="56" text-anchor="middle" dominant-baseline="central">no</text>
-  <text class="dg-small" x="360" y="155" text-anchor="start" dominant-baseline="central">yes</text>
-  <g>
-    <rect class="dg-box" x="20" y="200" width="180" height="100" rx="6"/>
-    <text class="dg-label" x="110" y="226" text-anchor="middle" dominant-baseline="central">wrong</text>
-    <text class="dg-sub" x="110" y="252" text-anchor="middle" dominant-baseline="central">script</text>
-    <text class="dg-sub" x="110" y="274" text-anchor="middle" dominant-baseline="central">blocks output</text>
-  </g>
-  <g>
-    <rect class="dg-box" x="250" y="200" width="200" height="100" rx="6"/>
-    <text class="dg-label" x="350" y="226" text-anchor="middle" dominant-baseline="central">bad</text>
-    <text class="dg-sub" x="350" y="252" text-anchor="middle" dominant-baseline="central">warn</text>
-    <text class="dg-sub" x="350" y="274" text-anchor="middle" dominant-baseline="central">state the evidence</text>
-  </g>
-  <g>
-    <rect class="dg-box" x="476" y="30" width="144" height="80" rx="6"/>
-    <text class="dg-label" x="548" y="58" text-anchor="middle" dominant-baseline="central">ugly</text>
-    <text class="dg-sub" x="548" y="82" text-anchor="middle" dominant-baseline="central">don't block</text>
-  </g>
-</svg>
-```
+<figure>
+  <img src="/images/posts/2026-12-10-infographic-wilke-fundamentals/rule-levels-en.svg" alt="Two-question decision path for grading a broken chart rule: wrong is blocked by a script, bad gets a warning with its evidence, ugly gets drafts for a person to pick." width="760" height="1128">
+  <figcaption>Decision flow built from the three definitions in Wilke's Chapter 1; the handling for each level is this site's recommendation, not the book's.</figcaption>
+</figure>
 
 Each level gets its own handling:
 

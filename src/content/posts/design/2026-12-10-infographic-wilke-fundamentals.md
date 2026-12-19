@@ -117,50 +117,10 @@ Tufte 的原話其實是「Maximize the data–ink ratio, within reason」。Wil
 
 用第 24 章的字級當例子。字小到讀不清楚，讀者瞇眼看會很吃力，但把圖放大，刻度上的數字都是對的，所以第一題的答案是「拿得到」，不是 wrong。照一般的閱讀距離看，很多人會讀錯或乾脆放棄，所以是 bad。字讀得到、只是跟圖比起來偏小，讀者不會因此讀錯，就是 ugly。
 
-```diagram
-title: 用兩個問題把一條規則分到三級
-desc: 先問違反這條規則時，讀者就算放大慢慢看，還能不能從圖上拿到正確數字。不能，就是 wrong，寫成腳本直接擋下。能的話，再問讀者會不會因此讀錯或誤會。會，就是 bad，發警告並標明證據；不會，就是 ugly，不擋，出幾張小稿讓人挑。
-caption: 依 Wilke 第 1 章的三級定義整理成判斷流程；處理方式是本站建議，不是書裡的內容。
----
-<svg viewBox="0 0 640 330">
-  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
-  <path class="dg-line" d="M200 70H250" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M110 110V200" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M450 70H476" marker-end="url(#arrow)"/>
-  <path class="dg-line" d="M350 110V200" marker-end="url(#arrow)"/>
-  <g>
-    <rect class="dg-box" x="20" y="30" width="180" height="80" rx="6"/>
-    <text class="dg-label" x="110" y="58" text-anchor="middle" dominant-baseline="central">放大慢慢看，讀者還拿</text>
-    <text class="dg-label" x="110" y="82" text-anchor="middle" dominant-baseline="central">得到正確的數字嗎？</text>
-  </g>
-  <text class="dg-small" x="225" y="56" text-anchor="middle" dominant-baseline="central">拿得到</text>
-  <text class="dg-small" x="134" y="155" text-anchor="start" dominant-baseline="central">拿不到</text>
-  <g>
-    <rect class="dg-box" x="250" y="30" width="200" height="80" rx="6"/>
-    <text class="dg-label" x="350" y="58" text-anchor="middle" dominant-baseline="central">讀者很可能因此</text>
-    <text class="dg-label" x="350" y="82" text-anchor="middle" dominant-baseline="central">讀錯或誤會嗎？</text>
-  </g>
-  <text class="dg-small" x="463" y="56" text-anchor="middle" dominant-baseline="central">不會</text>
-  <text class="dg-small" x="374" y="155" text-anchor="start" dominant-baseline="central">會</text>
-  <g>
-    <rect class="dg-box" x="20" y="200" width="180" height="100" rx="6"/>
-    <text class="dg-label" x="110" y="226" text-anchor="middle" dominant-baseline="central">wrong</text>
-    <text class="dg-sub" x="110" y="252" text-anchor="middle" dominant-baseline="central">寫成腳本</text>
-    <text class="dg-sub" x="110" y="274" text-anchor="middle" dominant-baseline="central">直接擋下</text>
-  </g>
-  <g>
-    <rect class="dg-box" x="250" y="200" width="200" height="100" rx="6"/>
-    <text class="dg-label" x="350" y="226" text-anchor="middle" dominant-baseline="central">bad</text>
-    <text class="dg-sub" x="350" y="252" text-anchor="middle" dominant-baseline="central">發警告</text>
-    <text class="dg-sub" x="350" y="274" text-anchor="middle" dominant-baseline="central">標明有沒有實驗</text>
-  </g>
-  <g>
-    <rect class="dg-box" x="476" y="30" width="144" height="80" rx="6"/>
-    <text class="dg-label" x="548" y="58" text-anchor="middle" dominant-baseline="central">ugly</text>
-    <text class="dg-sub" x="548" y="82" text-anchor="middle" dominant-baseline="central">不擋，讓人挑</text>
-  </g>
-</svg>
-```
+<figure>
+  <img src="/images/posts/2026-12-10-infographic-wilke-fundamentals/rule-levels.svg" alt="兩個問題的圖表規則分級岔路圖：wrong 寫成腳本擋下、bad 發警告並註明證據、ugly 出小稿讓人挑。" width="760" height="1083">
+  <figcaption>依 Wilke 第 1 章的三級定義整理成判斷流程；處理方式是本站建議，不是書裡的內容。</figcaption>
+</figure>
 
 三級各配一種處理方式：
 

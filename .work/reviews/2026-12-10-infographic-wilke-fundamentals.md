@@ -86,3 +86,7 @@
    - 冷讀另希望沒有清單的讀者能拿到十條起點規則：主 session 未要求，這輪不加。
 
 改後重跑：check:references 0 error；check:tw 0 blocking；register-scan 長句 3 句（剩含英文引句或冒號列舉的句子）；check:no-emoji 過；check-process-leak 兩檔 0；diagram-preview 中英 ✓。
+
+### 2026-12-19 圖表改版
+
+依「文章圖解路由」把本節舊版 `diagram` 框線流程圖換成 `infographic-design` 規則產出的獨立 SVG（`public/images/posts/2026-12-10-infographic-wilke-fundamentals/rule-levels.svg` 與 `-en.svg`）：兩個編號站點、單一綠色續行路線、三個出口各接處理動作，中英同步。同一節的盲選測試舊版 19/30、新版 28/30（單篇文章、一位 AI 評審，僅作方向性訊號；檔案在 `.work/article-trial-20261219/wilke/`）。新版 SVG 以 760px 與 375px 寬、淺色與深色檢查文字外框無越界與重疊；圖說改放 `<figcaption>`，SVG 不再重複一次來源句。

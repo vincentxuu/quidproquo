@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1128" viewBox="0 0 376 558" xml:lang="en" role="img" aria-labelledby="wilke-title-en" aria-describedby="wilke-desc-en">
+<title id="wilke-title-en">How should a broken chart rule be graded?</title>
+<desc id="wilke-desc-en">Follow the path and ask the first question: if readers zoomed in and took their time, could they still get the correct numbers? If not, the rule is wrong: write a script that blocks the figure. If they could, ask whether ordinary readers are likely to misread, misunderstand, or give up. If yes, it is bad: warn and state whether the rule rests on an experiment or the author's judgment. If no, it is merely ugly: do not block; show drafts and let a person pick. The three levels follow Wilke's Chapter 1; the handling is this site's recommendation.</desc>
+<style>
+svg{--bg-page:#ffffff;--text-primary:#1a1918;--text-secondary:#67635d;--brand-500:#1d6b4c}
+@media(prefers-color-scheme:dark){svg{--bg-page:#121212;--text-primary:#e8e6e3;--text-secondary:#a09c96;--brand-500:#5fcb9a}}
+text{font:400 15px -apple-system,"Helvetica Neue","PingFang TC","Noto Sans TC",sans-serif;fill:var(--text-primary)}
+.head{font-size:22px;font-weight:800}
+.q,.answer,.num{font-weight:700;font-size:17px}
+.num{fill:var(--bg-page);text-anchor:middle}
+.level{font:700 23px Georgia,serif}
+.next{font-weight:700;fill:var(--brand-500)}
+</style>
+<path fill="var(--bg-page)" d="M0 0H376V558H0Z"/>
+<g aria-hidden="true">
+<text class="head" x="16" y="35">How should a broken rule</text>
+<text class="head" x="16" y="65">be graded?</text>
+<g fill="none" stroke-width="8">
+<path stroke="var(--brand-500)" d="M35 139V274"/>
+<path stroke="var(--text-primary)" d="M35 118V138Q35 181 78 181M35 295V340Q35 380 78 380M35 340V469Q35 498 78 498"/>
+</g>
+<path fill="var(--brand-500)" d="M24 259H46L35 273Z"/>
+<g fill="var(--text-primary)">
+<circle cx="35" cy="116" r="19"/><circle cx="35" cy="296" r="19"/>
+<path d="M73 171L87 181L73 191ZM73 370L87 380L73 390ZM73 488L87 498L73 508Z"/>
+</g>
+<text class="num" x="35" y="122">1</text>
+<text class="q" x="68" y="110">If zoomed in, can readers</text>
+<text class="q" x="68" y="137">still get the right numbers?</text>
+<text class="answer" x="98" y="187">No</text>
+<text class="level" x="185" y="187">wrong</text>
+<text x="98" y="214">Write a script; block the figure</text>
+<text class="next" x="53" y="254">If so, ask question 2</text>
+<text class="num" x="35" y="302">2</text>
+<text class="q" x="68" y="290">At a normal pace, are readers</text>
+<text class="q" x="68" y="317">likely to misread or give up?</text>
+<text class="answer" x="98" y="386">Yes</text>
+<text class="level" x="185" y="386">bad</text>
+<text x="98" y="413">Warn; mark whether it comes from</text>
+<text x="98" y="438">an experiment or judgment call</text>
+<text class="answer" x="98" y="504">No</text>
+<text class="level" x="185" y="504">ugly</text>
+<text x="244" y="504">Only looks off</text>
+<text x="98" y="531">Don't block; show drafts to pick</text>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1083" viewBox="0 0 376 536" xml:lang="zh-TW" role="img" aria-labelledby="wilke-title" aria-describedby="wilke-desc">
+<title id="wilke-title">違反圖表規則，該怎麼分級？</title>
+<desc id="wilke-desc">沿著岔路，先看放大後能否讀到正確數字。放大細看仍拿不到正確數字，就是 wrong，寫成腳本直接擋下。拿得到才問，平常看是否很可能讀錯、誤會或看不懂？會就是 bad，發出警告並註明有實驗支持或是作者判斷。不會，只是不好看，就是 ugly，不擋，出幾張小稿讓人挑。三級定義依 Wilke 第 1 章整理，處理方式是本站建議。</desc>
+<style>
+svg{--bg-page:#ffffff;--text-primary:#1a1918;--text-secondary:#67635d;--brand-500:#1d6b4c}
+@media(prefers-color-scheme:dark){svg{--bg-page:#121212;--text-primary:#e8e6e3;--text-secondary:#a09c96;--brand-500:#5fcb9a}}
+text{font:400 16px "PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;fill:var(--text-primary)}
+.head{font-size:23px;font-weight:800}
+.q,.answer,.num{font-weight:700;font-size:18px}
+.num{fill:var(--bg-page);text-anchor:middle}
+.level{font:700 23px Georgia,serif}
+.next{font-weight:700;fill:var(--brand-500)}
+</style>
+<path fill="var(--bg-page)" d="M0 0H376V536H0Z"/>
+<g aria-hidden="true">
+<text class="head" x="16" y="39">違反圖表規則，該怎麼分級？</text>
+<g fill="none" stroke-width="8">
+<path stroke="var(--brand-500)" d="M35 117V252"/>
+<path stroke="var(--text-primary)" d="M35 96V116Q35 159 78 159M35 273V318Q35 358 78 358M35 318V447Q35 476 78 476"/>
+</g>
+<path fill="var(--brand-500)" d="M24 237H46L35 251Z"/>
+<g fill="var(--text-primary)">
+<circle cx="35" cy="94" r="19"/><circle cx="35" cy="274" r="19"/>
+<path d="M73 149L87 159L73 169ZM73 348L87 358L73 368ZM73 466L87 476L73 486Z"/>
+</g>
+<text class="num" x="35" y="100">1</text>
+<text class="q" x="68" y="88">把圖放大、慢慢看，</text>
+<text class="q" x="68" y="115">還能拿到正確的數字嗎？</text>
+<text class="answer" x="98" y="165">拿不到</text>
+<text class="level" x="185" y="165">wrong</text>
+<text x="98" y="192">寫成腳本，直接擋下</text>
+<text class="next" x="53" y="232">拿得到，才問下一題</text>
+<text class="num" x="35" y="280">2</text>
+<text class="q" x="68" y="268">照平常的方式看，讀者很可能</text>
+<text class="q" x="68" y="295">讀錯、誤會或看不懂嗎？</text>
+<text class="answer" x="98" y="364">會</text>
+<text class="level" x="185" y="364">bad</text>
+<text x="98" y="391">發出警告，註明「有實驗」</text>
+<text x="98" y="416">或「作者判斷」</text>
+<text class="answer" x="98" y="482">不會</text>
+<text class="level" x="185" y="482">ugly</text>
+<text x="244" y="482">只是不好看</text>
+<text x="98" y="509">不擋，出幾張小稿讓人挑</text>
+</g>
+</svg>

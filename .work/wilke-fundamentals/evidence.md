@@ -58,3 +58,7 @@ wrong 四處：introduction.Rmd（ugly-bad-wrong-examples 第 4 格）、coordin
 ## 圖
 
 - 決策流程圖中英兩版：`pnpm exec tsx scripts/diagram-preview.ts` 全部 ✓；看過淺色桌面、深色桌面、淺色手機截圖。英文第一格原字貼邊，改成 "If broken, can readers / still get the numbers?"。手機寬度下圖會橫向捲動（與系列其他 640 寬的圖相同）。
+
+## 2026-12-19 圖表改版
+
+文章原 `diagram` 框線流程圖改為 `infographic-design` 獨立 SVG（`public/images/posts/2026-12-10-infographic-wilke-fundamentals/rule-levels.svg` 與英文版 `rule-levels-en.svg`），內容依原第 115–123 行與第 167–171 行表格，無新增數據。渲染與盲選紀錄見 `.work/article-trial-20261219/wilke/`。
