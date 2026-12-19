@@ -4,17 +4,26 @@
 3|2026-12-10-infographic-kosara-haroz-replication|"「研究顯示」能信幾分：Kosara 與 Haroz 談視覺化研究為什麼很少被重做"
 4|2026-12-10-infographic-task-before-form|"先寫讀者要做的判斷，再選形式：讀值、比大小、看趨勢、找異常各用什麼圖或表"
 5|2026-12-10-infographic-cleveland-mcgill-heer-bostock|"「位置比角度準」怎麼量出來的：Cleveland & McGill 1984、Heer & Bostock 2010 與後來的重做"
+6|2026-12-10-infographic-cleveland-elements-of-graphing-data|把「圖要能被準確讀出」寫成規則：Cleveland《The Elements of Graphing Data》的點圖、對數軸、45 度斜率與後來的修正
 7|2026-12-10-infographic-zacks-tversky-bars-lines|"長條還是折線：Zacks & Tversky〈Bars and lines〉的三個實驗與 4,000 人預測實驗"
+8|2026-12-10-infographic-bertin-semiology-of-graphics|視覺變數是誰定的：Bertin《圖形符號學》的七個變數、對照表，與後來的實驗改了哪幾格
+9|2026-12-10-infographic-munzner-visualization-analysis-design|先寫 what、why、how 三欄再選圖：Munzner《Visualization Analysis and Design》的表達力、有效性與四層 nested model
+10|2026-12-10-infographic-ware-information-visualization|設計規則背後的視覺科學要懂到哪裡：Ware《Information Visualization》的視覺查詢、前注意、顏色通道與模式感知，加上 4 版 2020 更新了什麼
 11|2026-12-10-infographic-minard-nightingale-playfair|"Minard、Nightingale、Playfair 今天還讀得懂嗎：三張名圖的原始目的、2025 年重考與溫度線爭議"
 12|2026-12-10-infographic-when-to-use-tables|"什麼時候該用表格，不要畫圖：查值、排名、兩向比較"
 13|2026-12-10-infographic-table-typesetting|"表格排版：對齊、數字字型、斑馬紋的證據"
+14|2026-12-10-infographic-few-show-me-the-numbers|商業報表的表格與圖怎麼分工：Few《Show Me the Numbers》的規則、證據與停更之後
 15|2026-12-10-infographic-pie-3d-area|"圓餅、3D 與面積圖示錯在哪：部分占整體、排序、變形與高度"
 16|2026-12-10-infographic-cairo-how-charts-lie|誤導的圖多半是做壞的，還是被讀錯的：Cairo《How Charts Lie》導論、9,958 則疫情推文與倒置 y 軸實驗
 17|2026-12-10-infographic-cairo-functional-art|「形式追隨功能」用在圖表是什麼意思：Cairo《The Functional Art》的功能限制形式、視覺化輪，與他後來把「真實」排到第一
 18|2026-12-10-infographic-cairo-truthful-art|好圖要先真實：Cairo《The Truthful Art》的五個特質，與第 4 章的假說、變數、研究類型和不確定性
 19|2026-12-10-infographic-focus-over-declutter|"讓重點跳出來：聚焦勝過去雜訊，一個重點、一個強調色、其餘灰"
+20|2026-12-10-infographic-tufte-visual-display|資料墨水越少越好嗎：Tufte《The Visual Display of Quantitative Information》的資料墨水比、圖表垃圾與四十年後的實驗
+21|2026-12-10-infographic-tufte-envisioning-information|平面太擠時怎麼重排：Tufte《Envisioning Information》的逃離平面、微觀宏觀、分層與小倍數
+22|2026-12-10-infographic-knaflic-storytelling-with-data|只去雜訊沒有讓讀者記住重點：Knaflic《Storytelling with Data》的六個課題與作者參與的實驗
 23|2026-12-10-infographic-color-decisions|"配色的五個決定：顏色數量、強調色、數值色階、色盲與聯想色"
 24|2026-12-10-infographic-conclusion-titles|"圖表標題要寫結論嗎：省力好記，也會把讀者帶偏"
+25|2026-12-10-infographic-minto-pyramid|結論先行是誰的規矩：Minto《金字塔原理》的 MECE 分組與遲來的實驗
 26|2026-12-10-infographic-assertion-evidence-slides|"投影片標題寫一句結論：assertion–evidence 的實驗、反證與改稿做法"
 27|2026-12-10-infographic-tufte-powerpoint-columbia|"PowerPoint 讓人變笨嗎：Tufte〈The Cognitive Style of PowerPoint〉、哥倫比亞號投影片與反駁"
 28|2026-12-10-infographic-tufte-beautiful-evidence|走勢小圖（sparkline）該怎麼用：Tufte《Beautiful Evidence》的字大小圖、會說話的箭頭、證據檢查，與臨床實驗找到的盲點
@@ -22,26 +31,39 @@
 30|2026-12-10-infographic-annotation-legends|"字放哪裡：直接標註、圖例、指引線與標註量"
 31|2026-12-10-infographic-accessibility-beyond-alt|"替代文字之外：讓看不到圖的人也讀到重點——描述順序、資料表、色覺與 Chartability 檢查"
 32|2026-12-10-infographic-misleading-chart-regulation|"誰在管誤導圖表：年報、廣告裁罰與政治廣告"
+33|2026-12-10-infographic-huff-how-to-lie|統計書教人防騙，作者為什麼替菸草業寫續集：Huff《How to Lie with Statistics》、象形圖的兩倍與八倍，和沒出版的《How to Lie with Smoking Statistics》
+34|2026-12-10-infographic-wong-wsj-guide|只給規則、不給理由會怎樣：Wong《The Wall Street Journal Guide to Information Graphics》與 Stephen Few 的批評
+35|2026-12-10-infographic-smith-how-charts-work|FT 的 Visual Vocabulary 從哪裡來：Alan Smith《How Charts Work》的九類關係與後來的實驗修正
+36|2026-12-10-infographic-schwabish-better-dataviz|80 多種圖型怎麼選、怎麼改：Schwabish《資料視覺化圖表全書》的五條準則、八大類目錄與九個改圖案例
 37|2026-12-10-infographic-newsroom-rules-evidence|"編輯部的規則，哪些有證據：直接標註、灰底強調、長條從 0 可以放心照做，圖例和框要看情境"
+38|2026-12-10-infographic-kosslyn-graph-design|從心理學推出八條圖表原則，哪幾條被實驗證明：Kosslyn《Graph Design for the Eye and Mind》、表徵對應與 2012 年簡報違規調查
 39|2026-12-10-infographic-ft-visual-data|"FT 的圖表醫生怎麼改圖：Visual Vocabulary、Chart Doctor 專欄與開源範本，哪些規則有證據"
 40|2026-12-10-infographic-nyt-graphics|"紐約時報圖表部怎麼做圖：分工、誰看過才發布、少做互動的三條規則"
 41|2026-12-10-infographic-map-area-not-people|"地圖上的面積不是人：面量圖、卡托圖、點圖"
 42|2026-12-10-infographic-map-classification-breaks|"分級決定結論：同一份空污資料為什麼一邊黃一邊紫"
+43|2026-12-10-infographic-monmonier-lie-with-maps|哪些簡化是必要的、哪些是操弄：Monmonier《How to Lie with Maps》
 44|2026-12-10-infographic-error-bars-misread|"誤差線為什麼常被讀錯：標準差、標準誤、信賴區間與預測區間"
 45|2026-12-10-infographic-spiegelhalter-uncertainty|不確定性怎麼說，讀者才不會讀成確定：Spiegelhalter《The Art of Uncertainty》與《The Art of Statistics》的公開章節、「likely」到底幾成，與加上數字範圍會不會失去信任
 46|2026-12-10-infographic-countable-probability|"把機率畫成可以數的東西：圖示陣列、quantile dotplot、HOPs 與降雨機率"
+47|2026-12-10-infographic-gigerenzer-risk-savvy|「一百人裡八人」真的比百分比好懂嗎：Gigerenzer《Risk Savvy》的自然頻率、圖示陣列與重做爭議
 48|2026-12-10-infographic-hurricane-cone-typhoon|颶風錐與颱風潛勢圖：二十年被讀錯的官方圖
 49|2026-12-10-infographic-our-world-in-data|"Our World in Data：每張圖是一份 JSON 設定加一張資料表，以及 2026 年程式碼為什麼不再開源"
 50|2026-12-10-infographic-boxes-lines-arrows|框、線、箭頭不是裝飾：箭頭讀成運作、框讀成同一組，線上要寫字，什麼時候拆成兩張
 51|2026-12-10-infographic-christiansen-science-graphics|畫科學解說圖之前，先問給誰看、為了什麼：Christiansen《Building Science Graphics》第 3 章的赤字模型、四個框架與圖表摘要研究
 52|2026-12-10-infographic-larkin-simon-diagrams|圖什麼時候比文字省力：Larkin & Simon 1987〈Why a Diagram is (Sometimes) Worth Ten Thousand Words〉、後來的實驗與反證
+53|2026-12-10-infographic-tversky-mind-in-motion|空間就是意義：Tversky《Mind in Motion》的框、線、箭頭，與後來的實驗和反證
+54|2026-12-10-infographic-meirelles-design-for-information|資料結構怎麼挑圖：Meirelles《Design for Information》的六類結構、圖解小示意圖與書評的批評
+55|2026-12-10-infographic-lima-trees-networks|樹狀圖與網路圖的歷史怎麼看：Lima《Visual Complexity》與《The Book of Trees》兩本圖錄、從樹到網路的主張，與書評的批評
+56|2026-12-10-infographic-roam-back-of-napkin|六種問題配六種圖，餐巾紙圖解法可靠嗎：Dan Roam《The Back of the Napkin》的 6×6 與 SQVID
 57|2026-12-10-infographic-snow-cholera-challenger|「一張圖救了倫敦」是真的嗎：Snow 霍亂地圖、挑戰者號散佈圖，與圖在決策裡真正的位置
+58|2026-12-10-infographic-tufte-visual-explanations|把因果畫出來是一回事，拿對資料是另一回事：Tufte《Visual Explanations》的動詞圖、Snow 與挑戰者號兩章，和當年工程師的反駁
 59|2026-12-10-infographic-icons-pictographs|裝飾不是原罪：插畫放旁邊、長條不改形、圖示當資料單位
 60|2026-12-10-infographic-bateman-useful-junk|裝飾圖表比較好記嗎：Bateman 2010〈Useful Junk?〉的 20 人實驗、Few 的批評與四次重做
 61|2026-12-10-infographic-neurath-isotype|象形圖為什麼是一排小人：Neurath《International Picture Language》的規則、transformer 的工作，與 IZOSTAT 和民國統計圖
 62|2026-12-10-infographic-icon-comprehension|圖示看得懂嗎：辨識度、文字標籤與理解度測試
 63|2026-12-10-infographic-public-symbols|公共圖記號是誰發明、怎麼選出來的：1964 東京的說法、非常口的煙霧實驗、美國 DOT 符號與台灣 CNS 16282
 64|2026-12-10-infographic-illustration-metaphor|插畫、隱喻與主視覺：值不值得畫，要看畫的是什麼
+65|2026-12-10-infographic-mccandless-information-beautiful|漂亮的資訊圖換到了什麼：McCandless《Information is Beautiful》與設計界的批評
 66|2026-12-10-infographic-dear-data|《Dear Data》想反對什麼：一年 104 張手繪資料明信片、Data Humanism，與「讓人有感」的圖怎麼驗收
 67|2026-12-10-infographic-data-sketches|Data Sketches 怎麼把一張圖從資料做到成品：Bremer 與 Wu 的 24 個專案、先摸資料再畫草圖，與每一步的取捨紀錄
 68|2026-12-10-infographic-taiwan-2020-pandemic-graphics|總柴與口罩地圖有效嗎：2020 年台灣防疫圖卡的讚數、分享數、搶購量與理解，各有什麼證據
@@ -50,20 +72,28 @@
 71|2026-12-10-infographic-nutrition-front-of-pack|營養標示改版後，消費者比較懂嗎：1994 年 Nutrition Facts、包裝正面標示，與超市裡只剩 1/17 的效果
 72|2026-12-10-infographic-lab-reports-boarding-passes|檢驗報告與登機證怎麼畫：得獎重設計沒測過，數線加參考點有三個實驗
 73|2026-12-10-infographic-explainer-panels|懶人包與多格畫面怎麼排：說故事的證據、起承轉合、每格只變一件事與跨格一致
+74|2026-12-10-infographic-wurman-information-anxiety|資訊只有五種排法嗎：Wurman《資訊焦慮》的 LATCH、五頂帽架與懶人包的主軸
 75|2026-12-10-infographic-segel-heer-narrative|資料故事選哪種結構：Segel & Heer 2010 的七種類型、馬丁尼杯，以及後來哪些有實驗支持
+76|2026-12-10-infographic-mccloud-understanding-comics|格與格之間怎麼跳：McCloud《Understanding Comics》的六種格間轉換、無限畫布與資料漫畫
 77|2026-12-10-infographic-taiwan-2014-explainers|「懶人包」怎麼變成政治文體：2014 服貿懶人包的來源、兩方版本，與讀者點名的三個缺口
 78|2026-12-10-infographic-simpleinfo-shasha77|"從懶人包到日更影片：簡訊設計與志祺七七的六個問題和兩個檢查點"
 79|2026-12-10-infographic-scroll-click-static|捲動、點擊，還是一張靜態圖：五個實驗的理解結果、讀者不點也不捲到底，與三選一的判斷
 80|2026-12-10-infographic-the-pudding|"The Pudding 怎麼選題：投稿頁的五個問題、做到一半就放下的流程，與「不收 AI agent 投稿」那一句"
 81|2026-12-10-infographic-explainer-video-frames|解說影片的畫面怎麼做：畫面字只放關鍵字、動畫只給變化、每段講一件事
+82|2026-12-10-infographic-mayer-multimedia-learning|解說畫面的原則哪幾條站得住：Mayer《Multimedia Learning》的 15 條清單、modality 重做與獨立統合分析
 83|2026-12-10-infographic-explainer-video-classics|解說影片好看就學得到嗎：Powers of Ten、RSA 白板動畫、Khan 手寫與 Veritasium 先講錯再更正
+84|2026-12-10-infographic-sato-new-wakari-kata|留一步讓觀眾自己看懂：佐藤雅彦《新しい分かり方》、ピタゴラスイッチ與 0655 的「分かり方」設計
 85|2026-12-10-infographic-rosling-bubbles|Rosling 的動畫氣泡圖，觀眾看懂了嗎：TED 2006 演講、Robertson 2008 實驗與 2025 年資料影片重測
+86|2026-12-10-infographic-rosling-factfulness|世界變好靠的是哪些指標：Rosling《Factfulness》的十個本能、四級收入與批評
 87|2026-12-10-infographic-kurzgesagt|"Kurzgesagt 怎麼查核一支科學動畫：畫面上的三個查核點、公開更正，與一次讓 AI 做研究的測試"
 88|2026-12-10-infographic-3blue1brown-manim|"3Blue1Brown 怎麼用程式畫動畫：manim、可重跑的場景、CLAUDE.md 與 agent 的版面問題"
 89|2026-12-10-infographic-mobile-cjk-type|手機與中文版面的圖怎麼改：用視角換算字級、先刪再縮、標點禁則與從右往左讀的時間軸
 90|2026-12-10-infographic-lupton-thinking-with-type|西文排版規則搬到中文長圖，哪些要改：Lupton《Thinking with Type》的字、文字、網格，對照 Bringhurst 與 clreq
 91|2026-12-10-infographic-road-sign-typefaces|路標換字體會比較好讀嗎：英國 Transport 的跑道實驗，與美國 Clearview 的核准、撤銷、恢復和終止
+92|2026-12-10-infographic-font-walk-next|內文先求好讀，標題才挑表情：柯志杰、蘇煒翔《字型散步 Next》怎麼選中文字型
+93|2026-12-10-infographic-japan-zukai-books|日本怎麼把圖解教成「型」：木村博之的資訊圖表、櫻田潤的製作指南與「丸と線」教法
 94|2026-12-10-infographic-relab|"RE:LAB 怎麼做資訊圖表與懶人包：五個設計法則、懶人包六步、八大圖表功能，與轉向互動測驗"
+95|2026-12-10-infographic-relab-infographic-book|RE:LAB 怎麼教一般人做一張資訊圖表：《人人都能上手的資訊圖表設計術》的五個法則、六步流程與《臺灣數據百閱》
 96|2026-12-10-infographic-twreporter|"《報導者》的得獎資訊圖表怎麼做：四個人、一個多月，最花時間的是整理資料"
 97|2026-12-10-infographic-scmp-graphics|"SCMP 圖表組怎麼排流程：研究有時占一半時間、先畫草圖給記者看、手繪插畫與發布前測試"
 98|2026-12-10-infographic-studio-newsroom-workflow|工作室與編輯部怎麼做一張圖：九個團隊的流程並排，誰看過才發布、樣板還是從零做、時間花在哪
@@ -73,6 +103,7 @@
 102|2026-12-10-infographic-mackinlay-apt|把選圖準則寫成程式：Mackinlay 1986 APT 的表達力、有效性，與一張沒驗證過的排名
 103|2026-12-10-infographic-ai-infographic-errors|AI 畫的資訊圖錯在哪：寫程式會選錯欄位、直接生圖會寫錯字，資料、文字、裝飾各交給誰
 104|2026-12-10-infographic-design-tool-ai|設計工具的 AI 改了什麼：Figma、Canva、Flourish、Datawrapper，與 agent 出圖的三條路
+105|2026-12-10-infographic-yau-visualize-this|從資料到成品圖的工作流程：Yau《Visualize This》2 版的工具選擇、2024 年改版，與哪些步驟能交給 agent
 106|2026-12-10-infographic-datawrapper-flourish|"Datawrapper 與 Flourish：圖表規則怎麼變成工具預設值，被收購後又變了什麼"
 107|2026-12-10-infographic-ai-design-sameness|為什麼 AI 做的設計都長一樣：機率最高的中心、會過期的反模式清單，與讓人來挑
 108|2026-12-10-infographic-disappearing-graphics-teams|"消失的圖表團隊（2021–2026）：得獎團隊被裁、停更、改授權之後，判斷落在誰身上"
