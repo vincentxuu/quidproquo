@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-21",
+  "signals": 3,
+  "referenceItems": 227,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "the-ai-daily-in",
+        "ithome-ai"
+      ],
+      "title": "Apple and Micron",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-ai-coworker-is-getting-faster"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "latent-ainews"
+      ],
+      "title": "Gemini Live Duplex",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-ai-coworker-is-getting-faster"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "middle-east-ai"
+      ],
+      "title": "Faraday Future",
+      "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-ai-coworker-is-getting-faster"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI 披露 ChatGPT 新回答系统优化：借助 Codex 降低 CPU 开销",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+      "url": "https://thenewstack.io/bun-javascript-aot-compiler/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
+      "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+      "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+      "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+      "url": "https://www.fastcompany.com/91659687/chan-zuckerberg-biohub"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "the-ai-daily-in"
+      ],
+      "title": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)",
+      "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?accessToken=zwAAAaKSN6_mkc9WV8GGE5dHitOaVobQnqDsvw.MEQCIBSFnrflhOIgmyrVQIqiRPAgWLw4XtrTXhC89HxxowfIAiBovde2lXn1CVwXEpgatyMSoB550OU3BieW0ISwUSVCMQ&sharetype=gift&token=76616871-6eed-4a81-98ed-8667ff2c3400"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+      "url": "https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios)",
+      "url": "https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech)",
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Tech companies are using terms of service to block independent AI tests",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "AICon 2026 Beijing Edition Concludes: Nearly 90 Speakers Explore Large-Scale AI Agent Deployment and Engineering Boundaries",
+      "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Working people share their experience: Who understands me better — WorkBuddy, Qwen Office, or DouBao Work?",
+      "url": "https://www.tmtpost.com/8246734.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Interview with Bai Yuli of Bounty Stone: From Momenta and NIO to embodied intelligence, a decade-long journey of AI Infra | Physical AI 50",
+      "url": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Beijing's First Artificial Intelligence Security Industry Park Opens in Chaoyang",
+      "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "What Is the Most Valuable Resource When AI Is No Longer Scarce?",
+      "url": "https://www.tmtpost.com/8247069.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "The Horizon selling compute power is now reflecting on the worship of compute power",
+      "url": "https://www.tmtpost.com/8246814.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Why does DeepSeek retain cache for 72 hours? Liang Wenfeng: Workers also deserve weekends",
+      "url": "https://www.tmtpost.com/8246901.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Say goodbye to billing by tokens, AI business shifts to result-based deals",
+      "url": "https://www.tmtpost.com/8246993.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Discussing the Next Step in Full-Vehicle Intelligence, Exploring New Frontiers in Physical AI — The 2nd Horizon Technology Ecosystem Conference Successfully Concludes",
+      "url": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "\"Distracted\" Zeng Yuchun: Building another trillion-dollar empire beyond batteries",
+      "url": "https://www.tmtpost.com/8246981.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "As Large Models Grow More Competitive, PI Costs Rise: π₁ Upgrades VLA, Secures $1.5B in Funding, Crowned the \"Pure Brain\" of Embodiment",
+      "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "OpenAI Claims to Have Solved BSD Rank Conjecture, Millennium Prize Problems May Soon Be Fully Covered by AI",
+      "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+  ],
+  "noHits": [
+    "sig-001"
+  ],
+  "regionItems": {
+    "us": 42,
+    "china": 54,
+    "middle-east": 3,
+    "europe": 20,
+    "japan": 6,
+    "india": 45,
+    "korea": 8,
+    "taiwan": 7,
+    "global": 42
+  },
+  "regionMatchedItems": {
+    "us": 9,
+    "china": 6,
+    "india": 6,
+    "global": 1
+  },
+  "regionCoveredSignals": {
+    "global": 1,
+    "us": 1
+  }
+}

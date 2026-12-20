@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T19:50:00Z",
+  "routineId": "J",
+  "signalCount": 3,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Meta backs down, allows rival AI agent back on WhatsApp in Israel",
+      "source": "ynetnews",
+      "sourceUrl": "https://www.ynetnews.com/tech-and-digital/article/hkj8ydh11qx",
+      "publishedDate": "2026-12-20",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "據 Globes 報導，Meta 通知以色列競爭管理局，將讓第三方 AI agent Instinct 恢復在 WhatsApp 以色列的運作；雙方預計向競爭法庭提交聯合通知並延長禁制令一年。Meta 先前封鎖第三方 agent、同時推出自家 Muse，歐盟與英國也有類似監管行動。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "calcalistech"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "AI should serve interests of all humanity: China Daily editorial (WAICO first council plenary)",
+      "source": "china-daily",
+      "sourceUrl": "https://global.chinadaily.com.cn/a/202612/20/WS6b27c3dce4b03ebf851a3664.html",
+      "publishedDate": "2026-12-20",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "中國主導、總部在上海的世界人工智慧合作組織（WAICO）於 12 月 19 日召開理事會首次全會，通過內部規章並任命首任秘書長。王毅提出協助成員國部署主權大模型、建資料集與開源生態；社論未提資金額度與出資條件。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-003",
+      "title": "AI Agents Enter 'Chicken Game' as Big Tech Gives Service Away Free",
+      "source": "seoul-economic-daily",
+      "sourceUrl": "https://en.sedaily.com/business/2026/12/20/ai-agents-enter-chicken-game-as-big-tech-gives-service-away",
+      "publishedDate": "2026-12-20",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "meta",
+        "naver"
+      ],
+      "section": "A1",
+      "ring": 3,
+      "summary": "南韓 AI agent 市場進入免費搶用戶戰：Meta 12 月 10 日在韓推出 Muse 並以邀請送額度，Google 免費提供 Gemini agent，SKT、Kakao、KT 12 月 15 日經政府「AI for All」計畫免費推出服務。新創 Pickle 日活用戶 12 月 17 日達約 168 萬（一個月前約 30 萬，WiseApp 數據）。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    }
+  ]
+}

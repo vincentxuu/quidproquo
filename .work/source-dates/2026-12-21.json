@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "checkedAt": "2026-12-20T19:35:50.912Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Meta backs down, allows rival AI agent back on WhatsApp in Israel",
+      "sourceUrl": "https://www.ynetnews.com/tech-and-digital/article/hkj8ydh11qx",
+      "publishedDate": "2026-12-20",
+      "status": "ok",
+      "detail": "2026-12-20（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "AI should serve interests of all humanity: China Daily editorial (WAICO first council plenary)",
+      "sourceUrl": "https://global.chinadaily.com.cn/a/202612/20/WS6b27c3dce4b03ebf851a3664.html",
+      "publishedDate": "2026-12-20",
+      "status": "ok",
+      "detail": "2026-12-20（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "AI Agents Enter 'Chicken Game' as Big Tech Gives Service Away Free",
+      "sourceUrl": "https://en.sedaily.com/business/2026/12/20/ai-agents-enter-chicken-game-as-big-tech-gives-service-away",
+      "publishedDate": "2026-12-20",
+      "status": "ok",
+      "detail": "2026-12-20（json-ld）"
+    }
+  ]
+}
