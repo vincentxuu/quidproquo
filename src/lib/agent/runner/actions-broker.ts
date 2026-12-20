@@ -80,7 +80,9 @@ export async function runBrokeredModel(
   const { apiKeys, keyLists } = await resolveProviderKeySets(env.DB)
   const plan = planModelRequests(request.toolDefs, request.systemTexts)
   const failover = { ...request.failover }
-  const messages = [...request.systemTexts.map((text) => new SystemMessage(text)), ...toModelMessages(session.id, request.messages, plan)]
+  // One system message: Gemini rejects a second one, which silently took it out of the failover route.
+  const system = request.systemTexts.length > 0 ? [new SystemMessage(request.systemTexts.join('\n\n'))] : []
+  const messages = [...system, ...toModelMessages(session.id, request.messages, plan)]
   const result = await invokeModelWithTools(resolveModelConfig(session.model ?? undefined), apiKeys, keyLists, messages, plan.wireToolDefs, failover, session.id)
   if (result.usage && result.answeredBy) result.usage.costUsd = await estimateGoCost(result.answeredBy, result.usage)
   const tokens = (result.usage?.inputTokens ?? 0) + (result.usage?.outputTokens ?? 0)

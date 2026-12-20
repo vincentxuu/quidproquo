@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
-const mocks = vi.hoisted(() => ({ callTool: vi.fn(), servers: [] as unknown[] }))
+const mocks = vi.hoisted(() => ({ callTool: vi.fn(), invoke: vi.fn(), servers: [] as unknown[] }))
 vi.mock('../../retrieval/provider-key-store', async (original) => ({
   ...(await original<typeof import('../../retrieval/provider-key-store')>()),
   resolveProviderKeySets: async () => ({ apiKeys: { GROUNDLANE_AUTH_TOKEN: 'secret-token' }, keyLists: {} }),
@@ -14,8 +14,13 @@ vi.mock('../../mcp-proxy/registry', async (original) => ({
   loadServers: async () => mocks.servers,
 }))
 
+vi.mock('../model-request', async (original) => ({
+  ...(await original<typeof import('../model-request')>()),
+  invokeModelWithTools: mocks.invoke,
+}))
+
 import type { Env } from '../../config/env'
-import { callBrokeredMcpTool, keepAliveJson, listBrokeredMcpTools, parseRunnerMcpRequest, parseRunnerModelRequest } from './actions-broker'
+import { callBrokeredMcpTool, keepAliveJson, listBrokeredMcpTools, parseRunnerMcpRequest, parseRunnerModelRequest, runBrokeredModel } from './actions-broker'
 
 const env = {} as Env
 mocks.servers = [{
@@ -40,6 +45,17 @@ describe('brokered MCP tools', () => {
     expect(await callBrokeredMcpTool(env, { tool: 'mcp__groundlane__corpus_delete', input: {} })).toContain('not available')
     expect(await callBrokeredMcpTool(env, { tool: 'mcp__groundlane__web_fetch', input: {} })).toContain('not available')
     expect(mocks.callTool).not.toHaveBeenCalled()
+  })
+})
+
+describe('brokered model calls', () => {
+  it('sends a single system message, which Gemini requires', async () => {
+    mocks.invoke.mockResolvedValue({ content: 'ok', stopReason: 'stop' })
+    await runBrokeredModel(env, { id: 's1', model: 'opencode-go:hy4-flash' }, {
+      messages: [{ role: 'user', content: 'hi' }], toolDefs: [], systemTexts: ['a', 'b'], failover: { routeIndex: 0, keyIndex: 0 },
+    })
+    const messages = mocks.invoke.mock.calls[0][3] as Array<{ getType(): string; content: string }>
+    expect(messages.map((m) => [m.getType(), m.content])).toEqual([['system', 'a\n\nb'], ['human', 'hi']])
   })
 })
 
