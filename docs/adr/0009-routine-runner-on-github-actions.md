@@ -13,6 +13,7 @@
 - **模型與 MCP**：runner 把對話送到 `…/model`、工具呼叫送到 `…/mcp`，由 Worker 加上金鑰代打（`actions-broker.ts`）。模型取自 session，runner 不能指定；MCP 只提供白名單內且不需核准的工具。等待時 Worker 持續送空白字元，避免連線閒置被切斷。
 - **觸發**：預設用 GitHub App 的 installation token，App 需要本 repo 的 Actions: Read and write。設了 `ROUTINE_RUNNER_GITHUB_TOKEN` 就優先用它。
 - **GitHub repo secrets**：一把都不用設。
+- **flag**：`AGENT_ROUTINE_RUNNER_ACTIONS` 於 2026-12-20 改為 `true`。要退回 sandbox 就改回 `false` 再部署。
 - **剩下的風險**：agent 的 shell 仍與 runner 同一台 VM，被誘導時可能取得這次執行的 runner token，或替同時在跑的其他 session 換 token，在期限內消耗模型額度、寫入執行紀錄；拿不到供應商金鑰。
 
 ## 背景
