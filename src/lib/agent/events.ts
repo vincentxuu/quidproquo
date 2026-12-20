@@ -22,6 +22,9 @@ export interface AssistantEvent {
   content: string
   stopReason: string
   toolCalls?: ToolCallRef[]
+  /** `provider:model` that answered, which differs from the configured one after a failover. */
+  model?: string
+  usage?: { inputTokens: number; outputTokens: number }
 }
 
 export interface ToolCallRef {

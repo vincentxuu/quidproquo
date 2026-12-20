@@ -61,7 +61,11 @@ export type LoopDeps = {
     toolCalls?: Array<{ id: string; name: string; input: unknown }>
     stopReason: string
     providerMetadata?: Record<string, unknown>
+    answeredBy?: string
+    usage?: { inputTokens: number; outputTokens: number }
   }>
+  /** Called when the model answers without a tool call; a returned text is sent as the next user message and the loop goes on. */
+  onStop?: (reply: { content: string; stopReason: string }) => Promise<string | undefined>
   syscall: (name: string, input: unknown) => Promise<unknown>
   persistMessage: (msg: LoopMessage) => Promise<void>
   persistEvent: (type: string, payload: unknown) => Promise<void>
@@ -209,12 +213,20 @@ export async function runLoop(
       content: res.content,
       stopReason: res.stopReason,
       toolCalls: res.toolCalls?.map((tc) => ({ id: tc.id, name: tc.name, input: tc.input })),
+      ...(res.answeredBy ? { model: res.answeredBy } : {}),
+      ...(res.usage ? { usage: res.usage } : {}),
     }
     await writeEventToD1(deps, assistantEvent)
     deps.broadcast?.({ type: 'assistant', content: res.content, turn: state.turnCount })
 
     if (!res.toolCalls || res.toolCalls.length === 0 || res.stopReason !== 'tool_use') {
-      break
+      const followUp = await deps.onStop?.({ content: res.content, stopReason: res.stopReason })
+      if (!followUp) break
+      const userMsg: LoopMessage = { role: 'user', content: followUp }
+      state.messages.push(userMsg)
+      await deps.persistMessage(userMsg)
+      await writeEventToD1(deps, { type: 'user', content: followUp })
+      continue
     }
 
     for (const tc of res.toolCalls) {

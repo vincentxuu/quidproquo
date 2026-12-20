@@ -81,6 +81,13 @@ export async function runBrokeredModel(
   const failover = { ...request.failover }
   const messages = [...request.systemTexts.map((text) => new SystemMessage(text)), ...toModelMessages(session.id, request.messages, plan)]
   const result = await invokeModelWithTools(resolveModelConfig(session.model ?? undefined), apiKeys, keyLists, messages, plan.wireToolDefs, failover, session.id)
+  const tokens = (result.usage?.inputTokens ?? 0) + (result.usage?.outputTokens ?? 0)
+  if (tokens > 0) {
+    await env.DB.prepare('UPDATE agent_sessions SET total_tokens = total_tokens + ? WHERE id = ?')
+      .bind(tokens, session.id)
+      .run()
+      .catch((error: unknown) => console.warn(`[agent] ${session.id}: token count not saved`, error))
+  }
   return { result: withOriginalToolNames(result, plan), failover }
 }
 

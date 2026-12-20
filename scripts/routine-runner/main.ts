@@ -27,6 +27,7 @@ import {
   WORKSPACE_TOOL_DEFS,
   scrubEnv,
 } from '../../src/lib/agent/runner/actions-tools'
+import { COMPLETION_SYSTEM_NOTE, decideStop } from '../../src/lib/agent/runner/actions-completion'
 import { LocalRunnerHandle, runCommand } from './local-runner'
 
 interface Bootstrap {
@@ -128,6 +129,12 @@ async function git(workspace: string, args: string[], env: Record<string, string
   return runCommand(['git', '-C', workspace, ...args], { cwd: workspace, env, timeoutMs: 5 * 60 * 1000 })
 }
 
+async function hasChanges(workspace: string, baseCommit: string | undefined): Promise<boolean> {
+  const status = await git(workspace, ['status', '--porcelain'])
+  if (status.stdout.trim()) return true
+  return (await git(workspace, ['rev-parse', 'HEAD'])).stdout.trim() !== baseCommit
+}
+
 function redact(text: string): string {
   return text.replace(/\/\/[^/@\s]+@/g, '//***@').replace(/(AUTHORIZATION: basic )\S+/gi, '$1***').trim().slice(0, 500)
 }
@@ -150,7 +157,7 @@ async function run(): Promise<number> {
     const mcpToolNames = new Set(session.mcpToolDefs.map((def) => def.function.name))
     const toolDefs = [...WORKSPACE_TOOL_DEFS, ...session.mcpToolDefs]
     const repoContext = await buildRepoContext(runner, session.repo ?? '')
-    const systemTexts = [repoContext, ACTIONS_RUNNER_SYSTEM_NOTE]
+    const systemTexts = [repoContext, ACTIONS_RUNNER_SYSTEM_NOTE, COMPLETION_SYSTEM_NOTE]
     const requestPlan = planModelRequests(toolDefs, systemTexts)
     let failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
 
@@ -163,6 +170,8 @@ async function run(): Promise<number> {
       tools: toolDefs.map((d) => d.function.name),
     })
 
+    let nudges = 0
+    let incomplete: string | undefined
     const userMsg: LoopMessage = { role: 'user', content: session.instruction }
     const state: LoopState = await runLoop([userMsg], {
       sessionId: cfg.sessionId,
@@ -180,6 +189,15 @@ async function run(): Promise<number> {
           throw new Error(`model error: ${e instanceof Error ? e.message : String(e)}`)
         }
       },
+      onStop: async ({ content, stopReason }) => {
+        const decision = decideStop({ content, stopReason, nudges, hasChanges: await hasChanges(cfg.workspace, outcome.baseCommit) })
+        if (decision.action === 'continue') {
+          nudges++
+          return decision.message
+        }
+        if (decision.action === 'fail') incomplete = decision.error
+        return undefined
+      },
       // The loop runs Bash/Read/Write/Glob/Grep on `runner`; everything else lands here.
       syscall: async (name, input) => {
         const args = (input ?? {}) as Record<string, unknown>
@@ -196,6 +214,9 @@ async function run(): Promise<number> {
     if (state.hitMaxTurns) {
       outcome.status = 'failed'
       outcome.error = `Max turns reached (${state.turnCount})`
+    } else if (incomplete) {
+      outcome.status = 'failed'
+      outcome.error = incomplete
     } else {
       outcome.status = 'done'
       delete outcome.error
