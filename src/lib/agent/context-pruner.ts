@@ -116,3 +116,47 @@ export function pruneOldToolResults<T extends PrunableMessage>(
 
   return { messages: cleared > 0 ? result : messages, cleared, estimatedTokens: total }
 }
+
+export interface HistoryPrunerLimits {
+  /** Clear older tool results once the history passes this many estimated tokens. */
+  triggerTokens: number
+  /** How far down one clearing goes; the gap to `triggerTokens` is the room until the next one. */
+  targetTokens: number
+  /** Assistant turns at the end of the history whose tool results are left alone. */
+  keepRecentTurns: number
+}
+
+/**
+ * Limits for routine runs. Replaying two recorded runs (2026-12-20), 80k/40k cut uncached input
+ * by 73% on the long one; lower triggers cleared more often and cost more again.
+ */
+export const ROUTINE_HISTORY_LIMITS: HistoryPrunerLimits = { triggerTokens: 80_000, targetTokens: 40_000, keepRecentTurns: 3 }
+
+/**
+ * Pruner for one run whose history only grows. Providers cache a request by its unchanged
+ * prefix, and `pruneOldToolResults` alone clears a little more on nearly every turn once the
+ * budget is reached, which breaks that prefix each time. This one clears a whole batch down to
+ * `targetTokens`, then repeats exactly the same clearing until `triggerTokens` is passed again.
+ */
+export function createHistoryPruner<T extends PrunableMessage>(limits: HistoryPrunerLimits): (messages: T[]) => T[] {
+  const placeholders = new Map<number, string>()
+  return (messages) => {
+    const current = placeholders.size === 0
+      ? messages
+      : messages.map((message, index) => {
+          const content = placeholders.get(index)
+          return content === undefined ? message : { ...message, content }
+        })
+    const total = current.reduce((sum, message) => sum + messageTokens(message), 0)
+    if (total <= limits.triggerTokens) return current
+
+    const turns = current.flatMap((message, index) => (message.role === 'assistant' ? [index] : []))
+    const protectedStart = turns.at(-Math.max(1, limits.keepRecentTurns)) ?? 0
+    const recentTokens = current.slice(protectedStart).reduce((sum, message) => sum + messageTokens(message), 0)
+    const older = pruneOldToolResults(current.slice(0, protectedStart), limits.targetTokens - recentTokens)
+    older.messages.forEach((message, index) => {
+      if (message !== current[index]) placeholders.set(index, message.content)
+    })
+    return [...older.messages, ...current.slice(protectedStart)]
+  }
+}

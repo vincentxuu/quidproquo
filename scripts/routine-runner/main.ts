@@ -13,7 +13,7 @@ import { runLoop, type LoopMessage, type LoopState } from '../../src/lib/agent/d
 import type { SessionEvent } from '../../src/lib/agent/events'
 import { buildRepoContext } from '../../src/lib/agent/repo-context'
 import { planModelRequests, type LangChainToolDef, type ModelFailover } from '../../src/lib/agent/model-request'
-import { pruneOldToolResults } from '../../src/lib/agent/context-pruner'
+import { createHistoryPruner, ROUTINE_HISTORY_LIMITS } from '../../src/lib/agent/context-pruner'
 import type { RunnerModelRequest, RunnerModelResponse } from '../../src/lib/agent/runner/actions-broker'
 import { runnerAudience } from '../../src/lib/agent/runner/github-oidc'
 import {
@@ -178,6 +178,11 @@ async function run(): Promise<number> {
     const repoContext = await buildRepoContext(runner, session.repo ?? '')
     const systemTexts = [repoContext, ACTIONS_RUNNER_SYSTEM_NOTE, COMPLETION_SYSTEM_NOTE]
     const requestPlan = planModelRequests(toolDefs, systemTexts)
+    // Cleared in batches so the provider's prompt cache keeps matching between turns.
+    const pruneHistory = createHistoryPruner<LoopMessage>({
+      ...ROUTINE_HISTORY_LIMITS,
+      triggerTokens: Math.min(ROUTINE_HISTORY_LIMITS.triggerTokens, requestPlan.historyBudget),
+    })
     let failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
 
     const emit = (event: SessionEvent) => api.append([{ kind: 'event', event }]).then(() => undefined)
@@ -199,8 +204,7 @@ async function run(): Promise<number> {
       emitSessionEvent: emit,
       modelInvoke: async (msgs) => {
         try {
-          // Pruned here so a long run does not upload history the Worker would drop anyway.
-          const { messages } = pruneOldToolResults(msgs, requestPlan.historyBudget)
+          const messages = pruneHistory(msgs)
           const reply = await api.model({ messages, toolDefs, systemTexts, failover })
           failover = reply.failover
           return reply.result
