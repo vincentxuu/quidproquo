@@ -27,15 +27,15 @@ export async function finishActionsRun(
   if (!update.meta?.changes) return false
 
   await recordRoutineRunStatus(env.DB, sessionId, status).catch(() => {})
-  const row = await env.DB.prepare('SELECT total_tokens FROM agent_sessions WHERE id = ?')
+  const row = await env.DB.prepare('SELECT total_tokens, total_cost_usd FROM agent_sessions WHERE id = ?')
     .bind(sessionId)
-    .first<{ total_tokens: number | null }>()
+    .first<{ total_tokens: number | null; total_cost_usd: number | null }>()
     .catch(() => null)
   const resultEvent: SessionEvent = {
     type: 'result',
     content: status === 'done' ? 'Session complete' : `Session failed: ${detail ?? 'unknown error'}`,
     totalTokens: row?.total_tokens ?? 0,
-    totalCostUsd: 0,
+    totalCostUsd: row?.total_cost_usd ?? 0,
   }
   await appendSessionEvent(env.DB, sessionId, resultEvent, env.SESSION).catch(() => {})
   await dispatchRoutineNotification(env.DB, env, sessionId)

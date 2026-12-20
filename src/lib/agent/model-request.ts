@@ -153,17 +153,30 @@ export function withOriginalToolNames(result: ModelInvokeResult, plan: ModelRequ
   return { ...result, toolCalls: result.toolCalls.map((tc) => ({ ...tc, name: plan.toolNames.decode(tc.name) })) }
 }
 
+export interface ModelUsage {
+  inputTokens: number
+  outputTokens: number
+  /** Part of `inputTokens` served from the provider's cache. */
+  cacheReadTokens?: number
+  /** Estimate from the provider's public price list; absent when the price is unknown. */
+  costUsd?: number
+}
+
 /** Room for one turn to write a whole article; at 4096 a long Write call was cut and lost. */
-const AGENT_MAX_OUTPUT_TOKENS = 16_384
+const AGENT_MAX_OUTPUT_TOKENS = 32_000
+/** These last-resort models have a 131k window: the 100k input budget plus 32k would not fit. */
+const SMALL_WINDOW_MAX_OUTPUT_TOKENS: Partial<Record<ModelProvider, number>> = { runcrate: 16_384, cloudflare: 16_384 }
 
 export interface ModelInvokeResult {
   content: string
   toolCalls?: ToolCallResult[]
-  /** `tool_use`, `stop`, or `length` when the reply was cut at the output limit. */
+  /** `tool_use`, `stop`, or `length` when the reply was cut at the output limit; its tool calls must not run. */
   stopReason: string
   /** `provider:model` that answered. */
   answeredBy?: string
-  usage?: { inputTokens: number; outputTokens: number }
+  /** Model name the provider put in its response; it can differ from the one requested. */
+  responseModel?: string
+  usage?: ModelUsage
   providerMetadata?: Record<string, unknown>
 }
 
@@ -218,7 +231,7 @@ async function invokeRoute(
   toolDefs: LangChainToolDef[],
   sessionId?: string,
 ): Promise<ModelInvokeResult> {
-  const rawModel = createRawModel(AGENT_MAX_OUTPUT_TOKENS, { route: { ...route, fallback: false }, apiKeys, sessionId })
+  const rawModel = createRawModel(SMALL_WINDOW_MAX_OUTPUT_TOKENS[route.provider] ?? AGENT_MAX_OUTPUT_TOKENS, { route: { ...route, fallback: false }, apiKeys, sessionId })
 
   let model = rawModel
   if (toolDefs.length > 0 && typeof rawModel.bindTools === 'function') {
@@ -234,8 +247,15 @@ async function invokeRoute(
   const providerMetadata = extra && Object.keys(extra).length > 0 ? (extra as Record<string, unknown>) : undefined
   const answeredBy = `${route.provider}:${route.model}`
   const usage = aiMsg.usage_metadata
-    ? { inputTokens: aiMsg.usage_metadata.input_tokens, outputTokens: aiMsg.usage_metadata.output_tokens }
+    ? {
+        inputTokens: aiMsg.usage_metadata.input_tokens,
+        outputTokens: aiMsg.usage_metadata.output_tokens,
+        cacheReadTokens: aiMsg.usage_metadata.input_token_details?.cache_read ?? 0,
+      }
     : undefined
+  const reportedModel = aiMsg.response_metadata?.model_name ?? aiMsg.response_metadata?.model
+  const responseModel = typeof reportedModel === 'string' ? reportedModel : undefined
+  const truncated = isTruncatedReply(aiMsg.response_metadata)
   const rawCalls = (aiMsg as unknown as { tool_calls?: Array<{ id?: string; name: string; args: Record<string, unknown> }> }).tool_calls
   if (rawCalls && rawCalls.length > 0) {
     return {
@@ -245,11 +265,12 @@ async function invokeRoute(
         name: tc.name,
         input: tc.args,
       })),
-      stopReason: 'tool_use',
+      stopReason: truncated ? 'length' : 'tool_use',
       providerMetadata,
       answeredBy,
+      responseModel,
       usage,
     }
   }
-  return { content, stopReason: isTruncatedReply(aiMsg.response_metadata) ? 'length' : 'stop', providerMetadata, answeredBy, usage }
+  return { content, stopReason: truncated ? 'length' : 'stop', providerMetadata, answeredBy, responseModel, usage }
 }

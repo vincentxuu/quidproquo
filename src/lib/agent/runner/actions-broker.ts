@@ -19,6 +19,7 @@ import {
 import { resolveProviderKeySets } from '../../retrieval/provider-key-store'
 import { discoverTools, getToolPermission, loadServers, mcpServerCredential } from '../../mcp-proxy/registry'
 import { callTool } from '../../mcp-proxy/client'
+import { estimateGoCost } from '../../model-routes/opencode-go-cost'
 import type { ParseResult } from './actions-protocol'
 import { mcpToolDefs } from './actions-tools'
 
@@ -79,12 +80,15 @@ export async function runBrokeredModel(
   const { apiKeys, keyLists } = await resolveProviderKeySets(env.DB)
   const plan = planModelRequests(request.toolDefs, request.systemTexts)
   const failover = { ...request.failover }
-  const messages = [...request.systemTexts.map((text) => new SystemMessage(text)), ...toModelMessages(session.id, request.messages, plan)]
+  // One system message: Gemini rejects a second one, which silently took it out of the failover route.
+  const system = request.systemTexts.length > 0 ? [new SystemMessage(request.systemTexts.join('\n\n'))] : []
+  const messages = [...system, ...toModelMessages(session.id, request.messages, plan)]
   const result = await invokeModelWithTools(resolveModelConfig(session.model ?? undefined), apiKeys, keyLists, messages, plan.wireToolDefs, failover, session.id)
+  if (result.usage && result.answeredBy) result.usage.costUsd = await estimateGoCost(result.answeredBy, result.usage)
   const tokens = (result.usage?.inputTokens ?? 0) + (result.usage?.outputTokens ?? 0)
   if (tokens > 0) {
-    await env.DB.prepare('UPDATE agent_sessions SET total_tokens = total_tokens + ? WHERE id = ?')
-      .bind(tokens, session.id)
+    await env.DB.prepare('UPDATE agent_sessions SET total_tokens = total_tokens + ?, total_cost_usd = total_cost_usd + ? WHERE id = ?')
+      .bind(tokens, result.usage?.costUsd ?? 0, session.id)
       .run()
       .catch((error: unknown) => console.warn(`[agent] ${session.id}: token count not saved`, error))
   }

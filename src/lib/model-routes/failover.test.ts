@@ -137,9 +137,9 @@ describe('callWithRouteFailover', () => {
 describe('model routes', () => {
   it('agent-tools keeps the verified order (Gemini first, Z.ai last)', () => {
     const route = getModelRoute('agent-tools')
-    expect(route[0]).toEqual({ provider: 'gemini', model: 'gemini-3.8-flash' })
+    expect(route[0]).toEqual({ provider: 'gemini', model: 'gemini-helium' })
     expect(route.at(-1)).toEqual({ provider: 'zai', model: 'glm-4.5-flash' })
-    expect(route).toHaveLength(11)
+    expect(route).toHaveLength(10)
   })
 
   it('puts the primary first and drops its duplicate from the route', () => {

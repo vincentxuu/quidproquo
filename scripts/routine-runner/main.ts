@@ -27,7 +27,7 @@ import {
   WORKSPACE_TOOL_DEFS,
   scrubEnv,
 } from '../../src/lib/agent/runner/actions-tools'
-import { COMPLETION_SYSTEM_NOTE, decideStop } from '../../src/lib/agent/runner/actions-completion'
+import { COMPLETION_SYSTEM_NOTE, decideStop, decideVerification } from '../../src/lib/agent/runner/actions-completion'
 import { LocalRunnerHandle, runCommand } from './local-runner'
 
 interface Bootstrap {
@@ -135,6 +135,25 @@ async function hasChanges(workspace: string, baseCommit: string | undefined): Pr
   return (await git(workspace, ['rev-parse', 'HEAD'])).stdout.trim() !== baseCommit
 }
 
+/** Runs the pre-commit checks on everything the run changed, committed or not. */
+async function verifyChanges(workspace: string, baseCommit: string | undefined, env: Record<string, string>) {
+  const mustGit = async (args: string[]) => {
+    const result = await git(workspace, args)
+    if (result.exitCode !== 0) throw new Error(`git ${args[0]} failed before verify: ${redact(result.stderr)}`)
+    return result.stdout.trim()
+  }
+  await mustGit(['add', '-A'])
+  const head = await mustGit(['rev-parse', 'HEAD'])
+  // `verify:staged` compares the index with HEAD, so HEAD moves to the base while it runs; files and index stay as they are.
+  if (baseCommit && head !== baseCommit) await mustGit(['reset', '--soft', baseCommit])
+  try {
+    const result = await runCommand(['pnpm', 'verify:staged'], { cwd: workspace, env })
+    return { exitCode: result.exitCode, output: `${result.stdout}\n${result.stderr}` }
+  } finally {
+    if (baseCommit && head !== baseCommit) await mustGit(['reset', '--soft', head])
+  }
+}
+
 function redact(text: string): string {
   return text.replace(/\/\/[^/@\s]+@/g, '//***@').replace(/(AUTHORIZATION: basic )\S+/gi, '$1***').trim().slice(0, 500)
 }
@@ -171,6 +190,7 @@ async function run(): Promise<number> {
     })
 
     let nudges = 0
+    let failedVerifications = 0
     let incomplete: string | undefined
     const userMsg: LoopMessage = { role: 'user', content: session.instruction }
     const state: LoopState = await runLoop([userMsg], {
@@ -190,7 +210,17 @@ async function run(): Promise<number> {
         }
       },
       onStop: async ({ content, stopReason }) => {
-        const decision = decideStop({ content, stopReason, nudges, hasChanges: await hasChanges(cfg.workspace, outcome.baseCommit) })
+        const changed = await hasChanges(cfg.workspace, outcome.baseCommit)
+        let decision = decideStop({ content, stopReason, nudges, hasChanges: changed })
+        if (decision.action === 'done' && changed) {
+          const check = await verifyChanges(cfg.workspace, outcome.baseCommit, childEnv)
+          console.log(`[routine-runner] verify ${check.exitCode === 0 ? 'passed' : 'failed'}`)
+          decision = decideVerification({ ...check, failures: failedVerifications })
+          if (decision.action === 'continue') {
+            failedVerifications++
+            return decision.message
+          }
+        }
         if (decision.action === 'continue') {
           nudges++
           return decision.message

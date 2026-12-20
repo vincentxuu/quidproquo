@@ -14,7 +14,8 @@
 - **觸發**：預設用 GitHub App 的 installation token，App 需要本 repo 的 Actions: Read and write。設了 `ROUTINE_RUNNER_GITHUB_TOKEN` 就優先用它。
 - **GitHub repo secrets**：一把都不用設。
 - **flag**：`AGENT_ROUTINE_RUNNER_ACTIONS` 於 2026-12-20 改為 `true`。要退回 sandbox 就改回 `false` 再部署。
-- **完成判定**：模型停下不等於做完。要有檔案變更並回覆 `ROUTINE_DONE`，或以 `NO_OUTPUT: <原因>` 說明沒有產出；否則 runner 最多提醒 4 次，仍未完成就標成失敗（`actions-completion.ts`）。每輪紀錄實際回答的模型與 token 用量。
+- **完成判定**：模型停下不等於做完。要有檔案變更並回覆 `ROUTINE_DONE`，或以 `NO_OUTPUT: <原因>` 說明沒有產出；否則 runner 最多提醒 4 次，仍未完成就標成失敗（`actions-completion.ts`）。每輪記錄實際回答的模型、token 用量與估算費用（OpenCode Go 公開價目，不含尖峰加成）。模型說完成後，runner 會對這次的全部改動（含模型自己 commit 的）跑 `pnpm verify:staged`，沒過就把錯誤退回去修，最多 4 次。這只擋格式、引用等可檢查的錯誤，擋不住事實錯誤。
+- **輸出截斷**：單次輸出上限 32K。被截斷的回覆，工具呼叫整批不執行，請模型重發；連續 3 次截斷就失敗。
 - **剩下的風險**：agent 的 shell 仍與 runner 同一台 VM，被誘導時可能取得這次執行的 runner token，或替同時在跑的其他 session 換 token，在期限內消耗模型額度、寫入執行紀錄；拿不到供應商金鑰。
 
 ## 背景
