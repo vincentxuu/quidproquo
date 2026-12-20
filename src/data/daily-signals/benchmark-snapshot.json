@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "swebench_verified_top5": [
     {
       "rank": 1,
@@ -177,5 +177,44 @@
       "model": "Claude Opus 5.5 (High)",
       "score": 1310
     }
-  ]
+  ],
+  "cursorbench_4_1_top5": [
+    {
+      "rank": 1,
+      "model": "GPT-6.3 Astra Max",
+      "org": "OpenAI",
+      "score": 67.7,
+      "effort": "Max"
+    },
+    {
+      "rank": 2,
+      "model": "Gemini 4 Neon (Extra High)",
+      "org": "Google",
+      "score": 65.4,
+      "effort": "Extra High"
+    },
+    {
+      "rank": 3,
+      "model": "GPT-6.2 Astra Max",
+      "org": "OpenAI",
+      "score": 65.2,
+      "effort": "Max"
+    },
+    {
+      "rank": 4,
+      "model": "GPT-6.3 Astra Extra High",
+      "org": "OpenAI",
+      "score": 64.4,
+      "effort": "Extra High"
+    },
+    {
+      "rank": 5,
+      "model": "Gemini 4 Neon (High)",
+      "org": "Google",
+      "score": 63.7,
+      "effort": "High"
+    }
+  ],
+  "cursorbench_4_1_date": "2026-12-20",
+  "cursorbench_4_1_source": "https://cursor.com/en-US/cursorbench (BenchLM benchlm.ai/benchmarks/cursorbench)"
 }
