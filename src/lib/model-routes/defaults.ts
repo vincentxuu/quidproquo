@@ -16,12 +16,12 @@ export type ModelRouteName = (typeof MODEL_ROUTE_NAMES)[number]
 // Backups for when the configured model is unavailable (rate limited, overloaded, out of
 // credit). Each provider's client already retries with backoff before giving up.
 // Grouped by model: the same model on another provider comes before a different model, so a
-// provider outage or quota does not also change how the run behaves. Gemini's free quota is
-// counted per model and only Google serves it free, so another Gemini model comes first.
-// All routes are free tiers with tool calling, tested on 2026-11-27.
+// provider outage or quota does not also change how the run behaves. Only Google serves
+// Gemini free, so it comes first.
+// All routes have free tiers with tool calling; the others were tested on 2026-11-27.
 const AGENT_TOOLS_ROUTE: readonly ModelRouteEntry[] = [
-  { provider: 'gemini', model: 'gemini-3.8-flash' },
-  { provider: 'gemini', model: 'gemini-3.5-flash-lite' },
+  // Gemini 4's high-volume model; Carbon and Neon have no free tier. Added 2026-12-20 at the owner's request, replacing the flash models.
+  { provider: 'gemini', model: 'gemini-helium' },
   { provider: 'nvidia', model: 'nvidia/nemotron-3-ultra-550b-a55b' },
   { provider: 'openrouter', model: 'nvidia/nemotron-3-ultra-550b-a55b:free' },
   { provider: 'nvidia', model: 'nvidia/nemotron-3.5-super-vl-120b-a12b' },
