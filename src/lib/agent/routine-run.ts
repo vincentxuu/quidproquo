@@ -1,8 +1,8 @@
 import type { Env } from '../config/env'
 import { createSessionManager } from './session-manager'
 import { appendSessionEvent, appendSessionMessage } from './session-log'
-import { ACTIONS_RUNNER_PROVIDER, actionsRunDeadline, shouldRunOnActions } from './runner/actions-protocol'
-import { dispatchRoutineWorkflow } from './runner/actions-dispatch'
+import { ACTIONS_RUNNER_PROVIDER, shouldRunOnActions } from './runner/actions-protocol'
+import { dispatchRoutineWorkflow, resolveDispatchToken } from './runner/actions-dispatch'
 
 export type WaitUntil = (promise: Promise<unknown>) => void
 
@@ -72,7 +72,7 @@ export async function startRoutineRun(
     .run()
 
   if (onActions) {
-    return { sessionId: session.id, run: startActionsRun(env, session.id, routine.id, session.created_at, instruction) }
+    return { sessionId: session.id, run: startActionsRun(env, session.id, routine.id, instruction) }
   }
 
   const stub = env.AGENT_SESSION_DO.get(env.AGENT_SESSION_DO.idFromName(session.id))
@@ -113,17 +113,12 @@ async function startActionsRun(
   env: Env,
   sessionId: string,
   routineId: string,
-  createdAt: number,
   instruction: string,
 ): Promise<void> {
   try {
     await appendSessionMessage(env.DB, sessionId, { role: 'user', content: instruction })
     await appendSessionEvent(env.DB, sessionId, { type: 'user', content: instruction }, env.SESSION)
-    await dispatchRoutineWorkflow(env.ROUTINE_RUNNER_GITHUB_TOKEN, {
-      sessionId,
-      routineId,
-      expiresAt: actionsRunDeadline(createdAt),
-    })
+    await dispatchRoutineWorkflow(await resolveDispatchToken(env), { sessionId, routineId })
   } catch (error) {
     const msg = error instanceof Error ? error.message : String(error)
     console.error('[routine-run] actions dispatch failed', sessionId, msg)

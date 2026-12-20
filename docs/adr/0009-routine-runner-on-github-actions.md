@@ -4,6 +4,17 @@
 
 （編號跳過 0008：另一個未合併分支已用掉。）
 
+## 修訂（2026-12-20）：金鑰只留在 Worker
+
+站主核可。這一節與下文衝突時以這一節為準，受影響的是 §1 的 inputs、§3 的驗證、§4 的 secrets、§5 的 MCP，以及「後果」裡的金鑰風險。
+
+- **修掉的問題**：原本的 ingest API 在 `/api/admin/sessions/{id}/runner`，Cloudflare Access 會把 `/api/admin/*` 的請求 302 轉到登入頁（2026-12-20 實測），runner 回報不了。改放 `/api/runner/sessions/{id}`，由 runner token 驗證。
+- **身分**：workflow 用 GitHub OIDC ID token（audience 是 `quidproquo-routine-runner/<sessionId>`）向 `POST …/token` 換 session 的 HMAC runner token。Worker 驗簽章、`repository`、`ref`、`event_name`、`workflow_ref` 與 audience（`github-oidc.ts`）。audience 帶 session id，所以不用另存 run id。`ROUTINE_RUNNER_SECRET` 只剩 Worker 自己用。
+- **模型與 MCP**：runner 把對話送到 `…/model`、工具呼叫送到 `…/mcp`，由 Worker 加上金鑰代打（`actions-broker.ts`）。模型取自 session，runner 不能指定；MCP 只提供白名單內且不需核准的工具。等待時 Worker 持續送空白字元，避免連線閒置被切斷。
+- **觸發**：預設用 GitHub App 的 installation token，App 需要本 repo 的 Actions: Read and write。設了 `ROUTINE_RUNNER_GITHUB_TOKEN` 就優先用它。
+- **GitHub repo secrets**：一把都不用設。
+- **剩下的風險**：agent 的 shell 仍與 runner 同一台 VM，被誘導時可能取得這次執行的 runner token，或替同時在跑的其他 session 換 token，在期限內消耗模型額度、寫入執行紀錄；拿不到供應商金鑰。
+
 ## 背景
 
 後台 routine 由 `AgentSessionDO`（`src/server/agents/session-do.ts`）驅動，工具在 Cloudflare Sandbox 容器執行（`src/lib/agent/runner/sandbox.ts`，規格 `basic`：1 GiB RAM、4 GB 磁碟，設定在 `scripts/create-cron-entry.mjs`）。daily-digest 在容器裡跑 `pnpm install` 會把磁碟塞滿而失敗；加大規格後 13 支日報估計每月 $15–23。

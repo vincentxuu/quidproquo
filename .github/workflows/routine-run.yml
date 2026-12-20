@@ -16,15 +16,13 @@ on:
         description: routines.id (for the run name only)
         required: true
         type: string
-      expires_at:
-        description: Runner token expiry (epoch ms); signed together with session_id
-        required: true
-        type: string
 
 run-name: routine ${{ inputs.routine_id }} / ${{ inputs.session_id }}
 
 permissions:
   contents: write
+  # The job proves its identity to the Worker with a GitHub ID token, so no shared secret is stored here.
+  id-token: write
 
 concurrency:
   group: routine-run-${{ inputs.session_id }}
@@ -37,7 +35,6 @@ jobs:
     timeout-minutes: 120
     env:
       SESSION_ID: ${{ inputs.session_id }}
-      EXPIRES_AT: ${{ inputs.expires_at }}
       ROUTINE_RUNNER_API_BASE: https://quidproquo.cc
       ROUTINE_WORKSPACE: /workspace
       # OUTCOME_FILE is set in "Check inputs" via $GITHUB_ENV: the runner context is not allowed in job-level env.
@@ -47,7 +44,6 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$SESSION_ID" =~ ^[A-Za-z0-9_-]{1,100}$ ]] || { echo "invalid session_id"; exit 1; }
-          [[ "$EXPIRES_AT" =~ ^[0-9]{1,16}$ ]] || { echo "invalid expires_at"; exit 1; }
           echo "OUTCOME_FILE=$RUNNER_TEMP/routine-outcome.json" >> "$GITHUB_ENV"
 
       # No stored credentials: the agent's shell cannot push; the save step pushes with its own token.
@@ -75,18 +71,6 @@ jobs:
 
       - name: Run agent loop
         timeout-minutes: 105
-        env:
-          ROUTINE_RUNNER_SECRET: ${{ secrets.ROUTINE_RUNNER_SECRET }}
-          GROUNDLANE_AUTH_TOKEN: ${{ secrets.GROUNDLANE_AUTH_TOKEN }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-          RUNCRATE_API_KEY: ${{ secrets.RUNCRATE_API_KEY }}
-          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
-          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node --import tsx --import ./scripts/routine-runner/register.mjs scripts/routine-runner/main.ts run
 
       # Runs after a failed or timed-out loop too, like the sandbox's save-on-stop.
@@ -94,6 +78,5 @@ jobs:
         if: always()
         timeout-minutes: 10
         env:
-          ROUTINE_RUNNER_SECRET: ${{ secrets.ROUTINE_RUNNER_SECRET }}
           GH_TOKEN: ${{ github.token }}
         run: node --import tsx --import ./scripts/routine-runner/register.mjs scripts/routine-runner/main.ts save

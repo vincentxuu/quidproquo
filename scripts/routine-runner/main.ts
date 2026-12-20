@@ -1,9 +1,9 @@
 // Routine runner for GitHub Actions (ADR 0009). Two steps of .github/workflows/routine-run.yml:
 //   run   — fetch the session from the Worker, run the agent loop on this VM, stream the transcript
-//           back through the ingest API, and write the outcome to $OUTCOME_FILE. Holds model keys,
-//           never a GitHub token.
+//           back through the ingest API, and write the outcome to $OUTCOME_FILE. The Worker makes
+//           the model and MCP calls, so this step holds no model key and no push token.
 //   save  — commit and push the workspace to the run's branch, then report the final status.
-//           Holds the push token, never model keys.
+//           Holds the push token.
 // Usage: node --import tsx --import ./scripts/routine-runner/register.mjs scripts/routine-runner/main.ts <run|save>
 //
 // The repository is public, so job logs are public: print ids and status only, never the
@@ -11,33 +11,21 @@
 import { readFile, writeFile } from 'node:fs/promises'
 import { runLoop, type LoopMessage, type LoopState } from '../../src/lib/agent/durable-agent'
 import type { SessionEvent } from '../../src/lib/agent/events'
-import { resolveProviderKeySets } from '../../src/lib/retrieval/provider-key-store'
-import { discoverTools, mcpServerCredential } from '../../src/lib/mcp-proxy/registry'
-import { callTool as mcpCallTool } from '../../src/lib/mcp-proxy/client'
 import { buildRepoContext } from '../../src/lib/agent/repo-context'
-import {
-  invokeModelWithTools,
-  planModelRequests,
-  resolveModelConfig,
-  toModelMessages,
-  withOriginalToolNames,
-  type ModelFailover,
-} from '../../src/lib/agent/model-request'
-import { SystemMessage } from '@langchain/core/messages'
+import { planModelRequests, type LangChainToolDef, type ModelFailover } from '../../src/lib/agent/model-request'
+import { pruneOldToolResults } from '../../src/lib/agent/context-pruner'
+import type { RunnerModelRequest, RunnerModelResponse } from '../../src/lib/agent/runner/actions-broker'
+import { runnerAudience } from '../../src/lib/agent/runner/github-oidc'
 import {
   agentBranchFor,
   resolvePushTarget,
-  signRunnerToken,
   type IngestItem,
   type RunnerFinishStatus,
 } from '../../src/lib/agent/runner/actions-protocol'
 import {
   ACTIONS_RUNNER_SYSTEM_NOTE,
   WORKSPACE_TOOL_DEFS,
-  mcpToolDefs,
   scrubEnv,
-  toMcpServerConfig,
-  type RunnerMcpServer,
 } from '../../src/lib/agent/runner/actions-tools'
 import { LocalRunnerHandle, runCommand } from './local-runner'
 
@@ -47,7 +35,7 @@ interface Bootstrap {
   instruction: string
   model: string | null
   repo: string | null
-  mcpServers: RunnerMcpServer[]
+  mcpToolDefs: LangChainToolDef[]
 }
 
 interface Outcome {
@@ -67,8 +55,6 @@ function requireEnv(name: string): string {
 function config() {
   return {
     sessionId: requireEnv('SESSION_ID'),
-    expiresAt: Number(requireEnv('EXPIRES_AT')),
-    secret: requireEnv('ROUTINE_RUNNER_SECRET'),
     apiBase: (process.env.ROUTINE_RUNNER_API_BASE || 'https://quidproquo.cc').replace(/\/$/, ''),
     workspace: process.env.ROUTINE_WORKSPACE || '/workspace',
     outcomeFile: requireEnv('OUTCOME_FILE'),
@@ -77,17 +63,33 @@ function config() {
 
 type Config = ReturnType<typeof config>
 
+function sessionUrl(cfg: Config): string {
+  return `${cfg.apiBase}/api/runner/sessions/${encodeURIComponent(cfg.sessionId)}`
+}
+
+/** Asks GitHub for this job's ID token, then swaps it for the session's runner token. */
+async function connect(cfg: Config) {
+  const idTokenUrl = new URL(requireEnv('ACTIONS_ID_TOKEN_REQUEST_URL'))
+  idTokenUrl.searchParams.set('audience', runnerAudience(cfg.sessionId))
+  const idTokenRes = await fetch(idTokenUrl, { headers: { Authorization: `Bearer ${requireEnv('ACTIONS_ID_TOKEN_REQUEST_TOKEN')}` } })
+  if (!idTokenRes.ok) throw new Error(`GitHub ID token HTTP ${idTokenRes.status}`)
+  const idToken = ((await idTokenRes.json()) as { value: string }).value
+  const { token } = (await createApi(cfg, idToken).exchange()) as { token: string }
+  return createApi(cfg, token)
+}
+
 function createApi(cfg: Config, token: string) {
-  const url = `${cfg.apiBase}/api/admin/sessions/${encodeURIComponent(cfg.sessionId)}/runner`
   const headers = { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'quidproquo-routine-runner' }
 
-  async function request(method: 'GET' | 'POST', body?: unknown, attempts = 4): Promise<unknown> {
+  async function request(method: 'GET' | 'POST', body?: unknown, path = '', attempts = 4): Promise<unknown> {
     const init: RequestInit = body === undefined ? { method, headers } : { method, headers, body: JSON.stringify(body) }
     let lastError: Error = new Error('ingest API not called')
     for (let attempt = 1; attempt <= attempts; attempt++) {
       let res: Response
       try {
-        res = await fetch(url, init)
+        res = await fetch(`${sessionUrl(cfg)}${path}`, { ...init, redirect: 'error' })
+        // Read inside the try: a connection cut halfway through a long model turn is retried too.
+        if (res.ok) return await res.json()
       } catch (error) {
         // Network errors are worth retrying.
         lastError = error instanceof Error ? error : new Error(String(error))
@@ -95,7 +97,6 @@ function createApi(cfg: Config, token: string) {
         continue
       }
       if (res.status === 409) throw new SessionClosedError('session is no longer running (cancelled or closed)')
-      if (res.ok) return await res.json()
       const detail = (await res.text().catch(() => '')).slice(0, 200)
       lastError = new Error(`ingest API ${method} HTTP ${res.status} ${detail}`.trim())
       // 4xx other than 429 will not succeed on retry.
@@ -105,8 +106,18 @@ function createApi(cfg: Config, token: string) {
     throw lastError
   }
 
+  /** Model and MCP answers carry failures in the body, because their status is sent before the work ends. */
+  async function call<T>(path: string, body: unknown): Promise<T> {
+    const reply = (await request('POST', body, path)) as { ok: true; value: T } | { ok: false; error: string }
+    if (!reply.ok) throw new Error(reply.error)
+    return reply.value
+  }
+
   // Writes stay in call order: the loop awaits each one, and D1 assigns seq on arrival.
   return {
+    exchange: () => request('POST', {}, '/token'),
+    model: (body: RunnerModelRequest) => call<RunnerModelResponse>('/model', body),
+    mcp: (tool: string, input: Record<string, unknown>) => call<unknown>('/mcp', { tool, input }),
     bootstrap: () => request('GET') as Promise<Bootstrap>,
     append: (items: IngestItem[]) => request('POST', { op: 'append', items }),
     finish: (status: RunnerFinishStatus, error?: string, branch?: string) => request('POST', { op: 'finish', status, error, branch }),
@@ -123,8 +134,7 @@ function redact(text: string): string {
 
 async function run(): Promise<number> {
   const cfg = config()
-  const token = await signRunnerToken(cfg.secret, cfg.sessionId, cfg.expiresAt)
-  const api = createApi(cfg, token)
+  const api = await connect(cfg)
   const outcome: Outcome = { status: 'failed', error: 'runner stopped before the loop finished' }
 
   try {
@@ -137,15 +147,12 @@ async function run(): Promise<number> {
     if (checkout.exitCode !== 0) throw new Error(`agent branch failed: ${redact(checkout.stderr)}`)
     outcome.baseCommit = (await git(cfg.workspace, ['rev-parse', 'HEAD'])).stdout.trim()
 
-    const { apiKeys, keyLists } = await resolveProviderKeySets(null)
-    const credentials = apiKeys as Record<string, string>
-    const mcpTools = await discoverTools(session.mcpServers.map(toMcpServerConfig), credentials).catch(() => new Map())
-    const toolDefs = [...WORKSPACE_TOOL_DEFS, ...mcpToolDefs(mcpTools)]
+    const mcpToolNames = new Set(session.mcpToolDefs.map((def) => def.function.name))
+    const toolDefs = [...WORKSPACE_TOOL_DEFS, ...session.mcpToolDefs]
     const repoContext = await buildRepoContext(runner, session.repo ?? '')
     const systemTexts = [repoContext, ACTIONS_RUNNER_SYSTEM_NOTE]
     const requestPlan = planModelRequests(toolDefs, systemTexts)
-    const modelConfig = resolveModelConfig(session.model ?? undefined)
-    const failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
+    let failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
 
     const emit = (event: SessionEvent) => api.append([{ kind: 'event', event }]).then(() => undefined)
     await emit({
@@ -163,10 +170,13 @@ async function run(): Promise<number> {
       emitSessionEvent: emit,
       modelInvoke: async (msgs) => {
         try {
-          const lcMessages = [...systemTexts.map((text) => new SystemMessage(text)), ...toModelMessages(cfg.sessionId, msgs, requestPlan)]
-          const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover)
-          return withOriginalToolNames(result, requestPlan)
+          // Pruned here so a long run does not upload history the Worker would drop anyway.
+          const { messages } = pruneOldToolResults(msgs, requestPlan.historyBudget)
+          const reply = await api.model({ messages, toolDefs, systemTexts, failover })
+          failover = reply.failover
+          return reply.result
         } catch (e) {
+          if (e instanceof SessionClosedError) throw e
           throw new Error(`model error: ${e instanceof Error ? e.message : String(e)}`)
         }
       },
@@ -176,14 +186,7 @@ async function run(): Promise<number> {
         if (name === 'Edit') {
           return runner.edit(String(args.file_path ?? ''), String(args.old_string ?? ''), String(args.new_string ?? ''), args.replace_all === true)
         }
-        const mcpEntry = mcpTools.get(name)
-        if (mcpEntry?.server.url) {
-          const headers: Record<string, string> = {}
-          const cred = mcpServerCredential(mcpEntry.server, credentials)
-          if (cred) headers['Authorization'] = `Bearer ${cred}`
-          const result = await mcpCallTool({ url: mcpEntry.server.url, headers }, mcpEntry.tool.name, args)
-          return result.isError ? `mcp error: ${result.content}` : result.content
-        }
+        if (mcpToolNames.has(name)) return api.mcp(name, args)
         return `tool:${name} is not available on the GitHub Actions runner`
       },
       persistMessage: (m) => api.append([{ kind: 'message', message: { role: m.role, content: m.content, toolCallId: m.toolCallId, toolName: m.toolName } }]).then(() => undefined),
@@ -214,8 +217,7 @@ async function run(): Promise<number> {
 
 async function save(): Promise<number> {
   const cfg = config()
-  const token = await signRunnerToken(cfg.secret, cfg.sessionId, cfg.expiresAt)
-  const api = createApi(cfg, token)
+  const api = await connect(cfg)
   const outcome: Outcome = await readFile(cfg.outcomeFile, 'utf8')
     .then((raw) => JSON.parse(raw) as Outcome)
     .catch(() => ({ status: 'failed', error: 'the run step stopped before reporting (step timeout or crash)' }))

@@ -2,7 +2,7 @@
 export function accessMachineRoute(path: string): boolean {
   return ['/api/admin/webhooks/github', '/api/admin/webhooks/discord-interactions', '/api/admin/sessions/runner/ws', '/api/admin/sessions/scheduled'].includes(path.replace(/\/$/, ''))
     || /^\/api\/admin\/routines\/[^/]+\/fire\/?$/.test(path)
-    || /^\/api\/admin\/sessions\/[^/]+\/runner\/?$/.test(path);
+    || /^\/api\/runner\/sessions\/[^/]+(?:\/(?:token|model|mcp))?\/?$/.test(path);
 }
 export function accessRoutePolicy(path: string): 'public' | 'machine' | 'page' | 'api' {
   let normalized: string;
