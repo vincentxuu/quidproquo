@@ -13,7 +13,7 @@ import { runLoop, type LoopMessage, type LoopState } from '../../src/lib/agent/d
 import type { SessionEvent } from '../../src/lib/agent/events'
 import { buildRepoContext } from '../../src/lib/agent/repo-context'
 import { planModelRequests, type LangChainToolDef, type ModelFailover } from '../../src/lib/agent/model-request'
-import { createHistoryPruner, ROUTINE_HISTORY_LIMITS } from '../../src/lib/agent/context-pruner'
+import { CLEARED_RESULTS_SYSTEM_NOTE, createHistoryPruner, ROUTINE_HISTORY_LIMITS } from '../../src/lib/agent/context-pruner'
 import type { RunnerModelRequest, RunnerModelResponse } from '../../src/lib/agent/runner/actions-broker'
 import { runnerAudience } from '../../src/lib/agent/runner/github-oidc'
 import {
@@ -176,7 +176,7 @@ async function run(): Promise<number> {
     const mcpToolNames = new Set(session.mcpToolDefs.map((def) => def.function.name))
     const toolDefs = [...WORKSPACE_TOOL_DEFS, ...session.mcpToolDefs]
     const repoContext = await buildRepoContext(runner, session.repo ?? '')
-    const systemTexts = [repoContext, ACTIONS_RUNNER_SYSTEM_NOTE, COMPLETION_SYSTEM_NOTE]
+    const systemTexts = [repoContext, ACTIONS_RUNNER_SYSTEM_NOTE, COMPLETION_SYSTEM_NOTE, CLEARED_RESULTS_SYSTEM_NOTE]
     const requestPlan = planModelRequests(toolDefs, systemTexts)
     // Cleared in batches so the provider's prompt cache keeps matching between turns.
     const pruneHistory = createHistoryPruner<LoopMessage>({

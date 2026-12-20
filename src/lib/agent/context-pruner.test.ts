@@ -70,13 +70,13 @@ describe('pruneOldToolResults', () => {
 describe('createHistoryPruner', () => {
   const turn = (n: number): PrunableMessage[] => [
     { role: 'assistant', content: `step ${n}`, toolCalls: [{ id: `c${n}`, name: 'Read', input: {} }] },
-    { role: 'tool_result', toolName: 'Read', content: `${n}`.repeat(4_000) },
+    { role: 'tool_result', toolName: 'Read', toolCallId: `c${n}`, content: `${n}`.repeat(4_000) },
   ]
   const history = (turns: number): PrunableMessage[] => [
     { role: 'user', content: 'go' },
     ...Array.from({ length: turns }, (_, i) => turn((i % 9) + 1)).flat(),
   ]
-  const limits = { triggerTokens: 10_000, targetTokens: 5_000, keepRecentTurns: 2 }
+  const limits = { triggerTokens: 10_000, targetTokens: 5_000, minimumSavings: 2_000, keepRecentTurns: 2 }
 
   it('leaves a history under the trigger alone', () => {
     const messages = history(5)
@@ -104,5 +104,20 @@ describe('createHistoryPruner', () => {
     expect(sent.reduce((sum, m) => sum + estimateTextTokens(m.content), 0)).toBeLessThanOrEqual(limits.targetTokens)
     expect(sent.slice(-4)).toEqual(messages.slice(-4))
     expect(messages[2].content).toHaveLength(4_000)
+  })
+
+  it('never clears a skill file', () => {
+    const skill: PrunableMessage[] = [
+      { role: 'assistant', content: '', toolCalls: [{ id: 'skill', name: 'Read', input: { file_path: '/workspace/.agents/skills/post/SKILL.md' } }] },
+      { role: 'tool_result', toolName: 'Read', toolCallId: 'skill', content: 'r'.repeat(4_000) },
+    ]
+    const sent = createHistoryPruner(limits)([...skill, ...history(12)])
+    expect(sent[1].content).toHaveLength(4_000)
+    expect(sent[4].content).toContain('cleared to save context')
+  })
+
+  it('skips a clearing that would save too little', () => {
+    const messages = history(12)
+    expect(createHistoryPruner({ ...limits, minimumSavings: 50_000 })(messages)).toBe(messages)
   })
 })
