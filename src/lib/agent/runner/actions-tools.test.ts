@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { applyEdit, mcpToolDefs, scrubEnv, toMcpServerConfig, WORKSPACE_TOOL_DEFS } from './actions-tools'
+import { applyEdit, mcpToolDefs, scrubEnv, WORKSPACE_TOOL_DEFS } from './actions-tools'
 
 describe('applyEdit', () => {
   it('replaces a unique occurrence', () => {
@@ -31,6 +31,8 @@ describe('scrubEnv', () => {
       GROUNDLANE_AUTH_TOKEN: 't',
       ROUTINE_RUNNER_SECRET: 's',
       GITHUB_TOKEN: 'g',
+      ACTIONS_ID_TOKEN_REQUEST_TOKEN: 'o',
+      ACTIONS_ID_TOKEN_REQUEST_URL: 'https://example.test',
       SOME_VENDOR_API_KEY: 'v',
       CI: 'true',
       UNSET: undefined,
@@ -48,9 +50,8 @@ describe('tool definitions', () => {
     expect(WORKSPACE_TOOL_DEFS.map((d) => d.function.name)).toEqual(['Bash', 'Read', 'Write', 'Edit', 'Glob', 'Grep'])
   })
 
-  it('names MCP tools like the Worker does and keeps credentials out of server config', () => {
-    const server = toMcpServerConfig({ id: 's1', name: 'groundlane', type: 'http', url: 'https://example.test/mcp', tools: ['search'], authKey: 'GROUNDLANE_AUTH_TOKEN' })
-    expect(server.env).toEqual({ authKey: 'GROUNDLANE_AUTH_TOKEN' })
+  it('names MCP tools like the Worker does', () => {
+    const server = { id: 's1', name: 'groundlane', type: 'http' as const, url: 'https://example.test/mcp', command: null, env: {}, toolPermissions: {}, enabled: true }
     const defs = mcpToolDefs(new Map([['mcp__groundlane__search', { server, tool: { name: 'search' } }]]))
     expect(defs).toEqual([
       { type: 'function', function: { name: 'mcp__groundlane__search', description: 'MCP tool from groundlane', parameters: { type: 'object', properties: {} } } },

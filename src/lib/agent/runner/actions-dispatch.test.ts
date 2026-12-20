@@ -1,7 +1,8 @@
 import { describe, expect, it, vi } from 'vitest'
-import { buildWorkflowDispatchRequest, dispatchRoutineWorkflow } from './actions-dispatch'
+import type { Env } from '../../config/env'
+import { buildWorkflowDispatchRequest, dispatchRoutineWorkflow, resolveDispatchToken } from './actions-dispatch'
 
-const inputs = { sessionId: 'sess_1', routineId: 'r1', expiresAt: 1234 }
+const inputs = { sessionId: 'sess_1', routineId: 'r1' }
 
 describe('buildWorkflowDispatchRequest', () => {
   it('targets routine-run.yml on main with ids only', () => {
@@ -11,16 +12,21 @@ describe('buildWorkflowDispatchRequest', () => {
     expect((init.headers as Record<string, string>).Authorization).toBe('Bearer tok')
     expect(JSON.parse(String(init.body))).toEqual({
       ref: 'main',
-      inputs: { session_id: 'sess_1', routine_id: 'r1', expires_at: '1234' },
+      inputs: { session_id: 'sess_1', routine_id: 'r1' },
     })
   })
 })
 
-describe('dispatchRoutineWorkflow', () => {
-  it('fails without a token', async () => {
-    await expect(dispatchRoutineWorkflow(undefined, inputs)).rejects.toThrow('ROUTINE_RUNNER_GITHUB_TOKEN')
-  })
+describe('resolveDispatchToken', () => {
+  const dbWithoutRepo = { prepare: () => ({ bind: () => ({ first: async () => null }) }) }
 
+  it('prefers a configured token and reports a missing app installation', async () => {
+    await expect(resolveDispatchToken({ ROUTINE_RUNNER_GITHUB_TOKEN: 'pat' } as Env)).resolves.toBe('pat')
+    await expect(resolveDispatchToken({ DB: dbWithoutRepo } as unknown as Env)).rejects.toThrow('not installed')
+  })
+})
+
+describe('dispatchRoutineWorkflow', () => {
   it('accepts 204 and reports other statuses', async () => {
     const ok = vi.fn(async () => new Response(null, { status: 204 }))
     await expect(dispatchRoutineWorkflow('tok', inputs, ok as unknown as typeof fetch)).resolves.toBeUndefined()

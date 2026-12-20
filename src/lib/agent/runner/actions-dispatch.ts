@@ -3,12 +3,13 @@
  * The run's instructions stay in D1; the workflow only receives ids, so nothing private
  * shows up in the public repository's run page.
  */
+import type { Env } from '../../config/env'
+import { createInstallationToken, findStoredGitHubRepository } from '../../github/app'
 import { ROUTINE_RUNNER_REF, ROUTINE_RUNNER_REPO, ROUTINE_RUNNER_WORKFLOW } from './actions-protocol'
 
 export interface RoutineWorkflowInputs {
   sessionId: string
   routineId: string
-  expiresAt: number
 }
 
 export function buildWorkflowDispatchRequest(token: string, inputs: RoutineWorkflowInputs): { url: string; init: RequestInit } {
@@ -25,19 +26,28 @@ export function buildWorkflowDispatchRequest(token: string, inputs: RoutineWorkf
       },
       body: JSON.stringify({
         ref: ROUTINE_RUNNER_REF,
-        // workflow_dispatch inputs are strings.
-        inputs: { session_id: inputs.sessionId, routine_id: inputs.routineId, expires_at: String(inputs.expiresAt) },
+        inputs: { session_id: inputs.sessionId, routine_id: inputs.routineId },
       }),
     },
   }
 }
 
+/**
+ * The token that starts the workflow: the GitHub App's, which needs Actions read and write on this
+ * repository, unless a personal token is set as ROUTINE_RUNNER_GITHUB_TOKEN.
+ */
+export async function resolveDispatchToken(env: Env): Promise<string> {
+  if (env.ROUTINE_RUNNER_GITHUB_TOKEN) return env.ROUTINE_RUNNER_GITHUB_TOKEN
+  const stored = await findStoredGitHubRepository(env.DB, ROUTINE_RUNNER_REPO)
+  if (!stored?.installationId) throw new Error(`the GitHub App is not installed on ${ROUTINE_RUNNER_REPO}`)
+  return createInstallationToken(env, stored.installationId)
+}
+
 export async function dispatchRoutineWorkflow(
-  token: string | undefined,
+  token: string,
   inputs: RoutineWorkflowInputs,
   fetchImpl: typeof fetch = fetch,
 ): Promise<void> {
-  if (!token) throw new Error('ROUTINE_RUNNER_GITHUB_TOKEN is not set')
   const { url, init } = buildWorkflowDispatchRequest(token, inputs)
   const res = await fetchImpl(url, init)
   // GitHub answers 204 (or 200 when run details are returned) once the run is queued.

@@ -56,7 +56,7 @@ export function applyEdit(content: string, oldString: string, newString: string,
 }
 
 /** Secret names the runner itself needs, beyond the provider keys. */
-const RUNNER_OWN_SECRETS = ['ROUTINE_RUNNER_SECRET', 'GITHUB_TOKEN', 'GH_TOKEN', 'ACTIONS_RUNTIME_TOKEN', 'ACTIONS_ID_TOKEN_REQUEST_TOKEN']
+const RUNNER_OWN_SECRETS = ['ROUTINE_RUNNER_SECRET', 'GITHUB_TOKEN', 'GH_TOKEN', 'ACTIONS_RUNTIME_TOKEN', 'ACTIONS_ID_TOKEN_REQUEST_TOKEN', 'ACTIONS_ID_TOKEN_REQUEST_URL']
 
 /**
  * The environment for the model's shell commands: the job's environment without any credential,
@@ -83,28 +83,4 @@ export function mcpToolDefs(mcpTools: Map<string, { server: McpServerConfig; too
       parameters: (entry.tool.inputSchema as Record<string, unknown>) || { type: 'object', properties: {} },
     },
   }))
-}
-
-/** MCP server config as the bootstrap API returns it: no credentials, only the secret's name. */
-export interface RunnerMcpServer {
-  id: string
-  name: string
-  type: 'http' | 'sse'
-  url: string
-  tools: string[] | null
-  authKey: string | null
-}
-
-export function toMcpServerConfig(server: RunnerMcpServer): McpServerConfig {
-  return {
-    id: server.id,
-    name: server.name,
-    type: server.type,
-    url: server.url,
-    command: null,
-    env: server.authKey ? { authKey: server.authKey } : {},
-    tools: server.tools,
-    toolPermissions: {},
-    enabled: true,
-  }
 }
