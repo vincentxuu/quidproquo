@@ -62,7 +62,8 @@ export type LoopDeps = {
     stopReason: string
     providerMetadata?: Record<string, unknown>
     answeredBy?: string
-    usage?: { inputTokens: number; outputTokens: number }
+    responseModel?: string
+    usage?: { inputTokens: number; outputTokens: number; cacheReadTokens?: number; costUsd?: number }
   }>
   /** Called when the model answers without a tool call; a returned text is sent as the next user message and the loop goes on. */
   onStop?: (reply: { content: string; stopReason: string }) => Promise<string | undefined>
@@ -92,6 +93,8 @@ export type LoopDeps = {
 
 // 一支 daily-digest 要讀 skill、抓多個來源、寫中英兩篇、跑檢查再 commit，30 輪連讀完規則都不夠。
 const MAX_TURNS = 150
+/** Cut-off replies in a row before the run gives up. */
+const MAX_TRUNCATED_REPLIES = 3
 
 async function writeEventToD1(
   deps: LoopDeps,
@@ -195,6 +198,7 @@ export async function runLoop(
     pendingApprovals: new Map(),
   }
 
+  let truncatedReplies = 0
   while (state.turnCount < MAX_TURNS) {
     state.turnCount++
     const res = await deps.modelInvoke(state.messages)
@@ -214,10 +218,27 @@ export async function runLoop(
       stopReason: res.stopReason,
       toolCalls: res.toolCalls?.map((tc) => ({ id: tc.id, name: tc.name, input: tc.input })),
       ...(res.answeredBy ? { model: res.answeredBy } : {}),
+      ...(res.responseModel ? { responseModel: res.responseModel } : {}),
       ...(res.usage ? { usage: res.usage } : {}),
     }
     await writeEventToD1(deps, assistantEvent)
     deps.broadcast?.({ type: 'assistant', content: res.content, turn: state.turnCount })
+
+    truncatedReplies = res.stopReason === 'length' ? truncatedReplies + 1 : 0
+    if (truncatedReplies >= MAX_TRUNCATED_REPLIES) {
+      throw new Error(`the reply was cut off at the output limit ${truncatedReplies} times in a row`)
+    }
+    if (res.stopReason === 'length' && res.toolCalls?.length) {
+      // Arguments may be incomplete and later calls may be missing, so none of them run (same as pi's agent loop).
+      for (const tc of res.toolCalls) {
+        const error = `Tool ${tc.name} was not run: the reply hit the output token limit, so its arguments may be cut off and other calls may be missing. Send the call again; write a long file in several parts.`
+        const toolMsg: LoopMessage = { role: 'tool_result', content: `Error: ${error}`, toolCallId: tc.id, toolName: tc.name }
+        state.messages.push(toolMsg)
+        await deps.persistMessage(toolMsg)
+        await writeEventToD1(deps, { type: 'tool_use', toolCallId: tc.id, toolName: tc.name, input: tc.input, error, durationMs: 0 })
+      }
+      continue
+    }
 
     if (!res.toolCalls || res.toolCalls.length === 0 || res.stopReason !== 'tool_use') {
       const followUp = await deps.onStop?.({ content: res.content, stopReason: res.stopReason })

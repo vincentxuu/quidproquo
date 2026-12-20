@@ -46,3 +46,23 @@ export function decideStop({ content, stopReason, hasChanges, nudges }: StopCont
     : 'Continue with the next step now by calling a tool.'
   return { action: 'continue', message: `[runner] ${problem} ${next}\n${COMPLETION_SYSTEM_NOTE}` }
 }
+
+export const MAX_FAILED_VERIFICATIONS = 4
+const MAX_VERIFY_OUTPUT = 6_000
+
+/**
+ * The model saying it is done is not evidence, so the runner runs the repository's own checks on
+ * the changed files and sends the failures back.
+ */
+export function decideVerification(check: { exitCode: number; output: string; failures: number }): StopDecision {
+  if (check.exitCode === 0) return { action: 'done' }
+  if (check.failures >= MAX_FAILED_VERIFICATIONS) {
+    return { action: 'fail', error: `pnpm verify:staged still fails after ${check.failures} attempts to fix it` }
+  }
+  // Passing checks add nothing for the model to act on.
+  const output = check.output.split('\n').filter((line) => !line.startsWith('✅')).join('\n').trim().slice(-MAX_VERIFY_OUTPUT)
+  return {
+    action: 'continue',
+    message: `[runner] The work is not accepted yet: \`pnpm verify:staged\` fails on your changes. Fix the real problem without weakening a check, then end with ${RUN_DONE_MARKER}.\n\n${output}`,
+  }
+}
