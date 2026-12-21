@@ -4,7 +4,6 @@ import { runLoop, type LoopMessage, type LoopState } from '../../lib/agent/durab
 import { createKernel } from '../../lib/agent/kernel'
 import { createSessionManager } from '../../lib/agent/session-manager'
 import type { SessionEvent } from '../../lib/agent/events'
-import { SystemMessage } from '@langchain/core/messages'
 import type { BaseMessageLike } from '@langchain/core/messages'
 import { resolveProviderKeySets } from '../../lib/retrieval/provider-key-store'
 import { listDefaultSyscalls } from '../../lib/agent/tools/register-defaults'
@@ -23,6 +22,7 @@ import {
   planModelRequests,
   resolveModelConfig,
   toModelMessages,
+  toSystemMessages,
   withOriginalToolNames,
   type LangChainToolDef,
   type ModelFailover,
@@ -512,7 +512,7 @@ export class AgentSessionDO extends DurableObject<Env> {
           modelInvoke: async (msgs) => {
             try {
               const lcMessages: BaseMessageLike[] = [
-                ...systemTexts.map((text) => new SystemMessage(text)),
+                ...toSystemMessages(systemTexts),
                 ...toModelMessages(session.id, msgs, requestPlan),
               ]
               const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover, session.id)

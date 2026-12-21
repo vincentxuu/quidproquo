@@ -3,7 +3,6 @@
  * or search key leaves the Worker. The runner sends the conversation and tool definitions; the
  * model comes from the session and the MCP servers from D1, never from the runner.
  */
-import { SystemMessage } from '@langchain/core/messages'
 import type { Env } from '../../config/env'
 import type { LoopMessage } from '../durable-agent'
 import {
@@ -11,6 +10,7 @@ import {
   planModelRequests,
   resolveModelConfig,
   toModelMessages,
+  toSystemMessages,
   withOriginalToolNames,
   type LangChainToolDef,
   type ModelFailover,
@@ -80,9 +80,7 @@ export async function runBrokeredModel(
   const { apiKeys, keyLists } = await resolveProviderKeySets(env.DB)
   const plan = planModelRequests(request.toolDefs, request.systemTexts)
   const failover = { ...request.failover }
-  // One system message: Gemini rejects a second one, which silently took it out of the failover route.
-  const system = request.systemTexts.length > 0 ? [new SystemMessage(request.systemTexts.join('\n\n'))] : []
-  const messages = [...system, ...toModelMessages(session.id, request.messages, plan)]
+  const messages = [...toSystemMessages(request.systemTexts), ...toModelMessages(session.id, request.messages, plan)]
   const result = await invokeModelWithTools(resolveModelConfig(session.model ?? undefined), apiKeys, keyLists, messages, plan.wireToolDefs, failover, session.id)
   if (result.usage && result.answeredBy) result.usage.costUsd = await estimateGoCost(result.answeredBy, result.usage)
   const tokens = (result.usage?.inputTokens ?? 0) + (result.usage?.outputTokens ?? 0)

@@ -1,6 +1,6 @@
 import { HumanMessage } from '@langchain/core/messages'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { invokeModelWithTools, resolveModelConfig, type LangChainToolDef } from './model-request'
+import { invokeModelWithTools, resolveModelConfig, toSystemMessages, type LangChainToolDef } from './model-request'
 
 const writeTool: LangChainToolDef = { type: 'function', function: { name: 'Write', description: 'w', parameters: { type: 'object', properties: {} } } }
 const toolCall = (id: string, args: string) => ({ id, type: 'function', function: { name: 'Write', arguments: args } })
@@ -36,5 +36,17 @@ describe('invokeModelWithTools', () => {
     const { result } = await invokeWith('length', { content: '現在寫中文文章。', tool_calls: [toolCall('a', '{"file_path":"/w')] })
     expect(result).toMatchObject({ stopReason: 'length', content: '現在寫中文文章。' })
     expect(result.toolCalls).toBeUndefined()
+  })
+})
+
+describe('toSystemMessages', () => {
+  it('joins every system prompt into one message, since Gemini rejects a second one', () => {
+    const messages = toSystemMessages(['skill', '', 'repo'])
+    expect(messages).toHaveLength(1)
+    expect((messages[0] as { content: string }).content).toBe('skill\n\nrepo')
+  })
+
+  it('sends no system message when there is no prompt', () => {
+    expect(toSystemMessages([])).toEqual([])
   })
 })
