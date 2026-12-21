@@ -30,6 +30,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=tNfuZ9Imt3M
+title: MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models
+```
+
 ## Why transfer works
 
 Empirical observation: a network trained on a big dataset (ImageNet 1.2M, LAION 400M, web-crawl text) learns **generic visual features** (edges, textures, color gradients) in its early layers, and only the last few layers bind to the specific task. Moving those mid-level representations to a small-data task (say a few hundred medical images) usually beats training from scratch.
@@ -97,11 +102,6 @@ L19 goes deeper into the PEFT that L18 left as a preview (LoRA math derivation, 
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=tNfuZ9Imt3M
-title: MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models](https://www.youtube.com/watch?v=tNfuZ9Imt3M)
 

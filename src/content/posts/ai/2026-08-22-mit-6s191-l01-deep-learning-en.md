@@ -19,6 +19,11 @@ draft: false
 
 Lecture 1 of [MIT 6.S191 2026](https://introtodeeplearning.com/) is **The Minimal Structure of Deep Learning**. It builds the vocabulary shared by the rest of the course: perceptrons, forward propagation, loss, and gradient descent. This note uses only the official 2026 slides and video; it does not mix in similarly named material from 2025.
 
+```youtube
+url: https://www.youtube.com/watch?v=II4giR4vOOo
+title: MIT Introduction to Deep Learning | 6.S191
+```
+
 ## What to take away
 
 - Write one neuron as a weighted sum, bias, and nonlinear activation
@@ -46,11 +51,6 @@ After watching, draw a two-layer network and label every tensor shape, then use 
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=II4giR4vOOo
-title: MIT Introduction to Deep Learning | 6.S191
-```
 
 Original videos: [MIT Introduction to Deep Learning | 6.S191](https://www.youtube.com/watch?v=II4giR4vOOo)
 

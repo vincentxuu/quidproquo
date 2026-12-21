@@ -28,6 +28,16 @@ draft: false
 
 三條線最後會在同一條公式上會合。讀完這篇，你應該能自己推出 `w = (XᵀX + λI)⁻¹Xᵀy`，並說出每一項從哪裡來。
 
+```youtube
+url: https://www.youtube.com/watch?v=0YLmbbERr0g
+title: Lecture 7 錄影：Mixture of Gaussians & Linear Regression
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=202aSB1p8do
+title: Lecture 8 錄影：Linear Regression
+```
+
 ## Lec 7 後半：回歸要估的是 p(y|x)
 
 Lec 7 前半收掉 GMM，後半開始回歸。投影片先把目標講清楚：資料是成對的 (xᵢ, yᵢ)，yᵢ 是實數；我們真正想要的是條件分布 p(y|x)，點預測就取它的期望值 ŷ = E[Y | X = x]。
@@ -203,16 +213,6 @@ Lasso 的 MAP 推導與 bias-variance 分解，則出現在 Discussion 5，本�
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=0YLmbbERr0g
-title: Lecture 7 錄影：Mixture of Gaussians & Linear Regression
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=202aSB1p8do
-title: Lecture 8 錄影：Linear Regression
-```
 
 原始影片：[Lecture 7 錄影：Mixture of Gaussians & Linear Regression](https://www.youtube.com/watch?v=0YLmbbERr0g)、[Lecture 8 錄影：Linear Regression](https://www.youtube.com/watch?v=202aSB1p8do)
 

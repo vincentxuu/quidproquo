@@ -37,6 +37,16 @@ The last post was about tuning new knowledge into a model with few parameters. T
 
 This post answers one question: **LLMs make up answers, so how do you find the right material first? And what are sparse and dense vectors each good at?**
 
+```youtube
+url: https://www.youtube.com/watch?v=VHkMHSkJ4I4
+title: Week 10 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=SMVvvbXLYg4
+title: Week 10 Thu.
+```
+
 ## Hallucination and two ways to mitigate it
 
 The slides take their definition from [Ji et al. 2023](https://arxiv.org/abs/2202.03629): natural language generation models often produce text that is nonsensical or unfaithful to the input, and this is called hallucination. Two mitigations are listed (plus an "…"):
@@ -185,16 +195,6 @@ One thing to do tonight: take a RAG system you work on and write three queries t
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=VHkMHSkJ4I4
-title: Week 10 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=SMVvvbXLYg4
-title: Week 10 Thu.
-```
 
 Original videos: [Week 10 Tue.](https://www.youtube.com/watch?v=VHkMHSkJ4I4)、[Week 10 Thu.](https://www.youtube.com/watch?v=SMVvvbXLYg4)
 

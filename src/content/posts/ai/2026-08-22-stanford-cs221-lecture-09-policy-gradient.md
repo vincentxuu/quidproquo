@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。本文只覆蓋 `policy_gradient.py` 實際呈現的內容；source 沒有的 actor-critic、generalized advantage estimation、entropy regularization 或 off-policy policy-gradient 推導，不在本文假裝補齊。
 
+```youtube
+url: https://www.youtube.com/watch?v=lOMNskWVeD8
+title: Stanford CS221 | Autumn 2025 | Lecture 9: Policy Gradient
+```
+
 ## 這一講從哪裡出發
 
 RL 裡有兩個角色。environment 是一個 Markov decision process（MDP）；agent 則是 RL algorithm。source 用 `FlakyTramMDP(num_locs=6, failure_prob=0.1)` 作為小型環境：共有六個位置，搭 tram 有失敗機率。agent 從 state 1 開始，依序看到 state、選 action、收到 reward，再看到下一個 state。
@@ -183,11 +188,6 @@ policy gradient 學 `π_θ(a|s)`，用 rollout utility 加權 log probability；
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 9 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 9 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=lOMNskWVeD8
-title: Stanford CS221 | Autumn 2025 | Lecture 9: Policy Gradient
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 9: Policy Gradient](https://www.youtube.com/watch?v=lOMNskWVeD8)
 

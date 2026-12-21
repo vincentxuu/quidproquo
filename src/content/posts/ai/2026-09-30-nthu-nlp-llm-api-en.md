@@ -26,6 +26,11 @@ glossary:
 
 **Series**: previous [RAG, Part 2: from ODQA to Self-RAG](/posts/ai/2026-09-30-nthu-nlp-rag-qa-advanced-en) | next [RAG labs 1/2 + HW4](/posts/ai/2026-09-30-nthu-nlp-rag-lab-hw4-en) | [Series overview](/posts/ai/2026-09-30-nthu-nlp-kao-course-guide-en)
 
+```youtube
+url: https://www.youtube.com/watch?v=xGwQYvya_Ag
+title: W12 Thursday recording (Fall 2025, in Mandarin)
+```
+
 ## Why use an API
 
 Slide 3 gives two blunt reasons:
@@ -132,11 +137,6 @@ Change the hypothesis to “Mei has no animals”: the label is `CONTRADICTION`.
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=xGwQYvya_Ag
-title: W12 Thursday recording (Fall 2025, in Mandarin)
-```
 
 Original videos: [W12 Thursday recording (Fall 2025, in Mandarin)](https://www.youtube.com/watch?v=xGwQYvya_Ag)
 

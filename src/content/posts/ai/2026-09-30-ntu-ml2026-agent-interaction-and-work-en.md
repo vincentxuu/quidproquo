@@ -23,6 +23,16 @@ Official materials used: pages 34–61 of [agent_era.pdf](https://speech.ee.ntu.
 
 This lecture is mostly case studies rather than methods, so I follow the slide order and pick one point per section.
 
+```youtube
+url: https://www.youtube.com/watch?v=mmPmNezjCi0
+title: Video: AI Agent (2/3): interactions between AI agents
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=VqB8zMujdjM
+title: Video: AI Agent (3/3): the impact of AI agents on work, with academic research as the example
+```
+
 ## 1. How should multiple agents collaborate?
 
 Slide 36 draws a minimal collaboration unit. One agent proposes plan A, another proposes plan B, other agents give suggestions, and the result is merged into plan C. The question: how do you wire such units into a network?
@@ -101,16 +111,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=mmPmNezjCi0
-title: Video: AI Agent (2/3): interactions between AI agents
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=VqB8zMujdjM
-title: Video: AI Agent (3/3): the impact of AI agents on work, with academic research as the example
-```
 
 Original videos: [Video: AI Agent (2/3): interactions between AI agents](https://www.youtube.com/watch?v=mmPmNezjCi0)、[Video: AI Agent (3/3): the impact of AI agents on work, with academic research as the example](https://www.youtube.com/watch?v=VqB8zMujdjM)
 

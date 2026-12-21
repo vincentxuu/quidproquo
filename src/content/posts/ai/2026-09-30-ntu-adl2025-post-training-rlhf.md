@@ -47,6 +47,31 @@ glossary:
 
 讀完要能做五件事：說出專才與通才的差別，以及通才為什麼需要 instruction；解釋 instruction tuning 在訓練什麼能力、有哪三個限制；說出 RLHF 的三個步驟，以及 reward model 與成對比較各解決什麼問題；分清楚 RLHF、DPO、KTO 需要的資料各是什麼；算出 LoRA 在一個權重矩陣上要訓練多少參數。
 
+```youtube
+url: https://www.youtube.com/watch?v=G5O93KOsBCs
+title: ADL 7.1: Post-Training 預訓練完還要後訓練（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=PfSybChNSNc
+title: ADL 7.2: Instruction Tuning / SFT 讓模型學習理解指令（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=4Md8Y0zAXUE
+title: ADL 7.3: RLHF 從人類反饋中學習（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=-hchhJoH3YE
+title: ADL 7.4: InstructGPT & ChatGPT 驚艷眾人的對話式 AI（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=ii2kMoUyNOs
+title: ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) 如何低成本微調模型（YouTube）
+```
+
 ## 前半：Post-Training
 
 ### 專才與通才
@@ -452,31 +477,6 @@ r × (d + k) = 4 × 2048 = 8,192 個。完整微調是 1024 × 1024 = 1,048,576 
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=G5O93KOsBCs
-title: ADL 7.1: Post-Training 預訓練完還要後訓練（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=PfSybChNSNc
-title: ADL 7.2: Instruction Tuning / SFT 讓模型學習理解指令（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=4Md8Y0zAXUE
-title: ADL 7.3: RLHF 從人類反饋中學習（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=-hchhJoH3YE
-title: ADL 7.4: InstructGPT & ChatGPT 驚艷眾人的對話式 AI（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=ii2kMoUyNOs
-title: ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) 如何低成本微調模型（YouTube）
-```
 
 原始影片：[ADL 7.1: Post-Training 預訓練完還要後訓練（YouTube）](https://www.youtube.com/watch?v=G5O93KOsBCs)、[ADL 7.2: Instruction Tuning / SFT 讓模型學習理解指令（YouTube）](https://www.youtube.com/watch?v=PfSybChNSNc)、[ADL 7.3: RLHF 從人類反饋中學習（YouTube）](https://www.youtube.com/watch?v=4Md8Y0zAXUE)、[ADL 7.4: InstructGPT & ChatGPT 驚艷眾人的對話式 AI（YouTube）](https://www.youtube.com/watch?v=-hchhJoH3YE)、[ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) 如何低成本微調模型（YouTube）](https://www.youtube.com/watch?v=ii2kMoUyNOs)、[ADL 2025 Fall Homework 2（YouTube）](https://www.youtube.com/watch?v=_QiIp0WTRzI)
 

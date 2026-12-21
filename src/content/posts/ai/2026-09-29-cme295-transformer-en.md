@@ -38,6 +38,16 @@ This post covers Lecture 1, "Transformer," of Stanford's [CME295](/posts/ai/2026
 
 The whole lecture runs on one example sentence: "A cute teddy bear is reading." It gets split into tokens, turned into vectors, handed to an RNN, and then we see why the RNN can't cope, until finally a Transformer translates it into French: "Un ours en peluche mignon lit." Follow that sentence from start to finish and you've covered the entire lecture.
 
+```youtube
+url: https://www.youtube.com/watch?v=Ub3GoFaUcds
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=114i2Kz-LZA
+title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers
+```
+
 ## Step 1: Split the sentence into tokens
 
 Models don't see text; they see tokens. There are three granularities for splitting, and the slides list the trade-offs of each:
@@ -165,16 +175,6 @@ These questions are adapted from Part I of the [2025 midterm](https://cme295.sta
 ## Course video sources
 
 The first video comes from Stanford Online’s official CME295 Autumn 2025 playlist (Lecture 1); the second is the Autumn 2026 recording listed for Lecture 1 on the official 2026 syllabus (https://cme295.stanford.edu/syllabus/). Lecture titles and video IDs were checked live on 2026-10-10 and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=Ub3GoFaUcds
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=114i2Kz-LZA
-title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer](https://www.youtube.com/watch?v=Ub3GoFaUcds), [Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers](https://www.youtube.com/watch?v=114i2Kz-LZA)
 

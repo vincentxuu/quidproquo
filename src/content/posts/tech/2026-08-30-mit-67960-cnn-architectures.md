@@ -19,6 +19,11 @@ draft: false
 
 [MIT 6.7960 Fall 2024 OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/) 第 4 講 [Architectures: Grids](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec04_mp4/)（YouTube: `bxVkZ4M-hIE`）由 Sara Beery 授課。這講先談為什麼要把結構假設（歸納偏置）寫進架構，再從局部性與權重共享推出卷積，帶出 CNN 的三大設計原則：**局部連接**、**權重共享**、**平移等變性**。配合 [Vision Book Ch.24](https://visionbook.mit.edu/convolutional_neural_nets.html) 必讀，這篇文章把講義重點重組成可直接套用的 CNN 設計框架，並附上可跑的 PyTorch 程式碼。
 
+```youtube
+url: https://www.youtube.com/watch?v=bxVkZ4M-hIE
+title: MIT 6.7960 Fall 2024 — Lec 04. Architectures: Grids
+```
+
 ## 為什麼 MLP 處理不好影像
 
 | 問題 | MLP 表現 | CNN 解法 |
@@ -259,11 +264,6 @@ print(f"經驗感受野像素數: {compute_rf(model)}")
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。 本文對應 OCW Lec 04 Architectures: Grids（CNN 與格狀資料）；早期曾依本站自訂編號標為 L05，2026-10-13 改標第 4 堂。影片的實際內容順序見下方「與影片的對應」。
-
-```youtube
-url: https://www.youtube.com/watch?v=bxVkZ4M-hIE
-title: MIT 6.7960 Fall 2024 — Lec 04. Architectures: Grids
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 04. Architectures: Grids](https://www.youtube.com/watch?v=bxVkZ4M-hIE)
 

@@ -30,6 +30,11 @@ glossary:
 
 本文依據 [IKMLab 課程 repo](https://github.com/IKMLab/NTHU_Natural_Language_Processing) 裡 Fall 2025 的 [Assignment 1 資料夾](https://github.com/IKMLab/NTHU_Natural_Language_Processing/tree/main/2025/Assignments/Assignment1)：題目說明 [NLP_HW1_word_emb.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment1/NLP_HW1_word_emb.pdf)、起始碼 [main.ipynb](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment1/main.ipynb)、處理好的 `questions-words.csv`，以及助教的[說明影片](https://youtu.be/nCS3GpHwqr8)（影片標題是「Week 2 Thu. - Assignment 1」，在 [2025 課表](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md)掛在 W2 那一列）。這份作業的存取等級是 **A3**：題目、起始碼、資料都公開，缺的是解答與評分腳本，那些在 NTU COOL 上，校外讀者拿不到。
 
+```youtube
+url: https://www.youtube.com/watch?v=nCS3GpHwqr8
+title: 2025 HW1 說明影片
+```
+
 ## 作業在考什麼
 
 題目 PDF 對 analogy 的說法是：「A is to B as C is to D」。拿詞向量作答，就是算 B − A + C，再找離這個向量最近的詞，看它是不是 D。
@@ -125,11 +130,6 @@ PDF 第 28 頁列出建議的前處理：去掉非英文詞、去停用詞、lem
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=nCS3GpHwqr8
-title: 2025 HW1 說明影片
-```
 
 原始影片：[2025 HW1 說明影片](https://www.youtube.com/watch?v=nCS3GpHwqr8)
 

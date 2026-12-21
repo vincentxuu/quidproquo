@@ -21,6 +21,11 @@ draft: false
 
 第一講把 efficiency 放到課程中央；第二講立刻要求你把它算出來。問題不再是籠統的「這個模型很大」。你要問訓練 70B 模型需要多少運算、八張 H100 裝得下多大的 AdamW 模型，以及操作受算力或記憶體頻寬限制。
 
+```youtube
+url: https://www.youtube.com/watch?v=kuYAsz7zspQ
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)
+```
+
 ## 所有東西最後都是 tensor
 
 資料、參數、梯度、activation 與 optimizer state 都存在 tensor 裡。估算記憶體只需要兩個量：元素數量與每個元素的 bytes。fp32 每個值 4 bytes；fp16 和 bf16 是 2 bytes。bf16 保留接近 fp32 的動態範圍，解析度則較低，因此深度學習常用 bf16 儲存參數、activation 與梯度，optimizer state 留在 fp32。
@@ -84,11 +89,6 @@ Optimizer 的算術成本通常不像矩陣乘法那麼大，卻可能受 memory
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 2（PyTorch (einops)，講者 Percy）。字幕涵蓋 einops／einsum、bf16／fp32、H100、AdamW、arithmetic intensity 與 roofline、MFU、backward 約為 forward 兩倍與 6×參數×token 的估算、gradient accumulation 與 checkpointing。逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=kuYAsz7zspQ
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)](https://www.youtube.com/watch?v=kuYAsz7zspQ)
 

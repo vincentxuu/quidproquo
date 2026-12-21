@@ -19,6 +19,16 @@ series:
 
 第 5–10 講形成課程的演算法核心：[官方 agenda](https://rail.eecs.berkeley.edu/deeprlcourse/)依序是 Policy Gradients、Actor Critic、Value-Based RL、Q-learning in Practice，以及兩講 Advanced Policy Gradients。讀法應沿著「估計什麼、資料從哪來、偏差與變異怎麼交換」前進。
 
+```youtube
+url: https://www.youtube.com/watch?v=S0D9REIVdg4
+title: CS 185/285 (Spring 2026): Lecture 5, Policy Gradients
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=PCOyNjwyFvk
+title: CS 185/285 (Spring 2026): Lecture 7, Value-Based RL
+```
+
 ## Policy-based：直接改善 policy
 
 L5 從 trajectory objective 推出 policy gradient；reward-to-go、baseline 與 advantage 都是在不改目標的前提下降低估計變異。L6 的 actor-critic 用 critic 估計 actor 的更新訊號，換來可能的 function-approximation bias。Section 3 把兩者接起來，Section 5 再處理進階 policy gradient。
@@ -38,16 +48,6 @@ L7–8 從 Bellman backup 進入 DQN 與實務穩定技巧。L9–10 回到更�
 ## 課程影片來源
 
 2026-10-10 即時核對：講師已把 Spring 2026 講課錄影公開在 RAIL 的 YouTube 頻道（播放清單「CS 185/285: Deep Reinforcement Learning (Spring 2026)」，27 支，2026-08-15 起公開）。講次編號與官方投影片清單一致，這些錄影對應本文涵蓋的講次。課程 syllabus 仍寫錄影在 bCourses，但觀看這些錄影不需要它；2026-12-06 重查時，課站首頁已直接連到這份 Spring 2026 播放清單。此處嵌入其中兩講，其餘請見播放清單。
-
-```youtube
-url: https://www.youtube.com/watch?v=S0D9REIVdg4
-title: CS 185/285 (Spring 2026): Lecture 5, Policy Gradients
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=PCOyNjwyFvk
-title: CS 185/285 (Spring 2026): Lecture 7, Value-Based RL
-```
 
 原始影片：[CS 185/285 (Spring 2026): Lecture 5, Policy Gradients](https://www.youtube.com/watch?v=S0D9REIVdg4)、[CS 185/285 (Spring 2026): Lecture 7, Value-Based RL](https://www.youtube.com/watch?v=PCOyNjwyFvk)
 

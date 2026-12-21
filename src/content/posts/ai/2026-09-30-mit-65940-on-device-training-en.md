@@ -40,6 +40,11 @@ glossary:
 
 Pages 2–3 give two reasons. **Customization**: sensors keep collecting new data, and the model needs to adapt. **Privacy**: sensitive data such as code or enterprise data should not go to the cloud. The Lecture Plan on page 4 has six items: gradient leakage, the training memory bottleneck, TinyTL, SparseBP, QAS, and PockEngine. The first is about privacy; the other five are about memory.
 
+```youtube
+url: https://www.youtube.com/watch?v=1YuD_5UQxsA
+title: EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)
+```
+
 ## Sharing only gradients is not safe either
 
 Pages 6–11 introduce FedAvg from [federated learning](https://arxiv.org/abs/1602.05629): each device trains on local data for N steps, sends its updated model to a server to be averaged, and receives the average back. The slides stress that important private data never leaves the device.
@@ -174,11 +179,6 @@ Pages 94–100 show results across platforms:
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=1YuD_5UQxsA
-title: EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=1YuD_5UQxsA)
 

@@ -20,6 +20,11 @@ draft: false
 
 [Lectures 13–18](https://inst.eecs.berkeley.edu/~cs188/sp26/) progress from probability and Bayes nets through exact inference and sampling to HMMs and particle filtering. [Project 4: Ghostbusters](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj4/) makes the sequence concrete: Pacman cannot see ghosts and receives only noisy Manhattan-distance readings, so it must maintain location beliefs and pursue targets.
 
+```youtube
+url: https://www.youtube.com/watch?v=Q9TPylxjNoA
+title: CS188 Spring 2026 Lecture 13: Probability
+```
+
 ## Factor operations are not mechanical tables
 
 Joining factors combines compatible information; elimination sums over a variable no longer needed. Variable-elimination cost and intermediate factor sizes depend on order; correct exact inference for the same query and evidence should give the same result. Before each implementation step, state what distribution the factor represents and check conditioned versus unconditioned variables instead of manipulating dictionary keys blindly.
@@ -49,11 +54,6 @@ Now assume each location has probability `0.75` of staying put and `0.25` of mov
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist ([CS188 SP26] Live Lectures, 28 videos) were checked live on 2026-10-10; the lecture recording embedded here is listed there as a “Recording”. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=Q9TPylxjNoA
-title: CS188 Spring 2026 Lecture 13: Probability
-```
 
 Original videos: [CS188 Spring 2026 Lecture 13: Probability](https://www.youtube.com/watch?v=Q9TPylxjNoA)
 

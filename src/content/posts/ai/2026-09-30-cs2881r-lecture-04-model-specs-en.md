@@ -42,6 +42,11 @@ There is no student-written LessWrong weekly summary for this lecture (the serie
 
 Barak discloses his position up front. He focuses on the [OpenAI Model Spec](https://model-spec.openai.com/) for two reasons: he works at OpenAI and helped write it, so he knows it best; and he considers it the most detailed spec any lab has published. He hopes other companies will publish more detailed ones.
 
+```youtube
+url: https://www.youtube.com/watch?v=LQ0RRQKKluc
+title: CS2881R Fall 2025 L4: Model Specifications & Compliance
+```
+
 ## Start with what people actually do with ChatGPT
 
 The plan on the slides has two lines: **what** we want models to follow, and **how** we get them to follow it. Barak says ninety percent of the lecture is about the first.
@@ -217,11 +222,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-cs2881r-course-overvie
 ## Course video sources
 
 The corresponding public YouTube recording was verified against the official Fall 2025 lecture schedule.
-
-```youtube
-url: https://www.youtube.com/watch?v=LQ0RRQKKluc
-title: CS2881R Fall 2025 L4: Model Specifications & Compliance
-```
 
 Original videos: [CS2881R Fall 2025 L4: Model Specifications & Compliance](https://www.youtube.com/watch?v=LQ0RRQKKluc)
 

@@ -34,6 +34,11 @@ glossary:
 
 第 4 講就是這三個問題。投影片第 2 頁把整個剪枝單元拆成五個問題，第 3 講處理前三個，本講處理「Determine the Pruning Ratio」與「Fine-tune/Train Pruned Neural Network」，再加一整段系統與硬體支援。
 
+```youtube
+url: https://www.youtube.com/watch?v=upaZrpXkELc
+title: EfficientML.ai Lecture 4 - Pruning and Sparsity Part II (MIT 6.5940, Fall 2024)
+```
+
 ## 先把剪枝寫成一個最佳化問題
 
 第 4 頁給了剪枝的正式寫法：
@@ -171,11 +176,6 @@ EIE 的第一個缺點，NVIDIA 用 M:N 稀疏回應。第 83–85 頁引用 [Mi
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=upaZrpXkELc
-title: EfficientML.ai Lecture 4 - Pruning and Sparsity Part II (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 4 - Pruning and Sparsity Part II (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=upaZrpXkELc)
 

@@ -38,6 +38,11 @@ glossary:
 
 **讀完這篇，你應該能畫出一次 RL 更新的資料流，說明為什麼訓練端要重算 logprob，以及新權重何時回到推論端。** 先用下面的小例子走完一輪，再看快取、非同步與服務化各在解決哪個瓶頸。
 
+```youtube
+url: https://www.youtube.com/watch?v=dwR6NP9nI-8
+title: CMU AI Agents 2026: 12. RL Systems
+```
+
 ## 為什麼不直接用 PyTorch 手刻
 
 投影片開頭把 policy gradient 更新拆成一串操作：環境給狀態和驗證、agent harness 跑出動作，然後是 `forward`、`backward`、`optim_step`。看起來手寫幾十行 PyTorch 就能湊出來。
@@ -216,11 +221,6 @@ SPMD 版本的偽碼很短：前四個 rank 組成訓練群組，持續取 batch
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 12 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，標題與講次對應本課程。本篇內文依投影片撰寫，尚未依錄影內容核對或補充。
-
-```youtube
-url: https://www.youtube.com/watch?v=dwR6NP9nI-8
-title: CMU AI Agents 2026: 12. RL Systems
-```
 
 原始影片：[CMU AI Agents 2026: 12. RL Systems](https://www.youtube.com/watch?v=dwR6NP9nI-8)
 

@@ -27,6 +27,16 @@ draft: false
 
 這兩講上完隔週就是期中考（3/17），所以文末附一套用官方考題自評的流程。
 
+```youtube
+url: https://www.youtube.com/watch?v=Z1KuNG9HyiQ
+title: Lecture 14 錄影：MLE, MAP and Bias-Variance Trade-off
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=ArSadC8hY-Q
+title: Lecture 16 錄影：Entropy, Information, and Logistic Regression
+```
+
 ## 教材在哪、能拿到什麼
 
 | 項目 | 官方標題／內容 | 教材 | Bishop 指定閱讀 |
@@ -146,16 +156,6 @@ draft: false
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=Z1KuNG9HyiQ
-title: Lecture 14 錄影：MLE, MAP and Bias-Variance Trade-off
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=ArSadC8hY-Q
-title: Lecture 16 錄影：Entropy, Information, and Logistic Regression
-```
 
 原始影片：[Lecture 14 錄影：MLE, MAP and Bias-Variance Trade-off](https://www.youtube.com/watch?v=Z1KuNG9HyiQ)、[Lecture 16 錄影：Entropy, Information, and Logistic Regression](https://www.youtube.com/watch?v=ArSadC8hY-Q)
 

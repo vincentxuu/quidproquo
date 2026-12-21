@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=QxOzQRtd440
+title: MIT 6.7960 Fall 2024 — Lec 11. Representation Learning: Reconstruction-Based
+```
+
 ## 什麼是「表示」，為什麼它重要
 
 深度學習真正的產品不是最後那層分類器，而是**中間那個把輸入壓縮成的向量表示（representation）**。同一張貓的圖，經過好的表示之後，貓與貓會在向量空間裡靠近、貓與汽車會遠離——下游任務（分類、檢索、生成）都因此變簡單。
@@ -107,11 +112,6 @@ z_q = argmin_k ‖z − e_k‖   →   用 e_k 當作離散表示
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=QxOzQRtd440
-title: MIT 6.7960 Fall 2024 — Lec 11. Representation Learning: Reconstruction-Based
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 11. Representation Learning: Reconstruction-Based](https://www.youtube.com/watch?v=QxOzQRtd440)
 

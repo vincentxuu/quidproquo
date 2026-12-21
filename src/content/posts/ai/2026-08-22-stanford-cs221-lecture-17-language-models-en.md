@@ -21,6 +21,11 @@ This post is rewritten only from the official slides for **Stanford CS221 Autumn
 
 > Material gap: The scope below is limited to what the static PDF supports. The slides do not provide a complete Transformer derivation, reproducible training code, systems benchmark table, classroom interaction record, or Canvas material; those gaps are not filled with generic textbook content.
 
+```youtube
+url: https://www.youtube.com/watch?v=3orP3u2-jcg
+title: Stanford CS221 | Autumn 2025 | Lecture 17: Language Models
+```
+
 ## The lecture map
 
 The PDF's agenda has four stops:
@@ -141,11 +146,6 @@ The reliable takeaway is therefore not that next-token prediction explains intel
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 17, the same term and lecture number this article follows. It matches item 17 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=3orP3u2-jcg
-title: Stanford CS221 | Autumn 2025 | Lecture 17: Language Models
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 17: Language Models](https://www.youtube.com/watch?v=3orP3u2-jcg)
 

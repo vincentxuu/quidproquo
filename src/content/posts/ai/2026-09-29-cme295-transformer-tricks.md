@@ -42,6 +42,11 @@ glossary:
 
 投影片分五段：位置編碼 → layer normalization → attention approximation → Transformer 模型分類 → BERT 深入拆解。前三段是「零件升級」，後兩段是「整台機器怎麼分家」。
 
+```youtube
+url: https://www.youtube.com/watch?v=yT84Y5zCnaA
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks
+```
+
 ## 位置資訊：從「加一個向量」到「轉一個角度」
 
 ### 為什麼需要位置
@@ -244,11 +249,6 @@ BERT 這一支沒有消失。投影片說它在業界「凡是跟 encoding 有�
 ## 課程影片來源
 
 下列影片取自 Stanford Online 的 CME295 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
-
-```youtube
-url: https://www.youtube.com/watch?v=yT84Y5zCnaA
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks
-```
 
 原始影片：[Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks](https://www.youtube.com/watch?v=yT84Y5zCnaA)
 

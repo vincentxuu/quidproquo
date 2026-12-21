@@ -41,6 +41,11 @@ glossary:
 
 這篇照課堂順序走：開場的成功與失敗案例、agent 的定義、從語言模型走到 agent 的三步、六種能力、訓練與 harness 的取捨、agent 系統的五個組成，最後是這門課的學習目標。課程形式、評分和作業細節放在[系列總覽](/posts/ai/2026-09-29-cmu-11768-course-overview)。
 
+```youtube
+url: https://www.youtube.com/watch?v=UwfjzyLnvMg
+title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
+```
+
 ## 開場：agent 已經能做大事，也會闖大禍
 
 Fried 用兩個對比的例子開場。
@@ -281,11 +286,6 @@ Neubig 接著強調：agent 比你在其他機器學習課碰過的東西都複�
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 1 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=UwfjzyLnvMg
-title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
-```
 
 原始影片：[CMU AI Agents 2026: 1. What are Agents and How Do They Work?](https://www.youtube.com/watch?v=UwfjzyLnvMg)
 

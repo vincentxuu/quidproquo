@@ -35,6 +35,16 @@ glossary:
 
 這是整個系列最陡的一篇。以下只講直覺，並用 notebook 的 equality task 當貫穿的例子，形式定義收在折疊區塊裡。
 
+```youtube
+url: https://www.youtube.com/watch?v=6pwpOOj33aw
+title: Stanford XCS224U I Analysis NLU, Pt 4: Casual Abstraction & Interchange Intervention Training (IIT)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=fSx1Vj0BZj0
+title: Stanford XCS224U: Analysis NLU, Part 5: Distributed Alignment Search (DAS) & Conclusion I Spring 23
+```
+
 ## 先記住上一篇卡在哪
 
 上一篇的加法網路裡，probe 說 L2 存了 x + y，但 L2 對輸出的權重是 0。**有資訊，不代表有用到。** probing 回答不了「模型是不是靠這個在做決定」。這篇的工具要回答的正是這一題，而且回答的方式是直接動手改模型的內部狀態。
@@ -197,16 +207,6 @@ notebook 的數字取自存檔輸出，你重跑時會隨隨機種子與環境�
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=6pwpOOj33aw
-title: Stanford XCS224U I Analysis NLU, Pt 4: Casual Abstraction & Interchange Intervention Training (IIT)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=fSx1Vj0BZj0
-title: Stanford XCS224U: Analysis NLU, Part 5: Distributed Alignment Search (DAS) & Conclusion I Spring 23
-```
 
 原始影片：[Stanford XCS224U I Analysis NLU, Pt 4: Casual Abstraction & Interchange Intervention Training (IIT)](https://www.youtube.com/watch?v=6pwpOOj33aw)、[Stanford XCS224U: Analysis NLU, Part 5: Distributed Alignment Search (DAS) & Conclusion I Spring 23](https://www.youtube.com/watch?v=fSx1Vj0BZj0)
 

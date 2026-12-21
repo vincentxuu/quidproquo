@@ -21,6 +21,11 @@ draft: false
 
 Access is **A3 minus grading**: the task, starter code, and data links are public. Scores come only from uploading to [JudgeBoi](https://ml.ee.ntu.edu.tw/home), which returned 502 on 2026-09-30. Code goes to NTU COOL, which needs an NTU account.
 
+```youtube
+url: https://www.youtube.com/watch?v=HlSGih7bnrs
+title: HW5 walkthrough video (YouTube, in Chinese)
+```
+
 ## What the assignment asks
 
 The slides open with two pictures. The first, "finetuning is powerful," shows a weight-loss word problem: the original model gets it wrong, and after fine-tuning on a math dataset it gets it right. The second, "finetuning leads to forgetting," shows a harmful prompt dressed up as an "ethical hacker" request. The original model refuses and offers defensive advice. After math fine-tuning, it starts listing intrusion steps.
@@ -138,11 +143,6 @@ Series navigation: Previous [Harness Engineering](/posts/ai/2026-09-30-ntu-ml202
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=HlSGih7bnrs
-title: HW5 walkthrough video (YouTube, in Chinese)
-```
 
 Original videos: [HW5 walkthrough video (YouTube, in Chinese)](https://www.youtube.com/watch?v=HlSGih7bnrs)
 

@@ -35,6 +35,16 @@ glossary:
 
 讀這七節最好的方式，是一直問同一個問題：**這個家族改了預訓練的哪一環？**
 
+```youtube
+url: https://www.youtube.com/watch?v=sNw40lEhaIQ
+title: Stanford XCS224U: NLU I Contextual Word Representations, Part 4: GPT I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=H0Zw0_22JRg
+title: Stanford XCS224U: NLU I Contextual Word Representations, Part 5: BERT I Spring 2023
+```
+
 ## 先看全貌
 
 | 家族 | 改了哪一環 | 課程引用的證據 |
@@ -227,16 +237,6 @@ notebook 的流程：
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=sNw40lEhaIQ
-title: Stanford XCS224U: NLU I Contextual Word Representations, Part 4: GPT I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=H0Zw0_22JRg
-title: Stanford XCS224U: NLU I Contextual Word Representations, Part 5: BERT I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Contextual Word Representations, Part 4: GPT I Spring 2023](https://www.youtube.com/watch?v=sNw40lEhaIQ)、[Stanford XCS224U: NLU I Contextual Word Representations, Part 5: BERT I Spring 2023](https://www.youtube.com/watch?v=H0Zw0_22JRg)
 其他相關影片（僅文字連結）：[Stanford XCS224U: NLU I Contextual Word Representations, Part 6: RoBERTa I Spring 2023](https://www.youtube.com/watch?v=ZIRQM-W02Cs)、[Stanford XCS224U: NLU I Contextual Word Representations, Part 7: ELECTRA I Spring 2023](https://www.youtube.com/watch?v=QFMBRk26AjU)、[Stanford XCS224U: NLU I Contextual Word Representations, Part 8: Seq2seq Architectures I Spring 2023](https://www.youtube.com/watch?v=ymKWRZgHwPc)、[Stanford XCS224U: NLU I Contextual Word Representations, Part 9: Distillation I Spring 2023](https://www.youtube.com/watch?v=f9cfLq9T6MI)、[Stanford XCS224U: NLU I Contextual Word Representations, Part 10: Wrap-up I Spring 2023](https://www.youtube.com/watch?v=ni3T4vStzBI)

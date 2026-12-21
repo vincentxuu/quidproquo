@@ -36,6 +36,11 @@ glossary:
 
 時間慣例和整個系列一樣：t=0 是雜訊，t=1 是資料。
 
+```youtube
+url: https://www.youtube.com/watch?v=8oWZ1bHwyRI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)
+```
+
 ## 先統一用詞：guided 不是 conditional
 
 **Remark 25** 先處理一個撞名問題。前幾講的「conditional」一直指「以單一資料點 z 為條件」，例如條件機率路徑 `p_t(x|z)`、條件向量場 `u_t^target(x|z)`。現在又多了一種條件：prompt y。為了不混淆，講義把「以 y 為條件」一律叫 **guided**。
@@ -225,11 +230,6 @@ w>1 時，`X_1` 的分佈**不再**是 `p_data(·|y)`。講義說 CFG 主要是�
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=8oWZ1bHwyRI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)
-```
 
 原始影片：[MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)](https://www.youtube.com/watch?v=8oWZ1bHwyRI)
 

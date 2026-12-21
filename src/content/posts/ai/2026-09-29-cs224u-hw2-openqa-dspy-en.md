@@ -35,6 +35,11 @@ In the [Assignment 2 overview screencast](https://www.youtube.com/watch?v=NQUxBV
 
 This post covers the question structure, points, required resources, and where the notebook breaks if you run it as-is today. **It gives no solutions.**
 
+```youtube
+url: https://www.youtube.com/watch?v=NQUxBVOJM14
+title: Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023
+```
+
 ## Where it sits in the course
 
 The 2023 schedule puts Assignment 2 in the second unit, "Retrieval augmented in-context learning." The April 17 session opens with the [Overview of Assign/bakeoff 2 slides](https://web.stanford.edu/class/cs224u/slides/cs224u-hw2-overview-2023.pdf), followed by the Information retrieval and In-context learning lectures. The assignment, bake-off, and Quiz 2 were all due April 26 at 3:00 pm Pacific.
@@ -186,11 +191,6 @@ One thing to do tonight: clone the repo, download only the 600 MB index, start t
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=NQUxBVOJM14
-title: Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023](https://www.youtube.com/watch?v=NQUxBVOJM14)
 

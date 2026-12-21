@@ -40,6 +40,11 @@ glossary:
 
 投影片第 2 頁的 Lecture Plan 有四項：什麼是 tinyML、tinyML 的挑戰、tiny 神經網路設計、應用（視覺、語音、時間序列／異常偵測）。本篇照這個順序走。
 
+```youtube
+url: https://www.youtube.com/watch?v=uR1KKhIhHEk
+title: EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940, Fall 2024)
+```
+
 ## 什麼是 tinyML：從雲端一路縮到 IoT
 
 Song Han 用一條光譜開場（第 5–8 頁）：**Cloud AI → Mobile AI → Tiny AI**。雲端靠 GPU/TPU，資料上傳後推論；行動端靠手機；再往下就是 IoT 裝置裡的微控制器。
@@ -152,11 +157,6 @@ Song Han 用一條光譜開場（第 5–8 頁）：**Cloud AI → Mobile AI →
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=uR1KKhIhHEk
-title: EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=uR1KKhIhHEk)
 

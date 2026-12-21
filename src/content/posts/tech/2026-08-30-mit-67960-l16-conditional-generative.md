@@ -30,6 +30,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=zaMcHuJwe1w
+title: MIT 6.7960 Fall 2024 — Lec 16. Generative Models: Conditional Models
+```
+
 ## 從「生成」到「條件生成」
 
 L14–L15 都在生成 `x`，但實務上我們更常需要的是**給條件 `y`，生成對應的 `x`**：`y` 可能是類別、句子、另一張影像。條件生成模型回答的問題是：`p(x | y)` 怎麼估、怎麼採樣。
@@ -112,11 +117,6 @@ x_{t−1} ← x_t − γ · ∇_{x_t} log p(y | x_t) + 噪聲
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=zaMcHuJwe1w
-title: MIT 6.7960 Fall 2024 — Lec 16. Generative Models: Conditional Models
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 16. Generative Models: Conditional Models](https://www.youtube.com/watch?v=zaMcHuJwe1w)
 

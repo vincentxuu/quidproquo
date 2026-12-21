@@ -23,6 +23,12 @@ draft: false
 
 需要先補先備概念，可先讀[候選生成](/posts/ai/2026-10-11-stanford-cs329a-lecture-02-test-time-compute)與[驗證](/posts/ai/2026-10-11-stanford-cs329a-lecture-03-robust-verification)。
 
+```youtube
+url: https://www.youtube.com/watch?v=yVnmHSAy3ck
+title: Stanford CS329A — Lecture 6
+captions: en
+```
+
 ## 先把成功路徑留成資料
 
 STaR 的做法是產生解題理由、核對最後答案，再用通過的理由做監督式微調。答錯的題目可以提供已知正解，請模型重新產生理由；收進資料時拿掉答案提示，讓模型學習從題目產生完整解答。新模型再產生下一批資料，形成循環。
@@ -66,12 +72,6 @@ DAPO 還分別調整 clipping 上界以維持探索、採 token 層級的 loss �
 ## 課程影片來源
 
 [Stanford Online — Part 6](https://www.youtube.com/watch?v=yVnmHSAy3ck)
-
-```youtube
-url: https://www.youtube.com/watch?v=yVnmHSAy3ck
-title: Stanford CS329A — Lecture 6
-captions: en
-```
 
 ## 參考資料
 

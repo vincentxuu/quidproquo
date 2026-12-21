@@ -43,6 +43,11 @@ glossary:
 
 存取等級是 [課程地圖](/posts/learning/2026-08-21-global-ai-cs-course-map) 的 **A3 足以自學**，但這一講沒有對應的 lab。**Fall 2026 對照**：截至 2026-09-30，[Fall 2026 課程頁](https://hanlab.mit.edu/courses/2026-fall-65940)只放出 L1–L6，這一講還沒上線。
 
+```youtube
+url: https://www.youtube.com/watch?v=Ubj3QXv4rjw
+title: EfficientML.ai Lecture 9 - Knowledge Distillation (MIT 6.5940, Fall 2024)
+```
+
 ## 為什麼這門課要講蒸餾
 
 前幾講的工具，pruning、quantization、[NAS](/posts/ai/2026-09-30-mit-65940-nas-hardware-aware)，都在改模型本身：砍掉參數、降低位元、換一個更省的架構。這一講問的是另一件事：架構定了、模型很小，**怎麼把它訓練得更好？**
@@ -157,11 +162,6 @@ L_aug = L(W_base) + α · L([W_base, W_aug])
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=Ubj3QXv4rjw
-title: EfficientML.ai Lecture 9 - Knowledge Distillation (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 9 - Knowledge Distillation (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=Ubj3QXv4rjw)
 

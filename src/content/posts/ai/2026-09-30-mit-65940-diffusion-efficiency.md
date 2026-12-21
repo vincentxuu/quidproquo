@@ -40,6 +40,11 @@ glossary:
 
 第 6 頁的 Lecture Plan 分三段。第一段是 diffusion 基礎：DDPM、條件生成、latent diffusion、影像編輯、個人化。第二段是快速取樣：DDIM 與 distillation。第三段是加速技巧：sparsity、quantization、parallelism。前兩段在其他課也講得到，第三段幾乎都是 MIT HAN Lab 自己的研究，是這門課獨有的部分。
 
+```youtube
+url: https://www.youtube.com/watch?v=LXrqmQrscf0
+title: EfficientML.ai Lecture 18 - Diffusion Models (MIT 6.5940, Fall 2024)
+```
+
 ## 先搞懂為什麼慢：DDPM 的兩個過程
 
 第 9–18 頁講 [DDPM（Ho et al., NeurIPS 2020）](https://arxiv.org/abs/2006.11239)。它有兩個方向相反的過程：
@@ -152,11 +157,6 @@ MACs 少了，延遲不一定跟著少，所以第 78 頁在 RTX 3090 上量了�
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=LXrqmQrscf0
-title: EfficientML.ai Lecture 18 - Diffusion Models (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 18 - Diffusion Models (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=LXrqmQrscf0)
 

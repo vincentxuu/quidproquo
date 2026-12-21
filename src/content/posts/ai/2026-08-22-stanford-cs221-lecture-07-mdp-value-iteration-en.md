@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 7**, taught by Percy 
 
 > Material gap: The official lecture artifact and video are public; the local `mdp.py` does not provide the full spoken lecture, Canvas interactions, assignment solutions, or hidden tests. The claims below therefore stay with what the source directly demonstrates or what follows from its equations. Details from another term, unseen video material, or intuition are not presented as Lecture 7 conclusions.
 
+```youtube
+url: https://www.youtube.com/watch?v=2ZtF1j3n6XE
+title: Stanford CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes
+```
+
 ## 1. Start with search: why an MDP is needed
 
 `main()` begins by recalling last week's search. `TravelSearchProblem(num_locs=10)` has `start_state()`, `successors(state)`, and `is_end(state)`: each successor packages an action, a cost, and a next state. In search, executing an action from a state leads deterministically to one new state, so a solution can be described as an action sequence from start to goal; path cost then compares candidate solutions.
@@ -160,11 +165,6 @@ Do not just memorize “take the max”; audit the contract. Does the state reta
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 7, the same term and lecture number this article follows. It matches item 7 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=2ZtF1j3n6XE
-title: Stanford CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes](https://www.youtube.com/watch?v=2ZtF1j3n6XE)
 

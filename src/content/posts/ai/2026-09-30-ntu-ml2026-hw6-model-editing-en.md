@@ -21,6 +21,11 @@ draft: false
 
 Access is **A3 minus grading**: the slides and Colab are public, and you can reproduce the experiments. But **the quiz questions themselves** are on NTU COOL, which needs an NTU account. hw6.pdf gives only the question counts and point values, not the questions.
 
+```youtube
+url: https://www.youtube.com/watch?v=AR1bNACLOAU
+title: HW6 walkthrough video (YouTube)
+```
+
 ## Prerequisite: no lecture this semester covers model editing
 
 HW6 doesn't map to any lecture this semester, and hw6.pdf names no prerequisite video. The 2025 edition of the course, though, has a lecture titled ["Micro-surgery for AI: a brief look at Model Editing"](https://youtu.be/9HPsz7F0mJg) (in Chinese; slides: [edit.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2025-course-data/edit.pdf)), and that semester's homework list also had an HW8 on Model Editing. I suggest watching that lecture for background (my suggestion, not an official requirement). The Colab's data file is still named `HW8_data.json`, a sign this assignment was carried over from the 2025 version.
@@ -126,11 +131,6 @@ Series navigation: Previous [Self-Correction: Can a Model Fix Its Own Mistakes?]
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=AR1bNACLOAU
-title: HW6 walkthrough video (YouTube)
-```
 
 Original videos: [HW6 walkthrough video (YouTube)](https://www.youtube.com/watch?v=AR1bNACLOAU)
 

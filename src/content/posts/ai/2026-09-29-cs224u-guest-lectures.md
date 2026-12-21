@@ -36,6 +36,16 @@ glossary:
 
 本系列把這兩場從單元一搬到最後，理由很單純：[第 4 篇](/posts/ai/2026-09-29-cs224u-contextual-reps-model-families)剛講完 GPT、BERT、ELECTRA 這些模型家族，緊接著塞一個「文字也能用擴散生成」和一整套分散式訓練工程，等於同一段路上連跳兩個大台階。它們跟作業、期末專案都沒有直接關係，是「課程主線之外，2023 年這群人還在想什麼」的切片。
 
+```youtube
+url: https://www.youtube.com/watch?v=4-kuJpVrr7M
+title: Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 1 I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=JVKtPZsiv4k
+title: Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 2 I Spring 2023
+```
+
 ## 這兩場拿得到什麼
 
 | 講座 | 官方材料 | 錄影 | 存取判斷 |
@@ -162,16 +172,6 @@ Karamcheti 的投影片副標寫著「Stanford || Zoom || Folks 2x-ing the Recor
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=4-kuJpVrr7M
-title: Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 1 I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=JVKtPZsiv4k
-title: Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 2 I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 1 I Spring 2023](https://www.youtube.com/watch?v=4-kuJpVrr7M)、[Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 2 I Spring 2023](https://www.youtube.com/watch?v=JVKtPZsiv4k)
 

@@ -37,6 +37,11 @@ He splits "AI that writes code" into three levels: writing a snippet (a single c
 
 This post follows the lecture's order through seven parts: training code models, evaluating generated code, the agentic coding loop, toolset design, evaluating and training coding agents, frontend development, and development tasks beyond the inner loop. The final section, on models that predict code behavior, ran out of class time; I cover it from the slides.
 
+```youtube
+url: https://www.youtube.com/watch?v=1BWeH1oOM7k
+title: CMU AI Agents 2026: 6. Agents for Coding and Software Development
+```
+
 ## 1. Models that write code
 
 Start with single-step models: one prompt, one program out, no agent yet. To do even this, a model needs three abilities: the language itself (syntax, APIs, idioms), **editing** (conditioning on code on both sides instead of rewriting from scratch), and **reasoning** (from specification to behavior). Neubig singles out reasoning: code and math are the two most successful applications of reasoning models because in both it is relatively easy to check whether an answer is right.
@@ -251,11 +256,6 @@ L6 is the first Domain lecture after the Capabilities module, landing the pieces
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 6, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=1BWeH1oOM7k
-title: CMU AI Agents 2026: 6. Agents for Coding and Software Development
-```
 
 Original videos: [CMU AI Agents 2026: 6. Agents for Coding and Software Development](https://www.youtube.com/watch?v=1BWeH1oOM7k)
 

@@ -36,6 +36,11 @@ The hardest part of the first class in an AI safety course is not listing risks.
 
 The first lecture of [CS 2881R](https://boazbk.github.io/mltheoryseminar/fall2025/) (2025-09-04) handles this by assigning two readings with opposite views plus one on measurement, then taking the definitions apart in class. This post follows the same three pieces: what to read, what Boaz covered, and what the student experiment found.
 
+```youtube
+url: https://www.youtube.com/watch?v=-NCiWaRS6So
+title: CS2881R Fall 2025 L1: Introduction
+```
+
 ## Materials for this lecture
 
 | Material | Status |
@@ -162,11 +167,6 @@ One thing to do tonight: write one sentence each for a capability-based and an i
 ## Course video sources
 
 The corresponding public YouTube recording was verified against the official Fall 2025 lecture schedule.
-
-```youtube
-url: https://www.youtube.com/watch?v=-NCiWaRS6So
-title: CS2881R Fall 2025 L1: Introduction
-```
 
 Original videos: [CS2881R Fall 2025 L1: Introduction](https://www.youtube.com/watch?v=-NCiWaRS6So)
 

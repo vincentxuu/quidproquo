@@ -31,6 +31,16 @@ glossary:
 
 這兩講接在 [Lec 21–22：Transformers](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-21-22-transformers) 和 [HW4](/posts/learning/2026-09-29-berkeley-cs189-sp26-hw4-resnet-transformer-dnabert) 之後。你已經會搭一個 transformer，這裡要回答兩個問題：怎麼把它訓練成 ChatGPT 這類的東西？沒有標籤的時候，要怎麼學到好的表徵？兩講共用一個核心想法：**自己造一個假的監督任務**。
 
+```youtube
+url: https://www.youtube.com/watch?v=m13yELgj02c
+title: Lecture 23 錄影：LLM Training And Applications
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=iGcer6b6mp8
+title: Lecture 24 錄影：Self-Supervised Learning
+```
+
 ## Lec 23：把 transformer 變成語言模型
 
 ### 分類：只看最後一個 token
@@ -172,16 +182,6 @@ Discussion 11 的三題都標著「F25 Dis11」，題目沿用 Fall 2025。它�
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=m13yELgj02c
-title: Lecture 23 錄影：LLM Training And Applications
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=iGcer6b6mp8
-title: Lecture 24 錄影：Self-Supervised Learning
-```
 
 原始影片：[Lecture 23 錄影：LLM Training And Applications](https://www.youtube.com/watch?v=m13yELgj02c)、[Lecture 24 錄影：Self-Supervised Learning](https://www.youtube.com/watch?v=iGcer6b6mp8)
 

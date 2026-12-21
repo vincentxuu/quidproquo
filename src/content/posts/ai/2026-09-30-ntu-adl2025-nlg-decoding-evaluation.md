@@ -44,6 +44,16 @@ glossary:
 
 讀完這一堂要能做四件事：說出 teacher forcing 造成的落差與它為什麼在 LLM 上不嚴重；對一個小例子分別用 greedy、beam search、top-k、nucleus 選詞；說出 temperature 改的是什麼、不改的是什麼；分清楚 BLEU／ROUGE 這類評輸出的指標和 perplexity 這種評模型的指標，並手算一次。標成「本文自編」的例子不是課堂內容。
 
+```youtube
+url: https://www.youtube.com/watch?v=1d9WhPS6gv8
+title: ADL 9.1: Natural Language Generation 語言生成的詳細策略（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=agHrC93u7w8
+title: ADL 9.2: Decoding Algorithms 如何控制每次輸出哪個 Token 呢?（YouTube）
+```
+
 ## 從語言模型到 conditional LM
 
 講義第 3 頁先列出含有生成的任務：機器翻譯、抽象式摘要、對話、圖片描述（image captioning）、創意寫作。第 4–7 頁把它們統一成同一個問題。
@@ -280,16 +290,6 @@ Greedy 與 beam search 的輸出容易重複同一段話；純 sampling 偶爾�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=1d9WhPS6gv8
-title: ADL 9.1: Natural Language Generation 語言生成的詳細策略（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=agHrC93u7w8
-title: ADL 9.2: Decoding Algorithms 如何控制每次輸出哪個 Token 呢?（YouTube）
-```
 
 原始影片：[ADL 9.1: Natural Language Generation 語言生成的詳細策略（YouTube）](https://www.youtube.com/watch?v=1d9WhPS6gv8)、[ADL 9.2: Decoding Algorithms 如何控制每次輸出哪個 Token 呢?（YouTube）](https://www.youtube.com/watch?v=agHrC93u7w8)、[ADL 9.3: Generation Control 控制輸出內容的特性（YouTube）](https://www.youtube.com/watch?v=Jxg6MLpgKPM)、[ADL 9.4: NLG Evaluation 評估語言生成的結果（YouTube）](https://www.youtube.com/watch?v=gAsEAga1icM)、[ADL 9.5: RL for NLG 進一步提升語言生成結果（YouTube）](https://www.youtube.com/watch?v=Ly67whCaS4M)
 

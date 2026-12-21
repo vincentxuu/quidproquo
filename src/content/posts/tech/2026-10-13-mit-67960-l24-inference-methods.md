@@ -30,6 +30,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=mbgFTqKxR7A
+title: MIT 6.7960 Fall 2024 — Lec 24. Inference Methods for Deep Learning
+```
+
 ## 這一堂要回答的問題
 
 模型的權重已經固定，題目卻答不好。除了重新訓練，還有什麼辦法？
@@ -263,11 +268,6 @@ AlphaGo 就是這樣：樹搜尋找出最好的走法，再蒸餾成一個不必
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=mbgFTqKxR7A
-title: MIT 6.7960 Fall 2024 — Lec 24. Inference Methods for Deep Learning
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 24. Inference Methods for Deep Learning](https://www.youtube.com/watch?v=mbgFTqKxR7A)
 

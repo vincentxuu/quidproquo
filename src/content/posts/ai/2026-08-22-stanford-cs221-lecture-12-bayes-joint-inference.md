@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。
 
+```youtube
+url: https://www.youtube.com/watch?v=ec2rCf4iIqU
+title: Stanford CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I
+```
+
 ## TL;DR
 
 本講把 joint distribution 從完整表格拆成 Bayesian network factorization，並用 inference、probabilistic program 與 rejection sampling 顯示表示法和計算成本的交換。
@@ -280,11 +285,6 @@ Bayesian network 不同於固定 input → output 的 classifier：medical examp
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 12 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 12 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=ec2rCf4iIqU
-title: Stanford CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I](https://www.youtube.com/watch?v=ec2rCf4iIqU)
 

@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。因此本文不替這些部分補上不存在的數據或結論。
 
+```youtube
+url: https://www.youtube.com/watch?v=9CKRoKFdS5Y
+title: Stanford CS221 | Autumn 2025 | Lecture 11: Games II
+```
+
 ## 這一講的路線
 
 source 的 `main()` 先回顧上次的 two-player zero-sum games，接著把問題轉成：「能不能讓機器自己學會 evaluation function？」答案先由 TD learning 給出，再把學到的 value 放回遊戲策略。最後，課程從 turn-based games 走到 simultaneous games，並從 zero-sum 走到 non-zero-sum。
@@ -189,11 +194,6 @@ source 用三個 payoff 圖示例子對照：zero-sum Morra 的 Nash equilibrium
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 11 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 11 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=9CKRoKFdS5Y
-title: Stanford CS221 | Autumn 2025 | Lecture 11: Games II
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 11: Games II](https://www.youtube.com/watch?v=9CKRoKFdS5Y)
 

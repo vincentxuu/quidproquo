@@ -38,6 +38,11 @@ glossary:
 
 **Fall 2026 comparison**: The Fall 2026 [Lecture 6 slides](https://www.dropbox.com/scl/fi/4zry0dea0hrykoa2aoqp0/Lec06-Quantization-II.pdf?rlkey=cb7gol6t8jcrb8kyyxpxwjzfb&dl=0) (80 pages) and [recording](https://www.youtube.com/watch?v=_sHTMuOQY5A) are already up. The five-item Lecture Plan is word-for-word identical. A page-by-page comparison finds only two pages missing: a duplicate linear-quantization recap, and the chart of HAQ's bit allocation on edge versus cloud hardware (F24 page 80).
 
+```youtube
+url: https://www.youtube.com/watch?v=wrcgWm_nUeE
+title: EfficientML.ai Lecture 6 - Quantization Part II (MIT 6.5940, Fall 2024)
+```
+
 ## The question Lecture 5 left open
 
 Lecture 5 introduced two kinds of quantization: K-means (store integer indices plus a floating-point codebook) and linear quantization (`r = S(q − Z)`, where both weights and arithmetic can be integer). Page 3 of Lecture 6 reviews them side by side, and page 10 states the lecture's core question:
@@ -222,11 +227,6 @@ One thing you can do tonight: open the table on page 26 and work out VS-Quant's 
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=wrcgWm_nUeE
-title: EfficientML.ai Lecture 6 - Quantization Part II (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 6 - Quantization Part II (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=wrcgWm_nUeE)
 

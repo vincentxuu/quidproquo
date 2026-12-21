@@ -34,6 +34,11 @@ Pruning cuts the *number* of weights. Quantization cuts the *bits* per weight. L
 
 In practice, Lecture 5 covers only the first two methods. The summary on page 69 lists K-means and linear quantization only, and the comparison table on page 68 has a question mark in the binary/ternary column. The Lecture Plan of [Lecture 6](/posts/ai/2026-09-30-mit-65940-quantization-ptq-qat-en) is where binary and ternary quantization appear as a formal item. This post follows what the slides actually cover and leaves binary/ternary for the next one.
 
+```youtube
+url: https://www.youtube.com/watch?v=ymAzUz3qlIA
+title: EfficientML.ai Lecture 5 - Quantization Part I (MIT 6.5940, Fall 2024)
+```
+
 ## Why bit width matters
 
 Page 3 cites [Horowitz's ISSCC 2014 paper](https://doi.org/10.1109/ISSCC.2014.6757323) and lists the energy of various operations on a 45nm process. The standout pair: an 8-bit integer add costs 0.03 pJ and a 32-bit float add costs 0.9 pJ, a 30x gap. Multiplication points the same way, with 0.2 pJ for an 8-bit integer multiply and 3.7 pJ for a 32-bit float multiply.
@@ -205,11 +210,6 @@ Fall 2026's Lab 2 is labeled Quantization and had not been released as of 2026-0
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=ymAzUz3qlIA
-title: EfficientML.ai Lecture 5 - Quantization Part I (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 5 - Quantization Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=ymAzUz3qlIA)
 

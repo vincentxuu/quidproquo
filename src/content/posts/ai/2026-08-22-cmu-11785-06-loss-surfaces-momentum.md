@@ -20,6 +20,11 @@ series:
 
 本篇對應 CMU 11-785 Spring 2026 的 **Lecture 6: Training IV: Convergence, Loss Surfaces, and Momentum**。主要證據是[官方投影片](https://deeplearning.cs.cmu.edu/S26/documents/slides/lec6_convergence.pdf)與[官方 YouTube 錄影](https://youtu.be/zSD0r-qrUOg)；下文只整理兩者能支持的內容，不補寫課堂問答或未公開的講者說法。
 
+```youtube
+url: https://www.youtube.com/watch?v=zSD0r-qrUOg
+title: Lecture 6 official YouTube recording
+```
+
 ## 這一講處理什麼
 
 這講的中心是梯度下降的收斂（凸函數與二次函數上的步長選擇、各維度差異）、局部極小與鞍點、遞減或自適應的 learning rate、R-prop，以及 momentum 與 Nesterov 加速梯度。讀的時候要把「模型或演算法的定義」、「它最佳化的目標」與「實際計算怎麼流動」分開記。前者說明允許哪些函數，第二項說明訓練偏好什麼結果，最後一項才決定記憶體、速度與數值穩定性。
@@ -51,11 +56,6 @@ series:
 ## 課程影片來源
 
 影片連結已與本文採用版本的官方課程頁核對。
-
-```youtube
-url: https://www.youtube.com/watch?v=zSD0r-qrUOg
-title: Lecture 6 official YouTube recording
-```
 
 原始影片：[Lecture 6 official YouTube recording](https://www.youtube.com/watch?v=zSD0r-qrUOg)
 

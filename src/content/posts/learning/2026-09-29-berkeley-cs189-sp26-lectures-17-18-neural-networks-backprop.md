@@ -33,6 +33,16 @@ glossary:
 
 官方指定閱讀是 Bishop《[Deep Learning: Foundations and Concepts](https://www.bishopbook.com/)》6.1–6.3.1（Lec 17）與第 8 章開頭到 8.1.4、8.2 開頭（Lec 18，不含 8.2.1 之後）。
 
+```youtube
+url: https://www.youtube.com/watch?v=bMJ9igfvn1M
+title: Lecture 17 錄影：Neural Networks, Why We Need Depth, Universal Approximation Theorem, Activation Functions
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=XlaV_z2knjA
+title: Lecture 18 錄影：Neural Networks, Backpropagation
+```
+
 ## 場景：線性模型連 XOR 都學不會
 
 Lec 17 後半有一個完整的手算例子，改編自 Goodfellow 等人《[Deep Learning](https://www.deeplearningbook.org/contents/mlp.html)》第 6 章。資料只有四筆：
@@ -178,16 +188,6 @@ Discussion 8 只有兩題，都是證明題：
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=bMJ9igfvn1M
-title: Lecture 17 錄影：Neural Networks, Why We Need Depth, Universal Approximation Theorem, Activation Functions
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=XlaV_z2knjA
-title: Lecture 18 錄影：Neural Networks, Backpropagation
-```
 
 原始影片：[Lecture 17 錄影：Neural Networks, Why We Need Depth, Universal Approximation Theorem, Activation Functions](https://www.youtube.com/watch?v=bMJ9igfvn1M)、[Lecture 18 錄影：Neural Networks, Backpropagation](https://www.youtube.com/watch?v=XlaV_z2knjA)
 

@@ -37,6 +37,16 @@ glossary:
 
 這篇回答一個問題：**LLM 會編答案，要怎麼先「找對資料」？稀疏向量和稠密向量各有什麼長處？**
 
+```youtube
+url: https://www.youtube.com/watch?v=VHkMHSkJ4I4
+title: Week 10 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=SMVvvbXLYg4
+title: Week 10 Thu.
+```
+
 ## 幻覺與兩條緩解路線
 
 投影片引用 [Ji et al. 2023](https://arxiv.org/abs/2202.03629) 的定義：自然語言生成模型常常產生無意義、或和輸入不一致的文字，這叫 hallucination。緩解方法列了兩條（外加一個「…」）：
@@ -185,16 +195,6 @@ GTR 分兩階段訓練：
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=VHkMHSkJ4I4
-title: Week 10 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=SMVvvbXLYg4
-title: Week 10 Thu.
-```
 
 原始影片：[Week 10 Tue.](https://www.youtube.com/watch?v=VHkMHSkJ4I4)、[Week 10 Thu.](https://www.youtube.com/watch?v=SMVvvbXLYg4)
 

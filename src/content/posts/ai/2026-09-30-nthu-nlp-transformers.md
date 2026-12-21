@@ -32,6 +32,16 @@ glossary:
 
 投影片大綱分六段：RNN 的問題、attention 當解法、self-attention、Transformer encoder-decoder、Transformer 的成就、Transformer 變體。本篇照這個順序，用「場景 → 直覺 → 機制 → 連回模型 → 想深入」五層來寫。
 
+```youtube
+url: https://www.youtube.com/watch?v=tr5QyN5TswM
+title: Week 4 Thu.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=Dpswwk6UMCc
+title: Week 5 Tue.
+```
+
 ## 場景：John 住在紐約，RNN 卻忘了 John
 
 投影片第 3 頁用一個問答例子開場：句子開頭提到 John，後面講到 New York，要模型回答 John 住哪。RNN 裡，兩個字互相影響的程度由距離決定。John 的資訊要一路傳過將近 O(N) 個時間步才碰得到答案，途中早就被沖淡了。投影片的說法是：我們早就知道「越近越重要」不是理解句子的正確方式。
@@ -179,16 +189,6 @@ pos 是位置，i 是維度索引。偶數維用 sin、奇數維用 cos，波長
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：YouTube 公開且可嵌入。字幕核對後，Week 4 Thu. 涵蓋前半（RNN 與 attention 到 self-attention 起頭），Week 5 Tue. 涵蓋後半。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=tr5QyN5TswM
-title: Week 4 Thu.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=Dpswwk6UMCc
-title: Week 5 Tue.
-```
 
 原始影片：[Week 4 Thu.](https://www.youtube.com/watch?v=tr5QyN5TswM)、[Week 5 Tue.](https://www.youtube.com/watch?v=Dpswwk6UMCc)
 

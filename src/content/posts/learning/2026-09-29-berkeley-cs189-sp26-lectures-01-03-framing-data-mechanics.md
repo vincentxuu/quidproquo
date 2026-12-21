@@ -31,6 +31,16 @@ draft: false
 
 課本是 Bishop 與 Bishop 的《Deep Learning: Foundations and Concepts》，[bishopbook.com](https://www.bishopbook.com) 有免費的線上閱讀版。
 
+```youtube
+url: https://www.youtube.com/watch?v=IzfaWKuxThw
+title: Lecture 2 錄影：Data Tools
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=oVo_RajZ3aE
+title: Lecture 3 錄影：Machine Learning Mechanics - Terminology and Techniques
+```
+
 ## Lec 1：什麼問題該交給 ML
 
 Lecture 1 給的定義很短：機器學習是透過資料改進（學習）的軟體系統。它用兩個經典例子說明為什麼需要這件事：垃圾郵件很難定義，卻很容易舉例；人臉偵測很難寫成程式，卻很容易示範。
@@ -154,16 +164,6 @@ Lecture 3 最後幾頁在講作業：Part 1 是講課內容的應用（書面題
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。官方課表沒有列第 1 講的錄影。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=IzfaWKuxThw
-title: Lecture 2 錄影：Data Tools
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=oVo_RajZ3aE
-title: Lecture 3 錄影：Machine Learning Mechanics - Terminology and Techniques
-```
 
 原始影片：[Lecture 2 錄影：Data Tools](https://www.youtube.com/watch?v=IzfaWKuxThw)、[Lecture 3 錄影：Machine Learning Mechanics - Terminology and Techniques](https://www.youtube.com/watch?v=oVo_RajZ3aE)
 

@@ -46,6 +46,11 @@ glossary:
 
 整講延續第 1 講的泰迪熊：「Where is Cuddly?」「Find a bear near me!」「My teddy bear is cold.」三個問題分別對應三塊。
 
+```youtube
+url: https://www.youtube.com/watch?v=h-7S6HNq0Vg
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 7 - Agentic LLMs
+```
+
 ## RAG：回答之前先查資料
 
 ### 為什麼不能把所有資料都塞進 prompt
@@ -282,11 +287,6 @@ Google 2025 年發表的 [Agent2Agent（A2A）](https://developers.googleblog.co
 ## 課程影片來源
 
 下列影片取自 Stanford Online 的 CME295 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
-
-```youtube
-url: https://www.youtube.com/watch?v=h-7S6HNq0Vg
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 7 - Agentic LLMs
-```
 
 原始影片：[Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 7 - Agentic LLMs](https://www.youtube.com/watch?v=h-7S6HNq0Vg)
 

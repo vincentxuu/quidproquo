@@ -34,6 +34,11 @@ glossary:
 
 這一講**不談怎麼訓練**。你會看到一個神經網路向量場 `u_t^θ`，但它的參數怎麼學，是[第 2 講](/posts/ai/2026-09-30-mit-6s184-lecture-02-flow-matching)的事。
 
+```youtube
+url: https://www.youtube.com/watch?v=9eJQQVrUUoI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 01 - Flow and Diffusion Models (2026)
+```
+
 ## 先把「生成」講精確：四個 Key Idea
 
 講義 §1.3 用四個 Key Idea 把問題形式化。
@@ -230,11 +235,6 @@ Require: 神經網路 u_t^θ，步數 n，diffusion coefficient σ_t
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=9eJQQVrUUoI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 01 - Flow and Diffusion Models (2026)
-```
 
 原始影片：[MIT 6.S184: Flow Matching and Diffusion Models - Lecture 01 - Flow and Diffusion Models (2026)](https://www.youtube.com/watch?v=9eJQQVrUUoI)
 

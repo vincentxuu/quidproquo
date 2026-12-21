@@ -28,6 +28,16 @@ draft: false
 2. 為什麼 logistic regression 比 LDA「更一般」，卻不一定比較好。
 3. 為什麼 95% 準確率可能代表一個完全沒用的分類器。
 
+```youtube
+url: https://www.youtube.com/watch?v=oid6SvXy8Kw
+title: Lecture 11 錄影：Classification
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=xBCpwQt8A5w
+title: Lecture 12 錄影：Logistic Regression, Classifier Accuracy
+```
+
 ## 三種做分類器的方式
 
 Lec 11 開場列了三種策略：
@@ -196,16 +206,6 @@ Discussion 5 雖然排在 Lec 11 那週，三題的內容都是回歸與估計�
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=oid6SvXy8Kw
-title: Lecture 11 錄影：Classification
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=xBCpwQt8A5w
-title: Lecture 12 錄影：Logistic Regression, Classifier Accuracy
-```
 
 原始影片：[Lecture 11 錄影：Classification](https://www.youtube.com/watch?v=oid6SvXy8Kw)、[Lecture 12 錄影：Logistic Regression, Classifier Accuracy](https://www.youtube.com/watch?v=xBCpwQt8A5w)
 

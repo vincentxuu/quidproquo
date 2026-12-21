@@ -49,6 +49,11 @@ L10 answered along two paths. One reads the reasoning the model writes out, its 
 
 The course site lists four subtopics for the lecture: Activations, Sparse Auto Encoders (SAE), Black box models, and Chain of thought. This post covers all four, in the order the speakers actually used. Bowen said at the start that they would go "in reverse order of the stack": first the CoT, which is closer to an internal monologue, then activations, which are closer to signals in the brain.
 
+```youtube
+url: https://www.youtube.com/watch?v=79otWC2FQlE
+title: AI Safety (CS 2881) Lecture 10: Mechanistic Intepretability
+```
+
 ## Opening: being able to read a brain does not mean it cannot fool you
 
 Boaz Barak used about ten minutes to set up two things.
@@ -241,11 +246,6 @@ Some student questions worth noting:
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=79otWC2FQlE
-title: AI Safety (CS 2881) Lecture 10: Mechanistic Intepretability
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 10: Mechanistic Intepretability](https://www.youtube.com/watch?v=79otWC2FQlE)
 

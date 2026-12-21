@@ -24,6 +24,16 @@ The earlier lectures on linear and logistic regression were about *what* to mini
 
 On the schedule, Lec 13 (3/3) and Lec 15 (3/10) sit on either side of Lec 14 (MLE/MAP). This series combines the two optimization lectures into one post and covers Lec 14 in the [next one](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-14-16-mle-map-bias-variance-entropy-en).
 
+```youtube
+url: https://www.youtube.com/watch?v=1EAoNdjsOZw
+title: Lecture 13 recording: Conv. + Momentum + Adam + Stochastic Gradient Descent
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=6zV_GGgUa0Y
+title: Lecture 15 recording: Learning with Gradient Descent
+```
+
 ## Where the materials are
 
 | Lecture | Official title | Materials | Assigned Bishop reading |
@@ -133,16 +143,6 @@ Previous: [Lec 11–12: classification and logistic regression](/posts/learning/
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=1EAoNdjsOZw
-title: Lecture 13 recording: Conv. + Momentum + Adam + Stochastic Gradient Descent
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=6zV_GGgUa0Y
-title: Lecture 15 recording: Learning with Gradient Descent
-```
 
 Original videos: [Lecture 13 recording: Conv. + Momentum + Adam + Stochastic Gradient Descent](https://www.youtube.com/watch?v=1EAoNdjsOZw)、[Lecture 15 recording: Learning with Gradient Descent](https://www.youtube.com/watch?v=6zV_GGgUa0Y)
 

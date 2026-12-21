@@ -38,6 +38,16 @@ glossary:
 
 [上一篇](/posts/ai/2026-09-30-nthu-nlp-intro-text-processing)從資訊檢索的角度，把文字變成了向量。這一篇換成語言模型的角度。投影片第一頁的標題是「GAI Motivation」，列出監督式學習（文字分類、問答系統）的兩個問題：缺訓練資料、領域知識有限；下一頁接著說，產生句子最常見的方式就是一個字接一個字寫下去。
 
+```youtube
+url: https://www.youtube.com/watch?v=cqp5a39eyJQ
+title: Fall 2025 Week 2 Thu. 錄影
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=LFeFc0VtKRI
+title: Fall 2025 Week 3 Tue. 錄影
+```
+
 ## 統計語言模型：數 n-gram
 
 投影片先回顧 Markov（1913 年研究一個字母出現的機率怎麼取決於前一個字母）與 Shannon（1951 年〈Prediction and Entropy of Printed English〉），再用一段中文歌詞拼貼示範：在這段文字裡，「妳」後面接「說」的機率是 1/4，「沒停妳」後面接「說」的機率是 0。語言模型要做的，就是把這種條件機率學起來。
@@ -169,16 +179,6 @@ RNN 就是為序列設計的。投影片的比喻是「Moving average 進階版�
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：YouTube 公開且可嵌入。字幕核對後，Week 2 Thu. 涵蓋投影片前段（到 perplexity），Week 3 Tue. 涵蓋後段。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=cqp5a39eyJQ
-title: Fall 2025 Week 2 Thu. 錄影
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=LFeFc0VtKRI
-title: Fall 2025 Week 3 Tue. 錄影
-```
 
 原始影片：[Fall 2025 Week 2 Thu. 錄影](https://www.youtube.com/watch?v=cqp5a39eyJQ)、[Fall 2025 Week 3 Tue. 錄影](https://www.youtube.com/watch?v=LFeFc0VtKRI)
 

@@ -40,6 +40,16 @@ glossary:
 
 以下頁碼都是 PDF 的頁數，投影片角落印的頁碼有時差一兩頁。
 
+```youtube
+url: https://www.youtube.com/watch?v=U7EPZv8Kh9w
+title: EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=I0nKjPpZmMU
+title: EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2024)
+```
+
 ## 問題：模型長得比硬體快
 
 第一講開頭（第 3 頁）是一張雙線圖。一條線是語言模型的參數量：Transformer 0.05B、BERT 0.34B、GPT-2 1.5B、GPT-3 175B、MT-NLG 530B。另一條是 GPU 記憶體：從 V100 的 32GB 到 A100 的 80GB。兩條線越拉越開，圖上的註解是「Model compression bridges the gap」。第二講第 3 頁把這個落差講成一句話：摩爾定律大約每兩年 2 倍，深度學習模型每兩年 4 倍。
@@ -211,16 +221,6 @@ Fall 2026 的 [L1 投影片](https://www.dropbox.com/scl/fi/yi5oq4f9yzg9sikwcxm3
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=U7EPZv8Kh9w
-title: EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=I0nKjPpZmMU
-title: EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=U7EPZv8Kh9w)、[EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=I0nKjPpZmMU)
 

@@ -38,6 +38,11 @@ glossary:
 
 第 6 頁的 Lecture Plan 有四段：Transformer 基礎、設計變體、LLM、進階主題（多模態 LLM）。
 
+```youtube
+url: https://www.youtube.com/watch?v=EV6xb4xY708
+title: EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940, Fall 2024)
+```
+
 ## Transformer 基礎：成本藏在哪
 
 ### 為什麼離開 RNN 與 CNN
@@ -167,11 +172,6 @@ Perceiver Resampler 的設計本身就是效率選擇：視覺 token 越少，LL
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=EV6xb4xY708
-title: EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=EV6xb4xY708)
 

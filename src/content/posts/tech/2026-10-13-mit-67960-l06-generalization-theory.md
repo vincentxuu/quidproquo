@@ -29,6 +29,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=EiO8BBa-xdc
+title: MIT 6.7960 Fall 2024 — Lec 06. Generalization Theory
+```
+
 ## 這一堂要回答的問題
 
 教科書說模型太大會過擬合，所以要控制參數數量。但現在的網路容量大到能把整份訓練資料背下來，連隨機標籤都背得起來，卻愈大愈好。哪裡出了問題？
@@ -200,11 +205,6 @@ Isola 轉述他大約 2018 年與 Ilya Sutskever 的一段對話，並強調是�
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。OCW 錄影列表把這堂標為 Generalization Theory，投影片標題是 Neural Network Generalization，是同一堂。
-
-```youtube
-url: https://www.youtube.com/watch?v=EiO8BBa-xdc
-title: MIT 6.7960 Fall 2024 — Lec 06. Generalization Theory
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 06. Generalization Theory](https://www.youtube.com/watch?v=EiO8BBa-xdc)
 

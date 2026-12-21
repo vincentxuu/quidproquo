@@ -37,6 +37,16 @@ glossary:
 
 這份助教課和 [HF BERT 助教課](/posts/ai/2026-09-30-nthu-nlp-huggingface-bert-hw3)一樣是 2024 年版，沒有對應的作業，定位是參考實作。
 
+```youtube
+url: https://www.youtube.com/watch?v=zgjO_t5eu_E
+title: Week 9 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=zWMHxXc0QvA
+title: Week 9 Thu.
+```
+
 ## 一個任務、兩種架構
 
 投影片第 2 頁定了範圍：用 cross-entropy 訓練 GPT-2 和 T5 做**中文抽象式摘要**，主要套件是 PyTorch、Hugging Face、ROUGE。第 5 頁先分清兩種摘要：
@@ -156,16 +166,6 @@ labels = torch.where(
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=zgjO_t5eu_E
-title: Week 9 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=zWMHxXc0QvA
-title: Week 9 Thu.
-```
 
 原始影片：[Week 9 Tue.](https://www.youtube.com/watch?v=zgjO_t5eu_E)、[Week 9 Thu.](https://www.youtube.com/watch?v=zWMHxXc0QvA)
 

@@ -35,6 +35,16 @@ draft: false
 | Discussion 2 | 第 3 週 | [題目](https://drive.google.com/file/d/1MZs3r4ZOMhKUTAXjvLU9lxeCvGCUq1ND/view?usp=drive_link) / [解答](https://drive.google.com/file/d/1rGh1__n8Q7q9ScAJvSQWFsygwwsChh5V/view?usp=drive_link) / [Walkthrough](https://www.youtube.com/watch?v=Mf4deCkjUkQ&list=PL-ysCubq-Sa9uYDjsrzfmPCLLbjfOKVPd&index=3) | — |
 | Discussion 3 | 第 4 週 | [題目](https://drive.google.com/file/d/1PAxeqyZj4QAEW4tc7MBPKhhjMcz0rBoZ/view?usp=drive_link) / [解答](https://drive.google.com/file/d/11YV3yrkNRU5VclX8xDaAM5xX__gHMiK8/view?usp=drive_link) / [Walkthrough](https://www.youtube.com/playlist?list=PL-ysCubq-Sa-bRfFhYJkcJ-TDF3oTAWQj) | — |
 
+```youtube
+url: https://www.youtube.com/watch?v=STdR9OyulZE
+title: Lecture 4 錄影：Clustering, Probability Review
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=kU7a1K3PX10
+title: Lecture 5 錄影：Intro to Maximum Likelihood Estimation, Multivariate Gaussians, Mixture of Gaussians
+```
+
 ## Lec 4 前半：K-means 分群
 
 Lecture 4 先把非監督式學習放在監督式學習旁邊對照：監督式學習的資料是 (xᵢ, yᵢ) 配對，非監督式學習只有 xᵢ。投影片列出非監督式學習的五種任務：分群、降維、表徵學習、生成式建模、密度估計。分群的應用例子包括間歇泉噴發模式、顧客分群、疾病亞型、單細胞資料的細胞類型、基因資料的祖源群體。
@@ -173,16 +183,6 @@ Discussion 3 的 MLE 題是這四講最重要的練習：它把 Lec 5 的 MLE �
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=STdR9OyulZE
-title: Lecture 4 錄影：Clustering, Probability Review
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=kU7a1K3PX10
-title: Lecture 5 錄影：Intro to Maximum Likelihood Estimation, Multivariate Gaussians, Mixture of Gaussians
-```
 
 原始影片：[Lecture 4 錄影：Clustering, Probability Review](https://www.youtube.com/watch?v=STdR9OyulZE)、[Lecture 5 錄影：Intro to Maximum Likelihood Estimation, Multivariate Gaussians, Mixture of Gaussians](https://www.youtube.com/watch?v=kU7a1K3PX10)
 

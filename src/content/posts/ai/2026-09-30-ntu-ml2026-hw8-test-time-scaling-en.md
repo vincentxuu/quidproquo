@@ -34,6 +34,11 @@ glossary:
 
 Access rating: **A3 minus grading**. The slides print all 20 questions in both Chinese and English, and the Colab can be downloaded and run by anyone. The only things you can't get are the NTU COOL quiz itself and the grades. This assignment doesn't use JudgeBoi.
 
+```youtube
+url: https://www.youtube.com/watch?v=KAbM5gM6Isw
+title: HW8 walkthrough video (YouTube)
+```
+
 ## Prerequisite: 2025 Lecture 7 on Reasoning
 
 Page 3 of hw8.pdf asks you to watch [Machine Learning in the Age of Generative AI (2025), Lecture 7: How do LLMs like DeepSeek-R1 "think deeply" (Reasoning)?](https://www.youtube.com/watch?v=bJFtcwLSNxI) (in Mandarin) first. This term has no new lecture that covers it.
@@ -137,11 +142,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=KAbM5gM6Isw
-title: HW8 walkthrough video (YouTube)
-```
 
 Original videos: [HW8 walkthrough video (YouTube)](https://www.youtube.com/watch?v=KAbM5gM6Isw)
 

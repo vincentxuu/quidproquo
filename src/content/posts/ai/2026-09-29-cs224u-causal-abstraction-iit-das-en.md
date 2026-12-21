@@ -35,6 +35,16 @@ I used four official sources: slides 41–61 of the [Analysis methods in NLP dec
 
 This is the steepest post in the series. I stick to intuition, use the notebook's equality task as the running example, and keep the formal definitions in a collapsed block.
 
+```youtube
+url: https://www.youtube.com/watch?v=6pwpOOj33aw
+title: Stanford XCS224U I Analysis NLU, Pt 4: Casual Abstraction & Interchange Intervention Training (IIT)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=fSx1Vj0BZj0
+title: Stanford XCS224U: Analysis NLU, Part 5: Distributed Alignment Search (DAS) & Conclusion I Spring 23
+```
+
 ## Remember where the last post got stuck
 
 In the last post's addition network, a probe said L2 stored x + y, yet the output layer's weight on L2 was 0. **Having the information doesn't mean using it.** Probing can't answer "does the model rely on this to decide?" The tools in this post exist to answer exactly that, and they do it by directly editing the model's internal states.
@@ -197,16 +207,6 @@ Series navigation: previous, [Analysis Methods I: probing and feature attributio
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=6pwpOOj33aw
-title: Stanford XCS224U I Analysis NLU, Pt 4: Casual Abstraction & Interchange Intervention Training (IIT)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=fSx1Vj0BZj0
-title: Stanford XCS224U: Analysis NLU, Part 5: Distributed Alignment Search (DAS) & Conclusion I Spring 23
-```
 
 Original videos: [Stanford XCS224U I Analysis NLU, Pt 4: Casual Abstraction & Interchange Intervention Training (IIT)](https://www.youtube.com/watch?v=6pwpOOj33aw), [Stanford XCS224U: Analysis NLU, Part 5: Distributed Alignment Search (DAS) & Conclusion I Spring 23](https://www.youtube.com/watch?v=fSx1Vj0BZj0)
 

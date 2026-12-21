@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 14: Data (filtering, deduplication,
 
 Lecture 13 finds raw sources. This lecture decides what enters the token stream. Filtering, deduplication, and mixing are called preprocessing, but each defines the distribution a model learns.
 
+```youtube
+url: https://www.youtube.com/watch?v=5sxHosTLPF8
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data
+```
+
 ## Filtering combines several imperfect judgments
 
 Raw web data passes through format parsing, language identification, and main-text extraction before handling short pages, templates, ads, code ratios, repeated symbols, and low-quality prose. Heuristics are cheap and interpretable. Classifiers capture more complex signals but amplify the preferences of their reference dataset.
@@ -64,11 +69,6 @@ This lecture has a Spring 2026 schedule entry and a complete executable artifact
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 14 (Data, day two). The captions cover language ID, quality classifiers (fastText), toxicity filtering, hash and near duplicates (MinHash, Jaccard), mixing, epoch caps, regression-based mixing, teacher-generated reasoning data and synthetic SWE tasks. The captions only discuss toxicity filtering, not PII or adult-content categories, so that sentence now marks those as site additions; the rest was not compared line by line.
-
-```youtube
-url: https://www.youtube.com/watch?v=5sxHosTLPF8
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data](https://www.youtube.com/watch?v=5sxHosTLPF8)
 

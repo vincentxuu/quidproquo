@@ -40,6 +40,11 @@ The first eight lectures took a sentence all the way to a model that reasons, us
 
 This lecture is not on the exam, and it is the most scattered of the nine. This post follows two threads in depth, the Vision Transformer and diffusion LLMs, and skims the rest. The math of diffusion is left for a separate post once the 2026 edition's dedicated lecture is out.
 
+```youtube
+url: https://www.youtube.com/watch?v=Q86qzJ1K1Ss
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends
+```
+
 ## The whole quarter in eight pictures
 
 The recap is efficient: each lecture keeps one figure or keyword, stacked into a timeline. Read in order, it doubles as the table of contents for this series:
@@ -260,11 +265,6 @@ Lecture 9 is not covered by the [2025 final exam](https://cme295.stanford.edu/ex
 ## Course video sources
 
 The videos below come from Stanford Online’s official CME295 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=Q86qzJ1K1Ss
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends](https://www.youtube.com/watch?v=Q86qzJ1K1Ss)
 

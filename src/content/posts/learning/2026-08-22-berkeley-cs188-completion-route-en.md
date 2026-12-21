@@ -20,6 +20,11 @@ draft: false
 
 The final three meetings on the [CS188 Spring 2026 calendar](https://inst.eecs.berkeley.edu/~cs188/sp26/) cover AI for Global Nuclear Monitoring, AI Safety, and Further Thoughts. They are not detached news topics. They ask what remains missing when search, decisions, uncertainty, and learning enter real institutions.
 
+```youtube
+url: https://www.youtube.com/watch?v=H5AQ5s-n0ck
+title: CS188 Spring 2026 Lecture 26: AI for Global Nuclear Monitoring
+```
+
 ## A standard for independent completion
 
 Without a Berkeley transcript, replace a vague claim of completion with an auditable portfolio. For each project from P1 through P5, preserve four things: the problem model, core algorithm, test evidence, and one failure case. P0 only verifies the environment and need not become a portfolio piece.
@@ -45,11 +50,6 @@ Series navigation: [Previous: Decisions and machine learning](/posts/learning/20
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist ([CS188 SP26] Live Lectures, 28 videos) were checked live on 2026-10-10; the lecture recording embedded here is listed there as a “Recording”. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=H5AQ5s-n0ck
-title: CS188 Spring 2026 Lecture 26: AI for Global Nuclear Monitoring
-```
 
 Original videos: [CS188 Spring 2026 Lecture 26: AI for Global Nuclear Monitoring](https://www.youtube.com/watch?v=H5AQ5s-n0ck)
 

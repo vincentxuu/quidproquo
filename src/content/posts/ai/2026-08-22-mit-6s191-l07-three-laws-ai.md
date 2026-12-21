@@ -19,6 +19,11 @@ draft: false
 
 [MIT 6.S191 2026](https://introtodeeplearning.com/) 第 7 講是 **AI 三法則：安全要落在可觀測與評估**。從 Asimov 的文學法則出發，討論現代 AI 安全協定的限制，以及 trace、測試資料與持續評估。這篇只依 2026 官方投影片與影片整理；不把 2025 的同名內容混進來。
 
+```youtube
+url: https://www.youtube.com/watch?v=XKOpA7iaJvg
+title: MIT 6.S191: The Three Laws of AI
+```
+
 ## 這一講要帶走什麼
 
 - 知道抽象安全原則不能直接變成系統保證
@@ -46,11 +51,6 @@ draft: false
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=XKOpA7iaJvg
-title: MIT 6.S191: The Three Laws of AI
-```
 
 原始影片：[MIT 6.S191: The Three Laws of AI](https://www.youtube.com/watch?v=XKOpA7iaJvg)
 

@@ -41,6 +41,11 @@ glossary:
 
 錄影裡的實際情況要先說清楚：Becker 的演講涵蓋了前兩項；第三項沒有講到。Boaz 在錄影最後說，他原本打算談 responsible scaling policy 與 Preparedness Framework，但時間不夠，會另外找時間。本篇最後一節依閱讀清單補上這兩份框架，並明確標出那部分不是課堂內容。
 
+```youtube
+url: https://www.youtube.com/watch?v=fuRmxFZ-umE
+title: AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker
+```
+
 ## 一個謎：實驗室證據與田野證據說的不一樣
 
 Becker 的整場演講圍繞一個對比。他把能力證據分成兩桶：
@@ -232,11 +237,6 @@ Becker 說這部分之後會有經濟學家客座（見 [L9 經濟衝擊](/posts
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，本講錄影在清單中。
-
-```youtube
-url: https://www.youtube.com/watch?v=fuRmxFZ-umE
-title: AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker](https://www.youtube.com/watch?v=fuRmxFZ-umE)
 

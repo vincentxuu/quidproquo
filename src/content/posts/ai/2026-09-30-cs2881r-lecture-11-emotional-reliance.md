@@ -32,6 +32,11 @@ glossary:
 
 [上一篇](/posts/ai/2026-09-30-cs2881r-lecture-09-economic-impacts)看的是總體數字：就業、生產力、成長。這一篇把鏡頭拉到一個人跟一個聊天機器人之間。Boaz 在課末給這個主題的定位是：情感依賴是「遠遠超出分布的輸入」第一個大規模出現的例子，而且不會是最後一個。
 
+```youtube
+url: https://www.youtube.com/watch?v=GNvEjP1DfIs
+title: AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment
+```
+
 ## 這一講的材料
 
 | 材料 | 內容 |
@@ -154,11 +159,6 @@ Boaz 先把「AI 與心理健康」拆成幾個面向：不以心理健康為目
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，本講錄影在清單中。
-
-```youtube
-url: https://www.youtube.com/watch?v=GNvEjP1DfIs
-title: AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment](https://www.youtube.com/watch?v=GNvEjP1DfIs)
 

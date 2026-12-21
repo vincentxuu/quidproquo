@@ -32,6 +32,16 @@ The official material for this lecture is [W3_Transformers.pdf](https://github.c
 
 The slides have six parts: issues with RNNs, attention as a solution, self-attention, the Transformer encoder-decoder, the Transformer's achievements, and Transformer variants. This guide follows that order in five layers: scenario, intuition, mechanism, back to the model, going deeper.
 
+```youtube
+url: https://www.youtube.com/watch?v=tr5QyN5TswM
+title: Week 4 Thu.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=Dpswwk6UMCc
+title: Week 5 Tue.
+```
+
 ## Scenario: John lives in New York, but the RNN forgot John
 
 Slide 3 opens with a QA example. The sentence mentions John at the start and New York later, and the model must answer where John lives. In an RNN, how much two words influence each other depends on their distance. John's information has to travel nearly O(N) time steps before it meets the answer, and it has faded by then. The slide puts it this way: we already know that "closer means more important" is not the right way to understand a sentence.
@@ -179,16 +189,6 @@ The last slide shows a training-cost chart from the [Stanford AI Index Report 20
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: the YouTube videos are public and embeddable. After reading the captions, Week 4 Thu. covers the first half (RNNs and attention up to the start of self-attention) and Week 5 Tue. covers the second half. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=tr5QyN5TswM
-title: Week 4 Thu.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=Dpswwk6UMCc
-title: Week 5 Tue.
-```
 
 Original videos: [Week 4 Thu.](https://www.youtube.com/watch?v=tr5QyN5TswM)、[Week 5 Tue.](https://www.youtube.com/watch?v=Dpswwk6UMCc)
 

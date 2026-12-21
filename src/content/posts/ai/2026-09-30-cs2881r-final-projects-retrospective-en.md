@@ -25,6 +25,11 @@ draft: false
 
 The first half is for readers who want to run a final project themselves: the spec, the rubric, the topic list, and how the 19 results are spread. The second half is for anyone planning a similar course, or deciding whether this one is worth following: how the TAs and students judged it afterward.
 
+```youtube
+url: https://www.youtube.com/watch?v=Xr9FNl0S66Q
+title: AI Safety (CS 2881) Oral presentations of student projects
+```
+
 ## The final project spec
 
 ### Two flavors
@@ -216,11 +221,6 @@ If you've followed the series this far, the next step is running a final project
 ## Course video sources
 
 The official Fall 2025 YouTube playlist (AI Safety, 17 videos) was checked live on 2026-10-10 and lists the final-project oral presentations recording (about 75 minutes). The section on the oral presentations in this article is based on that video.
-
-```youtube
-url: https://www.youtube.com/watch?v=Xr9FNl0S66Q
-title: AI Safety (CS 2881) Oral presentations of student projects
-```
 
 Original videos: [AI Safety (CS 2881) Oral presentations of student projects](https://www.youtube.com/watch?v=Xr9FNl0S66Q)
 

@@ -19,6 +19,16 @@ series:
 
 [官方 agenda](https://rail.eecs.berkeley.edu/deeprlcourse/)最後七講是 Exploration、RL Theory、兩講 Midterm Review、Advanced Exploration、Multi-task RL，以及 Challenges and Open Problems。這不是零散收尾，而是回頭問前面演算法在哪些條件下可靠，以及面對新任務時能不能重用經驗。
 
+```youtube
+url: https://www.youtube.com/watch?v=tHq2gcdtumQ
+title: CS 185/285 (Spring 2026): Lecture 19, Exploration
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=TjnD0sY4e0Y
+title: CS 185/285 (Spring 2026): Lecture 25, Challenges and Open Problems
+```
+
 ## L19–20：探索與保證
 
 Exploration 處理短期 reward 與資訊價值的衝突；RL Theory 則把直覺轉成假設、樣本需求與 regret／performance 的界線。讀投影片時，把每個結論旁邊補上成立條件。少了 tabular、coverage、realizability 等條件，保證很容易被誤用到深度 RL 實務。
@@ -48,16 +58,6 @@ Advanced Exploration 延伸到稀疏 reward 與表示層面的資訊取得。Mul
 ## 課程影片來源
 
 2026-10-10 即時核對：講師已把 Spring 2026 講課錄影公開在 RAIL 的 YouTube 頻道（播放清單「CS 185/285: Deep Reinforcement Learning (Spring 2026)」，27 支，2026-08-15 起公開）。講次編號與官方投影片清單一致，這些錄影對應本文涵蓋的講次。課程 syllabus 仍寫錄影在 bCourses，但觀看這些錄影不需要它；2026-12-06 重查時，課站首頁已直接連到這份 Spring 2026 播放清單。此處嵌入其中兩講，其餘請見播放清單。
-
-```youtube
-url: https://www.youtube.com/watch?v=tHq2gcdtumQ
-title: CS 185/285 (Spring 2026): Lecture 19, Exploration
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=TjnD0sY4e0Y
-title: CS 185/285 (Spring 2026): Lecture 25, Challenges and Open Problems
-```
 
 原始影片：[CS 185/285 (Spring 2026): Lecture 19, Exploration](https://www.youtube.com/watch?v=tHq2gcdtumQ)、[CS 185/285 (Spring 2026): Lecture 25, Challenges and Open Problems](https://www.youtube.com/watch?v=TjnD0sY4e0Y)
 

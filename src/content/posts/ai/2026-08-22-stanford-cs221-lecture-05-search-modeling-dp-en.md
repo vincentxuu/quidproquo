@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 5**, taught by Percy 
 
 > Material gap: the source provides this executable lecture only. This article does not fill in route-assignment solutions, other lecture slides, or experiments not shown in the source.
 
+```youtube
+url: https://www.youtube.com/watch?v=fPESauMaJYA
+title: Stanford CS221 | Autumn 2025 | Lecture 5: Search I
+```
+
 ## Motivation: why search still matters
 
 The previous lecture was machine learning: a learning algorithm maps training data `{(input, output)}` to a predictor, and a predictor maps an input to a number or class. Real problems often require more than a one-step reflex. They require reasoning: thinking, problem solving, and planning. This lecture turns to search, one form of reasoning in a deterministic world.
@@ -112,11 +117,6 @@ The main lesson is not that DP always beats recursion. Modeling determines which
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 5, the same term and lecture number this article follows. It matches item 5 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=fPESauMaJYA
-title: Stanford CS221 | Autumn 2025 | Lecture 5: Search I
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 5: Search I](https://www.youtube.com/watch?v=fPESauMaJYA)
 

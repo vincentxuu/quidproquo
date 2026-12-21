@@ -34,6 +34,11 @@ glossary:
 
 用到的官方材料：作業說明 [hw10.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw10.pdf)（42 頁，第 31 頁起是 12 題的完整選項）、[作業 Colab](https://colab.research.google.com/drive/1QBtp0lQrjQbTKB1sLIxoavqhSU7EhG_g?usp=sharing)（32 個 cell），以及課程頁列出的助教說明影片 [ML 2026 Spring HW10 Spoken Language Model](https://youtu.be/Gx96VH6ePC4)。課程頁寫 5/29 公告，截止時間 2026/06/18 23:59:59（UTC+8），不收遲交。成績在 2026/06/19 前公布，成績複查到 06/21，學期總成績在 06/22 前公布。助教是陳竣瑋、陳思齊、鄭安妤、尹廷安。
 
+```youtube
+url: https://www.youtube.com/watch?v=Gx96VH6ePC4
+title: 助教影片：ML 2026 Spring HW10 Spoken Language Model
+```
+
 ## 存取等級：A3，但沒有官方解答
 
 - **拿得到**：作業 PDF（12 題題目與全部選項都在附錄）、Colab 起始碼，以及 Colab 裡 clone 的 [作業程式 repo](https://github.com/Tincan0325/26spring_ml_hw10_speech_model)。
@@ -149,11 +154,6 @@ PDF 第 22 頁給了兩個定義：**Realtime** 是輸出延遲短；**Full-Dupl
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=Gx96VH6ePC4
-title: 助教影片：ML 2026 Spring HW10 Spoken Language Model
-```
 
 原始影片：[助教影片：ML 2026 Spring HW10 Spoken Language Model](https://www.youtube.com/watch?v=Gx96VH6ePC4)
 

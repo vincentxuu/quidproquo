@@ -21,6 +21,11 @@ draft: false
 
 Lecture 9 說明 scaling law 的原理；這一講檢查公開團隊實際怎麼做。真正困難的不只是選 model size 與 token count，還要讓 initialization、learning rate、batch size 和 schedule 在規模改變時仍可比較。
 
+```youtube
+url: https://www.youtube.com/watch?v=vTfEyOyzV9E
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws
+```
+
 ## 公開 recipe 的共同骨架
 
 MiniCPM、DeepSeek、Qwen、Llama 3 等做法細節不同，卻共享一個務實順序。先把多數 Transformer 架構比例視為近似不隨規模改變，再用小模型 sweep learning rate 與 batch。最後以 IsoFLOPs 或 joint fit 選 parameter/data allocation。
@@ -66,11 +71,6 @@ Maximum update parameterization（μP）會調整 initialization 與 layer-speci
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 11（Scaling Laws 第二講，講者 Tatsu）。字幕涵蓋 MiniCPM、DeepSeek、Qwen、Llama 的 scaling recipe、WSD 與 cosine schedule、learning rate／batch size grid、μP、IsoFLOPs。逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=vTfEyOyzV9E
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws](https://www.youtube.com/watch?v=vTfEyOyzV9E)
 

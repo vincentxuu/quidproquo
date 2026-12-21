@@ -36,6 +36,11 @@ The star is **classifier-free guidance (CFG)**. Its derivation needs only two th
 
 The time convention matches the rest of the series: t=0 is noise, t=1 is data.
 
+```youtube
+url: https://www.youtube.com/watch?v=8oWZ1bHwyRI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)
+```
+
 ## First, vocabulary: guided is not conditional
 
 **Remark 25** fixes a naming clash. In earlier lectures, "conditional" meant conditioning on a single data point z, as in the conditional probability path `p_t(x|z)` and the conditional vector field `u_t^target(x|z)`. Now there's a second kind of condition: the prompt y. To keep them apart, the notes call conditioning on y **guided**.
@@ -225,11 +230,6 @@ Both the notes and slides use Stable Diffusion 3 as an example. Slides 3 gives S
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=8oWZ1bHwyRI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)](https://www.youtube.com/watch?v=8oWZ1bHwyRI)
 

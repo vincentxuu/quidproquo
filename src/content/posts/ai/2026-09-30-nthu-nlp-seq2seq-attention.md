@@ -30,6 +30,16 @@ glossary:
 
 本文依據 [IKMLab 課程 repo](https://github.com/IKMLab/NTHU_Natural_Language_Processing) 的投影片 [W3_Sequence-to-sequence Models and Attention Mechanisms.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W3_Sequence-to-sequence%20Models%20and%20Attention%20Mechanisms.pdf)（33 頁）。在 [2025 課表](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md)上，它掛在 W3 那一列，錄影是 [W3 Thu](https://www.youtube.com/live/UZ22K0rmU1g) 與 [W4 Thu](https://www.youtube.com/live/tr5QyN5TswM)。原本掛在這一列的 W3 Tue 講的是詞向量與語言模型，已移到[第 2 篇](/posts/ai/2026-09-30-nthu-nlp-word-embeddings-language-models)；W4 Thu 的前半（LSTM 回顧、RNN 加 attention）才是這份投影片 attention 的部分，所以加進來。課表的 Topics 欄寫著「Introduction to NLP (Language model)」，那是課綱模板，實際內容以投影片為準。本篇只根據投影片撰寫，沒有逐段對照錄影。
 
+```youtube
+url: https://www.youtube.com/watch?v=UZ22K0rmU1g
+title: Fall 2025 W3 Thu 錄影
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=tr5QyN5TswM
+title: Fall 2025 W4 Thu 錄影
+```
+
 ## 問題：翻譯的長度對不上
 
 投影片先講機器翻譯的地位：很多 NLP 語言模型的進展，最早都是為了解決翻譯問題。接著舉了幾個翻譯例子，其中一個是「來都來了」→「Since we're already here…」。
@@ -137,16 +147,6 @@ Attention 的核心想法是：**生成每個輸出時，讓模型聚焦在輸�
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：YouTube 公開且可嵌入。字幕核對後，W3 Thu 涵蓋 RNN 收尾、seq2seq 與 LSTM，W4 Thu 涵蓋 attention。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=UZ22K0rmU1g
-title: Fall 2025 W3 Thu 錄影
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=tr5QyN5TswM
-title: Fall 2025 W4 Thu 錄影
-```
 
 原始影片：[Fall 2025 W3 Thu 錄影](https://www.youtube.com/watch?v=UZ22K0rmU1g)、[Fall 2025 W4 Thu 錄影](https://www.youtube.com/watch?v=tr5QyN5TswM)
 

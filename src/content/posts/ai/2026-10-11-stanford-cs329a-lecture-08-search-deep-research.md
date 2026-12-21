@@ -23,6 +23,12 @@ draft: false
 
 需要先補先備概念，可先讀[工具回饋](/posts/ai/2026-10-11-stanford-cs329a-lecture-04-tool-code-feedback)與[多步規劃](/posts/ai/2026-10-11-stanford-cs329a-lecture-05-reasoning-planning)。
 
+```youtube
+url: https://www.youtube.com/watch?v=Uni9dqyuuDM
+title: Stanford CS329A — Lecture 8
+captions: en
+```
+
 ## 在解答空間搜尋：生成、篩選、分群
 
 AlphaCode 先大量生成程式，再利用題目範例測試篩掉不合要求的候選；之後依額外測試輸入上的執行行為分群，避免有限提交機會都花在相似解答。AlphaCode 2 延續這個結構，並用評分模型挑選群內候選。分群代表在有限測試下行為相似，不是證明兩個程式在所有輸入上等價。
@@ -64,12 +70,6 @@ Search-o1 讓推理模型遇到知識缺口時產生檢索查詢，再由獨立�
 ## 課程影片來源
 
 [Stanford Online — Part 7](https://www.youtube.com/watch?v=Uni9dqyuuDM)
-
-```youtube
-url: https://www.youtube.com/watch?v=Uni9dqyuuDM
-title: Stanford CS329A — Lecture 8
-captions: en
-```
 
 ## 參考資料
 

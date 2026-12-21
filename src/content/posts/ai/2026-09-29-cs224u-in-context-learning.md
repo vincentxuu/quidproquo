@@ -46,6 +46,16 @@ Potts 在 [ICL 第 4 支錄影](https://www.youtube.com/watch?v=0mXbM2j3Dzs) 開
 
 投影片分五節：Origins、Core concepts、The current moment、Techniques、Suggested methods。
 
+```youtube
+url: https://www.youtube.com/watch?v=0mXbM2j3Dzs
+title: Stanford XCS224U: NLU I In-context Learning, Part 4: Techniques and Suggested Methods I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=eyNLkiQ89KI
+title: Stanford XCS224U: Natural Language Understanding I In-context Learning, Pt 1: Origins I Spring 2023
+```
+
 ## 起源：從 n-gram 到 GPT-3
 
 投影片先開了個玩笑：ChomskyBot，一個模仿 Noam Chomsky 文風、機制非常簡單的樣式式語言模型。[ICL 第 1 支錄影](https://www.youtube.com/watch?v=eyNLkiQ89KI) 說這只是半開玩笑，它提醒我們簡單機制也能產生看似有內容的文字。
@@ -188,16 +198,6 @@ Potts 對這張表的解讀比數字本身更值得記。他說只有在「新�
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=0mXbM2j3Dzs
-title: Stanford XCS224U: NLU I In-context Learning, Part 4: Techniques and Suggested Methods I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=eyNLkiQ89KI
-title: Stanford XCS224U: Natural Language Understanding I In-context Learning, Pt 1: Origins I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I In-context Learning, Part 4: Techniques and Suggested Methods I Spring 2023](https://www.youtube.com/watch?v=0mXbM2j3Dzs)、[Stanford XCS224U: Natural Language Understanding I In-context Learning, Pt 1: Origins I Spring 2023](https://www.youtube.com/watch?v=eyNLkiQ89KI)
 

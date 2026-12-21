@@ -35,6 +35,16 @@ The last seven sections of the same [contextual representations slide deck](http
 
 The best way to read these seven sections is to keep asking one question: **which part of pretraining does this family change?**
 
+```youtube
+url: https://www.youtube.com/watch?v=sNw40lEhaIQ
+title: Stanford XCS224U: NLU I Contextual Word Representations, Part 4: GPT I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=H0Zw0_22JRg
+title: Stanford XCS224U: NLU I Contextual Word Representations, Part 5: BERT I Spring 2023
+```
+
 ## The big picture
 
 | Family | What it changes | Evidence the course cites |
@@ -227,16 +237,6 @@ Running the whole notebook requires the course's [data.tgz](http://web.stanford.
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=sNw40lEhaIQ
-title: Stanford XCS224U: NLU I Contextual Word Representations, Part 4: GPT I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=H0Zw0_22JRg
-title: Stanford XCS224U: NLU I Contextual Word Representations, Part 5: BERT I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I Contextual Word Representations, Part 4: GPT I Spring 2023](https://www.youtube.com/watch?v=sNw40lEhaIQ), [Stanford XCS224U: NLU I Contextual Word Representations, Part 5: BERT I Spring 2023](https://www.youtube.com/watch?v=H0Zw0_22JRg)
 Other related videos (text links only): [Stanford XCS224U: NLU I Contextual Word Representations, Part 6: RoBERTa I Spring 2023](https://www.youtube.com/watch?v=ZIRQM-W02Cs), [Stanford XCS224U: NLU I Contextual Word Representations, Part 7: ELECTRA I Spring 2023](https://www.youtube.com/watch?v=QFMBRk26AjU), [Stanford XCS224U: NLU I Contextual Word Representations, Part 8: Seq2seq Architectures I Spring 2023](https://www.youtube.com/watch?v=ymKWRZgHwPc), [Stanford XCS224U: NLU I Contextual Word Representations, Part 9: Distillation I Spring 2023](https://www.youtube.com/watch?v=f9cfLq9T6MI), [Stanford XCS224U: NLU I Contextual Word Representations, Part 10: Wrap-up I Spring 2023](https://www.youtube.com/watch?v=ni3T4vStzBI)

@@ -39,6 +39,11 @@ glossary:
 
 This lecture has more code than the earlier ones, but the structure is simple. The first half takes **one matrix multiply** and applies loop optimizations, SIMD, multithreading, and CUDA in turn, reporting a speedup at each step. The second half switches to convolution and covers four inference tricks TinyEngine uses. The Lecture Plan on page 2 has exactly these three parts: edge AI and MCU characteristics, parallel computing techniques, and inference optimizations.
 
+```youtube
+url: https://www.youtube.com/watch?v=wl1UEnIOVek
+title: EfficientML.ai Lecture 11 - TinyEngine (MIT 6.5940, Fall 2024)
+```
+
 ## Where an MCU is small
 
 Page 5 lines up four platforms in a table. The two ends make the point:
@@ -151,11 +156,6 @@ In other words, the CPU techniques from this lecture come back unchanged to spee
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=wl1UEnIOVek
-title: EfficientML.ai Lecture 11 - TinyEngine (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 11 - TinyEngine (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=wl1UEnIOVek)
 

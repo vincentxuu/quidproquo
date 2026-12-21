@@ -33,6 +33,16 @@ glossary:
 
 **Series**: previous [RAG, Part 1: hallucination and retrievers](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers-en) | next [LLM API lab](/posts/ai/2026-09-30-nthu-nlp-llm-api-en) | [Series overview](/posts/ai/2026-09-30-nthu-nlp-kao-course-guide-en)
 
+```youtube
+url: https://www.youtube.com/watch?v=chIewpk4-q0
+title: W11 Tuesday recording (Fall 2025, in Mandarin)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=cRSaBtoTDag
+title: W11 Thursday recording (Fall 2025, in Mandarin)
+```
+
 ## Where this picks up, and what the recordings cover
 
 The [previous post](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers-en) finished the retriever story, from BM25 to DPR. All of it was about finding the right passage. Slide 60, "From Retrievers to QA," asks a new question: once you have the passage, who reads it, how, and what happens if you train the whole pipeline together? Its example asks what year Oppenheimer was born. The LLM without retrieval says 1967, which is actually the year he died. With a Wikipedia passage attached, it says 1904. The slide also notes that the generator is called the "reader," because QA is a reading-comprehension task.
@@ -151,16 +161,6 @@ One thing to try tonight: take a RAG system or ChatGPT conversation you already 
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=chIewpk4-q0
-title: W11 Tuesday recording (Fall 2025, in Mandarin)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=cRSaBtoTDag
-title: W11 Thursday recording (Fall 2025, in Mandarin)
-```
 
 Original videos: [W11 Tuesday recording (Fall 2025, in Mandarin)](https://www.youtube.com/watch?v=chIewpk4-q0)、[W11 Thursday recording (Fall 2025, in Mandarin)](https://www.youtube.com/watch?v=cRSaBtoTDag)、[W12 Tuesday recording (Fall 2025, in Mandarin)](https://www.youtube.com/watch?v=XGWuVpVTwTQ)
 

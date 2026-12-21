@@ -25,6 +25,11 @@ draft: false
 
 這一講用兩個例子：前半是**語音控制檯燈的喚醒詞偵測**（end-to-end 單一模型），後半是 **AI deep researcher**（多元件 pipeline）。後半那段是全系列最能直接搬到 LLM 應用的內容。
 
+```youtube
+url: https://www.youtube.com/watch?v=s6JVGzABKho
+title: Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy
+```
+
 ## 為什麼要教這個
 
 > 「懂演算法很重要……但真正驅動效能的，是一個團隊**擁有高效開發流程的能力**。超參數怎麼調？資料怎麼收？試了第一次不成功——而它通常不會成功——**你下一步做什麼？**做這些決策的技能，往往造成字面意義上的 **10 倍**生產力差距。」
@@ -251,11 +256,6 @@ Ng 用的例子已經是 LLM pipeline 了，所以幾乎不用轉譯。真正值
 下列影片取自 Stanford Online 的 CS230 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 6（Andrew Ng 主講，長度 1:15:18 與文中「1 小時 15 分」相符；開場字幕即「continue our discussion on AI project strategy」）。逐項對過字幕，皆有對應：Robert 檯燈、先做文獻搜尋與略讀、寄信給論文作者（約 10 分鐘、約 50% 回覆）、電玩只有約 20 種車、100 個訓練音檔／25 個 dev／0 個 test、97% 準確率等同 print zero、1:10 與 1:30 的不平衡說法、複製正例與拉長窗口、「語音活動偵測器」陷阱、debugging 而非 development、一天修一個問題與 4 小時／3 週的訓練週期、「慢兩倍」、nasa.gov 對 bobsbackyardastronomyblog.com、10 到 100 個查詢、百分比不必加總到 100%、「三四個小時」的 error analysis。字幕全程未提到投影片，「無專屬投影片」無法由字幕證實，但與字幕不矛盾。無需修改正文。
-
-```youtube
-url: https://www.youtube.com/watch?v=s6JVGzABKho
-title: Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy
-```
 
 原始影片：[Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy](https://www.youtube.com/watch?v=s6JVGzABKho)
 

@@ -23,6 +23,12 @@ draft: false
 
 需要先補先備概念，可先讀[搜尋與深度研究](/posts/ai/2026-10-11-stanford-cs329a-lecture-08-search-deep-research)。
 
+```youtube
+url: https://www.youtube.com/watch?v=8JAqLnTaZu4
+title: Stanford CS329A — Lecture 17
+captions: en
+```
+
 ## 任務時間，先說清楚是誰的時間
 
 第一篇論文來自 [METR](https://metr.org/)，以人類完成任務所需時間作為任務難度的尺度，再估計模型在某個成功率下能處理多長的任務。50% time horizon 描述的是成功機率降到一半時對應的人類任務時長，不是 agent 最多能開著多久，也不是它一定能自主工作的時數。
@@ -66,12 +72,6 @@ DeepScholar-Bench 評估研究綜合，區分知識整合、檢索品質與可�
 ## 課程影片來源
 
 [Stanford Online — Part 8](https://www.youtube.com/watch?v=8JAqLnTaZu4)
-
-```youtube
-url: https://www.youtube.com/watch?v=8JAqLnTaZu4
-title: Stanford CS329A — Lecture 17
-captions: en
-```
 
 ## 參考資料
 

@@ -41,6 +41,11 @@ glossary:
 
 **Fall 2026 對照**：[Fall 2026 課頁](https://hanlab.mit.edu/courses/2026-fall-65940)同樣排了「LLM Post Training」（10 月 29 日，第 14 講），截至 2026-09-30 投影片與錄影還是空連結，無法比對內容。
 
+```youtube
+url: https://www.youtube.com/watch?v=OCdwWfVoQ-Q
+title: EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)
+```
+
 ## 這一講在解什麼
 
 [第 13 講](/posts/ai/2026-09-30-mit-65940-llm-deployment)處理的是「已經訓練好的 LLM 怎麼跑得快」。這一講往前退一步：預訓練完的模型還不會當助理、不會看圖，要怎麼用最少的成本把它調成你要的樣子？
@@ -186,11 +191,6 @@ $$
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=OCdwWfVoQ-Q
-title: EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=OCdwWfVoQ-Q)
 

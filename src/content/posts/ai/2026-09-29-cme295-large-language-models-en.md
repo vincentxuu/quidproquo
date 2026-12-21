@@ -42,6 +42,16 @@ If you have called any LLM API, you have probably seen `temperature` and `top_p`
 
 The slides are organized into five parts: LLM overview, MoE-based LLMs, Response generation, Prompting strategies, and Inference optimizations. This post centers on the middle three, which are the knobs you can turn while the model is generating. MoE gets the intuition only, and the final part on inference speedups gets a map, with links to fuller posts on this site for the details.
 
+```youtube
+url: https://www.youtube.com/watch?v=Q5baLehv5So
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 3 - Tranformers & Large Language Models
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=GaIeu3npx04
+title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 2 - Large Language Models
+```
+
 ## What counts as an LLM
 
 The slides open with a definition: a language model is a statistical or machine learning model that "assigns probabilities to sequences of tokens." The "Large" rests on three things:
@@ -241,16 +251,6 @@ These questions are adapted from Part III of the [2025 midterm](https://cme295.s
 ## Course video sources
 
 The first video comes from Stanford Online’s official CME295 Autumn 2025 playlist (Lecture 3); the second is the Autumn 2026 recording listed for Lecture 2, "Large Language Models", on the official 2026 syllabus (https://cme295.stanford.edu/syllabus/). Lecture titles and video IDs were checked live on 2026-10-10 and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=Q5baLehv5So
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 3 - Tranformers & Large Language Models
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=GaIeu3npx04
-title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 2 - Large Language Models
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 3 - Tranformers & Large Language Models](https://www.youtube.com/watch?v=Q5baLehv5So), [Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 2 - Large Language Models](https://www.youtube.com/watch?v=GaIeu3npx04)
 

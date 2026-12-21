@@ -30,6 +30,11 @@ glossary:
 
 用到的官方材料：作業投影片 [hw2.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw2.pdf)（59 頁）、[Colab 起始碼](https://colab.research.google.com/drive/1hAT97f4GmBQFpWKHiRymIDJiXEsPlXS1?usp=sharing)（32 個 cell），以及助教的[作業說明影片](https://youtu.be/3xhwSsuNTM0)。作業 3/13 公告，截止時間是 2026/4/2 23:59（UTC+8）。
 
+```youtube
+url: https://www.youtube.com/watch?v=3xhwSsuNTM0
+title: 影片：ML 2026 Spring hw2 AI Agent as an AI Engineer
+```
+
 ## 校外讀者能做到哪裡
 
 存取等級 **A3（評分鏈除外）**：
@@ -138,11 +143,6 @@ node.metric = 1.0
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=3xhwSsuNTM0
-title: 影片：ML 2026 Spring hw2 AI Agent as an AI Engineer
-```
 
 原始影片：[影片：ML 2026 Spring hw2 AI Agent as an AI Engineer](https://www.youtube.com/watch?v=3xhwSsuNTM0)
 

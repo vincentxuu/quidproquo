@@ -34,6 +34,11 @@ glossary:
 
 用到的官方材料：講義 [inference.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/inference.pdf) 第 1–28 頁（整份 55 頁，後半是[下一篇 KV Cache](/posts/ai/2026-09-30-ntu-ml2026-kv-cache)），課程頁列出的影片[加快語言模型生成速度 (1/2)：Flash Attention](https://youtu.be/vXb2QYOUzl4)，以及投影片第 28 頁的[範例 Colab](https://colab.research.google.com/drive/1KoeKKIXSXI9b-pYg0kun3-uLQkP6p_hC?usp=sharing)。存取等級是 **A3**：投影片 pdf／pptx、錄影與範例程式都公開。本講沒有獨立測驗，對應的練習在 [HW3](/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference)。
 
+```youtube
+url: https://www.youtube.com/watch?v=vXb2QYOUzl4
+title: 影片：加快語言模型生成速度 (1/2)：Flash Attention
+```
+
 ## 先備：這堂課假設你已經懂 Transformer
 
 投影片第 2 頁只放了一個先備連結：[【生成式人工智慧與機器學習導論2025】第3講：解剖大型語言模型](https://youtu.be/8iFvM7WUUs8)。老師開場就說，這堂課預設你已經清楚 Transformer 內部怎麼運作，而且講的是**推論（inference）**，不是訓練。
@@ -159,11 +164,6 @@ Colab 裡做了三件事：
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=vXb2QYOUzl4
-title: 影片：加快語言模型生成速度 (1/2)：Flash Attention
-```
 
 原始影片：[影片：加快語言模型生成速度 (1/2)：Flash Attention](https://www.youtube.com/watch?v=vXb2QYOUzl4)
 

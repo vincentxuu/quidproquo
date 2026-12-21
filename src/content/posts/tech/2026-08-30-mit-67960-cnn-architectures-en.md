@@ -19,6 +19,11 @@ draft: false
 
 [MIT 6.7960 Fall 2024 OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/) Lecture 4 [Architectures: Grids](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec04_mp4/) (YouTube: `bxVkZ4M-hIE`) is taught by Sara Beery. This lecture first asks why structural assumptions (inductive bias) should be built into the architecture, then derives convolution from locality and weight sharing, leading to CNN's three design principles: **local connectivity**, **weight sharing**, and **translation equivariance**. Paired with [Vision Book Ch.24](https://visionbook.mit.edu/convolutional_neural_nets.html) as required reading, this article restructures the lecture highlights into a practical CNN design framework with runnable PyTorch code.
 
+```youtube
+url: https://www.youtube.com/watch?v=bxVkZ4M-hIE
+title: MIT 6.7960 Fall 2024 — Lec 04. Architectures: Grids
+```
+
 ## Why MLPs Fail on Images
 
 | Problem | MLP Behavior | CNN Solution |
@@ -259,11 +264,6 @@ The "LeNet → AlexNet → VGG → GoogLeNet architecture evolution", the detail
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW. This article matches OCW Lec 04 Architectures: Grids (CNNs and grid data); it was once labelled L05 under this site’s own numbering and was relabelled Lecture 4 on 2026-10-13. The video's actual order of topics is given in "How This Maps to the Video" below.
-
-```youtube
-url: https://www.youtube.com/watch?v=bxVkZ4M-hIE
-title: MIT 6.7960 Fall 2024 — Lec 04. Architectures: Grids
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 04. Architectures: Grids](https://www.youtube.com/watch?v=bxVkZ4M-hIE)
 

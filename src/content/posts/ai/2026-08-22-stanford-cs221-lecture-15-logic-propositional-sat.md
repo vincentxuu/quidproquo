@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。
 
+```youtube
+url: https://www.youtube.com/watch?v=Q7V13XriJEc
+title: Stanford CS221 | Autumn 2025 | Lecture 15: Logic I
+```
+
 ## 這一講的問題：為什麼需要邏輯
 
 這一講從 AI 的基本循環切入：perceive、reason、act、learn。上一講談 Bayesian networks 的機率推理；這一講轉向 logical reasoning，先處理 propositional logic，之後才會到更有表達力的 first-order logic。切換不是因為機率不重要，而是因為 AI 也需要一種能把規則與知識寫得清楚、再據此推導的語言。
@@ -137,11 +142,6 @@ Forward inference 的輸入是 inference rules 的集合 `Rules` 與初始 KB。
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 15 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 15 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=Q7V13XriJEc
-title: Stanford CS221 | Autumn 2025 | Lecture 15: Logic I
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 15: Logic I](https://www.youtube.com/watch?v=Q7V13XriJEc)
 

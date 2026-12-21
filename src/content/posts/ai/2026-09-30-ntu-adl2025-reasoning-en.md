@@ -36,6 +36,16 @@ This lecture has no public slides, and the videos have no captions. I transcribe
 
 After this lecture you should be able to do five things: say how test-time scaling differs from learning to reason; compute pass@k; pick an answer once each with majority voting, answer confidence, an ORM, and a PRM; explain why training data should not keep only perfect reasoning; and state the difference between R1-Zero and R1.
 
+```youtube
+url: https://www.youtube.com/watch?v=paTmY2nZ8XI
+title: 12.1 What is Reasoning?
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=VHNdIld9sAg
+title: 12.2 Short CoT
+```
+
 ## Why everyone is suddenly talking about reasoning
 
 The instructor first separates two words that Mandarin often translates the same way. Inference is the point in time when a trained model is being used. Reasoning is logical derivation of the form "because A and because B, therefore C." This lecture is about the second.
@@ -248,16 +258,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-adl2025-course-ove
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=paTmY2nZ8XI
-title: 12.1 What is Reasoning?
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=VHNdIld9sAg
-title: 12.2 Short CoT
-```
 
 Original videos: [12.1 What is Reasoning?](https://www.youtube.com/watch?v=paTmY2nZ8XI), [12.2 Short CoT](https://www.youtube.com/watch?v=VHNdIld9sAg), [12.3 Test-Time Scaling](https://www.youtube.com/watch?v=wc0SKCyXbaA), [12.4 Learning to Reason](https://www.youtube.com/watch?v=VBhFnYMPeO4), [12.5 RL for Reasoning](https://www.youtube.com/watch?v=WT2f7nBLGJA)
 

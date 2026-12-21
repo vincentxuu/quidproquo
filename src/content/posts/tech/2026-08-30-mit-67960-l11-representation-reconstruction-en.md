@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=QxOzQRtd440
+title: MIT 6.7960 Fall 2024 — Lec 11. Representation Learning: Reconstruction-Based
+```
+
 ## What is a "representation" and why it matters
 
 The real product of deep learning is not the final classifier layer but **the vector representation the network compresses the input into**. After a good representation, cats cluster near cats and far from cars in vector space — and every downstream task (classification, retrieval, generation) becomes easier.
@@ -107,11 +112,6 @@ Next lecture (L12) shifts from "reconstruction" to "similarity" — contrastive 
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=QxOzQRtd440
-title: MIT 6.7960 Fall 2024 — Lec 11. Representation Learning: Reconstruction-Based
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 11. Representation Learning: Reconstruction-Based](https://www.youtube.com/watch?v=QxOzQRtd440)
 

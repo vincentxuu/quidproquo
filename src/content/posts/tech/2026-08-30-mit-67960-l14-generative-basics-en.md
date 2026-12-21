@@ -28,6 +28,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=hJlrAHqGOS8
+title: MIT 6.7960 Fall 2024 — Lec 14. Generative Models: Basics
+```
+
 ## The ultimate goal of generative models
 
 Every generative model does the same thing: **learn the data distribution `p(x)`** so that sampling from it produces samples "of the same kind but brand new". They differ only in *how they represent it, how they train it, how they sample from it*.
@@ -95,11 +100,6 @@ The next batch (L15, L16) goes deep on VAEs and conditional generation (text-to-
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=hJlrAHqGOS8
-title: MIT 6.7960 Fall 2024 — Lec 14. Generative Models: Basics
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 14. Generative Models: Basics](https://www.youtube.com/watch?v=hJlrAHqGOS8)
 

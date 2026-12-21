@@ -30,6 +30,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=9GWd3SAWLbA
+title: MIT 6.7960 Fall 2024 — Lec 21. Language Models
+```
+
 ## 這一堂要回答的問題
 
 一個只被訓練來猜下一個詞的模型，為什麼不改任何參數，就能翻譯、分類、解數學題？又為什麼光靠這個訓練目標，它學不會乖乖回答問題？
@@ -267,11 +272,6 @@ RLHF 的細節課堂因為時間只講到這裡，也沒有說明它具體怎麼
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。授課教師的課程網站把這堂列為客座演講 Large Language Models。
-
-```youtube
-url: https://www.youtube.com/watch?v=9GWd3SAWLbA
-title: MIT 6.7960 Fall 2024 — Lec 21. Language Models
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 21. Language Models](https://www.youtube.com/watch?v=9GWd3SAWLbA)
 

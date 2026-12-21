@@ -19,6 +19,16 @@ series:
 
 The final seven items in the [official agenda](https://rail.eecs.berkeley.edu/deeprlcourse/) are Exploration, RL Theory, two Midterm Review lectures, Advanced Exploration, Multi-task RL, and Challenges and Open Problems. This is not miscellaneous cleanup. It asks when earlier algorithms are reliable and whether experience transfers to new tasks.
 
+```youtube
+url: https://www.youtube.com/watch?v=tHq2gcdtumQ
+title: CS 185/285 (Spring 2026): Lecture 19, Exploration
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=TjnD0sY4e0Y
+title: CS 185/285 (Spring 2026): Lecture 25, Challenges and Open Problems
+```
+
 ## L19–20: exploration and guarantees
 
 Exploration balances immediate reward against information value. RL Theory turns intuitions into assumptions and bounds on samples, regret, or performance. Annotate every theoretical result with its conditions. Tabular structure, coverage, or realizability assumptions cannot silently migrate into deep-RL practice.
@@ -48,16 +58,6 @@ Choosing A twice returns `2`. Try B first: if it returns `0`, switch to A for a 
 ## Course video sources
 
 Checked live on 2026-10-10: the instructor published the Spring 2026 lecture recordings on the RAIL YouTube channel (playlist “CS 185/285: Deep Reinforcement Learning (Spring 2026)”, 27 videos, public since 2026-08-15). Lecture numbers match the official slide list, so these recordings correspond to the lectures this post covers. The course syllabus still says recordings are on bCourses, but you do not need it to watch these; when rechecked on 2026-12-06, the course home page linked straight to this Spring 2026 playlist. Two of the lectures are embedded here; the rest are in the playlist.
-
-```youtube
-url: https://www.youtube.com/watch?v=tHq2gcdtumQ
-title: CS 185/285 (Spring 2026): Lecture 19, Exploration
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=TjnD0sY4e0Y
-title: CS 185/285 (Spring 2026): Lecture 25, Challenges and Open Problems
-```
 
 Original videos: [CS 185/285 (Spring 2026): Lecture 19, Exploration](https://www.youtube.com/watch?v=tHq2gcdtumQ)、[CS 185/285 (Spring 2026): Lecture 25, Challenges and Open Problems](https://www.youtube.com/watch?v=TjnD0sY4e0Y)
 

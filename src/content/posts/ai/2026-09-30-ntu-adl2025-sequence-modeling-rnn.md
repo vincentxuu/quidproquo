@@ -42,6 +42,26 @@ glossary:
 
 讀完要能做五件事：說出 one-hot 表示法缺什麼，並讀懂共現矩陣、從裡面算出兩個詞的相似度；用 n-gram 算一句話的機率，並說明零機率問題從哪裡來；解釋 neural LM 為什麼不用另外做 smoothing；寫出 RNN 每個時間點的計算，並說明梯度為什麼會消失或爆炸、各怎麼處理；看到一個任務，判斷它該用整句分類、tagging 還是 encoder-decoder。
 
+```youtube
+url: https://www.youtube.com/watch?v=215BxEbYrCs
+title: ADL 3.1: Word Representations 用機器看得懂的方式表示詞彙
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=eVA_WTW4gXE
+title: ADL 3.2: Language Modeling 語言模型
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=e9Ef3dZcvjw
+title: ADL 3.3: Recurrent Neural Network 簡介
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=MyKrovk8tLM
+title: ADL 3.4: RNN Applications RNN各式應用
+```
+
 ## 詞要怎麼放進電腦
 
 ### 查字典：knowledge-based
@@ -355,26 +375,6 @@ Context window 固定，只能看前 n−1 個詞。RNN LM 把每一步的資訊
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=215BxEbYrCs
-title: ADL 3.1: Word Representations 用機器看得懂的方式表示詞彙
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=eVA_WTW4gXE
-title: ADL 3.2: Language Modeling 語言模型
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=e9Ef3dZcvjw
-title: ADL 3.3: Recurrent Neural Network 簡介
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=MyKrovk8tLM
-title: ADL 3.4: RNN Applications RNN各式應用
-```
 
 原始影片：[ADL 3.1: Word Representations 用機器看得懂的方式表示詞彙](https://www.youtube.com/watch?v=215BxEbYrCs)、[ADL 3.2: Language Modeling 語言模型](https://www.youtube.com/watch?v=eVA_WTW4gXE)、[ADL 3.3: Recurrent Neural Network 簡介](https://www.youtube.com/watch?v=e9Ef3dZcvjw)、[ADL 3.4: RNN Applications RNN各式應用](https://www.youtube.com/watch?v=MyKrovk8tLM)、[ADL 4: Gating Mechanism 了解LSTM與GRU的細節](https://www.youtube.com/watch?v=LosffMy3BqM)、[5.1 Word Representation Review](https://www.youtube.com/watch?v=K2oYKdK--9U)、[5.3 Word2Vec Training](https://www.youtube.com/watch?v=4Vrd15ZwxH4)、[5.4 Word2Vec Variants](https://www.youtube.com/watch?v=cKor9hMjFLc)
 

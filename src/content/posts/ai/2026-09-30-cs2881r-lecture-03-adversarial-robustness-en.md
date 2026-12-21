@@ -36,6 +36,11 @@ The lecture had two guest speakers, [Nicholas Carlini](https://nicholas.carlini.
 
 The course site lists no slides for this lecture. Access here is a bit narrower than for other lectures: Barak and Carlini are on video, while the security-engineering guest talk exists only as a secondhand summary.
 
+```youtube
+url: https://www.youtube.com/watch?v=pfKO4MlvM-Y
+title: CS2881R Fall 2025 L3: Adversarial Robustness, Jailbreaks, Prompt Injection, Security
+```
+
 ## Pre-reading: four sources, four jobs
 
 The course site marks four items as pre-reading, and the LessWrong summary goes through each:
@@ -186,11 +191,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-cs2881r-course-overvie
 ## Course video sources
 
 The corresponding public YouTube recording was verified against the official Fall 2025 lecture schedule.
-
-```youtube
-url: https://www.youtube.com/watch?v=pfKO4MlvM-Y
-title: CS2881R Fall 2025 L3: Adversarial Robustness, Jailbreaks, Prompt Injection, Security
-```
 
 Original videos: [CS2881R Fall 2025 L3: Adversarial Robustness, Jailbreaks, Prompt Injection, Security](https://www.youtube.com/watch?v=pfKO4MlvM-Y)
 

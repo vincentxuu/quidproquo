@@ -36,6 +36,16 @@ The [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/b
 
 Like the [HF BERT tutorial](/posts/ai/2026-09-30-nthu-nlp-huggingface-bert-hw3-en), this tutorial is the 2024 version. It has no assignment attached; treat it as a reference implementation.
 
+```youtube
+url: https://www.youtube.com/watch?v=zgjO_t5eu_E
+title: Week 9 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=zWMHxXc0QvA
+title: Week 9 Thu.
+```
+
 ## One task, two architectures
 
 Slide 2 sets the scope: train GPT-2 and T5 with cross-entropy for **Chinese abstractive summarization**, using PyTorch, Hugging Face, and ROUGE. Slide 5 separates two kinds of summarization:
@@ -155,16 +165,6 @@ Both notebooks pin the same versions: `torch==2.3.1` (cu121), `transformers==4.3
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=zgjO_t5eu_E
-title: Week 9 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=zWMHxXc0QvA
-title: Week 9 Thu.
-```
 
 Original videos: [Week 9 Tue.](https://www.youtube.com/watch?v=zgjO_t5eu_E)、[Week 9 Thu.](https://www.youtube.com/watch?v=zWMHxXc0QvA)
 

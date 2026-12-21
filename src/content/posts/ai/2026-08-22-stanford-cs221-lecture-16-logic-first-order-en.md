@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 16**, taught by Percy
 
 > Material gap: The official lecture artifact, executable material, and video are public; Canvas interactions, assignment solutions, and hidden tests are unavailable. This article does not fill those gaps with material from another offering.
 
+```youtube
+url: https://www.youtube.com/watch?v=x9Mbqu06OVo
+title: Stanford CS221 | Autumn 2025 | Lecture 16: Logic II
+```
+
 ## TL;DR
 
 Propositional logic treats an entire sentence as a truth-valued symbol. That is useful for composing a fixed, finite collection of propositions with connectives, but it has no natural way to express a rule about “all students” or “some person.” Lecture 16’s first-order logic (FOL) separates two layers: terms denote objects in a domain, while formulas denote truth values. Constants, variables, and functions build terms; predicates, connectives, and quantifiers build formulas.
@@ -270,11 +275,6 @@ This is why the lecture is more than a vocabulary list. The source carries the s
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 16, the same term and lecture number this article follows. It matches item 16 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=x9Mbqu06OVo
-title: Stanford CS221 | Autumn 2025 | Lecture 16: Logic II
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 16: Logic II](https://www.youtube.com/watch?v=x9Mbqu06OVo)
 

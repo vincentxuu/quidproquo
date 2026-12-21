@@ -39,6 +39,16 @@ There is no homework for this lecture. Slides and videos are public, with no ext
 
 After this lecture you should be able to do four things: state the definition of an agent and what a language agent's "internal action" is; write out a ReAct-style trace with observation, thought, and action; say what short-term and long-term memory each hold and which three things matter when retrieving from long-term memory; and compare the costs of three ways of planning. Examples marked "made up for this post" are not from the lecture.
 
+```youtube
+url: https://www.youtube.com/watch?v=R0YBJve0NoI
+title: ADL 11.1: Language Agents Introduction (YouTube, in Mandarin)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=UO527XuWEzg
+title: ADL 11.2: Reasoning (YouTube, in Mandarin)
+```
+
 ## What an agent is, and what language agents add
 
 Slide 2 lays out both camps. Bill Gates, Andrew Ng, and Sam Altman are bullish on agents; the other side says current agents are thin wrappers around LLMs and that autoregressive LLMs can never reason or plan. The slides don't pick a side. They go back to definitions.
@@ -219,16 +229,6 @@ Next: [Reasoning](/posts/ai/2026-09-30-ntu-adl2025-reasoning-en)
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=R0YBJve0NoI
-title: ADL 11.1: Language Agents Introduction (YouTube, in Mandarin)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=UO527XuWEzg
-title: ADL 11.2: Reasoning (YouTube, in Mandarin)
-```
 
 Original videos: [ADL 11.1: Language Agents Introduction (YouTube, in Mandarin)](https://www.youtube.com/watch?v=R0YBJve0NoI), [ADL 11.2: Reasoning (YouTube, in Mandarin)](https://www.youtube.com/watch?v=UO527XuWEzg), [ADL 11.3: Memory (YouTube, in Mandarin)](https://www.youtube.com/watch?v=nAcLNc-H5Sc), [ADL 11.4: Planning (YouTube, in Mandarin)](https://www.youtube.com/watch?v=ny7qcF1BzaA), [ADL 11.5: Multi-Agent Systems (YouTube, in Mandarin)](https://www.youtube.com/watch?v=0b8NdMfZ8Fs)
 

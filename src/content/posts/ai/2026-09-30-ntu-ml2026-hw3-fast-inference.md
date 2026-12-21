@@ -30,6 +30,11 @@ glossary:
 
 用到的官方材料：作業說明 [hw3.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw3.pdf)（63 頁，後半是中英兩版題目）、[作業 Colab](https://colab.research.google.com/drive/1vZNo6_PlaP2fvMqr3g5KoQA0rN79m24O?usp=sharing)（40 個 cell），以及課程頁列出的助教說明影片 [ML 2026 Spring HW3 LLM Fast Inference](https://youtu.be/rXfp9Yo5HwU)。課程頁寫 3/20 公告，PDF 寫截止時間是 2026/04/09 23:59:59（UTC+8），不收遲交。助教是馮柏翰、吳岳霖、蘇炳揚。
 
+```youtube
+url: https://www.youtube.com/watch?v=rXfp9Yo5HwU
+title: 助教影片：ML 2026 Spring HW3 LLM Fast Inference
+```
+
 ## 存取等級：A3，但沒有官方解答
 
 - **拿得到**：作業 PDF、Colab 起始碼，以及 20 題的完整題目。PDF 寫明「給沒修課也沒旁聽的人」，題目和 NTU COOL 上的一模一樣，中英兩版都有。
@@ -145,11 +150,6 @@ PDF 介紹 [vLLM](https://github.com/vllm-project/vllm) 是結合多種技術的
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=rXfp9Yo5HwU
-title: 助教影片：ML 2026 Spring HW3 LLM Fast Inference
-```
 
 原始影片：[助教影片：ML 2026 Spring HW3 LLM Fast Inference](https://www.youtube.com/watch?v=rXfp9Yo5HwU)
 

@@ -31,7 +31,7 @@
 | Q-057 | behavior auto-PR 引擎不存在（Q-028 拆出），需設計觸發點／權限／branch prefix／失敗處理 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
 | Q-034 | 課程標題 85 個既有問題（`--audit` 實測，原 138） |
-| Q-035 | 播放器仍在文末來源區 529 篇；Wang × Founders 那條（同號）人工耳聽未做，建議改號 |
+| Q-035 | 播放器位置已清（529 篇搬移完，`check-course-guide-layout --audit` 0 pending）；Wang × Founders 那條（同號）人工耳聽未做，建議改號 |
 
 ### 已結案
 
@@ -417,6 +417,7 @@ Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-02
 - 接手第一步：`node .agents/skills/post/scripts/check-course-titles.mjs --audit` 列出清單，依系列分批給使用者確認；全部清完後把 `main()` 裡的 `migration` 過濾拿掉，改成全站阻擋。
 
 ### Q-035 既有課程文章的原錄影播放器還在文末「課程影片來源」區塊（523 篇）
+- 2026-12-17 結案（播放器位置部分）：`check-course-guide-layout.mjs --audit` pending 數字清到 0；529 篇（中文 274／英文 263）的 lecture player（```youtube fence）已自 `## 課程影片來源` 區塊移到首個 `##` 段落之前（intro 區），中英同步；「補充影片」105 篇中文狀態的影片留在來源區，符合新規則，未動。Wang × Founders 那條（同號）人工耳聽未做。
 - 2026-12-06 體檢：仍開著 — 播放器搬移 `check-course-guide-layout.mjs --audit` 529 篇 pending；Wang × Founders 那條（同號）人工耳聽未做。
 - 登錄：2026-10-13（來源：使用者問「為什麼有些課程影片放在文章尾巴？有些放在開頭？」）
 - 做什麼：`course-guide-contract.md` 新增「影片與正文的搭配」，原錄影的播放器改放導言或對應小節。狀態為「已附影片」而播放器全在來源區的既有文章原有 537 篇（中文 274、英文 263）；Harvard CS50 AI 14 篇已於 2026-10-13 試搬，剩 523 篇要逐篇把播放器搬到導言，並補片長說明。各節的時間連結與分節自我檢查要對字幕核對與重寫，不屬於這次搬移。

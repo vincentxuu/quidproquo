@@ -31,6 +31,16 @@ glossary:
 
 This post draws on four public sources: the [intro slides](https://web.stanford.edu/class/cs224u/slides/cs224u-intro-2023-handout.pdf) (a 98-page handout), videos [01](https://www.youtube.com/watch?v=K_Dh0Sxujuc) and [02](https://www.youtube.com/watch?v=J52Dtu40esQ) in the [XCS224U YouTube playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rOwvldxftJTmoR3kRcWkJBp), the three readings listed for Apr 3, and [setup.ipynb](https://github.com/cgpotts/cs224u/blob/main/setup.ipynb) in the repo. All of these are public, so under the site's course-map access scale this is an A3 (enough to self-study) historical offering. The Canvas quizzes and classroom recordings are not available.
 
+```youtube
+url: https://www.youtube.com/watch?v=K_Dh0Sxujuc
+title: Stanford XCS224U: NLU I Intro & Evolution of Natural Language Understanding, Pt. 1 I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=J52Dtu40esQ
+title: Stanford XCS224U: Natural Language Understanding I Course Overview, Part 2 I Spring 2023
+```
+
 ## One question, forty years
 
 Potts opens with a question he has used in this course for years:
@@ -191,16 +201,6 @@ If you only have half an hour, read section 2.2, "Cheap tricks," of [Levesque 20
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=K_Dh0Sxujuc
-title: Stanford XCS224U: NLU I Intro & Evolution of Natural Language Understanding, Pt. 1 I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=J52Dtu40esQ
-title: Stanford XCS224U: Natural Language Understanding I Course Overview, Part 2 I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I Intro & Evolution of Natural Language Understanding, Pt. 1 I Spring 2023](https://www.youtube.com/watch?v=K_Dh0Sxujuc), [Stanford XCS224U: Natural Language Understanding I Course Overview, Part 2 I Spring 2023](https://www.youtube.com/watch?v=J52Dtu40esQ)
 

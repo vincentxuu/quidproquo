@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=-eC0-5mXHQg
+title: MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory
+```
+
 ## 歸納偏置：架構在「替你做假設」
 
 前面談了很多「怎麼學表示」，但這一講先退一步問：**表示長什麼樣，其實在很大程度被架構本身決定了**。這就是 **inductive bias（歸納偏置）**——網路在還沒看到資料之前，就因為結構而偏好某一類函數。
@@ -99,11 +104,6 @@ NN–GP 描述的是**隨機初始化**的網路。那訓練之後呢？ **神�
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=-eC0-5mXHQg
-title: MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory](https://www.youtube.com/watch?v=-eC0-5mXHQg)
 

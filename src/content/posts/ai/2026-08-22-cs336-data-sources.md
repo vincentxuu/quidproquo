@@ -21,6 +21,11 @@ draft: false
 
 資料是最容易被一句「我們用網路語料」掩蓋的部分。第十三講從 live service 一路追到 raw snapshot，再到後續 processed data，先問來源、取得方式與權利，下一講才談 filtering、deduplication 與 mixing。
 
+```youtube
+url: https://www.youtube.com/watch?v=-qm0ln33G24
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 13: Data (Sources, Datasets)
+```
+
 ## Web crawl 不是下載整個網路
 
 Crawler 從 seed URLs 發現連結並下載頁面，但現代網站常依 JavaScript、按鈕、表單與登入狀態動態產生內容。Paywall、CAPTCHA、rate limit、地區封鎖與 bot detection 都讓「公開網址」不等於匿名可大量取得。
@@ -64,11 +69,6 @@ BERT 使用 Wikipedia 與 BooksCorpus，GPT-2 以 Reddit outbound links 建 WebT
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 13（Data：sources, datasets）。字幕涵蓋 Common Crawl／WARC、robots.txt、paywall、著作權與 fair use、license 與 Creative Commons、Wikipedia、GitHub、Stack Exchange、Project Gutenberg、影子圖書館與相關訴訟、BERT／GPT-2 WebText／GPT-3／The Pile／C4 等資料集沿革。逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=-qm0ln33G24
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 13: Data (Sources, Datasets)
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 13: Data (Sources, Datasets)](https://www.youtube.com/watch?v=-qm0ln33G24)
 

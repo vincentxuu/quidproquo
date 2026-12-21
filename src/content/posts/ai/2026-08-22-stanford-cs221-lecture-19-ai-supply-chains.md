@@ -21,6 +21,11 @@ draft: false
 
 > 材料邊界：課表與 repo 標題不同。本文用「投影片事實」「投影片引用」標出 deck 的內容，沒有標籤的段落是整理與推論，不用錄影補洞；數字均為 deck 快照，不是 2026 即時統計。
 
+```youtube
+url: https://www.youtube.com/watch?v=lPx5PF1ttkc
+title: Stanford CS221 | Autumn 2025 | Lecture 19: AI Supply Chains
+```
+
 ## 這一講的問題
 
 這 70 頁 deck 問：AI 如何改變經濟？模型需要哪些資源與組織選擇？能力如何變成成長？這是兩個官方標題的交集。
@@ -118,11 +123,6 @@ CS221 前半段讓人習慣用狀態、行動、目標函數、資料與不確�
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 19 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 19 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=lPx5PF1ttkc
-title: Stanford CS221 | Autumn 2025 | Lecture 19: AI Supply Chains
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 19: AI Supply Chains](https://www.youtube.com/watch?v=lPx5PF1ttkc)
 

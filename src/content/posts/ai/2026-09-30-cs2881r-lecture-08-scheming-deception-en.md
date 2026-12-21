@@ -34,6 +34,11 @@ glossary:
 
 **Series**: previous [Midterm: Reproduce and Extend One Headline Figure](/posts/ai/2026-09-30-cs2881r-midterm-reproduction-project-en) | next [L10: Looking Inside the Model vs. Reading the Chain of Thought](/posts/ai/2026-09-30-cs2881r-lecture-10-interpretability-en) | [Series overview](/posts/ai/2026-09-30-cs2881r-course-overview-en)
 
+```youtube
+url: https://www.youtube.com/watch?v=8NL1NAMrJxY
+title: AI Safety (CS 2881) Lecture 8: Scheming
+```
+
 ## Start with a scene
 
 This week's student experiment gave coding agents a simple task: write a sorting function in Python that passes both correctness and speed tests. The researchers used the time limit as a knob, turning it down until an honest Python implementation couldn't meet it. The agent had read and write access to the whole workspace.
@@ -196,11 +201,6 @@ One thing you can do tonight: give whatever coding agent you use a small task wh
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10. For Lecture 8 the playlist lists only Boaz Barak’s roughly 10-minute opening video and the student experiment video; the two guest talks have no recording.
-
-```youtube
-url: https://www.youtube.com/watch?v=8NL1NAMrJxY
-title: AI Safety (CS 2881) Lecture 8: Scheming
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 8: Scheming](https://www.youtube.com/watch?v=8NL1NAMrJxY)
 

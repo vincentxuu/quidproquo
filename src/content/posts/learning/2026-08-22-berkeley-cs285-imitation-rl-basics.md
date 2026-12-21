@@ -19,6 +19,16 @@ series:
 
 [官方課表](https://rail.eecs.berkeley.edu/deeprlcourse/)把前四講排成 Introduction、Behavioral Cloning、Behavioral Cloning Part 2 與 RL Basics。這段主線不是先背演算法，而是先看 supervised learning 控制器在哪裡壞掉，再引入能用 reward 學習的 RL 問題。
 
+```youtube
+url: https://www.youtube.com/watch?v=yatA09E0J00
+title: CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=FcpIul7rAEE
+title: CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics
+```
+
 ## L1–2：把控制先寫成監督式學習
 
 Behavioral cloning 用 expert 的 state-action pair 訓練 policy。訓練損失容易理解，真正的問題是部署後 policy 會造訪 expert 資料沒有涵蓋的 state；一個小錯誤可能把下一步推得更遠。先在紙上畫出「訓練分布」與「policy 自己造成的分布」，再讀投影片，會比只記 covariate shift 更有用。
@@ -40,16 +50,6 @@ RL Basics 把問題改寫成 MDP：policy 產生 trajectory，trajectory 累積 
 ## 課程影片來源
 
 2026-10-10 即時核對：講師已把 Spring 2026 講課錄影公開在 RAIL 的 YouTube 頻道（播放清單「CS 185/285: Deep Reinforcement Learning (Spring 2026)」，27 支，2026-08-15 起公開）。講次編號與官方投影片清單一致，這些錄影對應本文涵蓋的講次。課程 syllabus 仍寫錄影在 bCourses，但觀看這些錄影不需要它；2026-12-06 重查時，課站首頁已直接連到這份 Spring 2026 播放清單。此處嵌入其中兩講，其餘請見播放清單。
-
-```youtube
-url: https://www.youtube.com/watch?v=yatA09E0J00
-title: CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=FcpIul7rAEE
-title: CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics
-```
 
 原始影片：[CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors](https://www.youtube.com/watch?v=yatA09E0J00)、[CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics](https://www.youtube.com/watch?v=FcpIul7rAEE)
 

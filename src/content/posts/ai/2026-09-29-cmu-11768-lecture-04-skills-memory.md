@@ -42,6 +42,11 @@ glossary:
 
 [上一講（L3）](/posts/ai/2026-09-29-cmu-11768-lecture-03-context-management)處理的是單一任務內的 context 管理；這一講處理的是跨任務的記憶。投影片在[官網](https://www.cmu-agents.com/slides/lecture-04-memory-and-skills.pdf)，錄影在 [YouTube](https://www.youtube.com/watch?v=6zigF2a-2Pw&list=PLSN0qpDfUvTM&index=4)。
 
+```youtube
+url: https://www.youtube.com/watch?v=6zigF2a-2Pw
+title: CMU AI Agents 2026: 4. Memory and Skills for Agents
+```
+
 ## 更新 agent 的三個位置
 
 講者先把「讓 agent 變好」分成三個位置：
@@ -353,11 +358,6 @@ ASI 也測了跨網站：在 WebArena 上歸納的 `sort_listings` 預期點一�
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 4 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=6zigF2a-2Pw
-title: CMU AI Agents 2026: 4. Memory and Skills for Agents
-```
 
 原始影片：[CMU AI Agents 2026: 4. Memory and Skills for Agents](https://www.youtube.com/watch?v=6zigF2a-2Pw)
 

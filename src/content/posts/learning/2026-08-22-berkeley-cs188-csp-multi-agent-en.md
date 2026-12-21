@@ -20,6 +20,11 @@ draft: false
 
 [Lectures 5–8](https://inst.eecs.berkeley.edu/~cs188/sp26/) place two problem types together. CSPs use variables, domains, and constraints to reduce combinatorial search; game trees add other agents that respond. In [Project 2](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj2/), Pacman faces ghosts while you implement a reflex agent, minimax, alpha-beta pruning, expectimax, and an evaluation function.
 
+```youtube
+url: https://www.youtube.com/watch?v=JMP3f3Pd7_8
+title: CS188 Spring 2026 Lecture 5: CSPs I
+```
+
 ## CSPs: reduce choices before entering the game
 
 The [official CSP textbook chapter](https://inst.eecs.berkeley.edu/~cs188/textbook/csp/csps.html) represents a problem through variables, each variable's domain, and constraints on compatible assignments. Basic backtracking assigns one variable at a time. Ordering heuristics choose the next variable and value; propagation removes candidates that can no longer participate in a solution. These techniques preserve the solution set while avoiding branches already known to fail.
@@ -43,11 +48,6 @@ Series navigation: [Previous: Search and heuristics](/posts/learning/2026-08-22-
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist ([CS188 SP26] Live Lectures, 28 videos) were checked live on 2026-10-10; the lecture recording embedded here is listed there as a “Recording”. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=JMP3f3Pd7_8
-title: CS188 Spring 2026 Lecture 5: CSPs I
-```
 
 Original videos: [CS188 Spring 2026 Lecture 5: CSPs I](https://www.youtube.com/watch?v=JMP3f3Pd7_8)
 

@@ -19,6 +19,11 @@ draft: false
 
 Lecture 5 of [MIT 6.S191 2026](https://introtodeeplearning.com/) is **Reinforcement Learning: Learning from Return Instead of Labels**. It Connects agent, environment, state, action, reward, and policy into an interaction loop, introducing credit assignment and exploration. This note uses only the official 2026 slides and video; it does not mix in similarly named material from 2025.
 
+```youtube
+url: https://www.youtube.com/watch?v=1ij3dweHu-0
+title: MIT 6.S191: Reinforcement Learning
+```
+
 ## What to take away
 
 - Separate immediate reward from long-term return
@@ -46,11 +51,6 @@ Define state, action, reward, and termination for a simple game. If the reward c
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=1ij3dweHu-0
-title: MIT 6.S191: Reinforcement Learning
-```
 
 Original videos: [MIT 6.S191: Reinforcement Learning](https://www.youtube.com/watch?v=1ij3dweHu-0)
 

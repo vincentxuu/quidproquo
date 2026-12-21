@@ -39,6 +39,11 @@ glossary:
 
 第 4 講就是分別解這兩題。講義 §6 的順序是先講架構、再講 latent space，Slides 4 則是反過來先講 latent space（Section 6）、再講架構（Section 7）。本文照講義順序。
 
+```youtube
+url: https://www.youtube.com/watch?v=g0MB1CCBmsI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)
+```
+
 ## 第一題：網路要怎麼吃三種輸入
 
 講義 §6.1 開頭把需求講清楚：網路有三個輸入，向量 `x ∈ R^d`、條件 `y`、時間 `t ∈ [0,1]`，一個輸出 `u_t^θ(x|y) ∈ R^d`。所以第一步是把 t 和 y 都變成網路能消化的向量。
@@ -278,11 +283,6 @@ Slides 4 另外寫 SD3 的資料集是 LAION，這一點講義沒有寫。講義
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=g0MB1CCBmsI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)
-```
 
 原始影片：[MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)](https://www.youtube.com/watch?v=g0MB1CCBmsI)
 

@@ -40,6 +40,11 @@ The slides draw the boundary of "reasoning" with two questions. "What is the cou
 
 The previous lecture ([Lecture 5: preference tuning](/posts/ai/2026-09-29-cme295-preference-tuning-en)) used [PPO](https://arxiv.org/abs/1707.06347) to make models say what people want to hear. This one asks whether the same RL toolkit can teach a model to think before it answers.
 
+```youtube
+url: https://www.youtube.com/watch?v=k5Fh-UgTuCo
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning
+```
+
 ## Step 1: write the reasoning, then the answer
 
 The core idea comes from [Chain-of-Thought](https://arxiv.org/abs/2201.11903) (Wei et al., 2022): show "explain first, then answer" in the prompt's examples, and the model follows suit. The slides ask how old the bear will be next year. With a bare-answer example the model gets it wrong; with a worked example it writes "one year older than this year, which was 4, so 5."
@@ -257,11 +262,6 @@ These are paraphrased from Part II, "LLM reasoning," of the [2025 final exam](ht
 ## Course video sources
 
 The videos below come from Stanford Online’s official CME295 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=k5Fh-UgTuCo
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning](https://www.youtube.com/watch?v=k5Fh-UgTuCo)
 

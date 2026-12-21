@@ -32,6 +32,11 @@ glossary:
 
 投影片大綱分三段：Recap、Word Segmentation、Sub-word Tokenization。
 
+```youtube
+url: https://www.youtube.com/watch?v=FB0fgRTEbJE
+title: Week 5 Thu.
+```
+
 ## 先回想：模型輸出的是整個詞彙表上的機率
 
 第 4–5 頁先回顧語言模型的輸出層：RNN 讀完「I love an」，hidden state 經過分類層，輸出一個長度等於詞彙量的機率分布，apple 0.6、elephant 0.3、eraser 0.05……所以**詞彙表怎麼建，直接決定模型能說出哪些字**。
@@ -175,11 +180,6 @@ X 是句子，x<sub>i</sub> 是第 i 種切法，n<sub>i</sub> 是它的 token �
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：YouTube 公開且可嵌入。字幕核對後，只有 Week 5 Thu. 屬於這一講（前段先講作業 2，之後才是子詞斷詞）。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=FB0fgRTEbJE
-title: Week 5 Thu.
-```
 
 原始影片：[Week 5 Thu.](https://www.youtube.com/watch?v=FB0fgRTEbJE)
 

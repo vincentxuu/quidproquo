@@ -25,6 +25,16 @@ draft: false
 
 **存取狀態（A3，歷史版）**：投影片、影片、projects.md、講次表上的指定閱讀大多公開。拿不到的是投影片第 3 頁連結的往年範例論文（`restricted/past-final-projects/`，302 轉 Stanford 登入頁）。另外，講次表上 David Goss 那篇〈hints on mathematical style〉的連結，2026-09-29 查核時已是 404。
 
+```youtube
+url: https://www.youtube.com/watch?v=teEA1DACM40
+title: Stanford XCS224U: NLU I Presenting Your Research, Part 2: Writing NLP Papers I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=K-AqbhLJMgU
+title: Stanford XCS224U: NLU I Presenting Your Research, Part 4: Giving Talks I Spring 2023
+```
+
 ## 第一段：期末論文的課程特有要求
 
 評分三軸（指標恰當、方法紮實、對自身極限誠實）在[系列總覽](/posts/ai/2026-08-21-stanford-cs224u-natural-language-understanding)已經寫過，投影片第 4 頁只是重申。這一段真正新的是三條規定。
@@ -194,16 +204,6 @@ projects.md 與投影片都列了同一份清單：關掉會跳出的通知、�
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=teEA1DACM40
-title: Stanford XCS224U: NLU I Presenting Your Research, Part 2: Writing NLP Papers I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=K-AqbhLJMgU
-title: Stanford XCS224U: NLU I Presenting Your Research, Part 4: Giving Talks I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Presenting Your Research, Part 2: Writing NLP Papers I Spring 2023](https://www.youtube.com/watch?v=teEA1DACM40)、[Stanford XCS224U: NLU I Presenting Your Research, Part 4: Giving Talks I Spring 2023](https://www.youtube.com/watch?v=K-AqbhLJMgU)
 其他相關影片（僅文字連結）：[Stanford XCS224U: NLU I Presenting Your Research, Part 1: Your Papers I Spring 2023](https://www.youtube.com/watch?v=L0ISjkoUoZY)、[Stanford XCS224U: NLU I Presenting Your Research, Part 3: NLP Conference Submission I Spring 2023](https://www.youtube.com/watch?v=9tDtzLlfdxM)

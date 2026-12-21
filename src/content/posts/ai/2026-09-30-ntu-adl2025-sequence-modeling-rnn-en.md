@@ -41,6 +41,26 @@ Official materials:
 
 After reading you should be able to do five things: say what the one-hot representation lacks, and read a co-occurrence matrix and compute the similarity of two words from it; compute a sentence's probability with an n-gram model and say where the zero-probability problem comes from; explain why a neural LM needs no separate smoothing; write the computation an RNN does at each time step, and explain why gradients vanish or explode and how each is handled; and, given a task, decide whether it calls for whole-sequence classification, tagging, or encoder-decoder.
 
+```youtube
+url: https://www.youtube.com/watch?v=215BxEbYrCs
+title: ADL 3.1: Word Representations
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=eVA_WTW4gXE
+title: ADL 3.2: Language Modeling
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=e9Ef3dZcvjw
+title: ADL 3.3: Recurrent Neural Network
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=MyKrovk8tLM
+title: ADL 3.4: RNN Applications
+```
+
 ## How a word goes into a computer
 
 ### Looking it up: knowledge-based
@@ -354,26 +374,6 @@ Next lecture: [Lecture 4, Attention and Transformer](/posts/ai/2026-09-30-ntu-ad
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=215BxEbYrCs
-title: ADL 3.1: Word Representations
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=eVA_WTW4gXE
-title: ADL 3.2: Language Modeling
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=e9Ef3dZcvjw
-title: ADL 3.3: Recurrent Neural Network
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=MyKrovk8tLM
-title: ADL 3.4: RNN Applications
-```
 
 Original videos: [ADL 3.1: Word Representations](https://www.youtube.com/watch?v=215BxEbYrCs), [ADL 3.2: Language Modeling](https://www.youtube.com/watch?v=eVA_WTW4gXE), [ADL 3.3: Recurrent Neural Network](https://www.youtube.com/watch?v=e9Ef3dZcvjw), [ADL 3.4: RNN Applications](https://www.youtube.com/watch?v=MyKrovk8tLM), [ADL 4: Gating Mechanism (LSTM and GRU)](https://www.youtube.com/watch?v=LosffMy3BqM), [5.1 Word Representation Review](https://www.youtube.com/watch?v=K2oYKdK--9U), [5.3 Word2Vec Training](https://www.youtube.com/watch?v=4Vrd15ZwxH4), [5.4 Word2Vec Variants](https://www.youtube.com/watch?v=cKor9hMjFLc)
 

@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 19**, dated 2025-12-0
 
 > Material boundary: the schedule and repository use different names for the same 2025-12-01 lecture. Claims directly stated in the PDF are labeled “Deck fact” and research or forecasts cited by the deck “Deck citation”; unlabeled paragraphs are connective reasoning. Gaps are not filled with another term or a lecture transcript. Market valuations, survey numbers, and forecast graphics are treated as snapshots in this deck, not as live statistics in 2026.
 
+```youtube
+url: https://www.youtube.com/watch?v=lPx5PF1ttkc
+title: Stanford CS221 | Autumn 2025 | Lecture 19: AI Supply Chains
+```
+
 ## The lecture's problem
 
 The 70-page deck does not open by asking which architecture comes next. It asks three connected questions: how might AI change the economy as a whole, which upstream resources and organizational choices make models possible, and through what mechanisms could model capability become growth? That is the overlap between the schedule’s **AI Supply Chains** label and the slides’ **Economics of AI** label.
@@ -118,11 +123,6 @@ Open gaps include compute cost/capacity decomposition, contract context for the 
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 19, the same term and lecture number this article follows. It matches item 19 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=lPx5PF1ttkc
-title: Stanford CS221 | Autumn 2025 | Lecture 19: AI Supply Chains
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 19: AI Supply Chains](https://www.youtube.com/watch?v=lPx5PF1ttkc)
 

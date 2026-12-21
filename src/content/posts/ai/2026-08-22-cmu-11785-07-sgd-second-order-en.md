@@ -20,6 +20,11 @@ series:
 
 This article covers CMU 11-785 Spring 2026 **Lecture 7: Training V: SGD and Second-order Methods**. Its primary evidence is the [official slide deck](https://deeplearning.cs.cmu.edu/S26/documents/slides/lec7.stochastic_gradient.pdf) and [official YouTube recording](https://youtu.be/55EiuST418c). It reconstructs only what those materials support and does not invent classroom dialogue or unpublished remarks.
 
+```youtube
+url: https://www.youtube.com/watch?v=55EiuST418c
+title: Lecture 7 official YouTube recording
+```
+
 ## What this lecture addresses
 
 The lecture centers on incremental updates with SGD and mini-batches, learning rates that must shrink over time, and trend-based updates such as RMSprop and momentum; second-order methods are on the slides, but the lecturer says in the opening recap that he did not present them in class, so this article does not rely on the video for them. Keep three things separate while reading: the model or algorithm's definition, the objective it optimizes, and the actual computational flow. The first determines the allowed function family, the second states what training prefers, and the third controls memory, speed, and numerical stability.
@@ -51,11 +56,6 @@ Close the slides and write the lecture's input, output, objective, and one failu
 ## Course video sources
 
 Recording links have been checked against the official course page for the edition used by this article.
-
-```youtube
-url: https://www.youtube.com/watch?v=55EiuST418c
-title: Lecture 7 official YouTube recording
-```
 
 Original videos: [Lecture 7 official YouTube recording](https://www.youtube.com/watch?v=55EiuST418c)
 

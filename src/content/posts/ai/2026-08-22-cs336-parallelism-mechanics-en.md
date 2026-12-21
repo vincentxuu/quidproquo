@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 7: Parallelism**, taught by Percy L
 
 Single-GPU optimization ends here. When the model, optimizer state, or batch grows further, work must cross devices. Lecture 7 deliberately avoids hiding the mechanics behind a high-level wrapper and instead builds three fundamental parallel strategies from collective operations.
 
+```youtube
+url: https://www.youtube.com/watch?v=SzpOcwdIL0Y
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 7: Parallelism
+```
+
 ## Communication has a physical hierarchy
 
 Registers, shared memory, and HBM within one GPU are fastest. GPUs in one node communicate through NVLink or NVSwitch. Cross-node traffic uses InfiniBand or Ethernet with lower bandwidth and higher latency. RDMA lets devices access remote memory without extra copies through the CPU and kernel networking stack.
@@ -68,11 +73,6 @@ This lecture has a Spring 2026 schedule entry and a complete executable artifact
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 7 (Parallelism, Percy). The captions cover all-reduce, reduce-scatter, all-gather, broadcast, NCCL, NVLink, InfiniBand, and data/tensor/pipeline parallelism. The earlier Lecture 7/8 swap fix is consistent with the Lecture 8 captions, which open with "last lecture Percy covered…mechanics". Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=SzpOcwdIL0Y
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 7: Parallelism
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 7: Parallelism](https://www.youtube.com/watch?v=SzpOcwdIL0Y)
 

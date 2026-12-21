@@ -32,6 +32,16 @@ glossary:
 
 本文依據的公開材料有四份：[intro 投影片](https://web.stanford.edu/class/cs224u/slides/cs224u-intro-2023-handout.pdf)（98 頁 handout）、YouTube 上 [XCS224U 播放清單](https://www.youtube.com/playlist?list=PLoROMvodv4rOwvldxftJTmoR3kRcWkJBp)的第 [01](https://www.youtube.com/watch?v=K_Dh0Sxujuc) 與 [02](https://www.youtube.com/watch?v=J52Dtu40esQ) 支錄影、講次表在 Apr 3 那一格列的三篇讀物，以及 repo 裡的 [setup.ipynb](https://github.com/cgpotts/cs224u/blob/main/setup.ipynb)。這些材料都公開，屬於課程地圖分級裡的 A3（足以自學）歷史版本；Canvas 上的 quiz 和教室錄影拿不到。
 
+```youtube
+url: https://www.youtube.com/watch?v=K_Dh0Sxujuc
+title: Stanford XCS224U: NLU I Intro & Evolution of Natural Language Understanding, Pt. 1 I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=J52Dtu40esQ
+title: Stanford XCS224U: Natural Language Understanding I Course Overview, Part 2 I Spring 2023
+```
+
 ## 一個問題問了四十年
 
 Potts 的開場用了一個他在這門課裡用了很多年的問題：
@@ -192,16 +202,6 @@ pip install -r requirements.txt
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=K_Dh0Sxujuc
-title: Stanford XCS224U: NLU I Intro & Evolution of Natural Language Understanding, Pt. 1 I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=J52Dtu40esQ
-title: Stanford XCS224U: Natural Language Understanding I Course Overview, Part 2 I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Intro & Evolution of Natural Language Understanding, Pt. 1 I Spring 2023](https://www.youtube.com/watch?v=K_Dh0Sxujuc)、[Stanford XCS224U: Natural Language Understanding I Course Overview, Part 2 I Spring 2023](https://www.youtube.com/watch?v=J52Dtu40esQ)
 

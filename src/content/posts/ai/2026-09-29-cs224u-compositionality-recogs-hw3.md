@@ -32,6 +32,16 @@ glossary:
 
 [系列總覽](/posts/ai/2026-08-21-stanford-cs224u-natural-language-understanding)已經貼過那張 COGS 成績表，重點是 structural 幾欄幾乎全是 0，本文不再重貼數字。這裡要講的是：那些 0 是怎麼來的、ReCOGS 怎麼拆解它們，以及作業三要你做什麼。
 
+```youtube
+url: https://www.youtube.com/watch?v=g5zwxUqBzN8
+title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 3: Compositionality I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=tOh-1GYaDl8
+title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 4: COGS and ReCOGS I Spring 2023
+```
+
 ## 組合性是什麼，為什麼要測它
 
 [第 27 支錄影](https://www.youtube.com/watch?v=g5zwxUqBzN8)從組合性原則的非正式定義開始：
@@ -192,16 +202,6 @@ Q2 用的評分函式 `recogs_exact_match` 有三條規則，notebook 各給一�
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=g5zwxUqBzN8
-title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 3: Compositionality I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=tOh-1GYaDl8
-title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 4: COGS and ReCOGS I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 3: Compositionality I Spring 2023](https://www.youtube.com/watch?v=g5zwxUqBzN8)、[Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 4: COGS and ReCOGS I Spring 2023](https://www.youtube.com/watch?v=tOh-1GYaDl8)
 

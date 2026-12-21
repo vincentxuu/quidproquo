@@ -34,6 +34,11 @@ glossary:
 
 存取分級是 **A3 減評分**：投影片裡印了全部 20 題的中英文版，Colab 可以公開下載執行。唯一拿不到的是 NTU COOL 上的測驗本身與成績。這份作業不走 JudgeBoi。
 
+```youtube
+url: https://www.youtube.com/watch?v=KAbM5gM6Isw
+title: HW8 說明影片（YouTube）
+```
+
 ## 先備：2025 年第七講 Reasoning
 
 hw8.pdf 第 3 頁要求先看[【生成式AI時代下的機器學習(2025)】第七講：DeepSeek-R1 這類大型語言模型是如何進行「深度思考」（Reasoning）的？](https://www.youtube.com/watch?v=bJFtcwLSNxI)。本學期沒有對應的新講。
@@ -137,11 +142,6 @@ Part 2 的兩題就是：截圖 Colab 的準確率表（Q19），並依截圖回
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=KAbM5gM6Isw
-title: HW8 說明影片（YouTube）
-```
 
 原始影片：[HW8 說明影片（YouTube）](https://www.youtube.com/watch?v=KAbM5gM6Isw)
 

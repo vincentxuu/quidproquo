@@ -41,6 +41,11 @@ glossary:
 
 **Fall 2026 comparison**: The [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) also schedules "LLM Post Training" (Lecture 14, October 29). As of 2026-09-30 its slide and video links are still empty, so there is nothing to compare yet.
 
+```youtube
+url: https://www.youtube.com/watch?v=OCdwWfVoQ-Q
+title: EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)
+```
+
 ## What this lecture is about
 
 [Lecture 13](/posts/ai/2026-09-30-mit-65940-llm-deployment-en) asked how to run a trained LLM fast. This lecture steps back: a pretrained model can't act as an assistant or read images yet. How do you turn it into what you need at the lowest cost?
@@ -186,11 +191,6 @@ The last part needs no training. It's about how you ask:
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=OCdwWfVoQ-Q
-title: EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=OCdwWfVoQ-Q)
 

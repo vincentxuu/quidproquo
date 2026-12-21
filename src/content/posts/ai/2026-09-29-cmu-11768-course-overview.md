@@ -23,6 +23,11 @@ draft: false
 
 這篇是整個導讀系列的入口：先講課程形式和門檻，再把 23 講課表、三份作業和專題攤開，最後是這個系列的 27 篇怎麼排、現在寫到哪裡。
 
+```youtube
+url: https://www.youtube.com/watch?v=UwfjzyLnvMg
+title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
+```
+
 ## 課程形式：先修會被嚴格執行
 
 每週二、四下午上課，一次 80 分鐘，秋假（10/12–16）和感恩節（11/25–27）停課，12/1–3 是期末海報發表。溝通走 Piazza，作業交 Canvas；校外讀者能用的是官網公開的投影片、YouTube 錄影和作業 repo。
@@ -145,11 +150,6 @@ Lecture highlights 是每講結束後 24 小時內，交一則你自己寫的心
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 1 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。本篇是課程總覽，以下為第 1 講介紹影片。
-
-```youtube
-url: https://www.youtube.com/watch?v=UwfjzyLnvMg
-title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
-```
 
 原始影片：[CMU AI Agents 2026: 1. What are Agents and How Do They Work?](https://www.youtube.com/watch?v=UwfjzyLnvMg)
 

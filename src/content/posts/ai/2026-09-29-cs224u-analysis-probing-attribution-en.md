@@ -36,6 +36,16 @@ glossary:
 
 Access follows the [course map](/posts/learning/2026-08-21-global-ai-cs-course-map-en) definitions: **A3 (historical offering)**. Slides, recordings, and notebooks are all public. What you can't get is Quiz 4 on Canvas and the classroom recordings.
 
+```youtube
+url: https://www.youtube.com/watch?v=5RZDKW1_HS4
+title: Stanford XCS224U: NLU I Analysis Methods for NLU, Part 1: Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=lZqsLuAjZ4c
+title: Stanford XCS224U: NLU I Analysis Methods for NLU, Part 2: Probing I Spring 2023
+```
+
 ## Going one layer beneath behavioral evaluation
 
 The [previous post](/posts/ai/2026-09-29-cs224u-compositionality-recogs-hw3-en) was about black-box testing: does the model look right from the outside? On slide 3, Potts splits evaluation into two kinds. **Behavioral** covers standard IID, exploratory, hypothesis-driven, challenge, adversarial, and security-oriented tests. **Structural** covers probing, feature attribution, and interventions. This unit is about the second kind.
@@ -166,16 +176,6 @@ Series navigation: previous, [Compositionality: COGS, ReCOGS, and HW3](/posts/ai
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=5RZDKW1_HS4
-title: Stanford XCS224U: NLU I Analysis Methods for NLU, Part 1: Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=lZqsLuAjZ4c
-title: Stanford XCS224U: NLU I Analysis Methods for NLU, Part 2: Probing I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I Analysis Methods for NLU, Part 1: Overview I Spring 2023](https://www.youtube.com/watch?v=5RZDKW1_HS4), [Stanford XCS224U: NLU I Analysis Methods for NLU, Part 2: Probing I Spring 2023](https://www.youtube.com/watch?v=lZqsLuAjZ4c)
 

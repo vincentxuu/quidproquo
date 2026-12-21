@@ -37,6 +37,16 @@ Access level follows the series rating of **A2**. The slides and videos are publ
 
 After this lecture you should be able to do four things: given a model, say whether it is an encoder, a decoder, or an encoder-decoder, and what it does during pre-training; tell apart what fine-tuning and in-context learning each change; rewrite a classification task as a prompt using a template and a verbalizer; and state the difference between hard and soft prompts, and which approach survived. Examples marked "made up for this post" and quote boxes marked "Note" are not from the lecture.
 
+```youtube
+url: https://www.youtube.com/watch?v=suX2F2TqKuE
+title: 6.1
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=cnd91AbBQ74
+title: 6.2
+```
+
 ## What pre-training is
 
 Pre-training literally means "before training." Before knowing which task the model will end up doing, let it learn basic abilities from large and diverse data. Professor Yun-Nung Chen's analogy is sending the model to school: nobody knows yet which subject the exam will be on, so it studies a bit of everything, in the hope that the knowledge helps later.
@@ -310,16 +320,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-adl2025-course-ove
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=suX2F2TqKuE
-title: 6.1
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=cnd91AbBQ74
-title: 6.2
-```
 
 Original videos: [6.1](https://www.youtube.com/watch?v=suX2F2TqKuE), [6.2](https://www.youtube.com/watch?v=cnd91AbBQ74), [6.3](https://www.youtube.com/watch?v=tdMuyQO6kLs), [6.4](https://www.youtube.com/watch?v=fpNxjqJjtT4), [6.5](https://www.youtube.com/watch?v=Wrzz7mG1ZDU), [6.6](https://www.youtube.com/watch?v=CCZfyLCNrQk), [6.0 QA](https://www.youtube.com/watch?v=-3mUrFm8lIo)
 

@@ -21,6 +21,16 @@ draft: false
 
 The CS224U final project is half the grade, in three deliverables: a literature review, an experiment protocol, and a final paper. The series overview's [final-project section](/posts/ai/2026-08-21-stanford-cs224u-natural-language-understanding-en) already covers the grading axes: results don't count, but metric choice, methodological strength, and honesty about limits do. This post doesn't repeat them. It does one thing: **it breaks the first two deliverables into steps you can follow.** The final paper gets the [next part](/posts/ai/2026-09-29-cs224u-presenting-research-en).
 
+```youtube
+url: https://www.youtube.com/watch?v=Bc-2yPz8cGA
+title: Stanford XCS224U: Natural Language Understanding I Lit Review Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=myAuZuXXPcI
+title: Stanford XCS224U: Natural Language Understanding I Experiment Protocol Overview I Spring 2023
+```
+
 ## What both deliverables are for
 
 Both decks open slide 2 with nearly the same sentence. The goal of this assignment (and the next one) is to enter into **a productive dialogue with your teammates and with your mentor.**
@@ -158,16 +168,6 @@ Once those two are filled in, Data and Metrics usually follow.
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=Bc-2yPz8cGA
-title: Stanford XCS224U: Natural Language Understanding I Lit Review Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=myAuZuXXPcI
-title: Stanford XCS224U: Natural Language Understanding I Experiment Protocol Overview I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: Natural Language Understanding I Lit Review Overview I Spring 2023](https://www.youtube.com/watch?v=Bc-2yPz8cGA), [Stanford XCS224U: Natural Language Understanding I Experiment Protocol Overview I Spring 2023](https://www.youtube.com/watch?v=myAuZuXXPcI)
 

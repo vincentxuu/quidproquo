@@ -21,6 +21,11 @@ This article follows **Stanford CS221, Autumn 2025, Lecture 13**. The [official 
 
 > Material gap: the official executable lecture and course site are public. This article does not treat Canvas-only interactions, assignment solutions, or hidden tests as known material. The public lecture repository is the lecture artifact, not a complete record of every classroom activity.
 
+```youtube
+url: https://www.youtube.com/watch?v=Dk7Kqqehzjk
+title: Stanford CS221 | Autumn 2025 | Lecture 13: Bayesian Networks and Gibbs Sampling
+```
+
 ## TL;DR
 
 The lecture begins by treating a Bayesian network as a factorized representation of a joint distribution. It then returns to the basic inference operations: condition on evidence, marginalize variables that are not queried, and normalize into a conditional distribution. Building the full joint can be exponentially expensive, so the lecture reviews rejection sampling and asks whether the next sample can continue from the previous one.
@@ -190,11 +195,6 @@ When reading or implementing this source, three calculations should be reproduci
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 13, the same term and lecture number this article follows. It matches item 13 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=Dk7Kqqehzjk
-title: Stanford CS221 | Autumn 2025 | Lecture 13: Bayesian Networks and Gibbs Sampling
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 13: Bayesian Networks and Gibbs Sampling](https://www.youtube.com/watch?v=Dk7Kqqehzjk)
 

@@ -34,6 +34,11 @@ glossary:
 
 Official materials used: the homework slides [hw9.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw9.pdf) (the first 23 pages explain the task; the rest are the questions in Chinese and English), the [homework Colab](https://colab.research.google.com/drive/1R1CNujj6-kVPkl53RQLt5kE7tYVS-Zmp?usp=sharing) (57 cells), and the TA video listed on the course page, [ML 2026 Spring HW9 - Flow Matching](https://youtu.be/wAAeuMQ9r5c). The course page lists 5/22 as the release date; the deadline is 2026/06/11 23:59:59 (UTC+8), no late submissions, with grades out by 2026/06/14. The TAs are 林育正, 吳岳霖, 林禹融, 蘇炳揚, 陳品睿, and 江履方.
 
+```youtube
+url: https://www.youtube.com/watch?v=wAAeuMQ9r5c
+title: TA video: ML 2026 Spring HW9 - Flow Matching
+```
+
 ## Access level: A3, but no official answers
 
 - **Available**: the homework PDF, the Colab starter code, and all 19 questions, printed in the PDF in both Chinese and English.
@@ -158,11 +163,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=wAAeuMQ9r5c
-title: TA video: ML 2026 Spring HW9 - Flow Matching
-```
 
 Original videos: [TA video: ML 2026 Spring HW9 - Flow Matching](https://www.youtube.com/watch?v=wAAeuMQ9r5c)
 

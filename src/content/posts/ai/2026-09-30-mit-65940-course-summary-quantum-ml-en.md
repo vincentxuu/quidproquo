@@ -38,6 +38,16 @@ glossary:
 
 After 22 lectures, Song Han wraps up the course in 13 slides, then gives most of Lecture 22 and all of Lecture 23 to what looks like a detour: quantum machine learning. This post first goes through the course summary, then walks the six sections of the Lecture 23 slides. It ends with the question from the series plan: why does a course on efficiency close with this topic?
 
+```youtube
+url: https://www.youtube.com/watch?v=svjjD2uthhQ
+title: EfficientML.ai Lecture 22: Course Summary + Quantum Machine Learning Part 1 (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=ZDk-GsyInt8
+title: EfficientML.ai Lecture 23: Quantum Machine Learning Part 2 (MIT 6.5940, Fall 2024)
+```
+
 ## Lecture 22, opening: a 13-page course summary
 
 [Course-Summary.pdf](https://www.dropbox.com/scl/fi/cn0wr4zxuv4hvpce81lo1/Course-Summary.pdf?rlkey=ycn79vnsu2n7395fz1v04khz0&st=z86d0rap&dl=0) is short, but it is the only bird's-eye map of the whole course. It is worth skimming before you start the series.
@@ -204,16 +214,6 @@ The [F26 course page](https://hanlab.mit.edu/courses/2026-fall-65940) marks Chap
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=svjjD2uthhQ
-title: EfficientML.ai Lecture 22: Course Summary + Quantum Machine Learning Part 1 (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=ZDk-GsyInt8
-title: EfficientML.ai Lecture 23: Quantum Machine Learning Part 2 (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 22: Course Summary + Quantum Machine Learning Part 1 (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=svjjD2uthhQ), [EfficientML.ai Lecture 23: Quantum Machine Learning Part 2 (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=ZDk-GsyInt8)
 

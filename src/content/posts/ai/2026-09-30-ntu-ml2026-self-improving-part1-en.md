@@ -34,6 +34,11 @@ glossary:
 
 Official materials: the slides [Self-Improving.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/Self-Improving.pdf) (62 pages, plus a [pptx](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/Self-Improving.pptx)) and the video listed on the course page, [AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (上集)](https://youtu.be/s06mSAGN4gM) ("Is AI about to cross the Rubicon? How far away is self-improving AI, part 1"; in Mandarin). Access rating: **A3**. The slides and the full recording are public, and the recording has Chinese captions. There is no quiz for this lecture. Most slides are images, so this post follows the captions for the argument. Every paper cited on the slides was checked against arXiv for its title.
 
+```youtube
+url: https://www.youtube.com/watch?v=s06mSAGN4gM
+title: Video: Is AI about to cross the Rubicon? How far away is self-improving AI (part 1)
+```
+
 ## Prerequisite: the three steps of machine learning
 
 Lee assumes you have seen [Lecture 5 of his 2025 Intro to Generative AI and Machine Learning](https://youtu.be/Taj1eHmZyWw) (in Mandarin), where machine learning is three steps:
@@ -205,11 +210,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=s06mSAGN4gM
-title: Video: Is AI about to cross the Rubicon? How far away is self-improving AI (part 1)
-```
 
 Original videos: [Video: Is AI about to cross the Rubicon? How far away is self-improving AI (part 1)](https://www.youtube.com/watch?v=s06mSAGN4gM)
 

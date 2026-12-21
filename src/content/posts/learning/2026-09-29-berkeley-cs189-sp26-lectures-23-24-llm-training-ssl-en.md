@@ -31,6 +31,16 @@ This guide is based on the official materials of [CS189 Spring 2026](https://eec
 
 These two lectures come after [Lec 21–22: Transformers](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-21-22-transformers-en) and [HW4](/posts/learning/2026-09-29-berkeley-cs189-sp26-hw4-resnet-transformer-dnabert-en). You can already build a transformer. Here the questions are: how do you train it into something like ChatGPT? And how do you learn good representations when you have no labels? Both lectures share one core idea: **invent a fake supervised task**.
 
+```youtube
+url: https://www.youtube.com/watch?v=m13yELgj02c
+title: Lecture 23 recording: LLM Training And Applications
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=iGcer6b6mp8
+title: Lecture 24 recording: Self-Supervised Learning
+```
+
 ## What I read, and the limits
 
 What I actually opened and read: the text layer of both slide PDFs, the Discussion 11 problems and solutions, and the titles of the two recordings. Many figures in the slides (architecture diagrams, generated samples, heat maps) have no text layer, so I only relay what is written on the slides. The auto-generated transcripts of both recordings were spot-checked on 2026-10-10 (see the content check above), but this post still follows the slides.
@@ -178,16 +188,6 @@ Put the two lectures together: a decoder-only transformer first does next-token 
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=m13yELgj02c
-title: Lecture 23 recording: LLM Training And Applications
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=iGcer6b6mp8
-title: Lecture 24 recording: Self-Supervised Learning
-```
 
 Original videos: [Lecture 23 recording: LLM Training And Applications](https://www.youtube.com/watch?v=m13yELgj02c)、[Lecture 24 recording: Self-Supervised Learning](https://www.youtube.com/watch?v=iGcer6b6mp8)
 

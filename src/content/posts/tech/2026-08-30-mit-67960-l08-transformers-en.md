@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=Q1HOKrNeh2M
+title: MIT 6.7960 Fall 2024 — Lec 08. Architectures: Transformers
+```
+
 ## The three core ideas
 
 Lecture 8 breaks the Transformer into three independent but interlocking ideas:
@@ -95,11 +100,6 @@ So the Transformer does not "overturn" earlier architectures — it expands the 
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=Q1HOKrNeh2M
-title: MIT 6.7960 Fall 2024 — Lec 08. Architectures: Transformers
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 08. Architectures: Transformers](https://www.youtube.com/watch?v=Q1HOKrNeh2M)
 

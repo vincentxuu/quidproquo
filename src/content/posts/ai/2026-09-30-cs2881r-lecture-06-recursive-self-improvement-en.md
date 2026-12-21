@@ -35,6 +35,11 @@ A note on the change in register. [The previous post on L10](/posts/ai/2026-09-3
 
 The course site gives this lecture a single framing question: Is AI R&D an "AI-complete" task? In other words, to automate AI research, do you first need a general AI that can do everything, or is a narrow AI that writes code and runs experiments enough?
 
+```youtube
+url: https://www.youtube.com/watch?v=wzep3Rnv6iw
+title: AI Safety (CS 2881) Lecture 6: Recursive Self Improvement
+```
+
 ## Opening discussion: the more numbers in a forecast, the more careful you should be
 
 Boaz opened by asking for reactions to the readings. A few observations ran through the rest of the lecture:
@@ -190,11 +195,6 @@ Asked what the labs actually want, he cited OpenAI's charter (AI that benefits h
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=wzep3Rnv6iw
-title: AI Safety (CS 2881) Lecture 6: Recursive Self Improvement
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 6: Recursive Self Improvement](https://www.youtube.com/watch?v=wzep3Rnv6iw)
 

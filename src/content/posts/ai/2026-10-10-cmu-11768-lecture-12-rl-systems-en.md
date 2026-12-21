@@ -38,6 +38,11 @@ If you only want a small RL experiment, the first half (two workloads, optimizat
 
 **After reading, you should be able to draw the data flow of one RL update, explain why the trainer recomputes logprobs, and identify when new weights reach inference.** Walk through the small example below first, then consider which bottlenecks caching, asynchronous execution, and separate services address.
 
+```youtube
+url: https://www.youtube.com/watch?v=dwR6NP9nI-8
+title: CMU AI Agents 2026: 12. RL Systems
+```
+
 ## Why not hand-roll it in PyTorch
 
 The slides open by breaking a policy-gradient update into operations: the environment provides state and verification, the agent harness produces actions, then `forward`, `backward`, `optim_step`. A few dozen lines of PyTorch seem enough.
@@ -216,11 +221,6 @@ Try these before reading the answers:
 ## Course video sources
 
 Checked the public recording of CMU 11-768 Fall 2026 Lecture 12; it is published on instructor Graham Neubig's channel, and the title and lecture number match this course. The text is still based on the slides and has not been checked against the recording's content.
-
-```youtube
-url: https://www.youtube.com/watch?v=dwR6NP9nI-8
-title: CMU AI Agents 2026: 12. RL Systems
-```
 
 Original video: [CMU AI Agents 2026: 12. RL Systems](https://www.youtube.com/watch?v=dwR6NP9nI-8)
 

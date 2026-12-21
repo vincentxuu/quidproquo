@@ -35,6 +35,11 @@ glossary:
 
 課站替這一講寫的聚焦問題只有一句：Is AI R&D an "AI-complete" task？意思是：要自動化 AI 研發，是不是得先有能做所有事的通用 AI，還是一個只會寫程式、跑實驗的窄 AI 就夠了？
 
+```youtube
+url: https://www.youtube.com/watch?v=wzep3Rnv6iw
+title: AI Safety (CS 2881) Lecture 6: Recursive Self Improvement
+```
+
 ## 開場討論：預測的數字越多，越要小心
 
 Boaz 先讓學生討論閱讀心得。幾個觀察後來貫穿整堂課：
@@ -190,11 +195,6 @@ AI 2027 的起飛階段依序是：superhuman coder 讓研發加速約 5 倍，s
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，本講錄影在清單中。
-
-```youtube
-url: https://www.youtube.com/watch?v=wzep3Rnv6iw
-title: AI Safety (CS 2881) Lecture 6: Recursive Self Improvement
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 6: Recursive Self Improvement](https://www.youtube.com/watch?v=wzep3Rnv6iw)
 

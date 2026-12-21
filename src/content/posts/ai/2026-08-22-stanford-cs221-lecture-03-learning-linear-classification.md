@@ -21,6 +21,11 @@ draft: false
 
 > 公開材料缺口：source 明確連到 Autumn 2023 的線性分類模組；課程入口、artifact、repository 與 playlist 列在文末。source 只呈現 sentiment classification 的任務例子，沒有提供 sentiment 作業的隱藏測資或解答，因此本文不補寫那些內容。
 
+```youtube
+url: https://www.youtube.com/watch?v=Mbe5ICIUw5Q
+title: Stanford CS221 | Autumn 2025 | Lecture 3: Learning II
+```
+
 ## 從線性迴歸換成線性分類
 
 上一個單元的 prediction task 是 regression：輸入經過模型後輸出一個 real number，hypothesis class 是 linear functions。本講把輸出換成離散選擇：輸入對應一個 class 或 label，答案是 K 個選項中的一個；hypothesis class 則是 thresholded linear functions。接下來沿用線性迴歸的三個問題：哪些 predictor 可以選、如何判斷 predictor 好不好，以及怎樣算出最好的參數。
@@ -111,11 +116,6 @@ bag-of-words 把每個 token 看成 one-hot，再取所有 token vectors 的平�
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 3 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 3 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=Mbe5ICIUw5Q
-title: Stanford CS221 | Autumn 2025 | Lecture 3: Learning II
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 3: Learning II](https://www.youtube.com/watch?v=Mbe5ICIUw5Q)
 

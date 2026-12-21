@@ -33,6 +33,11 @@ glossary:
 
 投影片在[官網](https://www.cmu-agents.com/slides/lecture-05-planning.pdf)，錄影在 [YouTube](https://www.youtube.com/watch?v=S8v-dR4s29M&list=PLSN0qpDfUvTM&index=5)。
 
+```youtube
+url: https://www.youtube.com/watch?v=S8v-dR4s29M
+title: CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi-Agent Coordination
+```
+
 ## 開場案例：幫實驗室買 GPU 工作站
 
 講者用一個他們幾週前真的遇到的任務開場：比較各家廠商的工作站設定和價格，對照內部 wiki 上叢集的相容性要求，最後送出採購單。
@@ -337,11 +342,6 @@ Anthropic 的 [Building Effective Agents](https://www.anthropic.com/engineering/
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 5 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=S8v-dR4s29M
-title: CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi-Agent Coordination
-```
 
 原始影片：[CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi-Agent Coordination](https://www.youtube.com/watch?v=S8v-dR4s29M)
 

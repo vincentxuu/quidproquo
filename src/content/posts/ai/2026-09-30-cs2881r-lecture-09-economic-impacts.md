@@ -32,6 +32,11 @@ glossary:
 
 Boaz Barak 開場只講了一句定位：AI 安全課關心 AI 對世界的影響是好是壞，經濟面是其中最重要的一塊，少了這一講課程就不完整。接著把時間交給兩位客座，一位從 OpenAI 內部看，一位拿行政資料看。
 
+```youtube
+url: https://www.youtube.com/watch?v=4vQSMijp_M8
+title: AI Safety (CS 2881) Lecture 9: Economic Impacts of AI
+```
+
 ## 這一講的材料
 
 | 材料 | 內容 | 狀態 |
@@ -164,11 +169,6 @@ Chatterji 回饋時問了一個好問題：messiness 是任務本身的屬性，
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，本講錄影在清單中。
-
-```youtube
-url: https://www.youtube.com/watch?v=4vQSMijp_M8
-title: AI Safety (CS 2881) Lecture 9: Economic Impacts of AI
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 9: Economic Impacts of AI](https://www.youtube.com/watch?v=4vQSMijp_M8)
 

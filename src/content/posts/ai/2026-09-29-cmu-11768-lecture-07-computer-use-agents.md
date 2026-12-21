@@ -41,6 +41,11 @@ Computer use agent（CUA）和前面幾講的純文字 agent 差在輸入輸出�
 - 課程頁：[cmu-agents.com 課表](https://www.cmu-agents.com/)（第 7 講有投影片與[錄影](https://www.youtube.com/watch?v=jwGluLrrqjQ&list=PLSN0qpDfUvTM&index=7)）
 - 本講內容以 2026-09-15 的投影片與錄影為準。講者對 GPT-6 Astra 等產品表現的評語（Fable／Opus 5 只出現在投影片的動作格式表，錄影裡講者沒有評論），凡是查不到公開來源的，文中都標明是講者的說法；能對到官方數字的（例如 [OpenAI 的 GPT-6 Astra 公告](https://openai.com/index/gpt-6-astra/)）另外附上
 
+```youtube
+url: https://www.youtube.com/watch?v=jwGluLrrqjQ
+title: CMU AI Agents 2026: 7. Computer Use Agents
+```
+
 ## CUA 是什麼：observe、reason、act 一直轉
 
 投影片用一個例子貫穿全場：「買一個藍色馬克杯」。
@@ -248,11 +253,6 @@ References 裡的 [Mind2Web](https://arxiv.org/abs/2306.06070)、[WebVoyager](ht
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 7 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程（講者 Jing Yu Koh）。
-
-```youtube
-url: https://www.youtube.com/watch?v=jwGluLrrqjQ
-title: CMU AI Agents 2026: 7. Computer Use Agents
-```
 
 原始影片：[CMU AI Agents 2026: 7. Computer Use Agents](https://www.youtube.com/watch?v=jwGluLrrqjQ)
 

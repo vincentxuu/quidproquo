@@ -21,6 +21,11 @@ draft: false
 
 Lecture 13 找 raw sources；這一講決定哪些內容真正進入 token stream。Filtering、dedup 與 mixing 常被叫做 preprocessing，實際上每一步都在定義模型會學到的分布。
 
+```youtube
+url: https://www.youtube.com/watch?v=5sxHosTLPF8
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data
+```
+
 ## Filtering 是多個低精度判斷的組合
 
 Raw web 先做格式解析、語言辨識與正文抽取，再處理極短頁面、模板、廣告、程式碼比例、重複符號與低品質文字。Heuristic filters 便宜可解釋；classifier 可學到更複雜品質訊號，卻會把 reference dataset 的偏好放大。
@@ -64,11 +69,6 @@ Software-engineering data 更難。可從 GitHub PR 建真實 tasks、讓模型�
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 14（Data，第二天）。字幕涵蓋 language ID、品質分類器（fastText）、toxicity filtering、hash／near duplicates（MinHash、Jaccard）、mixing、epoch cap、regression-based mixing、teacher 產生的 reasoning 資料與 SWE 合成任務。字幕只講到 toxicity filtering，沒有 PII、成人內容等類別，已把該句改為標明本站補充；其餘逐句未比對。
-
-```youtube
-url: https://www.youtube.com/watch?v=5sxHosTLPF8
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data](https://www.youtube.com/watch?v=5sxHosTLPF8)
 

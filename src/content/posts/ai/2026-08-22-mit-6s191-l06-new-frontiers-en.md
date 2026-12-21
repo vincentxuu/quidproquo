@@ -19,6 +19,11 @@ draft: false
 
 Lecture 6 of [MIT 6.S191 2026](https://introtodeeplearning.com/) is **New Frontiers: Choosing the Problem Beyond the Model**. It Places deep learning in emerging applications and real constraints, emphasizing data, outputs, evaluation, and failure conditions. This note uses only the official 2026 slides and video; it does not mix in similarly named material from 2025.
 
+```youtube
+url: https://www.youtube.com/watch?v=ev7cLSd-ySE
+title: MIT 6.S191: Language Models and New Frontiers
+```
+
 ## What to take away
 
 - Reduce an impressive demo to a testable task definition
@@ -46,11 +51,6 @@ Choose one idea and describe its problem, input, output, data, baseline, and fai
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=ev7cLSd-ySE
-title: MIT 6.S191: Language Models and New Frontiers
-```
 
 Original videos: [MIT 6.S191: Language Models and New Frontiers](https://www.youtube.com/watch?v=ev7cLSd-ySE)
 

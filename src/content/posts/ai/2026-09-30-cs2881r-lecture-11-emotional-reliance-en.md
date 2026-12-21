@@ -32,6 +32,11 @@ glossary:
 
 The [previous post](/posts/ai/2026-09-30-cs2881r-lecture-09-economic-impacts-en) looked at aggregate numbers: jobs, productivity, growth. This one zooms in on one person and one chatbot. Near the end of class Boaz framed the topic this way: emotional reliance is the first large-scale example of way out-of-distribution inputs, and it will not be the last.
 
+```youtube
+url: https://www.youtube.com/watch?v=GNvEjP1DfIs
+title: AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment
+```
+
 ## What this lecture offers
 
 | Material | Contents |
@@ -154,11 +159,6 @@ One thing to do tonight: in a model you use, open two fresh chats the way the fi
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=GNvEjP1DfIs
-title: AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment](https://www.youtube.com/watch?v=GNvEjP1DfIs)
 

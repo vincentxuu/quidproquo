@@ -25,6 +25,11 @@ It is one of the most-watched lectures in the series (about 511,000 views on the
 
 (**This lecture overlaps heavily with three existing series on this site: [The Agent Production Line](/en/series/agent), [AI Agent Systems](/en/series/ai-agent-systems), and [The RAG Techniques Compendium](/en/series/rag-techniques).** This post covers the lecture content in full and points at the site's deeper treatments where they overlap.)
 
+```youtube
+url: https://www.youtube.com/watch?v=k1njvbBmfsw
+title: Stanford CS230 | Autumn 2025 | Lecture 8: Agents, Prompts, and RAG
+```
+
 ## Opening: two axes
 
 ```
@@ -336,11 +341,6 @@ What's genuinely worth taking from this lecture, and isn't on the site, is three
 The videos below come from Stanford Online’s official CS230 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 8 (1:49:54, matching "1 hour 50 minutes"; the captions open with "another lecture for CS230…beyond LLM"). Checked item by item against the captions, all appear: Microsoft's 2016 Twitter bot pulled after 16 hours, the Altman-Musk propaganda-machine spat, needle in a haystack (the Bible), BCG's jagged frontier and "falling asleep at the wheel", centaur/cyborg, the view on "prompt engineer" roles, reflection and chain of thought, the Jane prompt template, splitting the conversation into chapters after eight turns, chaining as the most popular technique, Prompt Fu (Promptfoo) running five LLMs side by side, avoiding fine-tuning and the Slack fine-tuning joke (attributed in the captions to Ross Lazerowitz's experiment), HyDE and chunking, the refund agentic comparison, working vs long-term memory and the three-second cost, MCP, deterministic vs fuzzy, the human-in-the-loop appeal, the McKinsey credit-risk case, LLM traces, objective/subjective evaluation, multi-agent parallelism and reuse, the smart-home fridge example, architecture search, the baby analogy, and "I don't want to teach you the 17th RAG optimization". One correction: "the most-watched lecture, 460,000 views, three times the second place" does not hold; the page showed about 511,000 views on 2026-10-10, behind Lecture 1 at about 731,000.
-
-```youtube
-url: https://www.youtube.com/watch?v=k1njvbBmfsw
-title: Stanford CS230 | Autumn 2025 | Lecture 8: Agents, Prompts, and RAG
-```
 
 Original videos: [Stanford CS230 | Autumn 2025 | Lecture 8: Agents, Prompts, and RAG](https://www.youtube.com/watch?v=k1njvbBmfsw)
 

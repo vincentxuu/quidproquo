@@ -35,6 +35,11 @@ glossary:
 
 Barak 開場先聲明：他在 OpenAI 不做 pretraining、RL 或推理模型，這堂課的內容來自公開論文。課前指定閱讀有五篇：[InstructGPT](https://arxiv.org/abs/2203.02155)、[Constitutional AI](https://arxiv.org/abs/2212.08073)、[DeepSeekMath](https://arxiv.org/abs/2402.03300)、[DeepSeek-R1](https://arxiv.org/abs/2501.12948)、[Deliberative Alignment](https://arxiv.org/abs/2412.16339)。
 
+```youtube
+url: https://www.youtube.com/watch?v=GXggPt_gqiI
+title: AI Safety (CS 2881) Lecture 2- Modern LLM training and safety training
+```
+
 ## 直覺先行：這一講只需要記住一件事
 
 HW0 是動手操作，這一講開始大量出現 RL 術語。先給一句話的直覺，後面所有東西都掛在它上面：
@@ -193,11 +198,6 @@ Barak 的講評比結果更值得記：
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，本講錄影在清單中。
-
-```youtube
-url: https://www.youtube.com/watch?v=GXggPt_gqiI
-title: AI Safety (CS 2881) Lecture 2- Modern LLM training and safety training
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 2- Modern LLM training and safety training](https://www.youtube.com/watch?v=GXggPt_gqiI)
 

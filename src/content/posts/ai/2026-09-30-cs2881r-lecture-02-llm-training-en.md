@@ -35,6 +35,11 @@ It draws on four official sources: the [lecture recording](https://youtu.be/GXgg
 
 Barak opens with a disclaimer: at OpenAI he does not work on pretraining, RL, or reasoning models, so the lecture is based on public papers. The five pre-readings are [InstructGPT](https://arxiv.org/abs/2203.02155), [Constitutional AI](https://arxiv.org/abs/2212.08073), [DeepSeekMath](https://arxiv.org/abs/2402.03300), [DeepSeek-R1](https://arxiv.org/abs/2501.12948), and [Deliberative Alignment](https://arxiv.org/abs/2412.16339).
 
+```youtube
+url: https://www.youtube.com/watch?v=GXggPt_gqiI
+title: AI Safety (CS 2881) Lecture 2- Modern LLM training and safety training
+```
+
 ## Intuition first: the one idea to hold onto
 
 HW0 was hands-on. This lecture is where RL vocabulary arrives in bulk. Here is the one-line intuition everything else hangs on:
@@ -193,11 +198,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-cs2881r-course-overvie
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=GXggPt_gqiI
-title: AI Safety (CS 2881) Lecture 2- Modern LLM training and safety training
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 2- Modern LLM training and safety training](https://www.youtube.com/watch?v=GXggPt_gqiI)
 

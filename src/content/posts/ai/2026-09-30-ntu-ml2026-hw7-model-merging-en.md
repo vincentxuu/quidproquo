@@ -30,6 +30,11 @@ glossary:
 
 Access rating: **A3 minus grading**. The spec, both models, the Colab, and the evaluation code are public. The leaderboard requires uploading to [JudgeBoi](https://ml.ee.ntu.edu.tw/home), which returned 502 on 2026-09-30, and the paper questions are on NTU COOL, which needs an NTU account.
 
+```youtube
+url: https://www.youtube.com/watch?v=YQtwk_L686I
+title: HW7 walkthrough video (YouTube)
+```
+
 ## Prerequisite: hw7.pdf names none, but one lecture fits
 
 The HW7 slides list no prerequisite video, and this term has no lecture on model merging. Lee's 2025 [Intro to Generative AI and ML, Lecture 8](https://www.youtube.com/watch?v=EnWz5XuOnIQ) (in Mandarin) is literally titled "Lifelong learning for general models (Fine-tuning, Model Editing, Model Merging, Test-Time Training)," and the [previous post, Self-Improving AI (Part 1)](/posts/ai/2026-09-30-ntu-ml2026-self-improving-part1-en), also points to it for TTT. It is the quickest way to pick up the concepts.
@@ -128,11 +133,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=YQtwk_L686I
-title: HW7 walkthrough video (YouTube)
-```
 
 Original videos: [HW7 walkthrough video (YouTube)](https://www.youtube.com/watch?v=YQtwk_L686I)
 

@@ -38,6 +38,11 @@ glossary:
 
 頁碼一律是 PDF 頁數。
 
+```youtube
+url: https://www.youtube.com/watch?v=EjsB0WgIfUM
+title: EfficientML.ai Lecture 3 - Pruning and Sparsity Part I (MIT 6.5940, Fall 2024)
+```
+
 ## 為什麼從剪枝開始
 
 第 4 頁列出課程第一部分「Efficient Inference」的四個技術：Pruning、Quantization、Neural Architecture Search、Knowledge Distillation。Pruning 排第一。
@@ -197,11 +202,6 @@ Fall 2026 的 Lab 1 改成 GPU Basics，Lab 2 的主題則是課頁與投影片�
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=EjsB0WgIfUM
-title: EfficientML.ai Lecture 3 - Pruning and Sparsity Part I (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 3 - Pruning and Sparsity Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=EjsB0WgIfUM)
 

@@ -21,6 +21,11 @@ draft: false
 
 這一講做兩件事。前半先回答「為什麼在已有 GPT、Claude、Gemini API 的年代，還要從零打造語言模型」；後半從原始位元組開始，實作 byte-level BPE tokenizer。兩段其實是同一件事：先找出會限制規模化的抽象，再親手拆開它。
 
+```youtube
+url: https://www.youtube.com/watch?v=JuoVZkPBiKk
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization
+```
+
 ## 課程不是反對抽象，而是提醒抽象會漏
 
 Liang 把研究者與底層技術的距離排成一條時間線：早期研究者自己實作並訓練模型，後來下載 BERT 微調，現在則向 API 模型下 prompt。抽象層升高讓產出更快，但語言模型的抽象仍會漏出底層細節；想做基礎研究的人，不能只會呼叫最上層介面。
@@ -84,11 +89,6 @@ Byte-level 起點解決了 unknown token：任何 UTF-8 輸入最後都能拆成
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 1（Overview, Tokenization）。字幕由 Percy 自我介紹開場，涵蓋課程動機、bitter lesson 與 efficiency、mechanics／mindset／intuitions、BERT 到 API 的歷史、byte-level BPE（256 個 byte、merge）。逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=JuoVZkPBiKk
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization](https://www.youtube.com/watch?v=JuoVZkPBiKk)
 

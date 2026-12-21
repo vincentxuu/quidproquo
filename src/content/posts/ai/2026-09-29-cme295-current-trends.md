@@ -40,6 +40,11 @@ glossary:
 
 這堂課不在考試範圍，內容也最雜。本篇只挑兩條主線細講，Vision Transformer 與 diffusion LLM，其餘趨勢快速帶過。diffusion 的數學細節，會留到 2026 版新開的整講上架後再寫。
 
+```youtube
+url: https://www.youtube.com/watch?v=Q86qzJ1K1Ss
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends
+```
+
 ## 八張圖複習一整學期
 
 投影片的回顧很有效率：每一講只留一張圖或一個關鍵字，依序堆成一條時間軸。照著它排，就是本系列前八篇的目錄：
@@ -260,11 +265,6 @@ diffusion LLM 目前離日常使用還有距離：投影片上的 Gemini Diffusi
 ## 課程影片來源
 
 下列影片取自 Stanford Online 的 CME295 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
-
-```youtube
-url: https://www.youtube.com/watch?v=Q86qzJ1K1Ss
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends
-```
 
 原始影片：[Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends](https://www.youtube.com/watch?v=Q86qzJ1K1Ss)
 

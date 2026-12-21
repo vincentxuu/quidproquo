@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=IiHknRHA-Gk
+title: MIT 6.7960 Fall 2024 — Lec 10. Architectures: Memory
+```
+
 ## 為什麼序列需要「記憶」
 
 前面的架構（MLP、CNN）對每個輸入獨立處理，沒有「時間」的概念。但語音、文字、感測器串流這類資料，第 t 步的意義高度依賴前面的上下文。要建模這種依賴，網路需要一個**跨時間保留資訊的狀態**。
@@ -104,11 +109,6 @@ Transformer（見 L08）的 dense self-attention 在一層內直接連接任意�
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=IiHknRHA-Gk
-title: MIT 6.7960 Fall 2024 — Lec 10. Architectures: Memory
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 10. Architectures: Memory](https://www.youtube.com/watch?v=IiHknRHA-Gk)
 

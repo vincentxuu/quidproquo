@@ -40,6 +40,11 @@ glossary:
 
 前一講（[第 5 講：偏好對齊](/posts/ai/2026-09-29-cme295-preference-tuning)）用 [PPO](https://arxiv.org/abs/1707.06347) 讓模型說人想聽的話。這一講接著問：同一套 RL 工具，能不能讓模型學會「先想再答」？
 
+```youtube
+url: https://www.youtube.com/watch?v=k5Fh-UgTuCo
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning
+```
+
 ## 第一步：先寫推理，再寫答案
 
 核心想法來自 [Chain-of-Thought](https://arxiv.org/abs/2201.11903)（Wei et al., 2022）：在 prompt 的範例裡示範「先解釋、再作答」，模型就會跟著先寫推理步驟。投影片的例子是問熊明年幾歲，直接給答案的範例會讓模型算錯，示範過推理的範例則讓模型寫出「比今年大一歲，今年 4 歲，所以是 5 歲」。
@@ -257,11 +262,6 @@ flowchart LR
 ## 課程影片來源
 
 下列影片取自 Stanford Online 的 CME295 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
-
-```youtube
-url: https://www.youtube.com/watch?v=k5Fh-UgTuCo
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning
-```
 
 原始影片：[Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning](https://www.youtube.com/watch?v=k5Fh-UgTuCo)
 

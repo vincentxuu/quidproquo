@@ -45,6 +45,11 @@ glossary:
 
 前三講回答的是「LLM 長什麼樣子」。第 4 講換一個問題：這樣一台機器，要怎麼從一堆隨機權重變成會回答問題的助理？投影片的答案分兩段。先**預訓練**，讓模型學會語言和程式碼的模式；再**微調**，讓它學會照指示做事。兩段的成本差了好幾個數量級，這一講大半篇幅在講錢和記憶體花在哪、怎麼省。
 
+```youtube
+url: https://www.youtube.com/watch?v=VlA_jt_3Qc4
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 4 - LLM Training
+```
+
 ## 先看一個反例：預訓練完的模型只會接話
 
 投影片用一個問題開場：「Can I put my teddy bear in the washer?」（泰迪熊可以丟洗衣機嗎？）
@@ -285,11 +290,6 @@ LoRA 省了梯度和優化器狀態，但凍結的 W₀ 還是得整份放在記
 ## 課程影片來源
 
 下列影片取自 Stanford Online 的 CME295 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
-
-```youtube
-url: https://www.youtube.com/watch?v=VlA_jt_3Qc4
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 4 - LLM Training
-```
 
 原始影片：[Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 4 - LLM Training](https://www.youtube.com/watch?v=VlA_jt_3Qc4)
 

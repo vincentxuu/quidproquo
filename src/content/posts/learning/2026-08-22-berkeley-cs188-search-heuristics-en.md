@@ -20,6 +20,11 @@ draft: false
 
 The opening unit of CS188 asks how an agent should expand possible states when it does not know the solution path. The [Lectures 1–4 schedule](https://inst.eecs.berkeley.edu/~cs188/sp26/) covers agents, uninformed search, A*, and local search. [Project 1](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj1/) turns that sequence into implementations of DFS, BFS, UCS, and A*, followed by heuristic design for corners and food search.
 
+```youtube
+url: https://www.youtube.com/watch?v=On4rmdfuFKE
+title: CS188 Spring 2026 Lecture 1: Intro, Agents, and Environments
+```
+
 ## Fix the common skeleton first
 
 All four graph-search methods share a loop: remove a node from the frontier, test the goal, expand successors, and avoid repeated states. DFS and BFS change frontier order; UCS orders by accumulated cost; A* adds an estimate of remaining cost. Four largely duplicated implementations usually mean the shared abstraction has been missed.
@@ -45,11 +50,6 @@ Series navigation: [Previous: Course overview](/posts/learning/2026-08-22-berkel
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist ([CS188 SP26] Live Lectures, 28 videos) were checked live on 2026-10-10; the lecture recording embedded here is listed there as a “Recording”. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=On4rmdfuFKE
-title: CS188 Spring 2026 Lecture 1: Intro, Agents, and Environments
-```
 
 Original videos: [CS188 Spring 2026 Lecture 1: Intro, Agents, and Environments](https://www.youtube.com/watch?v=On4rmdfuFKE)
 

@@ -33,6 +33,16 @@ These two lectures sit right after the midterm (3/17), on either side of spring 
 
 The assigned reading is Bishop's [Deep Learning: Foundations and Concepts](https://www.bishopbook.com/), 6.1–6.3.1 for Lec 17, and Chapter 8 from the introduction through 8.1.4 plus the opening of 8.2 (not 8.2.1 onward) for Lec 18.
 
+```youtube
+url: https://www.youtube.com/watch?v=bMJ9igfvn1M
+title: Lecture 17 video
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=XlaV_z2knjA
+title: Lecture 18 video
+```
+
 ## Scene: a linear model cannot even learn XOR
 
 The second half of Lec 17 works through a full example adapted from Chapter 6 of Goodfellow et al.'s [Deep Learning](https://www.deeplearningbook.org/contents/mlp.html). There are only four data points:
@@ -178,16 +188,6 @@ When you train in PyTorch, every addition, matrix multiply, or ReLU in the forwa
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=bMJ9igfvn1M
-title: Lecture 17 video
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=XlaV_z2knjA
-title: Lecture 18 video
-```
 
 Original videos: [Lecture 17 video](https://www.youtube.com/watch?v=bMJ9igfvn1M)、[Lecture 18 video](https://www.youtube.com/watch?v=XlaV_z2knjA)
 

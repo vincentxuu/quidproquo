@@ -41,6 +41,16 @@ glossary:
 
 這篇回答一個問題：**沒有 A100 叢集，怎麼微調大模型？**
 
+```youtube
+url: https://www.youtube.com/watch?v=zgjO_t5eu_E
+title: Week 9 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=zWMHxXc0QvA
+title: Week 9 Thu.
+```
+
 ## 開場：LLM 時代的 NLP 還能做什麼
 
 投影片開頭引用 CMU Eduard Hovy 在 ROCLING 2024 的演講。第一頁是一段自嘲：「看 LLM 能做什麼！為什麼？不知道／那是未來工作／沒想過」，連問三輪。第二頁給出三個方向：讓 LLM 好用（NLP 工程）、讓 LLM 有用（NLP 應用）、讓 LLM 可理解（NLP 研究）。第一個方向底下的第一項，就是把 LLM 調到特定領域、做出更小更便宜的模型。
@@ -216,16 +226,6 @@ LoRA 在投影片比較表上的優勢是**推論時沒有額外開銷**：訓�
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=zgjO_t5eu_E
-title: Week 9 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=zWMHxXc0QvA
-title: Week 9 Thu.
-```
 
 原始影片：[Week 9 Tue.](https://www.youtube.com/watch?v=zgjO_t5eu_E)、[Week 9 Thu.](https://www.youtube.com/watch?v=zWMHxXc0QvA)
 

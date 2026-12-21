@@ -30,6 +30,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=RUdQMHV-7KM
+title: MIT 6.7960 Fall 2024 — Lec 19. Transfer Learning: Data
+```
+
 ## 這一堂要回答的問題
 
 你已經有一份資料集，又拿它訓練了一個生成模型。這個模型吐出來的東西都是從原資料學來的，它還能給你什麼原資料沒有的？
@@ -234,11 +239,6 @@ Beery 認為 GPT 這類模型做的就是大規模的元學習，而且靠序列
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。OCW 錄影列表把這堂標為 Transfer Learning: Data，投影片標題是 Transfer Learning II，是同一堂。
-
-```youtube
-url: https://www.youtube.com/watch?v=RUdQMHV-7KM
-title: MIT 6.7960 Fall 2024 — Lec 19. Transfer Learning: Data
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 19. Transfer Learning: Data](https://www.youtube.com/watch?v=RUdQMHV-7KM)
 

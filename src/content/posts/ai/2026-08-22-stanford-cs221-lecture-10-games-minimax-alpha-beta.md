@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。
 
+```youtube
+url: https://www.youtube.com/watch?v=SMOD_GiRzb8
+title: Stanford CS221 | Autumn 2025 | Lecture 10: Games I
+```
+
 ## 這一講先把 MDP 的問題改寫成 games
 
 前一週的起點是 MDP 與 reinforcement learning：agent 想最大化 utility，而環境是隨機且已知的。本講把情境換成 games：agent 仍想最大化 utility，但對手的策略未知。這個改動改變了遞迴在每個節點要做的事：面對隨機環境取期望，面對對手則要說明其策略假設。
@@ -147,11 +152,6 @@ Minimax 的 recurrence 要遞迴所有分支，通常是指數時間。Alpha-bet
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 10 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 10 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=SMOD_GiRzb8
-title: Stanford CS221 | Autumn 2025 | Lecture 10: Games I
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 10: Games I](https://www.youtube.com/watch?v=SMOD_GiRzb8)
 

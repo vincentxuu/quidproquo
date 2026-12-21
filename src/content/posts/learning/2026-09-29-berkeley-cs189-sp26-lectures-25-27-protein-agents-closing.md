@@ -33,6 +33,16 @@ glossary:
 
 這三講排程頁都沒有列 Bishop 指定閱讀。
 
+```youtube
+url: https://www.youtube.com/watch?v=V-SJk4AJ-xc
+title: Lecture 25 錄影：AI for Protein Engineering
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=yRgSQCXr8M0
+title: Lecture 27 錄影：LLMs, Agents, Environments
+```
+
 ## Lec 25：蛋白質工程的 AI
 
 ### 蛋白質是一串字母
@@ -213,16 +223,6 @@ Spring 2026 的期末考在 5/11（syllabus 寫 11:30 AM – 2:30 PM，占 CS189
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。官方課表沒有列第 26 講（guest lecture）的錄影。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=V-SJk4AJ-xc
-title: Lecture 25 錄影：AI for Protein Engineering
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=yRgSQCXr8M0
-title: Lecture 27 錄影：LLMs, Agents, Environments
-```
 
 原始影片：[Lecture 25 錄影：AI for Protein Engineering](https://www.youtube.com/watch?v=V-SJk4AJ-xc)、[Lecture 27 錄影：LLMs, Agents, Environments](https://www.youtube.com/watch?v=yRgSQCXr8M0)
 

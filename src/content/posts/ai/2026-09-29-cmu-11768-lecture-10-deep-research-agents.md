@@ -36,6 +36,11 @@ glossary:
 
 Deep research agent 指的是：接到一個需要多次搜尋、跨多份文件綜合的研究問題，自己規劃、搜尋、反思、再搜尋，最後交出一份附引用的長答案。投影片把一堂課切成三塊——**評測**（benchmark、rubric、引用支持）、**建模**（怎麼學會搜尋與綜合）、**檢索**（怎麼替 agent 的下一步找到證據）。這篇照同樣的順序走。
 
+```youtube
+url: https://www.youtube.com/watch?v=nKUBrXFQBUM
+title: CMU AI Agents 2026: 10. Deep Research
+```
+
 ## 一次搜尋和很多次搜尋差在哪
 
 開場用兩個問題對比。「Akari Asai 在 CMU 的辦公室是幾號？」搜一次教職員頁面就有答案。「AI agent 綜合科學文獻的能力能不能跟人類專家一樣好？」就不一樣了，投影片把 agent 處理這題的過程拆成四步：
@@ -329,11 +334,6 @@ L10 是 Domains 模組的第三講，也是 Training 模組中間插進來的一
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 10 講的公開錄影（Akari Asai 主講）；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=nKUBrXFQBUM
-title: CMU AI Agents 2026: 10. Deep Research
-```
 
 原始影片：[CMU AI Agents 2026: 10. Deep Research](https://www.youtube.com/watch?v=nKUBrXFQBUM)
 

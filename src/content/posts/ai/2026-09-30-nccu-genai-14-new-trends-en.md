@@ -32,6 +32,11 @@ I used four official sources: the [lecture 14 recording](https://www.youtube.com
 
 Access level is **A3**, with two gaps worth stating up front. First, the second half of the recording had on-site technical problems; the video description says to "refer to the slides for the second half" and lists the matching slide numbers. Second, only the final project rules are public; the list of 1132 projects is not.
 
+```youtube
+url: https://www.youtube.com/watch?v=AOLoR3p2Z0Q
+title: 【生成式 AI】14. 生成式 AI 新趨勢 (YouTube recording, 2025-05-27)
+```
+
 ## Where this week sits in the course
 
 On the Chang Gung schedule this lecture falls in week 15 (May 27). Week 14 (May 20) was NCCU's anniversary holiday, with no class. There is no homework, and the following week (June 3) is the final project showcase.
@@ -199,11 +204,6 @@ Series navigation: [series overview](/posts/ai/2026-09-30-nccu-genai-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable (the player response on 2026-10-10 shows playableInEmbed true). The video has no obtainable captions: the recording chapters and times this post cites come from the video description, were checked only against that description, and were not listened to, so there is no "verified against the transcript" mark. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=AOLoR3p2Z0Q
-title: 【生成式 AI】14. 生成式 AI 新趨勢 (YouTube recording, 2025-05-27)
-```
 
 Original videos: [【生成式 AI】14. 生成式 AI 新趨勢 (YouTube recording, 2025-05-27)](https://www.youtube.com/watch?v=AOLoR3p2Z0Q)
 

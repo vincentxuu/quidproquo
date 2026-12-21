@@ -23,6 +23,16 @@ draft: false
 
 這一堂沒有數學推導。讀完要能做三件事：說出規則式程式為什麼解不了某些任務；算出一個神經元的輸出；拿到一個任務時寫下它的輸入 X 與輸出 Y，並判斷它是分類還是序列預測。
 
+```youtube
+url: https://www.youtube.com/watch?v=Nls5bHxW6i0
+title: ADL 1.1: What is ML? 甚麼是機器學習?（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=asuLb0lLmJY
+title: ADL 1.2: What is DL? 甚麼是深度學習?（YouTube）
+```
+
 ## AI、機器學習、深度學習不是同一件事
 
 老師先分清楚三個常被混用的詞。
@@ -243,16 +253,6 @@ X 是信件的文字，Y 是「是」或「不是」兩類裡的一個，是分�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=Nls5bHxW6i0
-title: ADL 1.1: What is ML? 甚麼是機器學習?（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=asuLb0lLmJY
-title: ADL 1.2: What is DL? 甚麼是深度學習?（YouTube）
-```
 
 原始影片：[ADL 1.1: What is ML? 甚麼是機器學習?（YouTube）](https://www.youtube.com/watch?v=Nls5bHxW6i0)、[ADL 1.2: What is DL? 甚麼是深度學習?（YouTube）](https://www.youtube.com/watch?v=asuLb0lLmJY)、[ADL 1.3: How to Apply? 如何應用深度學習?（YouTube）](https://www.youtube.com/watch?v=oT4UQj_PXYo)
 

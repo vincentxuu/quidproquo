@@ -21,6 +21,11 @@ This article uses only two executable artifacts: [`backpropagation.py`](https://
 
 > Material gap: the source files provide executable lecture artifacts and code, but not classroom Q&A, a complete spoken explanation, additional experimental results, or assignment solutions. This article does not fill those gaps with plausible-sounding claims.
 
+```youtube
+url: https://www.youtube.com/watch?v=ypZJaTqrNdk
+title: Stanford CS221 | Autumn 2025 | Lecture 2: Learning I
+```
+
 ## Agenda: from tensor operations to a learning loop
 
 `backpropagation.py` opens with a review of tensors and then states three goals: compose tensor operations into objective functions, use gradients to determine how to improve an objective, and use computation graphs to compute gradients efficiently. `linear_regression.py` connects that technical line to a machine-learning pipeline: inputs and outputs, training data, predictors, a hypothesis class, a loss function, and an optimization algorithm.
@@ -117,11 +122,6 @@ The lecture’s concrete deliverable is a representation that can be checked ste
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 2, the same term and lecture number this article follows. It matches item 2 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=ypZJaTqrNdk
-title: Stanford CS221 | Autumn 2025 | Lecture 2: Learning I
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 2: Learning I](https://www.youtube.com/watch?v=ypZJaTqrNdk)
 

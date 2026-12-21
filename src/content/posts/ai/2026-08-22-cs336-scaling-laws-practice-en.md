@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 11: Scaling — case study and deta
 
 Lecture 9 explains scaling-law principles. This lecture inspects how public teams implement them. Choosing model size and token count is not enough; initialization, learning rate, batch size, and schedules must remain comparable as scale changes.
 
+```youtube
+url: https://www.youtube.com/watch?v=vTfEyOyzV9E
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws
+```
+
 ## Public recipes share a common skeleton
 
 MiniCPM, DeepSeek, Qwen, and Llama 3 differ in details but follow a practical sequence. Treat most Transformer architecture ratios as approximately scale-invariant, sweep learning rate and batch with small models, then use IsoFLOPs or joint fitting for parameter/data allocation.
@@ -66,11 +71,6 @@ This lecture has a Spring 2026 schedule entry and a complete official PDF. This 
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 11 (the second scaling-laws lecture, Tatsu). The captions cover the MiniCPM, DeepSeek, Qwen and Llama scaling recipes, WSD vs cosine schedules, learning-rate/batch-size grids, muP and IsoFLOPs. Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=vTfEyOyzV9E
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws](https://www.youtube.com/watch?v=vTfEyOyzV9E)
 

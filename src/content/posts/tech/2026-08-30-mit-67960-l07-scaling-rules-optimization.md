@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=VcGPE4s_oNw
+title: MIT 6.7960 Fall 2024 — Lec 07. Scaling Rules for Optimization
+```
+
 ## 為什麼要單獨講「優化的縮放定律」
 
 前面的主題單元講了 SGD / Adam 的機制與正則化，第 4 堂與現代 CNN 單元講了 CNN 架構。但這些都假設一件事：**網路夠小、超參數夠好調**。一旦你把寬度從 256 拉到 8192、深度從 12 層堆到 100 層，原本調好的 learning rate 會瞬間爆炸或僵死。
@@ -103,11 +108,6 @@ class LinearMUP(nn.Module):
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=VcGPE4s_oNw
-title: MIT 6.7960 Fall 2024 — Lec 07. Scaling Rules for Optimization
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 07. Scaling Rules for Optimization](https://www.youtube.com/watch?v=VcGPE4s_oNw)
 

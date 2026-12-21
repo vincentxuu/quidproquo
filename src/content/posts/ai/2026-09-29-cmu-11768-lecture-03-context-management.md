@@ -40,6 +40,11 @@ glossary:
 
 **怎麼讀這篇**：本講有兩層。模型層在講注意力架構、位置編碼、訓練資料，是做模型的人的事；harness 層在講 prompt cache 和 compaction，是每個寫 agent 的人每天都會碰到的事。只寫 agent 不訓練模型的讀者，可以先跳到「Harness 層」。模型層每一節都先給直覺，公式收在折疊區；如果想先補注意力與推論的基礎，站內的 [CS336 Lecture 4：Attention 與 MoE](/posts/ai/2026-08-22-cs336-attention-moe) 和 [CS336 Lecture 10：推論](/posts/ai/2026-08-22-cs336-inference) 是很好的前置。
 
+```youtube
+url: https://www.youtube.com/watch?v=AiwCCvFW1uE
+title: CMU AI Agents 2026: 3. Long Context Modeling for Agents
+```
+
 ## Agent 的 context 為什麼長得這麼快
 
 投影片第一張就是一個二次方：假設固定前綴 1K、每次呼叫多 5K 歷史，第 1 次輸入 6K，第 2 次 11K，第 3 次 16K……五次呼叫累積要處理 80K token。歷史是線性長的，**送進模型的總量是二次方長的**。Neubig 說他自己跑過接近一整天的 coding agent session，可以想像會變多大。
@@ -459,11 +464,6 @@ Neubig 講了一個 OpenHands 早期的故事。他們認為自己做出了最�
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 3 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=AiwCCvFW1uE
-title: CMU AI Agents 2026: 3. Long Context Modeling for Agents
-```
 
 原始影片：[CMU AI Agents 2026: 3. Long Context Modeling for Agents](https://www.youtube.com/watch?v=AiwCCvFW1uE)
 

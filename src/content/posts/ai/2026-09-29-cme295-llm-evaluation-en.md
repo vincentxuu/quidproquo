@@ -42,6 +42,16 @@ You change one line of a system prompt and want to know whether answers got bett
 
 The slides first scope the word. "Evaluation" can mean **output quality** (instruction following, coherence, factuality) or **system performance** (latency, pricing, reliability). This lecture is about the former.
 
+```youtube
+url: https://www.youtube.com/watch?v=8fNP4N46RRo
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=uoSynlTDyMs
+title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation
+```
+
 ## Human rating: closest to the truth, with three problems
 
 The slides call human rating "closest to truth," then list three limitations:
@@ -311,16 +321,6 @@ These questions are adapted from Section IV, "LLM evaluation," of the [2025 fina
 ## Course video sources
 
 The first video comes from Stanford Online’s official CME295 Autumn 2025 playlist (Lecture 8); on 2026-10-10 the lecture title and video ID were checked live and match. The second is the Autumn 2026 recording listed for Lecture 7, "LLM evaluation," on the official 2026 syllabus; on 2026-11-23 it was checked live against the syllabus link and matches.
-
-```youtube
-url: https://www.youtube.com/watch?v=8fNP4N46RRo
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=uoSynlTDyMs
-title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation](https://www.youtube.com/watch?v=8fNP4N46RRo), [Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation](https://www.youtube.com/watch?v=uoSynlTDyMs)
 

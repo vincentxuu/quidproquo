@@ -34,6 +34,11 @@ glossary:
 
 This lecture is not "how to add a `tools` parameter to your API call." It cuts tool calling open from top to bottom: why models need tools, what a tool call looks like at the token level, how the harness parses and dispatches it, how to guarantee well-formed output, how REST and MCP differ, how to run calls in parallel, and how to evaluate the whole thing. These are exactly the pieces [Assignment 1 (Harness)](/posts/ai/2026-09-29-cmu-11768-assignment-1-harness-en) makes you write by hand. This guide follows the lecture order and flags where each section shows up in A1.
 
+```youtube
+url: https://www.youtube.com/watch?v=jXChFB4JSyw
+title: CMU AI Agents 2026: 2. Tool Use for Language Model Agents
+```
+
 ## What a tool is, and when it's worth calling
 
 The slides paraphrase the definition from the survey Neubig co-wrote with Fried, Zhiruo Wang, and others, [What Are Tools Anyway?](https://arxiv.org/abs/2403.15452): **a tool is an interface through which a language model can invoke an external computer program**. The paper's own wording is more precise: an LM-used tool is a function interface to a computer program that runs externally to the LM, where the LM generates the function calls and input arguments. The slide then adds the division of labor: the model proposes; external software decides whether and how to execute.
@@ -220,11 +225,6 @@ The schedule lists four:
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 2, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=jXChFB4JSyw
-title: CMU AI Agents 2026: 2. Tool Use for Language Model Agents
-```
 
 Original videos: [CMU AI Agents 2026: 2. Tool Use for Language Model Agents](https://www.youtube.com/watch?v=jXChFB4JSyw)
 

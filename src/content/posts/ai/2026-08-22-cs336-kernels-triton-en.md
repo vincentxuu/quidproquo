@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 6: Kernels, Triton**, taught by Per
 
 Lecture 5 explains data movement, tiling, and fusion. Lecture 6 asks you to measure and write a kernel. The order matters: without trustworthy benchmarks and a profiler, a custom kernel merely optimizes a guess.
 
+```youtube
+url: https://www.youtube.com/watch?v=xnDHaNUvHBg
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 6: Kernels, Triton, XLA
+```
+
 ## Correctness, performance, and diagnosis are separate layers
 
 PyTorch provides tensor semantics and mature kernels, making it the correctness baseline. Triton lets a programmer think in thread blocks and tiles, controlling how data moves from HBM into faster memory, gets processed, and returns. Lower-level PTX exposes loads, stores, and registers, but it is rarely the right first interface.
@@ -67,11 +72,6 @@ This lecture has a Spring 2026 schedule entry and a complete executable artifact
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 6 (the YouTube title is Kernels, Triton, XLA; the lecturer is Percy, opening by following on from Tatsu's GPU lecture). The captions cover Triton, PTX, GeLU fusion, softmax, matmul, occupancy, thread coarsening, shared-memory bank conflicts, and benchmark synchronization/warm-up. The article does not mention XLA, so the title difference does not matter here. Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=xnDHaNUvHBg
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 6: Kernels, Triton, XLA
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 6: Kernels, Triton, XLA](https://www.youtube.com/watch?v=xnDHaNUvHBg)
 

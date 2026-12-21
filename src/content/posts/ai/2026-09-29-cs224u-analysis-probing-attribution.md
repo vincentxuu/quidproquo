@@ -36,6 +36,16 @@ glossary:
 
 存取等級沿用[課程地圖](/posts/learning/2026-08-21-global-ai-cs-course-map)的定義，是 **A3（歷史版）**：投影片、錄影、notebook 都公開。拿不到的是 Canvas 上的 Quiz 4 和教室錄影。
 
+```youtube
+url: https://www.youtube.com/watch?v=5RZDKW1_HS4
+title: Stanford XCS224U: NLU I Analysis Methods for NLU, Part 1: Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=lZqsLuAjZ4c
+title: Stanford XCS224U: NLU I Analysis Methods for NLU, Part 2: Probing I Spring 2023
+```
+
 ## 從行為評估往裡面走一層
 
 [上一篇](/posts/ai/2026-09-29-cs224u-compositionality-recogs-hw3)做的是黑盒測試：模型從外面看起來行不行。Potts 在投影片第 3 頁把評估分成兩類。一類是 **Behavioral**：標準 IID、探索式、假說驅動、challenge、adversarial、security-oriented。另一類是 **Structural**：probing、feature attribution、interventions。這個單元講的是後者。
@@ -166,16 +176,6 @@ Quiz 4 的題目在 Canvas 上，需要登入才看得到。2023 年課堂上的
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=5RZDKW1_HS4
-title: Stanford XCS224U: NLU I Analysis Methods for NLU, Part 1: Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=lZqsLuAjZ4c
-title: Stanford XCS224U: NLU I Analysis Methods for NLU, Part 2: Probing I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Analysis Methods for NLU, Part 1: Overview I Spring 2023](https://www.youtube.com/watch?v=5RZDKW1_HS4)、[Stanford XCS224U: NLU I Analysis Methods for NLU, Part 2: Probing I Spring 2023](https://www.youtube.com/watch?v=lZqsLuAjZ4c)
 

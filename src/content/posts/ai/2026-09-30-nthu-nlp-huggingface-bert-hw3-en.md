@@ -33,6 +33,16 @@ The previous part covered how the BERT family is pretrained. This one is hands-o
 - The assignment handout [NLP_HW3_Multi_output_learning.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment3/NLP_HW3_Multi_output_learning.pdf) (24 pages) and starter code [main.ipynb](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment3/main.ipynb)
 - Recordings: the tutorial [NLP (Prof. Hung-Yu Kao) Week 8 Tue. [助教課] TA session (2024 recording)](https://www.youtube.com/watch?v=VErSpYgZGiw) and the HW3 walkthrough [NLP (Prof. Hung-Yu Kao) Week 8 Thu. Assignment 3, Fall 2025](https://www.youtube.com/watch?v=Fe1roWMVdUI)
 
+```youtube
+url: https://www.youtube.com/watch?v=VErSpYgZGiw
+title: NLP (Prof. Hung-Yu Kao) Week 8 Tue. [助教課] TA session (2024 recording)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=Fe1roWMVdUI
+title: NLP (Prof. Hung-Yu Kao) Week 8 Thu. Assignment 3, Fall 2025
+```
+
 ## Recordings and weeks: sorting out what goes where
 
 The [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md) lists the tutorial slides and recording under W7 and HW3 under W8. The reality is a little messier:
@@ -175,16 +185,6 @@ What I noticed reading [main.ipynb](https://github.com/IKMLab/NTHU_Natural_Langu
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=VErSpYgZGiw
-title: NLP (Prof. Hung-Yu Kao) Week 8 Tue. [助教課] TA session (2024 recording)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=Fe1roWMVdUI
-title: NLP (Prof. Hung-Yu Kao) Week 8 Thu. Assignment 3, Fall 2025
-```
 
 Original videos: [NLP (Prof. Hung-Yu Kao) Week 8 Tue. [助教課] TA session (2024 recording)](https://www.youtube.com/watch?v=VErSpYgZGiw)、[NLP (Prof. Hung-Yu Kao) Week 8 Thu. Assignment 3, Fall 2025](https://www.youtube.com/watch?v=Fe1roWMVdUI)、[W7 Thu. 4qDUML9TeHM](https://www.youtube.com/watch?v=4qDUML9TeHM)、[W7 Tue.](https://www.youtube.com/watch?v=NtPrXea8qSE)
 

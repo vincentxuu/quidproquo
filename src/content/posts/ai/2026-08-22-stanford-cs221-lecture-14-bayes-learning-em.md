@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：官方課程頁公開課程表，lectures repository 與可執行講義公開；Canvas 影片、課堂白板互動、作業解答與隱藏測資不在這份公開材料中。以下不把那些缺口用其他學期的講義補起來。
 
+```youtube
+url: https://www.youtube.com/watch?v=4d9V6Sxa6gU
+title: Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning
+```
+
 ## 先把 Bayesian network 放回原位
 
 Lecture 14 一開始不是直接跳進 EM，而是先回顧模型由什麼組成。給定隨機變數 (X=(X_1,ldots,X_n))，先在它們之間畫一張有向無環圖（DAG），再為每個節點指定一個區域條件分布：
@@ -123,11 +128,6 @@ M-step 重新掃過 weighted data。對每個 `(x, weight)`，`counts_g[x["G"]]`
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 14 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 14 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=4d9V6Sxa6gU
-title: Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning](https://www.youtube.com/watch?v=4d9V6Sxa6gU)
 

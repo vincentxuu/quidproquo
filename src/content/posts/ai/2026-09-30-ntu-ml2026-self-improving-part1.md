@@ -34,6 +34,11 @@ glossary:
 
 用到的官方材料：講義 [Self-Improving.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/Self-Improving.pdf)（62 頁，另有 [pptx](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/Self-Improving.pptx)），以及課程頁列出的影片[AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (上集)](https://youtu.be/s06mSAGN4gM)。存取等級是 **A3**：投影片與完整錄影都公開，錄影附中文字幕。本講沒有獨立測驗。投影片大多是圖，本文的論述依影片字幕轉述，圖上引用的論文都回 arXiv 核對過標題。
 
+```youtube
+url: https://www.youtube.com/watch?v=s06mSAGN4gM
+title: 影片：AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (上集)
+```
+
 ## 先備：這堂課假設你懂機器學習的三個步驟
 
 老師開場假設大家看過[生成式人工智慧與機器學習導論 2025 第 5 講](https://youtu.be/Taj1eHmZyWw)，知道機器學習就是三步：
@@ -205,11 +210,6 @@ Import AI 455 的作者是 Jack Clark；老師在課堂上只說「可能是 Ant
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=s06mSAGN4gM
-title: 影片：AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (上集)
-```
 
 原始影片：[影片：AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (上集)](https://www.youtube.com/watch?v=s06mSAGN4gM)
 

@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=6FkRvTtUc-o
+title: MIT 6.7960 Fall 2024 — Lec 01. Introduction to Deep Learning
+```
+
 ## 1. Why deep learning exploded after the 2010s
 
 LeCun, Bengio, and Hinton's 2015 *Nature* survey makes the case clearly: **three forces matured at the same time.**
@@ -98,11 +103,6 @@ If you're just auditing:
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=6FkRvTtUc-o
-title: MIT 6.7960 Fall 2024 — Lec 01. Introduction to Deep Learning
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 01. Introduction to Deep Learning](https://www.youtube.com/watch?v=6FkRvTtUc-o)
 

@@ -19,6 +19,16 @@ series:
 
 The [official schedule](https://rail.eecs.berkeley.edu/deeprlcourse/) starts with Introduction, Behavioral Cloning, Behavioral Cloning Part 2, and RL Basics. The point is not to memorize an RL algorithm first. It is to see where a supervised controller fails, then introduce learning from reward.
 
+```youtube
+url: https://www.youtube.com/watch?v=yatA09E0J00
+title: CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=FcpIul7rAEE
+title: CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics
+```
+
 ## L1–2: control as supervised learning
 
 Behavioral cloning trains a policy on expert state-action pairs. Its training loss is simple; deployment is not. Once the learned policy makes a small error, it may visit states absent from expert data. Draw the training distribution beside the distribution induced by the learned policy before naming the problem “covariate shift.”
@@ -40,16 +50,6 @@ Public code is enough to implement the work, but it is not the complete enrolled
 ## Course video sources
 
 Checked live on 2026-10-10: the instructor published the Spring 2026 lecture recordings on the RAIL YouTube channel (playlist “CS 185/285: Deep Reinforcement Learning (Spring 2026)”, 27 videos, public since 2026-08-15). Lecture numbers match the official slide list, so these recordings correspond to the lectures this post covers. The course syllabus still says recordings are on bCourses, but you do not need it to watch these; when rechecked on 2026-12-06, the course home page linked straight to this Spring 2026 playlist. Two of the lectures are embedded here; the rest are in the playlist.
-
-```youtube
-url: https://www.youtube.com/watch?v=yatA09E0J00
-title: CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=FcpIul7rAEE
-title: CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics
-```
 
 Original videos: [CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors](https://www.youtube.com/watch?v=yatA09E0J00)、[CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics](https://www.youtube.com/watch?v=FcpIul7rAEE)
 

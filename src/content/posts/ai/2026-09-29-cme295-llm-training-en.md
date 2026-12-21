@@ -45,6 +45,11 @@ This post covers Lecture 4, "LLM training," of the 2025 edition of Stanford's [C
 
 The first three lectures answered "what does an LLM look like?" Lecture 4 asks a different question: how does that machine go from random weights to an assistant that answers questions? The slides give a two-part answer. First **pretraining**, which teaches the model the patterns of language and code. Then **finetuning**, which teaches it to do what it's told. The two stages differ in cost by several orders of magnitude, and most of the lecture is about where the money and memory go and how to save them.
 
+```youtube
+url: https://www.youtube.com/watch?v=VlA_jt_3Qc4
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 4 - LLM Training
+```
+
 ## Start with a counterexample: a pretrained model only continues text
 
 The slides open with a question: "Can I put my teddy bear in the washer?"
@@ -285,11 +290,6 @@ These questions are adapted from Part IV, "LLM training," of the [2025 midterm](
 ## Course video sources
 
 The videos below come from Stanford Online’s official CME295 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=VlA_jt_3Qc4
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 4 - LLM Training
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 4 - LLM Training](https://www.youtube.com/watch?v=VlA_jt_3Qc4)
 

@@ -28,6 +28,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=hJlrAHqGOS8
+title: MIT 6.7960 Fall 2024 — Lec 14. Generative Models: Basics
+```
+
 ## 生成模型的終極目標
 
 所有生成模型都在做同一件事：**學會資料的分佈 `p(x)`**，使得從這個分佈裡採樣，就能造出和訓練資料「同類但全新」的樣本。差別只在「怎麼表示、怎麼訓練、怎麼採樣」。
@@ -95,11 +100,6 @@ def diffusion_loss(net, x0, t, sqrt_alphas_cumprod, sqrt_1_m_alphas):
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=hJlrAHqGOS8
-title: MIT 6.7960 Fall 2024 — Lec 14. Generative Models: Basics
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 14. Generative Models: Basics](https://www.youtube.com/watch?v=hJlrAHqGOS8)
 

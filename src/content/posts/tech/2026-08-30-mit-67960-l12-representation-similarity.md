@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=yUh1fEGGdl4
+title: MIT 6.7960 Fall 2024 — Lec 12. Representation Learning: Similarity-Based
+```
+
 ## 重建式不夠時：直接定義「相似性」
 
 L11 的重建式學習是「把輸入壓回去」間接逼出好表示。但很多時候我們關心的就是**兩個樣本像不像**——搜尋引擎、推薦、人臉驗證都是這種需求。這時更直接的做法是**相似性式（similarity-based）表示學習**：不去重建，而去**塑造潛空間的幾何**。
@@ -102,11 +107,6 @@ Wang & Isola (2020) 給了對比表示兩條簡潔的評價準則：
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=yUh1fEGGdl4
-title: MIT 6.7960 Fall 2024 — Lec 12. Representation Learning: Similarity-Based
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 12. Representation Learning: Similarity-Based](https://www.youtube.com/watch?v=yUh1fEGGdl4)
 

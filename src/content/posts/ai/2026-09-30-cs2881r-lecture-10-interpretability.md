@@ -49,6 +49,11 @@ L10 的答案分成兩條路。一條是讀模型寫出來的推理過程，也�
 
 課站把這一講的四個子題列成 Activations、Sparse Auto Encoders（SAE）、Black box models、Chain of thought。本篇沿著這四個子題走，但順序照講者的實際安排：Bowen 開場時說，他們要照 stack 的反向順序講，先講像內心獨白的 CoT，再講像腦內訊號的 activation。
 
+```youtube
+url: https://www.youtube.com/watch?v=79otWC2FQlE
+title: AI Safety (CS 2881) Lecture 10: Mechanistic Intepretability
+```
+
 ## 開場：讀得到大腦，不代表它不會騙你
 
 Boaz Barak 用大約十分鐘鋪了兩件事。
@@ -241,11 +246,6 @@ Boaz 要每位講者選邊：機制可解釋性對 AI 安全是不是關鍵瓶�
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，本講錄影在清單中。
-
-```youtube
-url: https://www.youtube.com/watch?v=79otWC2FQlE
-title: AI Safety (CS 2881) Lecture 10: Mechanistic Intepretability
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 10: Mechanistic Intepretability](https://www.youtube.com/watch?v=79otWC2FQlE)
 

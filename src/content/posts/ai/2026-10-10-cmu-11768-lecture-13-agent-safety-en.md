@@ -32,6 +32,11 @@ Lecture 13 of [CMU 11-768 AI Agents](https://www.cmu-agents.com/) opens the safe
 
 The question this post answers: **what is the minimum you need before letting an agent touch real systems, so you don't learn the lesson from the first incident?**
 
+```youtube
+url: https://www.youtube.com/watch?v=Mbonnq-PUGM
+title: CMU AI Agents 2026: 13. Agentic Safety
+```
+
 ## Five incidents: what going wrong looks like
 
 The slides open with five incidents, each with a question. What follows paraphrases the slides; details belong to the sources listed at the end.
@@ -192,11 +197,6 @@ When events are rare, even a 1% false-positive rate makes more than half the ale
 ## Course video sources
 
 Checked the public recording of CMU 11-768 Fall 2026 Lecture 13; it is published on instructor Graham Neubig's channel, and the title and lecture number match this course. The text is still based on the slides and has not been checked against the recording's content.
-
-```youtube
-url: https://www.youtube.com/watch?v=Mbonnq-PUGM
-title: CMU AI Agents 2026: 13. Agentic Safety
-```
 
 Original video: [CMU AI Agents 2026: 13. Agentic Safety](https://www.youtube.com/watch?v=Mbonnq-PUGM)
 

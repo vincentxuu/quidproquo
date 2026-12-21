@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=yUh1fEGGdl4
+title: MIT 6.7960 Fall 2024 — Lec 12. Representation Learning: Similarity-Based
+```
+
 ## When reconstruction is not enough: define "similarity" directly
 
 L11's reconstruction learning indirectly squeezes a good representation by "compressing the input back". But often what we care about is simply **how alike two samples are** — search engines, recommendation, face verification are all this need. The more direct route is **similarity-based representation learning**: instead of reconstructing, **sculpt the geometry of the latent space**.
@@ -102,11 +107,6 @@ Next lecture (L13) takes the theoretical view: why the architecture's inductive 
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=yUh1fEGGdl4
-title: MIT 6.7960 Fall 2024 — Lec 12. Representation Learning: Similarity-Based
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 12. Representation Learning: Similarity-Based](https://www.youtube.com/watch?v=yUh1fEGGdl4)
 

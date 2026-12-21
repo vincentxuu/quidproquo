@@ -32,6 +32,11 @@ glossary:
 
 這篇要回答的問題是：**你要讓 agent 碰真實系統，最少需要做哪幾件事，才不會在第一個事故裡學到教訓？**
 
+```youtube
+url: https://www.youtube.com/watch?v=Mbonnq-PUGM
+title: CMU AI Agents 2026: 13. Agentic Safety
+```
+
 ## 五個事件：出事長什麼樣子
 
 投影片用五個事件開場，每個事件都帶一個問題。以下照投影片的描述整理，事件細節以各自的來源為準（連結在文末）。
@@ -187,11 +192,6 @@ agent 可能在做了不安全的動作之後，仍交出一個看起來有用�
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 13 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，標題與講次對應本課程。本篇內文依投影片撰寫，尚未依錄影內容核對或補充。
-
-```youtube
-url: https://www.youtube.com/watch?v=Mbonnq-PUGM
-title: CMU AI Agents 2026: 13. Agentic Safety
-```
 
 原始影片：[CMU AI Agents 2026: 13. Agentic Safety](https://www.youtube.com/watch?v=Mbonnq-PUGM)
 

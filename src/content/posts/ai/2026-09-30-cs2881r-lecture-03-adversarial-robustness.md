@@ -36,6 +36,11 @@ glossary:
 
 課站沒有列這一講的投影片。所以本篇的存取狀況比其他講窄一點：Barak 與 Carlini 的部分有錄影，客座安全工程演講只有二手摘要。
 
+```youtube
+url: https://www.youtube.com/watch?v=pfKO4MlvM-Y
+title: CS2881R Fall 2025 L3: Adversarial Robustness, Jailbreaks, Prompt Injection, Security
+```
+
 ## 課前閱讀：四份材料各負責一塊
 
 課站標為 pre-reading 的有四份，LessWrong 摘要逐一整理過：
@@ -186,11 +191,6 @@ Barak 與 Carlini 的段落依錄影的自動字幕整理。Keri Warr 的演講�
 ## 課程影片來源
 
 已由 Fall 2025 官方課表核對本文對應講次的公開 YouTube 錄影。
-
-```youtube
-url: https://www.youtube.com/watch?v=pfKO4MlvM-Y
-title: CS2881R Fall 2025 L3: Adversarial Robustness, Jailbreaks, Prompt Injection, Security
-```
 
 原始影片：[CS2881R Fall 2025 L3: Adversarial Robustness, Jailbreaks, Prompt Injection, Security](https://www.youtube.com/watch?v=pfKO4MlvM-Y)
 

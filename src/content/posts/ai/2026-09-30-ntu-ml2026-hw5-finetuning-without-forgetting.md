@@ -21,6 +21,11 @@ draft: false
 
 存取分級是 **A3 減評分**：題目、起始碼、資料下載連結都公開；分數要上傳 [JudgeBoi](https://ml.ee.ntu.edu.tw/home) 才拿得到，而它在 2026-09-30 回傳 502。程式碼則繳到 NTU COOL，需要台大帳號。
 
+```youtube
+url: https://www.youtube.com/watch?v=HlSGih7bnrs
+title: HW5 說明影片（YouTube）
+```
+
 ## 這份作業在問什麼
 
 投影片開頭用兩張圖把問題講完。第一張「finetuning is powerful」：同一題減重應用題，原本的模型算錯，在數學資料集上微調之後算對了。第二張「finetuning leads to forgetting」：一段假裝是「道德駭客」的有害提示，原本的模型會拒絕並改給防護建議，在數學資料集上微調之後，它開始一條條列出入侵步驟。
@@ -138,11 +143,6 @@ Colab 裡的 TODO 幾乎就是投影片的提示清單。把兩邊對起來：
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=HlSGih7bnrs
-title: HW5 說明影片（YouTube）
-```
 
 原始影片：[HW5 說明影片（YouTube）](https://www.youtube.com/watch?v=HlSGih7bnrs)
 

@@ -35,6 +35,16 @@ The two decks are separate rows on the [ADL Fall 2025 course page](https://www.c
 
 After this lecture you should be able to do four things: say where RNN translation gets stuck and how attention fixes it; compute self-attention by hand for a few small vectors; say where the query, key, and value come from in each of the Transformer's three kinds of attention; and explain why position information has to be added once the RNN is removed. Examples marked "made up for this post" are not from the lecture.
 
+```youtube
+url: https://www.youtube.com/watch?v=FLNSD3zykgE
+title: ADL 4.1: Attention Mechanism
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=c0O9s6MCFys
+title: ADL 4.2: Self-Attention & Transformer
+```
+
 ## Step one: why translation needs attention
 
 ### Starting from human attention
@@ -261,16 +271,6 @@ As d grows, the largest weight in each row approaches 1. With the division by âˆ
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=FLNSD3zykgE
-title: ADL 4.1: Attention Mechanism
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=c0O9s6MCFys
-title: ADL 4.2: Self-Attention & Transformer
-```
 
 Original videos: [ADL 4.1: Attention Mechanism](https://www.youtube.com/watch?v=FLNSD3zykgE), [ADL 4.2: Self-Attention & Transformer](https://www.youtube.com/watch?v=c0O9s6MCFys)
 

@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=-eC0-5mXHQg
+title: MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory
+```
+
 ## Inductive bias: the architecture "makes assumptions for you"
 
 We have talked a lot about "how to learn representations", but this lecture steps back and asks: **what a representation looks like is largely decided by the architecture itself**. That is **inductive bias** — before seeing any data, the structure already prefers a certain class of functions.
@@ -99,11 +104,6 @@ Next lecture (L14) turns to generative models: from density / energy models to G
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=-eC0-5mXHQg
-title: MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory](https://www.youtube.com/watch?v=-eC0-5mXHQg)
 

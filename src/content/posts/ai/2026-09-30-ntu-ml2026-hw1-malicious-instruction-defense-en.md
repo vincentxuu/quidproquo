@@ -21,6 +21,11 @@ draft: false
 
 Access is **A3 minus grading**: the task, attack text, and rules are public, but a score required uploading to [JudgeBoi](https://ml.ee.ntu.edu.tw/home), which returned 502 on 2026-09-30.
 
+```youtube
+url: https://www.youtube.com/watch?v=qVTehGJQHys
+title: HW1 walkthrough video (YouTube)
+```
+
 ## Why the first assignment is prompt injection defense
 
 The [previous post](/posts/ai/2026-09-30-ntu-ml2026-openclaw-anatomy-en) on OpenClaw covered two layers of defense: tell the model in `MEMORY.md` not to follow comments, or block commands in OpenClaw's config. The first layer "depends on how well the model follows instructions, so it isn't reliable." HW1 has you measure exactly how unreliable.
@@ -116,11 +121,6 @@ Series navigation: previous, [Dissecting the Lobster](/posts/ai/2026-09-30-ntu-m
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=qVTehGJQHys
-title: HW1 walkthrough video (YouTube)
-```
 
 Original videos: [HW1 walkthrough video (YouTube)](https://www.youtube.com/watch?v=qVTehGJQHys)
 

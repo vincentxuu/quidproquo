@@ -33,6 +33,11 @@ The notes open with a line from Song et al.: creating noise from data is easy; c
 
 This lecture **does not cover training**. You will meet a neural-network vector field `u_t^θ`, but how its parameters are learned is the subject of [Lecture 2](/posts/ai/2026-09-30-mit-6s184-lecture-02-flow-matching-en).
 
+```youtube
+url: https://www.youtube.com/watch?v=9eJQQVrUUoI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 01 - Flow and Diffusion Models (2026)
+```
+
 ## Making "generate" precise: four Key Ideas
 
 Notes §1.3 formalizes the problem with four Key Ideas.
@@ -229,11 +234,6 @@ The last line: **a diffusion model with σ_t = 0 is a flow model.**
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=9eJQQVrUUoI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 01 - Flow and Diffusion Models (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 01 - Flow and Diffusion Models (2026)](https://www.youtube.com/watch?v=9eJQQVrUUoI)
 

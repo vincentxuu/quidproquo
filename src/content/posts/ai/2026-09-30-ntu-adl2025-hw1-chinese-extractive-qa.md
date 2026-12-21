@@ -35,6 +35,11 @@ glossary:
 
 **存取狀況**：這是整個 ADL Fall 2025 唯一一份公開完整規格的作業，也是系列定為 **A2** 的主要原因之一。規格、baseline 設定和報告題目都看得到；但資料要從 Kaggle 下載（投影片的 Kaggle 連結是邀請連結，本文沒有打開，不確定現在還能不能下載或提交），程式與報告交到需要台大帳號的 NTU COOL。
 
+```youtube
+url: https://www.youtube.com/watch?v=DVjBNRHUWc0
+title: 影片：ADL 2025 Fall Homework 1
+```
+
 ## 任務：兩段式抽取式問答
 
 投影片的例子是一個問題配四段文字：
@@ -185,11 +190,6 @@ Q1 直接連回[第 5 堂](/posts/ai/2026-09-30-ntu-adl2025-bert-family)，Q2 �
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=DVjBNRHUWc0
-title: 影片：ADL 2025 Fall Homework 1
-```
 
 原始影片：[影片：ADL 2025 Fall Homework 1](https://www.youtube.com/watch?v=DVjBNRHUWc0)
 

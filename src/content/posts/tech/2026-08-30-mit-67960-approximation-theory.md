@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=ySaoWrv3T_Q
+title: MIT 6.7960 Fall 2024 — Lec 03. Approximation Theory
+```
+
 ## 一個最根本的問題
 
 前面的講次在講「怎麼訓練」、後面講「架構」。但這一講先退一步問一個理論問題：**一個神經網路，到底能多好地逼近我們想要的函數？** 這不是數學清談——它直接決定了「網路夠不夠大、該加寬還是加深」。
@@ -94,11 +99,6 @@ print("final MSE:", loss.item())
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=ySaoWrv3T_Q
-title: MIT 6.7960 Fall 2024 — Lec 03. Approximation Theory
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 03. Approximation Theory](https://www.youtube.com/watch?v=ySaoWrv3T_Q)
 

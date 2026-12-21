@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 10: Inference**, taught by Percy Li
 
 Training places a full sequence inside matrix multiplications. Autoregressive inference generates only the next token. That difference turns the same Transformer into another systems problem at serving time: weights and KV cache are repeatedly read from memory while requests arrive and finish at different times.
 
+```youtube
+url: https://www.youtube.com/watch?v=EfM546A79aM
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 10: Inference
+```
+
 ## Three metrics represent three product objectives
 
 **Time to first token (TTFT)** measures the wait from submitting a prompt to receiving the first token and is dominated by prefill. **Inter-token latency** measures the pace of later tokens for one request. **Throughput** measures total tokens per second across many requests.
@@ -76,11 +81,6 @@ This lecture has a Spring 2026 schedule entry and a complete executable artifact
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 10 (Inference; it opens by following on from Tatsu's scaling-laws lecture). The captions cover TTFT, prefill/decode, KV-cache reduction (GQA, MLA, cross-layer), quantization (including GPTQ and activation-aware methods), speculative decoding, continuous batching and paging of the KV cache by analogy with operating systems. Two items are not in the captions: Medusa and EAGLE (the lecturer says there is a large follow-up literature and skips it), and the names PagedAttention/vLLM (the lecturer only says systems people reused operating-system paging). Both sentences now mark them as site additions. The rest was not compared line by line.
-
-```youtube
-url: https://www.youtube.com/watch?v=EfM546A79aM
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 10: Inference
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 10: Inference](https://www.youtube.com/watch?v=EfM546A79aM)
 

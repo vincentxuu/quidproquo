@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 4**, taught by Percy 
 
 > Material gap: Executable PyTorch examples are public; the recording is available separately in the official playlist.
 
+```youtube
+url: https://www.youtube.com/watch?v=89NND-Ca0yY
+title: Stanford CS221 | Autumn 2025 | Lecture 4: Learning III
+```
+
 ## The route through the lecture
 
 The executable artifact follows `main()`: it reviews NumPy and a hand-built computation graph, moves to PyTorch, then proceeds through the motivation for nonlinearity, a linear MLP, an MLP with an activation, and deeper networks. It finishes with residual connections, layer normalization, initialization, and optimizers. The order matters: first make explicit how one value is computed from another; then address why increasing depth makes training difficult and how the artifact keeps it stable.
@@ -76,11 +81,6 @@ The fourth method is a stochastic optimizer. A full-data gradient sums contribut
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 4, the same term and lecture number this article follows. It matches item 4 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=89NND-Ca0yY
-title: Stanford CS221 | Autumn 2025 | Lecture 4: Learning III
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 4: Learning III](https://www.youtube.com/watch?v=89NND-Ca0yY)
 

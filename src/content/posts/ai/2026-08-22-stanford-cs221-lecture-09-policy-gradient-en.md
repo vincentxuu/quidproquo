@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 9**, taught by Percy 
 
 > Material gap: Official lecture material and video are public; Canvas interactions, assignment solutions, and hidden tests are unavailable. This article covers only what appears in `policy_gradient.py`. Actor-critic, generalized advantage estimation, entropy regularization, and off-policy policy-gradient derivations are not silently added.
 
+```youtube
+url: https://www.youtube.com/watch?v=lOMNskWVeD8
+title: Stanford CS221 | Autumn 2025 | Lecture 9: Policy Gradient
+```
+
 ## Where the lecture starts
 
 The previous lecture's thread was reinforcement learning. This lecture reviews that setting, then asks how to handle larger state spaces and how to learn the policy directly.
@@ -201,11 +206,6 @@ The costs are just as concrete. Updates wait for an episode to finish, and one t
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 9, the same term and lecture number this article follows. It matches item 9 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=lOMNskWVeD8
-title: Stanford CS221 | Autumn 2025 | Lecture 9: Policy Gradient
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 9: Policy Gradient](https://www.youtube.com/watch?v=lOMNskWVeD8)
 

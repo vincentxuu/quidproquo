@@ -42,6 +42,11 @@ In Lecture 9, Fried used a number-guessing game to derive REINFORCE, baselines, 
 
 The lecture packs in more than five algorithms, plus reward hacking and distillation. My approach: the algorithms go into one comparison table, reward hacking gets its own section, and distillation sits in a collapsible block.
 
+```youtube
+url: https://www.youtube.com/watch?v=jKx7_fOZRzg
+title: CMU AI Agents 2026: 11. Advanced RL Algorithms
+```
+
 ## The example: fixing a retry-config bug
 
 This lecture switches to a more agent-like example, a teaching fixture reused from Lecture 6 on coding agents (the slide links the original fixture in the `cmu-agents/lecture-planning` repo, which was not public and returned 404 when checked on 2026-09-29, so the task is taken from the slides):
@@ -359,11 +364,6 @@ Further reading on this site (other angles on the same algorithms; not a substit
 ## Course video sources
 
 Checked the public recording of CMU 11-768 Fall 2026 Lecture 11; it is published on instructor Graham Neubig's channel, and the title and lecture number match this course. The text is still based on the slides and has not been checked against the recording's content.
-
-```youtube
-url: https://www.youtube.com/watch?v=jKx7_fOZRzg
-title: CMU AI Agents 2026: 11. Advanced RL Algorithms
-```
 
 Original video: [CMU AI Agents 2026: 11. Advanced RL Algorithms](https://www.youtube.com/watch?v=jKx7_fOZRzg)
 

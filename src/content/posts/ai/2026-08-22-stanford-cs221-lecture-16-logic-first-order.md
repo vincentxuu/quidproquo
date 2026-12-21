@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：Canvas 課堂互動、作業解答與隱藏測資不公開。
 
+```youtube
+url: https://www.youtube.com/watch?v=x9Mbqu06OVo
+title: Stanford CS221 | Autumn 2025 | Lecture 16: Logic II
+```
+
 ## TL;DR
 
 FOL 涵蓋 term、formula、量詞、model、substitution、unification。
@@ -252,11 +257,6 @@ definite-clause modus ponens 是 sound：`KB ⊢ f` 保證 `KB ⊧ f`；但不 c
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 16 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 16 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=x9Mbqu06OVo
-title: Stanford CS221 | Autumn 2025 | Lecture 16: Logic II
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 16: Logic II](https://www.youtube.com/watch?v=x9Mbqu06OVo)
 

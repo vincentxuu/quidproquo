@@ -34,6 +34,11 @@ glossary:
 
 **Fall 2026 對照**：Fall 2026 的第 7 講排在 10 月 1 日，2026-10-01 查課程頁時投影片與錄影都還沒有連結。
 
+```youtube
+url: https://www.youtube.com/watch?v=3W146_T8eCs
+title: EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)
+```
+
 ## 這講在整個 NAS 單元的位置
 
 第 4 頁列出整個 NAS 單元的大綱，第 7 講只負責前半：
@@ -190,11 +195,6 @@ Network-level 固定 block 的種類，搜整個網路的形狀。第 49–53 �
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=3W146_T8eCs
-title: EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=3W146_T8eCs)
 

@@ -29,6 +29,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=tjD9LIzIIek
+title: MIT 6.7960 Fall 2024 — Lec 17. Generalization: Out-of-Distribution (OOD)
+```
+
 ## i.i.d. 假設與真實世界的落差
 
 幾乎所有 ML 教科書都假設訓練與測試是 i.i.d.（independent and identically distributed）抽自同一個分布。但真實部署從來不是這樣：相機換了型號、醫院換了城市、語料從英文變成法律條文。模型在 in-distribution 拿到 95% 準確率，一上線掉到 60% — 這不是 bug，是**假設破掉**。
@@ -100,11 +105,6 @@ for x_unlabeled, _ in test_loader:
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=tjD9LIzIIek
-title: MIT 6.7960 Fall 2024 — Lec 17. Generalization: Out-of-Distribution (OOD)
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 17. Generalization: Out-of-Distribution (OOD)](https://www.youtube.com/watch?v=tjD9LIzIIek)
 

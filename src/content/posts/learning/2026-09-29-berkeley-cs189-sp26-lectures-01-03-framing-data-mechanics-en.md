@@ -31,6 +31,16 @@ Most machine learning courses start deriving algorithms in week one. CS189 Sprin
 
 The textbook is Bishop and Bishop's *Deep Learning: Foundations and Concepts*. [bishopbook.com](https://www.bishopbook.com) hosts a free online reading version.
 
+```youtube
+url: https://www.youtube.com/watch?v=IzfaWKuxThw
+title: Lecture 2 recording: Data Tools
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=oVo_RajZ3aE
+title: Lecture 3 recording: Machine Learning Mechanics - Terminology and Techniques
+```
+
 ## Lec 1: which problems belong to ML
 
 Lecture 1's definition is short: machine learning is software systems that improve (learn) through data. Two classic examples show why we need it. Spam is hard to define but easy to demonstrate. Face detection is hard to program but easy to demonstrate.
@@ -154,16 +164,6 @@ These map almost one-to-one onto the prerequisites behind the HW1 written questi
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. The official schedule lists no recording for Lecture 1. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=IzfaWKuxThw
-title: Lecture 2 recording: Data Tools
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=oVo_RajZ3aE
-title: Lecture 3 recording: Machine Learning Mechanics - Terminology and Techniques
-```
 
 Original videos: [Lecture 2 recording: Data Tools](https://www.youtube.com/watch?v=IzfaWKuxThw)、[Lecture 3 recording: Machine Learning Mechanics - Terminology and Techniques](https://www.youtube.com/watch?v=oVo_RajZ3aE)
 

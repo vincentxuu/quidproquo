@@ -19,6 +19,11 @@ draft: false
 
 [MIT 6.S191 2026](https://introtodeeplearning.com/) 第 9 講是 **大規模平行訓練：記憶體與通訊才是邊界**。從 GPU 記憶體壓力進入 checkpointing、offloading、ZeRO、FSDP 與多種 parallelism，理解擴展不是只加卡。這篇只依 2026 官方投影片與影片整理；不把 2025 的同名內容混進來。
 
+```youtube
+url: https://www.youtube.com/watch?v=UZZD9d9YqnQ
+title: MIT 6.S191: Secrets of Massively Parallel Training
+```
+
 ## 這一講要帶走什麼
 
 - 把參數、gradient、optimizer state 與 activation 分開估算
@@ -46,11 +51,6 @@ draft: false
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=UZZD9d9YqnQ
-title: MIT 6.S191: Secrets of Massively Parallel Training
-```
 
 原始影片：[MIT 6.S191: Secrets of Massively Parallel Training](https://www.youtube.com/watch?v=UZZD9d9YqnQ)
 

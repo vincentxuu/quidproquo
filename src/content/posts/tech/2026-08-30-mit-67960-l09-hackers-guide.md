@@ -26,6 +26,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=DC2Hw9DiLCg
+title: MIT 6.7960 Fall 2024 — Lec 09. Hacker's Guide to Deep Learning
+```
+
 ## 這一講在補什麼缺口
 
 前面幾講講了架構、優化、正則化，都是「對的知識」，但沒告訴你**當 loss 三天不動時該怎麼辦**。第 9 講就是這堂「實作生存術」。
@@ -98,11 +103,6 @@ loss 不降時，按這個順序查：
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=DC2Hw9DiLCg
-title: MIT 6.7960 Fall 2024 — Lec 09. Hacker's Guide to Deep Learning
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 09. Hacker's Guide to Deep Learning](https://www.youtube.com/watch?v=DC2Hw9DiLCg)
 

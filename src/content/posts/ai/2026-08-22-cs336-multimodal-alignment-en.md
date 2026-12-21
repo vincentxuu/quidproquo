@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 17: Alignment — multimodality**, 
 
 Transformers consume tokens. Text needs tokenization, and images or video likewise need conversion into processable units. Understanding benefits from high-level semantics, while generation requires color, texture, and spatial detail. One representation rarely optimizes both.
 
+```youtube
+url: https://www.youtube.com/watch?v=26FtD08ZpOU
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 17: Alignment - Multimodality
+```
+
 ## CLIP learns semantics through contrastive training
 
 CLIP collects image-text pairs and encodes images and text separately. Within a batch, each image should be closer to its caption than other captions, and the text-to-image direction is trained too. Large noisy pair collections provide supervision without manual class labels.
@@ -66,11 +71,6 @@ This lecture has a Spring 2026 schedule entry and a complete executable artifact
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 17 (Alignment: Multimodality; Percy opens by saying he had planned to cover RL but chose multimodality instead). The captions cover CLIP (contrastive), ViT/patches, LLaVA (projector, frozen components), any-res tiling, Qwen-VL (dynamic resolution, mRoPE, DeepStack), Chameleon, VQ discrete tokens and diffusion. The captions do not use the word SigLIP; the article presents it as a CLIP follow-up without saying the video covers it. Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=26FtD08ZpOU
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 17: Alignment - Multimodality
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 17: Alignment - Multimodality](https://www.youtube.com/watch?v=26FtD08ZpOU)
 

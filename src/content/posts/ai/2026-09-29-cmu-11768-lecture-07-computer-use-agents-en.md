@@ -41,6 +41,11 @@ A computer use agent (CUA) differs from the text agents in earlier lectures at b
 - Course page: [cmu-agents.com schedule](https://www.cmu-agents.com/) (slides and [recording](https://www.youtube.com/watch?v=jwGluLrrqjQ&list=PLSN0qpDfUvTM&index=7) for Lecture 7)
 - This guide is based on the Sep 15, 2026 slides and recording. Where the speaker's claims about GPT-6 Astra and other products have no public source (Fable / Opus 5 appear only in the slide's action-format table; he does not comment on them in the recording), the text marks them as his; where an official number exists (for example [OpenAI's GPT-6 Astra announcement](https://openai.com/index/gpt-6-astra/)), it is added alongside.
 
+```youtube
+url: https://www.youtube.com/watch?v=jwGluLrrqjQ
+title: CMU AI Agents 2026: 7. Computer Use Agents
+```
+
 ## What a CUA is: observe, reason, act, repeat
 
 The slides carry one running example through the whole talk: "buy a blue mug."
@@ -248,11 +253,6 @@ Then ask: if you kept only check 2, which "looks successful" trajectories would 
 ## Course video sources
 
 Checked the public recording of CMU 11-768 Fall 2026 Lecture 7; it is published on instructor Graham Neubig's channel, and the title and description match this course (speaker: Jing Yu Koh).
-
-```youtube
-url: https://www.youtube.com/watch?v=jwGluLrrqjQ
-title: CMU AI Agents 2026: 7. Computer Use Agents
-```
 
 Original video: [CMU AI Agents 2026: 7. Computer Use Agents](https://www.youtube.com/watch?v=jwGluLrrqjQ)
 

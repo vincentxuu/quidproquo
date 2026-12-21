@@ -29,6 +29,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=vidCX_dMCu0
+title: MIT 6.7960 Fall 2024 — Lec 02. How to Train a Neural Net
+```
+
 ## 這一堂要回答的問題
 
 寫過 PyTorch 的人都呼叫過 `loss.backward()`，但很多人說不出它為什麼算得動：一個幾億參數的網路，憑什麼一次反向掃過去就拿到每個參數的梯度？
@@ -251,11 +256,6 @@ Beery 引了 Andrej Karpathy 的 [Software 2.0](https://karpathy.medium.com/soft
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=vidCX_dMCu0
-title: MIT 6.7960 Fall 2024 — Lec 02. How to Train a Neural Net
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 02. How to Train a Neural Net](https://www.youtube.com/watch?v=vidCX_dMCu0)
 

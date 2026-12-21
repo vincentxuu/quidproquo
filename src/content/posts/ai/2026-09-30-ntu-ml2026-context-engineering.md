@@ -30,6 +30,11 @@ glossary:
 
 用到的官方材料：講義 [agent_era.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/agent_era.pdf) 第 1–33 頁（整份 61 頁，後半是下一篇的內容），以及課程頁列出的影片 [AI Agent (1/3)：核心技術 Context Engineering 基本概念解說](https://youtu.be/urwDLyNa9FU)。存取等級是 **A3**：投影片 pdf／pptx 與錄影都公開，本講沒有對應的測驗或排行榜。
 
+```youtube
+url: https://www.youtube.com/watch?v=urwDLyNa9FU
+title: 影片：AI Agent (1/3)：核心技術 Context Engineering 基本概念解說
+```
+
 ## 為什麼需要 Context Engineering
 
 投影片第 2 頁的圖很簡單：人類說一句話，語言模型用工具 1，拿到工具 1 的輸出，再用工具 2……每一輪都要把前面全部重新餵進去。語言模型「活在當下」，而**輸入長度有限**。
@@ -123,11 +128,6 @@ glossary:
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=urwDLyNa9FU
-title: 影片：AI Agent (1/3)：核心技術 Context Engineering 基本概念解說
-```
 
 原始影片：[影片：AI Agent (1/3)：核心技術 Context Engineering 基本概念解說](https://www.youtube.com/watch?v=urwDLyNa9FU)
 

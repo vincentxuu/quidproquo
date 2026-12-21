@@ -34,6 +34,16 @@ The post draws on two sets of material in the [IKMLab course repo](https://githu
 
 Access level is **A3**: the handout, starter code, and full data are public. Solutions and grading scripts are on NTU COOL. Fall 2026 has not released HW2 yet, so everything here is the 2025 version.
 
+```youtube
+url: https://www.youtube.com/watch?v=INIrdjLVMEU
+title: Fall 2025 W4 Tue TA session recording
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=nFQCFaRs0kE
+title: 2025 HW2 walkthrough video
+```
+
 ## The TA session: a toolbox for the assignment
 
 The session starts with setup (Anaconda, conda commands, installing PyTorch for your CUDA version), then uses y = ax² + b to introduce the model, the loss, and the optimizer. Below are the parts that matter for HW2.
@@ -135,16 +145,6 @@ The handout asks for results as text rather than only images, to make grading ea
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=INIrdjLVMEU
-title: Fall 2025 W4 Tue TA session recording
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=nFQCFaRs0kE
-title: 2025 HW2 walkthrough video
-```
 
 Original videos: [Fall 2025 W4 Tue TA session recording](https://www.youtube.com/watch?v=INIrdjLVMEU)、[2025 HW2 walkthrough video](https://www.youtube.com/watch?v=nFQCFaRs0kE)
 

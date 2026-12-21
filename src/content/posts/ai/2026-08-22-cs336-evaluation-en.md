@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 12: Evaluation**, taught by Percy L
 
 The course discusses evaluation before data because data pushes a model toward the behavior being measured. The lecture's central statement is that no single evaluation is true. Rules, objects, and use cases must be specified before choosing a metric.
 
+```youtube
+url: https://www.youtube.com/watch?v=JpAxdTWQJxM
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 12: Evaluation
+```
+
 ## Perplexity is smooth but not equivalent to usefulness
 
 A language model is a probability distribution over token sequences. Perplexity measures its average assigned probability to a dataset. It is continuous, cheap, useful for smooth scaling curves, and central to pretraining development.
@@ -72,11 +77,6 @@ This lecture has a Spring 2026 schedule entry and a complete executable artifact
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 12 (Evaluation). The captions cover perplexity, exam-style benchmarks such as MMLU and GPQA, Chatbot Arena and LLM-as-judge, agent evaluations such as SWE-bench, Terminal-Bench and Kaggle with scaffolds, ARC, safety benchmarks, realism/validity and contamination. Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=JpAxdTWQJxM
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 12: Evaluation
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 12: Evaluation](https://www.youtube.com/watch?v=JpAxdTWQJxM)
 

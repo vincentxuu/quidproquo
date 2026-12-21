@@ -21,6 +21,11 @@ draft: false
 
 本篇對應 **[Lecture 3: Full Cycle of a DL Project](https://www.youtube.com/watch?v=MGqQuQEUXhk)**（2025/10/07，Andrew Ng 主講，1 小時 07 分）。這一講以現場問答為主（字幕中 Ng 提到自己「bad drawing」，應有現場畫圖；有無投影片字幕無法判斷），Ng 用同一個案例（人臉辨識開門系統）走完整個生命週期，每個決策點都先丟給學生投票再給答案。
 
+```youtube
+url: https://www.youtube.com/watch?v=MGqQuQEUXhk
+title: Stanford CS230 | Autumn 2025 | Lecture 3: Full Cycle of a DL project
+```
+
 ## AI 專案為什麼和傳統軟體不一樣
 
 > 「傳統軟體專案裡你寫程式、你控制你的程式碼。但 AI 專案同時牽涉程式碼**和資料**，而你幾乎永遠不知道你的資料裡有什麼奇怪又美妙的東西。」
@@ -232,11 +237,6 @@ Ng 自己一路在做這個類比，但有幾條值得挑明：
 下列影片取自 Stanford Online 的 CS230 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 3（Andrew Ng 主講，字幕開場即為「full cycle of a deep learning project」，長度 1:07:05 與文中「1 小時 07 分」相符）。逐項對過字幕：兩天期限與「週二 11:52」、至少 5 萬張人臉、Siamese network、cafeteria 取樣、VAD 兩個選項（變動像素 epsilon、約五行 Python）、挑清晰畫格、Texas 紅綠燈、手機被其團隊軟體檢查、鋼琴與福爾摩斯閣樓、Claude／Gemini 寫程式、重新驗證率儀表板，皆有對應。兩處修正：（1）「沒有投影片、全程白板」字幕無法判斷，只看得到講者說自己「bad drawing」，已改為如實描述；（2）併購資料公司的金額，字幕該處辨識成亂碼（只清楚聽到「肯定超過數千萬美元」），已註明。
-
-```youtube
-url: https://www.youtube.com/watch?v=MGqQuQEUXhk
-title: Stanford CS230 | Autumn 2025 | Lecture 3: Full Cycle of a DL project
-```
 
 原始影片：[Stanford CS230 | Autumn 2025 | Lecture 3: Full Cycle of a DL project](https://www.youtube.com/watch?v=MGqQuQEUXhk)
 

@@ -30,6 +30,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=tNfuZ9Imt3M
+title: MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models
+```
+
 ## 為什麼遷移有效
 
 經驗觀察：在一個大資料集（如 ImageNet 1.2M、LAION 400M、web-crawl 文字）上訓練的網路，前幾層學到的幾乎都是「邊、紋理、顏色梯度」這種**通用視覺特徵**，只有最後幾層才對到具體任務。把這些中段表示搬到一個資料少的小任務（例如只有幾百張醫療影像），往往比從頭訓練好得多。
@@ -97,11 +102,6 @@ L19 會深入 L18 沒展開的 PEFT（LoRA 數學推導、prefix tuning 細節�
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=tNfuZ9Imt3M
-title: MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models](https://www.youtube.com/watch?v=tNfuZ9Imt3M)
 

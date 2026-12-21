@@ -39,6 +39,11 @@ Switch to a 1024×1024 color image and two things break at once:
 
 Lecture 4 solves these two problems separately. Notes §6 covers architectures first and latent space second; Slides 4 reverses the order (Section 6 latent spaces, Section 7 architectures). This post follows the notes.
 
+```youtube
+url: https://www.youtube.com/watch?v=g0MB1CCBmsI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)
+```
+
 ## Problem one: how the network takes three inputs
 
 Notes §6.1 opens with the requirements: three inputs, a vector `x ∈ R^d`, a condition `y`, and a time `t ∈ [0,1]`, and one output, `u_t^θ(x|y) ∈ R^d`. Step one is turning t and y into vectors the network can digest.
@@ -278,11 +283,6 @@ Slides 4 also lists LAION as SD3's dataset, which the notes don't mention. The n
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=g0MB1CCBmsI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)](https://www.youtube.com/watch?v=g0MB1CCBmsI)
 

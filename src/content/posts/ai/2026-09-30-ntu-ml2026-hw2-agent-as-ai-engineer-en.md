@@ -30,6 +30,11 @@ glossary:
 
 Official materials used: the homework slides [hw2.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw2.pdf) (59 pages, in English), the [Colab starter code](https://colab.research.google.com/drive/1hAT97f4GmBQFpWKHiRymIDJiXEsPlXS1?usp=sharing) (32 cells), and the TA's [homework video](https://youtu.be/3xhwSsuNTM0). The assignment was released on 3/13 and was due 2026/4/2 23:59 (UTC+8).
 
+```youtube
+url: https://www.youtube.com/watch?v=3xhwSsuNTM0
+title: Video: ML 2026 Spring hw2 AI Agent as an AI Engineer
+```
+
 ## What outside readers can do
 
 Access level is **A3 (except the grading chain)**:
@@ -138,11 +143,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=3xhwSsuNTM0
-title: Video: ML 2026 Spring hw2 AI Agent as an AI Engineer
-```
 
 Original videos: [Video: ML 2026 Spring hw2 AI Agent as an AI Engineer](https://www.youtube.com/watch?v=3xhwSsuNTM0)
 

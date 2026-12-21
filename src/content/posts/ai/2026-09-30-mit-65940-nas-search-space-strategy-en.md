@@ -34,6 +34,11 @@ glossary:
 
 **Fall 2026 comparison**: Fall 2026 Lecture 7 is scheduled for October 1. When I checked the course page on 2026-10-01, neither the slides nor the recording were linked yet.
 
+```youtube
+url: https://www.youtube.com/watch?v=3W146_T8eCs
+title: EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)
+```
+
 ## Where this lecture sits in the NAS unit
 
 Page 4 outlines the whole NAS unit. Lecture 7 covers only the first half:
@@ -190,11 +195,6 @@ One thing to do tonight: write a ResNet bottleneck and a MobileNetV2 inverted bo
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=3W146_T8eCs
-title: EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=3W146_T8eCs)
 

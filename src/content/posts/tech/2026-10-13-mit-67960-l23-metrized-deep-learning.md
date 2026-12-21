@@ -29,6 +29,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=zBvsoxC6tAo
+title: MIT 6.7960 Fall 2024 — Lec 23. Metrized Deep Learning
+```
+
 ## 這一堂要回答的問題
 
 你把 Transformer 加寬一倍，原本調好的學習率就不是最佳了。為什麼？有沒有辦法讓學習率不必跟著模型大小重調？
@@ -320,11 +325,6 @@ Bernstein 認為這個想法還沒有擴散開，但可以更廣泛地用：
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=zBvsoxC6tAo
-title: MIT 6.7960 Fall 2024 — Lec 23. Metrized Deep Learning
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 23. Metrized Deep Learning](https://www.youtube.com/watch?v=zBvsoxC6tAo)
 

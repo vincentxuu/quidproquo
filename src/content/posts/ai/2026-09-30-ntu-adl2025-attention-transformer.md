@@ -36,6 +36,16 @@ glossary:
 
 讀完這一堂要能做四件事：說出 RNN 翻譯卡在哪裡、attention 怎麼解；對一組小向量手算一次 self-attention；說出 Transformer 裡三種 attention 的 query、key、value 各從哪裡來；解釋為什麼拿掉 RNN 之後要另外補位置資訊。標成「本文自編」的例子不是課堂內容。
 
+```youtube
+url: https://www.youtube.com/watch?v=FLNSD3zykgE
+title: ADL 4.1: Attention Mechanism 注意力機制
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=c0O9s6MCFys
+title: ADL 4.2: Self-Attention & Transformer 自注意力機制之模型
+```
+
 ## 第一步：翻譯時為什麼需要 attention
 
 ### 從人的注意力講起
@@ -262,16 +272,6 @@ d 越大，每一列最大的權重越接近 1。加上除以 √d 之後，權�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=FLNSD3zykgE
-title: ADL 4.1: Attention Mechanism 注意力機制
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=c0O9s6MCFys
-title: ADL 4.2: Self-Attention & Transformer 自注意力機制之模型
-```
 
 原始影片：[ADL 4.1: Attention Mechanism 注意力機制](https://www.youtube.com/watch?v=FLNSD3zykgE)、[ADL 4.2: Self-Attention & Transformer 自注意力機制之模型](https://www.youtube.com/watch?v=c0O9s6MCFys)
 

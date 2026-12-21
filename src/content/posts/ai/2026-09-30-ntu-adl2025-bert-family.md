@@ -42,6 +42,16 @@ glossary:
 
 讀完要能做四件事：對一個小語料手動做 BPE 合併，並用合併規則切一個沒看過的詞；說出靜態詞向量處理不了什麼、ELMo 和 BERT 各怎麼補；畫出 BERT 預訓練時的輸入長什麼樣子、兩個目標各預測什麼；分清楚 fine-tuning 和只拿向量來用的差別。
 
+```youtube
+url: https://www.youtube.com/watch?v=NrT5kmnTFCk
+title: ADL 5.1: BPE (Byte-Pair Encoding) Tokenization 如何將字詞切成小單元
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=pSQM-HNHA64
+title: 5.2 BERT
+```
+
 ## 前半：Tokenization 與 BPE
 
 ### 沒看過的詞怎麼辦
@@ -338,16 +348,6 @@ ELMo 用 LSTM，正向和反向是分開的兩個模型，各自只看一邊，�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=NrT5kmnTFCk
-title: ADL 5.1: BPE (Byte-Pair Encoding) Tokenization 如何將字詞切成小單元
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=pSQM-HNHA64
-title: 5.2 BERT
-```
 
 原始影片：[ADL 5.1: BPE (Byte-Pair Encoding) Tokenization](https://www.youtube.com/watch?v=NrT5kmnTFCk)、[5.2 BERT](https://www.youtube.com/watch?v=pSQM-HNHA64)、[5.3 BERT Variants](https://www.youtube.com/watch?v=sqldA6AgV7s)、[5.4 XLNet](https://www.youtube.com/watch?v=Q-bIzFhVweA)、[5.5 RoBERTa & SpanBERT](https://www.youtube.com/watch?v=u6USoD6mRR4)、[5.6 Multilingual BERT & XLM](https://www.youtube.com/watch?v=NAFu7xQKbRE)
 

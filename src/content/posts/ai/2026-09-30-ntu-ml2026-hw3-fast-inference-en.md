@@ -30,6 +30,11 @@ glossary:
 
 Official materials used: the homework slides [hw3.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw3.pdf) (63 pages; the second half holds the questions in Mandarin and English), the [homework Colab](https://colab.research.google.com/drive/1vZNo6_PlaP2fvMqr3g5KoQA0rN79m24O?usp=sharing) (40 cells), and the TA walkthrough video [ML 2026 Spring HW3 LLM Fast Inference](https://youtu.be/rXfp9Yo5HwU) listed on the course page. The course page gives 3/20 as the release date, and the PDF sets the deadline at 2026/04/09 23:59:59 (UTC+8) with no late submissions. The TAs are 馮柏翰, 吳岳霖, and 蘇炳揚.
 
+```youtube
+url: https://www.youtube.com/watch?v=rXfp9Yo5HwU
+title: TA video: ML 2026 Spring HW3 LLM Fast Inference
+```
+
 ## Access level: A3, but no official answers
 
 - **Available**: the homework PDF, the Colab starter code, and the full text of all 20 questions. The PDF says the questions are provided "for those who are neither enrolled in nor auditing the course" and are identical to the ones on NTU COOL, in both Mandarin and English.
@@ -145,11 +150,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=rXfp9Yo5HwU
-title: TA video: ML 2026 Spring HW3 LLM Fast Inference
-```
 
 Original videos: [TA video: ML 2026 Spring HW3 LLM Fast Inference](https://www.youtube.com/watch?v=rXfp9Yo5HwU)
 

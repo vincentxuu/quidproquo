@@ -41,6 +41,16 @@ glossary:
 
 這篇回答一個問題：**為什麼一門自然語言理解的課，要花一整個單元講搜尋引擎的技術？**
 
+```youtube
+url: https://www.youtube.com/watch?v=enRb6fp5_hw
+title: Stanford XCS224U: NLU I Information Retrieval, Part 1: Guiding Ideas I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=9YCb-IxtbFQ
+title: Stanford XCS224U: NLU I Information Retrieval, Part 3: IR metrics I Spring 2023
+```
+
 ## 為什麼 NLU 課要講檢索
 
 投影片第一節「Guiding ideas」給了兩個方向相反的理由。
@@ -198,16 +208,6 @@ Potts 在 [IR 第 3 支錄影](https://www.youtube.com/watch?v=9YCb-IxtbFQ) 用�
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=enRb6fp5_hw
-title: Stanford XCS224U: NLU I Information Retrieval, Part 1: Guiding Ideas I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=9YCb-IxtbFQ
-title: Stanford XCS224U: NLU I Information Retrieval, Part 3: IR metrics I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Information Retrieval, Part 1: Guiding Ideas I Spring 2023](https://www.youtube.com/watch?v=enRb6fp5_hw)、[Stanford XCS224U: NLU I Information Retrieval, Part 3: IR metrics I Spring 2023](https://www.youtube.com/watch?v=9YCb-IxtbFQ)
 

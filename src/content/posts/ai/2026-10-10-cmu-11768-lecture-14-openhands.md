@@ -23,6 +23,16 @@ draft: false
 
 讀這篇的人如果自己在選框架或自己寫 harness，值得關注的不是 API 長什麼樣子，而是每個零件為什麼存在：**每一個設計都對應一個 coding agent 在真實使用裡撞到的問題。**
 
+```youtube
+url: https://www.youtube.com/watch?v=VAzZkT68h2Q
+title: CMU AI Agents 2026: 14. Lessons from Building OpenHands
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=VAzZkT68h2Q
+title: CMU AI Agents 2026: 14. Lessons from Building OpenHands
+```
+
 ## 演進：從補完函式到每天跑自動化
 
 投影片先放一段 OpenHands 前端的示範（Agent Canvas：對話清單、定期的 PR 報告、自動化），然後回頭講歷史。
@@ -185,20 +195,10 @@ flowchart LR
 <<<<<<< Updated upstream
 已核對 CMU 11-768 Fall 2026 第 14 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，標題與講次對應本課程。本篇內文依投影片撰寫，尚未依錄影內容核對或補充。
 
-```youtube
-url: https://www.youtube.com/watch?v=VAzZkT68h2Q
-title: CMU AI Agents 2026: 14. Lessons from Building OpenHands
-```
-
 原始影片：[CMU AI Agents 2026: 14. Lessons from Building OpenHands](https://www.youtube.com/watch?v=VAzZkT68h2Q)
 =======
 2026-10-28 已即時重查官方課表與 YouTube 播放清單，第 14 堂 OpenHands 已上架錄影（Graham Neubig 親講，2026-10-19 上傳），影片公開且允許嵌入；本文內容仍以投影片為主，影片可作為課堂回饋。
 >>>>>>> Stashed changes
-
-```youtube
-url: https://www.youtube.com/watch?v=VAzZkT68h2Q
-title: CMU AI Agents 2026: 14. Lessons from Building OpenHands
-```
 
 原始影片：[CMU AI Agents 2026: 14. Lessons from Building OpenHands (Graham Neubig)](https://www.youtube.com/watch?v=VAzZkT68h2Q)
 

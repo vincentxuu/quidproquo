@@ -47,6 +47,16 @@ glossary:
 
 **Fall 2026 對照**：[Fall 2026 課頁](https://hanlab.mit.edu/courses/2026-fall-65940)保留「Vision Transformer」（11 月 5 日，第 16 講），但 **GAN、Video、Point Cloud 這一講被拿掉**，第 17、18 講改成 Diffusion Model Part I／II。截至 2026-09-30 這幾講都還沒上線。想學第 17 講的內容，目前只能用 Fall 2024 的材料。
 
+```youtube
+url: https://www.youtube.com/watch?v=v0jYDgaVzlk
+title: EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=o_60Yhb79W8
+title: EfficientML.ai Lecture 17 - GAN, Video, Point Cloud (MIT 6.5940, Fall 2024)
+```
+
 ## 為什麼這兩講放在一起
 
 前面十五講的主角是 CNN 分類器和 LLM。這兩講換成「視覺任務的特殊結構」：高解析度影像、生成模型、影片、3D 點雲。L17 第 2 頁把思路講得很清楚：每種資料都有自己的冗餘，GAN 有 2D 空間冗餘，影片有時間冗餘，點雲有 3D 空間冗餘（而且極度稀疏）。找到冗餘，就知道從哪裡省。
@@ -193,16 +203,6 @@ return out
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=v0jYDgaVzlk
-title: EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=o_60Yhb79W8
-title: EfficientML.ai Lecture 17 - GAN, Video, Point Cloud (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=v0jYDgaVzlk)、[EfficientML.ai Lecture 17 - GAN, Video, Point Cloud (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=o_60Yhb79W8)
 

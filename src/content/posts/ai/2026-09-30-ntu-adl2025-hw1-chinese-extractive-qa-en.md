@@ -34,6 +34,11 @@ Official materials used:
 
 **Access**: this is the only ADL Fall 2025 assignment with a fully public spec, and a main reason the series is rated **A2**. The spec, baseline settings, and report questions are visible. The data lives on Kaggle, though: the slide's Kaggle link is an invite link that this guide did not open, so it is unknown whether downloads or submissions still work. Code and reports go to NTU COOL, which requires an NTU account.
 
+```youtube
+url: https://www.youtube.com/watch?v=DVjBNRHUWc0
+title: Video: ADL 2025 Fall Homework 1
+```
+
 ## The task: two-stage extractive QA
 
 The slide example pairs one question with four paragraphs:
@@ -184,11 +189,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-adl2025-course-ove
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=DVjBNRHUWc0
-title: Video: ADL 2025 Fall Homework 1
-```
 
 Original videos: [Video: ADL 2025 Fall Homework 1](https://www.youtube.com/watch?v=DVjBNRHUWc0)
 

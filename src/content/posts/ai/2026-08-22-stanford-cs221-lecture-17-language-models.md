@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：以下以這份 PDF 的靜態投影片為準。投影片沒有完整 Transformer 推導、可重現訓練程式、系統 benchmark 表、課堂互動紀錄或 Canvas 內容；這些地方不以一般教科書內容補寫。
 
+```youtube
+url: https://www.youtube.com/watch?v=3orP3u2-jcg
+title: Stanford CS221 | Autumn 2025 | Lecture 17: Language Models
+```
+
 ## 本講的地圖
 
 PDF 的 agenda 有四站：
@@ -141,11 +146,6 @@ PDF 把 agents 定義成能產生 tool token 使用 web search 或 command line�
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 17 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 17 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=3orP3u2-jcg
-title: Stanford CS221 | Autumn 2025 | Lecture 17: Language Models
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 17: Language Models](https://www.youtube.com/watch?v=3orP3u2-jcg)
 

@@ -21,6 +21,11 @@ draft: false
 
 課程在談資料以前先談 evaluation，因為資料會把模型推向你量測的行為。這一講最重要的句子是：沒有唯一正確的 evaluation。你必須先說規則、對象與使用情境，再選 metric。
 
+```youtube
+url: https://www.youtube.com/watch?v=JpAxdTWQJxM
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 12: Evaluation
+```
+
 ## Perplexity 平滑，但不等於有用
 
 語言模型是 token sequence 的機率分布；perplexity 衡量模型對資料集配置的平均機率。它連續、便宜，能畫出平滑 scaling curve，也適合 pretraining 開發。
@@ -72,11 +77,6 @@ Benchmark contamination 讓三者更難判斷。模型可能在 pretraining 看�
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 12（Evaluation）。字幕涵蓋 perplexity、MMLU／GPQA 類考試型 benchmark、Chatbot Arena 與 LLM-as-judge、SWE-bench／Terminal-Bench／Kaggle 類 agent 評測與 scaffold、ARC、safety benchmark、realism／validity 與 contamination。逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=JpAxdTWQJxM
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 12: Evaluation
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 12: Evaluation](https://www.youtube.com/watch?v=JpAxdTWQJxM)
 

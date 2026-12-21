@@ -41,6 +41,11 @@ The course site's outline for this lecture:
 
 What actually happened in the video needs saying up front. Becker's talk covered the first two items; the third was not covered. At the end of the video, Boaz says he had planned to talk about responsible scaling policies and the Preparedness Framework but ran out of time and would find another slot. The last section of this post fills in those two frameworks from the reading list and is clearly marked as not coming from the lecture.
 
+```youtube
+url: https://www.youtube.com/watch?v=fuRmxFZ-umE
+title: AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker
+```
+
 ## The puzzle: lab evidence and field evidence disagree
 
 Becker's whole talk revolves around one contrast. He splits evidence about capabilities into two buckets:
@@ -232,11 +237,6 @@ The further readings also list the DeepMind Frontier Safety Framework, METR's Co
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=fuRmxFZ-umE
-title: AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker](https://www.youtube.com/watch?v=fuRmxFZ-umE)
 

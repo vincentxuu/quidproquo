@@ -19,6 +19,11 @@ draft: false
 
 [MIT 6.S191 2026](https://introtodeeplearning.com/) 第 6 講是 **新前沿：模型之外還要選問題**。把深度學習放進新應用與真實限制，提醒讀者先定義資料、輸出、評量與失敗條件。這篇只依 2026 官方投影片與影片整理；不把 2025 的同名內容混進來。
 
+```youtube
+url: https://www.youtube.com/watch?v=ev7cLSd-ySE
+title: MIT 6.S191: Language Models and New Frontiers
+```
+
 ## 這一講要帶走什麼
 
 - 把酷炫 demo 還原成可檢驗的 task definition
@@ -46,11 +51,6 @@ draft: false
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=ev7cLSd-ySE
-title: MIT 6.S191: Language Models and New Frontiers
-```
 
 原始影片：[MIT 6.S191: Language Models and New Frontiers](https://www.youtube.com/watch?v=ev7cLSd-ySE)
 

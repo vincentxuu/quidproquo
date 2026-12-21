@@ -39,6 +39,11 @@ glossary:
 
 時間方向跟前面一樣：**t=0 是雜訊，t=1 是資料**。
 
+```youtube
+url: https://www.youtube.com/watch?v=ngC3QnYSVNM
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)
+```
+
 ## 分數函數：往機率更高的方向指
 
 對任意分佈 `q(x)`，它的**分數函數**是 `∇ log q(x)`，log-likelihood 對 x 的梯度（§4.1，p.25）。直覺很單純：它指向 log-likelihood 上升最快的方向。講義 Figure 8 把它畫成一片指向高密度區的箭頭。
@@ -256,11 +261,6 @@ L_DDPM(θ) = E_{t~Unif, z~p_data, ε~N(0,I_d)} ‖ε_t^θ(α_t z + β_t ε) − 
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=ngC3QnYSVNM
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)
-```
 
 原始影片：[MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)](https://www.youtube.com/watch?v=ngC3QnYSVNM)
 

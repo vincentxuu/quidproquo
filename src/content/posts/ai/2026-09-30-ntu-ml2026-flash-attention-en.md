@@ -34,6 +34,11 @@ glossary:
 
 Official materials used: the slides [inference.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/inference.pdf), pages 1–28 (55 pages total; the second half is the [next post on KV Cache](/posts/ai/2026-09-30-ntu-ml2026-kv-cache-en)), the lecture video [加快語言模型生成速度 (1/2)：Flash Attention](https://youtu.be/vXb2QYOUzl4) (in Mandarin), and the [demo Colab](https://colab.research.google.com/drive/1KoeKKIXSXI9b-pYg0kun3-uLQkP6p_hC?usp=sharing) linked on slide 28. Access level is **A3**: slides (pdf/pptx), recording, and demo code are all public. There is no quiz for this lecture; the matching exercises are in [HW3](/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference-en).
 
+```youtube
+url: https://www.youtube.com/watch?v=vXb2QYOUzl4
+title: Video: Speeding up LM generation (1/2): Flash Attention (in Mandarin)
+```
+
 ## Prerequisite: you are expected to know Transformers
 
 Slide 2 has one prerequisite link: [Lecture 3 of Intro to Generative AI & ML 2025: Dissecting LLMs](https://youtu.be/8iFvM7WUUs8) (in Mandarin). Lee opens by saying the lecture assumes you already understand how a Transformer works inside, and that it is about **inference**, not training.
@@ -159,11 +164,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=vXb2QYOUzl4
-title: Video: Speeding up LM generation (1/2): Flash Attention (in Mandarin)
-```
 
 Original videos: [Video: Speeding up LM generation (1/2): Flash Attention (in Mandarin)](https://www.youtube.com/watch?v=vXb2QYOUzl4)
 

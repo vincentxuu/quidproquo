@@ -25,6 +25,11 @@ This post covers **[Lecture 6: AI Project Strategy](https://www.youtube.com/watc
 
 The lecture uses two examples: the first half is **trigger-word detection for a voice-controlled lamp** (a single end-to-end model), the second is an **AI deep researcher** (a multi-component pipeline). That second half is the most directly portable content in the whole series for LLM applications.
 
+```youtube
+url: https://www.youtube.com/watch?v=s6JVGzABKho
+title: Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy
+```
+
 ## Why teach this
 
 > "Understanding algorithms matters … but what really drives performance is a team's **ability to run an efficient development process.** How do you tune hyperparameters? How do you collect data? You tried once and it didn't work — and it usually doesn't — **what do you do next?** The skill of making those decisions often produces a literal **10x** productivity difference."
@@ -251,11 +256,6 @@ As for the trigger-word half, one insight holds up perfectly today: **"you'll ge
 The videos below come from Stanford Online’s official CS230 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 6 (Andrew Ng; 1:15:18 matches "1 hour 15 minutes", and the captions open with "continue our discussion on AI project strategy"). Checked item by item against the captions, all appear: the Robert lamp, starting with a literature search and skimming, emailing paper authors (about 10 minutes, roughly 50% reply), video games having only about 20 car types, 100 training clips / 25 dev / 0 test, 97% accuracy equal to print zero, the 1:10 and 1:30 imbalance remarks, duplicating positives and lengthening the window, the "voice activity detector" trap, debugging rather than development, one problem a day and the 4-hour / 3-week training cycles, "twice as long", nasa.gov vs bobsbackyardastronomyblog.com, 10 to 100 queries, percentages not needing to sum to 100%, and "three, four hours" of error analysis. The captions never mention slides, so "no dedicated slides" cannot be confirmed from them but is not contradicted. No body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=s6JVGzABKho
-title: Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy
-```
 
 Original videos: [Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy](https://www.youtube.com/watch?v=s6JVGzABKho)
 

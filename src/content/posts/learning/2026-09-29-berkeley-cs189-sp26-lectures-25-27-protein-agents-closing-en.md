@@ -33,6 +33,16 @@ This guide is based on the official materials of [CS189 Spring 2026](https://eec
 
 The schedule lists no Bishop readings for these three lectures.
 
+```youtube
+url: https://www.youtube.com/watch?v=V-SJk4AJ-xc
+title: Lecture 25 video
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=yRgSQCXr8M0
+title: Lecture 27 video
+```
+
 ## Lec 25: AI for protein engineering
 
 ### A protein is a string of letters
@@ -213,16 +223,6 @@ These directions follow the threads CS189's last lectures leave open, using guid
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. The official schedule lists no recording for Lecture 26 (the guest lecture). No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=V-SJk4AJ-xc
-title: Lecture 25 video
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=yRgSQCXr8M0
-title: Lecture 27 video
-```
 
 Original videos: [Lecture 25 video](https://www.youtube.com/watch?v=V-SJk4AJ-xc)、[Lecture 27 video](https://www.youtube.com/watch?v=yRgSQCXr8M0)
 

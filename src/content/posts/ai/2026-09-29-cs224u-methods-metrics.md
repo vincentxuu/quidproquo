@@ -32,6 +32,16 @@ glossary:
 
 資料集、資料切分、模型比較是投影片後半，留給[下一篇](/posts/ai/2026-09-29-cs224u-datasets-model-evaluation)。
 
+```youtube
+url: https://www.youtube.com/watch?v=ORg6bZ3d1Rc
+title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=mbL4uUNtZwY
+title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023
+```
+
 ## 為什麼一門 NLU 課要專門講指標
 
 前兩篇（[解釋方法 I](/posts/ai/2026-09-29-cs224u-analysis-probing-attribution)、[II](/posts/ai/2026-09-29-cs224u-causal-abstraction-iit-das)）處理的是「模型內部在做什麼」。這一篇退回一個更基本的問題：你拿來下結論的那個數字，到底在量什麼？
@@ -192,16 +202,6 @@ weighted F1 0.81 是用投影片的公式與數字算出來的，投影片上沒
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=ORg6bZ3d1Rc
-title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=mbL4uUNtZwY
-title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023](https://www.youtube.com/watch?v=ORg6bZ3d1Rc)、[Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023](https://www.youtube.com/watch?v=mbL4uUNtZwY)
 

@@ -19,6 +19,11 @@ draft: false
 
 **This post covers the 4/24 lecture "How to educate a model (2): Self-Correction" from [Machine Learning 2026 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php).** It is Part 13 of the [Reading NTU Hung-yi Lee Machine Learning 2026 Spring](/posts/ai/2026-09-30-ntu-ml2026-course-overview-en) series. The official materials are the slides [Self-Correction.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/Self-Correction.pdf) (65 pages, plus a pptx) and the video [AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理](https://youtu.be/m3i2mk5hs8U) (in Chinese). Access is **A3**: slides and recording are both public.
 
+```youtube
+url: https://www.youtube.com/watch?v=m3i2mk5hs8U
+title: Video: AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理 (in Chinese)
+```
+
 ## The question: can a model fix itself when nobody points out the error?
 
 Tell a model "you're wrong, here's where," and it usually fixes the answer. This lecture asks the harder version: **after the model answers, with no human involved, can it notice the error and correct it on its own?**
@@ -185,11 +190,6 @@ Series navigation: Previous [HW5: Finetuning without Forgetting](/posts/ai/2026-
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=m3i2mk5hs8U
-title: Video: AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理 (in Chinese)
-```
 
 Original videos: [Video: AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理 (in Chinese)](https://www.youtube.com/watch?v=m3i2mk5hs8U)
 

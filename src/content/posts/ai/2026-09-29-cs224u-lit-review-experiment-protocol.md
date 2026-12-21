@@ -21,6 +21,16 @@ draft: false
 
 CS224U 的期末專案占成績一半，拆成三段：文獻回顧、實驗計畫、期末論文。三段的評分軸——「不看結果好壞，看指標是否恰當、方法是否紮實、對自身極限是否誠實」——系列總覽的[期末專案一節](/posts/ai/2026-08-21-stanford-cs224u-natural-language-understanding)已經整理過，這裡不重複。本篇只做一件事：**把前兩段交件拆成可以照著做的步驟。**第三段期末論文放在[下一篇](/posts/ai/2026-09-29-cs224u-presenting-research)。
 
+```youtube
+url: https://www.youtube.com/watch?v=Bc-2yPz8cGA
+title: Stanford XCS224U: Natural Language Understanding I Lit Review Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=myAuZuXXPcI
+title: Stanford XCS224U: Natural Language Understanding I Experiment Protocol Overview I Spring 2023
+```
+
 ## 兩份交件的共同目的
 
 兩份投影片的第二頁用幾乎同樣的句子開場：這份作業（以及下一份）的目的，是跟隊友和你的 mentor **進入有生產力的對話**。
@@ -158,16 +168,6 @@ Protocol overview 投影片第 5 頁：
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=Bc-2yPz8cGA
-title: Stanford XCS224U: Natural Language Understanding I Lit Review Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=myAuZuXXPcI
-title: Stanford XCS224U: Natural Language Understanding I Experiment Protocol Overview I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: Natural Language Understanding I Lit Review Overview I Spring 2023](https://www.youtube.com/watch?v=Bc-2yPz8cGA)、[Stanford XCS224U: Natural Language Understanding I Experiment Protocol Overview I Spring 2023](https://www.youtube.com/watch?v=myAuZuXXPcI)
 

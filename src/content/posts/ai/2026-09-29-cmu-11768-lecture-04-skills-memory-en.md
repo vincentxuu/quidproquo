@@ -40,6 +40,11 @@ Three questions organize the whole lecture:
 
 The [previous lecture (L3)](/posts/ai/2026-09-29-cmu-11768-lecture-03-context-management-en) handled context management within a single task; this one handles memory across tasks. Slides are on the [course site](https://www.cmu-agents.com/slides/lecture-04-memory-and-skills.pdf) and the recording is on [YouTube](https://www.youtube.com/watch?v=6zigF2a-2Pw&list=PLSN0qpDfUvTM&index=4).
 
+```youtube
+url: https://www.youtube.com/watch?v=6zigF2a-2Pw
+title: CMU AI Agents 2026: 4. Memory and Skills for Agents
+```
+
 ## Three places to update an agent
 
 Fried starts by splitting "making an agent better" into three locations:
@@ -351,11 +356,6 @@ The closing slide (not covered in the recording) lays out four tensions: exact e
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 4, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=6zigF2a-2Pw
-title: CMU AI Agents 2026: 4. Memory and Skills for Agents
-```
 
 Original videos: [CMU AI Agents 2026: 4. Memory and Skills for Agents](https://www.youtube.com/watch?v=6zigF2a-2Pw)
 

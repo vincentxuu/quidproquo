@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=ySaoWrv3T_Q
+title: MIT 6.7960 Fall 2024 — Lec 03. Approximation Theory
+```
+
 ## The most fundamental question
 
 Earlier lectures covered *how to train*; later ones cover *architectures*. This one steps back and asks a theory question: **how well can a neural network approximate the function we actually want?** This is not mathematical navel-gazing — it directly decides "is the network big enough, and should we go wider or deeper."
@@ -94,11 +99,6 @@ Sweep the hidden width from 8 to 1024 and you will see the fit go from underfitt
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=ySaoWrv3T_Q
-title: MIT 6.7960 Fall 2024 — Lec 03. Approximation Theory
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 03. Approximation Theory](https://www.youtube.com/watch?v=ySaoWrv3T_Q)
 

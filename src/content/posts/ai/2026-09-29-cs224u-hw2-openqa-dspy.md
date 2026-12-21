@@ -36,6 +36,11 @@ Potts 在[作業二 overview 錄影](https://www.youtube.com/watch?v=NQUxBVOJM14
 
 本文只講題目結構、配分、需要的資源，以及今天照原樣跑會卡在哪。**不提供任何題目的解答。**
 
+```youtube
+url: https://www.youtube.com/watch?v=NQUxBVOJM14
+title: Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023
+```
+
 ## 它在課程裡的位置
 
 2023 年講次表把作業二放在第二個單元「Retrieval augmented in-context learning」。4 月 17 日那堂先上 [Overview of Assign/bakeoff 2 投影片](https://web.stanford.edu/class/cs224u/slides/cs224u-hw2-overview-2023.pdf)，接著才是 Information retrieval 與 In-context learning 兩堂。作業、bake-off 與 Quiz 2 都在 4 月 26 日下午 3 點（Pacific）截止。
@@ -187,11 +192,6 @@ dspy-ai==2.4.13
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=NQUxBVOJM14
-title: Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023](https://www.youtube.com/watch?v=NQUxBVOJM14)
 

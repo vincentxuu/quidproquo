@@ -23,6 +23,11 @@ draft: false
 
 這是全系列資訊密度最高的一講。Katanforoosh 是 Workera 的執行長，也是 CS230 的共同創辦人，他教一半的實體課。他開場給的定位是：實體課不重複線上影片的學術內容，而是帶**產業視角與決策方法**——所以整堂課的形式是三個案例研究，每一步都先問學生「你會怎麼做」再給答案。
 
+```youtube
+url: https://www.youtube.com/watch?v=DNCn1BpCAUY
+title: Stanford CS230 | Autumn 2025 | Lecture 2: Supervised, Self-Supervised, & Weakly Supervised Learning
+```
+
 ## 暖身：把「模型」講清楚
 
 > 「**模型 = 架構 + 參數。** 你想 ChatGPT 在雲端上其實就是**兩個檔案**：一個描述架構，一個描述參數。你不斷呼叫這兩個檔案，就得到推論結果。當然實際複雜得多，但核心就是這兩件事。」
@@ -282,11 +287,6 @@ Katanforoosh 把這題丟給學生，逼問得很細。有人說「讓網路找�
 下列影片取自 Stanford Online 的 CS230 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 2（長度 1:39:48，與文中「1 小時 40 分」相符；Kian 在字幕自稱與 Andrew 共同講授、教約一半實體課）。逐項對過字幕：模型＝兩個檔案、YOLO、「第一名錯誤是加資料卻忘了改標籤」、挪威／瑞典、64×64×3、412×412×3、德國朋友與 Palo Alto／紐約地鐵、義大利語實驗與「一千倍」、三小時生成上百萬筆資料、CC BY／MIT／Apache、Gates 大樓博士生、128 維與 0.4／0.5 門檻、投票 47:23:3、Global Entry、K nearest neighbors、手機相簿 centroid、五句接龍、遮 20 個時間步、ImageBind 皆有對應。一處補註：字幕只稱 contrastive learning，未提 SimCLR 與其 76.5%／85.8% 數字、FaceNet 的 99.63%，這些是本站引自論文，已在正文註明。
-
-```youtube
-url: https://www.youtube.com/watch?v=DNCn1BpCAUY
-title: Stanford CS230 | Autumn 2025 | Lecture 2: Supervised, Self-Supervised, & Weakly Supervised Learning
-```
 
 原始影片：[Stanford CS230 | Autumn 2025 | Lecture 2: Supervised, Self-Supervised, & Weakly Supervised Learning](https://www.youtube.com/watch?v=DNCn1BpCAUY)
 

@@ -26,6 +26,22 @@ draft: false
 
 這篇是課程總覽，整理課程主軸、指定閱讀的分組方式，以及下方各堂導讀的閱讀路線。主系列固定採 Autumn 2025；文末 Winter 2025 的三場客座是歷史補充，不用來填成 Autumn 2025 缺少的場次。
 
+```youtube
+url: https://www.youtube.com/watch?v=6YnLB0XbTnI
+title: Stanford CS329A Self-Improving AI Agents | Part 1 | Course Overview
+captions: en
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=-Ggc37xLj_Y
+title: Stanford CS329A Self-Improving AI Agents | Part 2 | Test-Time Compute Scaling
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=yVnmHSAy3ck
+title: Stanford CS329A Self-Improving AI Agents | Part 6 | Train Time Scaling/Scaling RL
+```
+
 ## 按原課堂次讀這個系列
 
 從本篇總覽開始，再讀[第 1 堂](/posts/ai/2026-10-12-stanford-cs329a-lecture-01-generation-verification-gap)建立生成、驗證與 Agent 回饋迴圈的基本區分，接著依 Autumn 2025 課表讀下去。第 2–6 堂依序把「多產生候選」接到「挑出正解」、「用可執行回饋修正」、「規劃多步任務」，最後才把回饋寫回權重。第 7 堂把搜尋對象從答案換成 Agent 設計；第 8、13、14 堂走向研究、軟體工程與記憶。第 17、20 堂再追問怎麼量測，以及這個迴圈在哪裡失效。第 9、15、16、18、19 堂是業界客座，這五場沒有公開錄影或投影片，對應的導讀改用講者類似題目的公開材料，每篇開頭都有說明。
@@ -242,24 +258,8 @@ POET 這個演算法收錄新環境的條件是：**對現有 agent 來說不太
 
 本篇使用官方第 1 堂（影片 Part 1）說明課程定位；單堂概念教學另見上方連結的第 1 堂導讀。下方閱讀路線使用原課堂次，不用影片編號推算。
 
-```youtube
-url: https://www.youtube.com/watch?v=6YnLB0XbTnI
-title: Stanford CS329A Self-Improving AI Agents | Part 1 | Course Overview
-captions: en
-```
-
 
 下列影片取自 Stanford Online 公開的 CS329A Autumn 2025 錄影；2026-10-10 已即時確認Parts 2、6、9（原課第 2、6、20 堂）的影片頁存在且標題與講次相符（Part 9（原課第 20 堂）只留文字連結）。
-
-```youtube
-url: https://www.youtube.com/watch?v=-Ggc37xLj_Y
-title: Stanford CS329A Self-Improving AI Agents | Part 2 | Test-Time Compute Scaling
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=yVnmHSAy3ck
-title: Stanford CS329A Self-Improving AI Agents | Part 6 | Train Time Scaling/Scaling RL
-```
 
 原始影片：[Stanford CS329A Self-Improving AI Agents | Part 2 | Test-Time Compute Scaling](https://www.youtube.com/watch?v=-Ggc37xLj_Y)、[Stanford CS329A Self-Improving AI Agents | Part 6 | Train Time Scaling/Scaling RL](https://www.youtube.com/watch?v=yVnmHSAy3ck)、[第 20 堂（公開影片 Part 9）：Future Research Areas](https://www.youtube.com/watch?v=AyO6wyu4DEg)
 

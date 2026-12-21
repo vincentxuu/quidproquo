@@ -20,6 +20,11 @@ series:
 
 This article covers CMU 11-785 Spring 2026 **Lecture 6: Training IV: Convergence, Loss Surfaces, and Momentum**. Its primary evidence is the [official slide deck](https://deeplearning.cs.cmu.edu/S26/documents/slides/lec6_convergence.pdf) and [official YouTube recording](https://youtu.be/zSD0r-qrUOg). It reconstructs only what those materials support and does not invent classroom dialogue or unpublished remarks.
 
+```youtube
+url: https://www.youtube.com/watch?v=zSD0r-qrUOg
+title: Lecture 6 official YouTube recording
+```
+
 ## What this lecture addresses
 
 The lecture centers on convergence of gradient descent (step-size choice on convex and quadratic functions, differences between dimensions), local minima and saddle points, decaying or adaptive learning rates, R-prop, and momentum with Nesterov accelerated gradient. Keep three things separate while reading: the model or algorithm's definition, the objective it optimizes, and the actual computational flow. The first determines the allowed function family, the second states what training prefers, and the third controls memory, speed, and numerical stability.
@@ -51,11 +56,6 @@ Close the slides and write the lecture's input, output, objective, and one failu
 ## Course video sources
 
 Recording links have been checked against the official course page for the edition used by this article.
-
-```youtube
-url: https://www.youtube.com/watch?v=zSD0r-qrUOg
-title: Lecture 6 official YouTube recording
-```
 
 Original videos: [Lecture 6 official YouTube recording](https://www.youtube.com/watch?v=zSD0r-qrUOg)
 

@@ -37,6 +37,16 @@ glossary:
 
 The [previous post](/posts/ai/2026-09-30-nthu-nlp-intro-text-processing-en) turned text into vectors from the retrieval side. This one switches to language models. The first slide is titled "GAI Motivation" and lists two problems with supervised learning (text classification, QA systems): not enough training data, and limited domain knowledge. The next slide says the most common way to generate a sentence is to write the words down one after another.
 
+```youtube
+url: https://www.youtube.com/watch?v=cqp5a39eyJQ
+title: Fall 2025 Week 2 Thu. recording
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=LFeFc0VtKRI
+title: Fall 2025 Week 3 Tue. recording
+```
+
 ## Statistical language models: counting n-grams
 
 The slides recall Markov (1913, on how the chance of a letter depends on the letter before it) and Shannon (1951, "Prediction and Entropy of Printed English"). Then they use a collage of Chinese song lyrics: in that text, the probability that one particular character follows "you" is 1/4, and the probability that it follows a longer three-character history is 0. A language model learns exactly these conditional probabilities.
@@ -168,16 +178,6 @@ The 2026 main README links the [v2 of this deck](https://github.com/IKMLab/NTHU_
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: the YouTube videos are public and embeddable. After reading the captions, Week 2 Thu. covers the first part of the deck (up to perplexity) and Week 3 Tue. covers the later part. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=cqp5a39eyJQ
-title: Fall 2025 Week 2 Thu. recording
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=LFeFc0VtKRI
-title: Fall 2025 Week 3 Tue. recording
-```
 
 Original videos: [Fall 2025 Week 2 Thu. recording](https://www.youtube.com/watch?v=cqp5a39eyJQ)、[Fall 2025 Week 3 Tue. recording](https://www.youtube.com/watch?v=LFeFc0VtKRI)
 

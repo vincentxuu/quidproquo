@@ -40,6 +40,11 @@ glossary:
 
 第 2–3 頁給兩個理由。**客製化**：感測器不斷收到新資料，模型要跟著調整。**隱私**：程式碼、企業資料這類敏感資料不該送上雲端。第 4 頁的 Lecture Plan 分六項：梯度洩漏、訓練記憶體瓶頸、TinyTL、SparseBP、QAS、PockEngine。前一項講隱私，後五項講記憶體。
 
+```youtube
+url: https://www.youtube.com/watch?v=1YuD_5UQxsA
+title: EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)
+```
+
 ## 只分享梯度，其實也不安全
 
 第 6–11 頁先介紹 [federated learning](https://arxiv.org/abs/1602.05629) 的 FedAvg：每台裝置用本地資料訓練 N 步，把更新後的模型送到 server 平均，再發回去。投影片強調，重要的私人資料從不離開裝置。
@@ -174,11 +179,6 @@ Adam 也能救回大部分精度，但要多 3 倍記憶體，在裝置上用不
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=1YuD_5UQxsA
-title: EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=1YuD_5UQxsA)
 

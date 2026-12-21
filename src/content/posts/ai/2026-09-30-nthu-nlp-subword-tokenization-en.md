@@ -32,6 +32,11 @@ The official material for this lecture is [W3_subword.pdf](https://github.com/IK
 
 The slides have three parts: recap, word segmentation, and sub-word tokenization.
 
+```youtube
+url: https://www.youtube.com/watch?v=FB0fgRTEbJE
+title: Week 5 Thu.
+```
+
 ## Recap: the model outputs a probability over the whole vocabulary
 
 Slides 4–5 revisit a language model's output layer. After an RNN reads "I love an", the hidden state goes through a classification layer that outputs a distribution as long as the vocabulary: apple 0.6, elephant 0.3, eraser 0.05, and so on. So **how you build the vocabulary decides which words the model can say at all**.
@@ -175,11 +180,6 @@ Slides 42–43 wrap up. Sub-word tokenization handles unknown, misspelled and co
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: the YouTube video is public and embeddable. After reading the captions, only Week 5 Thu. belongs to this lecture (it starts with assignment 2 and only then turns to subword tokenization). No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=FB0fgRTEbJE
-title: Week 5 Thu.
-```
 
 Original videos: [Week 5 Thu.](https://www.youtube.com/watch?v=FB0fgRTEbJE)
 

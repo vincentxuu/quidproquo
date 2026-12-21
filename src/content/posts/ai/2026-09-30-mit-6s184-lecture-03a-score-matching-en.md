@@ -39,6 +39,11 @@ The question for this lecture: **what is a score function, and why does learning
 
 The time direction is unchanged: **t=0 is noise, t=1 is data**.
 
+```youtube
+url: https://www.youtube.com/watch?v=ngC3QnYSVNM
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)
+```
+
 ## Score functions point toward higher probability
 
 For any distribution `q(x)`, its **score function** is `∇ log q(x)`, the gradient of the log-likelihood with respect to x (§4.1, p.25). The intuition is simple: it points in the direction of steepest ascent in log-likelihood. Figure 8 in the notes draws it as a field of arrows pointing into the high-density regions.
@@ -256,11 +261,6 @@ Series navigation: previous, [L2: Flow Matching](/posts/ai/2026-09-30-mit-6s184-
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=ngC3QnYSVNM
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)](https://www.youtube.com/watch?v=ngC3QnYSVNM)
 

@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 6**, taught by Percy 
 
 > Material gap: Official lecture material and video are public; Canvas interactions, assignment solutions, and hidden tests are unavailable.
 
+```youtube
+url: https://www.youtube.com/watch?v=4Iu4KPVbnAY
+title: Stanford CS221 | Autumn 2025 | Lecture 6: Search II
+```
+
 ## Recap: what search is solving
 
 Last time began with a simple premise: complex problems require search, using thinking and reasoning to find an executable sequence of actions. A search problem must first be formalized as callable pieces: how states are represented, which successors follow from a state, the start state, and whether a state is an end state. The source's travel example constructs this interface with ten locations: obtain the start state, inspect its successors, and test one successor for termination.
@@ -108,11 +113,6 @@ Next time asks what happens when action outcomes are nondeterministic, such as r
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 6, the same term and lecture number this article follows. It matches item 6 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=4Iu4KPVbnAY
-title: Stanford CS221 | Autumn 2025 | Lecture 6: Search II
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 6: Search II](https://www.youtube.com/watch?v=4Iu4KPVbnAY)
 

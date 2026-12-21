@@ -26,6 +26,11 @@ glossary:
 
 **系列位置**：上一篇 [RAG（下）：從 ODQA 到 Self-RAG](/posts/ai/2026-09-30-nthu-nlp-rag-qa-advanced)｜下一篇 [RAG 助教課 1/2＋HW4](/posts/ai/2026-09-30-nthu-nlp-rag-lab-hw4)｜[系列總覽](/posts/ai/2026-09-30-nthu-nlp-kao-course-guide)
 
+```youtube
+url: https://www.youtube.com/watch?v=xGwQYvya_Ag
+title: W12 週四錄影（Fall 2025）
+```
+
 ## 為什麼要用 API
 
 投影片第 3 頁給兩個理由，都很直接：
@@ -132,11 +137,6 @@ Gemini 那段示範得最完整：
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=xGwQYvya_Ag
-title: W12 週四錄影（Fall 2025）
-```
 
 原始影片：[W12 週四錄影（Fall 2025）](https://www.youtube.com/watch?v=xGwQYvya_Ag)
 

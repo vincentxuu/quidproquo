@@ -32,6 +32,16 @@ Official sources: slides 1–41 of the [Methods and metrics deck](https://web.st
 
 Datasets, data organization, and model comparison make up the second half of the slides and are left for the [next post](/posts/ai/2026-09-29-cs224u-datasets-model-evaluation-en).
 
+```youtube
+url: https://www.youtube.com/watch?v=ORg6bZ3d1Rc
+title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=mbL4uUNtZwY
+title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023
+```
+
 ## Why an NLU course spends a unit on metrics
 
 The previous two posts ([Analysis Methods I](/posts/ai/2026-09-29-cs224u-analysis-probing-attribution-en) and [II](/posts/ai/2026-09-29-cs224u-causal-abstraction-iit-das-en)) dealt with what a model does internally. This one steps back to a more basic question: what does the number you base your conclusion on actually measure?
@@ -192,16 +202,6 @@ Series navigation: previous, [Analysis Methods II: causal abstraction, IIT, and 
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=ORg6bZ3d1Rc
-title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=mbL4uUNtZwY
-title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023](https://www.youtube.com/watch?v=ORg6bZ3d1Rc), [Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023](https://www.youtube.com/watch?v=mbL4uUNtZwY)
 

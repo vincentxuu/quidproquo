@@ -38,6 +38,11 @@ This lecture answers one question: **how do we tune θ so that the ODE endpoint 
 
 Keep the time direction in mind: in this course **t=0 is noise and t=1 is data**. Much of the diffusion literature uses the reverse, so be careful when you compare with other material.
 
+```youtube
+url: https://www.youtube.com/watch?v=PNkMKWW8Khw
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 02: Flow Matching (2026)
+```
+
 ## One table for the whole lecture
 
 Slides 2 organizes the lecture as a 2×3 "Flow Matching Matrix". The top row is "conditional", meaning a **single data point**. The bottom row is "marginal", meaning **the whole data distribution**.
@@ -260,11 +265,6 @@ Series navigation: previous, [Lab 1: Simulating ODEs and SDEs](/posts/ai/2026-09
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=PNkMKWW8Khw
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 02: Flow Matching (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 02: Flow Matching (2026)](https://www.youtube.com/watch?v=PNkMKWW8Khw)
 

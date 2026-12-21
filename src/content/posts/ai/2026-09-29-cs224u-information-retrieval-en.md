@@ -40,6 +40,16 @@ Homework 1 was classification: you get a sentence and label its sentiment. Homew
 
 This post answers one question: **why does a natural language understanding course spend a whole unit on search-engine technology?**
 
+```youtube
+url: https://www.youtube.com/watch?v=enRb6fp5_hw
+title: Stanford XCS224U: NLU I Information Retrieval, Part 1: Guiding Ideas I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=9YCb-IxtbFQ
+title: Stanford XCS224U: NLU I Information Retrieval, Part 3: IR metrics I Spring 2023
+```
+
 ## Why an NLU course covers retrieval
 
 The first section of the slides, "Guiding ideas," gives two reasons that point in opposite directions.
@@ -197,16 +207,6 @@ One thing to do tonight: pick any search feature you use (an internal document s
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=enRb6fp5_hw
-title: Stanford XCS224U: NLU I Information Retrieval, Part 1: Guiding Ideas I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=9YCb-IxtbFQ
-title: Stanford XCS224U: NLU I Information Retrieval, Part 3: IR metrics I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I Information Retrieval, Part 1: Guiding Ideas I Spring 2023](https://www.youtube.com/watch?v=enRb6fp5_hw), [Stanford XCS224U: NLU I Information Retrieval, Part 3: IR metrics I Spring 2023](https://www.youtube.com/watch?v=9YCb-IxtbFQ)
 

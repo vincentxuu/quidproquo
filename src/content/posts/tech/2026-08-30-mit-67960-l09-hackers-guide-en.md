@@ -26,6 +26,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=DC2Hw9DiLCg
+title: MIT 6.7960 Fall 2024 — Lec 09. Hacker's Guide to Deep Learning
+```
+
 ## What gap this lecture fills
 
 Earlier lectures covered architectures, optimization, and regularization — all "correct knowledge", but none told you **what to do when the loss refuses to move for three days**. Lecture 9 is that "survival manual for practice".
@@ -98,11 +103,6 @@ The value of this lecture is not any single trick but **establishing a controlla
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=DC2Hw9DiLCg
-title: MIT 6.7960 Fall 2024 — Lec 09. Hacker's Guide to Deep Learning
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 09. Hacker's Guide to Deep Learning](https://www.youtube.com/watch?v=DC2Hw9DiLCg)
 

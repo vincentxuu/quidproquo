@@ -20,6 +20,11 @@ series:
 
 This article covers CMU 11-785 Spring 2026 **Lecture 8: Training VI: Optimizers and Regularization**. Its primary evidence is the [official slide deck](https://deeplearning.cs.cmu.edu/S26/documents/slides/lec8.optimizersandregularizers.pdf) and [official YouTube recording](https://youtu.be/4bxoPcAk1t0). It reconstructs only what those materials support and does not invent classroom dialogue or unpublished remarks.
 
+```youtube
+url: https://www.youtube.com/watch?v=4bxoPcAk1t0
+title: Lecture 8 official YouTube recording
+```
+
 ## What this lecture addresses
 
 The lecture centers on the choice of divergence (loss), BatchNorm, dropout and other regularization methods, and training tricks such as early stopping, gradient clipping and data augmentation; optimizers such as AdaGrad and Adam are not covered in this recording. Keep three things separate while reading: the model or algorithm's definition, the objective it optimizes, and the actual computational flow. The first determines the allowed function family, the second states what training prefers, and the third controls memory, speed, and numerical stability.
@@ -51,11 +56,6 @@ Close the slides and write the lecture's input, output, objective, and one failu
 ## Course video sources
 
 Recording links have been checked against the official course page for the edition used by this article.
-
-```youtube
-url: https://www.youtube.com/watch?v=4bxoPcAk1t0
-title: Lecture 8 official YouTube recording
-```
 
 Original videos: [Lecture 8 official YouTube recording](https://www.youtube.com/watch?v=4bxoPcAk1t0)
 

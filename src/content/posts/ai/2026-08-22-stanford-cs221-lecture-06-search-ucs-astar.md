@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。
 
+```youtube
+url: https://www.youtube.com/watch?v=4Iu4KPVbnAY
+title: Stanford CS221 | Autumn 2025 | Lecture 6: Search II
+```
+
 ## 先回顧：搜尋在解什麼問題
 
 上一講的起點是：複雜問題需要搜尋，也就是找出一串可執行的行動。搜尋問題要形式化成 state、successors、start state 與 end state；source 的十地點旅行例子正是先取起點、列 successors，再檢查終點。
@@ -108,11 +113,6 @@ UCS 以 increasing past cost 探索，透過 priority queue、frontier update、
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 6 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 6 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=4Iu4KPVbnAY
-title: Stanford CS221 | Autumn 2025 | Lecture 6: Search II
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 6: Search II](https://www.youtube.com/watch?v=4Iu4KPVbnAY)
 

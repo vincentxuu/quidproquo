@@ -42,6 +42,16 @@ glossary:
 
 投影片先界定範圍：「評估」可以指**輸出品質**（有沒有照指示、連貫、正確），也可以指**系統表現**（延遲、價格、可靠度）。這一講只談前者。
 
+```youtube
+url: https://www.youtube.com/watch?v=8fNP4N46RRo
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=uoSynlTDyMs
+title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation
+```
+
 ## 人工評分：最接近真相，但有三個問題
 
 人工評分被投影片稱為「closest to truth」，但它有三個限制：
@@ -311,16 +321,6 @@ k 越大，pass^k 越低、pass@k 越高。兩個數字可以差很遠。
 ## 課程影片來源
 
 第一支取自 Stanford Online 的 CME295 Autumn 2025 官方播放清單（第 8 講），2026-10-10 已即時對照講次標題與影片 ID，相符；第二支是官方 2026 課表第 7 講「LLM evaluation」所列的 Autumn 2026 錄影，2026-11-23 即時對照課表連結，相符。
-
-```youtube
-url: https://www.youtube.com/watch?v=8fNP4N46RRo
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=uoSynlTDyMs
-title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation
-```
 
 原始影片：[Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation](https://www.youtube.com/watch?v=8fNP4N46RRo)、[Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation](https://www.youtube.com/watch?v=uoSynlTDyMs)
 

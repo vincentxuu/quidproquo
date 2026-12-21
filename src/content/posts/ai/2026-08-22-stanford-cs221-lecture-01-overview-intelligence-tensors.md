@@ -19,6 +19,11 @@ draft: false
 
 本篇對應 **Stanford CS221, Autumn 2025, Lecture 1**，由 Percy Liang 主講，日期標示為 2025-09-22。閱讀範圍只包括三份公開 executable artifacts：`welcome.py`、`history.py`、`tensors.py`。課程入口在[官方網站](https://stanford-cs221.github.io/autumn2025/)，本講 trace 入口是 [welcome, history, tensors](https://stanford-cs221.github.io/autumn2025-lectures/?trace=welcome)。下文不把 Canvas-only 的課堂互動當證據，也不補寫來源沒有提供的結論。
 
+```youtube
+url: https://www.youtube.com/watch?v=yaLEGZuIIgE
+title: Stanford CS221 | Autumn 2025 | Lecture 1: Course Overview and AI Foundations
+```
+
 ## 這一講的 agenda
 
 這個順序先定義 agent 的問題，再看歷史上的表示與演算法，最後用 tensor 操作檢查 shape、狀態和成本；CS221 先問如何表示，再問如何 inference 或 learning。
@@ -128,11 +133,6 @@ Reduction 也可命名：`x.sum(dim=-1)` 等同 `reduce(x, "... hidden -> ...", 
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 1 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 1 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=yaLEGZuIIgE
-title: Stanford CS221 | Autumn 2025 | Lecture 1: Course Overview and AI Foundations
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 1: Course Overview and AI Foundations](https://www.youtube.com/watch?v=yaLEGZuIIgE)
 

@@ -38,6 +38,16 @@ Assigned reading (Bishop, [Deep Learning: Foundations and Concepts](https://www.
 | Lec 19 | 7.2.5 NN initialization; 7.4 through 7.4.2 (data normalization, batch norm); Chapter 10 through 10.2.8, plus 10.3.2 (CNNs) |
 | Lec 20 | 9.1.2 no free lunch; 9.3.1 early stopping; 9.3.2 double descent |
 
+```youtube
+url: https://www.youtube.com/watch?v=-4PpBUsB_S4
+title: Lecture 19 video
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=4LrCyN7URuY
+title: Lecture 20 video
+```
+
 ## Lec 19, first part: finishing backprop
 
 Lec 19 opens by repeating Lec 18's cost comparison: finite differences cost O(NL²) per step, quadratic in the number of parameters L, and symbolic differentiation suffers from "expression swell" (Bishop 8.1.4). Then it describes the shift from backprop to automatic differentiation:
@@ -153,16 +163,6 @@ Both problems in Discussion 9 are reused from Fall 2025 discussions (labeled F25
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=-4PpBUsB_S4
-title: Lecture 19 video
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=4LrCyN7URuY
-title: Lecture 20 video
-```
 
 Original videos: [Lecture 19 video](https://www.youtube.com/watch?v=-4PpBUsB_S4)、[Lecture 20 video](https://www.youtube.com/watch?v=4LrCyN7URuY)
 

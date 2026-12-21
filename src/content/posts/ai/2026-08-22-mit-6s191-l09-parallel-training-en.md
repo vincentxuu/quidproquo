@@ -19,6 +19,11 @@ draft: false
 
 Lecture 9 of [MIT 6.S191 2026](https://introtodeeplearning.com/) is **Massively Parallel Training: Memory and Communication Set the Boundary**. It Starts with GPU memory pressure and moves through checkpointing, offloading, ZeRO, FSDP, and multiple forms of parallelism. This note uses only the official 2026 slides and video; it does not mix in similarly named material from 2025.
 
+```youtube
+url: https://www.youtube.com/watch?v=UZZD9d9YqnQ
+title: MIT 6.S191: Secrets of Massively Parallel Training
+```
+
 ## What to take away
 
 - Estimate parameters, gradients, optimizer states, and activations separately
@@ -46,11 +51,6 @@ Make a four-column memory budget for a model, then choose checkpointing, shardin
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=UZZD9d9YqnQ
-title: MIT 6.S191: Secrets of Massively Parallel Training
-```
 
 Original videos: [MIT 6.S191: Secrets of Massively Parallel Training](https://www.youtube.com/watch?v=UZZD9d9YqnQ)
 

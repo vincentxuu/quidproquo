@@ -21,6 +21,11 @@ draft: false
 
 存取分級是 **A3 減評分**：投影片與 Colab 公開，照著做得出實驗結果；但**測驗題目本身**在 NTU COOL 上，需要台大帳號，hw6.pdf 只寫了題數與配分，沒有印出題目。
 
+```youtube
+url: https://www.youtube.com/watch?v=AR1bNACLOAU
+title: HW6 說明影片（YouTube）
+```
+
 ## 先備：本學期沒有講 Model Editing
 
 HW6 跟本學期任何一講都沒有一對一關係。hw6.pdf 沒有指定先備影片，不過 2025 年同一門課的課程頁有一講[「人工智慧的微創手術 — 淺談 Model Editing」](https://youtu.be/9HPsz7F0mJg)（[edit.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2025-course-data/edit.pdf)）；那學期的作業表上也有一份 HW8 Model Editing。本文建議先看那一講當背景（這是本文的建議，不是官方指定）。Colab 下載的資料檔還叫 `HW8_data.json`，可見這份作業是從 2025 年的版本沿用過來的。
@@ -126,11 +131,6 @@ hw6.pdf 有兩處看得出是沿用舊版：single editing 的兩頁寫「report
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=AR1bNACLOAU
-title: HW6 說明影片（YouTube）
-```
 
 原始影片：[HW6 說明影片（YouTube）](https://www.youtube.com/watch?v=AR1bNACLOAU)
 

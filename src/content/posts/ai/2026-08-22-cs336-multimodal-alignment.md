@@ -21,6 +21,11 @@ draft: false
 
 Transformer 接收 token。文字需要 tokenizer，影像與影片也必須轉成一串可處理的 units。理解任務偏好保存高階語意，生成任務卻需要顏色、紋理與空間細節；同一套 representation 很難同時最佳。
 
+```youtube
+url: https://www.youtube.com/watch?v=26FtD08ZpOU
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 17: Alignment - Multimodality
+```
+
 ## CLIP 用對比學習取得語意
 
 CLIP 收集 image-text pairs，分別以 image encoder 與 text encoder 產生 embeddings。在一個 batch 內，每張影像應接近自己的 caption，遠離其他 captions；文字到影像方向也同樣計算。大量 noisy pairs 因此能提供 supervision，不需逐張人工分類。
@@ -66,11 +71,6 @@ Image tokens 通常比 text tokens entropy 高，也可能造成 norm growth 與
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 17（Alignment: Multimodality，講者 Percy 開場說原訂講 RL、改講多模態）。字幕涵蓋 CLIP（contrastive）、ViT／patch、LLaVA（projector、freeze）、any-res 切 tile、Qwen-VL（動態解析度、mRoPE、DeepStack）、Chameleon、VQ 離散 token 與 diffusion。字幕未見 SigLIP 一詞（正文把 SigLIP 當 CLIP 後續做法介紹，未宣稱影片講過），逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=26FtD08ZpOU
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 17: Alignment - Multimodality
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 17: Alignment - Multimodality](https://www.youtube.com/watch?v=26FtD08ZpOU)
 

@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：PyTorch 可執行示例公開；實際課堂錄影另見官方播放清單。
 
+```youtube
+url: https://www.youtube.com/watch?v=89NND-Ca0yY
+title: Stanford CS221 | Autumn 2025 | Lecture 4: Learning III
+```
+
 ## 這一講的路線
 
 官方可執行檔案的入口是 `main()`：先回顧 NumPy、手寫計算圖與 PyTorch，再依序走過非線性動機、線性 MLP、多層感知器、深網、殘差、layer normalization、初始化和 optimizer。順序是先說清楚值如何沿圖計算，再處理深度帶來的訓練穩定性問題。
@@ -76,11 +81,6 @@ PyTorch 已提供 `nn.Linear`、`nn.CrossEntropyLoss` 和 `torch.optim.SGD`。�
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 4 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 4 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=89NND-Ca0yY
-title: Stanford CS221 | Autumn 2025 | Lecture 4: Learning III
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 4: Learning III](https://www.youtube.com/watch?v=89NND-Ca0yY)
 

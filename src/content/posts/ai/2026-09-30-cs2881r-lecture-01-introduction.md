@@ -36,6 +36,11 @@ glossary:
 
 [CS 2881R](https://boazbk.github.io/mltheoryseminar/fall2025/) 第一講（2025-09-04）的處理方式，是讓學生課前先讀立場相反的兩篇文章，再讀一篇量測方法，然後在課堂上把定義一個個拆開。這篇依序整理這三塊：課前讀什麼、Boaz 講了什麼、學生實驗做了什麼。
 
+```youtube
+url: https://www.youtube.com/watch?v=-NCiWaRS6So
+title: CS2881R Fall 2025 L1: Introduction
+```
+
 ## 這一講的材料
 
 | 材料 | 狀態 |
@@ -162,11 +167,6 @@ glossary:
 ## 課程影片來源
 
 已由 Fall 2025 官方課表核對本文對應講次的公開 YouTube 錄影。
-
-```youtube
-url: https://www.youtube.com/watch?v=-NCiWaRS6So
-title: CS2881R Fall 2025 L1: Introduction
-```
 
 原始影片：[CS2881R Fall 2025 L1: Introduction](https://www.youtube.com/watch?v=-NCiWaRS6So)
 

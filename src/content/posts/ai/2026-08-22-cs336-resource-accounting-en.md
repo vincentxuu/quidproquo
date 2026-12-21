@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 2: PyTorch (einops), resource accou
 
 Lecture 1 places efficiency at the center of the course; Lecture 2 immediately asks you to calculate it. The questions are no longer “is this model large?” but: how much computation does a 70B model require? What is the largest AdamW model that fits on eight H100s? Is an operation limited by compute or memory bandwidth?
 
+```youtube
+url: https://www.youtube.com/watch?v=kuYAsz7zspQ
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)
+```
+
 ## Everything eventually becomes a tensor
 
 Data, parameters, gradients, activations, and optimizer states all live in tensors. A memory estimate needs two quantities: the number of elements and the bytes per element. fp32 uses four bytes; fp16 and bf16 use two. bf16 retains roughly the dynamic range of fp32 at lower precision, so deep-learning systems often store parameters, activations, and gradients in bf16 while retaining optimizer state in fp32.
@@ -84,11 +89,6 @@ This lecture has a Spring 2026 schedule entry and a complete executable artifact
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 2 (PyTorch (einops), Percy). The captions cover einops/einsum, bf16/fp32, H100, AdamW, arithmetic intensity and roofline, MFU, the backward-is-about-twice-forward and 6 x parameters x tokens estimates, gradient accumulation and checkpointing. Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=kuYAsz7zspQ
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)](https://www.youtube.com/watch?v=kuYAsz7zspQ)
 

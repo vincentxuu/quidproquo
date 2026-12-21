@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 14**, listed on the o
 
 > Material gap: the official course page, lectures repository, and executable lecture artifact are public; Canvas recordings, classroom whiteboard interactions, assignment solutions, and hidden tests are not part of this public source. I do not fill those gaps with another year's lecture notes.
 
+```youtube
+url: https://www.youtube.com/watch?v=4d9V6Sxa6gU
+title: Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning
+```
+
 ## Put the Bayesian network back in context
 
 The lecture does not begin with EM. It first reviews what is being learned. Given random variables (X=(X_1,\ldots,X_n)), define a directed acyclic graph and a local conditional distribution for every node:
@@ -127,11 +132,6 @@ The same checklist also marks the limits supported by this material. Fully obser
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 14, the same term and lecture number this article follows. It matches item 14 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=4d9V6Sxa6gU
-title: Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning](https://www.youtube.com/watch?v=4d9V6Sxa6gU)
 

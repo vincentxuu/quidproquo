@@ -30,6 +30,11 @@ glossary:
 
 用到的官方材料：講義 [harness.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/harness.pdf)（63 頁，另有 [pptx](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/harness.pptx)），影片 [Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導](https://youtu.be/R6fZR_9kmIw)。存取等級是 **A3**：投影片與錄影都公開，本講沒有對應的測驗或排行榜。
 
+```youtube
+url: https://www.youtube.com/watch?v=R6fZR_9kmIw
+title: 影片：Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導
+```
+
 ## 場景：一個會自己捏造檔案的小模型
 
 投影片第 2–4 頁的示範很具體。任務是修好 `parser.py` 裡的 `extract_emails`，讓它能抓到 `test-user@domain.com` 這種帶 `-` 或 `_` 的地址，並讓 `verify.py` 的測試通過。system prompt 只說：你可以寫 bash 或 python code block，系統會執行並回傳結果，完成就輸出 DONE。
@@ -142,11 +147,6 @@ gemma-4-E2B-it 的反應是：「沒有提供 parser.py……我自己寫一個�
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=R6fZR_9kmIw
-title: 影片：Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導
-```
 
 原始影片：[影片：Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導](https://www.youtube.com/watch?v=R6fZR_9kmIw)
 

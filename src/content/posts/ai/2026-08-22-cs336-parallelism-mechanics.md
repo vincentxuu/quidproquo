@@ -21,6 +21,11 @@ draft: false
 
 單張 GPU 的 optimization 到這裡結束。模型、optimizer state 或 batch 再大，就必須跨 devices。第七講刻意不用高階 wrapper 遮住細節，而是從 collective operations 組出三種基本平行化。
 
+```youtube
+url: https://www.youtube.com/watch?v=SzpOcwdIL0Y
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 7: Parallelism
+```
+
 ## 通訊有明確的距離階層
 
 同一 GPU 內的 registers、shared memory 與 HBM 最快；同一節點的 GPUs 可經 NVLink/NVSwitch；跨節點走 InfiniBand 或 Ethernet，頻寬更低、延遲更高。RDMA 讓裝置直接讀寫遠端記憶體，避免 CPU 與 kernel network stack 的額外複製。
@@ -68,11 +73,6 @@ Data parallel 沿 batch 切、tensor parallel 沿 width 切、pipeline parallel 
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 7（Parallelism，講者 Percy）。字幕涵蓋 all-reduce、reduce-scatter、all-gather、broadcast、NCCL、NVLink、InfiniBand、data／tensor／pipeline parallel。此前已更正的 Lecture 7／8 對調，與字幕開場（Lecture 8 稱「last lecture Percy covered…mechanics」）相符。逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=SzpOcwdIL0Y
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 7: Parallelism
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 7: Parallelism](https://www.youtube.com/watch?v=SzpOcwdIL0Y)
 

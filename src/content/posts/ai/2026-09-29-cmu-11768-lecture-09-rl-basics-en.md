@@ -35,6 +35,11 @@ This post is based on the [recording](https://www.youtube.com/watch?v=paAcPaaYZG
 
 I follow the lecture's order and keep all the math in collapsible sections. If you only want the intuition, you can skip every "Mechanism" block and still follow along.
 
+```youtube
+url: https://www.youtube.com/watch?v=paAcPaaYZGM
+title: CMU AI Agents 2026: 9. Reinforcement Learning Basics
+```
+
 ## The setup: guess a number between 1 and 16
 
 One example runs through the entire lecture. The environment hides an integer from 1 to 16 and the agent gets four guesses. After a wrong guess the environment replies "higher" or "lower." A correct guess ends the episode with reward 1; running out of guesses gives reward 0.
@@ -368,11 +373,6 @@ Further reading on this site (the same algorithms from other angles; not a subst
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 9, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=paAcPaaYZGM
-title: CMU AI Agents 2026: 9. Reinforcement Learning Basics
-```
 
 Original videos: [CMU AI Agents 2026: 9. Reinforcement Learning Basics](https://www.youtube.com/watch?v=paAcPaaYZGM)
 

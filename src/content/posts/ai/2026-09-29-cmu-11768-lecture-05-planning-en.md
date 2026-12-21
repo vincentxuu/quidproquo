@@ -31,6 +31,11 @@ Lecture 5 of [CMU 11-768 AI Agents](https://www.cmu-agents.com/) (September 8, 2
 
 Slides are on the [course site](https://www.cmu-agents.com/slides/lecture-05-planning.pdf) and the recording is on [YouTube](https://www.youtube.com/watch?v=S8v-dR4s29M&list=PLSN0qpDfUvTM&index=5).
 
+```youtube
+url: https://www.youtube.com/watch?v=S8v-dR4s29M
+title: CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi-Agent Coordination
+```
+
 ## Opening case: buying the lab a GPU workstation
 
 Fried opens with a task his group actually ran into a few weeks earlier: compare workstation configurations and prices across vendors, check compatibility against the cluster requirements on the internal wiki, and file a purchase requisition.
@@ -335,11 +340,6 @@ Four open problems:
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 5, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=S8v-dR4s29M
-title: CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi-Agent Coordination
-```
 
 Original videos: [CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi-Agent Coordination](https://www.youtube.com/watch?v=S8v-dR4s29M)
 

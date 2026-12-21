@@ -35,6 +35,11 @@ glossary:
 
 A deep research agent takes a research question that needs many searches and synthesis across many documents, then plans, searches, reflects, searches again, and finally hands back a long answer with citations. The slides split the lecture into three parts: **evaluation** (benchmarks, rubrics, citation support), **modeling** (learning to search and synthesize), and **retrieval** (finding evidence for the agent's next step). This post follows the same order.
 
+```youtube
+url: https://www.youtube.com/watch?v=nKUBrXFQBUM
+title: CMU AI Agents 2026: 10. Deep Research
+```
+
 ## One search versus many
 
 The lecture opens with a contrast. "What is Akari Asai's office number at CMU?" takes one search of the faculty page. "Can AI agents synthesize scientific literature as well as human experts?" does not, and the slides break the agent's work on it into four steps:
@@ -328,11 +333,6 @@ Related posts on this site to read alongside the lecture:
 ## Course video sources
 
 Checked the public recording of CMU 11-768 Fall 2026 Lecture 10 (speaker: Akari Asai); it is published on instructor Graham Neubig's channel, and the title and description match this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=nKUBrXFQBUM
-title: CMU AI Agents 2026: 10. Deep Research
-```
 
 Original video: [CMU AI Agents 2026: 10. Deep Research](https://www.youtube.com/watch?v=nKUBrXFQBUM)
 

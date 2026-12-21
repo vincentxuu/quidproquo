@@ -35,6 +35,16 @@ Read the lectures along this line and they stop feeling like a pile of unrelated
 | Discussion 2 | Week 3 | [Worksheet](https://drive.google.com/file/d/1MZs3r4ZOMhKUTAXjvLU9lxeCvGCUq1ND/view?usp=drive_link) / [Solutions](https://drive.google.com/file/d/1rGh1__n8Q7q9ScAJvSQWFsygwwsChh5V/view?usp=drive_link) / [Walkthrough](https://www.youtube.com/watch?v=Mf4deCkjUkQ&list=PL-ysCubq-Sa9uYDjsrzfmPCLLbjfOKVPd&index=3) | — |
 | Discussion 3 | Week 4 | [Worksheet](https://drive.google.com/file/d/1PAxeqyZj4QAEW4tc7MBPKhhjMcz0rBoZ/view?usp=drive_link) / [Solutions](https://drive.google.com/file/d/11YV3yrkNRU5VclX8xDaAM5xX__gHMiK8/view?usp=drive_link) / [Walkthrough](https://www.youtube.com/playlist?list=PL-ysCubq-Sa-bRfFhYJkcJ-TDF3oTAWQj) | — |
 
+```youtube
+url: https://www.youtube.com/watch?v=STdR9OyulZE
+title: Lecture 4 recording: Clustering, Probability Review
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=kU7a1K3PX10
+title: Lecture 5 recording: Intro to Maximum Likelihood Estimation, Multivariate Gaussians, Mixture of Gaussians
+```
+
 ## Lec 4, first half: K-means clustering
 
 Lecture 4 sets unsupervised learning next to supervised learning. Supervised data comes as (xᵢ, yᵢ) pairs, while unsupervised data has only xᵢ. The slides list five unsupervised tasks: clustering, dimensionality reduction, representation learning, generative modeling and density estimation. The clustering examples include geyser eruption patterns, customer segments, disease subtypes, cell types in single-cell data and ancestry groups in genetic data.
@@ -173,16 +183,6 @@ The MLE problem in Discussion 3 is the most important exercise in these four lec
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=STdR9OyulZE
-title: Lecture 4 recording: Clustering, Probability Review
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=kU7a1K3PX10
-title: Lecture 5 recording: Intro to Maximum Likelihood Estimation, Multivariate Gaussians, Mixture of Gaussians
-```
 
 Original videos: [Lecture 4 recording: Clustering, Probability Review](https://www.youtube.com/watch?v=STdR9OyulZE)、[Lecture 5 recording: Intro to Maximum Likelihood Estimation, Multivariate Gaussians, Mixture of Gaussians](https://www.youtube.com/watch?v=kU7a1K3PX10)
 

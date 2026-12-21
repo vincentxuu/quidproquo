@@ -21,6 +21,11 @@ This article follows the executable artifact's order: it reviews linear regressi
 
 > Public-material gap: the source explicitly links an Autumn 2023 linear-classification module; course, artifact, repository, and playlist links are below. The source gives sentiment classification as a task example, but provides neither hidden sentiment-assignment tests nor solutions, so they are not reconstructed here.
 
+```youtube
+url: https://www.youtube.com/watch?v=Mbe5ICIUw5Q
+title: Stanford CS221 | Autumn 2025 | Lecture 3: Learning II
+```
+
 ## From linear regression to linear classification
 
 The previous unit's prediction task was regression: an input maps to a real number, using linear functions as the hypothesis class. This unit changes the output to a discrete choice: one class or label among K choices, using thresholded linear functions. It keeps the same three learning questions: which predictors are possible, how good is one, and how can we compute the best parameters?
@@ -110,11 +115,6 @@ For a bag-of-words representation, represent each token as a one-hot vector and 
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 3, the same term and lecture number this article follows. It matches item 3 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=Mbe5ICIUw5Q
-title: Stanford CS221 | Autumn 2025 | Lecture 3: Learning II
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 3: Learning II](https://www.youtube.com/watch?v=Mbe5ICIUw5Q)
 

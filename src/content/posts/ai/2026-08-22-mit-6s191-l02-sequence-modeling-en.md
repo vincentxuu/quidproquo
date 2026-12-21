@@ -19,6 +19,11 @@ draft: false
 
 Lecture 2 of [MIT 6.S191 2026](https://introtodeeplearning.com/) is **Sequence Modeling: From RNNs to Attention**. It Addresses data where order changes meaning—text, audio, and time series—and connects directly to music generation in Lab 1. This note uses only the official 2026 slides and video; it does not mix in similarly named material from 2025.
 
+```youtube
+url: https://www.youtube.com/watch?v=d02VkQ9MP44
+title: MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention
+```
+
 ## What to take away
 
 - Understand how recurrent state carries the past forward
@@ -46,11 +51,6 @@ Take a short ABC score and manually form input/next-character pairs before openi
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=d02VkQ9MP44
-title: MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention
-```
 
 Original videos: [MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention](https://www.youtube.com/watch?v=d02VkQ9MP44)
 

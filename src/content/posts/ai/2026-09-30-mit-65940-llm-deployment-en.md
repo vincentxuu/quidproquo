@@ -41,6 +41,11 @@ glossary:
 
 **Fall 2026 status**: the [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) renames Lecture 13 (October 27) to "LLM Quantization and Deployment". As of 2026-09-30 its slides and recording aren't up, so the content can't be compared yet.
 
+```youtube
+url: https://www.youtube.com/watch?v=sTz2tXG1T0c
+title: EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940, Fall 2024)
+```
+
 ## What this lecture is solving
 
 [Lecture 12](/posts/ai/2026-09-30-mit-65940-transformer-llm-primer-en) left one fact on the table: an LLM generates one token at a time, and every token requires reading all of the model's weights from memory. This lecture organizes the ways to make that faster and cheaper into three paths. The Lecture Plan on page 2 is the map:
@@ -211,11 +216,6 @@ Put side by side, one thread runs through everything: **look at the activations*
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=sTz2tXG1T0c
-title: EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=sTz2tXG1T0c)
 

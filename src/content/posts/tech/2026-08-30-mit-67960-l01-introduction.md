@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=6FkRvTtUc-o
+title: MIT 6.7960 Fall 2024 — Lec 01. Introduction to Deep Learning
+```
+
 ## 一、deep learning 為什麼在 2010 年代後爆發
 
 LeCun、Bengio、Hinton 2015 在 *Nature* 的綜述把這件事講得很清楚：**三股力量同時到位**。
@@ -98,11 +103,6 @@ print("env OK, params:", sum(p.numel() for p in model.parameters()))
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=6FkRvTtUc-o
-title: MIT 6.7960 Fall 2024 — Lec 01. Introduction to Deep Learning
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 01. Introduction to Deep Learning](https://www.youtube.com/watch?v=6FkRvTtUc-o)
 

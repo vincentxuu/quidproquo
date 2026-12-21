@@ -27,6 +27,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=IiHknRHA-Gk
+title: MIT 6.7960 Fall 2024 — Lec 10. Architectures: Memory
+```
+
 ## Why sequences need "memory"
 
 Earlier architectures (MLP, CNN) process each input independently, with no notion of "time". But speech, text, and sensor streams are data whose meaning at step t heavily depends on prior context. To model such dependency the network needs a **state that persists across time**.
@@ -104,11 +109,6 @@ To isolate repeated multiplication, this invented example uses linear scalar h_t
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=IiHknRHA-Gk
-title: MIT 6.7960 Fall 2024 — Lec 10. Architectures: Memory
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 10. Architectures: Memory](https://www.youtube.com/watch?v=IiHknRHA-Gk)
 

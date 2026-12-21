@@ -19,6 +19,16 @@ series:
 
 The [official schedule](https://rail.eecs.berkeley.edu/deeprlcourse/) assigns L11–18 to Variational Inference, VI in RL, Control as Inference, LLM RL, two lectures on Model-Based RL, and two on Offline RL. Together they ask what signal an agent can trust when data, models, and objectives are incomplete.
 
+```youtube
+url: https://www.youtube.com/watch?v=62V4ailxwEs
+title: CS 185/285 (Spring 2026): Lecture 11, Variational Inference
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=u2Ug046R0xk
+title: CS 185/285 (Spring 2026): Lecture 17, Offline Reinforcement Learning
+```
+
 ## L11–14: control as inference
 
 L11–13 establish latent-variable and variational-inference machinery, then express optimality as a probabilistic event. Reward, trajectory distributions, and entropy enter one language. Section 6 supports the derivation; Section 7 connects IRL and LLM RL.
@@ -44,16 +54,6 @@ See the [series overview's access boundary](/posts/learning/2026-08-22-berkeley-
 ## Course video sources
 
 Checked live on 2026-10-10: the instructor published the Spring 2026 lecture recordings on the RAIL YouTube channel (playlist “CS 185/285: Deep Reinforcement Learning (Spring 2026)”, 27 videos, public since 2026-08-15). Lecture numbers match the official slide list, so these recordings correspond to the lectures this post covers. The course syllabus still says recordings are on bCourses, but you do not need it to watch these; when rechecked on 2026-12-06, the course home page linked straight to this Spring 2026 playlist. Two of the lectures are embedded here; the rest are in the playlist.
-
-```youtube
-url: https://www.youtube.com/watch?v=62V4ailxwEs
-title: CS 185/285 (Spring 2026): Lecture 11, Variational Inference
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=u2Ug046R0xk
-title: CS 185/285 (Spring 2026): Lecture 17, Offline Reinforcement Learning
-```
 
 Original videos: [CS 185/285 (Spring 2026): Lecture 11, Variational Inference](https://www.youtube.com/watch?v=62V4ailxwEs)、[CS 185/285 (Spring 2026): Lecture 17, Offline Reinforcement Learning](https://www.youtube.com/watch?v=u2Ug046R0xk)
 

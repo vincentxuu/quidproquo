@@ -27,6 +27,11 @@ The framework module of [CMU 11-768 AI Agents](https://www.cmu-agents.com/) has 
 
 If you're choosing a framework or writing your own harness, the interesting part isn't what the API looks like but why each part exists: **each design answers a problem a coding agent hit in real use.**
 
+```youtube
+url: https://www.youtube.com/watch?v=VAzZkT68h2Q
+title: CMU AI Agents 2026: 14. Lessons from Building OpenHands
+```
+
 ## Evolution: from code completion to automations that run daily
 
 The slides open with a demo of OpenHands' frontend (Agent Canvas: a conversation list, recurring PR reports, automations) and then go back through history.
@@ -200,11 +205,6 @@ Checked the public recording of CMU 11-768 Fall 2026 Lecture 14; it is published
 
 2026-10-28: Rechecked the official schedule and YouTube playlist — Lecture 14 OpenHands now has a recording (Graham Neubig, uploaded 2026-10-19), public and embeddable. This post is still written from the slides; the video serves as class review.
 >>>>>>> Stashed changes
-
-```youtube
-url: https://www.youtube.com/watch?v=VAzZkT68h2Q
-title: CMU AI Agents 2026: 14. Lessons from Building OpenHands
-```
 
 <<<<<<< Updated upstream
 Original video: [CMU AI Agents 2026: 14. Lessons from Building OpenHands](https://www.youtube.com/watch?v=VAzZkT68h2Q)

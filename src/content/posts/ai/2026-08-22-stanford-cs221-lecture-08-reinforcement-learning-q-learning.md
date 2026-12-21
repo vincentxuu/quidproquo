@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：本地對照的官方 artifact 覆蓋的是 MDP、tabular model-free 方法、SARSA 與 Q-learning。它沒有在這份檔案中提供 features 或 linear approximation 的實作，因此本文只標示缺口，不把其他講次的內容接進來。Canvas 課堂互動、作業解答與隱藏測資也不在公開材料裡。
 
+```youtube
+url: https://www.youtube.com/watch?v=34Hk2v2kwg4
+title: Stanford CS221 | Autumn 2025 | Lecture 8: Reinforcement Learning
+```
+
 ## TL;DR
 
 這一講的問題很具體：如果知道 MDP 的轉移機率與 reward，就能用 value iteration 找最佳策略；如果不知道，agent 就必須靠一次次互動取得資料。官方程式依序展示三種做法：先估計 MDP 再做 value iteration 的 model-based 方法、直接從完整 rollout 平均 Q 值的 model-free Monte Carlo，以及一邊走一邊 bootstrapping 的 SARSA 和 Q-learning。
@@ -129,11 +134,6 @@ SARSA 學的是目前 policy 的 `Q_π(s,a)`。最後一段問得更直接：如
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 8 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 8 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=34Hk2v2kwg4
-title: Stanford CS221 | Autumn 2025 | Lecture 8: Reinforcement Learning
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 8: Reinforcement Learning](https://www.youtube.com/watch?v=34Hk2v2kwg4)
 

@@ -38,6 +38,11 @@ This is part 9 of the [Reading MIT 6.5940](/posts/ai/2026-09-30-mit-65940-course
 
 Using the access grades from the [course map](/posts/learning/2026-08-21-global-ai-cs-course-map-en), Fall 2024 is **A3, enough for self-study**. **Fall 2026 comparison**: as of 2026-09-30, the [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) has released only L1–L6, and the Lecture 8 slide and video links are still empty. This post uses Fall 2024 only.
 
+```youtube
+url: https://www.youtube.com/watch?v=5ty12mNV4Sg
+title: EfficientML.ai Lecture 8 - Neural Architecture Search Part II (MIT 6.5940, Fall 2024)
+```
+
 ## Where the last lecture left off: how do you score a candidate?
 
 The [previous post](/posts/ai/2026-09-30-mit-65940-nas-search-space-strategy-en) covered two parts of NAS: the search space (the set of candidate architectures) and the search strategy (how to move through it). Slide 5 adds the third part, the **accuracy estimation strategy**: given an architecture, how do you estimate its accuracy? The spine of this lecture is that estimation keeps getting cheaper:
@@ -179,11 +184,6 @@ If you have one hour: watch the ProxylessNAS-to-OFA stretch of the video (slides
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=5ty12mNV4Sg
-title: EfficientML.ai Lecture 8 - Neural Architecture Search Part II (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 8 - Neural Architecture Search Part II (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=5ty12mNV4Sg)
 

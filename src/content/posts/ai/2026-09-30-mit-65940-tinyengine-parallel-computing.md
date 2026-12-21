@@ -40,6 +40,11 @@ glossary:
 
 這講的程式碼比前面多，但骨架很單純。前半段用**同一個矩陣乘法**，依序套上 loop 優化、SIMD、multithreading、CUDA，每一步都報加速倍數；後半段換成卷積，講四個 TinyEngine 會用到的推論技巧。第 2 頁的 Lecture Plan 就是這三段：Edge AI 與 MCU 的特性、平行運算技巧、推論最佳化。
 
+```youtube
+url: https://www.youtube.com/watch?v=wl1UEnIOVek
+title: EfficientML.ai Lecture 11 - TinyEngine (MIT 6.5940, Fall 2024)
+```
+
 ## MCU 到底小在哪
 
 第 5 頁把四種平台排成一張表。兩端對比最能說明問題：
@@ -152,11 +157,6 @@ for i in range(N):
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=wl1UEnIOVek
-title: EfficientML.ai Lecture 11 - TinyEngine (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 11 - TinyEngine (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=wl1UEnIOVek)
 

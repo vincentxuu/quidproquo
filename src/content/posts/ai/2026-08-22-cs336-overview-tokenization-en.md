@@ -21,6 +21,11 @@ This post covers Stanford **CS336 Spring 2026 Lecture 1: Overview, tokenization*
 
 The lecture does two things. First, it asks why anyone should build a language model from scratch when GPT, Claude, and Gemini are available through APIs. It then starts from raw bytes and implements a byte-level BPE tokenizer. These are two parts of the same argument: identify the abstractions that limit scaling, then open them up by building them.
 
+```youtube
+url: https://www.youtube.com/watch?v=JuoVZkPBiKk
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization
+```
+
 ## The course is not against abstraction; it warns that abstractions leak
 
 Liang lays out a timeline of researchers moving away from the underlying technology. Researchers once implemented and trained their own models, later downloaded BERT and fine-tuned it, and now prompt models through APIs. Higher abstractions increase productivity, but language-model abstractions remain leaky. Researchers who want to change the foundations cannot work exclusively through the topmost interface.
@@ -84,11 +89,6 @@ This lecture has a Spring 2026 schedule entry, a complete executable lecture, an
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 1 (Overview, Tokenization). The captions open with Percy introducing the teaching staff and cover the course motivation, the bitter lesson and efficiency, mechanics/mindset/intuitions, the history from BERT to API models, and byte-level BPE (256 byte values, merges). Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=JuoVZkPBiKk
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization](https://www.youtube.com/watch?v=JuoVZkPBiKk)
 

@@ -20,6 +20,11 @@ draft: false
 
 [CS188 Spring 2026](https://inst.eecs.berkeley.edu/~cs188/sp26/)最後三講分別處理 AI for Global Nuclear Monitoring、AI Safety 與 Further Thoughts。它們不是突然插入的新聞單元，而是在問：前面學到的 search、decision、uncertainty 與 learning，放進真實制度後還缺什麼？
 
+```youtube
+url: https://www.youtube.com/watch?v=H5AQ5s-n0ck
+title: CS188 Spring 2026 Lecture 26: AI for Global Nuclear Monitoring
+```
+
 ## 校外結業的標準
 
 沒有 Berkeley 成績單時，可以用一份可稽核的作品集取代模糊的「修完」。P1–P5 每個 project 留下四樣東西：問題模型、核心演算法、測試證據、一個失敗案例。P0 只負責確認環境，不必硬包成作品。
@@ -45,11 +50,6 @@ draft: false
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（[CS188 SP26] Live Lectures，28 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影在清單中（課表標為 Recording）。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=H5AQ5s-n0ck
-title: CS188 Spring 2026 Lecture 26: AI for Global Nuclear Monitoring
-```
 
 原始影片：[CS188 Spring 2026 Lecture 26: AI for Global Nuclear Monitoring](https://www.youtube.com/watch?v=H5AQ5s-n0ck)
 

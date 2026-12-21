@@ -19,6 +19,11 @@ draft: false
 
 [MIT 6.S191 2026](https://introtodeeplearning.com/) 第 1 講是 **深度學習的最小骨架**。從感知器、前向傳播、loss 到 gradient descent，建立後續九講共用的語言。這篇只依 2026 官方投影片與影片整理；不把 2025 的同名內容混進來。
 
+```youtube
+url: https://www.youtube.com/watch?v=II4giR4vOOo
+title: MIT Introduction to Deep Learning | 6.S191
+```
+
 ## 這一講要帶走什麼
 
 - 把單一神經元寫成加權和、bias 與非線性 activation
@@ -46,11 +51,6 @@ draft: false
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=II4giR4vOOo
-title: MIT Introduction to Deep Learning | 6.S191
-```
 
 原始影片：[MIT Introduction to Deep Learning | 6.S191](https://www.youtube.com/watch?v=II4giR4vOOo)
 

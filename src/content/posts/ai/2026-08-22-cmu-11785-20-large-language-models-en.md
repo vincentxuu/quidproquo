@@ -20,6 +20,11 @@ series:
 
 This article covers CMU 11-785 Spring 2026 **Lecture 20: Large Language Models**. Its primary evidence is the [official slide deck](https://deeplearning.cs.cmu.edu/S26/documents/slides/lec20.llm.pdf) and [official YouTube recording](https://youtu.be/z9IZlzs8hAM). It reconstructs only what those materials support and does not invent classroom dialogue or unpublished remarks.
 
+```youtube
+url: https://www.youtube.com/watch?v=z9IZlzs8hAM
+title: Lecture 20 official YouTube recording
+```
+
 ## What this lecture addresses
 
 The lecture centers on scaled autoregressive models, pre-training and scaling laws, and post-training (including improving the model from its own sampled answers and feedback). Keep three things separate while reading: the model or algorithm's definition, the objective it optimizes, and the actual computational flow. The first determines the allowed function family, the second states what training prefers, and the third controls memory, speed, and numerical stability.
@@ -51,11 +56,6 @@ Close the slides and write the lecture's input, output, objective, and one failu
 ## Course video sources
 
 Recording links have been checked against the official course page for the edition used by this article.
-
-```youtube
-url: https://www.youtube.com/watch?v=z9IZlzs8hAM
-title: Lecture 20 official YouTube recording
-```
 
 Original videos: [Lecture 20 official YouTube recording](https://www.youtube.com/watch?v=z9IZlzs8hAM)
 

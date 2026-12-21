@@ -36,6 +36,11 @@ glossary:
 
 存取等級：題目、範例程式、資料集都公開，屬於 **A3**；缺的是評分鏈，下面會說明。
 
+```youtube
+url: https://www.youtube.com/watch?v=QrqdoGf35Iw
+title: 影片：ML 2026 Spring HW4 -- Training Transformers
+```
+
 ## 任務：把圖片當成一串 token
 
 hw4.pdf 第 3 頁寫明目標：用 transformer decoder-only 模型，對寶可夢圖片做 next-token prediction，學會「現在的 LM 架構怎麼做下一個 token 預測」。
@@ -123,11 +128,6 @@ Colab 裡的預設 GPT-2 設定與這張表一致（`n_embd` 64、`n_head` 2、`
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=QrqdoGf35Iw
-title: 影片：ML 2026 Spring HW4 -- Training Transformers
-```
 
 原始影片：[影片：ML 2026 Spring HW4 -- Training Transformers](https://www.youtube.com/watch?v=QrqdoGf35Iw)
 

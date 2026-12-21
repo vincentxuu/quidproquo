@@ -40,6 +40,11 @@ The problem is easy to state: every tool call from [last lecture](/posts/ai/2026
 
 **How to read this post**: the lecture has two layers. The model layer covers attention architectures, position encoding, and training data — the concern of people who build models. The harness layer covers prompt caching and compaction — what anyone writing an agent deals with every day. If you build agents but don't train models, you can skip ahead to "The harness layer." Every model-layer section opens with the intuition and tucks formulas into collapsible blocks. For background on attention and inference, the site's [CS336 Lecture 4: Attention and MoE](/posts/ai/2026-08-22-cs336-attention-moe-en) and [CS336 Lecture 10: Inference](/posts/ai/2026-08-22-cs336-inference-en) are good prerequisites.
 
+```youtube
+url: https://www.youtube.com/watch?v=AiwCCvFW1uE
+title: CMU AI Agents 2026: 3. Long Context Modeling for Agents
+```
+
 ## Why agent context grows so fast
 
 The first slide is a quadratic. Say the fixed prefix is 1K and each call adds 5K of history: call 1 takes 6K of input, call 2 takes 11K, call 3 takes 16K, and after five calls you have processed 80K tokens in total. History grows linearly; **the total fed to the model grows quadratically**. Neubig says he has run coding-agent sessions for nearly a full day, so imagine how big that gets.
@@ -459,11 +464,6 @@ The schedule lists no required reading for this lecture, only a long reference l
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 3, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=AiwCCvFW1uE
-title: CMU AI Agents 2026: 3. Long Context Modeling for Agents
-```
 
 Original videos: [CMU AI Agents 2026: 3. Long Context Modeling for Agents](https://www.youtube.com/watch?v=AiwCCvFW1uE)
 

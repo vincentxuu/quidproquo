@@ -42,6 +42,11 @@ This post covers Lecture 2 of the 2025 edition of Stanford's [CME295](/posts/ai/
 
 The slides run in five sections: position embeddings → layer normalization → attention approximation → a taxonomy of Transformer models → a deep dive on BERT. The first three are part upgrades; the last two are about how the whole machine split into families.
 
+```youtube
+url: https://www.youtube.com/watch?v=yT84Y5zCnaA
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks
+```
+
 ## Position information: from "add a vector" to "rotate by an angle"
 
 ### Why position is needed
@@ -244,11 +249,6 @@ These questions are adapted from Part II of the [2025 midterm](https://cme295.st
 ## Course video sources
 
 The videos below come from Stanford Online’s official CME295 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=yT84Y5zCnaA
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks](https://www.youtube.com/watch?v=yT84Y5zCnaA)
 

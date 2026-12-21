@@ -38,6 +38,11 @@ glossary:
 
 **Fall 2026 comparison**: The [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) also schedules "Long Context LLM" (Lecture 15, November 3). As of 2026-09-30 its slides and video are not up yet.
 
+```youtube
+url: https://www.youtube.com/watch?v=kgTWKjbnrBA
+title: EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940, Fall 2024)
+```
+
 ## What this lecture is about
 
 If you want an LLM to read a whole book, watch an hour of video, or chat with you for hundreds of turns, you hit three walls at once. The model breaks beyond its training length. It may not actually use the long context. And the KV cache gets too big to fit. The Lecture Plan on page 2 maps onto these three walls, plus one section on alternatives to the Transformer:
@@ -180,11 +185,6 @@ Page 68 splits an LLM's work into two kinds: communication between tokens (atten
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=kgTWKjbnrBA
-title: EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=kgTWKjbnrBA)
 

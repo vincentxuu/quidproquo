@@ -43,6 +43,16 @@ This post answers one question: **how does GPT-3, a model that continues text, b
 
 The outline has five items: a recap from GPT-1 to GPT-3, the Sparse Transformer, InstructGPT, RLHF, and Meta's Llama and Llama-2.
 
+```youtube
+url: https://www.youtube.com/watch?v=w-M9plRRVQc
+title: Week 8 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=h-m9wVSx0_s
+title: Week 8 Thu.
+```
+
 ## From GPT-1 to GPT-3: only a few architecture changes
 
 **GPT-1** ([Radford et al. 2018](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)) is the decoder half of the Transformer: 12 layers, 117M parameters, trained with a language modeling objective. The slides put it next to the original Transformer diagram. With no encoder, the decoder's cross-attention is gone too.
@@ -203,16 +213,6 @@ One thing to do tonight: ask your usual chat model one factual question and one 
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=w-M9plRRVQc
-title: Week 8 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=h-m9wVSx0_s
-title: Week 8 Thu.
-```
 
 Original videos: [Week 8 Tue.](https://www.youtube.com/watch?v=w-M9plRRVQc)、[Week 8 Thu.](https://www.youtube.com/watch?v=h-m9wVSx0_s)
 

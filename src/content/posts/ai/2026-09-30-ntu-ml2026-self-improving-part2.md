@@ -34,6 +34,16 @@ glossary:
 
 用到的官方材料：講義 [self-evolving-agent.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/self-evolving-agent.pdf)（64 頁），以及課程頁列出的影片 [AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (下集)](https://youtu.be/cQLKVzbwN7I)。課程頁那一列的 ppt 連結寫成 `self-evolving-agent.ptx`，點下去是 404，改成 `.pptx` 才打得開。存取等級是 **A3**：投影片與錄影都公開，本講沒有對應的作業或測驗。
 
+```youtube
+url: https://www.youtube.com/watch?v=cQLKVzbwN7I
+title: 影片：AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (下集)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=s06mSAGN4gM
+title: 影片：AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (上集)
+```
+
 ## 先把上集收成一條式子
 
 開場李宏毅用符號把上集重講一次（投影片第 2–6 頁）。AI 寫成 A_θ，θ 是背後語言模型的參數。人類真正想要的目標寫成 L̂，論文裡通常用某個 benchmark 代表，例如數學奧林匹亞的分數。但人說不清楚自己要什麼，只能給 AI 一個代理 H：可能是訓練資料、一本教科書，甚至只是一句「be good at math」。AI 從 H 自己定出 loss L，接著就是一般的 gradient descent，把 θ 更新成 θ'。
@@ -199,16 +209,6 @@ SEAL 的模型身兼兩職：解任務，也決定怎麼訓練自己。它輸出
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=cQLKVzbwN7I
-title: 影片：AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (下集)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=s06mSAGN4gM
-title: 影片：AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (上集)
-```
 
 原始影片：[影片：AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (下集)](https://www.youtube.com/watch?v=cQLKVzbwN7I)、[影片：AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 (上集)](https://www.youtube.com/watch?v=s06mSAGN4gM)
 

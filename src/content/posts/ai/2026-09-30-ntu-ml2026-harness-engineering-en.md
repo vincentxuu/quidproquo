@@ -30,6 +30,11 @@ glossary:
 
 The official materials are the slides [harness.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/harness.pdf) (63 pages, also as [pptx](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/harness.pptx)) and the video [Harness Engineering: sometimes the language model isn't dumb, it just wasn't guided well](https://youtu.be/R6fZR_9kmIw) (in Mandarin). Access level is **A3**: slides and recording are public, and this lecture has no quiz or leaderboard.
 
+```youtube
+url: https://www.youtube.com/watch?v=R6fZR_9kmIw
+title: Video: Harness Engineering: sometimes the language model isn't dumb, it just wasn't guided well
+```
+
 ## The demo: a small model that fakes its own files
 
 Slides 2–4 set up a concrete task. Fix `extract_emails` in `parser.py` so it catches addresses with `-` or `_`, such as `test-user@domain.com`, and make the tests in `verify.py` pass. The system prompt only says: you may write bash or python code blocks, the system will run them and return the output, and you should print DONE when finished.
@@ -142,11 +147,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=R6fZR_9kmIw
-title: Video: Harness Engineering: sometimes the language model isn't dumb, it just wasn't guided well
-```
 
 Original videos: [Video: Harness Engineering: sometimes the language model isn't dumb, it just wasn't guided well](https://www.youtube.com/watch?v=R6fZR_9kmIw)
 

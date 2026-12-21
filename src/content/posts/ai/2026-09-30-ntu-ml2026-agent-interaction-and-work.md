@@ -23,6 +23,16 @@ draft: false
 
 這一講多半是「看案例」而不是「學方法」，所以下面照投影片順序走，每段只挑一個重點。
 
+```youtube
+url: https://www.youtube.com/watch?v=mmPmNezjCi0
+title: 影片：AI Agent (2/3)：AI Agent 之間可以有什麼樣的互動
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=VqB8zMujdjM
+title: 影片：AI Agent (3/3)：AI Agent 對於工作帶來的衝擊 - 以學術研究為例
+```
+
 ## 一、多個 agent 怎麼協作比較有效
 
 第 36 頁畫了一個最小的協作單位：方案 A 與方案 B 各自由一個 agent 提出，另外的 agent 給建議，最後匯整成方案 C。問題是：這樣的單位要怎麼接成網路？
@@ -101,16 +111,6 @@ draft: false
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=mmPmNezjCi0
-title: 影片：AI Agent (2/3)：AI Agent 之間可以有什麼樣的互動
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=VqB8zMujdjM
-title: 影片：AI Agent (3/3)：AI Agent 對於工作帶來的衝擊 - 以學術研究為例
-```
 
 原始影片：[影片：AI Agent (2/3)：AI Agent 之間可以有什麼樣的互動](https://www.youtube.com/watch?v=mmPmNezjCi0)、[影片：AI Agent (3/3)：AI Agent 對於工作帶來的衝擊 - 以學術研究為例](https://www.youtube.com/watch?v=VqB8zMujdjM)
 

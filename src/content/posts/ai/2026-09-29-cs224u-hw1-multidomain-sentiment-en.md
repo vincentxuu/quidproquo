@@ -42,6 +42,11 @@ It is also the template for every assignment in the course. At the start of the 
 
 This post covers the question structure, the points, the resources you need, and where the notebook breaks if you run it unchanged today. **It gives no solutions.**
 
+```youtube
+url: https://www.youtube.com/watch?v=PzvvtyK0QOk
+title: Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off
+```
+
 ## Where it sits in the course
 
 The 2023 schedule puts Homework 1 under the first unit, "Domain adaptation for supervised sentiment." The April 5 session lists "Overview of Assign/bakeoff 1," but that item has **no slide link**; the only public material is the overview video on YouTube. The homework and bake-off were due April 17 at 3:00 pm, alongside Quiz 0 and Quiz 1 (on Canvas, not available outside Stanford).
@@ -156,11 +161,6 @@ One thing to do tonight: open the notebook, read only the four directions in Que
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=PzvvtyK0QOk
-title: Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off
-```
 
 Original videos: [Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off](https://www.youtube.com/watch?v=PzvvtyK0QOk)
 

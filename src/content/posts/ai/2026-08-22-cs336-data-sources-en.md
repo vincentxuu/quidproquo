@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 13: Data (sources, datasets)**, tau
 
 Data is easily hidden behind “we used internet text.” Lecture 13 follows the path from a live service to a raw snapshot and later processed data, asking about origin, acquisition, and rights before Lecture 14 handles filtering, deduplication, and mixing.
 
+```youtube
+url: https://www.youtube.com/watch?v=-qm0ln33G24
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 13: Data (Sources, Datasets)
+```
+
 ## A web crawl is not a download of the entire internet
 
 A crawler begins from seed URLs, discovers links, and downloads pages. Modern sites often require JavaScript, buttons, forms, or login state. Paywalls, CAPTCHAs, rate limits, geographic blocks, and bot detection make a public URL different from anonymous bulk access.
@@ -64,11 +69,6 @@ This lecture has a Spring 2026 schedule entry and a complete executable artifact
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 13 (Data: sources, datasets). The captions cover Common Crawl/WARC, robots.txt, paywalls, copyright and fair use, licenses and Creative Commons, Wikipedia, GitHub, Stack Exchange, Project Gutenberg, shadow libraries and related lawsuits, and the dataset lineage from BERT, GPT-2 WebText, GPT-3, The Pile and C4. Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=-qm0ln33G24
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 13: Data (Sources, Datasets)
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 13: Data (Sources, Datasets)](https://www.youtube.com/watch?v=-qm0ln33G24)
 

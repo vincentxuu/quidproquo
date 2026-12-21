@@ -38,6 +38,16 @@ glossary:
 
 讀完這一堂要能做四件事：看到一個模型，說出它是 encoder、decoder 還是 encoder-decoder，以及它預訓練時在做什麼；分清楚 fine-tuning 和 in-context learning 各自動了什麼；用 template 和 verbalizer 把一個分類任務改寫成 prompt；說出 hard prompt 和 soft prompt 的差別，以及最後留下來的是哪一種做法。標成「本文自編」的例子與標成「補充」的引用框都不是課堂內容。
 
+```youtube
+url: https://www.youtube.com/watch?v=suX2F2TqKuE
+title: 6.1
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=cnd91AbBQ74
+title: 6.2
+```
+
 ## 預訓練是什麼
 
 Pre-training 的字面意思是「在訓練之前」。在知道模型最後要做哪個任務之前，先讓它在大量、多元的資料上學一些基本能力。陳縕儂老師的比喻是把模型送去學校：還不知道以後考哪一科，先讓它什麼都學一點，期待這些知識之後派得上用場。
@@ -311,16 +321,6 @@ Hard prompt 是人看得懂的文字，soft prompt 是直接訓練出來的向�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=suX2F2TqKuE
-title: 6.1
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=cnd91AbBQ74
-title: 6.2
-```
 
 原始影片：[6.1](https://www.youtube.com/watch?v=suX2F2TqKuE)、[6.2](https://www.youtube.com/watch?v=cnd91AbBQ74)、[6.3](https://www.youtube.com/watch?v=tdMuyQO6kLs)、[6.4](https://www.youtube.com/watch?v=fpNxjqJjtT4)、[6.5](https://www.youtube.com/watch?v=Wrzz7mG1ZDU)、[6.6](https://www.youtube.com/watch?v=CCZfyLCNrQk)、[6.0 QA](https://www.youtube.com/watch?v=-3mUrFm8lIo)
 

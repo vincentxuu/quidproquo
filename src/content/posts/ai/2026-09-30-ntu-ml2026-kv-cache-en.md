@@ -34,6 +34,11 @@ glossary:
 
 Official materials used: the slides [inference.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/inference.pdf), pages 29–55, and the lecture video [加快語言模型生成速度 (2/2)：KV Cache](https://youtu.be/fDQaadKysSA) (in Mandarin). Access level is **A3**: slides (pdf/pptx) and recording are public. The hands-on part is the vLLM section of [HW3](/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference-en).
 
+```youtube
+url: https://www.youtube.com/watch?v=fDQaadKysSA
+title: Video: Speeding up LM generation (2/2): KV Cache (in Mandarin)
+```
+
 ## The scene: KV Cache itself is simple
 
 Lee opens with a pun: in Mandarin, "cache" and "cash" sound the same, and the cache really does have something to do with money. That pays off at the end of this post.
@@ -157,11 +162,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=fDQaadKysSA
-title: Video: Speeding up LM generation (2/2): KV Cache (in Mandarin)
-```
 
 Original videos: [Video: Speeding up LM generation (2/2): KV Cache (in Mandarin)](https://www.youtube.com/watch?v=fDQaadKysSA)
 

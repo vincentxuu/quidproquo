@@ -19,6 +19,11 @@ draft: false
 
 [MIT 6.S191 2026](https://introtodeeplearning.com/) 第 2 講是 **序列模型：從 RNN 到注意力**。處理文字、音訊與時間序列中「順序會改變意義」的問題，並連到 Lab 1 的音樂生成。這篇只依 2026 官方投影片與影片整理；不把 2025 的同名內容混進來。
 
+```youtube
+url: https://www.youtube.com/watch?v=d02VkQ9MP44
+title: MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention
+```
+
 ## 這一講要帶走什麼
 
 - 理解 recurrent state 如何把過去帶到下一步
@@ -46,11 +51,6 @@ draft: false
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=d02VkQ9MP44
-title: MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention
-```
 
 原始影片：[MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention](https://www.youtube.com/watch?v=d02VkQ9MP44)
 

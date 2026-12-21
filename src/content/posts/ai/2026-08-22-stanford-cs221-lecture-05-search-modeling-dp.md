@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：source 只提供這份可執行講義的內容；本文沒有補寫 source 未展示的 route 作業解答、其他課堂投影片或未公開實驗結果。
 
+```youtube
+url: https://www.youtube.com/watch?v=fPESauMaJYA
+title: Stanford CS221 | Autumn 2025 | Lecture 5: Search I
+```
+
 ## 動機：為什麼現在還要談 search
 
 上一講是 machine learning：學習演算法從訓練資料 `{(input, output)}` 得到 predictor，predictor 再把輸入映射成數值或類別。但真實問題常常不能只靠一次反射式映射完成，還需要 reasoning：思考、解題與規劃。這一講把焦點轉到 deterministic world 裡的一種 reasoning：search。
@@ -112,11 +117,6 @@ beam width=1 時等同 greedy search；beam width 趨近無限時，會走向 ex
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 5 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 5 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=fPESauMaJYA
-title: Stanford CS221 | Autumn 2025 | Lecture 5: Search I
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 5: Search I](https://www.youtube.com/watch?v=fPESauMaJYA)
 

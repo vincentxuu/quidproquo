@@ -41,6 +41,11 @@ The good news: the recipe from [Lecture 2](/posts/ai/2026-09-30-mit-6s184-lectur
 
 The time convention matches the rest of the series: t=0 is noise and t=1 is data.
 
+```youtube
+url: https://www.youtube.com/watch?v=d0kmyEJN2hI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026)
+```
+
 ## Start with the map: every continuous object has a discrete twin
 
 Slides 5 takes the six-cell table of continuous flow matching (conditional/marginal × probability path/vector field/loss) and swaps in the discrete versions. The table below pairs the numbered results from the notes. Each section after it fills in one row:
@@ -366,11 +371,6 @@ The notes' answer is that these principles were never specific to flows or CTMCs
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=d0kmyEJN2hI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026)](https://www.youtube.com/watch?v=d0kmyEJN2hI)
 

@@ -46,6 +46,16 @@ glossary:
 5. 用 capacity factor 與負載平衡 loss 的手算例子，解釋 MoE 的路由為什麼難訓練。
 6. 手算一次 2-bit 量化的誤差，並說出用 vLLM 部署時最常踩到的三個設定。
 
+```youtube
+url: https://www.youtube.com/watch?v=zuiACAhRUzA
+title: ADL TA Recitation: PyTorch Tutorial 一步步上手深度學習（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=RYkEoCkJWeA
+title: ADL TA Recitation: PyTorch Debugging 有BUG怎麼辦!?（YouTube）
+```
+
 ## 先看全貌
 
 | 週次 | 助教課 | 影片（時長） | 講義 | 同週講課 |
@@ -842,16 +852,6 @@ MT-Bench 一次只看一個模型的回覆，由評審打 1 到 10 分，而且�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=zuiACAhRUzA
-title: ADL TA Recitation: PyTorch Tutorial 一步步上手深度學習（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=RYkEoCkJWeA
-title: ADL TA Recitation: PyTorch Debugging 有BUG怎麼辦!?（YouTube）
-```
 
 原始影片：[ADL TA Recitation: PyTorch Tutorial 一步步上手深度學習（YouTube）](https://www.youtube.com/watch?v=zuiACAhRUzA)、[ADL TA Recitation: PyTorch Debugging 有BUG怎麼辦!?（YouTube）](https://www.youtube.com/watch?v=RYkEoCkJWeA)、[ADL TA Recitation: NLP Project Lifecycle NLP專案的一生（YouTube）](https://www.youtube.com/watch?v=anK1_PK464k)、[ADL TA Recitation: Underlying Logic of NLP Projects NLP專案的底層邏輯（YouTube）](https://www.youtube.com/watch?v=255ZzsTTHoU)、[ADL TA Recitation: LLM LoRA Training 大型語言模型太大怎麼調整呢?（YouTube）](https://www.youtube.com/watch?v=eGQMzbhokg0)、[ADL TA Recitation: LLM Basics 大型語言模型基礎概念（YouTube）](https://www.youtube.com/watch?v=BBw-ki4_06o)、[ADL TA Recitation: Transformer Architecture 各種 Dense 模型架構的小技巧（YouTube）](https://www.youtube.com/watch?v=TzhCZOILzlI)、[ADL TA Recitation: Mixture-of-Experts (MoE) Architecture 混合專家模型的架構（YouTube）](https://www.youtube.com/watch?v=AgZuF7lsu-8)、[ADL TA Recitation: LLM Inference & Evaluation 使用與評估語言模型（YouTube）](https://www.youtube.com/watch?v=mulWMLla-AM)、[ADL TA Recitation: LLM Deployment 手把手教你如何部署大型語言模型（YouTube）](https://www.youtube.com/watch?v=4JPJkLxW84w)
 

@@ -23,6 +23,16 @@ This is Lecture 1 in [Reading NTU Yun-Nung Chen Applied Deep Learning](/posts/ai
 
 This lecture has no mathematical derivation. After reading you should be able to do three things: say why a rule-based program cannot solve certain tasks; compute the output of one neuron; and, given a task, write down its input X and output Y and tell whether it is classification or sequence prediction.
 
+```youtube
+url: https://www.youtube.com/watch?v=Nls5bHxW6i0
+title: ADL 1.1: What is ML? (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=asuLb0lLmJY
+title: ADL 1.2: What is DL? (YouTube)
+```
+
 ## AI, machine learning, and deep learning are not the same thing
 
 Professor Yun-Nung Chen first separates three words that are often used interchangeably.
@@ -243,16 +253,6 @@ Next: [Neural Networks and Backpropagation](/posts/ai/2026-09-30-ntu-adl2025-neu
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=Nls5bHxW6i0
-title: ADL 1.1: What is ML? (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=asuLb0lLmJY
-title: ADL 1.2: What is DL? (YouTube)
-```
 
 Original videos: [ADL 1.1: What is ML? (YouTube)](https://www.youtube.com/watch?v=Nls5bHxW6i0), [ADL 1.2: What is DL? (YouTube)](https://www.youtube.com/watch?v=asuLb0lLmJY), [ADL 1.3: How to Apply? (YouTube)](https://www.youtube.com/watch?v=oT4UQj_PXYo)
 

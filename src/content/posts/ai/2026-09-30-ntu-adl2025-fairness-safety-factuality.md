@@ -51,6 +51,21 @@ glossary:
 
 讀完要能做五件事：說出偏見可能從 ML 流程的哪些步驟進來，並解釋模型為什麼會放大資料裡的偏見；說明偏見與有害內容在資料分布上的位置為什麼讓兩者難以兼顧；列出四層安全防護與前兩層的代價，以及 jailbreak 的三類方法；把一段長回答拆成最小陳述、算出事實性分數；說出 SFT 資料與偏好資料的差別，以及照著 reward model 最佳化過頭會怎樣。
 
+```youtube
+url: https://www.youtube.com/watch?v=3BAFtBS27UI
+title: ADL 10.1: Fairness for Bias Mitigation（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=V2Pot_Uv31E
+title: ADL 10.2: Model Safety（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=v9Vqk_mfDyA
+title: ADL 10.3: Factuality for Hallucination Mitigation（YouTube）
+```
+
 ## Bias → Fairness
 
 ### 什麼是偏見
@@ -400,21 +415,6 @@ DogeRM：把在該領域做過 SFT 的模型和一般領域的 reward model 合�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=3BAFtBS27UI
-title: ADL 10.1: Fairness for Bias Mitigation（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=V2Pot_Uv31E
-title: ADL 10.2: Model Safety（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=v9Vqk_mfDyA
-title: ADL 10.3: Factuality for Hallucination Mitigation（YouTube）
-```
 
 原始影片：[ADL 10.1: Fairness for Bias Mitigation（YouTube）](https://www.youtube.com/watch?v=3BAFtBS27UI)、[ADL 10.2: Model Safety（YouTube）](https://www.youtube.com/watch?v=V2Pot_Uv31E)、[ADL 10.3: Factuality for Hallucination Mitigation（YouTube）](https://www.youtube.com/watch?v=v9Vqk_mfDyA)、[ADL 2025 Final Project Introduction（YouTube）](https://www.youtube.com/watch?v=UBe9eGPwRyg)、[ADL 2025 Final Project Grand Challenge（YouTube）](https://www.youtube.com/watch?v=pZxBNlSqy6I)
 

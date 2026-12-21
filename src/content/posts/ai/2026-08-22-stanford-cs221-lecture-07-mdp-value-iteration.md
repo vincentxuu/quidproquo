@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：官方講義與影片公開；本篇指定的本地 `mdp.py` 沒有提供完整課堂口述、Canvas 互動、作業解答或隱藏測資。因此下文只把原始碼直接示範或能由公式推出的內容寫成主張；沒有把其他學期、影片未見的細節或直覺補成 CS221 本講的結論。
 
+```youtube
+url: https://www.youtube.com/watch?v=2ZtF1j3n6XE
+title: Stanford CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes
+```
+
 ## 1. 從 search 開始：為什麼需要 MDP
 
 `main()` 先回顧上週的 search。`TravelSearchProblem(num_locs=10)` 有 `start_state()`、`successors(state)` 與 `is_end(state)`：一個 successor 會把 action、cost 和 next state 放在一起。對 search 而言，從 state 執行一個 action 會 deterministic 地抵達一個新 state，所以解可以描述成從起點到終點的一串 actions；路徑成本再用來比較解的好壞。
@@ -160,11 +165,6 @@ memory 方面，`values`、`new_values`、`pi` 與 visited set 都隨可達 stat
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 7 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 7 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=2ZtF1j3n6XE
-title: Stanford CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes](https://www.youtube.com/watch?v=2ZtF1j3n6XE)
 

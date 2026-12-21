@@ -42,6 +42,11 @@ glossary:
 
 這一講塞了五個以上的演算法，還有 reward hacking 和蒸餾。我的處理方式是：演算法收進一張對照表，reward hacking 單獨成一節，蒸餾放折疊區。
 
+```youtube
+url: https://www.youtube.com/watch?v=jKx7_fOZRzg
+title: CMU AI Agents 2026: 11. Advanced RL Algorithms
+```
+
 ## 範例：修一個 retry 設定的 bug
 
 這一講換了一個更像 agent 的範例，沿用第 6 講 coding agents 的教學題目（投影片附的原始題目連結指向 `cmu-agents/lecture-planning` repo，2026-09-29 查詢時未公開、回 404，題目內容以投影片為準）：
@@ -359,11 +364,6 @@ $$L_{\text{OPD}} = \mathbb{E}_{h \sim d_\mu}\big[D_{\text{KL}}(\pi_\theta(\cdot 
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 11 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，標題與講次對應本課程。本篇內文依投影片撰寫，尚未依錄影內容核對或補充。
-
-```youtube
-url: https://www.youtube.com/watch?v=jKx7_fOZRzg
-title: CMU AI Agents 2026: 11. Advanced RL Algorithms
-```
 
 原始影片：[CMU AI Agents 2026: 11. Advanced RL Algorithms](https://www.youtube.com/watch?v=jKx7_fOZRzg)
 

@@ -36,6 +36,11 @@ glossary:
 
 這篇照講者的順序走，數學一律放在折疊區。只想抓直覺的讀者，跳過所有「機制」折疊區也讀得完。
 
+```youtube
+url: https://www.youtube.com/watch?v=paAcPaaYZGM
+title: CMU AI Agents 2026: 9. Reinforcement Learning Basics
+```
+
 ## 場景：在 1 到 16 之間猜一個數字
 
 整講用同一個例子。環境藏了一個 1 到 16 的整數，agent 有四次機會。猜錯時環境回「higher」或「lower」，猜中就結束，拿到獎勵 1；四次用完還沒中，獎勵是 0。
@@ -369,11 +374,6 @@ $$\nabla_\theta J = \sum_t w_t\, \nabla_\theta \log \pi_\theta(a_t \mid h_t)$$
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 9 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=paAcPaaYZGM
-title: CMU AI Agents 2026: 9. Reinforcement Learning Basics
-```
 
 原始影片：[CMU AI Agents 2026: 9. Reinforcement Learning Basics](https://www.youtube.com/watch?v=paAcPaaYZGM)
 

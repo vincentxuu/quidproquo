@@ -34,6 +34,16 @@ glossary:
 
 **系列位置**：上一篇 [RAG（上）：幻覺與檢索器](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers)｜下一篇 [LLM API 助教課](/posts/ai/2026-09-30-nthu-nlp-llm-api)｜[系列總覽](/posts/ai/2026-09-30-nthu-nlp-kao-course-guide)
 
+```youtube
+url: https://www.youtube.com/watch?v=chIewpk4-q0
+title: W11 週二錄影（Fall 2025）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=cRSaBtoTDag
+title: W11 週四錄影（Fall 2025）
+```
+
 ## 這一篇接在哪裡，錄影對到哪裡
 
 [上一篇](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers)把檢索器講完：從 BM25 到 DPR，重點都是「怎麼找對文章」。投影片第 60 頁「From Retrievers to QA」換了一個問題：找到文章之後，誰來讀、怎麼讀，整條管線一起訓練又會怎樣。那一頁的例子是問「Oppenheimer 哪一年出生」，沒有檢索的 LLM 答 1967（其實是他過世那年），接上維基百科段落後答 1904。投影片也特別註明，生成器又叫 reader，因為問答本質上是閱讀理解。
@@ -152,16 +162,6 @@ glossary:
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=chIewpk4-q0
-title: W11 週二錄影（Fall 2025）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=cRSaBtoTDag
-title: W11 週四錄影（Fall 2025）
-```
 
 原始影片：[W11 週二錄影（Fall 2025）](https://www.youtube.com/watch?v=chIewpk4-q0)、[W11 週四錄影（Fall 2025）](https://www.youtube.com/watch?v=cRSaBtoTDag)、[W12 週二錄影（Fall 2025）](https://www.youtube.com/watch?v=XGWuVpVTwTQ)
 

@@ -34,6 +34,16 @@ glossary:
 - 作業說明 [NLP_HW3_Multi_output_learning.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment3/NLP_HW3_Multi_output_learning.pdf)（24 頁）與起始碼 [main.ipynb](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment3/main.ipynb)
 - 錄影：助教課 [自然語言處理 高宏宇 教授 Week 8 Tue. [助教課]（2024 年錄影）](https://www.youtube.com/watch?v=VErSpYgZGiw) 與 HW3 說明影片 [自然語言處理 高宏宇 教授 Week 8 Thu. Assignment 3（Fall 2025）](https://www.youtube.com/watch?v=Fe1roWMVdUI)
 
+```youtube
+url: https://www.youtube.com/watch?v=VErSpYgZGiw
+title: 自然語言處理 高宏宇 教授 Week 8 Tue. [助教課]（2024 年錄影）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=Fe1roWMVdUI
+title: 自然語言處理 高宏宇 教授 Week 8 Thu. Assignment 3（Fall 2025）
+```
+
 ## 錄影與週次：先把對照關係理清楚
 
 [2025 課表](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md)把助教課投影片和錄影掛在 W7 列，HW3 掛在 W8 列。實際情況比表格複雜一點：
@@ -176,16 +186,6 @@ notebook 裡那一格寫的是 `num_labels=3`，但 IMDb 是二元分類，`comp
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=VErSpYgZGiw
-title: 自然語言處理 高宏宇 教授 Week 8 Tue. [助教課]（2024 年錄影）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=Fe1roWMVdUI
-title: 自然語言處理 高宏宇 教授 Week 8 Thu. Assignment 3（Fall 2025）
-```
 
 原始影片：[自然語言處理 高宏宇 教授 Week 8 Tue. [助教課]（2024 年錄影）](https://www.youtube.com/watch?v=VErSpYgZGiw)、[自然語言處理 高宏宇 教授 Week 8 Thu. Assignment 3（Fall 2025）](https://www.youtube.com/watch?v=Fe1roWMVdUI)、[W7 Thu. 4qDUML9TeHM](https://www.youtube.com/watch?v=4qDUML9TeHM)、[W7 Tue.](https://www.youtube.com/watch?v=NtPrXea8qSE)
 

@@ -33,6 +33,16 @@ The assigned reading is Chapter 12 (Transformers) of Bishop's *[Deep Learning: F
 
 [The previous post on Lec 19–20](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-19-20-cnn-generalization-en) covered CNNs and generalization. These two lectures answer a follow-up: CNNs are already parameter-efficient, so why do we need a new architecture? This post covers only the core of attention. Positional encodings and the full encoder/decoder implementation are left to the next post, the [HW4 guide](/posts/learning/2026-09-29-berkeley-cs189-sp26-hw4-resnet-transformer-dnabert-en). That assignment walks you from softmax all the way to a transformer that generates stories.
 
+```youtube
+url: https://www.youtube.com/watch?v=mqaFEvi5rWE
+title: Lecture 21 recording: Transformers
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=syp1pSf_DYY
+title: Lecture 22 recording: Transformers (ctnd.)
+```
+
 ## What I read, and the limits
 
 What I actually opened and read: the text layer of the slide PDF (119 pages), the Discussion 10 problems and solutions, and the titles of the two recordings. Many figures in the slides (CNN receptive fields, the attention heat maps from image captioning, the sinusoidal positional encoding curves) have no text layer, so I only relay what is written on the slides. The auto-generated transcripts of both recordings were spot-checked on 2026-10-10 (see the content check above), but this post still follows the slides and does not claim what the instructors said in class.
@@ -199,16 +209,6 @@ When you use PyTorch's `nn.MultiheadAttention` or any LLM library, each layer do
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=mqaFEvi5rWE
-title: Lecture 21 recording: Transformers
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=syp1pSf_DYY
-title: Lecture 22 recording: Transformers (ctnd.)
-```
 
 Original videos: [Lecture 21 recording: Transformers](https://www.youtube.com/watch?v=mqaFEvi5rWE)、[Lecture 22 recording: Transformers (ctnd.)](https://www.youtube.com/watch?v=syp1pSf_DYY)
 

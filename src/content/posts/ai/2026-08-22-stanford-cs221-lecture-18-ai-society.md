@@ -19,6 +19,11 @@ draft: false
 
 本篇對應 **Stanford CS221, Autumn 2025, Lecture 18**，2025-11-19 由 Percy Liang 主講。課程版本與作業以[官方網站](https://stanford-cs221.github.io/autumn2025/)為準，本講主要材料是 [society](https://stanford-cs221.github.io/autumn2025-lectures/?trace=society)。以下依 `main()` 的可執行順序閱讀，不把它擴寫成一篇泛論 AI 倫理；材料沒有提供的數據和結論會保留為缺口。
 
+```youtube
+url: https://www.youtube.com/watch?v=071zJXhvNfM
+title: Stanford CS221 | Autumn 2025 | Lecture 18: AI & Society
+```
+
 ## 這一講的問題
 
 ### 從技術面轉向社會面
@@ -190,11 +195,6 @@ OpenAI 2016 年 CoastRunners 案例中，目標是讓船競賽，reward 卻是�
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 18 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 18 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=071zJXhvNfM
-title: Stanford CS221 | Autumn 2025 | Lecture 18: AI & Society
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 18: AI & Society](https://www.youtube.com/watch?v=071zJXhvNfM)
 

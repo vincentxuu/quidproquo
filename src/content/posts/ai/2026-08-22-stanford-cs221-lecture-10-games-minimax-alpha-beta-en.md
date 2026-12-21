@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 10**, taught by Percy
 
 > Material gap: Official lecture material and video are public; Canvas interactions, assignment solutions, and hidden tests are unavailable.
 
+```youtube
+url: https://www.youtube.com/watch?v=SMOD_GiRzb8
+title: Stanford CS221 | Autumn 2025 | Lecture 10: Games I
+```
+
 ## Reframing the MDP problem as games
 
 The previous starting point is an MDP and reinforcement learning: the agent tries to maximize utility while the environment is random and known. This lecture changes the setting to games. The agent still maximizes its utility, but the opponent's strategy is unknown. That small change determines what a recurrence does at each node. With a random environment we take an expectation; with a player who chooses actions, we must state exactly what kind of opponent policy we assume.
@@ -151,11 +156,6 @@ The final two speedups have different contracts. Alpha-beta is branch-and-bound 
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 10, the same term and lecture number this article follows. It matches item 10 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=SMOD_GiRzb8
-title: Stanford CS221 | Autumn 2025 | Lecture 10: Games I
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 10: Games I](https://www.youtube.com/watch?v=SMOD_GiRzb8)
 

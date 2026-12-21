@@ -42,6 +42,11 @@ glossary:
 
 Barak 開場就先揭露立場：他之所以聚焦 [OpenAI Model Spec](https://model-spec.openai.com/)，一是他在 OpenAI、參與過撰寫，比較熟；二是他認為這是目前各家公開的規範裡最詳細的一份，也希望其他公司公開更詳細的版本。
 
+```youtube
+url: https://www.youtube.com/watch?v=LQ0RRQKKluc
+title: CS2881R Fall 2025 L4: Model Specifications & Compliance
+```
+
 ## 先看大家實際拿 ChatGPT 做什麼
 
 投影片的計畫只有兩行：模型該遵守**什麼**，以及**怎麼**讓它遵守。Barak 說這堂課九成在講前者。
@@ -217,11 +222,6 @@ Hugh Van Deventer 問的是：拿一個安全訓練很少的模型，給它詳�
 ## 課程影片來源
 
 已由 Fall 2025 官方課表核對本文對應講次的公開 YouTube 錄影。
-
-```youtube
-url: https://www.youtube.com/watch?v=LQ0RRQKKluc
-title: CS2881R Fall 2025 L4: Model Specifications & Compliance
-```
 
 原始影片：[CS2881R Fall 2025 L4: Model Specifications & Compliance](https://www.youtube.com/watch?v=LQ0RRQKKluc)
 

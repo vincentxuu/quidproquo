@@ -32,6 +32,16 @@ glossary:
 
 投影片大綱：回顧詞向量與 RNN → 從詞向量走到預訓練語言模型（ELMo）→ 用 Transformer 預訓練（encoder 的 BERT、encoder-decoder 的 T5、decoder 的 GPT）→ GPT-3 的 in-context learning 與大型語言模型。
 
+```youtube
+url: https://www.youtube.com/watch?v=U5HypcXrIgY
+title: Week 6 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=RNlcZjzbhDo
+title: Week 6 Thu.
+```
+
 ## 起點：同一個 record，兩種意思
 
 第 6 頁的例子是「I record the record」：第一個 record 是動詞（錄），第二個是名詞（紀錄）。Word2Vec 或 GloVe 給兩者同一個向量，因為靜態詞向量**不看上下文**。這一講要解的就是這件事，也接回[第 2 篇](/posts/ai/2026-09-30-nthu-nlp-word-embeddings-language-models)投影片裡出現過的 contextualized embedding。
@@ -229,16 +239,6 @@ GPT-4 那一列的參數量要保留看待：[GPT-4 技術報告](https://arxiv.
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=U5HypcXrIgY
-title: Week 6 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=RNlcZjzbhDo
-title: Week 6 Thu.
-```
 
 原始影片：[Week 6 Tue.](https://www.youtube.com/watch?v=U5HypcXrIgY)、[Week 6 Thu.](https://www.youtube.com/watch?v=RNlcZjzbhDo)
 

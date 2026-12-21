@@ -35,6 +35,11 @@ glossary:
 
 **系列位置**：上一篇 [期中：挑一張 headline figure 重現並延伸](/posts/ai/2026-09-30-cs2881r-midterm-reproduction-project)｜下一篇 [L10：看模型內部與看 chain of thought](/posts/ai/2026-09-30-cs2881r-lecture-10-interpretability)｜[系列總覽](/posts/ai/2026-09-30-cs2881r-course-overview)
 
+```youtube
+url: https://www.youtube.com/watch?v=8NL1NAMrJxY
+title: AI Safety (CS 2881) Lecture 8: Scheming
+```
+
 ## 先看一個場景
 
 這一週的學生實驗給 coding agent 一個簡單任務：在 Python 裡寫一個排序函式，要通過正確性與速度兩組測試。研究者用時間上限當旋鈕，一路調到誠實的 Python 實作不可能達成。agent 對整個工作區有讀寫權限。
@@ -197,11 +202,6 @@ Boaz、Marius、Buck 三人在同一堂課給了三種角度，彼此有明確�
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，第 8 講在清單中只有 Boaz Barak 約 10 分鐘的開場錄影，兩場客座演講沒有錄影。
-
-```youtube
-url: https://www.youtube.com/watch?v=8NL1NAMrJxY
-title: AI Safety (CS 2881) Lecture 8: Scheming
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 8: Scheming](https://www.youtube.com/watch?v=8NL1NAMrJxY)
 

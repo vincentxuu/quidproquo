@@ -21,6 +21,11 @@ This post covers **CS336 Spring 2026 Lecture 9: Scaling laws**, taught by Tatsun
 
 Discovering that a model is too large, data too scarce, or the learning rate wrong during the final run wastes an irreversible budget. Scaling laws use a set of smaller experiments to establish simple, testable relationships and predict an expensive region. They are not guaranteed laws of the future but tools for experimental design and uncertainty management.
 
+```youtube
+url: https://www.youtube.com/watch?v=Q15rhEWZPQ4
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 9: Scaling Laws
+```
+
 ## Why power laws appear as straight lines
 
 Many learning curves express error as a power law of dataset size. They become approximately linear on a log-log plot. The slope represents marginal returns from more data; the offset captures broad differences in quality, distribution, or method.
@@ -70,11 +75,6 @@ This lecture has a Spring 2026 schedule entry and a complete official PDF. This 
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 9 (Scaling Laws, Tatsu; the captions describe it as the first of two scaling-law lectures). The captions cover power laws/log-log plots, intrinsic dimension, Kaplan vs Chinchilla, IsoFLOPs, joint fits, LSTM vs Transformer scaling comparisons, critical batch size and MoE scaling. Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=Q15rhEWZPQ4
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 9: Scaling Laws
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 9: Scaling Laws](https://www.youtube.com/watch?v=Q15rhEWZPQ4)
 

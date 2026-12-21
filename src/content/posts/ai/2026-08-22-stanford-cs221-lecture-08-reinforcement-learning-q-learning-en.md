@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 8**, taught by Percy 
 
 > Material gap: The local copy of the official artifact covers MDPs, tabular model-free methods, SARSA, and Q-learning. It does not provide features or linear approximation in this file, so this article marks that gap rather than importing material from another lecture. Canvas interactions, assignment solutions, and hidden tests are also unavailable.
 
+```youtube
+url: https://www.youtube.com/watch?v=34Hk2v2kwg4
+title: Stanford CS221 | Autumn 2025 | Lecture 8: Reinforcement Learning
+```
+
 ## TL;DR
 
 The lecture asks a concrete question: if the transition probabilities and rewards of an MDP are known, value iteration can find an optimal policy; if they are unknown, the agent must learn from repeated interaction. The official program proceeds through three approaches: model-based value iteration after estimating an MDP, model-free Monte Carlo that averages Q-values from complete rollouts, and SARSA and Q-learning, which bootstrap while the episode is still running.
@@ -133,11 +138,6 @@ If the question changes to features, linear approximation, or huge state spaces,
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 8, the same term and lecture number this article follows. It matches item 8 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=34Hk2v2kwg4
-title: Stanford CS221 | Autumn 2025 | Lecture 8: Reinforcement Learning
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 8: Reinforcement Learning](https://www.youtube.com/watch?v=34Hk2v2kwg4)
 

@@ -20,6 +20,11 @@ series:
 
 This article covers CMU 11-785 Spring 2026 **Lecture 21: Representations and Autoencoders**. Its primary evidence is the [official slide deck](https://deeplearning.cs.cmu.edu/S26/documents/slides/lec21.representations.pdf) and [official YouTube recording](https://youtu.be/mc_OF_arFyk). It reconstructs only what those materials support and does not invent classroom dialogue or unpublished remarks.
 
+```youtube
+url: https://www.youtube.com/watch?v=mc_OF_arFyk
+title: Lecture 21 official YouTube recording
+```
+
 ## What this lecture addresses
 
 The lecture centers on what neural networks actually represent, the reconstruction objective (autoencoders), and the link to PCA (dimensionality reduction). Keep three things separate while reading: the model or algorithm's definition, the objective it optimizes, and the actual computational flow. The first determines the allowed function family, the second states what training prefers, and the third controls memory, speed, and numerical stability.
@@ -51,11 +56,6 @@ Close the slides and write the lecture's input, output, objective, and one failu
 ## Course video sources
 
 Recording links have been checked against the official course page for the edition used by this article.
-
-```youtube
-url: https://www.youtube.com/watch?v=mc_OF_arFyk
-title: Lecture 21 official YouTube recording
-```
 
 Original videos: [Lecture 21 official YouTube recording](https://www.youtube.com/watch?v=mc_OF_arFyk)
 

@@ -21,6 +21,11 @@ draft: false
 
 > 材料缺口：來源檔提供可執行講義與程式碼，但沒有公開課堂問答、完整口頭講解、額外實驗結果或作業解答。以下不替這些缺口補上看似合理的結論。
 
+```youtube
+url: https://www.youtube.com/watch?v=ypZJaTqrNdk
+title: Stanford CS221 | Autumn 2025 | Lecture 2: Learning I
+```
+
 ## 議程：從張量操作到學習迴圈
 
 `backpropagation.py` 開頭先回顧 tensors，接著把這一講的重點列成三件事：用 tensor operations 組成 objective function、用 gradient 判斷怎麼改善 objective，以及用 computation graph 有效率地算 gradient。`linear_regression.py` 把這條技術線接到完整的 machine-learning pipeline：輸入與輸出、training data、predictor、hypothesis class、loss function 和 optimization algorithm。
@@ -117,11 +122,6 @@ bias   = bias   - learning_rate * grad[1]
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 2 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 2 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=ypZJaTqrNdk
-title: Stanford CS221 | Autumn 2025 | Lecture 2: Learning I
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 2: Learning I](https://www.youtube.com/watch?v=ypZJaTqrNdk)
 

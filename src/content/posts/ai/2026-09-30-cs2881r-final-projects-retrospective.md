@@ -26,6 +26,11 @@ draft: false
 
 前半篇是給想自己跑一次期末專題的讀者：規格、評分表、題目清單、19 份成果怎麼分布。後半篇是給想開類似課程、或想判斷這門課值不值得跟的讀者：助教與學生事後怎麼評價它。
 
+```youtube
+url: https://www.youtube.com/watch?v=Xr9FNl0S66Q
+title: AI Safety (CS 2881) Oral presentations of student projects
+```
+
 ## 期末專題的規格
 
 ### 兩種專題
@@ -217,11 +222,6 @@ Q-report 的文字意見與 head TA 回顧附的 Google 表單摘要（21 份）
 ## 課程影片來源
 
 官方 Fall 2025 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，列有期末口頭報告錄影（約 75 分鐘）；本文「口頭報告影片」一節即依這支影片整理。
-
-```youtube
-url: https://www.youtube.com/watch?v=Xr9FNl0S66Q
-title: AI Safety (CS 2881) Oral presentations of student projects
-```
 
 原始影片：[AI Safety (CS 2881) Oral presentations of student projects](https://www.youtube.com/watch?v=Xr9FNl0S66Q)
 

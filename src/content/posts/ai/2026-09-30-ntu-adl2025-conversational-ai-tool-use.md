@@ -54,6 +54,26 @@ glossary:
 
 讀完要能做五件事：說出任務型對話系統四個模組各做什麼，並對應到語言模型用工具時的步驟；解釋沒有外部工具的語言模型為什麼會「自導自演」；比較 LaMDA、BlenderBot、WebGPT、Toolformer 怎麼讓模型學會用工具，訓練資料各從哪裡來；說出讓代理人多一個「說話」的動作有什麼用；列出對話評估的幾種做法與各自的代價。
 
+```youtube
+url: https://www.youtube.com/watch?v=8EV-Qw2iYYE
+title: ADL 13.1: Learning to Converse and Interact
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=LHhxbXKfnKs
+title: ADL 13.2: Tool Use in LLMs – LaMDA
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=fzzOlH0t0_w
+title: ADL 13.7: User Interaction
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=rThWbHBA6e4
+title: ADL 13.8: Theory-of-Mind
+```
+
 ## 兩種「對話」
 
 老師先區分兩種情況。你問一句、模型答一句，就算來回很多次，模型每次考慮的都只是「現在這一句怎麼回」，這比較像一連串的單輪互動。另一種是對話有一個比較遠的目標，中間每一輪只是過程，要靠多輪互動把一件事完成。這一堂的後半會談後者，它需要長期的規劃。
@@ -365,26 +385,6 @@ WebGPT 請真人在特製的介面裡搜尋、點選、引用，記錄這些操�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=8EV-Qw2iYYE
-title: ADL 13.1: Learning to Converse and Interact
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=LHhxbXKfnKs
-title: ADL 13.2: Tool Use in LLMs – LaMDA
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=fzzOlH0t0_w
-title: ADL 13.7: User Interaction
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=rThWbHBA6e4
-title: ADL 13.8: Theory-of-Mind
-```
 
 原始影片：[13.1 Learning to Converse and Interact](https://www.youtube.com/watch?v=8EV-Qw2iYYE)、[13.2 Tool Use in LLMs – LaMDA](https://www.youtube.com/watch?v=LHhxbXKfnKs)、[13.3 Tool Use in LLMs – BlenderBot](https://www.youtube.com/watch?v=B5s3XJIbQtc)、[13.4 Tool Use in LLMs – WebGPT](https://www.youtube.com/watch?v=SVIgPfF16pE)、[13.5 Toolformer](https://www.youtube.com/watch?v=PdPK_f-aH3I)、[13.6 Plan-and-Execute](https://www.youtube.com/watch?v=FK-r_-dVHcI)、[13.7 User Interaction](https://www.youtube.com/watch?v=fzzOlH0t0_w)、[13.8 Theory-of-Mind](https://www.youtube.com/watch?v=rThWbHBA6e4)、[13.9 Conversation Evaluation](https://www.youtube.com/watch?v=gjiKrxiAyNI)
 

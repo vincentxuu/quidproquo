@@ -51,6 +51,21 @@ The deck is built on three "problem → goal" pairs, plus alignment running thro
 
 After reading you should be able to do five things: say at which steps of the ML pipeline bias can enter, and explain why a model amplifies the bias in its data; explain why the positions of bias and toxicity in the data distribution make the two hard to satisfy together; list the four levels of safeguards and what the first two cost, and the three families of jailbreaking; split a long answer into minimal claims and compute a factuality score; and state the difference between SFT data and preference data, and what happens when optimization against a reward model goes too far.
 
+```youtube
+url: https://www.youtube.com/watch?v=3BAFtBS27UI
+title: ADL 10.1: Fairness for Bias Mitigation (YouTube, in Mandarin)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=V2Pot_Uv31E
+title: ADL 10.2: Model Safety (YouTube, in Mandarin)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=v9Vqk_mfDyA
+title: ADL 10.3: Factuality for Hallucination Mitigation (YouTube, in Mandarin)
+```
+
 ## Bias → Fairness
 
 ### What bias is
@@ -400,21 +415,6 @@ Previous lecture: [Lecture 9, NLG: Decoding, Control, and Evaluation](/posts/ai/
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=3BAFtBS27UI
-title: ADL 10.1: Fairness for Bias Mitigation (YouTube, in Mandarin)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=V2Pot_Uv31E
-title: ADL 10.2: Model Safety (YouTube, in Mandarin)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=v9Vqk_mfDyA
-title: ADL 10.3: Factuality for Hallucination Mitigation (YouTube, in Mandarin)
-```
 
 Original videos: [ADL 10.1: Fairness for Bias Mitigation (YouTube, in Mandarin)](https://www.youtube.com/watch?v=3BAFtBS27UI), [ADL 10.2: Model Safety (YouTube, in Mandarin)](https://www.youtube.com/watch?v=V2Pot_Uv31E), [ADL 10.3: Factuality for Hallucination Mitigation (YouTube, in Mandarin)](https://www.youtube.com/watch?v=v9Vqk_mfDyA), [ADL 2025 Final Project Introduction (YouTube)](https://www.youtube.com/watch?v=UBe9eGPwRyg), [ADL 2025 Final Project Grand Challenge (YouTube)](https://www.youtube.com/watch?v=pZxBNlSqy6I)
 

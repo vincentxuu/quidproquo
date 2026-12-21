@@ -33,6 +33,16 @@ Video 2.5 is linked from the course page but is not on the [2025 Fall playlist](
 
 After this lecture you should be able to do four things: turn an example into a fixed-length vector; say why one layer of neurons cannot compute XOR and two layers can; compute the gradient of the loss for a single neuron and update its parameters once; and compute the gradient of every layer with one forward pass and one backward pass. Examples marked "made up for this post" are not from the lecture.
 
+```youtube
+url: https://www.youtube.com/watch?v=YfNmHxDHE-M
+title: ADL 2.1: How to Train a Model? (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=AySPuO7vOvA
+title: ADL 2.2: What is a Model? (YouTube)
+```
+
 ## Training a model means answering three questions
 
 [Lecture 1](/posts/ai/2026-09-30-ntu-adl2025-ml-dl-introduction-en) said that training picks the best function f* from a set of candidates. Page 6 of NN Basics splits this into three questions, and the lecture follows that order:
@@ -380,16 +390,6 @@ Next: [Word Vectors, Language Models, and RNNs](/posts/ai/2026-09-30-ntu-adl2025
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=YfNmHxDHE-M
-title: ADL 2.1: How to Train a Model? (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=AySPuO7vOvA
-title: ADL 2.2: What is a Model? (YouTube)
-```
 
 Original videos: [ADL 2.1: How to Train a Model? (YouTube)](https://www.youtube.com/watch?v=YfNmHxDHE-M), [ADL 2.2: What is a Model? (YouTube)](https://www.youtube.com/watch?v=AySPuO7vOvA), [ADL 2.3: What does the "Good" Function Mean? (YouTube)](https://www.youtube.com/watch?v=OjX-O9uuug8), [ADL 2.4: How can we Pick the "Best" Function? (YouTube)](https://www.youtube.com/watch?v=Uo3ZavxQyCs), [ADL 2.5: Backpropagation (YouTube)](https://www.youtube.com/watch?v=BHgssEwMxsY)
 

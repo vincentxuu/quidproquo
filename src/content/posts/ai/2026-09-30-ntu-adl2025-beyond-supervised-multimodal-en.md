@@ -50,6 +50,26 @@ Examples marked "made up for this post" are not from the lecture.
 
 After reading you should be able to do five things: explain in terms of latent factors why unannotated data is useful; say how an auto-encoder and a VAE differ and why a VAE can generate; explain what kind of tasks dual learning needs and where the feedback comes from; tell self-prediction from contrastive learning and compute a triplet loss; and explain how CLIP classifies images without separate training.
 
+```youtube
+url: https://www.youtube.com/watch?v=j5XknQ4MGw0
+title: ADL 14.1: Beyond Supervised Learning
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=I3by1PGKBMM
+title: ADL 14.3: Variational Auto-Encoder (VAE)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=5CJW10uSj80
+title: ADL 14.5: Self-Supervised Learning
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=Q0-8988uEiU
+title: ADL 14.7: Multimodality
+```
+
 ## Why data without annotations is still useful
 
 Professor Chen opens by saying that many of this lecture's methods have existed for a long time and some now look less practical, but the concepts are simple and often still work when applied to new techniques.
@@ -389,26 +409,6 @@ Previous lecture: [Lecture 13, Dialogue Systems and Tool Use](/posts/ai/2026-09-
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=j5XknQ4MGw0
-title: ADL 14.1: Beyond Supervised Learning
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=I3by1PGKBMM
-title: ADL 14.3: Variational Auto-Encoder (VAE)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=5CJW10uSj80
-title: ADL 14.5: Self-Supervised Learning
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=Q0-8988uEiU
-title: ADL 14.7: Multimodality
-```
 
 Original videos: [14.1 Beyond Supervised Learning](https://www.youtube.com/watch?v=j5XknQ4MGw0), [14.2 Auto-Encoder](https://www.youtube.com/watch?v=rQyhxK-fDyI), [14.3 Variational Auto-Encoder (VAE)](https://www.youtube.com/watch?v=I3by1PGKBMM), [14.4 Dual Learning](https://www.youtube.com/watch?v=zDe-RNd38bQ), [14.5 Self-Supervised Learning](https://www.youtube.com/watch?v=5CJW10uSj80), [14.6 CLIP & DALL·E 2](https://www.youtube.com/watch?v=-UpU_dfq_IU), [14.7 Multimodality](https://www.youtube.com/watch?v=Q0-8988uEiU)
 

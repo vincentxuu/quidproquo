@@ -33,6 +33,11 @@ glossary:
 
 用到的官方材料有三份：[第 12 講錄影](https://www.youtube.com/watch?v=3TdC6xb1RfY)（2025-05-06，3 小時 12 分）、投影片 [GenAI12 ControlNet 與 Fooocus](https://drive.google.com/file/d/15-cHR3PSoGVmXj0yrrzCksDJQ1fcVtir/view)（33 頁），以及[長庚衛星班課程頁](https://yangchihyuan.github.io/courses/GenerativeAI2025)上的第十二週作業說明。存取等級是 **A3**：錄影、投影片、作業題目與評分標準都公開。這一講沒有對應的 [AI-Demo](https://github.com/yenlung/AI-Demo) notebook，實作用的是 [Fooocus](https://github.com/lllyasviel/Fooocus) 這套開源軟體本身。
 
+```youtube
+url: https://www.youtube.com/watch?v=3TdC6xb1RfY
+title: 【生成式 AI】12. ControlNet 與 Fooocus（YouTube 錄影，2025-05-06）
+```
+
 ## 本週在課程中的位置
 
 L10 從 VAE 講到 latent，L11 把 Stable Diffusion 拆成 U-Net、CLIP、排程器、LoRA，並用 diffusers 做出生圖 Web App。做過的人很快會碰到一個問題：prompt 只能描述「要什麼」，沒辦法精準指定「長什麼樣」。人物要擺什麼姿勢、構圖怎麼排，全看模型心情。
@@ -210,11 +215,6 @@ pip install -r requirements_versions.txt
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入（2026-10-10 播放器回應 playableInEmbed 為 true）。影片沒有可取得的字幕，本篇引用的錄影章節時間與主題都是影片說明欄的標示，只對照說明欄、沒有逐段聽過內容，因此不加「已依字幕核對」標記。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=3TdC6xb1RfY
-title: 【生成式 AI】12. ControlNet 與 Fooocus（YouTube 錄影，2025-05-06）
-```
 
 原始影片：[【生成式 AI】12. ControlNet 與 Fooocus（YouTube 錄影，2025-05-06）](https://www.youtube.com/watch?v=3TdC6xb1RfY)
 

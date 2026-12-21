@@ -21,6 +21,11 @@ draft: false
 
 This post covers **[Lecture 3: Full Cycle of a DL Project](https://www.youtube.com/watch?v=MGqQuQEUXhk)** (2025/10/07, Andrew Ng, 1 hour 7 minutes). It is mostly live Q&A (in the captions Ng calls his own sketch a "bad drawing", so there was presumably live drawing; whether slides were used cannot be judged from the captions). Ng takes a single case (a face-recognition door system) through the entire lifecycle, putting every decision point to a class vote before giving his answer.
 
+```youtube
+url: https://www.youtube.com/watch?v=MGqQuQEUXhk
+title: Stanford CS230 | Autumn 2025 | Lecture 3: Full Cycle of a DL project
+```
+
 ## Why AI projects aren't like traditional software
 
 > "In a traditional software project you write code and you control your code. But an AI project involves code **and data**, and you almost never know what strange and wonderful things are in your data."
@@ -232,11 +237,6 @@ Ng makes this analogy himself throughout, but a few threads are worth pulling ou
 The videos below come from Stanford Online’s official CS230 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 3 (Andrew Ng; the captions open with "the full cycle of a deep learning project", and the 1:07:05 runtime matches the article). Checked item by item against the captions: the two-day deadline and "Tuesday 11:52", at least 50,000 face images, the Siamese network, sampling in cafeterias, the two VAD options (changed-pixel epsilon, about five lines of Python), picking sharp frames, Texas traffic lights, phones inspected by his team's software, the piano and Sherlock Holmes attic analogy, Claude/Gemini for coding, and the re-authentication dashboard all appear. Two fixes: (1) "no slides, whiteboard throughout" cannot be judged from captions (only the speaker calling it a "bad drawing"), so the wording is now neutral; (2) the acquisition amount is garbled in the captions (only "definitely more than tens of millions of dollars" is clear), and the text now says so.
-
-```youtube
-url: https://www.youtube.com/watch?v=MGqQuQEUXhk
-title: Stanford CS230 | Autumn 2025 | Lecture 3: Full Cycle of a DL project
-```
 
 Original videos: [Stanford CS230 | Autumn 2025 | Lecture 3: Full Cycle of a DL project](https://www.youtube.com/watch?v=MGqQuQEUXhk)
 

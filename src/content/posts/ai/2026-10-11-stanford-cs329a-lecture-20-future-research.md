@@ -23,6 +23,12 @@ draft: false
 
 需要先補先備概念，可先讀[長任務評估](/posts/ai/2026-10-11-stanford-cs329a-lecture-17-long-horizon-evaluation)。
 
+```youtube
+url: https://www.youtube.com/watch?v=AyO6wyu4DEg
+title: Stanford CS329A — Lecture 20
+captions: en
+```
+
 ## 三個瓶頸，分別需要不同證據
 
 第一是多樣性。若新資料只是同一條理由的改寫，資料量增加不一定帶來新解法。應檢查不同推理策略與任務變式，而不只計算句子長度或不同詞彙。
@@ -68,12 +74,6 @@ B 組新測試仍對十四題，但用掉 A 的三倍生成成本，能宣稱更
 ## 課程影片來源
 
 [Stanford Online — Part 9](https://www.youtube.com/watch?v=AyO6wyu4DEg)
-
-```youtube
-url: https://www.youtube.com/watch?v=AyO6wyu4DEg
-title: Stanford CS329A — Lecture 20
-captions: en
-```
 
 ## 參考資料
 

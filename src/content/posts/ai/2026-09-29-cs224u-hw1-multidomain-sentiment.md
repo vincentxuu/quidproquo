@@ -42,6 +42,11 @@ glossary:
 
 本文只講題目結構、配分、需要的資源，以及今天照原樣跑會卡在哪。**不提供任何題目的解答。**
 
+```youtube
+url: https://www.youtube.com/watch?v=PzvvtyK0QOk
+title: Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off
+```
+
 ## 它在課程裡的位置
 
 2023 年的講次表把作業一放在第一個單元「Domain adaptation for supervised sentiment」底下。4 月 5 日那堂列著「Overview of Assign/bakeoff 1」，但這一項**沒有投影片連結**，公開的只有 YouTube 上那支 overview 錄影。作業與 bake-off 在 4 月 17 日下午 3 點截止，同一時間要交 Quiz 0 與 Quiz 1（Canvas 上，校外拿不到）。
@@ -156,11 +161,6 @@ SST 那一側的風險看起來比較小：`SetFit/sst5` 在 Hub 上是純資料
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=PzvvtyK0QOk
-title: Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off
-```
 
 原始影片：[Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off](https://www.youtube.com/watch?v=PzvvtyK0QOk)
 

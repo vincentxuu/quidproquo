@@ -20,6 +20,11 @@ draft: false
 
 [Lecture 13–18](https://inst.eecs.berkeley.edu/~cs188/sp26/)從 probability、Bayes nets、exact inference、sampling 一路進到 HMM 與 particle filtering。[Project 4 Ghostbusters](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj4/)把這些概念放進一個具體任務：Pacman 看不見 ghost，只拿得到帶雜訊的 Manhattan distance，要維護位置的 belief distribution 並追上目標。
 
+```youtube
+url: https://www.youtube.com/watch?v=Q9TPylxjNoA
+title: CS188 Spring 2026 Lecture 13: Probability
+```
+
 ## Factor 操作不是機械表格
 
 Join factors 把相容資訊合起來，eliminate 則對不再需要的變數加總；variable elimination 的計算成本與中間 factor 大小會隨消去順序改變；在相同 query 與 evidence 下，正確的精確推論應得到相同結果。實作每一步都應先寫出「目前 factor 代表哪個條件分布」，再檢查 unconditioned／conditioned variables，而不是只對 dictionary key 做操作。
@@ -49,11 +54,6 @@ Join factors 把相容資訊合起來，eliminate 則對不再需要的變數加
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（[CS188 SP26] Live Lectures，28 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影在清單中（課表標為 Recording）。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=Q9TPylxjNoA
-title: CS188 Spring 2026 Lecture 13: Probability
-```
 
 原始影片：[CS188 Spring 2026 Lecture 13: Probability](https://www.youtube.com/watch?v=Q9TPylxjNoA)
 

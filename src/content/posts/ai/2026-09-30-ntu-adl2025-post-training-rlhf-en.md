@@ -47,6 +47,31 @@ Official materials:
 
 After reading you should be able to do five things: state the difference between specialists and generalists and why a generalist needs an instruction; explain what ability instruction tuning trains and its three limits; name the three steps of RLHF and what the reward model and pairwise comparisons each solve; tell apart the data that RLHF, DPO, and KTO need; and compute how many parameters LoRA trains on one weight matrix.
 
+```youtube
+url: https://www.youtube.com/watch?v=G5O93KOsBCs
+title: ADL 7.1: Post-Training (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=PfSybChNSNc
+title: ADL 7.2: Instruction Tuning / SFT (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=4Md8Y0zAXUE
+title: ADL 7.3: RLHF (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=-hchhJoH3YE
+title: ADL 7.4: InstructGPT & ChatGPT (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=ii2kMoUyNOs
+title: ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) (YouTube)
+```
+
 ## First half: post-training
 
 ### Specialists and generalists
@@ -452,31 +477,6 @@ Next lecture: [Lecture 8, RAG](/posts/ai/2026-09-30-ntu-adl2025-rag-hw3-en)
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=G5O93KOsBCs
-title: ADL 7.1: Post-Training (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=PfSybChNSNc
-title: ADL 7.2: Instruction Tuning / SFT (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=4Md8Y0zAXUE
-title: ADL 7.3: RLHF (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=-hchhJoH3YE
-title: ADL 7.4: InstructGPT & ChatGPT (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=ii2kMoUyNOs
-title: ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) (YouTube)
-```
 
 Original videos: [ADL 7.1: Post-Training (YouTube)](https://www.youtube.com/watch?v=G5O93KOsBCs), [ADL 7.2: Instruction Tuning / SFT (YouTube)](https://www.youtube.com/watch?v=PfSybChNSNc), [ADL 7.3: RLHF (YouTube)](https://www.youtube.com/watch?v=4Md8Y0zAXUE), [ADL 7.4: InstructGPT & ChatGPT (YouTube)](https://www.youtube.com/watch?v=-hchhJoH3YE), [ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) (YouTube)](https://www.youtube.com/watch?v=ii2kMoUyNOs), [ADL 2025 Fall Homework 2 (YouTube)](https://www.youtube.com/watch?v=_QiIp0WTRzI)
 

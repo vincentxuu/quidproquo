@@ -33,6 +33,16 @@ glossary:
 
 上一篇 [Lec 19–20](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-19-20-cnn-generalization) 講完 CNN 和泛化。這兩講要回答：CNN 已經很省參數了，為什麼還要一個新架構？本篇只講 attention 的主幹。位置編碼、encoder／decoder 的完整實作，留給下一篇 [HW4 導讀](/posts/learning/2026-09-29-berkeley-cs189-sp26-hw4-resnet-transformer-dnabert)，那份作業會帶你從 softmax 一路寫到能生成故事的 transformer。
 
+```youtube
+url: https://www.youtube.com/watch?v=mqaFEvi5rWE
+title: Lecture 21 錄影：Transformers
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=syp1pSf_DYY
+title: Lecture 22 錄影：Transformers (ctnd.)
+```
+
 ## Lec 21：CNN 還缺什麼
 
 講義開場把現代架構的關鍵點子列成四個：CNN、殘差連接、attention、transformer。接著回頭看已經學過的兩種網路：
@@ -193,16 +203,6 @@ Discussion 10 只有兩題，題號旁標著「F25 Dis10」，代表題目沿用
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=mqaFEvi5rWE
-title: Lecture 21 錄影：Transformers
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=syp1pSf_DYY
-title: Lecture 22 錄影：Transformers (ctnd.)
-```
 
 原始影片：[Lecture 21 錄影：Transformers](https://www.youtube.com/watch?v=mqaFEvi5rWE)、[Lecture 22 錄影：Transformers (ctnd.)](https://www.youtube.com/watch?v=syp1pSf_DYY)
 

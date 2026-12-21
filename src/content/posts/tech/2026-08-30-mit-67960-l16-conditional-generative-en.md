@@ -30,6 +30,11 @@ series:
 
 ---
 
+```youtube
+url: https://www.youtube.com/watch?v=zaMcHuJwe1w
+title: MIT 6.7960 Fall 2024 — Lec 16. Generative Models: Conditional Models
+```
+
 ## From "generate" to "conditional generate"
 
 L14–L15 were about generating `x`, but in practice we more often need **a condition `y`, and generate the matching `x`**: `y` might be a class label, a sentence, or another image. Conditional generative models answer: how do we estimate and sample from `p(x | y)`?
@@ -112,11 +117,6 @@ In other words, **VAE latent + conditional diffusion + CFG** is the basic recipe
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=zaMcHuJwe1w
-title: MIT 6.7960 Fall 2024 — Lec 16. Generative Models: Conditional Models
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 16. Generative Models: Conditional Models](https://www.youtube.com/watch?v=zaMcHuJwe1w)
 

@@ -21,6 +21,11 @@ This article covers **Stanford CS221, Autumn 2025, Lecture 15**, taught by Percy
 
 > Material gap: Official lecture material and video are public; Canvas interactions, assignment solutions, and hidden tests are unavailable.
 
+```youtube
+url: https://www.youtube.com/watch?v=Q7V13XriJEc
+title: Stanford CS221 | Autumn 2025 | Lecture 15: Logic I
+```
+
 ## Why logic: the lecture's starting problem
 
 The lecture begins with AI's basic loop—perceive, reason, act, and learn. The previous lecture covered probabilistic reasoning with Bayesian networks; this one turns to logical reasoning, first propositional logic and later first-order logic. The change is not a rejection of probability. AI also needs a language in which knowledge and rules can be stated explicitly and conclusions can be derived from them.
@@ -140,11 +145,6 @@ It does not provide Canvas interactions, assignment solutions, hidden tests, or 
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 15, the same term and lecture number this article follows. It matches item 15 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=Q7V13XriJEc
-title: Stanford CS221 | Autumn 2025 | Lecture 15: Logic I
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 15: Logic I](https://www.youtube.com/watch?v=Q7V13XriJEc)
 

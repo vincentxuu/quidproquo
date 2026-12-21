@@ -38,6 +38,21 @@ glossary:
 
 第一週的投影片就在處理這個落差。它回答一個問題：**在大型語言模型出現以前，電腦怎麼把一堆文字變成可以計算、可以排序的東西？** 答案是一條從資訊檢索長出來的管線，以及這條管線撞牆之後的兩次修補：LSA 和詞向量。
 
+```youtube
+url: https://www.youtube.com/watch?v=X7XJcm9wfFA
+title: Fall 2025 Week 1 Tue. 錄影
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=0hTqSpoNp4o
+title: Fall 2025 Week 1 Thu. 錄影
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=6Z0A4JMptT8
+title: Fall 2025 Week 2 Tue. 錄影
+```
+
 ## 語言對電腦為什麼難
 
 投影片開頭的定義很短：NLP 是讓電腦使用人類語言，被視為機器學習的一個分支；應用包括翻譯、資訊檢索、聊天機器人和資訊查證。接著它用一串例子說明「對人很簡單、對電腦很難」：
@@ -160,21 +175,6 @@ Skip-gram 的訓練流程投影片一步步畫出來：用窗口大小 1 從「T
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：YouTube 公開且可嵌入。字幕核對後，Week 1 兩支涵蓋這份投影片的前段，Week 2 Tue. 涵蓋後段。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=X7XJcm9wfFA
-title: Fall 2025 Week 1 Tue. 錄影
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=0hTqSpoNp4o
-title: Fall 2025 Week 1 Thu. 錄影
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=6Z0A4JMptT8
-title: Fall 2025 Week 2 Tue. 錄影
-```
 
 原始影片：[Fall 2025 Week 1 Tue. 錄影](https://www.youtube.com/watch?v=X7XJcm9wfFA)、[Fall 2025 Week 1 Thu. 錄影](https://www.youtube.com/watch?v=0hTqSpoNp4o)、[Fall 2025 Week 2 Tue. 錄影](https://www.youtube.com/watch?v=6Z0A4JMptT8)
 

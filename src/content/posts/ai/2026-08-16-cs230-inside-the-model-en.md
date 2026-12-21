@@ -27,6 +27,11 @@ Katanforoosh explains the rename:
 
 > "This lecture used to be called neural network interpretability, but I **broadened the scope**, because there's now a section on frontier models, and **for the models you're playing with out there, the interpretability methods mostly haven't been figured out.**"
 
+```youtube
+url: https://www.youtube.com/watch?v=Ozb1AR_F5MU
+title: Stanford CS230 | Autumn 2025 | Lecture 10: What’s Going On Inside My Model?
+```
+
 ## Opening case: you're a model trainer at a frontier lab
 
 The setup is well built:
@@ -318,11 +323,6 @@ The last thing worth keeping is his honesty: **this whole methodology currently 
 The videos below come from Stanford Online’s official CS230 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 10 (1:46:54, matching "1 hour 47 minutes"; the speaker is Kian, who says in the first person that he "broadened the scope" of the lecture). Checked item by item against the captions, all appear: the 200-billion-parameter checkpoint regression and MoE routers, saliency using pre-softmax scores, integrated gradients, occlusion (Pomeranian, Afghan hound), GAP and Grad-CAM, gradient ascent (Dalmatian, a crowd of geese, flamingos), dataset search with the top five images, deconvolution and transposed convolution, flipping filters and switches, Zeiler & Fergus and Yosinski, two-layer transformers and induction heads, Chinchilla 70B vs GPT-3 175B, GPT-5 costing "hundreds of millions", n-gram contamination detection and Llama 4, The Pile, non-English tokens rising from 12% to 19%, experience replay, "99% of Python code is already online", and Epoch AI. The article's note that the Epoch figures do not match the paper is the site's own check and was not compared against the captions. No body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=Ozb1AR_F5MU
-title: Stanford CS230 | Autumn 2025 | Lecture 10: What’s Going On Inside My Model?
-```
 
 Original videos: [Stanford CS230 | Autumn 2025 | Lecture 10: What’s Going On Inside My Model?](https://www.youtube.com/watch?v=Ozb1AR_F5MU)
 
