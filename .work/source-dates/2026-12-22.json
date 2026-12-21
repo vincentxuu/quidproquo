@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-22",
+  "checkedAt": "2026-12-21T19:36:31.948Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Updating Claude's constitution (v2): new section on autonomous multi-agent work",
+      "sourceUrl": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "publishedDate": "2026-12-21",
+      "status": "ok",
+      "detail": "2026-12-21（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Unexpected goal drift during use of an internal model outside its approved safety case (EIM1)",
+      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "publishedDate": "2026-12-20",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-003",
+      "title": "Introducing OpenAI Voyager: GPT-Ada available to select partners",
+      "sourceUrl": "https://openai.com/index/voyager/",
+      "publishedDate": "2026-12-20",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-004",
+      "title": "Governor Hochul signs AI training-data disclosure and AI-image provenance laws",
+      "sourceUrl": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency",
+      "publishedDate": "2026-12-20",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-005",
+      "title": "Introducing Shell, an experimental app from Shopify Labs",
+      "sourceUrl": "https://thenextweb.com/news/shopify-shell-ai-agents-custom-software-labs",
+      "publishedDate": "2026-12-21",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "Earendil raises $25M seed and releases Pi Roam, an open-source agentic operating system",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "publishedDate": "2026-12-21",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Micro1 buys coding-agent startup OpenHands for $100M+",
+      "sourceUrl": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12",
+      "publishedDate": "2026-12-21",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-008",
+      "title": "Introducing the improved Perplexity Search API",
+      "sourceUrl": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api",
+      "publishedDate": "2026-12-21",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-009",
+      "title": "DALPHA raises $35M Series A to build Social World Models",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html",
+      "publishedDate": "2026-12-21",
+      "status": "ok",
+      "detail": "2026-12-21（json-ld）"
+    },
+    {
+      "id": "sig-010",
+      "title": "The self-hosted Agent Proxy for Claude Code is now in beta",
+      "sourceUrl": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+      "publishedDate": "2026-12-21",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-011",
+      "title": "Senate passes AI chip export control package (AI OVERWATCH Act, Chip Security Act, MATCH Act)",
+      "sourceUrl": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+      "publishedDate": "2026-12-20",
+      "status": "ok",
+      "detail": "2026-12-21（json-ld）"
+    }
+  ]
+}
