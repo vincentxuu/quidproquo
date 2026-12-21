@@ -2,7 +2,7 @@
 
 日期：2026-12-11
 狀態：已確認，開寫 order 0＋1。
-使用者確認：2026-12-15（D2–D5；原話「D2–D4 照建議，D5 可以」。D2：9 篇弧線、範圍卡與斷崖處理照草案；D3：實作收尾併入 order 5 附錄；D4：reasoning effort 分在 order 1 與 order 6；D5：已上線的 order 0、1 核可。2026-12-14 的「ok」同時掛四題，依 `user-approval` 不算逐題核准）；2026-12-16 D6（order 2 發佈）核可，原話「ok」，當時只有 D6 一題待決；2026-12-16 D7（order 3 發佈）核可，原話「ok」，當時只有 D7 一題待決；2026-12-16 D8（order 4 發佈）核可，原話「ok」，當時只有 D8 一題待決；2026-12-17 D9（order 5 發佈）核可，原話「繼續」，當時只有 D9 一題待決；2026-12-17 D10（order 6 發佈）、D11（order 1 修正 effort 與快取一句）核可：使用者先回「可以」（同時掛兩題，依 `user-approval` 逐題重問），逐題選「Publish (recommended)」「Push it too (recommended)」
+使用者確認：2026-12-15（D2–D5；原話「D2–D4 照建議，D5 可以」。D2：9 篇弧線、範圍卡與斷崖處理照草案；D3：實作收尾併入 order 5 附錄；D4：reasoning effort 分在 order 1 與 order 6；D5：已上線的 order 0、1 核可。2026-12-14 的「ok」同時掛四題，依 `user-approval` 不算逐題核准）；2026-12-16 D6（order 2 發佈）核可，原話「ok」，當時只有 D6 一題待決；2026-12-16 D7（order 3 發佈）核可，原話「ok」，當時只有 D7 一題待決；2026-12-16 D8（order 4 發佈）核可，原話「ok」，當時只有 D8 一題待決；2026-12-17 D9（order 5 發佈）核可，原話「繼續」，當時只有 D9 一題待決；2026-12-17 D10（order 6 發佈）、D11（order 1 修正 effort 與快取一句）核可：使用者先回「可以」（同時掛兩題，依 `user-approval` 逐題重問），逐題選「Publish (recommended)」「Push it too (recommended)」；2026-12-18 D12（修正發佈日期截止時間 bug、台北午夜後推）核可，原話「ok」，當時只有 D12 一題待決；2026-12-21 D13（order 7 發佈）核可，原話「可」，當時只有 D13 一題待決
 category：`ai`（2026-12-16 更正：已發佈各篇實際用 `ai`）
 研究筆記：`.work/research/llm-auto-model-routing/research-note.md`（精讀抽取紀錄在同資料夾 `deep-read/`，來源登錄 `sources.jsonl`）
 
@@ -44,7 +44,7 @@ category：`ai`（2026-12-16 更正：已發佈各篇實際用 `ai`）
 | 4 | 級聯：先答再驗，不夠好才升級 | 什麼時候「先生成再驗證」比「事先預測」划算？驗證器多不準就開始賠？ | 已發佈 | FrugalGPT ✅、AutoMix ✅、RouterBench ✅、Copilot Fusion docs／blog ✅ |
 | 5 | 路由器值不值得 | 怎麼判斷一個路由器真的比固定用一個模型、或在兩個選好的模型間隨機挑更好？ | 已發佈 | RouterBench ✅、LLMRouterBench ✅、Misguided 🟡、Task-type gap 🟡、RouterEval 🟡、Cost-of-Pass 🟡 |
 | 6 | 多輪對話裡換模型的代價 | agent 長對話中每輪重新選模為什麼常更貴？什麼時候才該換？ | 已發佈 | GitHub Fusion blog ✅、Anthropic caching／preserved thinking ✅、OpenAI caching／reasoning 🟡、OpenRouter docs ✅、LiteLLM 🔎 |
-| 7 | 從離線到真實流量 | 離線評測過關後，怎麼在真實流量上確認路由器沒有讓品質悄悄下降？ | 待寫 | Databricks ✅、Ramp ✅、GitHub Fusion blog ✅、ChatGPT release notes 🟡、MixLLM／ParetoBandit 🟡、Cursor 方法文 🔎（動筆前補） |
+| 7 | 從離線到真實流量 | 離線評測過關後，怎麼在真實流量上確認路由器沒有讓品質悄悄下降？ | 已發佈 | Databricks ✅、Ramp ✅、GitHub Fusion blog ✅、ChatGPT release notes 🟡、MixLLM／ParetoBandit 🟡、Cursor 方法文 🔎（動筆前補） |
 | 8 | 上線後看不見的失效 | 路由器上線後，哪些失效不會出現在錯誤率上？怎麼設計才能早點看到？ | 待寫 | AgentCore ✅、SRE Book ✅、AWS Builders' Library ✅、Tail at Scale 🟡、Rerouting 🟡、Robust Router-LLMs 🟡 |
 
 篇數依據：九篇各有獨立聚焦問題，且都能對應到至少兩個讀過正文的一手來源。沒有獨立成篇的題目：semantic-router 實作（併入 2）、bandit 路由（併入 7，證據多為模擬）、路由安全（併入 8，一手證據兩篇）、reasoning effort 自動選擇（分在 1、6，見「待使用者決定」第 2 點）。
@@ -140,6 +140,7 @@ category：`ai`（2026-12-16 更正：已發佈各篇實際用 `ai`）
 - 不講：離線指標（5）；失效處理（8）；可觀測平台比較（連結）。
 - 讀完後讀者能：寫出一份路由器的上線計畫：每個階段看哪些指標、什麼條件回滾。
 - 例子：貫穿情境——文件問答流量先 shadow 一週，再對 10% 使用者開啟，用「追問率」與「轉人工率」當線上訊號。
+- 2026-12-21 實寫偏離：貫穿例子用 10% canary 與 13% A/B 兩種分流（10% 約 17.4 天、13% 兩週內完成，用不等分流樣本數公式）；補 Li 等人 WSDM 2011 replay 當離線重播方法；Cursor Compass 的數字未取得一手出處，不寫進正文。
 - 自我檢查：shadow 一週後路由器「會把 60% 請求送 S」，能不能據此估計上線後的品質？答案：不能；shadow 只觀察到決策分布，沒有 S 在那些題目上的實際答案。要嘛付費雙跑抽樣（注意隱私與工具副作用），要嘛小流量實驗。判準：有沒有觀察到被選模型的實際輸出。
 - 主圖：流程圖，回答「從離線到全量每一步看什麼、何時回滾」。離線 holdout → shadow → canary → 交叉試驗或 A/B → 全量，每階段標主要指標與回滾條件。非數據圖。
 - 前置：order 5、6。

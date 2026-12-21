@@ -284,7 +284,7 @@ The test: count the number of switches, their direction, and the TTL together, n
 
 ## Next: the bill can be computed offline, quality only shows up in production
 
-This post was about money: how much extra cache a switch writes, and at which points a switch costs nothing extra. The other half is invisible here. When reasoning is dropped after a switch and a new model takes over a history someone else wrote, whether quality gets worse is not something an offline bill can tell you. Order 7 picks this up: what a decision log should record, how to run shadow and small-traffic experiments, and how to confirm on real traffic that a router isn't quietly lowering quality.
+This post was about money: how much extra cache a switch writes, and at which points a switch costs nothing extra. The other half is invisible here. When reasoning is dropped after a switch and a new model takes over a history someone else wrote, whether quality gets worse is not something an offline bill can tell you. [Order 7](/posts/ai/2026-12-20-llm-auto-model-online-rollout-en) picks this up: what a decision log should record, how to run shadow and small-traffic experiments, and how to confirm on real traffic that a router isn't quietly lowering quality.
 
 ## References
 
