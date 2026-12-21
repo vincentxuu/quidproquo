@@ -1,5 +1,5 @@
 ---
-title: "（四）：Q-learning 玩 Swingy Monkey 與 Embedded EthiCS｜Harvard CS181 作業 6"
+title: "（四）：Q-learning 玩 Swingy Monkey 與 Embedded EthiCS｜Harvard CS181 HW6 第 4 部分"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, q-learning, reinforcement-learning, ai-ethics, homework]

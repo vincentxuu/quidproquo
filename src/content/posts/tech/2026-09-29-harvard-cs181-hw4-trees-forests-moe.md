@@ -1,5 +1,5 @@
 ---
-title: "（下）：決策樹、隨機森林與 Mixture of Experts｜Harvard CS181 作業 4／第 3 部分"
+title: "（下）：決策樹、隨機森林與 Mixture of Experts｜Harvard CS181 HW4 第 3 部分"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, decision-trees, ensemble, mixture-of-experts, homework]

@@ -1,5 +1,5 @@
 ---
-title: "A：分數函數、SDE 取樣與 score matching｜MIT 6.S184 第 3 堂"
+title: "A：分數函數、SDE 取樣與 score matching｜MIT 6.S184 第 3.1 堂"
 date: 2026-09-30
 category: ai
 type: guide

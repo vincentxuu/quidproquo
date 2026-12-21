@@ -1,5 +1,5 @@
 ---
-title: "（上）：K-means、HAC 與 PCA，沒有標籤時怎麼整理手寫數字｜Harvard CS181 作業 5／第 1 部分"
+title: "（上）：K-means、HAC 與 PCA，沒有標籤時怎麼整理手寫數字｜Harvard CS181 HW5 第 1 部分"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, machine-learning, homework, clustering, k-means, pca, unsupervised-learning]

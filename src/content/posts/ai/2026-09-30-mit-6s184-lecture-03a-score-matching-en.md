@@ -1,5 +1,5 @@
 ---
-title: "A: Score Functions, SDE Sampling, and Score Matching | MIT 6.S184 Lecture 3"
+title: "A: Score Functions, SDE Sampling, and Score Matching | MIT 6.S184 Lecture 3.1"
 date: 2026-09-30
 category: ai
 type: guide

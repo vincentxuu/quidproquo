@@ -1,5 +1,5 @@
 ---
-title: "（一）：自迴歸模型的解碼、KV Cache 與 Speculative Decoding｜Harvard CS181 作業 6"
+title: "（一）：自迴歸模型的解碼、KV Cache 與 Speculative Decoding｜Harvard CS181 HW6 第 1 部分"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, machine-learning, homework, generative-models, kv-cache, speculative-decoding]

@@ -1,5 +1,5 @@
 ---
-title: "(Part 4): Q-learning Swingy Monkey and Embedded EthiCS | Harvard CS181 Assignment 6"
+title: "(Part 4): Q-learning Swingy Monkey and Embedded EthiCS | Harvard CS181 HW6 Part 4"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, q-learning, reinforcement-learning, ai-ethics, homework]

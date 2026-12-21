@@ -1,5 +1,5 @@
 ---
-title: "(Part 1): Decoding Autoregressive Models, KV Cache, and Speculative Decoding | Harvard CS181 Assignment 6"
+title: "(Part 1): Decoding Autoregressive Models, KV Cache, and Speculative Decoding | Harvard CS181 HW6 Part 1"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, machine-learning, homework, generative-models, kv-cache, speculative-decoding]

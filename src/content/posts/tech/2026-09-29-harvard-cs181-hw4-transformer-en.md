@@ -1,5 +1,5 @@
 ---
-title: "(Part 1): Transformers, From Hand-Computed Attention to Multi-Head | Harvard CS181 Assignment 4 / Part 1"
+title: "(Part 1): Transformers, From Hand-Computed Attention to Multi-Head | Harvard CS181 HW4 Part 1"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, transformer, self-attention, attention, homework]

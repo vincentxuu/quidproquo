@@ -1,5 +1,5 @@
 ---
-title: "Supplement: Reading GPU Bottlenecks with Roofline, the Profiler, and FlashAttention | MIT 6.5940 Lab 1"
+title: "Supplement: Reading GPU Bottlenecks with Roofline, the Profiler, and FlashAttention | MIT 6.5940 F26 Lab 1"
 date: 2026-09-30
 category: ai
 type: guide

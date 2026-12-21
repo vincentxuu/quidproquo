@@ -1,5 +1,5 @@
 ---
-title: "B：Guidance 與 classifier-free guidance｜MIT 6.S184 第 3 堂"
+title: "B：Guidance 與 classifier-free guidance｜MIT 6.S184 第 3.2 堂"
 date: 2026-09-30
 category: ai
 type: guide

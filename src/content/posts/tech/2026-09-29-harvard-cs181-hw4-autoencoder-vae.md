@@ -1,5 +1,5 @@
 ---
-title: "（中）：Autoencoder 為何不能生成，VAE 補了什麼｜Harvard CS181 作業 4／第 2 部分"
+title: "（中）：Autoencoder 為何不能生成，VAE 補了什麼｜Harvard CS181 HW4 第 2 部分"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, vae, generative-models, homework, machine-learning]

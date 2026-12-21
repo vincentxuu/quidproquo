@@ -1,5 +1,5 @@
 ---
-title: "（下）：SimCLR 對比學習與 GAN，不靠標籤學表示、不靠似然做生成｜Harvard CS181 作業 5／第 3 部分"
+title: "（下）：SimCLR 對比學習與 GAN，不靠標籤學表示、不靠似然做生成｜Harvard CS181 HW5 第 3 部分"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, machine-learning, homework, self-supervised-learning, contrastive-learning, gan, generative-models]

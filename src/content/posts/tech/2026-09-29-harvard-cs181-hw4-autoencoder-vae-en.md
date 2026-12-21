@@ -1,5 +1,5 @@
 ---
-title: "(Part 2): Why Autoencoders Can't Generate, and What VAEs Add | Harvard CS181 Assignment 4 / Part 2"
+title: "(Part 2): Why Autoencoders Can't Generate, and What VAEs Add | Harvard CS181 HW4 Part 2"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, vae, generative-models, homework, machine-learning]

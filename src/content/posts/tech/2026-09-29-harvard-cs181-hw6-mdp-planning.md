@@ -1,5 +1,5 @@
 ---
-title: "（三）：MDP 的 Policy Iteration 與 Value Iteration｜Harvard CS181 作業 6"
+title: "（三）：MDP 的 Policy Iteration 與 Value Iteration｜Harvard CS181 HW6 第 3 部分"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, mdp, value-iteration, dynamic-programming, reinforcement-learning, homework]

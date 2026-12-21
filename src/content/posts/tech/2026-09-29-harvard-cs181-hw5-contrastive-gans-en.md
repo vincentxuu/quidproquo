@@ -1,5 +1,5 @@
 ---
-title: "(Part 2): SimCLR and GANs — Representations Without Labels, Generation Without Likelihoods | Harvard CS181 Assignment 5 / Part 3"
+title: "(Part 2): SimCLR and GANs — Representations Without Labels, Generation Without Likelihoods | Harvard CS181 HW5 Part 3"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, machine-learning, homework, self-supervised-learning, contrastive-learning, gan, generative-models]

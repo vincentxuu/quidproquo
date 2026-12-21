@@ -1,5 +1,5 @@
 ---
-title: "(Part 3): Policy Iteration and Value Iteration for MDPs | Harvard CS181 Assignment 6"
+title: "(Part 3): Policy Iteration and Value Iteration for MDPs | Harvard CS181 HW6 Part 3"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, mdp, value-iteration, dynamic-programming, reinforcement-learning, homework]

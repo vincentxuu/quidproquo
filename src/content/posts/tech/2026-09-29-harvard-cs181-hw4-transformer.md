@@ -1,5 +1,5 @@
 ---
-title: "（上）：Transformer 從手算注意力到多頭｜Harvard CS181 作業 4／第 1 部分"
+title: "（上）：Transformer 從手算注意力到多頭｜Harvard CS181 HW4 第 1 部分"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, transformer, self-attention, attention, homework]

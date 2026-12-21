@@ -1,5 +1,5 @@
 ---
-title: "B: Guidance and Classifier-Free Guidance | MIT 6.S184 Lecture 3"
+title: "B: Guidance and Classifier-Free Guidance | MIT 6.S184 Lecture 3.2"
 date: 2026-09-30
 category: ai
 type: guide

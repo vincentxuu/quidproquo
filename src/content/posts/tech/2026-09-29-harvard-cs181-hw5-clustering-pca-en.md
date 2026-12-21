@@ -1,5 +1,5 @@
 ---
-title: "(Part 1): K-means, HAC, and PCA on Handwritten Digits Without Labels | Harvard CS181 Assignment 5 / Part 1"
+title: "(Part 1): K-means, HAC, and PCA on Handwritten Digits Without Labels | Harvard CS181 HW5 Part 1"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, machine-learning, homework, clustering, k-means, pca, unsupervised-learning]

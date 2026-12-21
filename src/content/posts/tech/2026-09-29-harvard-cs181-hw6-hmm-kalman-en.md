@@ -1,5 +1,5 @@
 ---
-title: "(Part 2): HMMs and the Kalman Filter | Harvard CS181 Assignment 6"
+title: "(Part 2): HMMs and the Kalman Filter | Harvard CS181 HW6 Part 2"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, hidden-markov-model, kalman-filter, markov-model, homework]

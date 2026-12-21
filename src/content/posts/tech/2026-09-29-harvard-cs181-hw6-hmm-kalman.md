@@ -1,5 +1,5 @@
 ---
-title: "（二）：HMM 與 Kalman Filter｜Harvard CS181 作業 6"
+title: "（二）：HMM 與 Kalman Filter｜Harvard CS181 HW6 第 2 部分"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, hidden-markov-model, kalman-filter, markov-model, homework]

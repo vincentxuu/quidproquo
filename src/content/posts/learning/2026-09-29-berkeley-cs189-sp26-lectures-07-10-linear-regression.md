@@ -1,5 +1,5 @@
 ---
-title: "線性回歸、最小平方的幾何、正則化｜Berkeley CS189 第 7–10 堂"
+title: "線性回歸、最小平方的幾何、正則化｜Berkeley CS189 第 8–10 堂"
 date: 2026-09-29
 category: learning
 tags: [berkeley, cs189, machine-learning, course-guide, linear-regression, regularization]

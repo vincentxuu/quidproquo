@@ -1,5 +1,5 @@
 ---
-title: "Linear Regression, the Geometry of Least Squares, and Regularization | Berkeley CS189 Lectures 7–10"
+title: "Linear Regression, the Geometry of Least Squares, and Regularization | Berkeley CS189 Lectures 8–10"
 date: 2026-09-29
 category: learning
 tags: [berkeley, cs189, machine-learning, course-guide, linear-regression, regularization]

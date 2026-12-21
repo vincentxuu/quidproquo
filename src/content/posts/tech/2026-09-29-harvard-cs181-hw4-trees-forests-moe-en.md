@@ -1,5 +1,5 @@
 ---
-title: "(Part 3): Decision Trees, Random Forests, and Mixture of Experts | Harvard CS181 Assignment 4 / Part 3"
+title: "(Part 3): Decision Trees, Random Forests, and Mixture of Experts | Harvard CS181 HW4 Part 3"
 date: 2026-09-29
 category: tech
 tags: [harvard, cs181, decision-trees, ensemble, mixture-of-experts, homework]
