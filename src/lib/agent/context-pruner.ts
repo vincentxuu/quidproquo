@@ -59,6 +59,7 @@ export function estimateTextTokens(text: string): number {
 
 export interface PrunableMessage extends ContextMessage {
   toolName?: string
+  toolCallId?: string
   toolCalls?: unknown[]
 }
 
@@ -115,4 +116,78 @@ export function pruneOldToolResults<T extends PrunableMessage>(
   clearBefore(lastTurnStart)
 
   return { messages: cleared > 0 ? result : messages, cleared, estimatedTokens: total }
+}
+
+export interface HistoryPrunerLimits {
+  /** Clear older tool results once the history passes this many estimated tokens. */
+  triggerTokens: number
+  /** How far down one clearing goes; the gap to `triggerTokens` is the room until the next one. */
+  targetTokens: number
+  /** A clearing that would save less than this is skipped: it would cost the cached prefix for little. */
+  minimumSavings: number
+  /** Assistant turns at the end of the history whose tool results are left alone. */
+  keepRecentTurns: number
+}
+
+/**
+ * Limits for routine runs, chosen by replaying two recorded runs (2026-12-20): lower triggers
+ * cleared more often and cost more uncached input again. The 40k target and 20k minimum match
+ * Claude Code's context editing target and oh-my-pi's pruning defaults.
+ */
+export const ROUTINE_HISTORY_LIMITS: HistoryPrunerLimits = { triggerTokens: 80_000, targetTokens: 40_000, minimumSavings: 20_000, keepRecentTurns: 3 }
+
+/** Told to the model because facts it only saw in a cleared result would otherwise be rewritten from memory. */
+export const CLEARED_RESULTS_SYSTEM_NOTE = 'Older tool results are cleared from this conversation when it grows long. When a result holds facts you will need later, write them down in your reply with their source URL (figures, dates, names, rankings). Before you state a fact whose result was cleared and that you did not write down, call the tool again.'
+
+const SKILL_FILE = /(^|\/)\.(agents|claude)\/skills\/.+\.md$/
+
+/** Ids of calls that read skill files: those are the run's instructions, not data it can drop. */
+function skillReadCallIds(messages: PrunableMessage[]): Set<string> {
+  const ids = new Set<string>()
+  for (const message of messages) {
+    for (const call of (message.toolCalls ?? []) as Array<{ id?: string; name?: string; input?: { file_path?: unknown; path?: unknown } | null }>) {
+      if (call.id && call.name === 'Read' && SKILL_FILE.test(String(call.input?.file_path ?? call.input?.path ?? ''))) ids.add(call.id)
+    }
+  }
+  return ids
+}
+
+/**
+ * Pruner for one run whose history only grows. Providers cache a request by its unchanged
+ * prefix, and `pruneOldToolResults` alone clears a little more on nearly every turn once the
+ * budget is reached, which breaks that prefix each time. This one clears a whole batch down to
+ * `targetTokens`, then repeats exactly the same clearing until `triggerTokens` is passed again.
+ * Skill files stay readable for the whole run.
+ */
+export function createHistoryPruner<T extends PrunableMessage>(limits: HistoryPrunerLimits): (messages: T[]) => T[] {
+  const placeholders = new Map<number, string>()
+  const apply = (messages: T[]): T[] => placeholders.size === 0
+    ? messages
+    : messages.map((message, index) => {
+        const content = placeholders.get(index)
+        return content === undefined ? message : { ...message, content }
+      })
+
+  return (messages) => {
+    const current = apply(messages)
+    const total = current.reduce((sum, message) => sum + messageTokens(message), 0)
+    if (total <= limits.triggerTokens) return current
+
+    const turns = current.flatMap((message, index) => (message.role === 'assistant' ? [index] : []))
+    const end = turns.at(-limits.keepRecentTurns) ?? 0
+    const skillReads = skillReadCallIds(messages)
+    const batch = new Map<number, string>()
+    let saved = 0
+    for (let i = 0; i < end && total - saved > limits.targetTokens; i++) {
+      const { role, content, toolName, toolCallId } = current[i]
+      if (role !== 'tool_result' || content.length < MIN_PRUNABLE_CHARS) continue
+      if (toolCallId && skillReads.has(toolCallId)) continue
+      const placeholder = clearedToolResult(content.length, toolName)
+      batch.set(i, placeholder)
+      saved += estimateTextTokens(content) - estimateTextTokens(placeholder)
+    }
+    if (saved < limits.minimumSavings) return current
+    batch.forEach((placeholder, index) => placeholders.set(index, placeholder))
+    return apply(messages)
+  }
 }
