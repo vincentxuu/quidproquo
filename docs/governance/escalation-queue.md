@@ -28,7 +28,6 @@
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
 | Q-009 | 文章區塊向量積壓 80,647 筆（2026-12-08 22:58 查 D1；主因 11/20 `9d1e584d0` 改 6,740 篇）；每次部署 100 批＝2,000 筆，約 1–2 週清完；200 批會撞 embed-sync 10 分鐘上限而判失敗；20 題 live eval 仍待授權 |
 | Q-058 | 12-09、12-10 daily-digest 連兩天整天沒跑（帳號用量上限），都已本機補跑；額度重置後要用 RemoteTrigger 確認原因，並決定是否給 routine 獨立額度 |
-| Q-023 | benchmark 官方榜單抓不到已 28 天，資料來源策略未拍板 |
 | Q-057 | behavior auto-PR 引擎不存在（Q-028 拆出），需設計觸發點／權限／branch prefix／失敗處理 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
 | Q-034 | 課程標題 85 個既有問題（`--audit` 實測，原 138） |
@@ -36,7 +35,7 @@
 
 ### 已結案
 
-Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻、內文 H1（2026-12-17）。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
+Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-023（2026-12-21）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻、內文 H1（2026-12-17）。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
 
 ---
 
@@ -460,7 +459,8 @@ Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-02
 - 驗證：`check:post-quality` 掃描全站 8,344 篇，內文 H1 WARN 歸零；`pnpm test` 167 檔全過；`pnpm verify` 全綠。
 - 注意：此處置使內文 `#` 降一層，可能影響 `writing-guide.md#長文的體裁與語域` 的書寫慣例（「長文可以用 `#` 分部」仍有待同步），如後續被寫作時需一起改。
 
-## Q-023 daily-digest-benchmark 連續 8 天（09-03～09-10）抓不到 swebench.com／arena.ai／morphllm.com 排行榜原始資料，Groundlane 瀏覽器渲染已停用
+## Q-023 ✅ 已結案（2026-12-21）：daily-digest-benchmark 連續 8 天（09-03～09-10）抓不到 swebench.com／arena.ai／morphllm.com 排行榜原始資料，Groundlane 瀏覽器渲染已停用
+- 2026-12-21 結案（使用者核准方案 A）：更新 `.agents/skills/daily-digest-benchmark/SKILL.md`（並同步 `.claude/skills/`）：SWE-bench Verified 改優先 `curl` 直連 GitHub raw `leaderboards.json`；Arena 改優先官方 X 公告＋鏡像交叉比對（HF `datasets-server` 降為備選，遇 401 跳過）；正式納入 CursorBench 與 AA Coding Agent Index；停用 404 的 MorphLLM（快照 `morphllm_top3` 保留 `null` 標記 deprecated）、移出 Open LLM Leaderboard 每日必掃、移除錯誤連結 `qaskills.sh`；並在 Step 4 明訂廠商自報與聚合站矛盾數字不觸發。
 - 2026-12-06 體檢：仍開著 — 來源策略仍未拍板；12-06 snapshot 仍靠 GitHub raw＋聚合站鏡像，五個官方榜單頁面抓不到。
 - 登錄：2026-09-10（來源：`daily-digest-benchmark` routine 執行時發現）
 - 做什麼：這次執行時 Groundlane 本身可正常呼叫（`web_search`、`web_extract` 都成功回應），與 Q-021（2026-09-05，Groundlane 工具整層在 session 內查無）不是同一種故障——這次是三個 P1/P2 排行榜站台本身持續失敗：`swebench.com/`（首頁）`web_fetch` 因 `OUTPUT_LIMIT` 直接失敗；`swebench.com/verified.html` 用 `web_fetch` 與 `web_extract` 都只能拿到方法論靜態文字，實際排行表格是前端 JS 渲染，抓不到；`arena.ai/?leaderboard` 與 `arena.ai/leaderboard/agent` 兩個 URL 的 `web_fetch` 皆回 `UPSTREAM_ERROR`，加 `render: "always"` 重試後改回 `PROVIDER_UNAVAILABLE`（訊息明講「Browser rendering is disabled」）；`morphllm.com/leaderboard` 同樣兩次 `web_fetch`（含 `render: "always"`）皆 `UPSTREAM_ERROR`。查閱 `src/data/daily-signals/benchmark-snapshot.json` 的 `notes` 欄位，這個模式從 2026-09-03 到今天 09-10 已連續 8 天完全相同，每天都靠 `web_search` 補充查詢，但命中的內容清一色是第三方聚合站（llm-stats.com、iternal.ai、metatext.io、benchlm.ai 等），對同一個「SWE-bench Verified」「Arena Elo」名稱給出彼此矛盾、量級差異極大的分數（例如同名分數在不同聚合站分別落在 40%～96%），且經常把「含 scaffold 的完整榜」與「純模型自報分數」混為一談，方法論不可比，判斷為雜訊而非官方榜單真實異動，每天都選擇不採用、不產出文章（8 天皆為「今日無 Benchmark 異動」no-op）。

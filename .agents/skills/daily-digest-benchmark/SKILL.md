@@ -46,24 +46,25 @@ cat src/data/agent-watchlist.json | jq '.benchmarks[]'
 
 ## 搜尋方法
 
-### Step 3a：直接抓取排行榜頁面（主要方法）
+### Step 3a：抓取排行榜資料（結構化／交叉驗證優先）
 
-用 Groundlane `web_fetch` 抓取以下排行榜的最新狀態：
+因多數排行榜官網為前端 JS 渲染、有 bot challenge 或超過 Groundlane 單次輸出上限，不再將官網頁面視為唯一主要入口；改依以下實際可驗證的資料源順序執行（2026-12-21 依 Q-023 決議更新）：
 
-```
-工具：Groundlane MCP → web_fetch
-format: "markdown"
-```
+| 優先級 | Benchmark | 快照欄位 | 主要抓取方式 | 備註／停用說明 |
+|---|---|---|---|---|
+| **P1** | SWE-bench Verified | `swebench_verified_top5` | Bash `curl` 直連 `https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json`（本地解析 `Verified` 子榜） | `swebench.com` 為 JS 渲染且走 Groundlane 會撞輸出上限；GitHub commits API 需 repo scope，改以內容逐位元比對是否更新。 |
+| **P1** | Arena（Agent／Coding Index／Code Arena WebDev） | `lmsys_agent_top5`、`arena_coding_index_top5`、`code_arena_webdev_top5` | Groundlane `web_search` 查 Arena 官方 X 公告＋單一鏡像站（如 `benchlm`／`benchleader`）交叉比對；備選可試 HF `datasets-server`（遇 401 即跳過） | `arena.ai`／`lmarena.ai` 常被 browser challenge 擋下；HF `datasets-server` 自 2026-11-28 起可能回 401（gated/private）。 |
+| **P2** | CursorBench | `cursorbench_top5` | `web_fetch` 查 `cursor.com` 官方頁或 `benchlm` 鏡像交叉比對 | 需核對版本號（`version`）是否一致。 |
+| **P2** | AA Coding Agent Index | `aa_agentic_index_top3` | `web_search` 查官方頁／官方 X 公告與鏡像交叉比對 | 舊路徑 `artificialanalysis.ai/models/capabilities/agentic` 已 404，不直接硬抓。 |
 
-| 優先級 | Benchmark | URL | 掃描頻率 |
-|---|---|---|---|
-| **P1** | LMSYS Chatbot Arena | `https://lmarena.ai/?leaderboard` | 每日 |
-| **P1** | SWE-bench Verified | `https://www.swebench.com/` | 每日 |
-| **P2** | MorphLLM Leaderboard | `https://morphllm.com/leaderboard` | 每日 |
-| **P2** | Open LLM Leaderboard | `https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard` | 每日 |
-| **P3** | Terminal-Bench | `https://qaskills.sh/` | 每週 |
+**已停用／移出每日必掃（不再重試）**：
+- **MorphLLM Leaderboard**（`https://morphllm.com/leaderboard`）：原榜單頁已 404 下架，全網域有 Vercel Security Checkpoint，改版編輯頁欄位無法對應 `morphllm_top3`；快照欄位保留 `null`（deprecated）以維持 schema 相容，不每日抓取。
+- **Open LLM Leaderboard**（Gradio Space）：JS 渲染外殼抓不到實值，移出每日必掃。
+- **Terminal-Bench（`qaskills.sh`）**：舊連結與 Terminal-Bench 無關，已移除。
 
-每個排行榜抓取後，提取前 10 名的模型名稱和分數。
+每個排行榜取得資料後，提取前 5 名（AA Coding Agent Index 為前 3 名）的模型名稱、分數與榜單日期／版本。
+
+> 若單一來源數字無法與官方公告或第二個獨立來源核對一致，記錄於快照 `notes` 並標註「未驗證」，**不觸發發文**。
 
 ### Step 3b：用 Groundlane `web_search` 搜尋新聞信號（補充）
 
@@ -93,17 +94,7 @@ cat src/data/daily-signals/benchmark-snapshot.json 2>/dev/null || echo "{}"
 - 前 3 名的排名變動
 - 分數顯著提升（> 2 個百分點）
 
-每次抓取後更新快照：
-
-```bash
-# 寫入新快照（覆蓋舊的）
-echo '{
-  "date": "'"${TODAY}"'",
-  "lmsys_top3": [...],
-  "swebench_top3": [...],
-  "morphllm_top3": [...]
-}' > src/data/daily-signals/benchmark-snapshot.json
-```
+每次抓取後更新 `src/data/daily-signals/benchmark-snapshot.json`（保留既有欄位結構，`morphllm_top3` 維持 `null`，並於 `notes` 追加當日查核結論與來源限制）。
 
 ---
 
@@ -123,6 +114,7 @@ echo '{
 - 排名 10 名以外的變動
 - 非 Agent 相關的 benchmark 變動（如純 NLP benchmark）
 - 已報導過的同一模型同一分數
+- 單一廠商自報分數（未上官方榜）或第三方聚合站彼此矛盾、無法與官方公告／至少兩個來源核對一致的數字
 
 ---
 
