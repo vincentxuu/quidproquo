@@ -5,7 +5,7 @@ category: ai
 type: deep-dive
 tags: [ai-agent, reasoning, test-time-compute, llm, cost-optimization]
 lang: en
-tldr: "Agent decision-making under resource constraints is bounded rationality reborn: Rational Metareasoning uses VOC rewards to save 20-37% of tokens, BATS proves that adding budget without budget awareness is futile, FrugalGPT cascades cut costs by up to 98%, and Speculative Actions reduce latency by 20%. The three constraints ultimately converge into a single Pareto curve, and the overarching trend is moving from humans tuning knobs to models making resource-rational decisions on their own."
+tldr: "Agent decision-making under resource constraints is bounded rationality reborn: Rational Metareasoning uses VOC rewards to save 20-37% of tokens, BATS proves that adding budget without budget awareness is futile, FrugalGPT cascades cut costs by 98% while matching GPT-4 on one dataset, and Speculative Actions reduce latency by 20%. The three constraints ultimately converge into a single Pareto curve, and the overarching trend is moving from humans tuning knobs to models making resource-rational decisions on their own."
 description: "From metareasoning and compute-optimal scaling to budget-aware planning, this post surveys the theoretical frameworks and engineering techniques for LLM agents making optimal decisions under the triple constraints of tokens, tool calls, and latency: BATS, FrugalGPT, RouteLLM, Speculative Actions, Probe&Prefill."
 draft: false
 ---
@@ -44,7 +44,7 @@ A noteworthy evolution: the Claude API initially allowed explicit setting of thi
 
 ## Engineering Layer 2: Tool-Call Economics and Router / Cascade
 
-**The logic of model cascades is "cheap first, expensive later -- stop when good enough."** The seminal work FrugalGPT (arXiv:2305.05176) arranges LLMs from cheapest to most expensive in a cascade, querying sequentially and stopping once the answer is reliable enough -- **matching GPT-4 performance while cutting costs by up to 98%**. RouteLLM (arXiv:2406.18665) uses preference data to learn a router that dispatches queries to either a strong or weak model. Anthropic's corresponding pattern in [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) is also routing: simple questions go to Haiku, difficult ones to Sonnet / Opus.
+**The logic of model cascades is "cheap first, expensive later -- stop when good enough."** The seminal work FrugalGPT (arXiv:2305.05176) arranges LLMs from cheapest to most expensive in a cascade, querying sequentially and stopping once the answer is reliable enough -- **cutting costs by up to 98% while matching the best single model** -- but the 98% appears on only one dataset, HEADLINES (gold-news classification); the other two datasets show 73.3% and 59.2%, at March 2023 prices (details in [FrugalGPT: the 98% comes from one dataset](/posts/ai/2026-12-17-llm-auto-model-cascade-en)). RouteLLM (arXiv:2406.18665) uses preference data to learn a router that dispatches queries to either a strong or weak model. Anthropic's corresponding pattern in [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) is also routing: simple questions go to Haiku, difficult ones to Sonnet / Opus.
 
 **Reducing redundant tool calls** yields a counterintuitive finding: "LLM Agents Already Know When to Call Tools" (arXiv:2605.09252) demonstrates that **"whether to call a tool" can be linearly decoded from the model's pre-generation hidden states with AUROC 0.89-0.96** -- more accurate than the model's own verbalized reasoning. This means the model already knows when to call tools; it just does not follow through during generation. The resulting Probe&Prefill approach (lightweight linear probe + prefill steering) **reduces tool calls by 48% with only a 1.7% accuracy drop**, compared to the best baseline which saves only 6% at the same accuracy level.
 
@@ -87,6 +87,10 @@ Whether in theory or engineering, three design pillars are inescapable:
 The applicability boundaries should be stated honestly: this entire toolkit of budget-aware / multi-agent / test-time compute mechanisms is best suited for open-ended, difficult, verifiable tasks with parallelizable subtasks (coding, deep research, web search). It is not suited for simple tasks -- Anthropic explicitly states that "in most cases, optimizing a single LLM call + retrieval + in-context examples is enough," and complexity should only be added when it demonstrably improves results. Unsolved challenges: VOC is hard to estimate accurately (stopping too early vs. overthinking), confidence calibration is unreliable and can cause cascade gates to misjudge, and parallelism generates redundant tool calls.
 
 "Optimal" is never a single point but a Pareto curve. From Snell's compute-optimal scaling in 2024, to BATS's unified cost metric in 2025, to Anthropic folding thinking budgets into adaptive thinking in 2026 where the model decides for itself -- the three-year arc has a single throughline: **moving from humans tuning knobs to models making resource-rational decisions on their own.**
+
+## Update log
+
+- 2026-12-21: Added the condition behind FrugalGPT's "up to 98%" (only on the HEADLINES dataset; the other two are 73.3% and 59.2%, at 2023-03 prices), rechecked against the paper's Table 3; other sections unchanged and not re-verified.
 
 ## References
 
