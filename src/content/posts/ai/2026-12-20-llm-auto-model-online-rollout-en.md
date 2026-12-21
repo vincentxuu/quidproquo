@@ -313,7 +313,7 @@ Test: did you observe the chosen model's actual output?
 
 ## Next: from ramp-up validation to silent failures after full rollout
 
-This post's process checks quality before and during the ramp-up: each time traffic expands, first show quality stayed inside the margin. After full rollout the problem changes form: the router itself hasn't changed, but providers, traffic, and users keep changing, and some failures never show up in error rates. The fallback field in the decision log is the first sign: a rising fallback rate means the chosen model answers less and less often and requests are handed to another model; cost may fall and error rates stay flat while quality shifts. Order 8 covers these failures next: quality loss from fallback, retry amplification, and deliberate manipulation of the router.
+This post's process checks quality before and during the ramp-up: each time traffic expands, first show quality stayed inside the margin. After full rollout the problem changes form: the router itself hasn't changed, but providers, traffic, and users keep changing, and some failures never show up in error rates. The fallback field in the decision log is the first sign: a rising fallback rate means the chosen model answers less and less often and requests are handed to another model; cost may fall and error rates stay flat while quality shifts. [Order 8](/posts/ai/2026-12-21-llm-auto-model-silent-failures-en) covers these failures next: quality loss from fallback, retry amplification, and deliberate manipulation of the router.
 
 ## References
 
