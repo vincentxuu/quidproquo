@@ -1,0 +1,4 @@
+- 產出：`src/content/posts/daily/2026-12-21-benchmark-multi.md` 與 `src/content/posts/daily/2026-12-21-benchmark-multi-en.md`（series `AI Benchmark Watch` order 16），涵蓋 CursorBench 4.1（GPT-6.3 Astra Max 67.7% 登頂）與 Artificial Analysis Coding Agent Index v2.1（Perplexity CLI 60.2 / AA 取整 60 與 GitHub Copilot Fusion 並列第一，每任務 $10.92 vs $4.13），同步更新 `src/data/daily-signals/benchmark-snapshot.json`。
+- toolDegradation：無整體降級；Groundlane MCP 正常回應（server-side 聯邦走 `you`／`keenable`，`tavily`／`brave` unavailable）；`perplexity.ai` 單頁 `web_fetch` 回 `MCP response stream carried no JSON-RPC result`，改以 Artificial Analysis 官方文章、`i10x.ai` 與 `news.sulat.com` 交叉驗證；`benchleader.com/benchmarks/lmarena_coding_index` 回 404，沿用前次快照。
+- diagram-preview 未跑：無瀏覽器（缺少 Playwright Chromium），`check:diagram-geometry` 與 `check:diagram-text` 均已通過（2 篇、4 張圖，0 error）。
+- 已確認：SWE-bench Verified（curl 官方 GitHub raw `leaderboards.json`）、Arena Agent Index 與 Code Arena WebDev（`benchleader.com` 12-18 board）無觸發新報告之異動。
