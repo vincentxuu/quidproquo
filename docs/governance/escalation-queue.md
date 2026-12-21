@@ -24,9 +24,8 @@
 
 | 條目 | 目前狀態 |
 |---|---|
-| Q-002 | 0010b 已進 `migrations/`，但 soak 門檻檔不存在，PRD 仍列未套用（Tier 2） |
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
-| Q-009 | 文章區塊向量積壓 80,647 筆（2026-12-08 22:58 查 D1；主因 11/20 `9d1e584d0` 改 6,740 篇）；每次部署 100 批＝2,000 筆，約 1–2 週清完；200 批會撞 embed-sync 10 分鐘上限而判失敗；20 題 live eval 仍待授權 |
+| Q-009 | 文章區塊向量同步率 94.73%（2026-12-21 查 D1：143,951 / 151,961 synced、8,010 NULL、0 stale）；20 題 live eval 已獲確認待執行 |
 | Q-058 | 12-09、12-10 daily-digest 連兩天整天沒跑（帳號用量上限），都已本機補跑；額度重置後要用 RemoteTrigger 確認原因，並決定是否給 routine 獨立額度 |
 | Q-057 | behavior auto-PR 引擎不存在（Q-028 拆出），需設計觸發點／權限／branch prefix／失敗處理 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
@@ -35,7 +34,7 @@
 
 ### 已結案
 
-Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-023（2026-12-21）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻、內文 H1（2026-12-17）。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
+Q-001、Q-002（2026-12-21）、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-023（2026-12-21）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻、內文 H1（2026-12-17）。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
 
 ---
 
@@ -178,7 +177,8 @@ Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-02
 - 為什麼現在不能做：Tier 2（schema 變更，缺 `type` 的既有文章會直接 build 失敗）。前置條件：先用 `scripts/backfill-types.mjs` 補完缺漏文章（TODO 快照顯示約 15 篇）並抽樣驗證。
 - 接手第一步：跑 `node scripts/backfill-types.mjs` 的 dry-run 看剩餘缺漏，再讀 `src/content.config.ts`。
 
-## Q-002 Migration 0010b（settings tables 收尾）
+## Q-002 ✅ 已結案（2026-12-21）：Migration 0010b（settings tables 收尾）
+- 2026-12-21 結案（`wrangler d1 execute quidproquo-db --remote` 唯讀查證）：`sqlite_master` 僅剩 `admin_settings`，legacy `settings` 表已不存在；`d1_migrations` 顯示 `0010_admin_settings_consolidation.sql`（id 10）於 `2026-05-17 09:53:00` 套用、`0010b_drop_legacy_settings.sql`（id 33）於 `2026-09-11 03:26:46` 套用。搭配 2026-12-17 全站程式碼掃描無任何 legacy `settings` 呼叫點，收尾已完成。
 - 2026-12-06 體檢：仍開著 — 0010b 已進 `migrations/`，但 soak 門檻檔 `.omc/research/0010_legacy_settings_soak.md` 不存在，PRD 仍列未套用。
 - 2026-12-17 唯讀盤點：code 已無任何 legacy `settings` table 呼叫點（`rg "FROM settings|INTO settings|UPDATE settings|DELETE FROM settings" src/ tests/ scripts/` 全無結果；`src/lib/db/settings-store.ts` 只用 `admin_settings`），`0010` 已把 legacy 行搬入 `admin_settings`；但 soak 紀錄與 production 查證仍缺，套用仍需你確認。另注意：0010 的註解寫錯路徑 `migrations/gated/0010b_drop_legacy_settings.sql`，實際檔在 `migrations/0010b_drop_legacy_settings.sql`。
 - 登錄：2026-07-06（來源：progress.txt agent-foundation）
@@ -232,6 +232,7 @@ Q-001、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-02
 - 接手第一步：問使用者手上有哪些可寫的第一手素材（專案數據、實際踩坑、內部流程），再決定 batch 2 的題目清單。
 
 ## Q-009 RAG P0 production rollout 與 live baseline
+- **2026-12-21 D1 實測**：`post_chunks` 總數 151,961、`synced` 143,951（94.73%）、`null_hash` 8,010（5.27%）、`stale` 0。相比 12-08 的 39%（87,443 筆 NULL）已大幅收斂，距離 95% 門檻僅差約 412 筆。
 - 2026-12-06 體檢：仍開著 — `.work/rag-qwen3-rollout-plan.md:31` 的 20 題 live eval 未勾；production sync／embed 需使用者授權。
 - **2026-12-08 唯讀實測（新發現，優先於 20 題 eval）**：production `post_chunks` 142,469 筆，`embedded_hash` 與目前內容相符只有 55,026（39%），87,443 筆 NULL（7,943 篇裡 7,530 篇有），stale 0（模型版本沒有混用）。Vectorize 132,786 個向量。chunk id＝`sha256(slug::index)`，所以 NULL 的區塊多半還留著舊內容的向量，約 9.7k 個區塊完全沒有向量。成因：每次部署的 embed-sync 上限 20 批×20 筆＝400 筆，而每天新增約 400 筆區塊（12/01–12/08 每日 263–492），全站改稿會把整篇區塊重設成 NULL，積壓清不掉。要處理的是吞吐量（調高 `embedding_max_batches`、加排程專跑 embed-sync，或手動 `workflow_dispatch` 補跑），都是 production 寫入，要使用者授權。
 - **2026-12-08 已處理吞吐量**：使用者同意後把 `deploy.yml`／`content-index.yml` 的 `embedding_max_batches` 調成 200（d44671014）。驗收：每天跑 `SELECT COUNT(*), SUM(embedded_hash = desired_embedding_hash) FROM post_chunks`，相符比例應從 39% 升到 95% 以上、Vectorize 向量數接近區塊總數；達標後再跑 20 題 live eval。
