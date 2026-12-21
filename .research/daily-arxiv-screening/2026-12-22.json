@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-22",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.MA new listing Monday 2026-12-21 (new batch; cs.AI 105 new submissions, cs.MA 10)",
+    "layerB": [
+      "HF Daily Papers API (first page only; no relevant agent paper matched)"
+    ],
+    "layerC": "lookback not run in depth: only the 12-21 record reviewed (selected both, 2 off-topic); no watch entries to re-enter"
+  },
+  "generatedAt": "2026-12-21T18:37:05.885490Z",
+  "toolDegradation": "Semantic Scholar/OpenAlex paper_lookup returned not found for all three; background signals recorded as unavailable. Layer A titles via Groundlane web_extract; only ~6 of 105+10 titles read at abstract level, so the pool was screened at title level; 'Small Models, Safer Agents', 'Decision Certificates Without a Shared Snapshot', and 'GateTree' were not assessed and are not logged as watch.",
+  "candidates": [
+    {
+      "arxivId": "2612.29776",
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "AAAI-27 Trust4RSI-Agent workshop (non-archival)",
+      "citationCount": 0,
+      "citationVelocity": "no record in Semantic Scholar/OpenAlex (paper_lookup not found)",
+      "institution": "Independent researcher",
+      "communitySignals": [
+        "not found in HF Daily Papers"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 3.1 cases/labels; Table 1; Sec 4.1; Sec 4.6 post hoc; Sec 6.1 limits"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "60 synthetic cases from one template, 12 clustered base scenarios; 28 wrong approvals only",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "GitHub honest-excuse-gate linked in arXiv comments"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "supports configuration-dependent claim only",
+      "primaryLimitation": "single-author labels; only 28 wrong approvals (Wilson upper bound 12.1%)",
+      "hiddenAssumption": "labels (esp. email_code = verification completed) match the intended schema semantics",
+      "hiddenAssumptionImpact": "25 ambiguous cases carry the whole exploratory effect; if labels are wrong, config B shift may be label disagreement and the core claim reduces to config A null",
+      "presentation": "clear",
+      "presentationReason": "design, labels, limits all stated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "selected: only controlled, pre-registered test of explanation visibility in action gates; negative results reported"
+    },
+    {
+      "arxivId": "2612.29806",
+      "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "citationVelocity": "no record in Semantic Scholar/OpenAlex (paper_lookup not found)",
+      "institution": "AIBuildAI + UC San Diego",
+      "communitySignals": [
+        "not found in HF Daily Papers"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec 4; Table 22; C.12; Appendix G"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "3 benchmarks, 4 base LLMs on AppWorld, 3 repetitions, ablations incl. rule dependence; no external replication",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "no code/model release seen"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "gains supported on these benchmarks, not cross-tool",
+      "primaryLimitation": "only predefined interfaces tested; playbooks reset between runs",
+      "hiddenAssumption": "ACE and runtime-oversight baselines got comparable tuning (baseline settings not itemized in passages read)",
+      "hiddenAssumptionImpact": "gains over baseline could shrink if baselines were under-tuned; the no-app-rules ablation (68.85%) shows part of the gain is not rule-dependent",
+      "presentation": "clear",
+      "presentationReason": "method, ablations and limits stated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "speculative",
+      "decision": "selected",
+      "reason": "selected: connects gate corrections to learning with admission check; complements paper one"
+    },
+    {
+      "arxivId": "2612.29911",
+      "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "submitted EACL 2027 industry track",
+      "citationCount": 0,
+      "citationVelocity": "no record in Semantic Scholar/OpenAlex (paper_lookup not found)",
+      "institution": "AWS AI Labs",
+      "communitySignals": [
+        "not found in HF Daily Papers"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 2.5; Limitations; App F; related work"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "12,194 policies in 20 domains but benchmark and tests are model-generated; no real policies",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "no code/benchmark release seen"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "supports pipeline-works-on-synthetic-benchmark",
+      "primaryLimitation": "benchmark generated from domain descriptions, not production deployments",
+      "hiddenAssumption": "model-generated policies and adhere/violate test cases represent real organizational rules and violations",
+      "hiddenAssumptionImpact": "if synthetic cases are easier or cleaner than real policies, 92.6% overstates real accuracy; schema-valid compilation still stands",
+      "presentation": "clear",
+      "presentationReason": "pipeline, quality checks, limitations stated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "selected: addresses missing-information gap in policy enforcement; flags non-groundable and behavioral policies"
+    },
+    {
+      "arxivId": "2612.30162",
+      "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "reject",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "off-topic",
+      "reason": "biology-domain agent benchmark; not about agent architecture or safety control, only skimmed abstract"
+    }
+  ]
+}
