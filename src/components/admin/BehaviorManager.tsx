@@ -21,9 +21,6 @@ export default function BehaviorManager() {
   const [routines, setRoutines] = useState<Routine[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
-  const [saving, setSaving] = useState<Record<string, boolean>>({});
-  const [rowError, setRowError] = useState<Record<string, string>>({});
-  const [rowSaved, setRowSaved] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     (async () => {
@@ -39,29 +36,6 @@ export default function BehaviorManager() {
       }
     })();
   }, []);
-
-  async function patch(id: string, body: Record<string, unknown>) {
-    setSaving((s) => ({ ...s, [id]: true }));
-    setRowError((s) => ({ ...s, [id]: "" }));
-    setRowSaved((s) => ({ ...s, [id]: false }));
-    try {
-      const res = await fetch(`/api/admin/routines/${encodeURIComponent(id)}`, {
-        method: "PUT",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(body),
-      });
-      if (!res.ok) throw new Error(await res.text());
-      const data = (await res.json()) as { routine?: Routine };
-      if (data.routine) {
-        setRoutines((rows) => rows.map((r) => (r.id === id ? { ...r, ...data.routine } : r)));
-      }
-      setRowSaved((s) => ({ ...s, [id]: true }));
-    } catch (err) {
-      setRowError((s) => ({ ...s, [id]: err instanceof Error ? err.message : "儲存失敗" }));
-    } finally {
-      setSaving((s) => ({ ...s, [id]: false }));
-    }
-  }
 
   if (loading) {
     return (
@@ -98,7 +72,7 @@ export default function BehaviorManager() {
             <Badge variant="outline">尚無執行端讀取</Badge>
           </CardTitle>
           <CardDescription>
-            下方的開關會確實寫入資料庫（重新整理後仍在），但目前沒有任何 runner 讀取這兩個值並改變行為。執行端要怎麼消費（預設值、權限邊界）待確認，已登錄升級佇列 Q-028。
+            這兩個開關目前<strong>未實作</strong>（已停用）：站內 Worker 無法執行完整的 git／build 流程，自動開／修 PR 建議交由外部 Claude Cloud Routines 或 GitHub Actions 處理（見升級佇列 Q-057）。DB 欄位暫時保留以維持相容。
           </CardDescription>
         </CardHeader>
       </Card>
@@ -115,7 +89,6 @@ export default function BehaviorManager() {
       )}
 
       {routines.map((r) => {
-        const busy = saving[r.id] ?? false;
         const fix = toBool(r.behavior_auto_fix_pr);
         const create = toBool(r.behavior_auto_create_pr);
         return (
@@ -130,29 +103,22 @@ export default function BehaviorManager() {
               <CardDescription className="font-mono text-xs">{r.id} · {r.trigger_type}</CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <label className="flex cursor-pointer items-center gap-3 text-sm">
+              <label className="flex cursor-not-allowed items-center gap-3 text-sm text-muted-foreground">
                 <Switch
                   checked={fix}
-                  disabled={busy}
-                  onCheckedChange={(v) => patch(r.id, { behavior_auto_fix_pr: v })}
-                  aria-label={`${r.name || r.id} auto-fix PR 開關`}
+                  disabled
+                  aria-label={`${r.name || r.id} auto-fix PR 開關（未實作）`}
                 />
-                <span>Auto-fix PR（執行結果自動修成 PR）</span>
+                <span>Auto-fix PR（未實作）</span>
               </label>
-              <label className="flex cursor-pointer items-center gap-3 text-sm">
+              <label className="flex cursor-not-allowed items-center gap-3 text-sm text-muted-foreground">
                 <Switch
                   checked={create}
-                  disabled={busy}
-                  onCheckedChange={(v) => patch(r.id, { behavior_auto_create_pr: v })}
-                  aria-label={`${r.name || r.id} auto-create PR 開關`}
+                  disabled
+                  aria-label={`${r.name || r.id} auto-create PR 開關（未實作）`}
                 />
-                <span>Auto-create PR（執行完成自動開 PR）</span>
+                <span>Auto-create PR（未實作）</span>
               </label>
-              {busy && <p className="text-xs text-muted-foreground">儲存中…</p>}
-              {rowSaved[r.id] && !busy && <p className="text-xs text-muted-foreground">已儲存</p>}
-              {rowError[r.id] && (
-                <p className="text-xs text-destructive" role="alert">{rowError[r.id]}</p>
-              )}
             </CardContent>
           </Card>
         );

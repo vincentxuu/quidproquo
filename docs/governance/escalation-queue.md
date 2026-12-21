@@ -26,13 +26,12 @@
 |---|---|
 | Q-008 | SEO/AEO batch 2 仍缺你提供的第一手素材 |
 | Q-009 | 文章區塊向量同步率 94.73%（2026-12-21 查 D1：143,951 / 151,961 synced、8,010 NULL、0 stale）；20 題 live eval 已獲確認待執行 |
-| Q-057 | behavior auto-PR 引擎不存在（Q-028 拆出），需設計觸發點／權限／branch prefix／失敗處理 |
 | Q-031 | verify 0 blocking，但正式站播放驗收無獨立證據 |
 | Q-035 | 播放器位置已清（529 篇搬移完，`check-course-guide-layout --audit` 0 pending）；Wang × Founders 那條（同號）人工耳聽未做，建議改號 |
 
 ### 已結案
 
-Q-001、Q-002（2026-12-21）、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-023（2026-12-21）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-034（2026-12-21）、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055、Q-058（2026-12-21）；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻、內文 H1（2026-12-17）。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
+Q-001、Q-002（2026-12-21）、Q-003（2026-12-17）、Q-004、Q-017（含根因，2026-12-08）、Q-023（2026-12-21）、Q-029（repo 側，2026-12-08）、Q-005、Q-006、Q-011、Q-012、Q-013、Q-015、Q-016、Q-018、Q-019、Q-020、Q-021（兩個同名章節）、Q-022、Q-024、Q-025（兩條）、Q-026、Q-028、Q-034（2026-12-21）、Q-036、Q-037、Q-038、Q-039、Q-040、Q-041、Q-042、Q-043、Q-044、Q-045、Q-049、Q-051、Q-052、Q-053、Q-054、Q-055、Q-057（2026-12-21，暫緩不實作）、Q-058（2026-12-21）；未編號：2026-11-01 超長區塊、2026-11-04 部署品質閘門、2026-11-09 course-videos、2026-11-26 CVP emoji、2026-12-02 Skills 驗證受阻、內文 H1（2026-12-17）。各條的結案證據寫在該條下方「2026-12-06 體檢覆核」那一行。
 
 ---
 
@@ -610,7 +609,8 @@ Q-001、Q-002（2026-12-21）、Q-003（2026-12-17）、Q-004、Q-017（含根�
 - 接手第一步：讀 `src/lib/notification/router.ts`、`registry.ts`、`routine-hook.ts`、`src/lib/agent/routine-trigger.ts`，確認 session 完成事件從哪發出（找 session-manager 的完成回呼），再問使用者 secret 存放與預設政策。
 - 更新 2026-09-18（使用者已拍板）：secret 走 **A（env）**，behavior **預設關**。傳送端已接線：`bootstrap.ts`（`ensureGlobalChannels`，讀 `NOTIFICATION_DISCORD_WEBHOOK_URL`／`NOTIFICATION_NTFY_TOPIC`，未設定=不發送）＋`routine-hook.ts`（`dispatchRoutineNotification`，best-effort 不拋錯）＋`session-do.ts` 兩處 `transition(done)` 後呼叫；`Env` 加兩個 optional 欄位，未動 `wrangler.jsonc`。啟用方式（使用者自行操作）：`wrangler secret put NOTIFICATION_DISCORD_WEBHOOK_URL`／`NOTIFICATION_NTFY_TOPIC`。剩餘缺口：slack／email／telegram 通道無註冊、per-routine channel ID 無管理 API、behavior 開關仍無執行端消費（auto-PR 引擎本身不存在，屬新功能需另立設計）。
 
-## Q-057 ⏳ 待拍板：behavior auto-PR 引擎（Q-028 拆出的新功能）
+## Q-057 ✅ 已結案（2026-12-21，暫緩不實作）：behavior auto-PR 引擎（Q-028 拆出的新功能）
+- 2026-12-21 結案（使用者拍板路線 B）：自動開／修 PR 需完整 git／build 沙箱，不適合在 Cloudflare Worker 站內重刻；實際排程已改用外部 Claude Cloud Routines／GitHub Actions。已在 `BehaviorManager.tsx` 與 `RoutineForm.tsx` 將兩個開關標記為「未實作」並 disabled（保留 DB 欄位不動，無 migration）。若未來站內 runner 真有自動開 PR 需求再重啟設計。
 
 - 登錄：2026-12-06（來源：Q-028 體檢，查證 `behavior_auto_fix_pr`／`behavior_auto_create_pr` 全 repo 零讀取）
 - 現況：UI（`RoutineForm.tsx:224-225`、`BehaviorManager.tsx:137/146`）與 API（`api/admin/routines/[id].ts:54-55`、`index.ts:60-61`）只寫入兩個開關；runner／pipeline 沒有任何讀取點，也找不到 `createPullRequest` 或 auto-fix PR 引擎。也就是說開關存了不會改變任何行為，而且**不是少接一條線，是功能根本不存在**。

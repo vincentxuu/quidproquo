@@ -555,21 +555,23 @@ export function RoutineFormFields({
             </TabsContent>
 
             <TabsContent value="behavior" className="space-y-3 pt-2">
-              <label className="flex cursor-pointer items-center gap-3 text-sm">
+              <label className="flex cursor-not-allowed items-center gap-3 text-sm text-muted-foreground">
                 <Switch
                   checked={values.behaviorAutoFixPr}
-                  onCheckedChange={(v) => onChange({ behaviorAutoFixPr: v })}
+                  disabled
+                  aria-label="Auto-fix PR（未實作）"
                 />
-                <span>Auto-fix PR（執行結果自動修成 PR）</span>
+                <span>Auto-fix PR（未實作）</span>
               </label>
-              <label className="flex cursor-pointer items-center gap-3 text-sm">
+              <label className="flex cursor-not-allowed items-center gap-3 text-sm text-muted-foreground">
                 <Switch
                   checked={values.behaviorAutoCreatePr}
-                  onCheckedChange={(v) => onChange({ behaviorAutoCreatePr: v })}
+                  disabled
+                  aria-label="Auto-create PR（未實作）"
                 />
-                <span>Auto-create PR（執行完成自動開 PR）</span>
+                <span>Auto-create PR（未實作）</span>
               </label>
-              <p className="text-xs text-muted-foreground">設定會儲存，但目前執行端還不讀取這兩個值（見升級佇列 Q-028）。</p>
+              <p className="text-xs text-muted-foreground">此功能目前未實作（已停用）；自動開／修 PR 建議改用 Claude Cloud Routines 或 GitHub Actions（見升級佇列 Q-057）。</p>
             </TabsContent>
 
             <TabsContent value="notification" className="space-y-3 pt-2">
