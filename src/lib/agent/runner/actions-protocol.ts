@@ -171,7 +171,8 @@ export function agentBranchFor(sessionId: string): string {
 /**
  * The branch a run's work is pushed to: the branch checked out when the run ends, as in the
  * sandbox runner, except that the default branch (or a detached HEAD) goes to the run's own
- * `agent/<sessionId>` branch. A routine never lands on main without review.
+ * `agent/<sessionId>` branch. The runner never pushes main itself; the Worker merges that branch
+ * once the run succeeds, when AGENT_ROUTINE_AUTO_MERGE is on (`actions-merge.ts`).
  */
 export function resolvePushTarget(currentBranch: string, sessionId: string, defaultBranch = ROUTINE_RUNNER_REF): string {
   const branch = currentBranch.trim()

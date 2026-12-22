@@ -15,6 +15,7 @@ import { parseRunnerIngest } from '@/lib/agent/runner/actions-protocol'
 import { authorizeRunner, sessionNotRunning } from '@/lib/agent/runner/actions-auth'
 import { listBrokeredMcpTools } from '@/lib/agent/runner/actions-broker'
 import { finishActionsRun } from '@/lib/agent/runner/actions-runs'
+import { autoMergeRunBranch, shouldAutoMerge } from '@/lib/agent/runner/actions-merge'
 
 export const GET: APIRoute = async ({ params, request }) => {
   const e = env as unknown as Env
@@ -67,7 +68,19 @@ export const POST: APIRoute = async ({ params, request }) => {
   const ingest = parsed.value
 
   if (ingest.op === 'finish') {
-    const changed = await finishActionsRun(e, sessionId, ingest.status, ingest.error)
+    let status = ingest.status
+    let detail = ingest.error
+    // Merge before closing the run, so the notification says whether the work went live.
+    if (auth.session.status === 'running' && shouldAutoMerge(e.AGENT_ROUTINE_AUTO_MERGE, auth.session.routine_id, status, ingest.branch, sessionId)) {
+      const merge = await autoMergeRunBranch(e, sessionId, ingest.branch!)
+      const message = merge.merged ? `Merged ${ingest.branch} into main (${merge.sha.slice(0, 9)})` : `Not merged: ${merge.reason}`
+      await appendSessionEvent(e.DB, sessionId, { type: 'system/status', state: merge.merged ? 'finished' : 'error', message }, e.SESSION)
+      if (!merge.merged && !merge.reason.includes('already contains')) {
+        status = 'failed'
+        detail = `the work is saved on ${ingest.branch} but did not go live: ${merge.reason}`
+      }
+    }
+    const changed = await finishActionsRun(e, sessionId, status, detail)
     if (ingest.branch) {
       await e.DB.prepare('UPDATE agent_sessions SET git_ref = ?, updated_at = ? WHERE id = ?')
         .bind(ingest.branch, Date.now(), sessionId)
