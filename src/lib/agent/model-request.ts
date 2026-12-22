@@ -139,6 +139,12 @@ export function planModelRequests(toolDefs: LangChainToolDef[], systemTexts: str
   return { toolNames, wireToolDefs, historyBudget: Math.max(0, AGENT_INPUT_TOKEN_BUDGET - fixedTokens) }
 }
 
+/** The system prompts as one message: Gemini rejects a second system message, which silently took it out of the failover route. */
+export function toSystemMessages(systemTexts: string[]): BaseMessageLike[] {
+  const text = systemTexts.filter((t) => t.trim()).join('\n\n')
+  return text ? [new SystemMessage(text)] : []
+}
+
 /** History as sent to the model: older tool results cleared to fit the budget, tool names on the wire. */
 export function toModelMessages(sessionId: string, msgs: LoopMessage[], plan: ModelRequestPlan): BaseMessageLike[] {
   const pruned = pruneOldToolResults(msgs, plan.historyBudget)
