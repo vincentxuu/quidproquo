@@ -144,7 +144,9 @@ published_after: "{一週前的 ISO 日期}"
 
 `src/content/posts/daily/${TODAY}-benchmark-{benchmark-slug}.md`
 
-如果多個 benchmark 同時異動，可合併成一篇：`${TODAY}-benchmark-multi.md`
+`{benchmark-slug}` 寫成「榜單＋主角」，讓讀者從網址就知道發生什麼事，例如 `cursorbench-4-1-neon`、`agent-arena-gpt-6-3-astra`。
+
+多個 benchmark 同時異動時合併成一篇，檔名用最重要的一則變動（通常是第一名易主那則）命名，例如 `${TODAY}-benchmark-cursorbench-gpt-6-3-astra.md`。不要用 `multi`、`update`、`changes` 這類看不出內容的字。
 
 ### Frontmatter
 
