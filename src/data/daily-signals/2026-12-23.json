@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T19:41:45.605Z",
+  "routineId": "J",
+  "signalCount": 19,
+  "signals": [
+    {
+      "id": "sig-001",
+      "dateConfidence": "verified",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "crossValidationSources": [
+        "insight-tmcnet"
+      ],
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+      "source": "anthropic-blog",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publishedDate": "2026-12-21",
+      "category": "model-release",
+      "ring": 1,
+      "summary": "Anthropic 發佈 Opus 5.6 與 Sonnet 5.6。官方基準：Opus 5.6 在 FrontierCode 2.0 Main 達 57.6%、Terminal-Bench 4.1 達 73.0%；Sonnet 5.6 預設在 Claude Code 的成本約高 10%。",
+      "relevance": 0.97,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-002",
+      "dateConfidence": "verified",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "crossValidationSources": [
+        "siliconangle",
+        "thenextweb"
+      ],
+      "title": "Meta launches Muse Network for agent-to-agent coordination",
+      "source": "meta-newsroom",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "publishedDate": "2026-12-21",
+      "category": "vendor-update",
+      "ring": 1,
+      "summary": "Meta 推出 Muse Network，讓使用者的 Muse agent 與信任對象的 Muse 透過加密通道比對行事曆、轉達資訊；使用者可即時檢視對話並限制可分享內容，另開放共享 Spaces。",
+      "relevance": 0.93,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-003",
+      "dateConfidence": "verified",
+      "companies": [
+        "moonshot-kimi"
+      ],
+      "section": "F1",
+      "crossValidationSources": [
+        "officechai"
+      ],
+      "title": "Moonshot AI releases Kimi K3.2 Flash with 1M context",
+      "source": "kimi-blog",
+      "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedDate": "2026-12-22",
+      "category": "model-release",
+      "ring": 2,
+      "summary": "Moonshot 發佈首個 Flash 模型 Kimi K3.2 Flash：1M context、原生圖片影片輸入，API 定價每百萬 token 輸入 $0.30、輸出 $1.20；API 與開放權重數週內推出。官方承認與前沿模型仍有差距。",
+      "relevance": 0.85,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-004",
+      "dateConfidence": "verified",
+      "companies": [],
+      "section": "",
+      "crossValidationSources": [
+        "techcrunch"
+      ],
+      "title": "Earendil raises $25M seed and releases Pi Roam public alpha",
+      "source": "earendil-blog",
+      "sourceUrl": "https://earendil.com/posts/announcing-roam-and-seed/",
+      "publishedDate": "2026-12-21",
+      "category": "funding",
+      "ring": 2,
+      "summary": "Pi agent harness 開發商 Earendil 完成 2,500 萬美元種子輪，由 USV、Accel、Balderton 領投，同步釋出開源 agentic 作業系統 Pi Roam 公開 alpha。",
+      "relevance": 0.82,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-005",
+      "dateConfidence": "verified",
+      "companies": [],
+      "section": "",
+      "crossValidationSources": [
+        "bloomberg",
+        "chosun-biz"
+      ],
+      "title": "Pickle raises $73M Series A for personal AI agent in Korea",
+      "source": "koreatimes",
+      "sourceUrl": "https://koreatimes.co.kr/business/companies/20261222/ai-agent-pickle-draws-73-mil-investment",
+      "publishedDate": "2026-12-22",
+      "category": "funding",
+      "ring": 2,
+      "summary": "個人 AI agent Pickle 完成 7,300 萬美元 A 輪，Altos Ventures、HongShan 等參與；韓國月活從約 4 萬在兩個月內增至 100 萬。資金用於提升任務執行與資料安全。",
+      "relevance": 0.8,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-006",
+      "dateConfidence": "verified",
+      "companies": [
+        "cognition-devin"
+      ],
+      "section": "B1",
+      "crossValidationSources": [],
+      "title": "Cognition brings Devin to iPhone and iPad",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "publishedDate": "2026-12-22",
+      "category": "vendor-update",
+      "ring": 1,
+      "summary": "Cognition 的 Devin 上架 iOS/iPadOS，可從手機啟動任務、需要決策時推播、審查並合併 PR，支援語音；Pro 與 Max 在 App 內訂閱價 $25.99 與 $259.99 每月。",
+      "relevance": 0.78,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-007",
+      "dateConfidence": "verified",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "crossValidationSources": [],
+      "title": "OpenAI Agents SDK for Python v0.29.0 adds A2A executor",
+      "source": "github-openai-agents-python",
+      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+      "publishedDate": "2026-12-21",
+      "category": "framework-release",
+      "ring": 1,
+      "summary": "OpenAI Agents SDK（Python）v0.29.0 新增選用的 A2A executor，可把 agent 以 Agent2Agent 協定對外服務，並支援非串流 Runner 任務的協作式取消。",
+      "relevance": 0.8,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-008",
+      "dateConfidence": "verified",
+      "companies": [
+        "cloudflare"
+      ],
+      "section": "A1",
+      "crossValidationSources": [],
+      "title": "Cloudflare Agents SDK v0.38.0 supports Pi 1.11",
+      "source": "cloudflare-changelog",
+      "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-22-pi-harness-pi-1-11",
+      "publishedDate": "2026-12-22",
+      "category": "framework-release",
+      "ring": 1,
+      "summary": "Cloudflare Agents SDK v0.38.0 的 PiHarness 升級到 Pi 1.11：session.abort() 會歸還未處理的佇列訊息，code mode 等待核准時可停掉 VM；Pi 1.10 以下不再支援。",
+      "relevance": 0.68,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-009",
+      "dateConfidence": "verified",
+      "companies": [
+        "cursor"
+      ],
+      "section": "B1",
+      "crossValidationSources": [],
+      "title": "Pluto Security: zero-click RCE in VS Code-based AI IDEs incl. Cursor and Antigravity (CVE-2026-70094)",
+      "source": "sina-finance",
+      "sourceUrl": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypiy2613831.shtml",
+      "publishedDate": "2026-12-22",
+      "category": "security-incident",
+      "ring": 1,
+      "summary": "Pluto Security 指 VS Code 內建 JS 偵錯器的 CVE-2026-70094 讓 Cursor、Google Antigravity 等 AI IDE 在開啟惡意資料夾時、信任提示前就執行程式碼；微軟已於 11 月 10 日在 VS Code 1.145.3 修補。據中文媒體轉述，未見 Pluto 原始報告。",
+      "relevance": 0.72,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-010",
+      "dateConfidence": "unverified",
+      "companies": [],
+      "section": "",
+      "crossValidationSources": [],
+      "title": "F5 AI Guardrails SSRF (CVE-2026-144435) added to CISA KEV",
+      "source": "cybersecuritytracker",
+      "sourceUrl": "https://cybersecuritytracker.ai/vulnerabilities/CVE-2026-144435",
+      "publishedDate": "2026-12-22",
+      "category": "security-incident",
+      "ring": 3,
+      "summary": "F5 AI Guardrails 與 AI Red Team 的 SSRF 漏洞 CVE-2026-144435（CVSS 4.0 8.5）已有實際利用並列入 CISA KEV，修補期限 12/23；需管理員權限且為非預設設定。",
+      "relevance": 0.6,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-011",
+      "dateConfidence": "verified",
+      "companies": [],
+      "section": "",
+      "crossValidationSources": [
+        "axios"
+      ],
+      "title": "White House AI task force memo: enforce existing laws against AI harms",
+      "source": "whitehouse-gov",
+      "sourceUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+      "publishedDate": "2026-12-22",
+      "category": "regulation",
+      "ring": 3,
+      "summary": "白宮 AI 工作小組發布 18 頁法律備忘錄，要求各機關用既有法律處理兒童與家庭傷害、金融犯罪、網路攻擊與國安四類 AI 風險，未排除新立法，也未設期限與預算。",
+      "relevance": 0.66,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-012",
+      "dateConfidence": "verified",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "crossValidationSources": [],
+      "title": "Meta WhatsApp ban on rival AI agents faces India CCI scrutiny",
+      "source": "economictimes",
+      "sourceUrl": "https://economictimes.indiatimes.com/tech/technology/metas-whatsapp-ai-agent-ban-faces-cci-complaint-as-rivals-seek-interim-relief-in-india/articleshow/136952488.cms",
+      "publishedDate": "2026-12-22",
+      "category": "region-news",
+      "ring": 2,
+      "summary": "印度經濟時報（引述路透獨家）報導印度競爭委員會將審查 Meta 封鎖 WhatsApp 上第三方通用 AI agent 的指控；非營利組織 12/19 遞狀，CCI 尚未決定是否調查，英國、歐盟、巴西也在關注。",
+      "relevance": 0.7,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-013",
+      "dateConfidence": "verified",
+      "companies": [],
+      "section": "",
+      "crossValidationSources": [
+        "economymiddleeast"
+      ],
+      "title": "DIFC enacts updated data protection regulations on AI systems",
+      "source": "gulfbusiness",
+      "sourceUrl": "https://gulfbusiness.com/en/2026/artificial-intelligence/difc-enacts-updated-data-protection-regulations-to-strengthen-ai-governance",
+      "publishedDate": "2026-12-22",
+      "category": "region-news",
+      "ring": 3,
+      "summary": "杜拜 DIFC 即日起施行修訂後的資料保護規則，修訂 Regulation 10 並新增 Regulation 11 認證制度，釐清 AI 系統開發者與部署者責任；認證規定 2028-01-01 起強制。據媒體轉述，DIFC 官網當日無法讀取。",
+      "relevance": 0.6,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-014",
+      "dateConfidence": "verified",
+      "companies": [],
+      "section": "",
+      "crossValidationSources": [],
+      "title": "Central Bank of Kenya tightens AI rules for payment providers",
+      "source": "cio-africa",
+      "sourceUrl": "https://cioafrica.co/cbk-tightens-ai-rules-for-payment-providers-over-identity-fraud",
+      "publishedDate": "2026-12-22",
+      "category": "region-news",
+      "ring": 3,
+      "summary": "肯亞央行要求支付業者的 AI 開戶與身分驗證不得無人工監督，導入四級身分保證與深偽偵測，重大事件須 24 小時內通報。僅單一媒體來源，未讀到央行原文。",
+      "relevance": 0.58,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-015",
+      "dateConfidence": "verified",
+      "companies": [],
+      "section": "",
+      "crossValidationSources": [],
+      "title": "Brazil Chamber delays AI bill 2338/2023 vote to February 2027",
+      "source": "latintimes",
+      "sourceUrl": "https://latintimes.com/brazil-ai-bill-vote-delayed-february-2027-603248",
+      "publishedDate": "2026-12-22",
+      "category": "region-news",
+      "ring": 3,
+      "summary": "巴西眾議院議長宣布 AI 法案 2338/2023 的院會表決延至 2027 年 2 月初；12/16 草案含最高全球營收 2% 罰款與未成年人聊天機器人保護，文字仍可能修改。",
+      "relevance": 0.58,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-016",
+      "dateConfidence": "verified",
+      "companies": [],
+      "section": "",
+      "crossValidationSources": [
+        "sedaily"
+      ],
+      "title": "Dalpha raises $35M Series A for Social World Models",
+      "source": "prnewswire",
+      "sourceUrl": "https://us.acrofan.com/detail.php?number=1030210",
+      "publishedDate": "2026-12-21",
+      "category": "funding",
+      "ring": 3,
+      "summary": "首爾企業 AI 新創 Dalpha 完成 3,500 萬美元（約 470 億韓元）A 輪，K2 Investment Partners、Krafton 等參與，用於開發預測人類反應的 Social World Models。",
+      "relevance": 0.58,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-017",
+      "dateConfidence": "unverified",
+      "companies": [],
+      "section": "",
+      "crossValidationSources": [],
+      "title": "Desert Ant Labs raises €21M seed for on-device AI models",
+      "source": "eu-startups",
+      "sourceUrl": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+      "publishedDate": "2026-12-22",
+      "category": "funding",
+      "ring": 3,
+      "summary": "荷蘭 Desert Ant Labs 完成 2,100 萬歐元種子輪，Plural 與 Relentless 共同領投，開發可直接在手機與筆電上執行的高效率模型。",
+      "relevance": 0.55,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-018",
+      "dateConfidence": "unverified",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "crossValidationSources": [
+        "hindustantimes",
+        "the-decoder"
+      ],
+      "title": "OpenAI introduces GPT-6.2 Cyber for exploit finding and patching",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "publishedDate": "2026-12-21",
+      "category": "model-release",
+      "ring": 1,
+      "summary": "OpenAI 發佈資安專用模型 GPT-6.2 Cyber，經 Daybreak Red 提供給選定客戶（含 Amazon Bedrock）；官方稱在 ExploitBench Plus 達 82.7%，Gemini Titanium 63.5%、Mythos 5.2 為 36.5%。",
+      "relevance": 0.9,
+      "crossValidated": true
+    },
+    {
+      "id": "sig-019",
+      "dateConfidence": "verified",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "crossValidationSources": [
+        "the-decoder"
+      ],
+      "title": "Anthropic reports results of 14-day speed-limit pilot on AI self-improvement",
+      "source": "anthropic-blog",
+      "sourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "publishedDate": "2026-12-21",
+      "category": "regulation",
+      "ring": 1,
+      "summary": "Anthropic 公布 14 天等待期試行結果：新前沿模型在等待期內僅 0.3% 用量投入能力研究，前一代前 14 天約 12%；公司希望其他開發者與政策制定者參考。",
+      "relevance": 0.68,
+      "crossValidated": true
+    }
+  ]
+}
