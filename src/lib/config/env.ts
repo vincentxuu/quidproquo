@@ -102,6 +102,8 @@ export interface Env {
   AGENT_FLOW_DEEP_RESEARCH?: string
   // routine runner on GitHub Actions (ADR 0009): flag in vars, the two credentials are secrets
   AGENT_ROUTINE_RUNNER_ACTIONS?: string
+  /** "true" or a comma-separated list of routine ids: a successful run's agent/<sessionId> branch is merged into main, which deploys it. */
+  AGENT_ROUTINE_AUTO_MERGE?: string
   ROUTINE_RUNNER_GITHUB_TOKEN?: string
   ROUTINE_RUNNER_SECRET?: string
   // GitHub App integration for admin repo access

@@ -4,6 +4,17 @@
 
 （編號跳過 0008：另一個未合併分支已用掉。）
 
+## 修訂（2026-12-22）：成功的 run 自動合併到 main
+
+站主選擇「verify 過就直接上線」，與舊的 Claude 排程相同。這一節與 §6 衝突時以這一節為準。
+
+- **為什麼**：產出只留在 `agent/<sessionId>`，下一次 run 讀不到上次的快照，會把同一則變動當成新的重寫一次。
+- **做法**：runner 照舊只推 `agent/<sessionId>`。回報 `done` 時，Worker 用 GitHub App 呼叫 merges API，把這個分支合併進 main（`actions-merge.ts`），再結束 session，所以通知會寫出是否已經上線。GitHub App 的合併會觸發部署；workflow 內建的 `GITHUB_TOKEN` 推送則不會觸發。App 憑證只留在 Worker。
+- **條件**：只合併該 session 自己的 `agent/<sessionId>`，而且 run 必須成功（模型完成後 `pnpm verify:staged` 已通過）。`NO_OUTPUT` 沒有分支，所以不會合併。
+- **失敗**：合併衝突、App 權限不足（需要 Contents: Read and write）或 API 錯誤時，run 標成 failed，原因寫明產出仍在該分支上；main 已經包含這些變更時照常算成功。
+- **flag**：`AGENT_ROUTINE_AUTO_MERGE`，設 `true` 代表全部 routine，也可以填以逗號分隔的 routine id，`false` 代表關閉。
+- **風險**：事實錯誤不會被 verify 擋下，會直接上線；deploy 前仍會跑完整 verify。
+
 ## 修訂（2026-12-20）：金鑰只留在 Worker
 
 站主核可。這一節與下文衝突時以這一節為準，受影響的是 §1 的 inputs、§3 的驗證、§4 的 secrets、§5 的 MCP，以及「後果」裡的金鑰風險。
