@@ -450,17 +450,17 @@ git commit -m "feat: add /agent-diff Claude Code skill"
 ln -s ~/Projects/agent-architecture-diff-tool/skill/agent-diff.md ~/.claude/skills/agent-diff.md
 ```
 
-- [ ] **Step 2: Test on MaiAgentAI project**
+- [ ] **Step 2: Test on ExampleProject project**
 
 In a new Claude Code session:
 ```bash
-cd ~/Projects/MaiAgentAI
+cd ~/Projects/ExampleProject
 # then invoke /agent-diff
 ```
 
 Review the generated `agent-diff-report.md`:
 - Are all 39 dimensions scored?
-- Are scores reasonable given what we know about MaiAgentAI?
+- Are scores reasonable given what we know about ExampleProject?
 - Is evidence cited with actual file paths?
 - Are action plans actionable?
 
@@ -476,7 +476,7 @@ Common issues to watch for:
 
 Pick one of the numbered agent projects:
 ```bash
-cd ~/Projects/MaiAgentAI/projects/01-qa-rag-agent
+cd ~/Projects/ExampleProject/projects/01-qa-rag-agent
 # invoke /agent-diff
 ```
 

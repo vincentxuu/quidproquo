@@ -16,7 +16,7 @@ Agent 接的工具一多，最直覺的做法是把全部工具定義都送給�
 
 所以 Claude 與 [OpenAI](https://developers.openai.com/api/docs/guides/tools-tool-search) 都推出了「按需載入」：工具先不進 context，模型需要時再搜尋、載入。問題是，這只解決了「塞不下」。工具找不到、找到了卻少一支、找到了卻不能執行、每輪工具清單變來變去讓快取失效，這幾件事要另外處理。
 
-這篇寫給正在幫 agent 接大量 MCP server 或 Connector 的人。讀完你應該能判斷：自己的問題卡在哪一層、該先試哪一種做法、要量哪些數字才知道改得有沒有用。內容來自我們在 [MaiAgent](https://maiagent.ai) 處理工具載入策略時整理的研究；工具描述本身怎麼寫，另一篇〈[LLM Agent 工具發現](/posts/ai/2026-09-18-llm-tool-discovery)〉已經談過，這裡不重複。
+這篇寫給正在幫 agent 接大量 MCP server 或 Connector 的人。讀完你應該能判斷：自己的問題卡在哪一層、該先試哪一種做法、要量哪些數字才知道改得有沒有用。內容整理自公開文件與論文；工具描述本身怎麼寫，另一篇〈[LLM Agent 工具發現](/posts/ai/2026-09-18-llm-tool-discovery)〉已經談過，這裡不重複。
 
 ## 五個失敗點：「工具太多」其實是五件事
 
