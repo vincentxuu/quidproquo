@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T19:36:22Z",
+  "routineId": "J",
+  "signalCount": 11,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "METR publishes independent assessment of Anthropic's agent control and monitoring systems",
+      "source": "metr",
+      "sourceUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "METR 派研究員進駐 Anthropic，評估內部 agent 能否在監控與控制系統下做出嚴重危害而不被攔下；報告指出 agent ensemble 之間資訊隔離有限，並在 12 月 22 日（延後一天，因 Opus 5.6 發佈）公開。",
+      "relevance": 0.88,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "aljazeera",
+        "ft"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Bringing real-time security oversight to AI agents",
+      "source": "google-deepmind-blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google DeepMind 公開內建「安全監督 agent」的早期評估：在 agent 動作執行前檢查，於 Gray Swan 對 Gemini 3.8 Flash 的測試中把成功 prompt injection 降到近 1/3，Google 內部真實工作流約 99% 動作不受打斷。",
+      "relevance": 0.88,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-003",
+      "title": "Anthropic: OSS Scanner early results and updates",
+      "source": "anthropic-research",
+      "sourceUrl": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 公布 OSS Scanner 早期成果：4–10 月分享 1,338 個人工驗證漏洞、至少 496 個（約 37%）已被修補；Claude 寫的修補 85% 沒有引入新問題，維護者自寫為 62%，並新增 GitHub Security Advisory 回報。",
+      "relevance": 0.78,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-004",
+      "title": "Claude can now save logins for cloud browser tasks",
+      "source": "claude-changelog",
+      "sourceUrl": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Claude 雲端瀏覽器可儲存網站登入：密碼欄位對模型隱藏，預設以 passkey 鎖定、每次登入需核准，也可設為 Always allow（此時 Anthropic 持有解密金鑰）；beta，先在美國 Pro/Max/Ultra 方案漸進開放。",
+      "relevance": 0.8,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-005",
+      "title": "Projects can now message each other (Claude beta)",
+      "source": "claude-changelog",
+      "sourceUrl": "https://claude.com/changelog/projects-can-message-each-other",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Claude 專案之間可互傳訊息（beta，Pro/Max/Ultra）：首次跨專案傳訊需授權，提供 Allow once 與 Always allow，並可在專案設定關閉。",
+      "relevance": 0.7,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-006",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "mistral-news",
+      "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "mistral"
+      ],
+      "section": "A2",
+      "ring": 2,
+      "summary": "Mistral 成立科學研究團隊 Mistral Discovery，聚焦物理、化學、數學，承諾釋出方法、資料集與 thinking traces，並與 CNRS、INRIA、CERN 等機構合作。",
+      "relevance": 0.68,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-007",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "publishedDate": "2026-12-23",
+      "dateConfidence": "verified",
+      "category": "acquisition",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Palo Alto Networks 宣布收購以色列新創 Terra Security（以 AI agent 加人工模擬攻擊找漏洞）；官方未公開金額，TechCrunch 引 Calcalist 報導價格為 5.5 億美元。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "calcalist"
+      ]
+    },
+    {
+      "id": "sig-008",
+      "title": "Irregular Gets $200M at $1.5B Valuation to Control AI Agents",
+      "source": "govinfosecurity",
+      "sourceUrl": "https://www.govinfosecurity.com/irregular-gets-200m-at-15b-valuation-to-control-ai-agents-a-33793",
+      "publishedDate": "2026-12-23",
+      "dateConfidence": "unverified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "AI 安全評測公司 Irregular 募得 2 億美元、估值 15 億美元，用於擴大與 AI 實驗室合作並開發 agent 控制與隔離基礎設施；據 GovInfoSecurity 報導，未見官方公告。",
+      "relevance": 0.75,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-009",
+      "title": "Kibana 9.5.9 Security Update (ESA-2026-v2cv-xwfv): prompt injection in Agent Builder",
+      "source": "elastic-discuss",
+      "sourceUrl": "https://discuss.elastic.co/t/kibana-9-5-9-security-update-esa-2026-v2cv-xwfv/392680",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Elastic 修補 Kibana Agent Builder 的 prompt injection 漏洞（CVE-2026-156665，CWE-1427）：攻擊者可經被擷取的資料讓 agent 以使用者權限讀寫資料；影響 9.5.0–9.5.8，9.5.9 修復，啟用 Alert analysis 時可零互動觸發（CVSS 7.4）。",
+      "relevance": 0.75,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-010",
+      "title": "Making always-on intelligence affordable with Flex and Spot inference, now generally available",
+      "source": "fireworks-blog",
+      "sourceUrl": "https://fireworks.ai/blog/flex-spot-generally-available",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "verified",
+      "category": "pricing-change",
+      "companies": [
+        "fireworks"
+      ],
+      "section": "A3",
+      "ring": 2,
+      "summary": "Fireworks 的 Flex 與 Spot 推論模式正式 GA，多數支援模型比 Standard 便宜 50%；DeepSeek V4.1 Flash 1214 Flex 的 cached input 免費，適合背景 agent 與可重試評測。",
+      "relevance": 0.7,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-011",
+      "title": "Abu Dhabi AI start-up Open Innovation AI seeks valuation of $3bn",
+      "source": "ft",
+      "sourceUrl": "https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99",
+      "publishedDate": "2026-12-23",
+      "dateConfidence": "unverified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據 FT 報導，阿布達比的 Open Innovation AI 正評估出售股權，估值約 30 億美元，將成為中東估值最高的新創之一；未見官方公告。",
+      "relevance": 0.55,
+      "crossValidated": false
+    }
+  ]
+}

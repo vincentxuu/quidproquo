@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-24",
+  "checkedAt": "2026-12-23T19:36:22.760Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "METR publishes independent assessment of Anthropic's agent control and monitoring systems",
+      "sourceUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Bringing real-time security oversight to AI agents",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Anthropic: OSS Scanner early results and updates",
+      "sourceUrl": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Claude can now save logins for cloud browser tasks",
+      "sourceUrl": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "publishedDate": "2026-12-22",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-005",
+      "title": "Projects can now message each other (Claude beta)",
+      "sourceUrl": "https://claude.com/changelog/projects-can-message-each-other",
+      "publishedDate": "2026-12-22",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-006",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "publishedDate": "2026-12-23",
+      "status": "ok",
+      "detail": "2026-12-24（json-ld）"
+    },
+    {
+      "id": "sig-008",
+      "title": "Irregular Gets $200M at $1.5B Valuation to Control AI Agents",
+      "sourceUrl": "https://www.govinfosecurity.com/irregular-gets-200m-at-15b-valuation-to-control-ai-agents-a-33793",
+      "publishedDate": "2026-12-23",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-009",
+      "title": "Kibana 9.5.9 Security Update (ESA-2026-v2cv-xwfv): prompt injection in Agent Builder",
+      "sourceUrl": "https://discuss.elastic.co/t/kibana-9-5-9-security-update-esa-2026-v2cv-xwfv/392680",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-23（meta:article:published_time）"
+    },
+    {
+      "id": "sig-010",
+      "title": "Making always-on intelligence affordable with Flex and Spot inference, now generally available",
+      "sourceUrl": "https://fireworks.ai/blog/flex-spot-generally-available",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-011",
+      "title": "Abu Dhabi AI start-up Open Innovation AI seeks valuation of $3bn",
+      "sourceUrl": "https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99",
+      "publishedDate": "2026-12-23",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    }
+  ]
+}
