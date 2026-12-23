@@ -73,7 +73,7 @@ description: 用自己的帳號實際操作第三方服務（SaaS／Web app／ag
 ## 跟其他 skill 的關係
 
 - `deep-research`：先讀官方文件、blog、demo 建立假設；本 skill 用實測去證實或推翻（例：官方說「頁面薄」，實測推翻）。
-- `codebase-analysis`：L6 對照自家時讀 maiagent-* 原始碼。
+- `codebase-analysis`：L6 對照自家時讀 自家原始碼。
 - `playwright-second-browser`：Playwright MCP 被別的 session 佔用（`Browser is already in use`）時，複製登入 profile 自起第二個 Chrome 繼續錄；其腳本模板的 `page.on('response')` 也比 MCP 更適合整段錄 API body。
 - `agent-ux-review`：L6 對照可直接套五則心法找 agent 化缺口。
 - `post`：筆記成熟後轉 deep-dive 專文（Claude Code on the web 專文即由此而來）。

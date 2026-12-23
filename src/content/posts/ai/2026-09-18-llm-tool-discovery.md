@@ -5,8 +5,8 @@ category: ai
 type: deep-dive
 tags: [agent-tools, tool-use, prompt-engineering, anthropic, context-engineering, mcp]
 lang: zh-TW
-tldr: "Agent 有 workspace_browse 工具卻說「找不到檔案」——問題不在工具實作，在工具描述。Anthropic、OpenAI、Google 三家的官方指南都指向同一件事：觸發條件和工作流程要寫在 tool description 裡。一份 2025 年研究發現 97.1% 的 MCP 工具描述有品質問題。"
-description: "從一個真實的 AI Agent 不主動使用搜尋工具的案例出發，整理三大供應商官方指南、學術研究與社群實踐，歸納出讓 LLM 可靠地發現和使用工具的四個原則。"
+tldr: "Agent 有搜尋檔案的工具卻說「找不到檔案」——問題不在工具實作，在工具描述。Anthropic、OpenAI、Google 三家的官方指南都指向同一件事：觸發條件和工作流程要寫在 tool description 裡。一份 2025 年研究發現 97.1% 的 MCP 工具描述有品質問題。"
+description: "從 AI Agent 不主動使用搜尋工具的常見情境出發，整理三大供應商官方指南、學術研究與社群實踐，歸納出讓 LLM 可靠地發現和使用工具的四個原則。"
 draft: false
 ---
 
@@ -14,7 +14,7 @@ draft: false
 
 Agent 有能力做一件事，跟 Agent 知道自己能做這件事，是兩回事。
 
-我們的產品 [MaiAgent](https://maiagent.ai) 裡，MaiGPT 的 AI 助理有一組 `workspace_browse` 工具，能搜尋使用者所有可存取的檔案工作區。但使用者說「幫我改 RAG_原理與影響要素.md 檔名」時，Agent 回了一句「找不到檔案，目前沒有掛載任何工作區」就停了——完全沒嘗試用工具搜尋。
+假設一個 AI 助理有 `browse_files` 工具，能搜尋使用者有權限的所有資料夾。使用者說「幫我把 `meeting-notes.md` 改名」，它卻回答找不到檔案就停了，完全沒試著用工具搜尋。
 
 工具能力完整，API 沒壞，測試能通過。問題出在哪？
 
@@ -26,24 +26,20 @@ Agent 有能力做一件事，跟 Agent 知道自己能做這件事，是兩回�
 
 ## 問題根源：工具描述太被動
 
-我們原本的設計分成兩層：
+常見的設計會把資訊分成兩層。以下是示意寫法：
 
-**System prompt（可用性描述）**：
+**System prompt**：
 ```
-You cannot mount or switch a workspace yourself;
-offer to help the user find one with workspace_browse
+You can help the user look for files with browse_files
 when appropriate.
 ```
 
 **Tool description（工具描述）**：
 ```
-Browse file workspaces the user has access to.
-Actions: "list_workspaces" returns all accessible workspaces...
-Use this to help the user find files even when no workspace
-is mounted on this conversation.
+Browse the user's folders. Use this to help find files.
 ```
 
-兩邊都有提到 `workspace_browse`，但都太被動——「when appropriate」和「Use this to help」把決定權留給了 Agent 的推理，而 Agent 選擇了「先告訴使用者找不到」。
+兩邊都提到 `browse_files`，但都太被動。「when appropriate」和「Use this to help」把決定權留給 Agent，它很容易先告訴使用者找不到。
 
 ## 四個原則：三家供應商的共識
 
@@ -71,9 +67,9 @@ Google 的 [Gemini function calling 指南](https://docs.cloud.google.com/gemini
 
 ```
 WORKFLOW:
-(1) list_workspaces → 找到相關工作區
-(2) list_directory + workspace_id → 看資料夾結構
-(3) expand_folder + folder_id → 找到具體檔案
+(1) list_roots → 找到相關位置
+(2) list_folder + root_id → 看資料夾結構
+(3) open_folder + folder_id → 找到具體檔案
 ```
 
 這不是限制 Agent 的自由度，是降低它「猜錯該怎麼做」的機率。依 Anthropic 的 [context engineering 文章](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)，好的 context 設計像寫給新同事的 onboarding 文件——不假設對方知道流程。
@@ -87,7 +83,7 @@ WORKFLOW:
 | 寫法 | 效果 |
 |---|---|
 | ✗ 「Do NOT say you cannot find a file」 | Agent 知道不該說，但可能換個方式表達同樣的意思 |
-| ✓ 「Your FIRST step is list_workspaces」 | Agent 有明確的第一步行動 |
+| ✓ 「Your FIRST step is list_roots」 | Agent 有明確的第一步行動 |
 | ✓✓ 兩者並用 | 正面指令在前，防護語在後 |
 
 OpenAI 的建議同樣偏向正面指令：「Use the system prompt to describe when (and when not) to use each function. Generally, tell the model _exactly_ what to do.」——先說什麼時候用，再說什麼時候不用。
@@ -98,13 +94,13 @@ OpenAI 的建議同樣偏向正面指令：「Use the system prompt to describe 
 
 ```json
 {
-  "action": "list_workspaces"
+  "action": "list_roots"
 }
 ```
 
 ```json
 {
-  "action": "expand_folder",
+  "action": "open_folder",
   "folder_id": "abc-123"
 }
 ```
@@ -121,36 +117,27 @@ OpenAI 的建議同樣偏向正面指令：「Use the system prompt to describe 
 
 ## 修正前後對比
 
-**修正前**（tool description）：
+以下用同一個工具示意。
+
+**修正前**：
 ```
-Browse file workspaces the user has access to.
-Actions: "list_workspaces" returns all accessible workspaces;
-"list_directory" returns the directory tree of a specific
-workspace (provide workspace_id);
-"expand_folder" returns files in a specific folder
-(provide folder_id).
-Use this to help the user find files even when no workspace
-is mounted on this conversation.
+Browse the user's folders. Actions: list_roots, list_folder,
+open_folder. Use this to help find files.
 ```
 
 **修正後**：
 ```
-Browse and search file workspaces the user has access to.
-WHEN TO USE: whenever the user mentions a file by name,
-asks to find/read/modify/rename a file, or references
-workspace contents — even if no workspace is mounted on
-this conversation.
-Your FIRST step is always action="list_workspaces" to
-discover available workspaces.
-WORKFLOW: (1) list_workspaces → pick the relevant workspace,
-(2) list_directory with workspace_id → see the folder tree,
-(3) expand_folder with folder_id → find the specific file.
-...
-IMPORTANT: never tell the user you cannot find a file
-without completing this workflow first.
+Browse and search the user's folders.
+WHEN TO USE: the user names a file, or asks to find, read,
+edit, or rename one.
+FIRST STEP: call action="list_roots".
+WORKFLOW: (1) list_roots → pick a location,
+(2) list_folder with root_id → see the folders,
+(3) open_folder with folder_id → find the file.
+Do not say a file is missing until these steps are done.
 ```
 
-差異：觸發條件（WHEN TO USE）、第一步行動、完整流程、防護語——全部在 tool description 裡，一個地方講完。用六要素檢查：Purpose ✓、Guidelines ✓、Limitations（隱含在 workflow 裡）、Parameter Explanation ✓、Length（約 120 字）、Examples（可再加）。
+差異：觸發條件（WHEN TO USE）、第一步行動、完整流程、防護語——全部在 tool description 裡，一個地方講完。用六要素檢查：Purpose ✓、Guidelines ✓、Limitations（隱含在 workflow 裡）、Parameter Explanation ✓、Length（精簡）、Examples（可再加）。
 
 ## 適用場景與限制
 
@@ -158,11 +145,11 @@ without completing this workflow first.
 
 - 多步驟工具（需要先查再讀再寫）
 - 沒有明顯觸發訊號的工具（使用者說「幫我改檔名」，Agent 不一定聯想到要先搜尋）
-- 有前置條件的工具（必須先掛載工作區才能讀檔——但其實不用掛載也能瀏覽）
+- 看起來有前置條件的工具（Agent 以為要先開啟資料夾，其實可以直接瀏覽）
 
 不適用的情況：Agent 呼叫工具但參數填錯（那是 schema 設計問題），或工具本身有 bug。
 
-tool description 也不是越長越好。依我們的經驗，超過 200 字的 description 開始出現 Agent 忽略後半段的情況。把最重要的觸發條件和第一步放在最前面。
+tool description 也不是越長越好。把最重要的觸發條件和第一步放在最前面。
 
 ## 整體來說
 

@@ -16,7 +16,7 @@ When an agent gets a lot of tools, the obvious move is to send every tool defini
 
 So Claude and [OpenAI](https://developers.openai.com/api/docs/guides/tools-tool-search) both ship on-demand loading: tools stay out of context until the model searches for and loads them. That only solves "it doesn't fit." Tools that can't be found, toolsets missing one piece, tools that are found but can't run, and tool lists that shift every turn and break the cache all need separate handling.
 
-This post is for people wiring an agent to many MCP servers or connectors. By the end you should be able to tell which layer your problem sits in, which approach to try first, and which numbers tell you whether a change helped. It comes from research we did while working on tool-loading strategy at [MaiAgent](https://maiagent.ai). How to write the tool descriptions themselves is covered in [LLM Agent Tool Discovery](/posts/ai/2026-09-18-llm-tool-discovery-en) and isn't repeated here.
+This post is for people wiring an agent to many MCP servers or connectors. By the end you should be able to tell which layer your problem sits in, which approach to try first, and which numbers tell you whether a change helped. It is based on public documentation and papers. How to write the tool descriptions themselves is covered in [LLM Agent Tool Discovery](/posts/ai/2026-09-18-llm-tool-discovery-en) and isn't repeated here.
 
 ## Five failure points: "too many tools" is really five problems
 

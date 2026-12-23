@@ -1,6 +1,6 @@
 ---
 name: codebase-analysis
-description: 追蹤本機 repo 的程式碼結構與實作邏輯：定位關鍵檔案、追資料流、列相依與風險，產出附檔案與行號的分析報告（quidproquo 與 MaiAgent 三個 repo）。觸發：分析程式碼、看一下 code、trace code、API 怎麼實作、這個功能怎麼做、現有系統、目前架構、可行性評估。研究第三方服務改用 service-teardown。
+description: 追蹤本機 repo 的程式碼結構與實作邏輯：定位關鍵檔案、追資料流、列相依與風險，產出附檔案與行號的分析報告。觸發：分析程式碼、看一下 code、trace code、API 怎麼實作、這個功能怎麼做、現有系統、目前架構、可行性評估。研究第三方服務改用 service-teardown。
 ---
 
 # codebase-analysis skill
@@ -12,7 +12,7 @@ description: 追蹤本機 repo 的程式碼結構與實作邏輯：定位關鍵�
 | 情境 | 用 | 不用 |
 |---|---|---|
 | 「RAG 查詢在這個站裡怎麼走的？」 | ✅ | |
-| 「MaiAgent 的 AI Slide 編輯 API 怎麼實作？」 | ✅ | |
+| 「這個 API 怎麼實作？」 | ✅ | |
 | 「做 X 功能要動哪些檔、成本多大？」 | ✅（可行性評估） | |
 | 「Genspark 的 AI Edit 怎麼做的？」 | | ❌ 第三方服務 → service-teardown |
 | 「這個 endpoint 為什麼回 500？」 | | ❌ 除錯 → diagnosing-bugs |
@@ -68,7 +68,7 @@ description: 追蹤本機 repo 的程式碼結構與實作邏輯：定位關鍵�
 
 ## 跟其他 skill 的關係
 
-- `service-teardown`：L6 對照自家產品時呼叫本 skill 讀 MaiAgent 原始碼。
+- `service-teardown`：L6 對照自家產品時呼叫本 skill 讀自家原始碼。
 - `diagnosing-bugs`：本 skill 交代「正常時怎麼跑」，除錯迴圈交給它。
 - `codebase-design`／`domain-modeling`：分析完要改介面或補 CONTEXT.md 時接手。
 - `notion-spec-codebase-annex`：分析結果要回寫 Notion 時用它。
@@ -76,4 +76,3 @@ description: 追蹤本機 repo 的程式碼結構與實作邏輯：定位關鍵�
 ## 詳細參考
 
 - `references/quidproquo-map.md`：本 repo（Astro 6 SSR＋Cloudflare Workers）的目錄地圖與速查表。
-- `references/maiagent-map.md`：maiagent-django／admin-vue／vue 的目錄地圖、關鍵路徑模式、速查表。

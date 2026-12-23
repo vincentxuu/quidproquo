@@ -5,8 +5,8 @@ category: ai
 type: deep-dive
 tags: [agent-tools, tool-use, prompt-engineering, anthropic, context-engineering, mcp]
 lang: en
-tldr: "An agent with a workspace_browse tool said 'file not found' instead of searching. Anthropic, OpenAI, and Google's official guides all point to the same fix: put trigger conditions and workflows in the tool description. A 2025 study found 97.1% of MCP tool descriptions have quality issues."
-description: "Starting from a real case of an AI agent failing to use its search tool proactively, this post distills guidance from three major LLM providers, academic research, and community practices into four principles for reliable tool discovery."
+tldr: "An agent with a file-search tool can still say 'file not found' instead of searching. Anthropic, OpenAI, and Google's official guides all point to the same fix: put trigger conditions and workflows in the tool description. A 2025 study found 97.1% of MCP tool descriptions have quality issues."
+description: "Starting from the common case of an AI agent failing to use its search tool proactively, this post distills guidance from three major LLM providers, academic research, and community practices into four principles for reliable tool discovery."
 draft: false
 ---
 
@@ -14,7 +14,7 @@ draft: false
 
 An agent having the ability to do something and an agent knowing it can do something are two different things.
 
-In our product [MaiAgent](https://maiagent.ai), the MaiGPT assistant has a `workspace_browse` tool that can search all file workspaces accessible to the user. When a user asked "rename RAG_原理與影響要素.md for me," the agent replied "file not found, no workspace is mounted" and stopped — without ever attempting to search.
+Take an assistant with a `browse_files` tool that can search every folder the user has access to. The user asks it to rename `meeting-notes.md`. The agent replies that it cannot find the file and stops, without ever trying to search.
 
 The tool worked. The API was fine. Tests passed. So what was wrong?
 
@@ -26,24 +26,20 @@ The result isn't broken tools — it's agents that don't know when to use them.
 
 ## Root Cause: Passive Tool Descriptions
 
-Our original design had two layers:
+A common design spreads the information over two layers. These are illustrative examples:
 
-**System prompt (availability block)**:
+**System prompt**:
 ```
-You cannot mount or switch a workspace yourself;
-offer to help the user find one with workspace_browse
+You can help the user look for files with browse_files
 when appropriate.
 ```
 
 **Tool description**:
 ```
-Browse file workspaces the user has access to.
-Actions: "list_workspaces" returns all accessible workspaces...
-Use this to help the user find files even when no workspace
-is mounted on this conversation.
+Browse the user's folders. Use this to help find files.
 ```
 
-Both mentioned `workspace_browse`, but both were too passive — "when appropriate" and "Use this to help" left the decision to the agent's reasoning, and the agent chose to tell the user it couldn't find the file first.
+Both mention `browse_files`, but both are passive. "When appropriate" and "use this to help" leave the decision to the agent, and it can easily decide to report that the file is missing first.
 
 ## Four Principles: Consensus Across Three Providers
 
@@ -71,9 +67,9 @@ Listing three actions and letting the agent figure out the order means it might 
 
 ```
 WORKFLOW:
-(1) list_workspaces → find the relevant workspace
-(2) list_directory + workspace_id → see the folder structure
-(3) expand_folder + folder_id → locate the specific file
+(1) list_roots → find the relevant location
+(2) list_folder + root_id → see the folder structure
+(3) open_folder + folder_id → locate the specific file
 ```
 
 This doesn't limit the agent's autonomy — it reduces the probability of guessing wrong. According to Anthropic's [context engineering article](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), good context design reads like an onboarding doc for a new colleague — it doesn't assume they know the process.
@@ -87,7 +83,7 @@ The [LangChain community](https://www.digitalapplied.com/blog/langchain-ai-agent
 | Approach | Effect |
 |---|---|
 | ✗ "Do NOT say you cannot find a file" | Agent knows not to say it, but may rephrase to the same effect |
-| ✓ "Your FIRST step is list_workspaces" | Agent has a clear first action |
+| ✓ "Your FIRST step is list_roots" | Agent has a clear first action |
 | ✓✓ Both combined | Positive instruction first, guardrail second |
 
 OpenAI's advice leans the same way: "Use the system prompt to describe when (and when not) to use each function. Generally, tell the model _exactly_ what to do." — say when to use first, when not to use second.
@@ -98,13 +94,13 @@ According to [Anthropic's tool definition docs](https://docs.anthropic.com/en/do
 
 ```json
 {
-  "action": "list_workspaces"
+  "action": "list_roots"
 }
 ```
 
 ```json
 {
-  "action": "expand_folder",
+  "action": "open_folder",
   "folder_id": "abc-123"
 }
 ```
@@ -121,36 +117,27 @@ Beyond principles, there's quantitative evidence:
 
 ## Before and After
 
-**Before** (tool description):
+An illustrative rewrite of the same description.
+
+**Before**:
 ```
-Browse file workspaces the user has access to.
-Actions: "list_workspaces" returns all accessible workspaces;
-"list_directory" returns the directory tree of a specific
-workspace (provide workspace_id);
-"expand_folder" returns files in a specific folder
-(provide folder_id).
-Use this to help the user find files even when no workspace
-is mounted on this conversation.
+Browse the user's folders. Actions: list_roots, list_folder,
+open_folder. Use this to help find files.
 ```
 
 **After**:
 ```
-Browse and search file workspaces the user has access to.
-WHEN TO USE: whenever the user mentions a file by name,
-asks to find/read/modify/rename a file, or references
-workspace contents — even if no workspace is mounted on
-this conversation.
-Your FIRST step is always action="list_workspaces" to
-discover available workspaces.
-WORKFLOW: (1) list_workspaces → pick the relevant workspace,
-(2) list_directory with workspace_id → see the folder tree,
-(3) expand_folder with folder_id → find the specific file.
-...
-IMPORTANT: never tell the user you cannot find a file
-without completing this workflow first.
+Browse and search the user's folders.
+WHEN TO USE: the user names a file, or asks to find, read,
+edit, or rename one.
+FIRST STEP: call action="list_roots".
+WORKFLOW: (1) list_roots → pick a location,
+(2) list_folder with root_id → see the folders,
+(3) open_folder with folder_id → find the file.
+Do not say a file is missing until these steps are done.
 ```
 
-The difference: trigger condition (WHEN TO USE), first action, complete workflow, guardrail — all in the tool description, in one place. Checking against the six components: Purpose ✓, Guidelines ✓, Limitations (implicit in workflow), Parameter Explanation ✓, Length (~120 words), Examples (could add more).
+The difference: trigger condition (WHEN TO USE), first action, complete workflow, guardrail — all in the tool description, in one place. Checking against the six components: Purpose ✓, Guidelines ✓, Limitations (implicit in workflow), Parameter Explanation ✓, Length (short), Examples (could add more).
 
 ## When This Applies (and When It Doesn't)
 
@@ -158,11 +145,11 @@ These principles apply to the "agent has a tool but doesn't use it" scenario, co
 
 - Multi-step tools (search first, then read, then write)
 - Tools without obvious trigger signals (user says "rename my file" — the agent doesn't necessarily think to search first)
-- Tools with perceived prerequisites (must mount a workspace to read files — but browsing doesn't require mounting)
+- Tools with perceived prerequisites (the agent assumes a folder must be opened first, when browsing works without it)
 
 Not applicable when: the agent calls the tool but fills in wrong parameters (that's a schema design issue), or the tool itself has a bug.
 
-Tool descriptions shouldn't be infinitely long either. In our experience, descriptions beyond 200 words start seeing the agent ignore the latter half. Put the most important trigger condition and first step at the very beginning.
+Tool descriptions shouldn't be infinitely long either. Put the most important trigger condition and first step at the very beginning.
 
 ## The Takeaway
 
