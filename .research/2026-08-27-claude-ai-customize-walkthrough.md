@@ -65,7 +65,7 @@
 - Memory 分兩區，表格欄位 Name／Summary／Last updated／Actions：
   - **You**：Profile（Who Vincent is — affiliation and working language，Jul 18）
   - **Topics**：Languages（Working language preferences）、Recent Work（Recent AI-related exploration…），皆 Jul 18
-- 點 Profile → 詳情：Summary＋Details 條列（名字、依 email 網域推斷任職 MaiAgent 並做 AI agent 相關工作、
+- 點 Profile → 詳情：Summary＋Details 條列（名字、依 email 網域推斷任職公司 並做 AI agent 相關工作、
   部分情境使用繁體中文）＋ **Delete** 鈕。細節是條列句、可整筆刪除，看不到單條編輯。
 
 ## 觀察
