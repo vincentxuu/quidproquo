@@ -79,15 +79,15 @@ Trigger 三選一卡片（可 **Add another trigger** 疊加）：
 ## 第二輪：實際建立並跑一次（2026-08-27 09:55–10:00）
 
 建立 `walkthrough-test (safe to delete)`（`trig_01UiyFoLajjeVMZVGu6MioEq`），
-repo `Playma-Co-Ltd/maiagent-api-examples`、Sonnet 5、Weekly、唯讀指令。跑完後已切 **Enabled = Off**
+repo `example-org/example-repo`、Sonnet 5、Weekly、唯讀指令。跑完後已切 **Enabled = Off**
 （狀態「Paused · All triggers are paused」），**未刪除**，留給使用者決定。
 
 ### 表單各下拉的實際選項
 - **Model**：Default／Fable 5／Opus 5／Sonnet 5／Haiku 4.5／Opus 4.8／Opus 4.7／Opus 4.6／Sonnet 4.6；表單預設顯示 Opus 5。
-- **Repository**：只列 GitHub App 有裝的 org——本帳號是 Playma-Co-Ltd 的 16 個 repo，**個人帳號 vincentxuu 的 quidproquo 不在清單**，搜尋也找不到。要用個人 repo 得先在 GitHub 裝 Claude GitHub App。
+- **Repository**：只列 GitHub App 有裝的 org——本帳號是 example-org 的 16 個 repo，**個人帳號 vincentxuu 的 quidproquo 不在清單**，搜尋也找不到。要用個人 repo 得先在 GitHub 裝 Claude GitHub App。
 - **Cloud environment**：只有「Default」＋「Edit cloud environment」入口。
 - **Schedule → Custom**：出現 Cron expression 框，Daily 09:00 GMT+8 會轉成 `0 1 * * *`——cron 以 UTC 儲存。
-- **GitHub event**：選 repo 後才可用。快捷：PR opened（預設）／PR merged／Release published／Issue opened／Custom；Custom 是事件下拉（如 `pull_request.opened`）＋「Add a filter condition」。警語：「Fires on every matching event — this can consume your routine run limits quickly. Add a filter to narrow it down.」並顯示「Runs as vincent.xu@maiagent.ai」。
+- **GitHub event**：選 repo 後才可用。快捷：PR opened（預設）／PR merged／Release published／Issue opened／Custom；Custom 是事件下拉（如 `pull_request.opened`）＋「Add a filter condition」。警語：「Fires on every matching event — this can consume your routine run limits quickly. Add a filter to narrow it down.」並顯示「Runs as user@example.com」。
 
 ### ⚠ Connector 載入時序問題（實際踩到）
 表單剛開時 Connectors 分頁只顯示 1 個（Asana），我把它移除後按 Create；建立完成的細節頁卻掛了 **13 個 connector**

@@ -115,7 +115,7 @@
                     - generic [ref=f20e504]:
                       - generic [ref=f20e505]:
                         - generic [ref=f20e506]: 
-                        - generic [ref=f20e507]: Playma-Co-Ltd/maiagent-api-examples
+                        - generic [ref=f20e507]: example-org/example-repo
                       - generic [ref=f20e508]: Slack
                       - generic [ref=f20e512]:
                         - paragraph [ref=f20e516]: M
@@ -182,8 +182,8 @@
             - generic [ref=f20e657]:
               - generic [ref=f20e658]:
                 - generic [ref=f20e659]: 
-                - generic [ref=f20e660]: Playma-Co-Ltd/maiagent-api-examples
-                - button "Remove Playma-Co-Ltd/maiagent-api-examples" [ref=f20e661] [cursor=pointer]:
+                - generic [ref=f20e660]: example-org/example-repo
+                - button "Remove example-org/example-repo" [ref=f20e661] [cursor=pointer]:
                   - generic [ref=f20e662]: 
               - combobox "Select a repository" [ref=f20e663] [cursor=pointer]:
                 - generic [ref=f20e664]: 

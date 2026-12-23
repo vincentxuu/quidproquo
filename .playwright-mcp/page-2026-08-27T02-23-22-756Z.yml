@@ -76,9 +76,9 @@
                   - button "Cloud" [ref=e155] [cursor=pointer]:
                     - generic [ref=e156]: 
                   - generic [ref=e158]:
-                    - combobox "maiagent-api-examples" [ref=e159] [cursor=pointer]:
+                    - combobox "example-repo" [ref=e159] [cursor=pointer]:
                       - generic [ref=e160]: 
-                    - textbox [ref=e162]: "{\"id\":868727297,\"name\":\"maiagent-api-examples\",\"owner\":{\"login\":\"Playma-Co-Ltd\",\"type\":\"Organization\",\"id\":117419745},\"default_branch\":\"main\",\"visibility\":\"public\",\"private\":false,\"archived\":false,\"disabled\":false,\"fork\":false,\"permissions\":{\"admin\":false,\"maintain\":true,\"push\":true,\"triage\":true,\"pull\":true},\"size\":1338,\"description\":null,\"language\":null,\"pushed_at\":\"2026-02-12T07:25:23Z\",\"topics\":[]}"
+                    - textbox [ref=e162]: "{\"id\":868727297,\"name\":\"example-repo\",\"owner\":{\"login\":\"example-org\",\"type\":\"Organization\",\"id\":117419745},\"default_branch\":\"main\",\"visibility\":\"public\",\"private\":false,\"archived\":false,\"disabled\":false,\"fork\":false,\"permissions\":{\"admin\":false,\"maintain\":true,\"push\":true,\"triage\":true,\"pull\":true},\"size\":1338,\"description\":null,\"language\":null,\"pushed_at\":\"2026-02-12T07:25:23Z\",\"topics\":[]}"
                     - combobox "main" [ref=e163] [cursor=pointer]:
                       - generic [ref=e164]: 
                     - textbox [ref=e166]: main

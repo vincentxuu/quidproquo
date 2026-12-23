@@ -2,7 +2,7 @@
 
 來源：Playwright 登入 vincent（Max 20x）帳號，從 https://claude.ai/code 開一個雲端 session 走完
 「選 repo → 下指令 → 觀察執行 → 收尾」。指令為唯讀（列目錄、數副檔名），repo 用低風險的
-`Playma-Co-Ltd/maiagent-api-examples`。session `session_015q98CFVKJ2LCtjsp7ue98F`，跑完後已 Archive。
+`example-org/example-repo`。session `session_015q98CFVKJ2LCtjsp7ue98F`，跑完後已 Archive。
 相關：Routines 實測 `.research/2026-08-27-claude-code-routines-web-ui-walkthrough.md`；
 專文 `src/content/posts/tech/deep-dive/2026-08-26-claude-code-on-the-web*.md`（order 38）。
 
@@ -13,7 +13,7 @@
 | 控制項 | 預設 | 點開看到 |
 |---|---|---|
 | 環境 | **Default** | 三選一：**Local**（「downloads the Claude desktop app · Desktop only」附 Download）／**Cloud**／**Remote Control** |
-| Select repo… | 空 | 只列裝了 GitHub App 的 org（Playma-Co-Ltd 16 個 repo），與 Routines 相同；旁邊有 Add repository（可多 repo） |
+| Select repo… | 空 | 只列裝了 GitHub App 的 org（example-org 16 個 repo），與 Routines 相同；旁邊有 Add repository（可多 repo） |
 | 分支 | 選 repo 後出現 **main** | — |
 | Mode | **Auto**（「Claude handles permission decisions」） | **Accept edits**（Automatically accept all file edits）／**Plan**（Create a plan before making changes），快捷鍵 1/2/3 |
 | Add（＋） | — | Add files or photos ⌘U／Slash commands／Connectors（顯示「1 needs reconnection」＝Slack） |
@@ -65,7 +65,7 @@
 - 頁面很多 popover 是 base-ui portal，用 `[data-base-ui-portal]` 抓文字最穩。
 - Notifications banner 與 Settings 的「Save preferences」提示都會攔截點擊，先按 Not now。
 - 分支按鈕 role 抓不到（`main` 是 combobox 樣式），本次沒展開分支清單。
-- Session actions → Archive **沒有確認對話框**，直接封存並回到 /code；回到首頁後 composer 記住上次的 repo／分支／模型（maiagent-api-examples · main · Sonnet 5）。
+- Session actions → Archive **沒有確認對話框**，直接封存並回到 /code；回到首頁後 composer 記住上次的 repo／分支／模型（example-repo · main · Sonnet 5）。
 
 ## 5. 網路層（第二輪補齊：以 Playwright `browser_network_requests` 錄整個 session，未掛 page.on 監聽器）
 
@@ -623,7 +623,7 @@ worker  assistant tool_use mcp__github__pull_request_read (get / get_status) →
   `--remote-control [name]`。
 - 實跑 `claude --teleport session_…`（在非該 repo 的目錄）：先出「Quick safety check: Is this a project you created or one you
   trust?」信任確認 → 然後直接拒絕：「**You must run claude --teleport session_… from a checkout of
-  Playma-Co-Ltd/maiagent-api-examples.**」→ teleport 不會幫你 clone，只在 remote 相符的本機 checkout 內接手；
+  example-org/example-repo**」→ teleport 不會幫你 clone，只在 remote 相符的本機 checkout 內接手；
   `-p`（非互動）模式下靜默無輸出。本機 clone 該公司 repo 的步驟被使用者中止，未做接手後的觀察。
 - 對照 §11：沙箱 env 有 `CLAUDE_CODE_MESSAGING_SOCKET`／`WEBSOCKET_AUTH_FILE_DESCRIPTOR`，teleport 接手後推測走同一條
   session ingress（`--sdk-url`）拉 transcript 續跑，未驗證。
@@ -891,7 +891,7 @@ worker  user/tool_result "User has approved your plan. You can now start coding.
   UI 的 Mode 按鈕隨之切成 Auto，接續執行不再有權限卡。這次沒有 §11.1 的 worker 重啟／`SessionStart:resume`
   （上次是連點兩次造成），流程乾淨：approve → `Bash pwd && ls` → `Write`。
 - `ExitPlanMode` 請求帶 `requires_user_interaction: true`——與官方「`requiresUserInteraction` 的工具在任何 mode 都問人」一致。
-- 多 repo 陷阱：composer 還留著兩個 repo，Claude 自行選了 `maiagent-api-docs-gitbook` 建檔（沒問我）；平台在兩個 repo 都建了
+- 多 repo 陷阱：composer 還留著兩個 repo，Claude 自行選了 `example-repo` 建檔（沒問我）；平台在兩個 repo 都建了
   `claude/asana-connector-permission-test-<6碼>` 分支。多 repo 時指令要明講目標 repo。
 
 ### 21.3 「Create pull requests automatically」的真相（B5）
@@ -902,9 +902,9 @@ worker  user/tool_result "User has approved your plan. You can now start coding.
 - 附帶：因 composer 殘留兩個 repo，這次 push 到兩個 repo 各一支 `claude/auto-pr-timing-test-hbrrm4`。
 
 ### 21.4 本輪清理狀態
-- 待手動刪的遠端分支（沙箱憑證不能刪 ref）：`maiagent-api-examples`：`claude/pr-walkthrough-test-y9ysuo`、
+- 待手動刪的遠端分支（沙箱憑證不能刪 ref）：`example-repo`：`claude/pr-walkthrough-test-y9ysuo`、
   `claude/auto-pr-test-nb6cn4`、`claude/auto-pr-timing-test-hbrrm4`、`claude/asana-connector-permission-test-dxq9b8`；
-  `maiagent-api-docs-gitbook`：`claude/auto-pr-timing-test-hbrrm4`、`claude/asana-connector-permission-test-dxq9b8`（後者未 push，
+  `example-repo`：`claude/auto-pr-timing-test-hbrrm4`、`claude/asana-connector-permission-test-dxq9b8`（後者未 push，
   只在沙箱）、`claude/multi-repo-test-3jbqwq`（未 push）。
 - Settings「Create pull requests automatically」已關回 Off；兩個測試 session 已 Archive。
 

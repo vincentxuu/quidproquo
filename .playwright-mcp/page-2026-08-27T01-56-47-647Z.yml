@@ -81,8 +81,8 @@
               - generic [ref=f20e156]:
                 - generic [ref=f20e294]:
                   - generic [ref=f20e295]: 
-                  - generic [ref=f20e296]: Playma-Co-Ltd/maiagent-api-examples
-                  - button "Remove Playma-Co-Ltd/maiagent-api-examples" [ref=f20e297] [cursor=pointer]:
+                  - generic [ref=f20e296]: example-org/example-repo
+                  - button "Remove example-org/example-repo" [ref=f20e297] [cursor=pointer]:
                     - generic [ref=f20e298]: 
                 - combobox "Select a repository" [ref=f20e157] [cursor=pointer]:
                   - generic [ref=f20e158]: 
