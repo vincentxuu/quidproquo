@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-25",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/new Thursday 2026-12-24 (first ~42 of 99 new items screened via WebFetch; cs.MA not read)",
+    "layerB": [
+      "not run: HF Daily/Semantic Scholar unreachable via Groundlane; not retried"
+    ],
+    "layerC": "lookback not run in depth: no watch entries re-entered"
+  },
+  "generatedAt": "2026-12-24T18:55:00Z",
+  "toolDegradation": "groundlane refused (sign-in required); Exa 402 no credits; used built-in WebFetch for arXiv listing/abs/html",
+  "candidates": [
+    {
+      "arxivId": "2612.37838",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar not queried; published 1-2 days",
+      "institution": "not listed on abs page",
+      "communitySignals": [
+        "not checked (HF Daily API not reachable via fallback chain)"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "html full text read: method, results tables, limitations sections"
+      ],
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "partial-artifacts",
+      "editorialConfidence": "medium",
+      "hiddenAssumption": "agent failures on 41 tasks / 8 runs represent general production behavior; contamination untested",
+      "hiddenAssumptionImpact": "ranking and absolute rates may shift; direction (self-reported done unreliable) rests on deterministic replay so likely holds",
+      "presentation": "clear",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "primaryLimitation": "simulated time/traffic/clusters; no contamination test; one harness per model",
+      "decision": "selected",
+      "reason": "selected: replay grading shows 76% of self-reported done runs fail after production moves on; strongest evidence of the day on agent self-report trust"
+    },
+    {
+      "arxivId": "2612.38463",
+      "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar not queried; published 1-2 days",
+      "institution": "not listed on abs page",
+      "communitySignals": [
+        "not checked (HF Daily API not reachable via fallback chain)"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "html full text read: method, results tables, limitations sections"
+      ],
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "partial-artifacts",
+      "editorialConfidence": "medium",
+      "hiddenAssumption": "simulated optimistic judge and designed harmful canaries resemble real judge bias and real harmful skills",
+      "hiddenAssumptionImpact": "mechanism (sparse use + optimism hides harm) likely holds; 16/18 vs 2/18 magnitudes are tied to the simulation",
+      "presentation": "clear",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "speculative",
+      "primaryLimitation": "harmful skills are interface/format canaries; natural-skill labels from 1-13 screening tasks",
+      "decision": "selected",
+      "reason": "selected: gives a concrete control (random withholding) for skill retirement; complements PEB on trusting success signals"
+    },
+    {
+      "arxivId": "2612.38007",
+      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar not queried; published 1-2 days",
+      "institution": "AWS (per body)",
+      "communitySignals": [
+        "not checked (HF Daily API not reachable via fallback chain)"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "html full text read: method, results tables, limitations sections"
+      ],
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-provided",
+      "editorialConfidence": "medium",
+      "hiddenAssumption": "human closure records are independent of the system's own output (no anchoring)",
+      "hiddenAssumptionImpact": "Level 1 trend claims weaken; the finding that evaluator stability needs measuring is unaffected",
+      "presentation": "clear",
+      "relevance": "direct",
+      "novelty": "adaptation",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "primaryLimitation": "Level 2 class labels not human validated, kappa 0.431",
+      "decision": "selected",
+      "reason": "selected: real 70-agent deployment and open reporting of verifier agreement; completes the 'trust the signal' theme"
+    },
+    {
+      "arxivId": "2612.37982",
+      "title": "Glass-Box Your Compaction: Explaining and Controlling Agent Working Memory with Graph Edits",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "pilot on 38 BFCL questions, no code; evidence thinner than the three selected (abstract-level only read)",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.38377",
+      "title": "Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "skill-learning topic overlaps Skill Lock-In, which has concrete numbers and baselines; TBS abstract gives no numbers, no code",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.38351",
+      "title": "AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "title-level screening only; memory topic not read in body, lower today-importance than selected",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.38051",
+      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "title-level screening only; domain-specific benchmark, not read in body",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.38291",
+      "title": "(ID guessed from WebFetch summary; resolves to unrelated math paper)",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "off-topic",
+      "reason": "WebFetch-inferred ID resolved to a math.MG paper; discarded, 'Silent gaming in clinical AI agents' not located",
+      "hiddenAssumption": "not-assessed"
+    }
+  ]
+}
