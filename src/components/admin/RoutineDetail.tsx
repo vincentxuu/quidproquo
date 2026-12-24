@@ -1,6 +1,14 @@
 import { useState, useEffect, useCallback } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 import { describeCron } from "@/lib/agent/routine-schedule";
 import { DEFAULT_MODEL_LABEL, RoutineFormDialog, type RoutineRow } from "./RoutineForm";
 
@@ -34,6 +42,10 @@ export default function RoutineDetail({ routineId }: { routineId: string }) {
   const [runSearch, setRunSearch] = useState("");
   const [editOpen, setEditOpen] = useState(false);
   const [runNow, setRunNow] = useState<RunNowState>({ status: "idle" });
+  const [toggling, setToggling] = useState(false);
+  const [deleteOpen, setDeleteOpen] = useState(false);
+  const [deleting, setDeleting] = useState(false);
+  const [actionError, setActionError] = useState("");
 
   const load = useCallback(async () => {
     try {
@@ -120,6 +132,52 @@ export default function RoutineDetail({ routineId }: { routineId: string }) {
     }
   };
 
+  // Pausing keeps the routine and its runs; resuming starts from the next scheduled slot.
+  const handleToggleEnabled = async (next: boolean) => {
+    if (toggling) return;
+    setToggling(true);
+    setActionError("");
+    try {
+      const res = await fetch(`/api/admin/routines/${encodeURIComponent(routineId)}`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ enabled: next }),
+      });
+      const data = (await res.json().catch(() => ({}))) as { routine?: RoutineRow; error?: string };
+      if (!res.ok || !data.routine) {
+        setActionError(`${next ? "恢復" : "暫停"}失敗：${data.error || `HTTP ${res.status}`}`);
+        return;
+      }
+      setRoutine(data.routine);
+    } catch {
+      setActionError("網路錯誤，請稍後再試");
+    } finally {
+      setToggling(false);
+    }
+  };
+
+  // Deleting removes the routine only; its past runs stay under /admin/sessions.
+  const handleDelete = async () => {
+    if (deleting) return;
+    setDeleting(true);
+    setActionError("");
+    try {
+      const res = await fetch(`/api/admin/routines/${encodeURIComponent(routineId)}`, { method: "DELETE" });
+      if (!res.ok) {
+        const data = (await res.json().catch(() => ({}))) as { error?: string };
+        setActionError(`刪除失敗：${data.error || `HTTP ${res.status}`}`);
+        setDeleteOpen(false);
+        return;
+      }
+      window.location.href = "/admin/routines";
+    } catch {
+      setActionError("網路錯誤，請稍後再試");
+      setDeleteOpen(false);
+    } finally {
+      setDeleting(false);
+    }
+  };
+
   if (error) {
     return (
       <p className="py-8 text-center text-sm text-destructive">{error}</p>
@@ -150,9 +208,15 @@ export default function RoutineDetail({ routineId }: { routineId: string }) {
       {/* Header */}
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <h2 className="text-lg font-bold text-foreground">{routine.name}</h2>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
           <Button variant="outline" size="sm" onClick={() => setEditOpen(true)}>
             編輯
+          </Button>
+          <Button variant="outline" size="sm" onClick={() => handleToggleEnabled(!enabled)} disabled={toggling}>
+            {toggling ? (enabled ? "暫停中…" : "恢復中…") : enabled ? "暫停" : "恢復"}
+          </Button>
+          <Button variant="danger-soft" size="sm" onClick={() => setDeleteOpen(true)}>
+            刪除
           </Button>
           <Button size="sm" onClick={handleRunNow} disabled={starting}>
             {starting ? "啟動中…" : "立即執行"}
@@ -170,6 +234,34 @@ export default function RoutineDetail({ routineId }: { routineId: string }) {
           load();
         }}
       />
+
+      <Dialog open={deleteOpen} onOpenChange={(open) => !deleting && setDeleteOpen(open)}>
+        <DialogContent>
+          <DialogHeader>
+            <DialogTitle>刪除「{routine.name}」？</DialogTitle>
+            <DialogDescription>
+              刪除後不會再自動執行，也無法復原。過去的執行紀錄仍保留在 Sessions。只想先停一陣子的話，用「暫停」就好。
+            </DialogDescription>
+          </DialogHeader>
+          <DialogFooter>
+            <Button type="button" variant="outline" onClick={() => setDeleteOpen(false)} disabled={deleting}>
+              取消
+            </Button>
+            <Button type="button" variant="destructive" onClick={handleDelete} disabled={deleting}>
+              {deleting ? "刪除中…" : "確定刪除"}
+            </Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
+
+      {actionError && (
+        <div role="alert" className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-destructive/40 bg-destructive/5 p-3 text-sm text-destructive">
+          <span>{actionError}</span>
+          <Button variant="ghost" size="sm" onClick={() => setActionError("")}>
+            關閉
+          </Button>
+        </div>
+      )}
 
       {runNow.status === "started" && (
         <div role="status" className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-border bg-card p-3 text-sm">
