@@ -20,7 +20,7 @@ import { resolveProviderKeySets } from '../../retrieval/provider-key-store'
 import { discoverTools, getToolPermission, loadServers, mcpServerCredential } from '../../mcp-proxy/registry'
 import { callTool } from '../../mcp-proxy/client'
 import { estimateGoCost } from '../../model-routes/opencode-go-cost'
-import type { ParseResult } from './actions-protocol'
+import { routineFlagEnabled, type ParseResult } from './actions-protocol'
 import { mcpToolDefs } from './actions-tools'
 
 export interface RunnerModelRequest {
@@ -74,14 +74,16 @@ export function parseRunnerMcpRequest(body: unknown): ParseResult<RunnerMcpReque
 
 export async function runBrokeredModel(
   env: Env,
-  session: { id: string; model?: string | null },
+  session: { id: string; model?: string | null; routine_id?: string | null },
   request: RunnerModelRequest,
 ): Promise<RunnerModelResponse> {
   const { apiKeys, keyLists } = await resolveProviderKeySets(env.DB)
   const plan = planModelRequests(request.toolDefs, request.systemTexts)
   const failover = { ...request.failover }
   const messages = [...toSystemMessages(request.systemTexts), ...toModelMessages(session.id, request.messages, plan)]
-  const result = await invokeModelWithTools(resolveModelConfig(session.model ?? undefined), apiKeys, keyLists, messages, plan.wireToolDefs, failover, session.id)
+  const result = await invokeModelWithTools(resolveModelConfig(session.model ?? undefined), apiKeys, keyLists, messages, plan.wireToolDefs, failover, session.id, {
+    strict: routineFlagEnabled(env.AGENT_ROUTINE_STRICT_MODEL, session.routine_id),
+  })
   if (result.usage && result.answeredBy) result.usage.costUsd = await estimateGoCost(result.answeredBy, result.usage)
   const tokens = (result.usage?.inputTokens ?? 0) + (result.usage?.outputTokens ?? 0)
   if (tokens > 0) {

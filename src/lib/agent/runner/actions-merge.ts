@@ -6,7 +6,7 @@
  */
 import type { Env } from '../../config/env'
 import { createInstallationToken, findStoredGitHubRepository } from '../../github/app'
-import { agentBranchFor, ROUTINE_RUNNER_REF, ROUTINE_RUNNER_REPO } from './actions-protocol'
+import { agentBranchFor, ROUTINE_RUNNER_REF, ROUTINE_RUNNER_REPO, routineFlagEnabled } from './actions-protocol'
 
 export type MergeOutcome =
   | { merged: true; sha: string }
@@ -14,10 +14,7 @@ export type MergeOutcome =
 
 /** The flag is "true" for every routine, or a comma-separated list of routine ids. */
 export function autoMergeEnabled(flag: string | undefined, routineId: string | null | undefined): boolean {
-  const value = flag?.trim() ?? ''
-  if (value === 'true') return true
-  if (!routineId || !value || value === 'false') return false
-  return value.split(',').map((id) => id.trim()).includes(routineId)
+  return routineFlagEnabled(flag, routineId)
 }
 
 /** Only a successful run's own branch is merged, and only for routines the flag lets through. */

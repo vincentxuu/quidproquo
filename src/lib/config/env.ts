@@ -104,6 +104,8 @@ export interface Env {
   AGENT_ROUTINE_RUNNER_ACTIONS?: string
   /** "true" or a comma-separated list of routine ids: a successful run's agent/<sessionId> branch is merged into main, which deploys it. */
   AGENT_ROUTINE_AUTO_MERGE?: string
+  /** Routines whose model calls never fall back to another provider: "true", "false" or a comma-separated list of routine ids. */
+  AGENT_ROUTINE_STRICT_MODEL?: string
   ROUTINE_RUNNER_GITHUB_TOKEN?: string
   ROUTINE_RUNNER_SECRET?: string
   // GitHub App integration for admin repo access
