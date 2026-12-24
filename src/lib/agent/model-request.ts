@@ -201,10 +201,13 @@ export async function invokeModelWithTools(
   toolDefs: LangChainToolDef[],
   failover: ModelFailover = { routeIndex: 0, keyIndex: 0 },
   sessionId?: string,
+  options: { strict?: boolean } = {},
 ): Promise<ModelInvokeResult> {
   // The configured model first, then the shared `agent-tools` route (src/lib/model-routes).
+  // strict keeps the call on the configured model (its other keys still count), so a test of that
+  // model fails loudly instead of being answered by a fallback provider.
   const primary = { provider: modelConfig.defaultProvider, model: modelConfig.defaultModel }
-  const routes = withPrimaryEntry(getModelRoute('agent-tools'), primary)
+  const routes = options.strict ? [primary] : withPrimaryEntry(getModelRoute('agent-tools'), primary)
   // A run stays on the provider that last answered: switching back mid-conversation
   // would send one provider's tool calls to another (Gemini rejects unsigned ones).
   const state = { entryIndex: failover.routeIndex, keyIndex: failover.keyIndex }

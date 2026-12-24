@@ -181,3 +181,11 @@ export function resolvePushTarget(currentBranch: string, sessionId: string, defa
   }
   return branch
 }
+
+/** A per-routine flag: "true" for every routine, "false" or empty for none, or a comma-separated list of routine ids. */
+export function routineFlagEnabled(flag: string | undefined, routineId: string | null | undefined): boolean {
+  const value = flag?.trim() ?? ''
+  if (value === 'true') return true
+  if (!routineId || !value || value === 'false') return false
+  return value.split(',').map((id) => id.trim()).includes(routineId)
+}

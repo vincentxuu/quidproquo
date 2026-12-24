@@ -15,6 +15,12 @@
 - **flag**：`AGENT_ROUTINE_AUTO_MERGE`，設 `true` 代表全部 routine，也可以填以逗號分隔的 routine id，`false` 代表關閉。
 - **風險**：事實錯誤不會被 verify 擋下，會直接上線；deploy 前仍會跑完整 verify。
 
+## 修訂（2026-12-24）：測試用 routine 不退回備援模型
+
+- **為什麼**：2026-12-23 測 OpenCode Go 的 `hy4-flash`／`glm-5.3-flash`，Go 的 5 小時額度已滿（429），第二把金鑰也已過期（401）。結果每一步都退回 `agent-tools` 路由上的 Gemini，run 照樣成功，所以看不出 Go 根本沒被用到，要查 Worker log 才發現。
+- **做法**：`AGENT_ROUTINE_STRICT_MODEL` 列出的 routine，代打模型時只用 session 指定的模型（同一 provider 的其他金鑰仍會輪替）。全部失敗就讓 run 失敗，不換 provider（`invokeModelWithTools` 的 `strict`）。
+- **flag**：格式與 `AGENT_ROUTINE_AUTO_MERGE` 相同（`true`、`false` 或以逗號分隔的 routine id）。預設只列兩條測試 routine，正式 routine 照舊會退回備援。
+
 ## 修訂（2026-12-20）：金鑰只留在 Worker
 
 站主核可。這一節與下文衝突時以這一節為準，受影響的是 §1 的 inputs、§3 的驗證、§4 的 secrets、§5 的 MCP，以及「後果」裡的金鑰風險。

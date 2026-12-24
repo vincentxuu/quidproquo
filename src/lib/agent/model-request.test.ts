@@ -37,6 +37,15 @@ describe('invokeModelWithTools', () => {
     expect(result).toMatchObject({ stopReason: 'length', content: '現在寫中文文章。' })
     expect(result.toolCalls).toBeUndefined()
   })
+
+  it('in strict mode fails instead of asking a fallback provider', async () => {
+    const fetchMock = vi.fn(async () => Response.json({ error: { message: 'usage limit reached' } }, { status: 429 }))
+    vi.stubGlobal('fetch', fetchMock)
+    const keys = { opencode: 'k', OPENCODE_API_KEY: 'k', gemini: 'g', GEMINI_API_KEY: 'g' }
+    await expect(invokeModelWithTools(resolveModelConfig('opencode-go:hy4-flash'), keys, {}, [new HumanMessage('hi')], [], undefined, 's1', { strict: true })).rejects.toThrow()
+    const hosts = new Set(fetchMock.mock.calls.map((call: unknown[]) => new URL(String(call[0])).host))
+    expect([...hosts]).toEqual(['opencode.ai'])
+  })
 })
 
 describe('toSystemMessages', () => {

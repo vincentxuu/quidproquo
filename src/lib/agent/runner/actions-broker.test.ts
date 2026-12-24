@@ -57,6 +57,15 @@ describe('brokered model calls', () => {
     const messages = mocks.invoke.mock.calls[0][3] as Array<{ getType(): string; content: string }>
     expect(messages.map((m) => [m.getType(), m.content])).toEqual([['system', 'a\n\nb'], ['human', 'hi']])
   })
+
+  it('keeps routines listed in AGENT_ROUTINE_STRICT_MODEL on their own model', async () => {
+    mocks.invoke.mockReset().mockResolvedValue({ content: 'ok', stopReason: 'stop' })
+    const strictEnv = { AGENT_ROUTINE_STRICT_MODEL: 'rt_test' } as Env
+    const request = { messages: [{ role: 'user' as const, content: 'hi' }], toolDefs: [], systemTexts: [], failover: { routeIndex: 0, keyIndex: 0 } }
+    await runBrokeredModel(strictEnv, { id: 's1', model: 'opencode-go:hy4-flash', routine_id: 'rt_test' }, request)
+    await runBrokeredModel(strictEnv, { id: 's2', model: 'opencode-go:hy4-flash', routine_id: 'rt_daily' }, request)
+    expect(mocks.invoke.mock.calls.map((call) => call[7])).toEqual([{ strict: true }, { strict: false }])
+  })
 })
 
 describe('request parsing', () => {
