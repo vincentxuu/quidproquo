@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-25",
+  "signals": 16,
+  "referenceItems": 378,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "juya",
+        "the-neuron",
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "模型发布 Google 推出网络防御模型 Gemini Helium for cyber，限获批账号",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron",
+        "tldr-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "行业动态 OpenAI 全面要求推理研究获安全论证审批，并公开 IM2 脱敏报告",
+      "url": "https://openai.com/index/openai-safety-cases-update/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "tldr-ai",
+        "opentrends"
+      ],
+      "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Claude Code 创建者 Boris Cherny 发文谈“软件奇点”",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
+      "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "OpenAI 发布官方专题页，详解人类与 GPT-Ada 协作可编辑 3D 动画",
+      "url": "https://openai.com/index/animating-worlds/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "Thinking Machines 公开 4 项评测及 Inkling 2 Mini 对齐前权重",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "Prime Intellect 公布首个自研预训练模型 INTELLECT-5-mini",
+      "url": "https://www.primeintellect.ai/pretraining"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "相关链接： https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "url": "https://deploymentsafety.openai.com/sound"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "技术与洞察 Anthropic 披露内部数据：96% 合并代码由 agent 写出，过半研发由 AI 主导",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "Google DeepMind 副总裁介绍 Gemini 后训练与评估",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+    },
+    {
+      "feeds": [
+        "middle-east-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "Fortytwo cuts AI token costs for machine learning research",
+      "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "asked a team of AI agents to build a language model",
+      "url": "https://www.vals.ai/research/hand-built-language-model?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=200-ai-agents-built-a-model-without-training-it"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Friend's AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk1dUNyaFE0QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5"
+    },
+    {
+      "feeds": [
+        "opentrends-cn"
+      ],
+      "title": "Netherlands bans sale of Meta smart glasses",
+      "url": "https://www.solidot.org/story?sid=86250"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Interview with CEO Yang Xu of Lenovo Lantek: How can storage vendors find growth in the AI era?",
+      "url": "https://www.leiphone.com/category/ai/eGcLWY2HisWD7Hnx.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Just now, domestic AI unleashes the strongest hardware booster! It accelerates the simulation wall that OpenAI just hit by 1,000 times",
+      "url": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Making video AI truly enter production: Volcano Engine's new solution for AI video cloud",
+      "url": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Three fronts advancing: AI may expand enterprise task boundaries and reshape organizational structures by 2027",
+      "url": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Liu Zhiyuan predicts three major AI shifts by 2027! MindScale AI enables AI to write training frameworks from scratch: Edge-side RSI may appear by 2028",
+      "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Managing AI Like Leading a Team: A Content Editor's Five-Level AI Workflow | Case Study of Enterprise AI Applications",
+      "url": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Every IoT Device Is Worth Being Redone with AI",
+      "url": "https://www.infoq.cn/article/3EWp6pxHAFjII2tE6jNv?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Tested 5 Sets of Skills, Adjusted Prompts Over Ten Times: How AI Amplifies ToB Pre-sales Expertise｜Enterprise AI Application Case Study",
+      "url": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Three-generation models, one long-term vision: Mianshi Intelligence aims to bring AI into real-life scenarios",
+      "url": "https://www.tmtpost.com/8252328.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Musk rewriting the Robotaxi rules! Tesla Cybercab begins delivery to individual owners",
+      "url": "https://www.qbitai.com/2026/12/519293.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "OpenAI Algorithm Expert Embarks on Entrepreneurship, Breaks Alignment Paradigms, Achieves Cross-Entity Generalization in 2 Months",
+      "url": "https://www.qbitai.com/2026/12/519232.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Practical Results of AI Talent Development, Hear from Enterprises｜2 Days / 4 Modules / 1 Agent Skill: A Researcher at a Top Public Fund Transformed Daily Reports from 'Gut Feeling' to 'Evidence-Based'",
+      "url": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "I'm no longer raising shrimp, because all AI is increasingly resembling lobsters",
+      "url": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "AI Executive Hires Witch for Business Guidance and Magical Services",
+      "url": "https://www.solidot.org/story?sid=86246"
+    }
+  ],
+  "noHits": [
+    "sig-002",
+    "sig-003",
+    "sig-004",
+    "sig-013",
+    "sig-014"
+  ],
+  "regionItems": {
+    "china": 88,
+    "us": 91,
+    "middle-east": 6,
+    "europe": 27,
+    "japan": 21,
+    "india": 55,
+    "taiwan": 30,
+    "korea": 11,
+    "global": 49
+  },
+  "regionMatchedItems": {
+    "us": 21,
+    "china": 16,
+    "middle-east": 2,
+    "india": 8,
+    "taiwan": 2,
+    "japan": 1,
+    "global": 4
+  },
+  "regionCoveredSignals": {
+    "us": 7,
+    "global": 4,
+    "china": 4,
+    "taiwan": 1,
+    "india": 3,
+    "japan": 1,
+    "middle-east": 1
+  }
+}

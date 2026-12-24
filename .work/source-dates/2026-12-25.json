@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-25",
+  "checkedAt": "2026-12-24T19:36:27.717Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Microsoft analyzes hundreds of exposed attacker servers running agentic offensive frameworks",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "publishedDate": "2026-12-23",
+      "status": "ok",
+      "detail": "2026-12-24（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Cloudflare: incident-response calls up 3,000% since Dec 1 as AI-driven attacks surge",
+      "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-23（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "OpenAI Agents SDK for Python v0.30.0 released",
+      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "publishedDate": "2026-12-24",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-004",
+      "title": "Pydantic AI Harness and Pax 1.0; new authority-tagged context primitives",
+      "sourceUrl": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "publishedDate": "2026-12-24",
+      "status": "ok",
+      "detail": "2026-12-24（json-ld）"
+    },
+    {
+      "id": "sig-005",
+      "title": "OpenAI adds sound generation to ChatGPT and Codex",
+      "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "publishedDate": "2026-12-24",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-006",
+      "title": "ChatGPT for Financial Services updated with GPT-6.3 Astra, new financial search index",
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-21（time）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Perplexity Computer adds 'Add a GPU' research preview powered by Modal",
+      "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer",
+      "publishedDate": "2026-12-22",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-008",
+      "title": "Anthropic and Lean: toolkit to audit AI-written formal proofs in quantum topology",
+      "sourceUrl": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "publishedDate": "2026-12-23",
+      "status": "ok",
+      "detail": "2026-12-23（json-ld）"
+    },
+    {
+      "id": "sig-009",
+      "title": "NVIDIA's Hugging Face acquisition bid to be reviewed by European Commission",
+      "sourceUrl": "https://www.cna.org.cy/en/press_releases/article/11387677/press-release-european-commission",
+      "publishedDate": "2026-12-24",
+      "status": "ok",
+      "detail": "2026-12-24（time）"
+    },
+    {
+      "id": "sig-010",
+      "title": "Altman proposes new US federal agency to oversee frontier AI, with capability ceiling and safety cases",
+      "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "publishedDate": "2026-12-23",
+      "status": "ok",
+      "detail": "2026-12-24（json-ld）"
+    },
+    {
+      "id": "sig-011",
+      "title": "Palo Alto Networks to acquire Terra Security (agentic offensive security)",
+      "sourceUrl": "https://haaretz.com/israel-news/business/2026-12-24/ty-article/.premium/palo-alto-networks-to-buy-israeli-cyber-startup-in-450-million-plus-deal/000001a2-a383-de81-a5e2-a38b17000000",
+      "publishedDate": "2026-12-23",
+      "status": "ok",
+      "detail": "2026-12-24（json-ld）"
+    },
+    {
+      "id": "sig-012",
+      "title": "Nous Research ships Hermes Agent v1.1.0 with Plugin SDK and video generation",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "publishedDate": "2026-12-23",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-013",
+      "title": "India's IT ministry releases AI regulation consultation paper",
+      "sourceUrl": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+      "publishedDate": "2026-12-24",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-014",
+      "title": "India TDB commits Rs 1,214 crore to 23 deep-tech projects led by Sarvam AI, CynLr",
+      "sourceUrl": "https://i10x.ai/news/india-tdb-rdi-second-cohort-sarvam-ai-cynlr-funding",
+      "publishedDate": "2026-12-24",
+      "status": "ok",
+      "detail": "2026-12-25（json-ld）"
+    },
+    {
+      "id": "sig-015",
+      "title": "Cohere completes business combination with Aleph Alpha",
+      "sourceUrl": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "publishedDate": "2026-12-23",
+      "status": "ok",
+      "detail": "2026-12-23（json-ld）"
+    },
+    {
+      "id": "sig-016",
+      "title": "HUMAIN to open first Riyadh AI campus in Q1 2027; MBZUAI and Inception42 release open oil-and-gas well-log AI stack",
+      "sourceUrl": "https://www.middleeastainews.com/p/humain-ai-campus-due-q1-2027-new",
+      "publishedDate": "2026-12-24",
+      "status": "ok",
+      "detail": "2026-12-24（json-ld）"
+    }
+  ]
+}
