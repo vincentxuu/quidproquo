@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-26",
+  "checkedAt": "2026-12-25T19:35:49.377Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "tencent/Hy4.1-flash: 220B image-text-to-text model released on Hugging Face",
+      "sourceUrl": "https://huggingface.co/tencent/Hy4.1-flash",
+      "publishedDate": "2026-12-24",
+      "status": "ok",
+      "detail": "2026-12-24（time）"
+    },
+    {
+      "id": "sig-002",
+      "title": "DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons",
+      "sourceUrl": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+      "publishedDate": "2026-12-24",
+      "status": "ok",
+      "detail": "2026-12-24（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Baidu unveils proactive AI assistant Xiaoda as its enterprise agent platform reaches 7,000 companies",
+      "sourceUrl": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies",
+      "publishedDate": "2026-12-25",
+      "status": "ok",
+      "detail": "2026-12-25（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "MeitY AI regulation consultation paper proposes rules for AI agents making payments and sharing data",
+      "sourceUrl": "https://meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "publishedDate": "2026-12-24",
+      "status": "fetch-failed",
+      "detail": "不是 HTML（application/pdf）"
+    },
+    {
+      "id": "sig-005",
+      "title": "Dutch court bans sale of Meta AI smart glasses, citing public privacy risks",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "publishedDate": "2026-12-24",
+      "status": "ok",
+      "detail": "2026-12-24（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
+      "sourceUrl": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+      "publishedDate": "2026-12-24",
+      "status": "ok",
+      "detail": "2026-12-25（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Japan picks Sakana AI to build self-improving AI for robots and drones",
+      "sourceUrl": "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
+      "publishedDate": "2026-12-25",
+      "status": "ok",
+      "detail": "2026-12-26（json-ld）"
+    },
+    {
+      "id": "sig-008",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google DeepMind benchmark finds",
+      "sourceUrl": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+      "publishedDate": "2026-12-25",
+      "status": "ok",
+      "detail": "2026-12-25（json-ld）"
+    },
+    {
+      "id": "sig-009",
+      "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+      "sourceUrl": "https://scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+      "publishedDate": "2026-12-25",
+      "status": "ok",
+      "detail": "2026-12-25（json-ld）"
+    }
+  ]
+}

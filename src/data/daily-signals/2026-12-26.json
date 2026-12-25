@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T19:35:46.771Z",
+  "routineId": "J",
+  "signalCount": 9,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "tencent/Hy4.1-flash: 220B image-text-to-text model released on Hugging Face",
+      "source": "huggingface-tencent",
+      "sourceUrl": "https://huggingface.co/tencent/Hy4.1-flash",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "tencent-hunyuan"
+      ],
+      "section": "F1",
+      "ring": 2,
+      "summary": "騰訊在 Hugging Face 上架 Hy4.1-flash，標示為 220B 參數的圖文轉文字（Image-Text-to-Text）模型，GitHub 同步有 Tencent-Hunyuan/Hy4.1-flash repo。",
+      "relevance": 0.82,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "github-tencent-hunyuan"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons",
+      "source": "artificial-analysis",
+      "sourceUrl": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "benchmark-shift",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Artificial Analysis 發佈 DeepRSI v1.1，讓 agent 在 48 小時時間範圍內處理真實 ML 研究題。Claude Opus 5.6（max）以 1987 Elo 領先，比 GPT-6.3 Astra（max）高 193，13 項任務中 7 項得分最高。",
+      "relevance": 0.86,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-003",
+      "title": "Baidu unveils proactive AI assistant Xiaoda as its enterprise agent platform reaches 7,000 companies",
+      "source": "technode",
+      "sourceUrl": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies",
+      "publishedDate": "2026-12-25",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "baidu"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "百度在上海的 AI agent 大會發表 Xiaoda，能自主追蹤並推進職場任務；百度企業 agent 平台已有 7,000 家企業使用。",
+      "relevance": 0.8,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-004",
+      "title": "MeitY AI regulation consultation paper proposes rules for AI agents making payments and sharing data",
+      "source": "meity-gov-in",
+      "sourceUrl": "https://meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "印度電子資訊科技部（MeitY）公開 AI 諮詢文件，提出 agent 可驗證身分、權限結構、動作紀錄，以及重大行動需人工核准。",
+      "relevance": 0.74,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "inc42",
+        "the-hindu-businessline"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "Dutch court bans sale of Meta AI smart glasses, citing public privacy risks",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "荷蘭法院命令 Meta 立即停售 AI 智慧眼鏡，並禁止以錄製內容訓練 AI；理由是眼鏡外型隱蔽、被拍攝者無法選擇退出。",
+      "relevance": 0.66,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-006",
+      "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
+      "source": "siliconangle",
+      "sourceUrl": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "nvidia"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "川普表示將簽署聚焦晶片的《出口管制現代化法》；中國揚言若簽署將採取反制，影響 AI 算力供應與部署地。",
+      "relevance": 0.68,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "heise"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Japan picks Sakana AI to build self-improving AI for robots and drones",
+      "source": "thenextweb",
+      "sourceUrl": "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
+      "publishedDate": "2026-12-25",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "sakana-ai"
+      ],
+      "section": "A2",
+      "ring": 2,
+      "summary": "日本 NEDO 選定 Sakana AI，以最高 220 億日圓的政府支援開發由 AI agent 協助改進的語言與世界模型，用於機器人與無人機，專案到 2028 年。",
+      "relevance": 0.72,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "yomiuri",
+        "mainichi"
+      ]
+    },
+    {
+      "id": "sig-008",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google DeepMind benchmark finds",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+      "publishedDate": "2026-12-25",
+      "dateConfidence": "verified",
+      "category": "benchmark-shift",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "據 The Decoder 報導，Google DeepMind 的 MultiVerse 基準顯示最強 AI agent 在日常 app 任務上成功率約 70%，仍有近三成失敗；未見 DeepMind 官方頁面。",
+      "relevance": 0.68,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-009",
+      "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+      "source": "scmp",
+      "sourceUrl": "https://scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+      "publishedDate": "2026-12-25",
+      "dateConfidence": "unverified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "韓國關稅廳表示，旅客申報網站疑遭 AI 輔助的駭客攻擊，約 86 萬人個資可能外洩；目前為疑似案例，細節待官方調查。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "sbs-news",
+        "upi"
+      ]
+    }
+  ]
+}
