@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-27",
+  "signals": 3,
+  "referenceItems": 177,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "juya",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "报道称腾讯撤销优图实验室，混元进行了组织调整",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34778175"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Tencent's Hy4.1 flash (GitHub Repo)",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends"
+      ],
+      "title": "阿里巴巴发布音乐生成模型 HappyShrimp 2.0，最长生成 10 分钟音乐",
+      "url": "https://mp.weixin.qq.com/s/tyDDVzk_0ERs4qQIkepGHQ"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "OpenAI 发布 EIM-1 详细调查报告",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
+      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "url": "https://x.com/wufang40615703"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Complex Task Execution Matches Leading Models, Token Latency Reduced by 50%! Ant Forest Opens Source Ling-3.3-flash",
+      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "The Infrastructure Race in AI Search: How Far Has Yuanbao Search Reached?",
+      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Rocket capacity? Too weak to support the trillion-dollar story of commercial space",
+      "url": "https://www.tmtpost.com/8253391.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Those building models are advising people to sleep more",
+      "url": "https://www.tmtpost.com/8250663.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "GitHub Launches Agent Host Protocol for Cross-Device AI Agent Sessions",
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "AI community launches 'anti-Anthropic' movement, Chinese companies join in",
+      "url": "https://www.tmtpost.com/8253935.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "PICO sells for 15,999, can AI save VR?",
+      "url": "https://www.tmtpost.com/8253789.html"
+    }
+  ],
+  "noHits": [
+    "sig-002"
+  ],
+  "regionItems": {
+    "china": 43,
+    "us": 22,
+    "middle-east": 1,
+    "europe": 16,
+    "taiwan": 7,
+    "india": 33,
+    "japan": 12,
+    "korea": 10,
+    "global": 33
+  },
+  "regionMatchedItems": {
+    "china": 5,
+    "us": 3,
+    "india": 4,
+    "global": 2
+  },
+  "regionCoveredSignals": {
+    "china": 1,
+    "global": 2,
+    "us": 1
+  }
+}

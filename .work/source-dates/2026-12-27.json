@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "checkedAt": "2026-12-26T19:37:00.870Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "DeepSeek Search API now supports image search",
+      "sourceUrl": "https://api-docs.deepseek.com/updates/",
+      "publishedDate": "2026-12-25",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-002",
+      "title": "Nvidia open-sources nano-code2video, an agent harness that builds editable 3D scenes from code",
+      "sourceUrl": "https://github.com/NVlabs/nanolize",
+      "publishedDate": "2026-12-25",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-003",
+      "title": "China to speed up data rules supporting legal AI training and inference",
+      "sourceUrl": "https://bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "publishedDate": "2026-12-26",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    }
+  ]
+}
