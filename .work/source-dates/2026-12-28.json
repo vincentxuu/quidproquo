@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-28",
+  "checkedAt": "2026-12-27T19:36:14.794Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedDate": "2026-12-27",
+      "status": "ok",
+      "detail": "2026-12-27（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Orlando Health confirms AI-powered ARTEX cyberattack behind IT outage",
+      "sourceUrl": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+      "publishedDate": "2026-12-26",
+      "status": "ok",
+      "detail": "2026-12-27（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "sourceUrl": "https://straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+      "publishedDate": "2026-12-27",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-004",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They're Free for Everyone to Use",
+      "sourceUrl": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "publishedDate": "2026-12-26",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-005",
+      "title": "Ling-Harness 1.0.0: Ant Group open-sources terminal coding agent for long-horizon tasks",
+      "sourceUrl": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
+      "publishedDate": "2026-12-25",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-006",
+      "title": "SDAIA issues 'AI First' policy to boost government adoption",
+      "sourceUrl": "https://sabq.org/en/article/sdaia-issues-ai-first-policy-to-boost-government-adoption",
+      "publishedDate": "2026-12-27",
+      "status": "ok",
+      "detail": "2026-12-27（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "sourceUrl": "https://aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+      "publishedDate": "2026-12-25",
+      "status": "ok",
+      "detail": "2026-12-26（json-ld）"
+    },
+    {
+      "id": "sig-008",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice",
+      "sourceUrl": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
+      "publishedDate": "2026-12-26",
+      "status": "ok",
+      "detail": "2026-12-26（json-ld）"
+    }
+  ]
+}
