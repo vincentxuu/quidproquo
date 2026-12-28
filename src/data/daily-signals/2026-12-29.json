@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T19:50:00Z",
+  "routineId": "J",
+  "signalCount": 13,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+      "source": "axios",
+      "sourceUrl": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "publishedDate": "2026-12-27",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "nvidia"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "川普表示不會簽署對中晶片出口管制法案（Export Controls Modernization Act），但也不否決，法案將在不簽署下生效；該法案國會一致通過，並加強國會對商務部許可審查的監督。白宮擔心引發台海衝突。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techcrunch",
+        "siliconangle"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia-chip servers",
+      "source": "business-times",
+      "sourceUrl": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers",
+      "publishedDate": "2026-12-28",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "nvidia"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "新加坡於 12 月 28 日以洗錢相關法規起訴 Megaspeed International，指其串謀轉移 576 台搭載 Nvidia 晶片的伺服器（約 1.62 億美元），下次庭期 2027-02-22，是 Nvidia 晶片走私案的重要進展。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "apnews",
+        "cnbc"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+      "source": "9to5mac",
+      "sourceUrl": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "publishedDate": "2026-12-28",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 的 Codex Cloud 加入 iPhone／iPad App 即時預覽：在手機上的 ChatGPT 描述 App，由雲端環境建置並在對話旁預覽、逐步修改，不需 Mac 與 Xcode。",
+      "relevance": 0.82,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techmeme",
+        "letsdatascience"
+      ]
+    },
+    {
+      "id": "sig-004",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "publishedDate": "2026-12-28",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Google 更新廣告平台政策：2027 年 1 月起，AI 代理與自主瀏覽器未經許可不得存取 Ad Manager、DV360 等平台；Google Ads 不在其中，且官方稱非全面禁止，仍歡迎經 Google Ads API 的合規整合。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "seroundtable"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "Anthropic disables Claude Desktop device-check module 'Umber Finch' after users flag data collection",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "publishedDate": "2026-12-28",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "使用者發現 Claude Desktop 內含收集硬體與網路資訊的「Umber Finch」裝置檢查模組；Anthropic 表示那是用來偵測帳號轉售的測試並已關閉，引發隱私批評。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "panews",
+        "pivotnews"
+      ]
+    },
+    {
+      "id": "sig-006",
+      "title": "China sends 81-article draft AI law to top legislature for first reading",
+      "source": "globaltimes",
+      "sourceUrl": "https://globaltimes.cn/page/202612/1377019.shtml",
+      "publishedDate": "2026-12-28",
+      "dateConfidence": "unverified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "中國 12 月 28 日向全國人大常委會第 26 次會議提請首次審議《人工智能法》草案（81 條），採分級治理並規範未履行安全義務的責任，是中國首部綜合性 AI 立法草案。",
+      "relevance": 0.82,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "xinhua",
+        "mlq-ai"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Tencent begins testing cloud storage built for AI agents, including DeepSeek and OpenClaw",
+      "source": "technode",
+      "sourceUrl": "https://technode.com/2026/12/28/tencent-begins-testing-cloud-storage-built-for-ai-agents-including-deepseek-and-openclaw/",
+      "publishedDate": "2026-12-28",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [
+        "tencent-hunyuan"
+      ],
+      "section": "F1",
+      "ring": 2,
+      "summary": "騰訊開始內測為 AI 代理設計的雲端儲存，讓代理跨應用與裝置共享檔案與脈絡；免費 5GB，Buddy One 會員 1TB，支援 DeepSeek Harness、OpenClaw，並可透過 MCP 或自訂連接器接入。",
+      "relevance": 0.68,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-008",
+      "title": "Ant Group's inclusionAI adds 'MIT + NO CLAUDE' license barring Anthropic from RefineICL-2",
+      "source": "technode",
+      "sourceUrl": "https://technode.com/2026/12/28/ant-group-bars-anthropic-from-using-its-ai-model-as-chinese-platforms-restrict-claude/",
+      "publishedDate": "2026-12-28",
+      "dateConfidence": "verified",
+      "category": "open-source",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 3,
+      "summary": "螞蟻集團 inclusionAI 為 RefineICL-2 的程式碼、兩組權重與文件改採「MIT + NO CLAUDE」授權，禁止 Anthropic 及關係企業用來訓練或評估模型；中國播客平台 WavPub 也限制 Claude 爬蟲。",
+      "relevance": 0.6,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-009",
+      "title": "Open-sourcing Ling-3.3-flash for more efficient AI agents",
+      "source": "ant-ling-blog",
+      "sourceUrl": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+      "publishedDate": "2026-12-26",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "螞蟻 inclusionAI 開源多模態模型 Ling-3.3-flash：約 560B 參數、每 token 啟用 25B、原生 1M context；官方稱 Artificial Analysis 智慧指數由 30 升至 41，單任務輸出 token 降 27%。",
+      "relevance": 0.78,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-010",
+      "title": "Auto Routing is now available on AI Gateway",
+      "source": "vercel-changelog",
+      "sourceUrl": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "publishedDate": "2026-12-26",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Vercel AI Gateway 推出 Auto Routing，可由閘道為每個請求自動挑選模型，降低開發者手動做模型選型與路由的成本。",
+      "relevance": 0.6,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-011",
+      "title": "Saudi Arabia issues 'AI-First' policy for Saudi public bodies",
+      "source": "middle-east-ai-news",
+      "sourceUrl": "https://www.middleeastainews.com/p/saudi-arabia-issues-ai-first-policy",
+      "publishedDate": "2026-12-27",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "sdaia"
+      ],
+      "section": "F8",
+      "ring": 3,
+      "summary": "沙烏地 SDAIA 與數位政府局（DGA）發布「AI-First」政策，要求公部門在設計服務與流程時優先評估 AI（需適用、可行且有可量化價值），目前尚未公布目標、期限或預算。",
+      "relevance": 0.62,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-012",
+      "title": "Who will build India's first frontier AI model? Government eyes two players",
+      "source": "india-today",
+      "sourceUrl": "https://www.indiatoday.in/technology/news/story/who-will-build-indias-first-frontier-ai-model-government-eyes-two-players-3069985-2026-12-28",
+      "publishedDate": "2026-12-28",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "印度政府希望在 IndiaAI Mission 支持下，至少兩家本土業者開發兆級參數模型；目前已有 9 家新創推出 15 個本土模型。",
+      "relevance": 0.58,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "moneycontrol"
+      ]
+    },
+    {
+      "id": "sig-013",
+      "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
+      "source": "heise",
+      "sourceUrl": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html",
+      "publishedDate": "2026-12-28",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "德國下薩克森消費者中心就 Meta 個人 AI 代理 Muse 的使用條款與缺少法定資訊揭露向 Meta 愛爾蘭歐盟總部發出警告函，指多項條款在資料保護與透明度上不當損害使用者；Muse 可串接帳號、訊息與通訊錄。",
+      "relevance": 0.66,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "itmedia"
+      ]
+    }
+  ]
+}

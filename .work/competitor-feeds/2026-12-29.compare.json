@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-29",
+  "signals": 13,
+  "referenceItems": 240,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "developed a test",
+      "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-first-job-might-be-managing-ai"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "juya"
+      ],
+      "title": "Tesla’s Grok",
+      "url": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=ai-is-now-prompting-you"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "used American AI",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology&utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=ai-is-now-prompting-you"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-first-job-might-be-managing-ai"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "abandoned safe medical advice",
+      "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=ai-is-now-prompting-you"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters)",
+      "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "2026 Enterprise-Level Agent Practical Case Selection",
+      "url": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "How Can AI+Dual Carbon Be Implemented? China Energy Conservation Launches the 'Xishu' Series of Model Products",
+      "url": "https://www.tmtpost.com/8255232.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Microsoft Calls Its AI-Powered Photo App VibePhotos",
+      "url": "https://www.solidot.org/story?sid=86278"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "App Review | Apps Worth Noticing Recently",
+      "url": "https://sspai.com/post/121804"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Jaeger launches preview version of AI-assisted troubleshooting for link tracing",
+      "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "AWS launches Assurance service to automatically generate audit evidence across accounts and AI agents",
+      "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Building Trust in AI-Driven System Modernization: Evidence-Based Analysis, Clear Standards, and Bounded Agent Cycles",
+      "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Spending 'medium cup' money to do 'extra large cup' work, this generation of Flash is not playing fair",
+      "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Strongly recommend enabling this ChatGPT feature to experience AGI ahead of time",
+      "url": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "17 agents inside OpenAI held a xianxia-style wedding? Officially released失控 investigation report",
+      "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "When AI video models surge in rankings, Zhanzi Tech opens a 'talent market'",
+      "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+  ],
+  "noHits": [
+    "sig-002",
+    "sig-012"
+  ],
+  "regionItems": {
+    "us": 82,
+    "china": 34,
+    "middle-east": 5,
+    "europe": 24,
+    "taiwan": 11,
+    "india": 13,
+    "japan": 20,
+    "korea": 11,
+    "global": 40
+  },
+  "regionMatchedItems": {
+    "us": 14,
+    "china": 2,
+    "middle-east": 2,
+    "europe": 4,
+    "india": 2,
+    "global": 7
+  },
+  "regionCoveredSignals": {
+    "us": 8,
+    "india": 1,
+    "global": 6,
+    "europe": 3,
+    "china": 1,
+    "middle-east": 1
+  }
+}
