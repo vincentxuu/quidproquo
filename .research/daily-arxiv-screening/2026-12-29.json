@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-29",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.CL/cs.MA new, announcement batch Friday 2026-12-25 (same batch as 2026-12-26 to 2026-12-28; weekend, no new announcement); titles of all 119+79+6 new submissions read, abstracts read for 12",
+    "layerB": [
+      "HF Daily Papers API (limit=100) read directly; Semantic Scholar queried but 429 rate limited, no citation data"
+    ],
+    "layerC": "lookback 2026-12-15 to 2026-12-28; watch entries 39801, 39815, 40277, 37946, 40302 not re-read in depth, no new signals found"
+  },
+  "generatedAt": "2026-12-29T02:50:00+08:00",
+  "toolDegradation": "none: arXiv and HF reachable by direct curl; Groundlane not used (sign-in required); Semantic Scholar 429",
+  "candidates": [
+    {
+      "arxivId": "2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "CUHK, Yale, Nanjing U. et al.",
+      "communitySignals": [
+        "HF Daily Papers ~240 votes",
+        "project page"
+      ],
+      "credibility": "pass",
+      "decision": "selected",
+      "reason": "Selected: strongest evaluation-design finding (25 of 53 final-turn-perfect builds fail earlier requirements).",
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "1,525 builds, 1,071 tests, 25 configs; regression replay covers only 20 pairs",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "3dgameagentbench.github.io",
+        "released verdict table mentioned"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "numbers trace to tables; verdicts from LLM judges",
+      "primaryLimitation": "LLM-judge verdicts: primary judge decided 78.38% of pairs; joint decisions 46.73-55.84%, agreement 91.52-93.67%",
+      "hiddenAssumption": "LLM judge verdicts on recorded play reflect true game behavior",
+      "hiddenAssumptionImpact": "If judges are unreliable on the undecided half, the 25/53 count shifts (authors bound it at 22 to 37 in sensitivity checks) but the direction survives",
+      "presentation": "clear",
+      "presentationReason": "setup, counts and limits are explicit",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.40000",
+      "title": "A Good Hunch: Search Agents Write Part of the Answer Before They See a Result",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "independent researchers",
+      "communitySignals": [
+        "GitHub repo"
+      ],
+      "credibility": "conditional",
+      "decision": "selected",
+      "reason": "Selected: quantifies how much of a search agent's answer predates search; counting done by code, not judges.",
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "75 questions, 4 models of one vendor, one search service, numbers only",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "github.com/selvamsriram/a-good-hunch (search results withheld per ToS)"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "main counts are code-matched; scope narrow",
+      "primaryLimitation": "gold answers written by Sol, one of the four tested models",
+      "hiddenAssumption": "gold answers written by a tested model are independent of that model's own hunches",
+      "hiddenAssumptionImpact": "If correlated, 34-61% overstates hunch rate for Sol at least; the existence of the effect survives via other three models and chance baseline",
+      "presentation": "clear",
+      "presentationReason": "design and counting rules explicit",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.40629",
+      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "not-listed",
+      "communitySignals": [],
+      "credibility": "conditional",
+      "decision": "selected",
+      "reason": "Selected: names authorization amplification through memory derivation and gives a testable argument-level gate; covers the security angle the other two do not.",
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "author-built benchmarks, simulated clarification, transfer measures enforcement portability only",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "no code/data link found in text"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "tables trace; same authors built benchmark and defense",
+      "primaryLimitation": "assumes authorization at issuance is correct; normalization/stale-state gaps admitted",
+      "hiddenAssumption": "the authenticated delegation recorded at issuance reflects what the user actually intended to authorize",
+      "hiddenAssumptionImpact": "If issuance is wrong, receipts faithfully enforce the wrong scope; the memory-derivation non-amplification result still holds",
+      "presentation": "clear",
+      "presentationReason": "threat model, metrics and appendix protocol explicit",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "not-listed",
+      "communitySignals": [
+        "HF Daily Papers ~236 votes"
+      ],
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "reason": "Strong capability-limit paper (7.3%-26.1% pass, 46,916 hidden tests) but 3DGameAgentBench covers the same 'coding-agent eval blind spot' angle with a more actionable acceptance-test lesson; body not read this round.",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "not-listed",
+      "communitySignals": [
+        "HF Daily Papers ~224 votes"
+      ],
+      "credibility": "not-assessed",
+      "decision": "watch",
+      "reason": "High HF votes (~224) but results depend on a private benchmark (MemoraX-MemBench) and internal monitoring sets; body not read, public-benchmark gains need checking before it can compete with selected memory-security paper.",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "private benchmark and internal sets represent public memory workloads",
+      "hiddenAssumptionImpact": "unknown until public-benchmark tables are read"
+    },
+    {
+      "arxivId": "2612.38570",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "not-listed",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "decision": "watch",
+      "reason": "WebArena 61.9% with GPT-4o is interesting but baselines and cost were not read; memory slot already taken by the security-angle memory paper.",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "WebArena success transfers to other web workloads",
+      "hiddenAssumptionImpact": "not assessed"
+    },
+    {
+      "arxivId": "2612.41276",
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "not-listed",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "decision": "watch",
+      "reason": "Solid single-author oversight analysis (10,800 labeled decisions) but only abstract read; evaluation-blind-spot slot filled by two stronger-evidence papers.",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "three synthetic agentic environments represent real violation-type distributions",
+      "hiddenAssumptionImpact": "type-level starvation may not generalize"
+    },
+    {
+      "arxivId": "2612.40743",
+      "title": "Authorization-Preserving Context for AI Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "not-listed",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "reason": "Overlaps selected Memory Is Not Permission on authorization; evaluation is a reference implementation and logical-request adapters rather than attack outcomes, so weaker practical evidence.",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.40575",
+      "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "not-listed",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "reason": "Attack paper (72.8% ASR across 6 LLMs) with no defense side; body not read and it competes with the already selected security paper for the security slot.",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.40776",
+      "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "institution": "not-listed",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "decision": "watch",
+      "reason": "Evaluation-blind-spot theme overlaps 3DGameAgentBench; claim (8 of 17 arms reach 100% on predecessor suite) is interesting but body not read.",
+      "rejectionCategory": "stronger-competitor"
+    }
+  ]
+}
