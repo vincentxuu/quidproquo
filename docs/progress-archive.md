@@ -1,3 +1,36 @@
+## 2026-12-29 封存：2026-09～12 已完成／已結案／已被取代的 progress 條目
+
+- **Q-035 播放器位置搬移 2026-12-17**：`check-course-guide-layout` 的 529 篇 pending 清完，已合入 main（`3b4fff767`）；2026-12-29 覆核 `1782 posts, 0 issue(s)`。
+- **Q-002 盤點 2026-12-17**：已於 2026-12-21 D1 實測結案（`9358aa1fb`，`0010b_drop_legacy_settings.sql` 已套用且 legacy `settings` 表不存在）。
+- **Q-003 結案 2026-12-17**：已清除 `src/lib/pipeline/`、`admin/settings/site/{pipelines,jobs,ops}.astro`、舊 pipeline flags 與週日 cron，`rag.astro` `#run-embed` 改打 `/api/embed/sync`。
+- **Q-034 課程標題 2026-12-06 第一輪**：已於 2026-12-21 清完剩餘 38 個 Scope overlaps 全數結案（`c830ff449`，audit 0 issue）。
+- **redirect 撞名檢查 2026-12-09**：`scripts/check-redirect-collisions.mjs` 已接入 `pnpm verify`；CS329Z 後續待辦保留在 `progress.txt`。
+- **Agent Relay 調研查核 2026-12-11**：原記草稿 `tech/2026-12-11-agent-relay-research-checks` 與 `.work/agent-relay-research-checks/evidence.md`，2026-12-29 核對 repo 與 git 歷史均不存在（未入庫或已移除）。
+- **CS329Z 影片錯配修復 2026-12-07 & 錄影上架 2026-11-13**：已移除 20 條轉址並補嵌第 1–19 堂錄影（`311173c7f`）；L15/17/18/19 依投影片改寫與 Demo Day 更新保留在 `progress.txt`。
+- **人類瓶頸研究 2026-12-06**：`ai/2026-12-06-human-bottleneck-ai` 中英已發文上線、pool 回寫 42 sources。
+- **島島 Skills 開發流程介紹 2026-12-06**：`ai/2026-12-02-daodao-skills-development-workflow` 中英已上線。
+- **main 歷史事故結案 2026-12-06**：Q-010／Q-014 查證結案。
+- **type 改必填 2026-12-06（Q-001）**：726 篇回填完成並改 schema 必填，已結案。
+- **Q-027 跨語言引言補齊 2026-12-06**：1250 篇中英配對補齊，已結案。
+- **escalation 全佇列體檢 2026-12-06**：已持續更新於 `docs/governance/escalation-queue.md`。
+- **無程式碼工具實戰系列（no-code-tools-in-practice）2026-12-06**：7 篇中英上線並登錄 `series.ts`。
+- **全站 UI 統一＋設計規範頁＋`/handbook/` 2026-11-27**：已上線（#243）；`design-system.md §5.2` 後續保留在 `progress.txt`。
+- **常駐型 AI agent 系列（always-on-agents）2026-11-24**：order 0–24 中英全上線。
+- **群體非理性系列規劃與重審（mass-irrationality）2026-11-16～23**：order 0–11 中英 24 稿已改 `draft:false` 上線，並訂立 `book-guide-contract.md` 與檢查器。
+- **AI 瀏覽器自動化系列（browser-automation-mcp）2026-11-19**：25 篇全部上線。
+- **Google Professional Agentic Architect（PAA）2026-11-13**：中英雙版已發佈，既有認證文同步更新。
+- **Cloudflare Agents SDK 與 course-videos 2026-10-28/30**：四個起點中英、島島兩篇與舊文 references／course-videos 修正已合入 main。
+- **AI Agent 月報 2026-09／10 2026-11-07**：skill `daily-digest-monthly` 與月報文章已入庫。
+- **向量同步卡住修復 2026-11-07**：已解毒並提高批次上限，2026-12-29 D1 達 100% 同步。
+- **日本岩場補齊與 44 頁空白修復 2026-10-26／11-07**：已合入 main（含 `check-route-video-fences`）。
+- **daily 格式優化 2026-11-03**：已提交（`5f0f27e29`），Q-047 已結案。
+- **英文入口整合 2026-10-25／英文口說系列 2026-10-19／同事健康與午餐口說 2026-10-23**：均已入庫，Q-045 已結案。
+- **CS329Z 模板重寫＋PDF/R2＋PDF 連續捲動修正 2026-10-23**：已提交推送（`ac8286ef`／`509f38a0`）。
+- **AI 資安系列 2026-10-22**：24 篇中英 48 稿已改非草稿上線。
+- **出國攀岩裝備（climbing-gear-travel）PR #197**：已於 2026-10-19 合併。
+- **Obscura 專文 2026-09-28**：已入庫，Q-024 已結案。
+- **Ask AI 視覺回歸 job 與工具活動顯示重做 2026-09-19**：已上線（後續於 12-19 進一步統一浮動角落入口與章節建議問題）。
+
 ## 2026-12-08 封存：標成「未 commit／只在分支」但核對後已入庫的條目
 
 - **各國影劇導讀（world-tv-drama-guide，2026-11-30）**：0–21 全部寫完，中英都已提交（只在分支、未部署；總覽地圖 0–21 已連結）。部署屬 Tier 2，等使用者明確要求。
