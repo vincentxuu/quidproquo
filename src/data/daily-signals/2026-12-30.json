@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "generatedAt": "2026-12-29T19:37:19Z",
   "routineId": "J",
-  "signalCount": 8,
+  "signalCount": 7,
   "signals": [
     {
       "id": "sig-001",
@@ -47,24 +47,6 @@
     {
       "id": "sig-003",
       "dateConfidence": "verified",
-      "title": "MeitY weighs mandatory security tests for frontier AI models",
-      "source": "meity-consultation-paper",
-      "sourceUrl": "https://meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
-      "publishedDate": "2026-12-24",
-      "category": "regulation",
-      "companies": [],
-      "section": "",
-      "ring": 3,
-      "summary": "印度電子資訊部（MeitY）12/24 公布 AI 諮詢文件，徵詢是否要求前沿模型在發佈或部署前通過強制安全與資安評估、重大變更後重新評估，並討論開放權重模型的資安義務與 AI 事件通報。同一份文件也提出依角色與控制程度分配 AI 損害責任，並提到 tamper-evident 日誌、AI BOM 與可反駁的責任推定，主流媒體在 12/28–29 才廣泛報導。",
-      "relevance": 0.7,
-      "crossValidated": true,
-      "crossValidationSources": [
-        "medianama"
-      ]
-    },
-    {
-      "id": "sig-004",
-      "dateConfidence": "verified",
       "title": "Researchers take control of Amazon's Health AI assistant with plain-English prompts",
       "source": "siliconangle",
       "sourceUrl": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
@@ -83,7 +65,7 @@
       ]
     },
     {
-      "id": "sig-005",
+      "id": "sig-004",
       "dateConfidence": "verified",
       "title": "Pallone Announces February 9 Hearing with AI CEOs",
       "source": "house-energy-commerce-democrats",
@@ -106,7 +88,7 @@
       ]
     },
     {
-      "id": "sig-006",
+      "id": "sig-005",
       "dateConfidence": "verified",
       "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
       "source": "the-decoder",
@@ -124,7 +106,7 @@
       "crossValidationSources": []
     },
     {
-      "id": "sig-007",
+      "id": "sig-006",
       "dateConfidence": "verified",
       "title": "Mistral confirms cyberattack on isolated cloud environments for Vibe",
       "source": "heise",
@@ -145,7 +127,7 @@
       ]
     },
     {
-      "id": "sig-008",
+      "id": "sig-007",
       "dateConfidence": "unverified",
       "title": "Kimi K3.2 Flash officially released (1M-token context, tool calling, vision input)",
       "source": "kimi-platform-docs",

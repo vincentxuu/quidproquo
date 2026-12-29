@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "checkedAt": "2026-12-29T19:37:22.756Z",
+  "checkedAt": "2026-12-29T19:41:12.306Z",
   "results": [
     {
       "id": "sig-001",
@@ -20,14 +20,6 @@
     },
     {
       "id": "sig-003",
-      "title": "MeitY weighs mandatory security tests for frontier AI models",
-      "sourceUrl": "https://meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
-      "publishedDate": "2026-12-24",
-      "status": "fetch-failed",
-      "detail": "HTTP 404"
-    },
-    {
-      "id": "sig-004",
       "title": "Researchers take control of Amazon's Health AI assistant with plain-English prompts",
       "sourceUrl": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
       "publishedDate": "2026-12-28",
@@ -35,7 +27,7 @@
       "detail": "2026-12-29（json-ld）"
     },
     {
-      "id": "sig-005",
+      "id": "sig-004",
       "title": "Pallone Announces February 9 Hearing with AI CEOs",
       "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
       "publishedDate": "2026-12-29",
@@ -43,7 +35,7 @@
       "detail": "2026-12-29（meta:article:published_time）"
     },
     {
-      "id": "sig-006",
+      "id": "sig-005",
       "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
       "sourceUrl": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
       "publishedDate": "2026-12-29",
@@ -51,7 +43,7 @@
       "detail": "2026-12-29（json-ld）"
     },
     {
-      "id": "sig-007",
+      "id": "sig-006",
       "title": "Mistral confirms cyberattack on isolated cloud environments for Vibe",
       "sourceUrl": "https://heise.de/en/news/Mistral-confirms-cyberattack-on-isolated-cloud-environments-for-Vibe-11572649.html",
       "publishedDate": "2026-12-28",
@@ -59,7 +51,7 @@
       "detail": "2026-12-29（json-ld）"
     },
     {
-      "id": "sig-008",
+      "id": "sig-007",
       "title": "Kimi K3.2 Flash officially released (1M-token context, tool calling, vision input)",
       "sourceUrl": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
       "publishedDate": "2026-12-29",
