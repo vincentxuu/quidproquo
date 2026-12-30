@@ -6,10 +6,12 @@ type: guide
 difficulty: 入門
 tags: [anthropic, claude, security, ai-security, cyber-verification-program]
 lang: zh-TW
-tldr: "審自家程式、修已知漏洞、整理資安告警，一般 Claude 帳號就能做，不必申請。分析惡意程式、驗證漏洞、事件應變要申請 Defense Access（個人可申請）；授權滲透測試與攻擊工具開發要 Red Team Access（僅限組織）。2026-12-15 起 Defense Access 須用 passkey 等防釣魚 MFA，且不得再用 API Key。"
+tldr: "審自家程式、修已知漏洞、整理資安告警，一般 Claude 帳號就能做，不必申請。分析惡意程式、驗證漏洞、事件應變要申請 Defense Access（個人可申請）；授權滲透測試與攻擊工具開發要 Red Team Access（僅限組織）。2027-02-28 起（原訂 2026-12-15）Defense Access 須用 passkey 等防釣魚 MFA，並停用長效 API Key。"
 description: "Anthropic Cyber Verification Program（CVP）的 Defense、Red Team、Specialized 三個層級各自能做什麼、誰能申請、申請前要準備的帳號安全設定，以及資料保留等限制。"
 draft: true
 ---
+
+> :globe: [English version](/posts/ai/2026-11-12-cyber-verification-program-guide-en)
 
 請 Claude 幫你看自家程式有沒有漏洞，現在就能做。但如果你要它分析一個可疑的惡意程式，或驗證某個漏洞能不能真的被利用，它很可能直接拒絕。Anthropic 為這類工作開了一條路：[Cyber Verification Program](https://support.claude.com/en/articles/14604842-cyber-verification-program)（簡稱 CVP），通過驗證的人可以使用資安限制較少的 Claude。這篇說明誰需要申請、三個層級怎麼選，以及申請前要先備妥的帳號安全設定。
 
@@ -190,11 +192,11 @@ Red Team 的審核看證據，不同申請者要附的東西不一樣。符合�
 
 核准之後，做被允許的資安工作仍可能遇到拒絕或誤擋，官方說還在持續降低誤判。
 
-## 帳號安全：2026-12-15 前後差在哪
+## 帳號安全：2027-02-28 前後差在哪
 
-官方的 [Security Requirements](https://support.claude.com/en/articles/17202708-cyber-verification-program-security-requirements) 把 2026-12-15（文件裡叫 Cutoff Date）當分界，Defense Access 的帳號安全規定在這天變嚴。
+官方的 [Security Requirements](https://support.claude.com/en/articles/17202708-cyber-verification-program-security-requirements) 把 **2027-02-28**（文件裡叫 Cutoff Date；最初曾訂為 2026-12-15，後來展延至 2027-02-28）當分界，Defense Access 的帳號安全規定在這天變嚴，逾期未達標會暫時關閉 CVP 權限直到補齊。
 
-| | 現在到 2026-12-15 | 2026-12-15 起 |
+| | 現在到 2027-02-28 | 2027-02-28 起 |
 |---|---|---|
 | MFA | 開啟多重驗證即可 | 必須用防釣魚 MFA：安全金鑰（FIDO2／WebAuthn）、passkey 或智慧卡 |
 | 不算數的驗證方式 | — | 簡訊、語音、Email 驗證碼、驗證器 app 的一次性碼、推播核准；Email magic link 登入也要關掉 |
@@ -209,7 +211,7 @@ passkey 就是手機或密碼管理器裡，用指紋或臉部解鎖的登入金
 
 ## 限制與需要先知道的事
 
-- **資料會被保留。** 加入 CVP 的流量要保留，讓 Anthropic 監控濫用；Mythos 預設保留 30 天。個人的 Defense Access 不提供零資料保留（ZDR）。你把客戶系統或自家網站的掃描內容貼給 Claude，這些內容會被 Anthropic 保存。已有 Fable 或 Mythos 的 ZDR 豁免的組織，可以在 CVP 下繼續用 ZDR。另一條路是 [Enterprise Frontier Safeguards](https://www.anthropic.com/news/enterprise-frontier-safeguards)，把監控用資料存在客戶自己的雲端，預計今年秋季起分階段推出。
+- **資料會被保留。** 加入 CVP 的流量要保留，讓 Anthropic 監控濫用；Mythos 預設保留 30 天。個人的 Defense Access 不提供零資料保留（ZDR）。你把客戶系統或自家網站的掃描內容貼給 Claude，這些內容會被 Anthropic 保存。已有 Fable 或 Mythos 的 ZDR 豁免的組織，可以在 CVP 下繼續用 ZDR。另一條路是 [Enterprise Frontier Safeguards](https://www.anthropic.com/news/enterprise-frontier-safeguards)，把監控用資料存在客戶自己的雲端，預計自 2026 年秋季起分階段推出。
 - **Defense 仍會擋複雜的攻擊流程。** Anthropic 用 CyScenarioBench（多階段網路攻擊情境）測試 Opus 5.5，Defense 層 50 次有 46 次在過程中被擋，Red Team 層沒有任何一次被擋、完成 34 次。如果你的工作其實是攻擊測試，被擋是因為層級不對，申請 Red Team 才有用。
 - **覺得被誤擋可以回報。** 官方提供[誤判回報表單](https://claude.com/form/cyber-block-false-positive-report-cvp-rejection-appeal)。
 - **平台有差。** Claude Platform、Google Cloud 的 Vertex AI、Microsoft Foundry 可用；Amazon Bedrock 目前只開放給符合 Enterprise Frontier Safeguards 資格的客戶。
@@ -227,7 +229,11 @@ passkey 就是手機或密碼管理器裡，用指紋或臉部解鎖的登入金
 
 ## 整體來說
 
-多數人不需要申請：寫程式、審自己的程式碼、修漏洞，一般帳號就做得到。被擋住的人先分清楚是防守還是攻擊：防守工作（分析惡意程式、事件應變、驗證漏洞）申請 Defense Access，個人也能申請；授權的滲透測試與攻擊工具開發要 Red Team Access，只收組織。申請之前先把帳號改成 passkey，不要等到 12 月 15 日才發現自己的登入方式不合格。
+多數人不需要申請：寫程式、審自己的程式碼、修漏洞，一般帳號就做得到。被擋住的人先分清楚是防守還是攻擊：防守工作（分析惡意程式、事件應變、驗證漏洞）申請 Defense Access，個人也能申請；授權的滲透測試與攻擊工具開發要 Red Team Access，只收組織。申請之前先把帳號改成 passkey，不要等到 2027 年 2 月 28 日截止日才發現登入方式不合格而被暫停權限。
+
+## 更新紀錄
+
+- 2026-12-30：依 Anthropic Help Center（Security Requirements）更新 Defense Access 帳號安全截止日（Cutoff Date 由原訂 2026-12-15 延至 2027-02-28，逾期暫停權限至合規），並補齊英文版與雙向語言連結。
 
 ## 參考資料
 
