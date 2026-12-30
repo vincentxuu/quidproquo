@@ -202,7 +202,7 @@ ring lock 跟指塞一樣，只在臉或下巴高度以上才維持得住向下�
 
 ## 下一步
 
-比緊手再寬、整隻手掌塞進去卻又嫌太鬆時，就進到拳頭的領地。下一篇講拳裂隙（撰寫中）：掌心朝內還是朝外、緊拳跟鬆拳怎麼調、拳縫裡腳怎麼塞。指塞複習回[〈指裂隙〉](/posts/climbing/2026-10-27-finger-cracks)，標準手掌回[〈手掌裂隙〉](/posts/climbing/2026-10-26-hand-jams)，完整尺寸地圖見[系列總覽](/posts/climbing/2026-10-26-crack-climbing-size-map)。
+比緊手再寬、整隻手掌塞進去卻又嫌太鬆時，就進到拳頭的領地。下一篇看[〈拳裂隙〉](/posts/climbing/2026-12-30-fist-jams)：掌心朝內還是朝外、緊拳跟鬆拳（teacup）怎麼調、拳縫裡腳怎麼塞。指塞複習回[〈指裂隙〉](/posts/climbing/2026-10-27-finger-cracks)，標準手掌回[〈手掌裂隙〉](/posts/climbing/2026-10-26-hand-jams)，完整尺寸地圖見[系列總覽](/posts/climbing/2026-10-26-crack-climbing-size-map)。
 
 ## 參考資料
 
@@ -224,3 +224,7 @@ ring lock 跟指塞一樣，只在臉或下巴高度以上才維持得住向下�
 - [クレイジージャム 5.10d（めざせ500イレブン+，2026，日文）](https://www.youtube.com/watch?v=5MebqSkhdb0)
 - [Crack Climbing: Jamming Fingers（VIDEORACLES，2021）](https://www.youtube.com/watch?v=AjiP5-AM2Rw)、[재밍 기술 12가지（K Climbing Company 김종식，2023，韓文）](https://www.youtube.com/watch?v=Nc_otfbu0b8)、[How to be a short climber（Hazel Findlay，2024）](https://www.youtube.com/watch?v=CXNJnE8SQAc)、[She Created the REAL Impossible Crack Boulder for me（Wide Boyz，2025）](https://www.youtube.com/watch?v=8ohtiqNVs6w)
 - 站內：[小川山｜日本岩場](/posts/climbing/2026-10-12-japan-crag-ogawayama)
+
+## 更新紀錄
+
+- 2026-12-30：〈拳裂隙〉上線，「下一步」補上連結。

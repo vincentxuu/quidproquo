@@ -40,9 +40,9 @@ From narrow to wide, cracks fall into roughly eight sizes. Each uses a different
 |---|---|---|---|---|
 | Tips | Only fingertips or the first joint fit | Below 0.3 | The most painful and hardest; often needs feet and laybacking | [Finger cracks](/posts/climbing/2026-10-27-finger-cracks-en) |
 | Fingers | Fingers to the second or third knuckle, twisted to lock | 0.3–0.5 | Very sensitive to finger size; one millimetre changes everything | [Finger cracks](/posts/climbing/2026-10-27-finger-cracks-en) |
-| Off-fingers | Ring locks, fingers and thumb stacked | 0.5–0.75 | The awkward size: fingers rattle, the hand won't go in | Off-fingers |
-| Hands | The whole hand to the wrist, thumb tucked to expand | 0.75–2 | The most secure; most people learn it first | Hand cracks |
-| Fists | A clenched fist | 3–4 | Little room to expand, often feels insecure | Fist cracks |
+| Off-fingers | Ring locks, fingers and thumb stacked | 0.5–0.75 | The awkward size: fingers rattle, the hand won't go in | [Off-fingers](/posts/climbing/2026-12-30-off-fingers-ring-lock-en) |
+| Hands | The whole hand to the wrist, thumb tucked to expand | 0.75–2 | The most secure; most people learn it first | [Hand cracks](/posts/climbing/2026-10-26-hand-jams-en) |
+| Fists | A clenched fist | 3–4 | Little room to expand, often feels insecure | [Fist cracks](/posts/climbing/2026-12-30-fist-jams-en) |
 | Offwidth | Arms, shoulders, knees, stacked hands | 4–6 | From "my hand is stuck" to "my whole body is stuck" | Offwidths |
 | Squeeze | Body sideways, braced with shoulders and hips | 6 and up | You fit in but can't turn around | Squeezes and chimneys |
 | Chimney | Back on one wall, feet on the other | Often no cam fits the main crack | No longer jamming, but bridging | Squeezes and chimneys |
@@ -160,7 +160,7 @@ The series starts with hand cracks, the most secure and easiest to learn, and wo
 | 2 | [Foot jams](/posts/climbing/2026-10-27-foot-jams-en) | How do I place my feet, how deep, and how do I make it hurt less? |
 | 3 | [Finger cracks](/posts/climbing/2026-10-27-finger-cracks-en) | How do thumb-down finger locks and pin scars work? |
 | 4 | [Off-fingers and ring locks](/posts/climbing/2026-12-30-off-fingers-ring-lock-en) | What do I do when fingers rattle and a hand won't fit? |
-| 5 | Fist cracks (in progress) | How do I jam a fist so it doesn't rotate? |
+| 5 | [Fist cracks](/posts/climbing/2026-12-30-fist-jams-en) | How do I jam a fist so it doesn't rotate? |
 | 6 | Offwidths (in progress) | When do I use arm bars, chicken wings and stacks? |
 | 7 | Squeezes and chimneys (in progress) | Once I'm inside, how do I move up? |
 | 8 | Laybacks, corners and leaning cracks (in progress) | When do I layback, and where do my hands go in a leaning crack? |
@@ -252,5 +252,6 @@ Start with [hand cracks](/posts/climbing/2026-10-26-hand-jams-en). It's the size
 
 ## Update Log
 
+- 2026-12-30: Fist cracks is published; added links in the series and size tables.
 - 2026-12-30: Off-fingers and ring locks is published; added link in the series table.
 - 2026-10-27: Foot jams and Finger cracks are published; the series table, the size table and the "at a minimum" line now link to them.

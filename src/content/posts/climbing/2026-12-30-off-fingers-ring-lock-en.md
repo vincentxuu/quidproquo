@@ -202,7 +202,7 @@ For big hands, #0.75–#1 falls right into strenuous thin hands; for small hands
 
 ## Next step
 
-Once a crack widens past thin hands and even cupped hands feel loose, you enter fist territory. The next post covers fist jams (in progress): palm-in vs. palm-out, tight vs. loose fists, and fist-crack feet. Revisit [Finger Cracks](/posts/climbing/2026-10-27-finger-cracks-en) or [Hand Cracks](/posts/climbing/2026-10-26-hand-jams-en), or check the full [size map](/posts/climbing/2026-10-26-crack-climbing-size-map-en).
+Once a crack widens past thin hands and even cupped hands feel loose, you enter fist territory. Continue to [Fist Cracks](/posts/climbing/2026-12-30-fist-jams-en) for palm-down vs. palm-up, tight fists and teacups, and fist-crack feet. Revisit [Finger Cracks](/posts/climbing/2026-10-27-finger-cracks-en) or [Hand Cracks](/posts/climbing/2026-10-26-hand-jams-en), or check the full [size map](/posts/climbing/2026-10-26-crack-climbing-size-map-en).
 
 ## References
 
@@ -224,3 +224,7 @@ Once a crack widens past thin hands and even cupped hands feel loose, you enter 
 - [Crazy Jam 5.10d (Mezase 500 Eleven+, 2026, in Japanese)](https://www.youtube.com/watch?v=5MebqSkhdb0)
 - [Crack Climbing: Jamming Fingers (VIDEORACLES, 2021)](https://www.youtube.com/watch?v=AjiP5-AM2Rw), [12 Jamming Techniques (K Climbing Company, 2023, in Korean)](https://www.youtube.com/watch?v=Nc_otfbu0b8), [How to be a short climber (Hazel Findlay, 2024)](https://www.youtube.com/watch?v=CXNJnE8SQAc), [She Created the REAL Impossible Crack Boulder for me (Wide Boyz, 2025)](https://www.youtube.com/watch?v=8ohtiqNVs6w)
 - On this site: [Ogawayama, Japan Crag Guide](/posts/climbing/2026-10-12-japan-crag-ogawayama-en)
+
+## Update Log
+
+- 2026-12-30: Fist Cracks is published; added link in Next step.
