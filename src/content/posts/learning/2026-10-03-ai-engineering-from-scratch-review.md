@@ -150,7 +150,7 @@ Phase 19 的專案與軌道分法出自 [README 的 Phase 19 說明](https://git
 
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
 
-查核日期：2026-12-06。
+查核日期：2026-12-30。
 
 ## 更新紀錄
 

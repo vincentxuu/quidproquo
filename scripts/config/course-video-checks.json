@@ -6,7 +6,7 @@
         "zh-TW": "Berkeley CS188 導讀",
         "en": "Reading Berkeley CS188"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://inst.eecs.berkeley.edu/~cs188/sp26/"
       ]
@@ -16,7 +16,7 @@
         "zh-TW": "Berkeley CS189 導讀",
         "en": "Reading Berkeley CS189"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://eecs189.org/sp26/",
         "https://people.eecs.berkeley.edu/~jrs/189s25/"
@@ -27,7 +27,7 @@
         "zh-TW": "Berkeley CS285 導讀",
         "en": "Reading Berkeley CS285"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://rail.eecs.berkeley.edu/deeprlcourse/"
       ]
@@ -37,7 +37,7 @@
         "zh-TW": "Berkeley CS288 導讀",
         "en": "Reading Berkeley CS288"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://cal-cs288.github.io/sp26/course_info/"
       ]
@@ -47,7 +47,7 @@
         "zh-TW": "CMU 07-280 完整課程導讀",
         "en": "Reading CMU 07-280"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://www.cs.cmu.edu/~07280-s26/"
       ]
@@ -57,7 +57,7 @@
         "zh-TW": "CMU 07-380 完整課程導讀",
         "en": "Reading CMU 07-380"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://www.cs.cmu.edu/~07380/"
       ]
@@ -67,7 +67,7 @@
         "zh-TW": "CMU 11-768 AI Agents 導讀",
         "en": "Reading CMU 11-768 AI Agents"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://www.cmu-agents.com/#/schedule"
       ]
@@ -77,7 +77,7 @@
         "zh-TW": "CMU 11-868 LLM Systems 導讀",
         "en": "Reading CMU 11-868 LLM Systems"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://llmsystem.github.io/llmsystem2026spring/docs/Syllabus/"
       ]
@@ -87,7 +87,7 @@
         "zh-TW": "CMU 11-785 深度學習完整課程導讀",
         "en": "Reading CMU 11-785 Deep Learning"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://deeplearning.cs.cmu.edu/S26/pages/tables/lectures_table.html"
       ]
@@ -97,7 +97,7 @@
         "zh-TW": "CS146S：AI 原生開發十週",
         "en": "CS146S: Ten Weeks of AI-Native Development"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://themodernsoftware.dev/"
       ]
@@ -107,7 +107,7 @@
         "zh-TW": "Stanford CS230 導讀",
         "en": "Reading Stanford CS230"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://cs230.stanford.edu/lecture/",
         "https://cs230.stanford.edu/syllabus/"
@@ -118,7 +118,7 @@
         "zh-TW": "Harvard CS181 逐週導讀",
         "en": "Harvard CS181 Weekly Guides"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://docs.google.com/spreadsheets/d/13sqhDtt1mYDFJ_vkeMpSVLg9T-aqdATKlch4VXFeOJQ/edit?usp=sharing",
         "https://harvard-ml-courses.github.io/cs181-web/syllabus"
@@ -129,7 +129,7 @@
         "zh-TW": "Harvard CS2881R 導讀",
         "en": "Reading Harvard CS2881R"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://boazbk.github.io/mltheoryseminar/fall2025/"
       ]
@@ -139,7 +139,7 @@
         "zh-TW": "Harvard CS50 AI 導讀",
         "en": "Reading Harvard CS50 AI"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://cs50.harvard.edu/ai/"
       ]
@@ -149,7 +149,7 @@
         "zh-TW": "MIT 6.5940 導讀",
         "en": "Reading MIT 6.5940"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://hanlab.mit.edu/courses/2024-fall-65940",
         "https://hanlab.mit.edu/courses/2026-fall-65940"
@@ -160,7 +160,7 @@
         "zh-TW": "MIT 6.7960 導讀",
         "en": "Reading MIT 6.7960"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/video_galleries/lecture-videos/",
         "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec02_mp4/",
@@ -173,7 +173,7 @@
         "zh-TW": "MIT 6.S184 導讀",
         "en": "Reading MIT 6.S184"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://diffusion.csail.mit.edu/2026/index.html"
       ]
@@ -183,7 +183,7 @@
         "zh-TW": "MIT 6.S191 導讀",
         "en": "Reading MIT 6.S191"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://introtodeeplearning.com/2026/index.html"
       ]
@@ -193,7 +193,7 @@
         "zh-TW": "政大蔡炎龍 生成式AI 導讀",
         "en": "Reading NCCU Yen-Lung Tsai Generative AI"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://yangchihyuan.github.io/courses/GenerativeAI2025"
       ]
@@ -203,7 +203,7 @@
         "zh-TW": "台大林軒田 機器學習基石與技法 導讀",
         "en": "Reading NTU Hsuan-Tien Lin Machine Learning Foundations & Techniques"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://www.csie.ntu.edu.tw/~htlin/mooc/"
       ]
@@ -213,7 +213,7 @@
         "zh-TW": "Stanford CME295 導讀",
         "en": "Reading Stanford CME295"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://cme295.stanford.edu/syllabus/2025/",
         "https://cme295.stanford.edu/syllabus/"
@@ -224,7 +224,7 @@
         "zh-TW": "Stanford CS 主線課程導讀",
         "en": "Reading Stanford's Main-Line CS Courses"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://www.cs.stanford.edu/bs-degree-requirements"
       ]
@@ -234,7 +234,7 @@
         "zh-TW": "Stanford CS103 導讀",
         "en": "Reading Stanford CS103"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://web.stanford.edu/class/archive/cs/cs103/cs103.1266/lectures/20/",
         "https://web.stanford.edu/class/archive/cs/cs103/cs103.1266/lectures/06/",
@@ -247,7 +247,7 @@
         "zh-TW": "Stanford CS107 導讀",
         "en": "Reading Stanford CS107"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://web.stanford.edu/class/archive/cs/cs107/cs107.1264/calendar.html"
       ]
@@ -257,7 +257,7 @@
         "zh-TW": "Stanford CS109 導讀",
         "en": "Reading Stanford CS109"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://canvas.stanford.edu/courses/217477/external_tools/69960",
         "https://web.stanford.edu/class/archive/cs/cs109/cs109.1268/schedule.html",
@@ -269,7 +269,7 @@
         "zh-TW": "Stanford CS111 導讀",
         "en": "Reading Stanford CS111"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://web.stanford.edu/class/archive/cs/cs111/cs111.1266/calendar"
       ]
@@ -279,7 +279,7 @@
         "zh-TW": "Stanford CS124 導讀",
         "en": "Reading Stanford CS124"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://web.stanford.edu/class/cs124/"
       ]
@@ -289,7 +289,7 @@
         "zh-TW": "Stanford CS149 導讀",
         "en": "Reading Stanford CS149"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://gfxcourses.stanford.edu/cs149/fall25",
         "https://gfxcourses.stanford.edu/cs149/fall25/lecture/aidatacenter/",
@@ -302,7 +302,7 @@
         "zh-TW": "Stanford CS161 導讀",
         "en": "Reading Stanford CS161"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://stanford-cs161.github.io/winter2026/lectures/#lecture-12-dynamic-programming-bellman-ford-and-floyd-warshall",
         "https://stanford-cs161.github.io/winter2026/lectures/#lecture-10-strongly-connected-components",
@@ -315,7 +315,7 @@
         "zh-TW": "Stanford CS221 導讀",
         "en": "Reading Stanford CS221"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://stanford-cs221.github.io/autumn2025/"
       ]
@@ -325,7 +325,7 @@
         "zh-TW": "Stanford CS224N 導讀",
         "en": "Reading Stanford CS224N"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://web.stanford.edu/class/cs224n/"
       ]
@@ -335,7 +335,7 @@
         "zh-TW": "Stanford CS224R 導讀",
         "en": "Reading Stanford CS224R"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://cs224r.stanford.edu/"
       ]
@@ -345,7 +345,7 @@
         "zh-TW": "Stanford CS224U 導讀",
         "en": "Reading Stanford CS224U"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://web.stanford.edu/class/cs224u/"
       ]
@@ -355,7 +355,7 @@
         "zh-TW": "Stanford CS224V 導讀",
         "en": "Reading Stanford CS224V"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://web.stanford.edu/class/cs224v/schedule.html",
         "https://cs224v.stanford.edu/"
@@ -366,7 +366,7 @@
         "zh-TW": "Stanford CS224W 導讀",
         "en": "Reading Stanford CS224W"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://web.stanford.edu/class/cs224w/",
         "http://snap.stanford.edu/class/cs224w-2025"
@@ -377,7 +377,7 @@
         "zh-TW": "Stanford CS228 導讀",
         "en": "Reading Stanford CS228"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://cs228.stanford.edu/"
       ]
@@ -387,7 +387,7 @@
         "zh-TW": "Stanford CS231N 導讀",
         "en": "Reading Stanford CS231N"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://cs231n.stanford.edu/schedule.html"
       ]
@@ -397,7 +397,7 @@
         "zh-TW": "Stanford CS234 導讀",
         "en": "Reading Stanford CS234"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://web.stanford.edu/class/cs234/"
       ]
@@ -418,7 +418,7 @@
         "zh-TW": "Stanford CS336 導讀",
         "en": "Reading Stanford CS336"
       },
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://cs336.stanford.edu/"
       ]

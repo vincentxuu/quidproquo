@@ -155,7 +155,7 @@ Official source:
 
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
 
-Checked: 2026-12-06.
+Checked: 2026-12-30.
 
 ## Changelog
 
