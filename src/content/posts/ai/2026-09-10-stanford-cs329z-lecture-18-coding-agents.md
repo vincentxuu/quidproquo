@@ -1,7 +1,7 @@
 ---
 title: "寫程式的智慧體，先替它造一把順手的 IDE｜Stanford CS329Z 第 18 堂"
 date: 2026-09-10
-updated: 2026-12-07
+updated: 2026-12-30
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, rag]
@@ -9,18 +9,18 @@ lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
   order: 19
-tldr: "第 18 堂依課表談 coding agent 的端到端運作：SWE-agent、Claude Code 與 OpenHands 的架構，scaffold 作為設計決策，SWE-bench 與 4-tuple 框架的實際應用，以及軟體開發的未來。讀物涵蓋 SWE-agent 的 ACI、OpenHands 的事件流沙箱、Claude Code 實務、長任務 harness 與 SWE-bench。"
-description: "依課表與指定閱讀預習 Stanford CS329Z 第 18 堂 Coding & Software Agents：深讀 SWE-agent 的 ACI 介面設計、OpenHands 的事件流沙箱、Claude Code 實務、長任務 harness 與 SWE-bench 考題結構。"
+tldr: "Lecture 18 把 coding agent 形式化為「終端機環境＋bash 動作空間」的 ReAct 實例，並沿「評測與腳手架共同演化」這條主軸回顧：從 1950s 編譯器到 CodeBLEU、HumanEval→InterCode→SWE-bench 三次評測轉向、從 SWE-agent／OpenHands／Agentless 到 mini-SWE-agent（100 行純 bash）與 live-SWE-agent，最後接上 Terminal-Bench、ProgramBench 與 SWE-sweep 等新一代基準。讀物涵蓋 SWE-agent、OpenHands、Claude Code、長任務 harness 與 SWE-bench。"
+description: "依實體頁碼帶讀 Stanford CS329Z Lecture 18（Coding & Software Agents）84 頁投影片，再深讀 SWE-agent 的 ACI、OpenHands 事件流沙箱、Claude Code 實務、長任務 harness 與 SWE-bench。"
 draft: false
 ---
 
 > :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents-en)
 
-**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 83 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 15，與本站第 18 堂編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 83 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 15，與本站第 18 堂編號不同，內容就是這一堂）；本文依公開投影片（實體頁碼）與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
 給智慧體一個 GitHub issue，它能不能自己修好，這是第 18 堂（11/30 週一，Coding & Software Agents）的起點。端到端流程有五步：讀懂需求、找到相關程式碼、寫出重現腳本、動手改程式、跑測試確認。最後交出的是一份 patch，外加全部通過的測試。
 
-你可以把它想成一位會用電腦的工程師學徒：給它任務與工具，它在沙箱裡試錯前進。指定讀物 [SWE-agent](https://arxiv.org/abs/2405.15793) 回答介面問題：給智慧體什麼樣的工具，它才改得動程式；[OpenHands](https://arxiv.org/abs/2407.16741) 回答平台問題：沙箱、工具庫、評測如何兜成通用底座。延伸閱讀是 Claude Code 實務、長任務 harness 與 SWE-bench，本文都深讀。11/16 的客座課由 SWE-bench 作者 Carlos Jimenez 與 Alexander Wettig（Anthropic）主講 SWE-bench，指定讀物就是本文延伸閱讀裡的同一篇論文；先看過那堂（[第 16 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)），再讀本文的 SWE-bench 一節，考題怎麼出、怎麼判分會更具體。截至 2026-12-01，官網還沒有掛上這堂的投影片，本文是依官方課表與指定閱讀寫的預習，不代表講師在課堂上說過的內容。本站堂次編號依官方投影片檔名，這堂的第 18 堂是依課表順序推算，投影片公開後再確認。
+你可以把它想成一位會用電腦的工程師學徒：給它任務與工具，它在沙箱裡試錯前進。指定讀物 [SWE-agent](https://arxiv.org/abs/2405.15793) 回答介面問題：給智慧體什麼樣的工具，它才改得動程式；[OpenHands](https://arxiv.org/abs/2407.16741) 回答平台問題：沙箱、工具庫、評測如何兜成通用底座。延伸閱讀是 Claude Code 實務、長任務 harness 與 SWE-bench，本文都深讀。11/16 的客座課由 SWE-bench 作者 Carlos Jimenez 與 Alexander Wettig（Anthropic）主講 SWE-bench，指定讀物就是本文延伸閱讀裡的同一篇論文；先看過那堂（[第 16 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)），再讀本文的 SWE-bench 一節，考題怎麼出、怎麼判分會更具體。以下先依 [lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) 實體頁碼帶讀投影片，再接指定讀物的深入解說。本文的例子與自測題是教學練習，不是官方作業解答；重複動畫與章節分隔頁合併說明。
 
 
 ```youtube
@@ -28,9 +28,62 @@ url: https://www.youtube.com/watch?v=kx6314HoVPI
 title: How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang
 ```
 
+## Lecture 18 投影片導讀
+
+<div class="slide-reader" data-slide-reader data-pages="84" data-pdf-src="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf">
+<p>共 84 頁，以 PDF 實體頁碼對照。點各節頁碼可查看相應投影片。</p>
+<button type="button" data-slide-open>開啟投影片對照</button>
+<p><a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf" target="_blank" rel="noopener noreferrer">另開分頁看原始 PDF</a></p>
+</div>
+
+這堂由 John Yang 主講，主線是「評測與 agent 設計如何共同演化」：先定義什麼是 coding agent、快速補上自動程式設計史，再看評測如何從字串相似度一路走到真實 GitHub 專案，接著看 2024–2025 年腳手架的演化與反簡化，最後看下一批評測要測哪些新能力。
+
+### 第 1–25 頁：Coding Agent 的形式定義與自動程式設計簡史
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=1" data-slide-page="1">投影片第 1–25 頁</a>
+
+[第 7 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=7)給出本堂的研究定義：coding agent 是 ReAct（行動—觀察迴圈）的一個具體實例，其中**環境是終端機，動作空間是 bash 程式碼**。[第 8–11 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=8)指出典型任務包含修真實 GitHub issue（SWE-bench）與從零寫出專案（ProgramBench）：模型寫程式、從 CLI 讀回標準輸出與環境狀態變化，再反覆迭代。
+
+[第 12–25 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=12)把「AI 寫程式」放回七十年的脈絡：1950 年代的編譯器（Fortran 轉組合語言）被視為最早的「自動程式設計」；1960 年代歸納合成從輸入輸出範例搜尋程式；1980 年代演繹合成從形式規格與不變量推導「建構即正確」的程式；2010 年代自然語言開始成為規格格式並轉向神經網路；到 2020 年代初出現 code2vec、NL2Bash、CodeBERT 與為程式語意調整過的 CodeBLEU。
+
+### 第 26–50 頁：評測演進上篇——從文本相似到真實專案的三次轉向
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=26" data-slide-page="26">投影片第 26–50 頁</a>
+
+2020 年的主流做法仍是拿生成結果跟參考解答比文本相似度（CodeBLEU）。投影片用三個觀察串起 2020 到 2024 年的劇變：
+
+- **觀察一：程式碼長得像不像不重要（[第 28–33 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=28)）**。兩段完全不同的程式碼可以達成相同功能。HumanEval（164 題獨立 Python 函式與單元測試）把評測拉回「能不能執行過測」，而非比對文字。
+- **觀察二：寫程式是互動迴圈（[第 34–41 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=34)）**。HumanEval、APPS、MBPP 都只讓模型一次生成；InterCode 把 ReAct 搬進終端機，讓程式碼當動作、執行回饋當觀察。結果所有受測模型只要能進終端機邊寫邊除錯，表現全面提升。
+- **觀察三：面試題不像真實軟體工程（[第 42–49 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=42)）**。真實程式碼庫有龐大 API、複雜相依圖、長上下文與跨檔案風格約束；SWE-bench 把開源專案的 issue–PR 配對轉成任務與隱藏單元測試，早期模型在這套考題上極為吃力。
+
+**理解檢查**：為什麼從 CodeBLEU 走到 SWE-bench 需要經過 HumanEval 與 InterCode 兩步？**答案判準**：HumanEval 先解決評分標準（從文本相似度換成執行單元測試），InterCode 再解決互動方式（從單次生成換成終端機的寫—跑—修迴圈），SWE-bench 才把兩者套到大型多檔專案的真實維護任務（第 27–50 頁）。
+
+### 第 51–73 頁：Coding Agent 腳手架的演化——從精雕介面回到百行 bash
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=51" data-slide-page="51">投影片第 51–73 頁</a>
+
+SWE-bench 最早的基準線其實是 RAG（先檢索相關檔案、再請模型改檔，如 SWE-Llama，見[第 53 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=53)）。[第 54–60 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=54)解釋為何當時不能直接把 GPT-4 接原始終端機：模型採離散步驟、對雜訊敏感、看不到 GUI，在原始 bash 輸出裡常出現連鎖錯誤。SWE-agent 因此提出 ACI（[第 57 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=57)直接把 ACI、Harness、Scaffold、Agent 歸為同一件事：協助模型操作終端機的中介介面），透過有界檢視、編輯介面與移除歷史中出錯動作來抑制連鎖失敗，並能逐項消融介面設計的影響。
+
+[第 64–73 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=64)記錄 2024 到 2025 年的路線分化與收斂：AutoCodeRover 走受限搜尋的 RAG 路線；OpenHands 擴成更完整的通用工具箱與多基準評測；Agentless 乾脆拿掉開放決策，用「定位→修復→驗證」三步工作流以極低成本打平；SWE-search 把單軌跡改為樹搜尋與回溯，用推論算力換分數。到 2025 年中，幾乎所有系統都轉向 ReAct 主導的 agent，而且出現關鍵反轉：**mini-SWE-agent（[第 70 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=70)）證明模型夠強之後，只要約 100 行純 bash 腳手架就夠用，幾乎回到原始 InterCode**；live-SWE-agent（[第 71 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=71)）甚至讓模型在執行期自己合成工具。[第 73 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=73)點出核心規律：腳手架創新先帶高表現，接著模型在這些腳手架上被後訓練，模型變強後就不再需要那麼多保姆式提示與客製工具。
+
+**理解檢查**：既然 mini-SWE-agent 只用約 100 行純 bash 就能跑得很好，代表當初 SWE-agent 設計 ACI 白費功夫嗎？**答案判準**：不是。2024 年的模型在原始 bash 下會連鎖失敗，ACI 是讓早期模型跨過門檻的關鍵，也為後續後訓練產出大量軌跡與經驗；正是這輪共同演化讓 2025 年後的模型能直接駕馭極簡 bash（第 58–60、70、73 頁）。
+
+### 第 74–84 頁：評測演進下篇——與模型能力共生的六條新基準線
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=74" data-slide-page="74">投影片第 74–84 頁</a>
+
+[第 75 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=75)把評測與模型的共生寫成四步迴圈：找出真實且模型還做不好的難題→大規模打造對應環境→拿這批任務後訓練模型→重來一輪。投影片最後整理六條正在往外擴張的新基準方向：
+
+- **SWE-bench 延伸家族（[第 77 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=77)）**：把語言、專案與功能範圍往 Python 單倉以外擴展。
+- **Terminal-Bench（[第 78 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=78)）**：跳出改 GitHub 倉庫，改用 70–100 題人工精選與審查的綜合終端任務。
+- **訓練模型的評測（[第 79 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=79)）**：MLE-bench、PaperBench、PostTrainBench 測模型自己做機器學習研究與訓練模型的能力。
+- **從零建置整個專案（[第 80 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=80)）**：Commit0、NL2Repo、ProgramBench 考的不再是修一小段 patch，而是整套程式碼庫。
+- **資安攻防任務（[第 81 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=81)）**：CyBench、CyberGym 測 CTF 與真實漏洞攻防。
+- **主動找 bug（[第 82 頁](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=82)）**：SWE-sweep 與 SWEeper-bench 不再給現成 issue 描述，改把「先找出該修什麼」也交給模型。
+
 ## 沿一次修復追蹤：介面、環境、patch 與驗收
 
-[官方課表](https://cs329z.stanford.edu/)把 Coding & Software Agents 排在感恩節停課後的 11/30，這堂尚未掛上投影片。本文依 SWE-agent、OpenHands 與長任務 harness 指定閱讀建立預習路徑，不把未公開的課堂內容補成課程事實。對正在維護實際專案的讀者，這堂要學的是讓修復可追蹤，而非只讓模型多寫幾行程式。
+對正在維護實際專案的讀者，這堂要學的是讓修復可追蹤，而非只讓模型多寫幾行程式。以下用一個實作練習把 SWE-agent、OpenHands 與長任務 harness 的概念接起來。
 
 ### 介面決定下一步看得到什麼
 
@@ -278,7 +331,7 @@ coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 con
 
 ## 本堂 Course Material 對照
 
-- 官方投影片：尚未公開（截至 2026-12-01）
+- 官方投影片：[lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf)（共 84 頁，本文已依實體頁碼帶讀；確認官方堂次為第 18 堂）
 - 指定閱讀：Yang 等人〈SWE-agent〉（本文深讀）、Wang 等人〈OpenHands〉（本文深讀）
 - 延伸閱讀：Anthropic〈Claude Code: Best Practices for Agentic Coding〉、Young〈Effective Harnesses for Long-Running Agents〉、Jimenez 等人〈SWE-bench〉（皆本文深讀）
 - 課表原文：[CS329Z 官網](https://cs329z.stanford.edu/)
@@ -286,12 +339,14 @@ coding agent 把前面各堂串在一起：工具（第 4 堂）、迴圈與 con
 ## 課程影片來源
 
 - 錄影：[How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang](https://www.youtube.com/watch?v=kx6314HoVPI)（Stanford Online 頻道，2026-12-03 上架，全片約 83 分鐘）。YouTube 標題不計客座場次，把本站第 18 堂編為 Lecture 15；官方課表 11/30 這一列的 Video 連結就是這支。
+- 官方投影片：[lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf)
 - [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
-- 本文依官方課表與指定讀物整理，沒有依錄影字幕核對內容。
-- 查核日期：2026-12-07。
+- 本文依公開投影片（實體頁碼）與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-12-30。
 
 ## 更新紀錄
 
+- 2026-12-30：依官方公開投影片 `lecture18.pdf`（84 頁）新增實體頁碼投影片導讀（coding agent 形式定義與自動程式設計簡史、HumanEval→InterCode→SWE-bench 三次評測轉向、從 SWE-agent 到 mini-SWE-agent／live-SWE-agent 的腳手架演化、六條新一代評測線），並更新摘要與教材對照；既有五篇讀物深讀保留不變。
 - 2026-12-08：網址改成依官方課表的堂數編號（舊網址 `lecture-17-coding-agents`），舊網址會自動轉到這裡。
 - 2026-12-07：Stanford Online 已公開本堂錄影（12/3 上架，官方課表已掛上影片連結），狀態改為已附影片並嵌入播放器，改寫影片來源區。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
 

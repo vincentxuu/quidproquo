@@ -1,7 +1,7 @@
 ---
 title: "從等指令到先出手：Personal Agents 與 General User Models｜Stanford CS329Z 第 19 堂"
 date: 2026-09-10
-updated: 2026-12-07
+updated: 2026-12-30
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent]
@@ -9,18 +9,18 @@ lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
   order: 20
-tldr: "第 19 堂（Personal Agents）依課表談個人 agent 從被動回應轉為主動協助：General User Models、Next Action Prediction、開源的主動式個人助理、隱私與信任，以及何時該主動、何時該等待。讀物是 GUM、Next Action Predictors 與 OpenClaw。"
-description: "依課表與指定閱讀預習 Stanford CS329Z 第 19 堂 Personal Agents：從 reactive 到 proactive，深讀 Shaikh 等人的 General User Models、Next Action Predictors 與 OpenClaw，拆解觀察、推測與介入三層。"
+tldr: "Lecture 19 沿 Perceive → Model → Predict → Act 四階段拆解主動式個人 agent：從 Horvitz 1999 混合主動原則到 2026 年產品版圖、OpenClaw／Anthropic Always-On／GUM 三種常駐架構比較、GUMBO 的期望效用打斷門檻、LongNAP 預測下一步、雙代理 Coco 靠回饋把時機準確率提升 2.59 倍，以及六大隱私風險與本機算力（DGX Spark）對策。讀物涵蓋 GUM、Next Action Predictors 與 OpenClaw。"
+description: "依實體頁碼帶讀 Stanford CS329Z Lecture 19（Proactive Agents）59 頁投影片，再深讀 General User Models、Next Action Predictors 與 OpenClaw，完整拆解觀察、建模、預測、介入與隱私對策。"
 draft: false
 ---
 
 > :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents-en)
 
-**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 62 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 16，與本站第 19 堂編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 62 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 16，與本站第 19 堂編號不同，內容就是這一堂）；本文依公開投影片（實體頁碼）與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
-想像兩種助理。第一種永遠等你開口，你沒說，它就不動。第二種會看：你收到朋友的婚禮邀請，它先查好租西裝的地點與預算，把結果放在你面前。第一種叫 reactive，第二種叫 [proactive agent](https://arxiv.org/abs/2505.10831)，第 19 堂（12/2 週三，Personal Agents）課表描述的第一句「From reactive to proactive」談的正是第二種。
+想像兩種助理。第一種永遠等你開口，你沒說，它就不動。第二種會看：你收到朋友的婚禮邀請，它先查好租西裝的地點與預算，把結果放在你面前。第一種叫 reactive，第二種叫 [proactive agent](https://arxiv.org/abs/2505.10831)，第 19 堂（12/2 週三，Personal Agents，由 Diyi Yang 主講）的核心問題正是：主動式 agent 如何利用上下文決定「該不該出手」，又該怎麼評估這個決定。
 
-差別不在模型大小，在誰先出手。reactive agent 的迴圈起點是你的指令，proactive agent 的迴圈起點是它對你的觀察。觀察需要一雙眼睛，推測需要一個使用者模型，出手需要一套何時該打斷的規矩。指定讀物是 Shaikh 等人的 [General User Models](https://arxiv.org/abs/2505.10831)，延伸閱讀是 Next Action Predictors 與 OpenClaw，本文三篇都深讀。截至 2026-12-01，官網還沒有掛上這堂的投影片，本文是依官方課表與指定閱讀寫的預習，不代表講師在課堂上說過的內容。本站堂次編號依官方投影片檔名，這堂的第 19 堂是依課表順序推算，投影片公開後再確認。
+差別不在模型大小，在誰先出手。reactive agent 的迴圈起點是你的指令，proactive agent 的迴圈起點是它對你的觀察。觀察需要一雙眼睛，推測需要一個使用者模型，出手需要一套何時該打斷的規矩。指定讀物是 Shaikh 等人的 [General User Models](https://arxiv.org/abs/2505.10831)，延伸閱讀是 Next Action Predictors 與 OpenClaw，本文三篇都深讀。以下先依 [lecture19.pdf](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) 實體頁碼帶讀投影片，再接指定讀物的深入解說。本文的例子與自測題是教學練習，不是官方作業解答；重複的章節總覽頁合併說明。
 
 | 比較 | Reactive | Proactive |
 |---|---|---|
@@ -35,9 +35,57 @@ url: https://www.youtube.com/watch?v=qGPH0rxoBwE
 title: Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang
 ```
 
+## Lecture 19 投影片導讀
+
+<div class="slide-reader" data-slide-reader data-pages="59" data-pdf-src="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf">
+<p>共 59 頁，以 PDF 實體頁碼對照。點各節頁碼可查看相應投影片。</p>
+<button type="button" data-slide-open>開啟投影片對照</button>
+<p><a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf" target="_blank" rel="noopener noreferrer">另開分頁看原始 PDF</a></p>
+</div>
+
+這堂是 CS329Z 最後一堂正課，沿 **Perceive → Model → Predict → Act** 四階段展開，再收在隱私、本機算力與七大開放問題。
+
+### 第 1–13 頁：為什麼現在出現主動式個人 agent，以及五十年歷史脈絡
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=1" data-slide-page="1">投影片第 1–13 頁</a>
+
+[第 4 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=4)先攤開 2026 年的產品時間線：OpenClaw（1 月）、Perplexity Computer（2 月）、Gemini Spark（5 月）、Siri AI（6 月）、Grok Bot（8 月）、Meta Muse 與 OpenAI dots（9 月）、Claude Duet（10 月）。[第 5 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=5)歸納五項成熟條件：意圖理解變強、長程任務可行、背景模型成本下降、工具與 MCP 能觸及信箱／日曆／檔案，以及跨 session 記憶。
+
+主動介面不是新概念，[第 9–13 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=9)一路追回控制論與 HCI 經典：1970 年代 Good Regulator 定理（要調節另一個系統，必須內建它的模型）與 Finin 的 GUMS；1980 年代 GOMS 與 KLM；1990 年代 Maes 的介面代理（用信心度決定建議或行動）；以及 [Horvitz（1999）](https://dl.acm.org/doi/10.1145/302979.303030) 的混合主動系統十二原則——以條件機率 `p = p(G | E)` 估計目標成真的可能，再把收益、誤擾成本與不確定性折算成最佳動作。
+
+### 第 14–29 頁：常駐迴圈三種設計，以及 GUM／GUMBO 的打斷公式
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=14" data-slide-page="14">投影片第 14–29 頁</a>
+
+[第 15–16 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=15)畫出主動 agent 的完整零件：Trigger（事件或排程喚醒）、Environment（螢幕／App／日曆持續觀察）、Memory（跨 session 的偏好與習慣）、Planning & Interrupt Gate（草擬協助並判斷何時出聲）、Tools 與 Feedback（接受或拒絕回寫記憶）。[第 22 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=22)把三種常駐設計並排比較：
+
+- **OpenClaw（[第 17–18 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=17)）**：常駐在 Mac mini 的 Gateway 接聊天 App 與雲端 API，靠訊息與排程喚醒、用 Markdown 檔記記憶、透過 Skills 與 MCP 行動。
+- **Anthropic Always-On（[第 19 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=19)）**：事件收件匣、計時器、記憶檔、權限邊界與寄件匣組成的短執行無止境迴圈。
+- **General User Model（[第 24–27 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=24)）**：持續轉錄螢幕並透過情境完整性審核過濾敏感畫面（如銀行帳單），再經 Propose → Retrieve → Revise 維護帶信心度的命題；上層的 GUMBO 用期望效用決定要不要打斷（[第 27 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=27)）：只有當打斷的期望效用 `P(τ)·B + (1 - P(τ))·(-C_FP)` 大於不打斷的 `P(τ)·(-C_FN)` 時才出手（`B` 為有用收益、`C_FP` 為誤擾成本、`C_FN` 為漏幫成本）。
+
+**理解檢查**：在 GUMBO 的期望效用公式裡，若把「不合時宜的打斷成本 `C_FP`」調高，系統行為會怎麼變？**答案判準**：打斷的期望效用下降，模型需要更高的信心度 `P(τ)` 或更高的收益 `B` 才會開口，減少干擾但可能漏掉部分邊緣建議（第 27 頁）。
+
+### 第 30–50 頁：Next Action Prediction、主動性評測與雙代理 Coco
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=30" data-slide-page="30">投影片第 30–50 頁</a>
+
+[第 32–38 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=32)介紹 Next Action Prediction（NAP）：給定過去事件序列預測接下來 `h` 步動作，搭配從 1,800 小時螢幕錄影、190 萬張截圖與 36 萬筆標註動作建出的 NAPsack 資料集；LongNAP 在預測前先檢索長程歷史上下文，超越基準 39.4%，也觀察到行為較具習慣性的使用者更可預測，而且這類預測任務只需「持續看並等待真實後續」就能拿到獎勵訊號（[第 36–37 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=36)）。
+
+[第 40–45 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=40)談主動性評測的四個面向（Timing 時機、Boundaries 邊界、Relevance 相關性、Outcome 結果）：Lu 等人（2024）以人類接受／拒絕訓練獎勵模型（91.8% F1）自動給分；Tang 等人（2026）把「何時幫忙」（二元分類）與「怎麼幫忙」（內容相關性）拆開衡量。[第 46–50 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=46)以開源主動助理 **Coco**（Shao 等人，Deep Personalization）為案例：拆成常駐的 Observer agent（學何時觸發）與按需啟動的 Execution agent，利用兩種學習訊號——使用者互動回饋（讚／踩、修改提示、主動發問）與工作流卡住啟發式（重複做同一操作）——在為期一週、10 位使用者的實測裡，將時機合宜度（Macro-averaged F1 proxy）從 0.199 提升到 0.515（2.59 倍，見[第 50 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=50)）。
+
+### 第 51–59 頁：六大隱私對策、本機算力實測與七個開放問題
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=51" data-slide-page="51">投影片第 51–59 頁</a>
+
+常駐觀察給了更多脈絡，也放大暴露面。[第 53–54 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=53)列出六組問題與對應防禦：情境隱私→情境完整性檢查、常駐觀察→最小化／本機端擷取、旁觀者資料（別人的信件與對話出現在你的螢幕上）→第三方去敏、敏感推論（健康與財務）→採 opt-in 主動同意、未授權揭露→分享前確認、提示注入→隔離不可信內容。
+
+[第 55–56 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=55)展示本機算力的可行性：在單台 DGX Spark 上跑 Qwen3.5-35B-A3B-FP8，首 token 延遲 2.8 秒、整體延遲 7.5 秒，達到 Coco 的即時互動門檻，而且同一張本機 GPU 可以一邊跑 Observer、一邊拿你的回饋持續微調。[第 58 頁](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=58)留下七個開放問題收束全課：何時打斷才算剛好、怎麼知道幫忙真的有用、該記住／忘記／永不使用什麼、怎麼確保行動安全、常駐成本誰負擔得起、**這到底是誰的 agent**（平台方可能夾帶互動率或導購誘因），以及旁觀者效應。
+
+**理解檢查**：把常駐觀察模型搬到本機 GPU 跑，就能解決第 53 頁列出的所有隱私問題嗎？**答案判準**：不能。本機執行處理的是「常駐截圖不上雲」，但旁觀者資料去敏、健康／財務等敏感推論的 opt-in、分享前確認與提示注入隔離，仍需在系統設計與權限層各自實作（第 53–55 頁）。
+
 ## 主動協助之前，先回答觀察、推測與介入
 
-[官方課表](https://cs329z.stanford.edu/)把 12/2 排為 Personal Agents，涵蓋 General User Models、Next Action Prediction、開源的主動式個人 agent、隱私與信任，以及 mixed initiative；這是最後一堂正課，之後是 12/9 下午 3:30–6:30 的期末 Demo Day（地點待公告）。以下分開讀 GUM、Next Action Prediction 與開放問題，避免把未來課堂或系統展示寫成已驗收產品。
+以下把投影片的四階段拆解接回指定讀物，用繁中工作現場的合約例子檢驗 GUM、Next Action Prediction 與開放問題的邊界。
 
 ### 觀察不是使用者意圖的同義詞
 
@@ -201,7 +249,7 @@ LongNAP 結合參數學習與上下文歷史，用連續手機操作紀錄預測
 
 ## 本堂 Course Material 對照
 
-- 官方投影片：尚未公開（截至 2026-12-01）
+- 官方投影片：[lecture19.pdf](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf)（共 59 頁，本文已依實體頁碼帶讀；確認官方堂次為第 19 堂）
 - 指定閱讀：Shaikh 等人〈Creating General User Models from Computer Use〉（本文深讀）
 - 延伸閱讀：Shaikh 等人〈Learning Next Action Predictors from Human-Computer Interaction〉、Steinberger〈OpenClaw〉（皆本文深讀）
 - 課表原文：[CS329Z 官網](https://cs329z.stanford.edu/)
@@ -209,12 +257,14 @@ LongNAP 結合參數學習與上下文歷史，用連續手機操作紀錄預測
 ## 課程影片來源
 
 - 錄影：[Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang](https://www.youtube.com/watch?v=qGPH0rxoBwE)（Stanford Online 頻道，2026-12-04 上架，全片約 62 分鐘）。YouTube 標題不計客座場次，把本站第 19 堂編為 Lecture 16；官方課表 12/2 這一列的 Video 連結就是這支。
+- 官方投影片：[lecture19.pdf](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf)
 - [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
-- 本文依官方課表與指定讀物整理，沒有依錄影字幕核對內容。
-- 查核日期：2026-12-07。
+- 本文依公開投影片（實體頁碼）與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-12-30。
 
 ## 更新紀錄
 
+- 2026-12-30：依官方公開投影片 `lecture19.pdf`（59 頁）新增實體頁碼投影片導讀（2026 產品版圖與混合主動史、三種常駐設計與 GUMBO 打斷公式、LongNAP 與雙代理 Coco 實測、六大隱私對策與本機算力），並更新摘要與教材對照；既有三篇讀物深讀保留不變。
 - 2026-12-08：網址改成依官方課表的堂數編號（舊網址 `lecture-18-proactive-agents`），舊網址會自動轉到這裡。
 - 2026-12-07：Stanford Online 已公開本堂錄影（12/4 上架，官方課表已掛上影片連結），狀態改為已附影片並嵌入播放器，改寫影片來源區。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
 

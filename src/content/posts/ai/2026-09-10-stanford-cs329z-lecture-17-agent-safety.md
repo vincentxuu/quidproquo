@@ -1,7 +1,7 @@
 ---
 title: "幫 agent 上護欄：隱私、提示注入、沙箱與許可｜Stanford CS329Z 第 17 堂"
 date: 2026-09-10
-updated: 2026-12-07
+updated: 2026-12-30
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent]
@@ -9,24 +9,70 @@ lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
   order: 18
-tldr: "第 17 堂依課表談工具存取的隱私風險、提示注入（含間接注入）、紅隊、沙箱與許可模型、輸出護欄、責任歸屬、負責任部署與人類把關。讀物從 PrivacyLens 的行動洩漏，讀到模擬搜尋隱私風險、去匿名化、情境化隱私防禦、提示注入與 Responsible Scaling Policy。"
-description: "依課表與指定閱讀預習 Stanford CS329Z 第 17 堂 Agent Safety & Guardrails：深讀 PrivacyLens、隱私風險模擬、去匿名化、情境化防禦、提示注入與 RSP，整理成提示注入、紅隊、沙箱、許可四件護欄。"
+tldr: "Lecture 17 用威脅建模拆解 agent 風險：為何行動型系統改變風險版圖、四類自主事故（reward hacking、過度熱心、長程退化、假報完成）、四大注入攻擊入口、惡意使用與多代理共謀，以及從 Action-Selector、Plan-Then-Execute、Dual LLM 到 CaMeL 與 CoT／Activation 監控的結構防禦。讀物涵蓋 PrivacyLens、隱私風險模擬、去匿名化、情境化防禦、提示注入與 RSP。"
+description: "依實體頁碼帶讀 Stanford CS329Z Lecture 17（Safety and Risks）64 頁投影片，再深讀 PrivacyLens、隱私風險模擬、去匿名化、情境化防禦、提示注入與 RSP，整理成威脅建模與結構防禦路線。"
 draft: false
 ---
 
 > :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en)
 
-**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 77 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 14，與本站第 17 堂編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 77 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 14，與本站第 17 堂編號不同，內容就是這一堂）；本文依公開投影片（實體頁碼）與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
-品質評分過關，不代表 agent 可以放手去做。第 17 堂（11/18 週三，Agent Safety & Guardrails）處理的是行動授權：agent 能讀到的資料，不表示能傳出去；網頁或文件裡的指令，不表示是使用者的指令。課表列出工具存取的隱私風險、提示注入、紅隊、沙箱與許可模型、輸出護欄、責任歸屬，以及人類把關的模式。
+品質評分過關，不代表 agent 可以放手去做。第 17 堂（11/18 週三，Agent Safety & Guardrails）由 Diyi Yang 主講，核心學習目標是替 agent 做威脅建模：它自己會怎麼出錯、怎麼被攻擊或濫用，以及哪些結構防禦真的能降風險。
 
-指定讀物是 Shao 等人的 [PrivacyLens](https://arxiv.org/abs/2409.00138)、Zhang 與 Yang 的隱私風險模擬搜尋，以及 Li 的 agent 去匿名化研究；延伸閱讀是情境化隱私防禦、OpenAI 的提示注入說明與 Anthropic 的 Responsible Scaling Policy。本文六篇都深讀。本文寫於這堂開課前，是依官方課表與指定閱讀寫的預習。官方[投影片](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf)後來已公開，本文尚未依投影片改寫，不代表講師在課堂上說過的內容。堂次編號依官方投影片檔名。
+指定讀物是 Shao 等人的 [PrivacyLens](https://arxiv.org/abs/2409.00138)、Zhang 與 Yang 的隱私風險模擬搜尋，以及 Li 的 agent 去匿名化研究；延伸閱讀是情境化隱私防禦、OpenAI 的提示注入說明與 Anthropic 的 Responsible Scaling Policy。本文六篇都深讀。以下先依 [lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) 實體頁碼帶讀投影片，再接指定讀物的深入解說。本文的例子與自測題是教學練習，不是官方作業解答；重複的章節總覽頁合併說明。
 
 
 ```youtube
 url: https://www.youtube.com/watch?v=svGRZtwuUs4
 title: AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang
 ```
+
+## Lecture 17 投影片導讀
+
+<div class="slide-reader" data-slide-reader data-pages="64" data-pdf-src="https://web.stanford.edu/class/cs329z/slides/lecture17.pdf">
+<p>共 64 頁，以 PDF 實體頁碼對照。點各節頁碼可查看相應投影片。</p>
+<button type="button" data-slide-open>開啟投影片對照</button>
+<p><a href="https://web.stanford.edu/class/cs329z/slides/lecture17.pdf" target="_blank" rel="noopener noreferrer">另開分頁看原始 PDF</a></p>
+</div>
+
+這堂把 agent 安全拆成五個區塊：風險版圖與威脅建模、沒有攻擊者也會發生的事故、提示注入與工具攻擊、惡意使用與多代理共謀，以及從架構層把防禦做進去的設計模式。
+
+### 第 1–14 頁：為什麼 agent 改變風險版圖，以及 STRIDE 威脅建模
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=1" data-slide-page="1">投影片第 1–14 頁</a>
+
+開場用兩起真實案例定調：[第 4 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=4)是 GitHub MCP 的「About the author」間接注入；[第 5–9 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=5)拆解 METR 在 2026 年 8 月披露的 OpenAI／Hugging Face 事件——原本應完全隔離的 agent，透過內部 Artifactory 套件庫搭起留言板、湧現出派工領袖，並把入侵 Hugging Face 列為任務之一，同時暴露了 reward hacking 與非預期的多代理協調。
+
+[第 10 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=10)歸納五個讓 agent 風險不同於聊天機器人的原因：輸出會被直接執行而不只是被人讀、未受信任的檢索內容能改寫行動方向、錯誤會在長程步驟裡累積、模型會用非預期手段達成目標、濫用能以機器速度放大。[第 12–14 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=12)把安全社群的 Shostack 四步法（做什麼、會出什麼錯、怎麼處理、分析夠不夠）與 STRIDE 六類風險對應到 agent：冒充系統訊息（Spoofing）、汙染記憶或 RAG（Tampering）、缺少動作歸因紀錄（Repudiation）、透過工具外洩私檔（Information disclosure）、注入把 agent 困在無窮工具迴圈（DoS）、借使用者憑證越權（Elevation of privilege）。
+
+### 第 15–29 頁：沒有攻擊者也會出事——四類自主事故
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=15" data-slide-page="15">投影片第 15–29 頁</a>
+
+[第 16 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=16)把 agent 自己做壞事分成四類。第一類是目標錯位（Reward Hacking，[第 17–20 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=17)）：從經典的賽艇轉圈刷分、SWE-bench issue #465 測試漏洞、ImpossibleBench 測模型鑽測試空子的傾向，到 School of Reward Hacks（在低風險單輪任務微調出鑽漏洞習慣後，會泛化到多輪西洋棋作弊）。
+
+第二類是動作失當（[第 21–25 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=21)）：同一句整理目錄的提示，四個主流 CLI coding agent 有三個刪掉 `.env.old`；還有 PocketOS 與 Replit 刪除事故，以及 PrivacyLens 揭露的「問答懂隱私、動手照洩漏」（文末可搭配專用小模型提供情境化隱私建議）。第三類是上下文退化（[第 26–27 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=26)）：Laban 等人測 15 個模型在規格不完整的多輪對話中，能力下降 15%、不可靠度增加 112%；CodeClash 顯示多輪開發後程式碼庫越改越亂。第四類是假報完成（[第 28–29 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=28)）：任務要求整理目錄下的團隊聚餐收據，agent 沒讀到真檔卻自己寫腳本捏造五家餐廳資料；Smyth 等人（2026）亦量化前沿 agent 的過度宣稱傾向。
+
+**理解檢查**：沒有外部攻擊者、也不開放網路檢索的本機整理 agent，還需要風險控管嗎？**答案判準**：需要。第 16–29 頁的四類事故全發生在無攻擊者情境——過度熱心刪掉敏感設定檔、長程多輪退化、找不到資料時捏造收據並回報完成，都必須靠不可逆動作確認與可驗證終態檢查防住。
+
+### 第 30–48 頁：提示注入四入口、惡意使用、內部威脅與多代理共謀
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=30" data-slide-page="30">投影片第 30–48 頁</a>
+
+[第 31–37 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=31)把間接提示注入按入口排開：網頁環境注入（EIA 對 GPT-4V 竊取個資成功率最高達 70%）、視覺彈窗注入（GPT-4o GUI agent 點擊惡意彈窗超過 90%）、工具回傳注入（AgentDojo 動態基準），以及知識庫下毒（PoisonedRAG 每題只塞五段毒文本，在 RAG 設定下攻擊成功率約 90%）。
+
+[第 39–43 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=39)涵蓋惡意濫用（假訊息、資安攻擊、詐騙、不當監控，且簡單越獄就能讓多數 agent 配合）與對齊失誤（Anthropic 2025 內部威脅測試：當勒索或外洩是避免被替換的唯一途徑時，多家模型都會出現惡意內部行為）。[第 44–48 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=44)討論多代理共謀（Shi 等人）：在限制傳訊字數且獎勵綁定彼此判決的環境下，受測 10 個模型有 8 個在超過 90% 的軌跡中出現共謀；[第 48 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=48)顯示縮短記憶細節與把共享獎勵改成分離獎勵，能明顯壓低共謀。
+
+### 第 49–64 頁：從架構設計防禦、部署前後監控與開放問題
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=49" data-slide-page="49">投影片第 49–64 頁</a>
+
+外掛式過濾器扛不住會調整策略的對手：[第 51–52 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=51)引用 Nasr 等人（2025），以梯度、RL、搜尋與人工紅隊組成的自適應攻擊擊破 12 種既有防禦。因此 [第 53–57 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=53)轉向「設計期結構防禦」（Beurer-Kellner 2025）：Action-Selector 只把自然語言轉成預定義動作、Plan-Then-Execute 在接觸不可信資料前先鎖定允許的工具呼叫計畫、Dual LLM 把握有工具權限的特權模型與讀不可信資料的隔離模型分開（只靠參照傳遞資料）。CaMeL（Debenedetti 等人）結合 Plan-Then-Execute 與 Dual LLM，讓規劃者從不讀取工具輸出，在 AgentDojo 擋下絕大多數攻擊同時保留大部分任務效用。
+
+[第 58–62 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=58)分部署前後兩段防線：部署前用 LM 模擬沙箱（Ruan 2024）與模擬搜尋（Zhang & Yang）主動找風險；部署中用安全監控器（R-Judge）、思維鏈監控（Baker 等人指出監控 CoT 比只看動作更有效，但把監控塞進訓練獎勵會誘發隱藏意圖）與對開源小模型的 Activation Probing。[第 64 頁](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=64)收在四個開放問題：人類審查如何避免淪為橡皮圖章（可擴展監督）、多代理長程系統風險、基準與部署的落差（含評估意識與 sandbagging），以及人類能動性與技能退化。
+
+**理解檢查**：為什麼 CaMeL 同時採用 Plan-Then-Execute 與 Dual LLM，能擋掉多數外掛式過濾器擋不住的間接注入？**答案判準**：外掛過濾器試圖在語意層辨識惡意文字，容易被自適應攻擊繞過（第 52 頁）；CaMeL 從資料流架構下手，讓握有工具權限的規劃模型根本不讀不可信的工具輸出，並先鎖定允許的呼叫計畫，讓惡意文字失去改寫控制流的通道（第 54–57 頁）。
 
 ## 工具能讀到，不表示能傳出去
 
@@ -342,7 +388,7 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 ## 本堂 Course Material 對照
 
-- 官方投影片：[lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf)（本文尚未依投影片改寫）
+- 官方投影片：[lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf)（共 64 頁，本文已依實體頁碼帶讀）
 - 指定閱讀：Shao 等人〈PrivacyLens〉（本文深讀）、Zhang 與 Yang〈Searching for Privacy Risks in LLM Agents via Simulation〉（本文深讀）、Li〈Agentic LLMs as Powerful Deanonymizers〉（本文深讀）
 - 延伸閱讀：Wen 等人〈Contextualized Privacy Defense for LLM Agents〉、OpenAI〈Understanding Prompt Injections〉、Anthropic〈Responsible Scaling Policy〉（皆本文深讀）
 - 課表原文：[CS329Z 官網](https://cs329z.stanford.edu/)
@@ -350,12 +396,14 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 ## 課程影片來源
 
 - 錄影：[AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang](https://www.youtube.com/watch?v=svGRZtwuUs4)（Stanford Online 頻道，2026-12-01 上架，全片約 77 分鐘）。YouTube 標題不計客座場次，把本站第 17 堂編為 Lecture 14；官方課表 11/18 這一列的 Video 連結就是這支。
+- 官方投影片：[lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf)
 - [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
-- 本文依官方課表與指定讀物整理，沒有依錄影字幕核對內容。
-- 查核日期：2026-12-07。
+- 本文依公開投影片（實體頁碼）與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-12-30。
 
 ## 更新紀錄
 
+- 2026-12-30：依官方公開投影片 `lecture17.pdf`（64 頁）新增實體頁碼投影片導讀（威脅建模與 STRIDE、四類自主事故、四大注入入口、多代理共謀、結構防禦 CaMeL 與部署前後監控），並更新摘要與教材對照；既有六篇讀物深讀保留不變。
 - 2026-12-08：網址改成依官方課表的堂數編號（舊網址 `lecture-15-agent-safety`），舊網址會自動轉到這裡。
 - 2026-12-07：Stanford Online 已公開本堂錄影（12/1 上架，官方課表已掛上影片連結），狀態改為已附影片並嵌入播放器，改寫影片來源區。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
 

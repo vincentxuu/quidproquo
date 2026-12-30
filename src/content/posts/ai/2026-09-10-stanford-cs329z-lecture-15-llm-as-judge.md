@@ -1,7 +1,7 @@
 ---
 title: "請模型當裁判：grader 選擇、裁判偏誤與校準｜Stanford CS329Z 第 15 堂"
 date: 2026-09-10
-updated: 2026-10-29
+updated: 2026-12-30
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy]
@@ -9,27 +9,75 @@ lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
   order: 16
-tldr: "第 15 堂依課表談三種 grader、judge prompt 設計、已知偏誤、pairwise 與 pointwise、pass@k 與 pass^k 等非確定性指標、harness 設計與 Anthropic 的八步路線圖。讀物從 Demystifying Evals、MT-Bench 讀到 AutoMetrics 與 AutoLibra。"
-description: "依課表與指定閱讀預習 Stanford CS329Z 第 15 堂 LLM-as-Judge & Evaluation Infrastructure：深讀 Demystifying Evals、MT-Bench、AutoMetrics 與 AutoLibra，說明裁判形態、偏誤與校準。"
+tldr: "Lecture 15 拆解驗證與評分基礎設施：三種 grader 的六維取捨、LM-as-a-Judge 從 NLP 指標到人類偏好再到檢驗 agent 行動的三階段演進、位置與長度偏誤的校準（LC-AlpacaEval、AutoMetrics），以及用 pass@k 與 pass^k 處理多輪非確定性。讀物涵蓋 Demystifying Evals、MT-Bench、AutoMetrics 與 AutoLibra。"
+description: "依實體頁碼帶讀 Stanford CS329Z Lecture 15（LLM-as-Judge & Evaluation Infrastructure）88 頁投影片，再深讀 Demystifying Evals、MT-Bench、AutoMetrics 與 AutoLibra，說明裁判形態、偏誤校準與非確定性指標。"
 draft: false
 ---
 
 > :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en)
 
-**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 80 分鐘（YouTube 標題把這堂編為 Lecture 13，與本站編號不同，內容就是這一堂）；本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。錄影由 Stanford Online 公開上架，全片約 80 分鐘（YouTube 標題把這堂編為 Lecture 13，與本站編號不同，內容就是這一堂）；本文依公開投影片（實體頁碼）與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
 開放式回答沒有標準答案，這是第 15 堂（11/11 週三，LLM-as-Judge & Evaluation Infrastructure）的起點。傳統選擇題基準量的是知識對錯，例如 [MMLU](https://arxiv.org/abs/2009.03300) 這類多選題。兩個回答可以都對，只有一個讓人想用，這段差距傳統基準看不見。
 
-人工評分是黃金標準，代價是又貴又慢。Prompt 一改，總不能重請幾十位研究生再投一次票。解法是請強模型當裁判，做法在 [MT-Bench 論文](https://arxiv.org/abs/2306.05685)裡完整驗證過；Anthropic 的[評測指南](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)則把它放進智慧體評測的完整拼圖。指定讀物還有 Ryan 等人的 AutoMetrics，延伸閱讀是 AutoLibra，本文四篇都深讀。裁判本身也會犯錯，所以這堂的重點不只是怎麼請裁判，還有怎麼檢查裁判。本文寫於這堂開課前，是依官方課表與指定閱讀寫的預習。官方[投影片](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)後來已公開，本文尚未依投影片改寫，不代表講師在課堂上說過的內容。堂次編號依官方投影片檔名。
+人工評分是黃金標準，代價是又貴又慢。Prompt 一改，總不能重請幾十位研究生再投一次票。解法是請強模型當裁判，做法在 [MT-Bench 論文](https://arxiv.org/abs/2306.05685)裡完整驗證過；Anthropic 的[評測指南](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)則把它放進智慧體評測的完整拼圖。指定讀物還有 Ryan 等人的 AutoMetrics，延伸閱讀是 AutoLibra，本文四篇都深讀。以下先依 [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) 實體頁碼帶讀投影片，再接指定讀物的深入解說。本文的例子與自測題是教學練習，不是官方作業解答；重複動畫與章節分隔頁合併說明。
 
 ```youtube
 url: https://www.youtube.com/watch?v=J61-q-mk9y0
 title: LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang
 ```
 
+## Lecture 15 投影片導讀
+
+<div class="slide-reader" data-slide-reader data-pages="88" data-pdf-src="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf">
+<p>共 88 頁，以 PDF 實體頁碼對照。點各節頁碼可查看相應投影片。</p>
+<button type="button" data-slide-open>開啟投影片對照</button>
+<p><a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf" target="_blank" rel="noopener noreferrer">另開分頁看原始 PDF</a></p>
+</div>
+
+第 13 堂把評估規格拆成任務與驗證架構，這堂往裡鑽一層，聚焦驗證器本身的設計：有哪些 grader、模型當裁判怎麼從純文字走到檢驗行動與環境、怎麼處理偏誤，以及同一個任務跑多次有成功有失敗時該怎麼報分數。
+
+### 第 1–23 頁：為什麼單測不夠，以及三種 grader 的取捨
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=1" data-slide-page="1">投影片第 1–23 頁</a>
+
+單元測試能驗 BrowseComp、SWE-bench 與 τ-bench 這類有明確終態的題目，但[第 7 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=7)點出四件單測顧不到的事：多個合法解答、過程而不只是終態、品質而不只是對錯、部分給分而不只是通過或失敗。[第 8 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=8)列出沒校準的評分器會同時製造假陰性（τ²-bench 上 Claude Opus 4.5 找到評分器沒預料到的更好解法）與假陽性（SWE-bench 有 patch 過了 F2P 測試，卻踩壞未登錄的 P2P 測試）。
+
+[第 13 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=13)把 Code、Human 與 LM Judge 放在六個維度並排比較（成本、速度、可靠度、彈性、規模、細緻度），三者都能檢查「最終環境狀態」與「完整軌跡」。[第 16 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=16)提醒程式碼評分器有三個先天侷限：過於指定實作細節（Prescriptive）、寫死後不會演進（Static）、沒寫進測試的缺陷一律放行（Reductive）。人類評分（Chatbot Arena 的匿名群眾、GDPval 跨 44 種職業的專家、Co-Gym 的真實協作使用者，見[第 18 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=18)）最貼近現實，卻昂貴、意見會分歧且無法重播。[第 23 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=23)總結實務原則：確定性檢查能做就用程式，開放品質才交給 LM，人類留給抽查校準，並可用全部通過、加權總分或人工校準三種方式聚合。
+
+**理解檢查**：團隊把原本寫死的測試換成全部由 LM Judge 打分，為什麼反而可能掉進另一個坑？**答案判準**：LM Judge 具備彈性與細緻度，但有非確定性與系統偏誤（第 22 頁）；能用程式碼驗證的終態（例如資料庫紀錄或單測）交給模型判，只會增加雜訊與成本，應照第 23 頁分層組合。
+
+### 第 24–53 頁：LM-as-a-Judge 前兩階段——從文字指標到人類偏好
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=24" data-slide-page="24">投影片第 24–53 頁</a>
+
+[第 25 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=25)把 LM 裁判的演進切成三個階段。第一階段問「模型能不能取代傳統 NLP 指標」：G-Eval（[第 27–29 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=27)）讓 GPT-4 先寫評分步驟再按 1–5 分的機率加權，摘要任務與人類的 Spearman 相關達 0.514，也最早警告模型可能偏愛 LLM 生成文本；GPTScore 用生成機率評任意面向；Chiang & Lee（[第 33–35 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=33)）讓模型填與英文教師相同的問卷，排序與專家一致，但對不自然的文字較寬容。
+
+第二階段轉向人類偏好，重點在於「同一個偏好裁判既能拿來評測，也能當訓練獎勵」（[第 37 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=37)）。投影片先串起從偏好學習獎勵模型的脈絡：Deep RL from Human Preferences、Learning to Summarize 與 InstructGPT（1.3B 模型偏好勝過百倍大的 175B GPT-3，見[第 44 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=44)）；再接 MT-Bench 與 Chatbot Arena，證明直接提示強模型也能與人類多數達八成以上一致；最後介紹開源裁判 Prometheus（[第 49–51 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=49)），以 1K 份 rubric 與 100K 筆 GPT-4 回饋微調 13B 模型，在 45 份自訂 rubric 上與人類的 Pearson 相關達 0.897，與 GPT-4 的 0.882 相當。
+
+### 第 54–68 頁：第三階段——評測 agent 的行動與工作區
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=54" data-slide-page="54">投影片第 54–68 頁</a>
+
+前兩階段處理的是單輪或對話文字；[第 55 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=55)進入 agent 場景，問三個問題：模型能不能看懂一條軌跡算不算成功、裁判自己能不能像 agent 一樣去檢查環境、可靠度跟人類專家差多少。
+
+WebVoyager（[第 56–59 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=56)）把瀏覽過程截圖交給 GPT-4V 判分，與人類一致率達 85.3%（κ = 0.70），整體分數貼近人工標註（59.1% vs. 57.1%），但單一網站切片仍可能差超過 10 個百分點。Pan 等人的 Autonomous Evaluation（[第 60–63 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=60)）以視覺語言評估器對齊 oracle 達 74.4%–92.9%，拿它當獎勵反覆改進後，WebArena 相對提升 29%、iOS agent 提升約 75%。[第 64–66 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=64)的 Agent-as-a-Judge 再跨一步：agent 產出的是整個工作區而不只是一段文字，在 DevAI（55 個任務、365 條分層需求）上讓裁判自己讀檔、搜尋與查軌跡，與人類專家的一致率從 LLM-as-a-Judge 的約 70% 升到約 90%，耗時與成本比三位專家小組省約 97%。
+
+**理解檢查**：為什麼在 DevAI 這類軟體開發任務裡，Agent-as-a-Judge 比只讀文字摘要的 LLM-as-a-Judge 更接近專家判決？**答案判準**：軟體任務的交付物分散在工作區檔案與執行結果裡，只讀最終回覆看不到實際程式與錯誤；讓裁判主動定位、讀檔與核對軌跡，才能取得驗證需求所需的證據（第 65–66 頁）。
+
+### 第 69–88 頁：偏誤修正、任務校準與非確定性指標
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=69" data-slide-page="69">投影片第 69–88 頁</a>
+
+[第 82 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=82)點出系統偏誤之所以危險，是因為位置、長度與自我偏好總是往同一個方向偏，樣本數拉大也不會互相抵銷。應對方法有三層：王等人針對位置偏誤揭露順序影響；Length-Controlled AlpacaEval（[第 75–77 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=75)）用迴歸把模型、題目與長度差拆開，推算等長條件下的勝率，讓它與 Chatbot Arena 的 Spearman 相關從 0.94 升到 0.98；AutoMetrics（[第 79–81 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=79)）結合 48 個 MetricBank 既有指標與自動生成的裁判條件，用不到 100 筆人類標註擬合權重，Kendall 相關比單一 LLM Judge 相對提升 33.4%。
+
+最後 [第 83–88 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=83)處理非確定性。同一題跑五次得到「失敗、成功、失敗、失敗、成功」，只報平均 40% 會掩蓋系統到底是每次擲硬幣，還是某些題必過、某些題必敗。[第 87 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=87)用兩個平均同為 50% 的 agent 對照：A 的 pass@2 是 83%、pass^2 只有 17%（重試幫助大，但單次不可靠）；B 的 pass@2 與 pass^2 都是 50%（重試沒幫助，但會做的題每次都穩過）。[第 88 頁](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=88)給出選用規則：有自動驗證器能抽多次挑贏家（如附測試的寫程式、研究搜尋）看 pass@k；每次出手都直接面對使用者或改變真實世界（客服、採購、寄信）看 pass^k——而且不管選哪一個，**沒報 k 與試驗總數 n，數字都沒有意義**。
+
+**理解檢查**：你的客服退款 agent 跑出平均 50% 成功率，團隊想用 pass@5 = 95% 向產品經理證明可以上線，問題在哪？**答案判準**：客服無法對同一位客戶先試錯四次再挑成功的那次；每次互動都直接接觸使用者並改變真實狀態，該看的是 pass^k（連跑 k 次全過）而非 pass@k，且必須同時標出 k 與總試驗次數 n（第 87–88 頁）。
+
 ## 先確認證據，再決定由誰判分
 
-依[官方課表](https://cs329z.stanford.edu/)，11/11 談 judge 與評估基礎設施。以下依指定閱讀預習，尚未對照後來公開的投影片。繁中客服助理即使語氣自然，也可能答錯退款狀態，不能用一個總分掩蓋這種差別。
+把上述投影片框架落到繁中客服助理：即使語氣自然，也可能答錯退款狀態，不能用一個總分掩蓋這種差別。以下把核心取捨接回指定讀物。
 
 ### 先確認哪種證據能判哪件事
 
@@ -259,7 +307,7 @@ AutoLibra 將對軌跡的自然語言回饋轉成可重用的行為指標，並�
 
 ## 本堂 Course Material 對照
 
-- 官方投影片：[lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)（本文尚未依投影片改寫）
+- 官方投影片：[lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)（共 88 頁，本文已依實體頁碼帶讀）
 - 指定閱讀：Grace 等人〈Demystifying Evals for AI Agents〉（本文深讀）、Zheng 等人〈Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena〉（本文深讀）、Ryan 等人〈AutoMetrics〉（本文深讀）
 - 延伸閱讀：Zhu 等人〈AutoLibra〉（本文深讀）
 - 課表原文：[CS329Z 官網](https://cs329z.stanford.edu/)
@@ -270,11 +318,12 @@ AutoLibra 將對軌跡的自然語言回饋轉成可重用的行為指標，並�
 - YouTube 標題的講次編號與本站不同：YouTube 把這堂編為 Lecture 13，本站依官方投影片檔名編為第 15 堂；以影片說明的錄製日期（11/11）對應。
 - 官方投影片：[lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)
 - [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
-- 本文依官方課表與指定讀物整理，沒有依投影片或錄影字幕核對內容。
-- 查核日期：2026-12-01。
+- 本文依公開投影片（實體頁碼）與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-12-30。
 
 ## 更新紀錄
 
+- 2026-12-30：依官方公開投影片 `lecture15.pdf`（88 頁）新增實體頁碼投影片導讀（三種 grader 比較、LM-as-a-Judge 三階段演進、偏誤校準與 pass@k／pass^k 選用），並更新摘要與教材對照；既有四篇讀物深讀保留不變。
 - 2026-12-08：網址改成依官方課表的堂數編號（舊網址 `lecture-14-llm-as-judge`），舊網址會自動轉到這裡。
 - 2026-12-01：第 16 堂 SWE-bench 客座的導讀上線，「它在課程裡的位置」指向下一堂的地方改為連結。
 - 2026-12-01：第 14 堂 Andrew Ng 爐邊對談的導讀上線，在「它在課程裡的位置」與站內參考資料加上連結。

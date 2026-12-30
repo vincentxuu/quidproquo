@@ -1,7 +1,7 @@
 ---
 title: "Let a Model Judge: Grader Choice, Judge Bias, and Calibration | Stanford CS329Z Lecture 15"
 date: 2026-09-10
-updated: 2026-10-29
+updated: 2026-12-30
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy]
@@ -9,27 +9,75 @@ lang: en
 series:
   name: "Reading Stanford CS329Z"
   order: 16
-tldr: "Per the schedule, Lecture 15 covers the three grader types, judge prompt design, known biases, pairwise versus pointwise evaluation, non-determinism metrics such as pass@k and pass^k, harness design and Anthropic's eight-step roadmap. The readings run from Demystifying Evals and MT-Bench to AutoMetrics and AutoLibra."
-description: "A preview of Stanford CS329Z Lecture 15, LLM-as-Judge & Evaluation Infrastructure: digests of Demystifying Evals, MT-Bench, AutoMetrics and AutoLibra on judge formats, biases and calibration."
+tldr: "Lecture 15 dissects verification and grading infrastructure: the six-way tradeoffs across code, human, and LM graders; three phases of LM-as-a-Judge from NLP metrics to human preferences and agent action verification; bias debiasing and calibration (LC-AlpacaEval, AutoMetrics); and reporting non-determinism with pass@k versus pass^k. Readings cover Demystifying Evals, MT-Bench, AutoMetrics, and AutoLibra."
+description: "A page-linked guide to the 88-page Stanford CS329Z Lecture 15 (LLM-as-Judge & Evaluation Infrastructure) slides, plus digests of Demystifying Evals, MT-Bench, AutoMetrics, and AutoLibra on judge formats, bias calibration, and pass@k vs. pass^k."
 draft: false
 ---
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)
 
-**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 80 minutes (the YouTube title numbers it Lecture 13, which differs from this series' numbering, but it is this lecture). This post follows the official schedule and readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
+**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 80 minutes (the YouTube title numbers it Lecture 13, which differs from this series' numbering, but it is this lecture). This post follows the public slides (by physical PDF page) and readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
 Open-ended answers have no reference answer, and that is where Lecture 15 (Wed Nov 11, LLM-as-Judge & Evaluation Infrastructure) begins. Traditional multiple-choice benchmarks such as [MMLU](https://arxiv.org/abs/2009.03300) measure whether knowledge is right or wrong. Two answers can both be correct while only one is useful, and traditional benchmarks cannot see that gap.
 
-Human grading is the gold standard, but it is slow and expensive; you cannot recruit dozens of graduate students again every time the prompt changes. The fix is to have a strong model judge, an approach validated in the [MT-Bench paper](https://arxiv.org/abs/2306.05685), and Anthropic's [evals guide](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) places it within full agent evaluation. The assigned readings also include Ryan et al.'s AutoMetrics, with AutoLibra as an additional reading; this post digests all four. Judges make mistakes too, so the lecture is as much about checking the judge as about using one. This post was written before the lecture as a preview built from the official schedule and assigned readings. The official [slides](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) were published later, but this post has not been rewritten from them, so it is not a record of what was said in class. Lecture numbers follow the official slide file names.
+Human grading is the gold standard, but it is slow and expensive; you cannot recruit dozens of graduate students again every time the prompt changes. The fix is to have a strong model judge, an approach validated in the [MT-Bench paper](https://arxiv.org/abs/2306.05685), and Anthropic's [evals guide](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) places it within full agent evaluation. The assigned readings also include Ryan et al.'s AutoMetrics, with AutoLibra as an additional reading; this post digests all four. The slide guide below walks through [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) by physical PDF page number, followed by digests of the readings. Examples and self-checks are teaching exercises, not official homework answers; repeated animation frames and section dividers are grouped together.
 
 ```youtube
 url: https://www.youtube.com/watch?v=J61-q-mk9y0
 title: LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang
 ```
 
+## Lecture 15 slide guide
+
+<div class="slide-reader" data-slide-reader data-pages="88" data-pdf-src="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf">
+<p>Lecture 15: 88 PDF pages. Use the links below to compare the source.</p>
+<button type="button" data-slide-open>Open slide comparison</button>
+<p><a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf" target="_blank" rel="noopener noreferrer">Original PDF</a></p>
+</div>
+
+Lecture 13 broke evaluation into task specification and verification; this lecture zooms into the verifier itself—what grader types exist, how LM judges evolved from grading text to inspecting agent actions and workspaces, how to control systematic bias, and how to summarize variance across repeated trials.
+
+### Pages 1–23: Why unit tests fall short and tradeoffs across three grader types
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=1" data-slide-page="1">Slides 1–23</a>
+
+Unit tests verify deterministic outcomes on BrowseComp, SWE-bench, and τ-bench, yet [page 7](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=7) lists four things unit tests miss: multiple valid answers, process beyond final state, quality beyond correctness, and partial credit beyond pass/fail. [Page 8](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=8) shows how a miscalibrated grader creates both false negatives (on τ²-bench, Claude Opus 4.5 found a better solution the grader did not anticipate) and false positives (on SWE-bench, patches pass fail-to-pass tests while breaking unregistered pass-to-pass tests).
+
+[Page 13](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=13) compares code, human, and LM judges across six dimensions—cost, speed, reliability, flexibility, scale, and nuance—noting that all three can inspect either final environment state or the trajectory. [Page 16](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=16) highlights three limits of code graders: prescriptive (forcing exact implementation shapes), static (frozen once written), and reductive (anything untested silently passes). Human grading—anonymous crowds in Chatbot Arena, specialists across 44 occupations in GDPval, and real collaborative users in Co-Gym ([page 18](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=18))—captures reality best, but is costly, noisy across raters, and impossible to replay. [Page 23](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=23) recommends combining graders: code where deterministic checks work, LMs where judgment is needed, and humans to calibrate—aggregated via all-must-pass, weighted thresholds, or human spot-checks.
+
+**Check your understanding:** if a team replaces its unit tests with an LM judge everywhere, what new failure mode does it introduce? **Answer criteria:** LM judges add non-determinism and systematic biases (page 22); delegating verifiable state checks such as database writes or unit tests to a model raises cost and noise instead of reliability, so code and model graders should be combined by layer (page 23).
+
+### Pages 24–53: Phases 1 and 2 of LM-as-a-Judge—from NLP metrics to human preferences
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=24" data-slide-page="24">Slides 24–53</a>
+
+[Page 25](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=25) splits the history of LM judging into three phases. Phase 1 asked whether LMs could replace n-gram NLP metrics: G-Eval ([pages 27–29](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=27)) prompts GPT-4 to draft evaluation steps and averages token-probability-weighted 1–5 scores, reaching 0.514 Spearman correlation with humans on summarization while giving an early warning that judges may favor LLM-written text; GPTScore scores any aspect by generation likelihood; Chiang and Lee ([pages 33–35](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=33)) gave LMs the exact questionnaire completed by English teachers, matching expert rankings while grading unnatural text more leniently.
+
+Phase 2 shifted to human preferences, noting that the same preference judge can score a model in evaluation or reward it in training ([page 37](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=37)). The deck traces reward modeling from Deep RL from Human Preferences and Learning to Summarize to InstructGPT (where raters preferred 1.3B InstructGPT over 175B GPT-3, [page 44](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=44)), then connects to MT-Bench and Chatbot Arena showing prompted strong models exceeding 80% human agreement, and finishes with Prometheus ([pages 49–51](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=49))—a fine-tuned 13B open-source rubric judge trained on 1K rubrics and 100K GPT-4 feedback traces that reaches 0.897 Pearson correlation with humans on 45 custom rubrics (on par with GPT-4's 0.882).
+
+### Pages 54–68: Phase 3—judging agent actions and workspaces
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=54" data-slide-page="54">Slides 54–68</a>
+
+Phases 1 and 2 center on single-turn or conversational text. [Page 55](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=55) turns to agents: can an LM judge whether a trajectory succeeded, can the judge itself act as an agent inspecting the environment, and how closely does it match human experts?
+
+WebVoyager ([pages 56–59](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=56)) feeds saved navigation screenshots to GPT-4V, reaching 85.3% agreement with humans (κ = 0.70) and matching overall success closely (59.1% vs. 57.1%), though individual websites can diverge by 10+ points. Pan et al.'s Autonomous Evaluation ([pages 60–63](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=60)) reaches 74.4%–92.9% agreement with oracle checks and, when used as a refinement reward, improves a WebArena agent by 29% relative and an iOS agent by roughly 75%. Agent-as-a-Judge ([pages 64–66](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=64)) goes further: on DevAI's 55 development tasks and 365 hierarchical requirements, letting a judge agent explore the workspace (locate, read, search, check traces) raises agreement with human experts from roughly 70% for LLM-as-a-Judge to roughly 90%, while cutting time and cost by roughly 97% compared with a three-expert panel.
+
+**Check your understanding:** why does Agent-as-a-Judge outperform a text-only LLM-as-a-Judge on DevAI? **Answer criteria:** development agents produce multi-file workspaces and execution side effects rather than a single reply; an agentic judge can open files, search code, and verify intermediate steps directly instead of trusting the final summary (pages 65–66).
+
+### Pages 69–88: Debiasing, task calibration, and handling non-determinism
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=69" data-slide-page="69">Slides 69–88</a>
+
+[Page 82](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=82) explains why position, length, and self-preference biases matter: systematic errors always lean the same way, so adding more test examples does not cancel them out. Three countermeasures appear in sequence: Wang et al. expose order sensitivity in pairwise prompts; Length-Controlled AlpacaEval ([pages 75–77](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=75)) fits a regression over model, instruction, and length difference to estimate equal-length win rates, lifting Spearman correlation with Chatbot Arena from 0.94 to 0.98; and AutoMetrics ([pages 79–81](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=79)) combines 48 MetricBank metrics with auto-generated criteria fitted on fewer than 100 human labels, gaining +33.4% relative Kendall correlation over standard LLM-as-a-Judge.
+
+[Pages 83–88](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=83) tackle non-determinism. Five trials yielding two passes and three failures give a 40% average, which hides whether each run is a coin flip or whether tasks always succeed or always fail. [Page 87](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=87) contrasts two agents that both average 50%: Agent A hits 83% pass@2 but only 17% pass^2 (retrying helps a lot, yet no single run is dependable), while Agent B hits 50% on both pass@2 and pass^2 (retrying does not help, yet what it solves, it solves every time). [Page 88](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=88) gives the selection rule: use pass@k when you can retry and a verifier picks the winner (coding with tests, search); use pass^k when every run reaches a user or changes the real world (support, purchases, emails)—and always report both k and the trial count n, without which the number is meaningless.
+
+**Check your understanding:** a customer-refund agent averages 50% per run, and the team cites pass@5 = 95% to justify launch. What is wrong with that argument? **Answer criteria:** customer support cannot run five live attempts and keep only the one that worked; when every attempt reaches a real user or mutates external state, pass^k—alongside explicit k and n—is the relevant reliability metric (pages 87–88).
+
 ## Check the evidence before choosing who grades
 
-The [official schedule](https://cs329z.stanford.edu/) puts judges and evaluation infrastructure on Nov 11. This section previews it from the assigned readings and has not been checked against the slides published later. A Chinese-language support assistant can sound natural and still get a refund status wrong, and a single total score should not hide that difference.
+Applying the slide framework to a Chinese-language support assistant: an answer can sound natural and still report the wrong refund status, and a single total score must not hide that difference. The sections below connect this design rule to the assigned readings.
 
 ### Match each requirement to observable evidence
 
@@ -259,7 +307,7 @@ The previous session (Nov 9), the [Andrew Ng fireside chat](/posts/ai/2026-09-10
 
 ## Course material for this lecture
 
-- Official slides: [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) (this post has not been rewritten from them)
+- Official slides: [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) (88 PDF pages; walked through by physical page above)
 - Assigned readings: Grace et al., "Demystifying Evals for AI Agents" (digested here); Zheng et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena" (digested here); Ryan et al., "AutoMetrics" (digested here)
 - Additional reading: Zhu et al., "AutoLibra" (digested here)
 - Schedule: [CS329Z site](https://cs329z.stanford.edu/)
@@ -270,11 +318,12 @@ The previous session (Nov 9), the [Andrew Ng fireside chat](/posts/ai/2026-09-10
 - The YouTube title numbers lectures differently from this series: YouTube calls this Lecture 13, while this series follows the official slide file name, Lecture 15; the recording is matched by the recording date in its description (Nov 11).
 - Official slides: [lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)
 - [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
-- This post follows the official schedule and readings; its content was not checked against the slides or the recording transcript.
-- Checked: 2026-12-01.
+- This post follows the public slides (by physical PDF page) and assigned readings; it was not checked against the recording transcript.
+- Checked: 2026-12-30.
 
 ## Update log
 
+- 2026-12-30: Added a physical-page slide guide from the published `lecture15.pdf` (88 pages: grader tradeoffs, three phases of LM-as-a-Judge, bias calibration, and pass@k vs. pass^k), and updated the summary and course material status; the four reading digests remain intact.
 - 2026-12-08: URL renumbered to match the official CS329Z schedule (old: `lecture-14-llm-as-judge`). The old address redirects here.
 - 2026-12-01: The guide to the Lecture 16 SWE-bench guest lecture is up; the pointer to the next session in "Where it sits in the course" now links to it.
 - 2026-12-01: The guide to the Lecture 14 Andrew Ng fireside chat is up; added links to it in "Where it sits in the course" and the on-site references.

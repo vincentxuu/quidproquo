@@ -1,7 +1,7 @@
 ---
 title: "From Waiting for Instructions to Acting First: Personal Agents and General User Models | Stanford CS329Z Lecture 19"
 date: 2026-09-10
-updated: 2026-12-07
+updated: 2026-12-30
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent]
@@ -9,18 +9,18 @@ lang: en
 series:
   name: "Reading Stanford CS329Z"
   order: 20
-tldr: "Per the schedule, Lecture 19 (Personal Agents) covers the move from reactive to proactive personal agents: General User Models, Next Action Prediction, open-source proactive personal agents, privacy and trust, and when agents should initiate versus wait. The readings are GUM, Next Action Predictors and OpenClaw."
-description: "A preview of Stanford CS329Z Lecture 19, Personal Agents, from reactive to proactive: digests of Shaikh et al.'s General User Models, Next Action Predictors and OpenClaw, split into observation, inference and intervention."
+tldr: "Lecture 19 breaks proactive personal agents into Perceive → Model → Predict → Act: from Horvitz's 1999 mixed-initiative principles to the 2026 product wave, comparing OpenClaw, Anthropic Always-On, and GUM, deriving GUMBO's expected-utility interrupt gate, reviewing LongNAP and the dual-agent Coco study (2.59x timing F1 gain), and closing with six privacy mitigations and local DGX Spark compute. Readings cover GUM, Next Action Predictors, and OpenClaw."
+description: "A page-linked guide to the 59-page Stanford CS329Z Lecture 19 (Proactive Agents) slides, plus digests of General User Models, Next Action Predictors, and OpenClaw across observation, modeling, prediction, intervention, and privacy."
 draft: false
 ---
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents)
 
-**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 62 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 16 rather than this series' Lecture 19, but it is this lecture). This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
+**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 62 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 16 rather than this series' Lecture 19, but it is this lecture). This post follows the public slides (by physical PDF page) and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
-Picture two assistants. The first always waits for you to ask; if you say nothing, it does nothing. The second watches: when a friend's wedding invitation arrives, it looks up suit rentals and budgets and puts the results in front of you. The first is reactive; the second is a [proactive agent](https://arxiv.org/abs/2505.10831), the subject of the first line of the schedule's description for Lecture 19 (Wed Dec 2, Personal Agents): "From reactive to proactive."
+Picture two assistants. The first always waits for you to ask; if you say nothing, it does nothing. The second watches: when a friend's wedding invitation arrives, it looks up suit rentals and budgets and puts the results in front of you. The first is reactive; the second is a [proactive agent](https://arxiv.org/abs/2505.10831), the focus of Lecture 19 (Wed Dec 2, Personal Agents, taught by Diyi Yang): how a proactive agent uses context to decide when to help, and how to evaluate that decision.
 
-The difference is not model size but who moves first. A reactive agent's loop starts from your instruction; a proactive agent's loop starts from its observations of you. Observation needs eyes, inference needs a user model, and acting needs rules for when to interrupt. The assigned reading is Shaikh et al.'s [General User Models](https://arxiv.org/abs/2505.10831), with Next Action Predictors and OpenClaw as additional readings; this post digests all three. As of 2026-12-01 the course site has not linked slides for this lecture, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. This series numbers lectures by the official slide file names; Lecture 19 is inferred from schedule order and will be confirmed once the slides are posted.
+The difference is not model size but who moves first. A reactive agent's loop starts from your instruction; a proactive agent's loop starts from its observations of you. Observation needs eyes, inference needs a user model, and acting needs rules for when to interrupt. The assigned reading is Shaikh et al.'s [General User Models](https://arxiv.org/abs/2505.10831), with Next Action Predictors and OpenClaw as additional readings; this post digests all three. The slide guide below walks through [lecture19.pdf](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) by physical PDF page number, followed by the reading digests. Examples and self-checks are teaching exercises, not official homework answers; repeated overview dividers are grouped together.
 
 | Comparison | Reactive | Proactive |
 |---|---|---|
@@ -35,9 +35,57 @@ url: https://www.youtube.com/watch?v=qGPH0rxoBwE
 title: Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang
 ```
 
+## Lecture 19 slide guide
+
+<div class="slide-reader" data-slide-reader data-pages="59" data-pdf-src="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf">
+<p>Lecture 19: 59 PDF pages. Use the links below to compare the source.</p>
+<button type="button" data-slide-open>Open slide comparison</button>
+<p><a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf" target="_blank" rel="noopener noreferrer">Original PDF</a></p>
+</div>
+
+As the final regular lecture of CS329Z, this deck walks through **Perceive → Model → Predict → Act**, then closes with privacy mitigations, local on-device compute, and seven open research questions.
+
+### Pages 1–13: Why proactive agents now and fifty years of HCI roots
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=1" data-slide-page="1">Slides 1–13</a>
+
+[Page 4](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=4) maps the 2026 personal-agent wave: OpenClaw (Jan), Perplexity Computer (Feb), Gemini Spark (May), Siri AI (Jun), Grok Bot (Aug), Meta Muse and OpenAI dots (Sep), and Claude Duet (Oct). [Page 5](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=5) lists five enablers: better intent understanding, long-horizon execution, cheaper background models, tools and MCP reaching email/calendar/files, and cross-session memory.
+
+[Pages 9–13](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=9) trace the lineage back half a century: the 1970s Good Regulator theorem (a regulator must contain a model of the system it regulates) and Finin's GUMS; 1980s GOMS and KLM; 1990s interface agents (Maes and Kozierok) using confidence to decide when to suggest; and [Horvitz (1999)](https://dl.acm.org/doi/10.1145/302979.303030)'s twelve principles of mixed-initiative interfaces, using `p = p(G | E)` to weigh benefits, costs, and uncertainty before acting.
+
+### Pages 14–29: Three always-on architectures and GUMBO's interrupt gate
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=14" data-slide-page="14">Slides 14–29</a>
+
+[Pages 15–16](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=15) lay out the component stack: Trigger (events or schedules), Environment (screen, apps, calendar), Memory (preferences, goals, habits), Planning and Interrupt Gate (drafting help and deciding whether to speak up), Tools, and Feedback (updating memory from accepted or dismissed suggestions). [Page 22](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=22) compares three concrete designs:
+
+- **OpenClaw ([pages 17–18](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=17)):** an always-on Gateway on a home Mac mini bridged to chat apps and cloud APIs, waking on messages and schedules, storing memory in Markdown files, and acting through Skills and MCP servers.
+- **Anthropic Always-On ([page 19](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=19)):** short runs in an endless loop built from an event inbox, timers, memory files, permissions, and an outbox.
+- **General User Model ([pages 24–27](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=24)):** transcribes screen activity with a contextual-integrity privacy audit (filtering sensitive screens like bank statements), then runs Propose → Retrieve → Revise over confidence-weighted user propositions. On top of GUM, GUMBO triggers only when expected utility favors interruption ([page 27](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=27)): `P(τ)·B + (1 - P(τ))·(-C_FP) > P(τ)·(-C_FN)`, balancing helpfulness benefit `B`, false-positive interruption cost `C_FP`, and false-negative missed-help cost `C_FN`.
+
+**Check your understanding:** in GUMBO's trigger inequality, what happens if you raise the false-positive interruption cost `C_FP`? **Answer criteria:** expected utility of interrupting drops, so the agent demands higher confidence `P(τ)` or higher benefit `B` before speaking up—cutting annoying pings at the cost of missing some borderline helpful suggestions (page 27).
+
+### Pages 30–50: Next Action Prediction, proactivity metrics, and the Coco case study
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=30" data-slide-page="30">Slides 30–50</a>
+
+[Pages 32–38](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=32) present Next Action Prediction (NAP): predicting the next `h` events from recent interaction history, trained on NAPsack (1,800 hours of screen use, 1.9M screenshots, 360K annotated actions). LongNAP retrieves relevant slices of long past context before predicting, beating baselines by 39.4%—especially for habitual users—and earns supervision simply by "watching and waiting" for what the user actually does next ([pages 36–37](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=36)).
+
+[Pages 40–45](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=40) split proactivity evaluation across Timing, Boundaries, Relevance, and Outcome: Lu et al. (2024) train a human-acceptance reward model reaching 91.8% F1, while Tang et al. (2026) separate binary timing ("when to assist") from content relevance ("how to assist"). [Pages 46–50](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=46) walk through **Coco** (Shao et al., Deep Personalization): a dual-agent design pairing an always-on observer agent with an on-demand execution agent, learning from two signals—explicit user reactions (thumbs, edits, direct asks) and workflow heuristics (repeated actions or getting stuck). In a one-week study (`N = 10`), personalization raised timing appropriateness (macro-averaged F1 proxy) from 0.199 to 0.515, a 2.59× gain ([page 50](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=50)).
+
+### Pages 51–59: Six privacy mitigations, local compute, and open questions
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=51" data-slide-page="51">Slides 51–59</a>
+
+More context improves help and increases exposure. [Pages 53–54](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=53) pair six risks with concrete defenses: contextual privacy → contextual-integrity checks, always-on observation → minimal on-device capture, bystander data (other people's messages on your screen) → third-party redaction, sensitive inferences (health, finances) → opt-in topics, unprompted disclosure → confirm before sharing, and prompt injection → isolate untrusted content.
+
+[Pages 55–56](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=55) show local compute becoming practical: Qwen3.5-35B-A3B-FP8 on a DGX Spark hits 2.8s TTFT and 7.5s total latency—meeting Coco's real-time bar—while one local GPU can both run the observer and keep training it on feedback. [Page 58](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=58) closes the course with seven open questions: right interruption timing, verifying usefulness, what to remember or forget, safe action execution, affordability, **whose agent is it** (platform engagement or commerce incentives), and the bystander effect.
+
+**Check your understanding:** does moving the always-on observer onto a local GPU solve all six privacy issues on page 53? **Answer criteria:** no. Local execution keeps raw capture off cloud servers, but bystander redaction, opt-in sensitive inference, confirmation before sharing, and prompt-injection isolation still require explicit system-level controls (pages 53–55).
+
 ## Before proactive assistance: observation, inference, and intervention
 
-The [official schedule](https://cs329z.stanford.edu/) places Personal Agents on December 2, covering General User Models, Next Action Prediction, open-source proactive personal agents, privacy and trust, and mixed initiative. It is the last regular lecture; the Final Project Demo Day follows on December 9, 3:30–6:30 p.m. (location TBA). This guide separates GUM, next-action prediction, and open questions without treating future lectures or research demonstrations as validated products.
+The sections below connect the lecture's four stages to the assigned readings through a concrete contract-review scenario, separating GUM, Next Action Prediction, and open deployment boundaries.
 
 ### Observations do not establish intent
 
@@ -201,7 +249,7 @@ Lecture 19 moves the agent's starting point from instructions to observations, a
 
 ## Course material for this lecture
 
-- Official slides: not yet public (as of 2026-12-01)
+- Official slides: [lecture19.pdf](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) (59 PDF pages; walked through by physical page above, confirming Lecture 19)
 - Assigned reading: Shaikh et al., "Creating General User Models from Computer Use" (digested here)
 - Additional readings: Shaikh et al., "Learning Next Action Predictors from Human-Computer Interaction"; Steinberger, "OpenClaw" (both digested here)
 - Schedule: [CS329Z site](https://cs329z.stanford.edu/)
@@ -209,12 +257,14 @@ Lecture 19 moves the agent's starting point from instructions to observations, a
 ## Course video sources
 
 - Recording: [Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang](https://www.youtube.com/watch?v=qGPH0rxoBwE) (Stanford Online channel, published 2026-12-04, about 62 minutes). The YouTube title does not count guest sessions and numbers this series' Lecture 19 as Lecture 16; the Dec 2 row of the official schedule links to this video.
+- Official slides: [lecture19.pdf](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf)
 - [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
-- This post follows the official schedule and assigned readings; it was not checked against the recording's captions.
-- Checked: 2026-12-07.
+- This post follows the public slides (by physical PDF page) and assigned readings; it was not checked against the recording's captions.
+- Checked: 2026-12-30.
 
 ## Update log
 
+- 2026-12-30: Added a physical-page slide guide from the published `lecture19.pdf` (59 pages: 2026 product wave and mixed-initiative history, three always-on designs and GUMBO's interrupt inequality, LongNAP and the Coco dual-agent study, six privacy mitigations and local DGX Spark compute), and updated the summary and course material status; the three reading digests remain intact.
 - 2026-12-08: URL renumbered to match the official CS329Z schedule (old: `lecture-18-proactive-agents`). The old address redirects here.
 - 2026-12-07: Stanford Online has published this lecture's recording (up on Dec 4; the official schedule now links to it), so the status is now Videos included, the player is embedded, and the video-source section is rewritten. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
 

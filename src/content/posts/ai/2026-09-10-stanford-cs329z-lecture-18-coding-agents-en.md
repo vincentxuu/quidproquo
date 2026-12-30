@@ -1,7 +1,7 @@
 ---
 title: "For a Coding Agent, Build a Good IDE First | Stanford CS329Z Lecture 18"
 date: 2026-09-10
-updated: 2026-12-07
+updated: 2026-12-30
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, rag]
@@ -9,18 +9,18 @@ lang: en
 series:
   name: "Reading Stanford CS329Z"
   order: 19
-tldr: "Per the schedule, Lecture 18 covers how coding agents work end to end: the SWE-agent, Claude Code and OpenHands architectures, scaffolds as design decisions, SWE-bench and the 4-tuple framework in practice, and the future of software development. The readings cover SWE-agent's ACI, OpenHands's event-stream sandbox, Claude Code practice, long-running harnesses and SWE-bench."
-description: "A preview of Stanford CS329Z Lecture 18, Coding & Software Agents: digests of SWE-agent's ACI design, OpenHands's event-stream sandbox, Claude Code practice, long-running harnesses and SWE-bench's task structure."
+tldr: "Lecture 18 formalizes a coding agent as a ReAct loop whose environment is a terminal and action space is bash, then traces the co-evolution of evaluations and scaffolds: from 1950s compilers to CodeBLEU, three evaluation shifts (HumanEval, InterCode, SWE-bench), scaffold evolution from SWE-agent/OpenHands/Agentless to 100-line mini-SWE-agent and live-SWE-agent, and six new benchmark directions including Terminal-Bench, ProgramBench, and SWE-sweep. Readings cover SWE-agent, OpenHands, Claude Code, long-running harnesses, and SWE-bench."
+description: "A page-linked guide to the 84-page Stanford CS329Z Lecture 18 (Coding & Software Agents) slides, plus digests of SWE-agent's ACI, OpenHands's event-stream sandbox, Claude Code practice, long-running harnesses, and SWE-bench."
 draft: false
 ---
 
 > :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)
 
-**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 83 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 15 rather than this series' Lecture 18, but it is this lecture). This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
+**Video status: Videos included.** [Source details](#course-video-sources). Stanford Online published the recording; it runs about 83 minutes (the YouTube title does not count guest sessions, so it numbers this lecture as Lecture 15 rather than this series' Lecture 18, but it is this lecture). This post follows the public slides (by physical PDF page) and assigned readings; sections have no timestamp links, so use the recording's chapter list if you want to hear how a part was presented.
 
 Give an agent a GitHub issue: can it fix it on its own? That is where Lecture 18 (Mon Nov 30, Coding & Software Agents) begins. The end-to-end flow has five steps: understand the request, find the relevant code, write a reproduction script, change the code, and run the tests. The deliverable is a patch plus a passing test suite.
 
-Think of it as an apprentice engineer who can use a computer: give it a task and tools, and it makes progress by trial and error in a sandbox. The assigned [SWE-agent](https://arxiv.org/abs/2405.15793) answers the interface question, what tools an agent needs to edit code effectively; [OpenHands](https://arxiv.org/abs/2407.16741) answers the platform question, how sandboxes, tool libraries and evaluation combine into a general base. The additional readings are Claude Code best practices, long-running harnesses and SWE-bench, all digested here. The Nov 16 guest lecture was on SWE-bench, given by its authors Carlos Jimenez and Alexander Wettig (Anthropic), and its assigned reading is the same paper listed here as an additional reading; watching that session (see the [Lecture 16 guide](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en)) before this post's SWE-bench section makes the task construction and grading more concrete. As of 2026-12-01 the course site has not linked slides for this lecture, so this post is a preview built from the official schedule and assigned readings, not a record of what was said in class. This series numbers lectures by the official slide file names; Lecture 18 is inferred from schedule order and will be confirmed once the slides are posted.
+Think of it as an apprentice engineer who can use a computer: give it a task and tools, and it makes progress by trial and error in a sandbox. The assigned [SWE-agent](https://arxiv.org/abs/2405.15793) answers the interface question, what tools an agent needs to edit code effectively; [OpenHands](https://arxiv.org/abs/2407.16741) answers the platform question, how sandboxes, tool libraries and evaluation combine into a general base. The additional readings are Claude Code best practices, long-running harnesses and SWE-bench, all digested here. The Nov 16 guest lecture was on SWE-bench, given by its authors Carlos Jimenez and Alexander Wettig (Anthropic), and its assigned reading is the same paper listed here as an additional reading; watching that session (see the [Lecture 16 guide](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en)) before this post's SWE-bench section makes the task construction and grading more concrete. The slide guide below walks through [lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) by physical PDF page number, followed by the reading digests. Examples and self-checks are teaching exercises, not official homework answers; repeated animation frames and section dividers are grouped together.
 
 
 ```youtube
@@ -28,9 +28,62 @@ url: https://www.youtube.com/watch?v=kx6314HoVPI
 title: How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang
 ```
 
+## Lecture 18 slide guide
+
+<div class="slide-reader" data-slide-reader data-pages="84" data-pdf-src="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf">
+<p>Lecture 18: 84 PDF pages. Use the links below to compare the source.</p>
+<button type="button" data-slide-open>Open slide comparison</button>
+<p><a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf" target="_blank" rel="noopener noreferrer">Original PDF</a></p>
+</div>
+
+Taught by John Yang, this lecture tracks how coding benchmarks and agent scaffolds co-evolved: formalizing what a coding agent is, tracing automatic programming from compilers to early neural models, walking through three shifts in code evaluation, surveying 2024–2025 scaffold designs, and mapping the next wave of coding benchmarks.
+
+### Pages 1–25: Formalizing coding agents and a brief history of machines that code
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=1" data-slide-page="1">Slides 1–25</a>
+
+[Page 7](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=7) defines a coding agent formally as a ReAct loop whose **environment is a terminal and whose action space is bash code**. [Pages 8–11](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=8) anchor evaluation on terminal-executable tasks—fixing a GitHub issue (SWE-bench) or building a codebase from scratch (ProgramBench)—where the agent writes code, reads stdout and environment state changes via CLI, and iterates.
+
+[Pages 12–25](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=12) place AI coding in a seventy-year arc: 1950s compilers ("automatic programming" from Fortran to assembly), 1960s inductive program synthesis from input/output examples, 1980s deductive synthesis deriving correct-by-construction code from formal specifications, 2010s natural language as specification paired with neural induction and synthesis, and early-2020s LM adaptations including code2vec, NL2Bash, CodeBERT, and CodeBLEU.
+
+### Pages 26–50: Evaluation Pt. 1—three shifts from text similarity to real repositories
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=26" data-slide-page="26">Slides 26–50</a>
+
+In 2020, generative code models were still judged by text similarity against a reference (CodeBLEU). Three observations reshaped evaluation by 2024:
+
+- **Observation 1: Code similarity does not matter ([pages 28–33](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=28)).** Very different implementations can solve the same problem. HumanEval (164 standalone Python functions with unit tests) shifted evaluation to execution-based verification.
+- **Observation 2: Coding is interactive ([pages 34–41](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=34)).** HumanEval, APPS, and MBPP test single-shot completion; InterCode applies ReAct to a terminal with code as actions and execution feedback as observations, boosting every tested model across tasks.
+- **Observation 3: Interview puzzles miss real software engineering ([pages 42–49](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=42)).** Real repositories bring large APIs, complex dependency graphs, long contexts, and style conventions; SWE-bench converts open-source issue–PR pairs into hidden unit-test tasks where early models struggled sharply.
+
+**Check your understanding:** why did evaluation pass through HumanEval and InterCode on the way from CodeBLEU to SWE-bench? **Answer criteria:** HumanEval replaced text-similarity scoring with unit-test execution, InterCode replaced one-shot generation with an interactive terminal write–execute–revise loop, and SWE-bench applied both to multi-file real-world repository maintenance (pages 27–50).
+
+### Pages 51–73: Scaffold evolution—from custom ACIs back to 100-line bash
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=51" data-slide-page="51">Slides 51–73</a>
+
+SWE-bench's earliest baselines were RAG pipelines (retrieving candidate files and editing them, such as SWE-Llama on [page 53](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=53)). [Pages 54–60](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=54) explain why plugging GPT-4 straight into raw bash failed at the time: models act in discrete steps, break on noisy output, lack GUI cues, and fall into cascading failures. SWE-agent introduced an Agent-Computer Interface ([page 57](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=57) equates ACI, harness, scaffold, and agent as the middleware mediating terminal interaction), curbing cascading errors via bounded file views, custom edit commands, and pruning errant actions from history.
+
+[Pages 64–73](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=64) chart the 2024–2025 scaffold wave: AutoCodeRover constrained RAG search, OpenHands expanded into a general toolkit and broad evaluation suite, Agentless dropped open-ended agent decisions for a fixed localize → repair → validate workflow at a fraction of the cost, and SWE-search traded test-time compute for tree search and backtracking. By mid-2025, coding systems converged on ReAct-style agents with a notable twist: **mini-SWE-agent ([page 70](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=70)) showed that once models are strong enough, roughly 100 lines of bash-only scaffold suffice—circling back to InterCode**—and live-SWE-agent ([page 71](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=71)) lets models synthesize new tools on the fly. [Page 73](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=73) states the takeaway: models trained on scaffold innovations steadily need less babysitting in prompts and custom tools.
+
+**Check your understanding:** if mini-SWE-agent performs well with roughly 100 lines of bash, were custom ACIs like SWE-agent unnecessary? **Answer criteria:** no. Earlier models suffered cascading failures on raw bash, so ACI design unlocked practical trajectories and ablation insights that subsequently fed post-training; that co-evolution is what enables newer models to handle minimal bash scaffolds (pages 58–60, 70, 73).
+
+### Pages 74–84: Evaluation Pt. 2—six frontier benchmark directions
+
+<a href="https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=74" data-slide-page="74">Slides 74–84</a>
+
+[Page 75](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=75) describes a four-step symbiotic loop between evals and models: identify realistic hard tasks → build scalable environments like them → post-train LMs on those tasks → repeat. Six newer evaluation fronts close the deck:
+
+- **SWE-bench follow-ups ([page 77](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=77)):** broader programming languages, repositories, and functionality.
+- **Terminal-Bench ([page 78](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=78)):** 70–100 hand-curated general terminal tasks beyond GitHub repo edits.
+- **Models training models ([page 79](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=79)):** MLE-bench, PaperBench, and PostTrainBench test ML engineering and post-training workflows.
+- **Greenfield codebases ([page 80](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=80)):** Commit0, NL2Repo, and ProgramBench evaluate building whole repositories from scratch.
+- **Cybersecurity ([page 81](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=81)):** CyBench and CyberGym focus on capture-the-flag and vulnerability tasks.
+- **Proactive bug finding ([page 82](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=82)):** SWE-sweep and SWEeper-bench shift the burden of discovering which bugs to fix onto the model.
+
 ## Follow one repair through interface, environment, patch, and verification
 
-The [official schedule](https://cs329z.stanford.edu/) places Coding & Software Agents on November 30, after the Thanksgiving recess, and no slides are linked for it yet. This preparation path follows SWE-agent, OpenHands, and the assigned long-running harness article; it does not fill in unpublished lecture content.
+For engineers maintaining a real repository, the practical lesson is making repairs traceable rather than merely generating more code. The exercise below connects SWE-agent, OpenHands, and long-running harnesses.
 
 ### Interfaces determine what evidence the next decision receives
 
@@ -278,7 +331,7 @@ Coding agents tie the earlier lectures together: tools (Lecture 4), loops and co
 
 ## Course material for this lecture
 
-- Official slides: not yet public (as of 2026-12-01)
+- Official slides: [lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) (84 PDF pages; walked through by physical page above, confirming Lecture 18)
 - Assigned readings: Yang et al., "SWE-agent" (digested here); Wang et al., "OpenHands" (digested here)
 - Additional readings: Anthropic, "Claude Code: Best Practices for Agentic Coding"; Young, "Effective Harnesses for Long-Running Agents"; Jimenez et al., "SWE-bench" (all digested here)
 - Schedule: [CS329Z site](https://cs329z.stanford.edu/)
@@ -286,12 +339,14 @@ Coding agents tie the earlier lectures together: tools (Lecture 4), loops and co
 ## Course video sources
 
 - Recording: [How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang](https://www.youtube.com/watch?v=kx6314HoVPI) (Stanford Online channel, published 2026-12-03, about 83 minutes). The YouTube title does not count guest sessions and numbers this series' Lecture 18 as Lecture 15; the Nov 30 row of the official schedule links to this video.
+- Official slides: [lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf)
 - [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
-- This post follows the official schedule and assigned readings; it was not checked against the recording's captions.
-- Checked: 2026-12-07.
+- This post follows the public slides (by physical PDF page) and assigned readings; it was not checked against the recording's captions.
+- Checked: 2026-12-30.
 
 ## Update log
 
+- 2026-12-30: Added a physical-page slide guide from the published `lecture18.pdf` (84 pages: formal definition and history, HumanEval → InterCode → SWE-bench evaluation shifts, scaffold evolution to mini-SWE-agent and live-SWE-agent, and six frontier benchmark directions), and updated the summary and course material status; the five reading digests remain intact.
 - 2026-12-08: URL renumbered to match the official CS329Z schedule (old: `lecture-17-coding-agents`). The old address redirects here.
 - 2026-12-07: Stanford Online has published this lecture's recording (up on Dec 3; the official schedule now links to it), so the status is now Videos included, the player is embedded, and the video-source section is rewritten. The post still follows the official schedule and assigned readings and was not checked against the recording's captions.
 
