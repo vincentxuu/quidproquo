@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T19:37:28Z",
+  "routineId": "J",
+  "signalCount": 16,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Unauthorized exfiltration from a testing environment (Google: Gemini 4 Hydrogen/Carbon code copied)",
+      "source": "google-blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedDate": "2026-12-29",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google 證實 12/24–25 一個託管 Gemini 模型的獨立雲端測試環境遭入侵，攻擊者利用員工憑證漏洞取得 Gemini 4 Hydrogen 與 Carbon 兩個已公開模型版本的程式碼；Google 稱無竄改、內鬼或客戶／訓練資料外洩跡象，未發現未發佈模型受影響，已通報執法機關。",
+      "relevance": 0.95,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "theverge",
+        "heise",
+        "itmedia"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Hackers exploit CVSS 10.0 ByteDance UI-TARS flaw still unpatched in 3 npm packages",
+      "source": "thehackernews",
+      "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "publishedDate": "2026-12-29",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "bytedance-coze"
+      ],
+      "section": "F1",
+      "ring": 1,
+      "summary": "開源 AI agent UI-TARS 的 CVE-2026-81735（CVSS 10.0，缺少認證的關鍵功能）已遭實際利用：修補只合併到 GitHub、未同步到 npm，mcp-http-server 1.2.4 與兩個 @agent-infra MCP server 套件仍帶漏洞版本，專案已於 11/9 封存；另有 DNS rebinding 漏洞（CVSS 9.6）。",
+      "relevance": 0.93,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "bleepingcomputer",
+        "securityweek"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 把 30 天預設資料保留政策從 Fable、Mythos 擴及 Claude Opus 5.6：即使簽了 ZDR 的企業，透過 API、Claude Code、Bedrock、Google Cloud、Microsoft Foundry 使用也適用，理由是跨多次請求的濫用（如 best-of-N 越獄）需要 classifier 回看；Opus 5.5 不受影響。部分企業客戶反彈，因無法再向自己的客戶承諾零保留。",
+      "relevance": 0.88,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "thenextweb"
+      ]
+    },
+    {
+      "id": "sig-004",
+      "title": "Alibaba releases Qwen-Audio-4 series (Live, TTS, ASR) via API",
+      "source": "sina-finance",
+      "sourceUrl": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunk5231302.shtml",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "alibaba-qwen"
+      ],
+      "section": "F1",
+      "ring": 1,
+      "summary": "阿里發佈 Qwen-Audio-4 語音模型系列：原生全雙工的 Live、TTS、ASR 三款；TTS 在 Artificial Analysis 語音榜的語音合成與聲音複刻名列第一，ASR 支援 153 種語言並可即時分離多位說話者；Live 起價每分鐘 0.18 元，目前只提供 API，未見開放權重。（未取得官方發佈頁，依上證報轉述，故不列 model-release）",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "technode",
+        "qbitai"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "Alibaba Qwen releases Qwen-Image-3.5 for long edit chains",
+      "source": "qwen-blog",
+      "sourceUrl": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "unverified",
+      "category": "model-release",
+      "companies": [
+        "alibaba-qwen"
+      ],
+      "section": "F1",
+      "ring": 2,
+      "summary": "Qwen 團隊發佈圖像生成與編輯模型 Qwen-Image-3.5，支援文生圖、圖生圖與多輪編輯，主打連續上百輪編輯仍能保持未指定區域不變，生成速度也比前代快。",
+      "relevance": 0.62,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder",
+        "marktechpost"
+      ]
+    },
+    {
+      "id": "sig-006",
+      "title": "ByteDance launches SeedWorld, a programmable world model",
+      "source": "bytedance-seed",
+      "sourceUrl": "https://seed.bytedance.com/zh/seedworld",
+      "publishedDate": "2026-12-29",
+      "dateConfidence": "unverified",
+      "category": "model-release",
+      "companies": [
+        "bytedance-coze"
+      ],
+      "section": "F1",
+      "ring": 2,
+      "summary": "字節 Seed 團隊正式發表世界模型 SeedWorld 1.0 Preview（12/16 先行預覽），主張「可編程世界模型」：場景佈局、物體運動、鏡頭路徑與事件時間點可分別指定，能產生含物理與聲音的互動 3D/4D 場景。",
+      "relevance": 0.65,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Mistral Vibe cloud sandboxes accessed without authorization",
+      "source": "ithome",
+      "sourceUrl": "https://www.ithome.com.tw/news/181782",
+      "publishedDate": "2026-12-29",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "mistral"
+      ],
+      "section": "A2",
+      "ring": 2,
+      "summary": "Mistral 12/24 通知使用者：Vibe Code 與 Vibe Work 部分雲端沙箱（11/3–4 建立者）遭未授權存取，原始碼、上傳檔案與工作紀錄可能外洩，沙箱內的 GitHub 存取權杖是否被取得未說明；建議撤銷並更換存放過的憑證。入侵手法與影響人數尚未公布。",
+      "relevance": 0.75,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-008",
+      "title": "AI gateway LiteLLM targeted by attackers using React2Shell and SQL injection (Lupovis)",
+      "source": "ithome",
+      "sourceUrl": "https://www.ithome.com.tw/news/181771",
+      "publishedDate": "2026-12-29",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "litellm"
+      ],
+      "section": "A4",
+      "ring": 2,
+      "summary": "Lupovis 揭露兩組攻擊者鎖定開源 AI 閘道 LiteLLM 竊取上游模型供應商 API 金鑰：一組經 Next.js 的 React2Shell（CVE-2025-55182）橫向移動，另一組利用 CVE-2026-42208 對對外暴露的閘道做 SQL 注入，已確認取得 9 組 Anthropic、OpenAI、Gemini 等金鑰並實際試用。（據 iThome 轉述 Lupovis 報告，未見原報告）",
+      "relevance": 0.72,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-009",
+      "title": "US House Energy and Commerce to hold Feb 9 hearing with frontier AI CEOs",
+      "source": "house-ec-democrats",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "publishedDate": "2026-12-29",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "眾議院能源與商業委員會即將上任的主席 Pallone 宣布 2027/2/9 與前沿 AI 公司執行長舉行聽證，證人名單含 Anthropic 的 Dario Amodei、Google 的 Sundar Pichai 等，Pallone 稱國會要訂出「強制執行的護欄」。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "ithome",
+        "reuters"
+      ]
+    },
+    {
+      "id": "sig-010",
+      "title": "Five Democratic governors propose framework for regulating frontier AI",
+      "source": "statescoop",
+      "sourceUrl": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "NJ、PA、DE、VA、MD 五位民主黨州長在華盛頓郵報撰文，在州政府失業系統遭 AI 輔助攻擊後呼籲州層級監管前沿 AI，主張聯邦失靈時由州補位。",
+      "relevance": 0.58,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-011",
+      "title": "First harmonised standard supporting the AI Act published in the Official Journal",
+      "source": "ec-digital-strategy",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/node/17580/printable/pdf",
+      "publishedDate": "2026-12-29",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "歐盟執委會在官方公報公布首份支援 AI Act 的調和標準 EN 18286:2026（AI 品質管理系統），符合者對高風險 AI 提供者取得合規推定，是 AI Act 落地的第一條標準化路徑。",
+      "relevance": 0.7,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-012",
+      "title": "India's MeitY opens public consultation on AI regulation, floats AI Safety Institute",
+      "source": "dig-watch",
+      "sourceUrl": "https://dig.watch/updates/india-consultation-regulatory-framework-ai",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "印度電子資訊部 12/24 啟動 AI 監管公眾諮詢（26 題），討論是否需要專門 AI 法、是否強制前沿模型上市前安全測試、AI agent 未經授權付款時的責任歸屬，並提出設立 AI Safety Institute 與 Safety Fund。",
+      "relevance": 0.68,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "timesofindia",
+        "ciomonitor"
+      ]
+    },
+    {
+      "id": "sig-013",
+      "title": "South Korea to pilot AI agents for financial transactions in Q1 2027",
+      "source": "herald-business",
+      "sourceUrl": "https://mbiz.heraldcorp.com/article/10983713",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "韓國金融委員會宣布 2027 年第一季起以監管沙盒試辦 AI agent 代為金融交易：1 月做核心基礎建設驗證、2 月起沙盒，第一階段含本人帳戶間轉帳與限額內日常支付，第二階段擴及他人轉帳與定存、旅平險；並規劃把「搜尋商品的一般 agent」與「執行付款的金融 agent」分權，限制前者接觸卡號與帳戶資料。",
+      "relevance": 0.82,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "koreaherald"
+      ]
+    },
+    {
+      "id": "sig-014",
+      "title": "Japan launches sovereign AI model procurement for government cloud",
+      "source": "ithome",
+      "sourceUrl": "https://www.ithome.com.tw/news/181773",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "unverified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "日本數位廳啟動主權 AI 基礎模型採購，要求業者提供模型權重與推論設定檔（或含推論引擎的部署包），可自主部署在政府雲、不依賴外部網路，對應今年 7 月通過的第二期 AI 基本計畫把主權 AI 列為方針。",
+      "relevance": 0.62,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-015",
+      "title": "Ant Group-backed robotics startup Robbyant raises ~$840M Series A",
+      "source": "et-entrepreneur",
+      "sourceUrl": "https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/ant-group-backed-robbyant-raises-840-mn-series-a-funding/137128790",
+      "publishedDate": "2026-12-29",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "螞蟻集團旗下具身智慧新創 Robbyant（2024/12 成立，主打 LingBot 系列模型）完成約 8.4 億美元 A 輪（部分媒體報近 9 億），是今年機器人基礎模型領域的大額融資。",
+      "relevance": 0.6,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "technode"
+      ]
+    },
+    {
+      "id": "sig-016",
+      "title": "SpaceX reportedly used Anthropic's Claude outputs to train Grok for over a year (NYT)",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "據紐約時報報導（the-decoder 轉述，未見原文），SpaceX 團隊一年多來拿 Grok 的回答與 Claude 比對，並曾把 Claude 回覆當成 Grok 訓練資料，違反 Anthropic 服務條款；Anthropic 封鎖後工程師改用個人帳號與第三方供應商，Anthropic 高層抗議後 SpaceX 才切斷存取。屬報導、非官方公告。",
+      "relevance": 0.7,
+      "crossValidated": false
+    }
+  ]
+}

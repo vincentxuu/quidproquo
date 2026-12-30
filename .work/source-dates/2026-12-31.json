@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-31",
+  "checkedAt": "2026-12-30T19:37:30.827Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Unauthorized exfiltration from a testing environment (Google: Gemini 4 Hydrogen/Carbon code copied)",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedDate": "2026-12-29",
+      "status": "ok",
+      "detail": "2026-12-29（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Hackers exploit CVSS 10.0 ByteDance UI-TARS flaw still unpatched in 3 npm packages",
+      "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "publishedDate": "2026-12-29",
+      "status": "ok",
+      "detail": "2026-12-29（meta:datepublished）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "sourceUrl": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-30（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Alibaba releases Qwen-Audio-4 series (Live, TTS, ASR) via API",
+      "sourceUrl": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunk5231302.shtml",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-30（meta:article:published_time）"
+    },
+    {
+      "id": "sig-005",
+      "title": "Alibaba Qwen releases Qwen-Image-3.5 for long edit chains",
+      "sourceUrl": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "publishedDate": "2026-12-30",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-006",
+      "title": "ByteDance launches SeedWorld, a programmable world model",
+      "sourceUrl": "https://seed.bytedance.com/zh/seedworld",
+      "publishedDate": "2026-12-29",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-007",
+      "title": "Mistral Vibe cloud sandboxes accessed without authorization",
+      "sourceUrl": "https://www.ithome.com.tw/news/181782",
+      "publishedDate": "2026-12-29",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-008",
+      "title": "AI gateway LiteLLM targeted by attackers using React2Shell and SQL injection (Lupovis)",
+      "sourceUrl": "https://www.ithome.com.tw/news/181771",
+      "publishedDate": "2026-12-29",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-009",
+      "title": "US House Energy and Commerce to hold Feb 9 hearing with frontier AI CEOs",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "publishedDate": "2026-12-29",
+      "status": "ok",
+      "detail": "2026-12-29（meta:article:published_time）"
+    },
+    {
+      "id": "sig-010",
+      "title": "Five Democratic governors propose framework for regulating frontier AI",
+      "sourceUrl": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-31（json-ld）"
+    },
+    {
+      "id": "sig-011",
+      "title": "First harmonised standard supporting the AI Act published in the Official Journal",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/node/17580/printable/pdf",
+      "publishedDate": "2026-12-29",
+      "status": "fetch-failed",
+      "detail": "不是 HTML（application/pdf）"
+    },
+    {
+      "id": "sig-012",
+      "title": "India's MeitY opens public consultation on AI regulation, floats AI Safety Institute",
+      "sourceUrl": "https://dig.watch/updates/india-consultation-regulatory-framework-ai",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-30（json-ld）"
+    },
+    {
+      "id": "sig-013",
+      "title": "South Korea to pilot AI agents for financial transactions in Q1 2027",
+      "sourceUrl": "https://mbiz.heraldcorp.com/article/10983713",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-30（meta:article:published_time）"
+    },
+    {
+      "id": "sig-014",
+      "title": "Japan launches sovereign AI model procurement for government cloud",
+      "sourceUrl": "https://www.ithome.com.tw/news/181773",
+      "publishedDate": "2026-12-30",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-015",
+      "title": "Ant Group-backed robotics startup Robbyant raises ~$840M Series A",
+      "sourceUrl": "https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/ant-group-backed-robbyant-raises-840-mn-series-a-funding/137128790",
+      "publishedDate": "2026-12-29",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-016",
+      "title": "SpaceX reportedly used Anthropic's Claude outputs to train Grok for over a year (NYT)",
+      "sourceUrl": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-31（json-ld）"
+    }
+  ]
+}
