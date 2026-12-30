@@ -10,7 +10,7 @@ description: "介紹 Google ADK 的 agent 類型、工具與 MCP、session 與 m
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-25-google-adk-multi-agent-framework-en)
+> :globe: [English version](/posts/ai/2026-10-25-google-adk-multi-agent-framework-en)
 
 如果你在評估用 [Google ADK](https://github.com/google/adk-python)（Agent Development Kit）建多 agent 系統，要決定的大概是三件事：多 agent 的流程要交給模型判斷，還是寫成確定的圖；評估能不能直接用內建的；以及整套東西離不離得開 Google Cloud。這篇以 2026-10-25 為準，描述 Python 版[最新的 2.13.0](https://github.com/google/adk-python/releases/tag/v2.13.0)（10 月 22 日發布），其他語言版本的差異在對應段落標出。
 

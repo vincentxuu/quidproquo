@@ -10,7 +10,7 @@ description: "A guide to Google ADK's agent types, tools and MCP, sessions and m
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-25-google-adk-multi-agent-framework)
+> :globe: [中文版](/posts/ai/2026-10-25-google-adk-multi-agent-framework)
 
 If you are weighing [Google ADK](https://github.com/google/adk-python) (Agent Development Kit) for a multi-agent system, three decisions are on the table: whether the flow between agents should be left to the model or written as a fixed graph, whether the built-in evaluation is enough, and how much of the stack depends on Google Cloud. This guide is current as of 2026-10-25 and describes the Python release 2.13.0 ([published October 22](https://github.com/google/adk-python/releases/tag/v2.13.0)); differences in other languages are marked where they matter.
 
