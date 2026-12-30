@@ -30,7 +30,7 @@ glossary:
 
 Follow a hand crack up and it often narrows until only your fingers fit. That is where many people first find crack climbing frightening: you push the thinnest parts of your body into the rock, twist them, and hang your whole weight off them.
 
-This is post 3 of the [Crack Climbing Technique series](/posts/climbing/2026-10-26-crack-climbing-size-map-en). The shared principles of jamming are in the [crack-climbing primer](/posts/climbing/2026-10-18-crack-climbing-technique-en), hand jams in [Hand Cracks](/posts/climbing/2026-10-26-hand-jams-en); foot jams are in post 2, [Foot Jams](/posts/climbing/2026-10-27-foot-jams-en). This post covers finger-width cracks. First the widths, then the thumb-down lock, when to switch orientation and how to find spots where your knuckles lock; the second half covers pin scars, where your feet go, and when to stop jamming and layback. Off-fingers, where fingers rattle and hands won't fit, and ring locks are left for post 4 (in progress).
+This is post 3 of the [Crack Climbing Technique series](/posts/climbing/2026-10-26-crack-climbing-size-map-en). The shared principles of jamming are in the [crack-climbing primer](/posts/climbing/2026-10-18-crack-climbing-technique-en), hand jams in [Hand Cracks](/posts/climbing/2026-10-26-hand-jams-en); foot jams are in post 2, [Foot Jams](/posts/climbing/2026-10-27-foot-jams-en). This post covers finger-width cracks. First the widths, then the thumb-down lock, when to switch orientation and how to find spots where your knuckles lock; the second half covers pin scars, where your feet go, and when to stop jamming and layback. Off-fingers, where fingers rattle and hands won't fit, and ring locks are covered in post 4, [Off-Fingers and Ring Locks](/posts/climbing/2026-12-30-off-fingers-ring-lock-en).
 
 By the end you should be able to look at a finger crack, tell which of three widths it is, and pick the right lock.
 
@@ -269,7 +269,7 @@ All three conditions point to layback: the jam doesn't work, the edge is good, t
 
 ## Next
 
-A little wider than fingers, when fingers rattle and hands won't fit, is off-fingers. The next post covers ring locks and thumb techniques, for many people the hardest size (in progress). For hand jams go back to [Hand Cracks](/posts/climbing/2026-10-26-hand-jams-en), and for other sizes see the [series overview](/posts/climbing/2026-10-26-crack-climbing-size-map-en).
+A little wider than fingers, when fingers rattle and hands won't fit, is off-fingers. The next post, [Off-Fingers and Ring Locks](/posts/climbing/2026-12-30-off-fingers-ring-lock-en), covers ring locks and thumb techniques, for many people the hardest size. For hand jams go back to [Hand Cracks](/posts/climbing/2026-10-26-hand-jams-en), and for other sizes see the [series overview](/posts/climbing/2026-10-26-crack-climbing-size-map-en).
 
 ## References
 
@@ -307,3 +307,7 @@ A little wider than fingers, when fingers rattle and hands won't fit, is off-fin
 - [Seoninbong | Korea Crags](/posts/climbing/2026-10-21-korea-crag-seoninbong-en)
 - [Trad Protection: Nuts, Cams and the Three Conditions of a Good Placement](/posts/climbing/2026-10-17-trad-protection-nuts-cams-en)
 - [Choosing Cams](/posts/climbing/2026-10-24-climbing-cams-en)
+
+## Update Log
+
+- 2026-12-30: Post 4, Off-Fingers and Ring Locks, is published; added links in the intro and Next section.

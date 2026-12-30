@@ -30,7 +30,7 @@ glossary:
 
 手掌裂隙一路往上，常會越來越窄，最後只剩手指塞得進去。很多人在這裡第一次覺得裂隙很可怕：要把身上最細的手指插進岩縫、扭一下，再把整個人的重量掛上去。
 
-這篇是[裂隙攀登技術系列](/posts/climbing/2026-10-26-crack-climbing-size-map)的第 3 篇。擠塞的共通原則在[〈裂隙怎麼爬〉](/posts/climbing/2026-10-18-crack-climbing-technique)，塞手的基本功在[〈手掌裂隙〉](/posts/climbing/2026-10-26-hand-jams)講過，腳塞在第 2 篇[〈腳塞〉](/posts/climbing/2026-10-27-foot-jams)。這篇講手指寬的裂隙。先分寬度，再講拇指朝下怎麼塞、什麼時候換方向、怎麼找讓指節卡住的地方；後半講 pin scar、腳放哪裡，以及什麼時候不塞、改 layback。手指會晃、手掌又進不去的薄手和 ring lock，留給第 4 篇（撰寫中）。
+這篇是[裂隙攀登技術系列](/posts/climbing/2026-10-26-crack-climbing-size-map)的第 3 篇。擠塞的共通原則在[〈裂隙怎麼爬〉](/posts/climbing/2026-10-18-crack-climbing-technique)，塞手的基本功在[〈手掌裂隙〉](/posts/climbing/2026-10-26-hand-jams)講過，腳塞在第 2 篇[〈腳塞〉](/posts/climbing/2026-10-27-foot-jams)。這篇講手指寬的裂隙。先分寬度，再講拇指朝下怎麼塞、什麼時候換方向、怎麼找讓指節卡住的地方；後半講 pin scar、腳放哪裡，以及什麼時候不塞、改 layback。手指會晃、手掌又進不去的薄手和 ring lock，見第 4 篇[〈薄手與 ring lock〉](/posts/climbing/2026-12-30-off-fingers-ring-lock)。
 
 讀完這篇，你應該能看一條指縫，判斷它是三種寬度裡的哪一種，然後選對塞法。
 
@@ -269,7 +269,7 @@ pin scar 往外張又淺，cam 不好放，〈Serenity Crack〉第 1 段就有�
 
 ## 下一步
 
-指縫再寬一點，手指會晃、手掌又進不去，就是薄手。下一篇講 ring lock 和拇指的塞法，也是很多人覺得最難的尺寸（撰寫中）。手掌的塞法回到[〈手掌裂隙〉](/posts/climbing/2026-10-26-hand-jams)，其他尺寸看[系列總覽](/posts/climbing/2026-10-26-crack-climbing-size-map)。
+指縫再寬一點，手指會晃、手掌又進不去，就是薄手。下一篇[〈薄手與 ring lock〉](/posts/climbing/2026-12-30-off-fingers-ring-lock)講 ring lock 和拇指的塞法，也是很多人覺得最難的尺寸。手掌的塞法回到[〈手掌裂隙〉](/posts/climbing/2026-10-26-hand-jams)，其他尺寸看[系列總覽](/posts/climbing/2026-10-26-crack-climbing-size-map)。
 
 ## 參考資料
 
@@ -307,3 +307,7 @@ pin scar 往外張又淺，cam 不好放，〈Serenity Crack〉第 1 段就有�
 - [仙人峰｜韓國岩場](/posts/climbing/2026-10-21-korea-crag-seoninbong)
 - [傳攀保護怎麼放：岩楔、活動岩楔與好放置的三個條件](/posts/climbing/2026-10-17-trad-protection-nuts-cams)
 - [活動岩楔（cam）怎麼選](/posts/climbing/2026-10-24-climbing-cams)
+
+## 更新紀錄
+
+- 2026-12-30：第 4 篇〈薄手與 ring lock〉上線，補上導言與「下一步」連結。

@@ -580,6 +580,35 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
 - **何時用**：內容由 AI 生成時一律在區塊內標明來源與「AI 生成」。不要把這些區塊寫進文章 Markdown。
 - **CSS**：各元件自己的 `<style>`；快捷按鈕在 `PostLectureAudioJump.astro`、`PostListeningJump.astro`、`PostReviewJump.astro`。
 
+### 4.27 後台 Pattern 元件（`src/components/admin/`）
+
+後台共用的八個 Pattern 元件集中展示在 `/design/`（`src/pages/design/index.astro`）；不需 hydrate 的頁面用 Astro 版（樣式在 `src/styles/admin-tokens.css` 與 `src/styles/ui-recipes.css`），互動島用 React 版搭配 `src/components/ui/`（shadcn/ui）與 token。
+
+- **面板 `AdminPanel.astro`**（`admin-tokens.css:61–135`）：
+  - **長相**：1px `--border`、`--corner-md`、`--bg-card` 底、`--shadow-hairline`、`--space-4` 內距；上方 `.admin-panel-header` 左側放選填 `eyebrow`（`--fs-xs` 全大寫等寬）、`title`（`--fs-md` 粗體）與 `description`（`--text-secondary`），右側 `slot="actions"` 放按鈕群組（≤640px 自動拉伸）。`flush` 設 `true` 時改由內層元件（如 `AdminTable`）貼邊並加上 `overflow: hidden`。
+  - **何時用／不用**：後台各頁的獨立功能區段或表格外框；不要在格狀版面內再手動加垂直外距（`.admin-grid > .admin-panel` 已歸零由 `gap` 控制）。
+- **資料表格 `AdminTable.astro`**（`admin-tokens.css:497–550`、元件 `<style is:global>`）：
+  - **長相**：外層 `.admin-table-wrap` 負責橫向捲動，預設 `minWidth="760px"`；表頭 `--bg-subtle` 底、`--text-secondary` `--fs-xs` 粗體，列 hover 淡底。`flush` 配合 `AdminPanel flush` 使用。≤640px 自動切換成卡片清單（inline script + `MutationObserver` 把 `thead th` 寫進各格 `data-label`，動態載入的列也會生效）。
+  - **何時用／不用**：結構化列表（session、routine、紀錄）；欄位少於 3 欄且純展示鍵值時改用單純定義清單或 `AdminMetric`。
+- **表單欄位 `AdminField.astro`**（`admin-tokens.css:255–270`）：
+  - **長相**：`<label class="admin-field">` 包一層 grid（`gap: 0.32rem`），上方 `label`（`--text-secondary`、`--fs-xs` 粗體）＋下方 slot 放 `input`／`select`／`textarea`，`for` 對應控制項 `id`。
+  - **何時用／不用**：Astro 靜態或 inline-script 後台表單；複雜互動表單改用 React + `components/ui/`（如 `RoutineForm.tsx`）。
+- **按鈕 `AdminButton.astro`**（`src/components/ui/button.tsx` → `src/styles/ui-recipes.css`）：
+  - **長相**：與 React `<Button>` 共用 `buttonVariants()` 與 `ui-recipes.css`，支援 `variant="primary" | "secondary" | "ghost" | "danger"`（預設 `secondary`）與選填 `icon`（15px `Icons.astro`）；傳入 `href` 渲染為 `<a>`，否則為 `<button>`。
+  - **何時用／不用**：所有 Astro 後台頁動作；不要在頁面另寫 `.btn` 覆寫樣式，新外觀統一加進 `ui-recipes.css` 與 `buttonVariants()`。
+- **狀態徽章 `AdminBadge.astro`**（`admin-tokens.css:620–685`）：
+  - **長相**：`.status-pill`，`--corner-sm`、`--fs-xs` 粗體、最小高度 24px；`tone="neutral" | "success" | "warning" | "danger" | "info"`（預設 `neutral`）。四種狀態色只在對應狀態啟用，平時維持中性灰。
+  - **何時用／不用**：呈現任務／發佈／連線狀態；不要拿來當裝飾標籤。
+- **指標卡 `AdminMetric.astro`**（`admin-tokens.css:457–495`）：
+  - **長相**：1px `--border`、`--corner-md`、`--bg-card` 底；上方大數字 `--fs-h2` 粗體（`--text-primary`），下方標籤 `--fs-xs`（`--text-secondary`）；常排在 `.admin-metric-strip`（四欄 grid）內。
+  - **何時用／不用**：頁面或面板頂端的 2–4 個核心 KPI；不要塞長句說明。
+- **空／載入／錯誤狀態 `AdminState.astro`**（`admin-tokens.css:688–706`）：
+  - **長相**：`<p class="admin-state">` 搭配 `tone="empty" | "loading" | "error"`（預設 `empty`），`empty`／`loading` 用 `--text-secondary`，`error` 用 `--danger`；支援 `hidden` 供頁面腳本切換顯示。
+  - **何時用／不用**：列表無資料、初始載入中、請求失敗時的明確回饋；不要用瀏覽器 `alert()` 取代頁面狀態。
+- **共用表單對話框 `RoutineForm.tsx`（React）**（詳見 §7）：
+  - **長相**：`RoutineFormFields` 管欄位、`RoutineFormDialog` 包進 `ui/dialog`，次要設定收進 `ui/collapsible` 與 `ui/tabs`，送出錯誤以對話框內 `role="alert"` 呈現，時間欄位以台北時間顯示、存檔轉 UTC。
+  - **何時用／不用**：同一資源同時有「新增」與「編輯」入口時共用同一份欄位元件，避免兩邊驗證與欄位漂移。
+
 ## 5. 已知不一致與待辦
 
 2026-11-19 分兩輪修了大部分；本節先簡列已解決的，再列還沒解決的。
@@ -620,6 +649,10 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
 - **深色模式品牌色階不是綠色**：深色 `--brand-*` 整組改成綠色系（tokens.css:142–147），名稱與色相對得上了。
 - **emoji**：介面與渲染後的文章不再出現 emoji，改由 koboyo 圖示、文字或移除（原則 10、§4.24）。
 
+第四輪（2026-12-30）：
+
+- **後台元件規格補進 §4**：將 `/design/` 展示的八個後台 Pattern 元件（`AdminPanel`、`AdminTable`、`AdminField`、`AdminButton`、`AdminBadge`、`AdminMetric`、`AdminState`、`RoutineForm`）的長相、何時用／不用與 CSS 位置補寫為 §4.27。
+
 ### 5.2 還沒解決
 
 依影響排序。
@@ -632,8 +665,7 @@ tokens.css 提供圖表的原始色，`diagram.css` 再衍生成作者用的 `--
    - 文章頁：Mermaid 與 YouTube 的上下 1.5rem 與 YouTube 圖說 0.875rem 跟 token 同值卻沒有改用（Post:1395、1414、1489）；§3.1 列出的字級。
    - 這些要嘛新增級距、要嘛改外觀對齊，需要設計決定，不是機械替換。
 5. **導覽列與 About 頁只部分 token 化**：導覽列與頁首（Layout:241–380）仍多是字面值（例如 skip link 4px 圓角 Layout:189、nav 字級 0.8／0.78／0.7rem）；About 頁（Layout:761–1543）有 10／6／2／14px 圓角（Layout:908、1059、1119、1193、1226）與大量字面值字級、間距。
-6. **後台元件規格還沒寫進 §4**：後台顏色已統一到 tokens.css（§7），但面板、表格、表單、狀態的長相與何時用只有 `/design/` 的範例，還沒有逐一寫成 §4 那樣的規格。
-8. **flow builder 節點分類色**：`src/components/admin/console/flow-builder/step-fields.ts` 與 `FlowEditor.tsx` 的 `STEP_COLORS` 是 9 色分類色盤，仍是字面值；圖表色盤 `--diagram-s1`～`s5` 只有 5 色，要不要擴充成共用的分類色 token 還沒決定。
+6. **flow builder 節點分類色**：`src/components/admin/console/flow-builder/step-fields.ts` 與 `FlowEditor.tsx` 的 `STEP_COLORS` 是 9 色分類色盤，仍是字面值；圖表色盤 `--diagram-s1`～`s5` 只有 5 色，要不要擴充成共用的分類色 token 還沒決定。
 
 ---
 

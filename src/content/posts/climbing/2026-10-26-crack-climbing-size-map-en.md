@@ -159,7 +159,7 @@ The series starts with hand cracks, the most secure and easiest to learn, and wo
 | 1 | [Hand cracks](/posts/climbing/2026-10-26-hand-jams-en) | How do I get a hand jam to hold my body weight? |
 | 2 | [Foot jams](/posts/climbing/2026-10-27-foot-jams-en) | How do I place my feet, how deep, and how do I make it hurt less? |
 | 3 | [Finger cracks](/posts/climbing/2026-10-27-finger-cracks-en) | How do thumb-down finger locks and pin scars work? |
-| 4 | Off-fingers and ring locks (in progress) | What do I do when fingers rattle and a hand won't fit? |
+| 4 | [Off-fingers and ring locks](/posts/climbing/2026-12-30-off-fingers-ring-lock-en) | What do I do when fingers rattle and a hand won't fit? |
 | 5 | Fist cracks (in progress) | How do I jam a fist so it doesn't rotate? |
 | 6 | Offwidths (in progress) | When do I use arm bars, chicken wings and stacks? |
 | 7 | Squeezes and chimneys (in progress) | Once I'm inside, how do I move up? |
@@ -252,4 +252,5 @@ Start with [hand cracks](/posts/climbing/2026-10-26-hand-jams-en). It's the size
 
 ## Update Log
 
+- 2026-12-30: Off-fingers and ring locks is published; added link in the series table.
 - 2026-10-27: Foot jams and Finger cracks are published; the series table, the size table and the "at a minimum" line now link to them.

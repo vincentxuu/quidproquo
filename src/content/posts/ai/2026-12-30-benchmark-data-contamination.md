@@ -202,7 +202,7 @@ LiveBench 的做法很務實：題目取自近期競賽、新聞與新論文，�
 
 判準：回答「不會」，並講出「題目本身仍會外流」或「使用者會改跑公開驗證集」其中一點就算過關。若原本覺得藏起答案就安全了，回頭再看一眼 C-Eval 與隱藏標籤那一節。
 
-下一篇〈飽和：考卷太簡單了〉看另一種讓分數失效的機制。就算題目沒被看過、誤差也夠小，為什麼前沿模型都考到 90 分以上後，這份考卷就失去鑑別力了？
+下一篇[〈飽和：考卷太簡單了〉](/posts/ai/2026-12-30-benchmark-saturation)看另一種讓分數失效的機制。就算題目沒被看過、誤差也夠小，為什麼前沿模型都考到 90 分以上後，這份考卷就失去鑑別力了？
 
 ## 參考資料
 
@@ -216,4 +216,8 @@ LiveBench 的做法很務實：題目取自近期競賽、新聞與新論文，�
 - [LiveBench: A Challenging, Contamination-Limited LLM Benchmark（White et al., ICLR 2025）](https://arxiv.org/abs/2406.19314)、[LiveBench 官方 changelog](https://github.com/LiveBench/LiveBench/blob/main/changelog.md) 與 [LiveBench 2.0 網站](https://livebench.ai/)：定期換題機制與舊程式題污染紀錄
 - [Why SWE-bench Verified no longer measures frontier coding capabilities（OpenAI, 2026-02）](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/)：前沿模型背出題幹與標準修法的實例
 - [Towards Detecting Data Contamination in LLMs（Samuel et al., COLING 2025）](https://aclanthology.org/2025.coling-main.338/) 與 [Membership Inference Attacks on LLMs（Fu et al., NAACL Findings 2025）](https://aclanthology.org/2025.findings-naacl.291/)：偵測法不一致與 MIA 接近亂猜的獨立佐證
-- 站內：[一個分數的誤差有多大](/posts/ai/2026-12-30-benchmark-score-error-bars)、[拆開一個 benchmark](/posts/ai/2026-11-24-benchmark-anatomy)、[認識 benchmark 總覽](/posts/ai/2026-11-24-understanding-benchmarks-overview)
+- 站內：[一個分數的誤差有多大](/posts/ai/2026-12-30-benchmark-score-error-bars)、[飽和：考卷太簡單了](/posts/ai/2026-12-30-benchmark-saturation)、[拆開一個 benchmark](/posts/ai/2026-11-24-benchmark-anatomy)、[認識 benchmark 總覽](/posts/ai/2026-11-24-understanding-benchmarks-overview)
+
+## 更新紀錄
+
+- 2026-12-30：補上第 4 篇〈飽和：考卷太簡單了〉連結。

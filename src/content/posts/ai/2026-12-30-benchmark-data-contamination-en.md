@@ -200,7 +200,7 @@ Answer: No. First, the test questions themselves can still leak into training co
 
 Criterion: answering "no" and naming either question leakage or fallback to the public validation split is enough. If hiding answers initially sounded foolproof, revisit the C-Eval and hidden-labels section above.
 
-Next, Part 4, "Saturation: the exam is too easy," examines a second way scores stop working: even with zero contamination and tiny error bars, why does a benchmark lose its signal once frontier models all clear 90%?
+Next, Part 4, [Saturation: When the Exam Gets Too Easy](/posts/ai/2026-12-30-benchmark-saturation-en), examines a second way scores stop working: even with zero contamination and tiny error bars, why does a benchmark lose its signal once frontier models all clear 90%?
 
 ## References
 
@@ -214,4 +214,8 @@ Next, Part 4, "Saturation: the exam is too easy," examines a second way scores s
 - [LiveBench: A Challenging, Contamination-Limited LLM Benchmark (White et al., ICLR 2025)](https://arxiv.org/abs/2406.19314), [LiveBench official changelog](https://github.com/LiveBench/LiveBench/blob/main/changelog.md), and [LiveBench 2.0 site](https://livebench.ai/)
 - [Why SWE-bench Verified no longer measures frontier coding capabilities (OpenAI, 2026-02)](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/)
 - [Towards Detecting Data Contamination in LLMs (Samuel et al., COLING 2025)](https://aclanthology.org/2025.coling-main.338/) and [Membership Inference Attacks on LLMs (Fu et al., NAACL Findings 2025)](https://aclanthology.org/2025.findings-naacl.291/)
-- On this site: [How Big Is the Error on a Benchmark Score?](/posts/ai/2026-12-30-benchmark-score-error-bars-en), [Taking a benchmark apart](/posts/ai/2026-11-24-benchmark-anatomy-en), [Understanding AI Benchmarks overview](/posts/ai/2026-11-24-understanding-benchmarks-overview-en)
+- On this site: [How Big Is the Error on a Benchmark Score?](/posts/ai/2026-12-30-benchmark-score-error-bars-en), [Saturation: When the Exam Gets Too Easy](/posts/ai/2026-12-30-benchmark-saturation-en), [Taking a benchmark apart](/posts/ai/2026-11-24-benchmark-anatomy-en), [Understanding AI Benchmarks overview](/posts/ai/2026-11-24-understanding-benchmarks-overview-en)
+
+## Changelog
+
+- 2026-12-30: Added link to Part 4, "Saturation: When the Exam Gets Too Easy".
