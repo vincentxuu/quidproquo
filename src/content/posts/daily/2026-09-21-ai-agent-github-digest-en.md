@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-21"
 date: 2026-09-21
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-memory, computer-use-agent, mcp-server]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 37
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-21-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending list points to a fairly consistent division of labor: general-purpose agent platforms (openclaw/openclaw) keep racking up stars, but the cost of that growth is surfacing in today's new release too — failed upgrades, lost sessions, memory leaks. Meanwhile three narrower components are each going deep on one thing: OpenViking pulls "memory" out into its own context database, cua's CUA-S1 hands off small decisions like "check this box or skip it" to a 2.8MB specialist model, and pydantic-ai has written the same idea into its core API. General-purpose agents look increasingly like coordinators rather than do-everything black boxes.
 
 ## Trending Repos
 
-### openclaw/openclaw ⭐ 390,153
+### openclaw/openclaw ★ 390,153
 
 [GitHub](https://github.com/openclaw/openclaw)　·　TypeScript　·　Custom license (not a standard OSS license — read the terms before commercial use)
 
@@ -28,7 +31,7 @@ Today's trending list points to a fairly consistent division of labor: general-p
 
 ---
 
-### volcengine/OpenViking ⭐ 38,184
+### volcengine/OpenViking ★ 38,184
 
 [GitHub](https://github.com/volcengine/OpenViking)　·　Python　·　AGPL-3.0
 
@@ -39,7 +42,7 @@ Today's trending list points to a fairly consistent division of labor: general-p
 
 ---
 
-### trycua/cua ⭐ 25,049
+### trycua/cua ★ 25,049
 
 [GitHub](https://github.com/trycua/cua)　·　Mostly driver code, multiple languages　·　MIT
 
@@ -50,7 +53,7 @@ Today's trending list points to a fairly consistent division of labor: general-p
 
 ---
 
-### INSANE0777/Awwards-mcp ⭐ 39
+### INSANE0777/Awwards-mcp ★ 39
 
 [GitHub](https://github.com/INSANE0777/Awwards-mcp)　·　TypeScript　·　MIT
 

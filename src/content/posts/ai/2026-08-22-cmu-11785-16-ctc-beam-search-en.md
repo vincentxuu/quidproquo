@@ -14,11 +14,16 @@ series:
   order: 16
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-cmu-11785-16-ctc-beam-search)
+> :globe: [中文版](/posts/ai/2026-08-22-cmu-11785-16-ctc-beam-search)
 
 **Video status: Videos included; playback has not been rechecked individually.** [Source details](#course-video-sources)
 
 This article covers CMU 11-785 Spring 2026 **Lecture 16: CTC Blanks and Beam Search**. Its primary evidence is the [official slide deck](https://deeplearning.cs.cmu.edu/S26/documents/slides/lec16.recurrent.pdf) and [official YouTube recording](https://youtu.be/slHIssLlgZ8). It reconstructs only what those materials support and does not invent classroom dialogue or unpublished remarks.
+
+```youtube
+url: https://www.youtube.com/watch?v=slHIssLlgZ8
+title: Lecture 16 official YouTube recording
+```
 
 ## What this lecture addresses
 
@@ -51,11 +56,6 @@ Close the slides and write the lecture's input, output, objective, and one failu
 ## Course video sources
 
 Recording links have been checked against the official course page for the edition used by this article.
-
-```youtube
-url: https://www.youtube.com/watch?v=slHIssLlgZ8
-title: Lecture 16 official YouTube recording
-```
 
 Original videos: [Lecture 16 official YouTube recording](https://www.youtube.com/watch?v=slHIssLlgZ8)
 

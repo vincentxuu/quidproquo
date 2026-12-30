@@ -22,7 +22,7 @@ glossary:
     context: "MIT 6.S184 講義 §6.2.2 訓練 VAE 時使用。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-6s184-lecture-04-latent-spaces-architectures-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-6s184-lecture-04-latent-spaces-architectures-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -38,6 +38,11 @@ glossary:
 2. **空間太大。** 講義算給你看：1024×1024×3 大約是 300 萬維，影片還要再乘上幀數。
 
 第 4 講就是分別解這兩題。講義 §6 的順序是先講架構、再講 latent space，Slides 4 則是反過來先講 latent space（Section 6）、再講架構（Section 7）。本文照講義順序。
+
+```youtube
+url: https://www.youtube.com/watch?v=g0MB1CCBmsI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)
+```
 
 ## 第一題：網路要怎麼吃三種輸入
 
@@ -278,11 +283,6 @@ Slides 4 另外寫 SD3 的資料集是 LAION，這一點講義沒有寫。講義
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=g0MB1CCBmsI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)
-```
 
 原始影片：[MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)](https://www.youtube.com/watch?v=g0MB1CCBmsI)
 

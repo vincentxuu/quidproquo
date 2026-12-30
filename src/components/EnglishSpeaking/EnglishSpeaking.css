@@ -4,7 +4,7 @@
 .es-app .es-audio{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 12px;font-size:.85rem}.es-audio svg{flex-shrink:0}
 
 .es-evidence { font-size: .9rem; line-height: 1.7; margin: 1.25rem 0; }
-.es-evidence details { border-top: 1px solid var(--border, #293342); padding-top: .75rem; }
+.es-evidence details { border-top: 1px solid var(--border); padding-top: .75rem; }
 .es-evidence summary { cursor: pointer; }
 .es-evidence a, .es-evidence a:visited { color: var(--text-secondary); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .es-evidence a:hover { color: var(--text-primary); }

@@ -23,7 +23,7 @@ glossary:
     context: "HW3 的 BearTensor 把它存在 adjoint 欄位。"
 ---
 
-> 🌏 [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-17-18-neural-networks-backprop-en)
+> :globe: [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-17-18-neural-networks-backprop-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -32,6 +32,16 @@ glossary:
 這兩講卡在期中考（3/17）之後、春假前後。前半學期你已經學過線性回歸、logistic regression、梯度下降和 Adam（見[本系列 order 8](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-13-15-gradient-descent-optimizers)）；這裡要回答的是：模型換成「很多層函數疊起來」之後，還能不能用同一套方法訓練？答案是可以，靠的就是反向傳播。它是整門課的認知高峰，所以本篇照「場景 → 直覺 → 機制 → 連回模型 → 想深入」五層來寫。
 
 官方指定閱讀是 Bishop《[Deep Learning: Foundations and Concepts](https://www.bishopbook.com/)》6.1–6.3.1（Lec 17）與第 8 章開頭到 8.1.4、8.2 開頭（Lec 18，不含 8.2.1 之後）。
+
+```youtube
+url: https://www.youtube.com/watch?v=bMJ9igfvn1M
+title: Lecture 17 錄影：Neural Networks, Why We Need Depth, Universal Approximation Theorem, Activation Functions
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=XlaV_z2knjA
+title: Lecture 18 錄影：Neural Networks, Backpropagation
+```
 
 ## 場景：線性模型連 XOR 都學不會
 
@@ -178,16 +188,6 @@ Discussion 8 只有兩題，都是證明題：
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=bMJ9igfvn1M
-title: Lecture 17 錄影：Neural Networks, Why We Need Depth, Universal Approximation Theorem, Activation Functions
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=XlaV_z2knjA
-title: Lecture 18 錄影：Neural Networks, Backpropagation
-```
 
 原始影片：[Lecture 17 錄影：Neural Networks, Why We Need Depth, Universal Approximation Theorem, Activation Functions](https://www.youtube.com/watch?v=bMJ9igfvn1M)、[Lecture 18 錄影：Neural Networks, Backpropagation](https://www.youtube.com/watch?v=XlaV_z2knjA)
 

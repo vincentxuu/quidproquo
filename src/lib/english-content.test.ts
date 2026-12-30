@@ -32,12 +32,12 @@ describe('English learning content directory', () => {
     ]) expect(englishContentContext(id)).toBeUndefined();
   });
 
-  it('keeps one thirty-four-part series while retaining useful directory sections', () => {
-    expect(englishContentEntries).toHaveLength(34);
-    expect(new Set(englishContentEntries.map(entry => entry.id)).size).toBe(34);
-    expect(englishContentEntries.map(entry => entry.order)).toEqual(Array.from({ length: 34 }, (_, i) => i));
+  it('keeps one thirty-five-part series while retaining useful directory sections', () => {
+    expect(englishContentEntries).toHaveLength(35);
+    expect(new Set(englishContentEntries.map(entry => entry.id)).size).toBe(35);
+    expect(englishContentEntries.map(entry => entry.order)).toEqual(Array.from({ length: 35 }, (_, i) => i));
     expect(englishContentEntries.filter(entry => entry.section === 'materials')).toHaveLength(15);
-    expect(englishContentEntries.filter(entry => entry.section === 'methods')).toHaveLength(3);
+    expect(englishContentEntries.filter(entry => entry.section === 'methods')).toHaveLength(4);
     expect(englishContentEntries.filter(entry => entry.section === 'courses')).toHaveLength(16);
     expect(englishContentEntries[0].id).toBe('learning/2026-10-19-english-speaking-practice-overview');
     expect(englishContentContext('learning/2026-10-08-shadowing-evidence')?.section).toBe('methods');

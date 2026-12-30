@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-12",
+  "signals": 11,
+  "referenceItems": 424,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "middle-east-ai",
+        "the-decoder",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "first).",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron",
+        "tldr-ai",
+        "opentrends"
+      ],
+      "title": "Google DeepMind 发布 AlphaFold Kinome",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron",
+        "tldr-ai",
+        "techmeme"
+      ],
+      "title": "技术与洞察 Anthropic 发布 AI 能力进步研究，作者预测 2028 年底前景",
+      "url": "https://anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI 与 Moonshot 为 ChatGPT 推出暴力风险干预措施",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "techmeme"
+      ],
+      "title": "What happens next",
+      "url": "https://www.tabs.com/webinar/see-a-live-product-demo-of-tabs?utm_source=Beehiiv&utm_medium=Sponsored+Newsletter&utm_campaign=YJ4ZPRQDHV&_bhiiv=opp_f1a79a2c-f8da-4521-9c88-7edf36d351b8_51ecd280&bhcl_id=18d75bd3-8566-4e97-8482-6584152be1ed_{{subscriber_id}}_{{email_address_id}}"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Watch for the full ownership-retention terms: the devil will be in what 'oversight' actually means in contract language.",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+      "feeds": [
+        "juya",
+        "ithome-ai"
+      ],
+      "title": "模型发布 Google 推出两款 Gemini 语音转写模型",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-decoder"
+      ],
+      "title": "Black Forest Labs 发布并开源 FLUNG 8B",
+      "url": "https://bfl.ai/research/flung"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "Google 更新 SynthID Detector，检查 C2PA 内容凭证",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "Google 推出 Search Live 实时视觉回复，现已在全球上线",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "Google 扩大 Playground 覆盖范围，支持 40 多种语言",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI 披露 GPT-6.2 Astra 冷冻电镜分析结果",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "行业动态 《时代》将 Dario Amodei 选为 2026 年度人物",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "AI 早报 2026-12-10 视频版 ： YouTube ｜ 哔哩哔哩 概览 要闻 Google 启动 Google AI Ultra 第三方编程工具接入试点",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "Google 修复 Antigravity 的 system proxy 问题",
+      "url": "https://antigravity.google/docs/changelog/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends"
+      ],
+      "title": "Midjourney 发布 V9 图像模型并更新网站",
+      "url": "https://midjourney.com/updates/version-9"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "OpenAI 发布 ChatGPT 和 Codex 查询能耗报告",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "It's called",
+      "url": "https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "Meta's Universal Brain Model gives researchers public code and four pretrained models for analyzing EEG, MEG, and fMRI brain recordings, for non-commercial use.",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Claude Explore lets you browse artifacts your colleagues shared and remix one, like a teammate's task tracker, into your own version (beta on web and desktop).",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Hugging Face",
+      "url": "https://huggingface.co/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=watch-aws-installs-an-ai-chip-every-14-seconds"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "See the examples.",
+      "url": "https://huggingface.co/blog/hf-torchneuron?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=watch-aws-installs-an-ai-chip-every-14-seconds"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "tldr-ai"
+      ],
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Google engineer resigns over 'reckless pace of AI development'",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a \"comparable\" (Katie Roof/Business Insider)",
+      "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)",
+      "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy (Reuters)",
+      "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico)",
+      "url": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios)",
+      "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "The father of Claude is involved in a 'book theft' scandal, while Kodak wants to leave a 'draft' of human civilization",
+      "url": "https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Dario Amodei aims to eliminate open-weight models",
+      "url": "https://www.solidot.org/story?sid=86148"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "A Critical Windows Vulnerability Is Being Exploited on a Large Scale",
+      "url": "https://www.solidot.org/story?sid=86144"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Boss's demands are harder to catch than a fighter jet, AI works at the Zhuhai Airshow, I watch planes",
+      "url": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "In the AI era, do children still need to develop reading skills?",
+      "url": "https://sspai.com/post/118462"
+    }
+  ],
+  "noHits": [
+    "sig-003",
+    "sig-004",
+    "sig-005",
+    "sig-006",
+    "sig-007",
+    "sig-008",
+    "sig-009",
+    "sig-010",
+    "sig-011"
+  ],
+  "regionItems": {
+    "china": 106,
+    "us": 110,
+    "middle-east": 6,
+    "europe": 43,
+    "india": 57,
+    "taiwan": 30,
+    "africa": 1,
+    "japan": 20,
+    "korea": 12,
+    "global": 39
+  },
+  "regionMatchedItems": {
+    "china": 5,
+    "us": 18,
+    "europe": 2,
+    "india": 5,
+    "korea": 1,
+    "global": 1
+  },
+  "regionCoveredSignals": {
+    "europe": 1,
+    "us": 1,
+    "korea": 1,
+    "global": 1,
+    "india": 1
+  }
+}

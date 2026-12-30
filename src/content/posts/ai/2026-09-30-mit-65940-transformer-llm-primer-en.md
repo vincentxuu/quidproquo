@@ -22,7 +22,7 @@ glossary:
     context: "MIT 6.5940 Lecture 12 slides, page 73."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-transformer-llm-primer)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-transformer-llm-primer)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -37,6 +37,11 @@ Up to Lecture 11, nearly every example in 6.5940 is a CNN: pruning VGG, quantizi
 This post takes only the **efficiency view**: which design choices cost memory, which cost compute, and what each later variant saves. For the full theory, the site has better starting points: [CS224N Lecture 5: from recurrence to Transformers](/posts/ai/2026-08-22-cs224n-transformers-en), [CME295 Lecture 1](/posts/ai/2026-09-29-cme295-transformer-en) and [Lecture 2](/posts/ai/2026-09-29-cme295-transformer-tricks-en), and [CS336 on architectures and hyperparameters](/posts/ai/2026-08-22-cs336-architectures-hyperparameters-en).
 
 The Lecture Plan on page 6 has four parts: Transformer basics, design variants, LLMs, and advanced topics (multimodal LLMs).
+
+```youtube
+url: https://www.youtube.com/watch?v=EV6xb4xY708
+title: EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940, Fall 2024)
+```
 
 ## Transformer basics: where the cost hides
 
@@ -167,11 +172,6 @@ Page 88 explains the capacity factor C with a small example: 6 tokens, 3 experts
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=EV6xb4xY708
-title: EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=EV6xb4xY708)
 

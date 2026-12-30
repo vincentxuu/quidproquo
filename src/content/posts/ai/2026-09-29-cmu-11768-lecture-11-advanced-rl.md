@@ -30,7 +30,7 @@ glossary:
     context: "本講最後一段：它讓學生在自己會犯錯的地方拿到老師的密集指導。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-lecture-11-advanced-rl-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-lecture-11-advanced-rl-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -41,6 +41,11 @@ glossary:
 第 9 講 Fried 用猜數字把 REINFORCE、baseline、GRPO 推了一遍，但刻意把三件事留到這一講：importance ratio、clipping、參考模型的 KL 項（中間的第 10 講是 deep research agents 的客座課，跟 RL 無關）。投影片開頭的路線圖把這一講放在中間：前面的 RL 基礎是「reward → advantage → policy gradient」，這一講要處理四件事——**有用的回饋、少一點等待、穩定的更新、可靠的獎勵**，最後加上「向老師學」；下一講（第 12 講，助教 Apurva Gandhi）才談記憶體、平行化與大規模執行。
 
 這一講塞了五個以上的演算法，還有 reward hacking 和蒸餾。我的處理方式是：演算法收進一張對照表，reward hacking 單獨成一節，蒸餾放折疊區。
+
+```youtube
+url: https://www.youtube.com/watch?v=jKx7_fOZRzg
+title: CMU AI Agents 2026: 11. Advanced RL Algorithms
+```
 
 ## 範例：修一個 retry 設定的 bug
 
@@ -359,11 +364,6 @@ $$L_{\text{OPD}} = \mathbb{E}_{h \sim d_\mu}\big[D_{\text{KL}}(\pi_\theta(\cdot 
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 11 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，標題與講次對應本課程。本篇內文依投影片撰寫，尚未依錄影內容核對或補充。
-
-```youtube
-url: https://www.youtube.com/watch?v=jKx7_fOZRzg
-title: CMU AI Agents 2026: 11. Advanced RL Algorithms
-```
 
 原始影片：[CMU AI Agents 2026: 11. Advanced RL Algorithms](https://www.youtube.com/watch?v=jKx7_fOZRzg)
 

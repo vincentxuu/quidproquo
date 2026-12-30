@@ -25,7 +25,7 @@ glossary:
     context: "The ADL slides say BERT masks 15% of tokens: too few makes training expensive, too many leaves too little context."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-adl2025-bert-family)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-adl2025-bert-family)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -40,6 +40,16 @@ Official materials:
 5.1 and 5.2 are recordings uploaded in October 2023 and have no captions, so this guide works from transcripts made from their audio. The lectures are in Mandarin. Examples marked "made up for this post" are not from the lecture.
 
 After reading you should be able to do four things: run BPE merges by hand on a small corpus and use the merge rules to split an unseen word; say what static word vectors cannot handle and how ELMo and BERT each address it; draw what BERT's input looks like in pre-training and what each of its two objectives predicts; and tell fine-tuning apart from using only the vectors.
+
+```youtube
+url: https://www.youtube.com/watch?v=NrT5kmnTFCk
+title: ADL 5.1: BPE (Byte-Pair Encoding) Tokenization
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=pSQM-HNHA64
+title: 5.2 BERT
+```
 
 ## First half: tokenization and BPE
 
@@ -337,16 +347,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-adl2025-course-ove
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=NrT5kmnTFCk
-title: ADL 5.1: BPE (Byte-Pair Encoding) Tokenization
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=pSQM-HNHA64
-title: 5.2 BERT
-```
 
 Original videos: [ADL 5.1: BPE (Byte-Pair Encoding) Tokenization](https://www.youtube.com/watch?v=NrT5kmnTFCk), [5.2 BERT](https://www.youtube.com/watch?v=pSQM-HNHA64), [5.3 BERT Variants](https://www.youtube.com/watch?v=sqldA6AgV7s), [5.4 XLNet](https://www.youtube.com/watch?v=Q-bIzFhVweA), [5.5 RoBERTa & SpanBERT](https://www.youtube.com/watch?v=u6USoD6mRR4), [5.6 Multilingual BERT & XLM](https://www.youtube.com/watch?v=NAFu7xQKbRE)
 

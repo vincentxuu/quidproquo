@@ -13,7 +13,7 @@ tldr: "人類任務時長、成品品質與引用支持率回答不同問題；�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-11-stanford-cs329a-lecture-17-long-horizon-evaluation-en)
+> :globe: [English version](/posts/ai/2026-10-11-stanford-cs329a-lecture-17-long-horizon-evaluation-en)
 
 **影片狀態：已附影片。** 官方錄影文字轉錄已取得；字幕類型、原音回聽與跟讀播放器尚待核對。
 
@@ -22,6 +22,12 @@ draft: false
 本文以官方當堂閱讀 [Measuring AI Ability to Complete Long Tasks](https://arxiv.org/html/2503.14499)、[GDPval](https://arxiv.org/html/2510.04374) 與 [DeepScholar-Bench](https://arxiv.org/html/2508.20033) 為底本，並對照當堂錄影文字轉錄。適合已做過工具型 agent、想知道應該用什麼證據驗收的人。讀完要能替一個長任務寫出成功條件，分開檢查執行與結果。
 
 需要先補先備概念，可先讀[搜尋與深度研究](/posts/ai/2026-10-11-stanford-cs329a-lecture-08-search-deep-research)。
+
+```youtube
+url: https://www.youtube.com/watch?v=8JAqLnTaZu4
+title: Stanford CS329A — Lecture 17
+captions: en
+```
 
 ## 任務時間，先說清楚是誰的時間
 
@@ -66,12 +72,6 @@ DeepScholar-Bench 評估研究綜合，區分知識整合、檢索品質與可�
 ## 課程影片來源
 
 [Stanford Online — Part 8](https://www.youtube.com/watch?v=8JAqLnTaZu4)
-
-```youtube
-url: https://www.youtube.com/watch?v=8JAqLnTaZu4
-title: Stanford CS329A — Lecture 17
-captions: en
-```
 
 ## 參考資料
 

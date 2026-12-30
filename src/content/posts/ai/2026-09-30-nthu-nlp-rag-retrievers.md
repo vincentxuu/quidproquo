@@ -1,5 +1,5 @@
 ---
-title: "清大高宏宇 NLP 導讀：RAG（上）——幻覺與檢索器，從 BM25 到 DPR、GTR｜清大高宏宇 自然語言處理 主題單元"
+title: "RAG（上）——幻覺與檢索器，從 BM25 到 DPR、GTR｜清大高宏宇 自然語言處理 主題單元"
 date: 2026-09-30
 category: ai
 type: guide
@@ -25,7 +25,7 @@ glossary:
     context: "投影片說它在語意相似度任務上贏過 Sentence-BERT。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -36,6 +36,16 @@ glossary:
 上一篇講的是怎麼用少量參數把新知識「調進」模型。這篇換一條路：不改模型，改成在回答前先把相關資料找出來塞給它。
 
 這篇回答一個問題：**LLM 會編答案，要怎麼先「找對資料」？稀疏向量和稠密向量各有什麼長處？**
+
+```youtube
+url: https://www.youtube.com/watch?v=VHkMHSkJ4I4
+title: Week 10 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=SMVvvbXLYg4
+title: Week 10 Thu.
+```
 
 ## 幻覺與兩條緩解路線
 
@@ -185,16 +195,6 @@ GTR 分兩階段訓練：
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=VHkMHSkJ4I4
-title: Week 10 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=SMVvvbXLYg4
-title: Week 10 Thu.
-```
 
 原始影片：[Week 10 Tue.](https://www.youtube.com/watch?v=VHkMHSkJ4I4)、[Week 10 Thu.](https://www.youtube.com/watch?v=SMVvvbXLYg4)
 

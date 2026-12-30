@@ -12,6 +12,8 @@ series:
   order: 29
 ---
 
+> :globe: [English version](/posts/daily/2026-09-11-funding-clay-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

@@ -15,7 +15,7 @@
 | 總文章數 | 284 篇 |
 | 斷連結數 | 0 個（`pnpm check:references` 已通過） |
 | 草稿數 | 17 篇 |
-| 缺 `type` 欄位 | 15 篇（約 5%） |
+| 缺 `type` 欄位 | 0 篇（2026-12-06 回填 726 篇並改必填） |
 | 缺 `series` 欄位 | 242 篇（約 85%） |
 | 缺 `tldr` | 0 篇 |
 | Tag 不一致 | 0（`ai-agents` 已清空，現為 `ai-agent` 37 篇） |
@@ -57,13 +57,10 @@
 
 ### 內容補強（依賴順序，不可跳步）
 
-- [ ] **撰寫批次回填腳本 + 人工抽樣規則 + 失敗回滾方案**（前置步驟，缺此步驟直接改 schema 會讓 build 炸）
-  - 回滾機制需明確：git revert（純 frontmatter 修改）或 D1 snapshot restore（若已 sync 進 DB）
-  - 抽樣規則：至少抽查 10% 文章（約 20 篇）人工確認分類正確
-- [ ] **補上 15 篇缺失的 `type` 欄位**（批次腳本或 LLM 自動分類，人工 review）
-  - **前置依賴**：tag 統一完成後再跑，避免分類結果基於不一致 tag
+- [x] **撰寫批次回填腳本 + 人工抽樣規則 + 失敗回滾方案**（前置步驟，缺此步驟直接改 schema 會讓 build 炸）— 2026-12-06：`scripts/backfill-types.mjs` 修正分類邏輯，抽樣 10%（77 篇）逐篇核過；回滾用 git revert（純 frontmatter 修改）
+- [x] **補上缺失的 `type` 欄位** — 2026-12-06：實為 726 篇（非 15 篇），回填為 digest 650／deep-dive 48／guide 20／project 8
 - [x] **補上缺失的 `tldr`**（目前缺口已清為 0）
-- [ ] **backfill 驗證通過後**，再將 `src/content.config.ts` 中 `type` 改為 required
+- [x] **backfill 驗證通過後**，再將 `src/content.config.ts` 中 `type` 改為 required — 2026-12-06：styleguide.md 補 type，`pnpm verify` 全綠
 
 ### 網站技術
 

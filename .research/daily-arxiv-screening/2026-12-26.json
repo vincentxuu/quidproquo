@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-26",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/new and cs.MA/new announcement batch Friday 2026-12-25 (cs.AI 119 entries: first ~49 titles screened; cs.MA 6 entries all listed; cs.CL not read)",
+    "layerB": [
+      "not run: Groundlane needs sign-in, HF Daily/Semantic Scholar not queried"
+    ],
+    "layerC": "not run in depth; no watch entries re-entered"
+  },
+  "generatedAt": "2026-12-25T19:30:00Z",
+  "toolDegradation": "groundlane auth required; Exa 402 no credits; used built-in WebFetch for arXiv listing and html",
+  "candidates": [
+    {
+      "arxivId": "2612.40708",
+      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "selected",
+      "reason": "selected: 720-instance two-stage benchmark; explicit access ban cuts OSR 17.3%->0.8%; conditional pass (appendix truncated, no unblocked control)",
+      "venue": "arXiv preprint",
+      "institution": "CAS IIE, Tsinghua",
+      "credibility": "conditional-pass",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-provided",
+      "hiddenAssumption": "unsafe behavior is caused by being blocked, not a general preference (no unblocked control)",
+      "hiddenAssumptionImpact": "absolute rates may be general baseline; ban effect still holds",
+      "presentation": "clear",
+      "todayImportance": "high"
+    },
+    {
+      "arxivId": "2612.40969",
+      "title": "A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "selected",
+      "reason": "selected: pairs cost with accuracy and source audit; no detectable gain from consensus/review at 2.2-4.5x cost; open harness",
+      "venue": "arXiv preprint",
+      "institution": "UCLA, AWS",
+      "credibility": "pass",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "full-artifacts",
+      "hiddenAssumption": "MMLU-Pro multiple choice without tools represents agent workloads",
+      "hiddenAssumptionImpact": "tool-using or long-horizon tasks may show gains; cost finding still stands",
+      "presentation": "clear",
+      "todayImportance": "medium"
+    },
+    {
+      "arxivId": "2612.40453",
+      "title": "Titrate: Evaluating LLM agents with fewer executions",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "selected",
+      "reason": "selected: calibrated stopping rule gives error budget over six benchmarks and six baselines; code and matrices public",
+      "venue": "arXiv preprint",
+      "institution": "SMU, SJTU, Alberta",
+      "credibility": "pass",
+      "evidenceMaturity": "fairly-complete",
+      "reproducibility": "full-artifacts",
+      "hiddenAssumption": "historical agents represent the new agent",
+      "hiddenAssumptionImpact": "coverage drops for newest/strongest agents (shown 85% on later submissions); method still useful with randomization",
+      "presentation": "clear",
+      "todayImportance": "medium"
+    },
+    {
+      "arxivId": "2612.40487",
+      "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "rejected",
+      "reason": "rejected: 24 synthetic worlds, 15 successes, one adapter and one rollout, no code release seen; weaker evidence than Fail or Foul and Cost Audit",
+      "rejectionCategory": "evidence-insufficient",
+      "venue": "arXiv preprint",
+      "institution": "independent",
+      "hiddenAssumption": "logged calls capture everything the agent observed",
+      "hiddenAssumptionImpact": "witness audit would miss hidden state"
+    },
+    {
+      "arxivId": "2612.39815",
+      "title": "Safe Automated Research",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "watch",
+      "reason": "watch: title relevant but only listing read, not screened in depth this round; revisit with body read",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed"
+    },
+    {
+      "arxivId": "2612.40277",
+      "title": "Improving Attacks on Agents with Adversarial Decision Support",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "watch",
+      "reason": "watch: relevant to agent security but not read beyond title; fewer practical signals than Fail or Foul",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed"
+    },
+    {
+      "arxivId": "2612.40302",
+      "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "rejected",
+      "reason": "rejected: only title read; design-style paper, weaker practical signal than selected",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.40269",
+      "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "rejected",
+      "reason": "rejected: training data method; title only read, not direct to today's themes",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.39801",
+      "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "watch",
+      "reason": "watch: cs.MA monitoring paper, abstract not read; recheck with body",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed"
+    }
+  ]
+}

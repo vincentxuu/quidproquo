@@ -19,13 +19,18 @@ series:
   order: 4
 ---
 
-> 🌏 [中文版](/posts/tech/2026-08-30-mit-67960-approximation-theory)
+> :globe: [中文版](/posts/tech/2026-08-30-mit-67960-approximation-theory)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Source**: based on **MIT 6.7960 Fall 2024 OCW** (corresponds to OCW Lec 03). Videos, slides, and assignments are all open on [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/). This lecture is taught by **Jeremy Bernstein**; optional reading includes *Deep Learning Theory Notes* (sections 2 and 5).
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=ySaoWrv3T_Q
+title: MIT 6.7960 Fall 2024 — Lec 03. Approximation Theory
+```
 
 ## The most fundamental question
 
@@ -94,11 +99,6 @@ Sweep the hidden width from 8 to 1024 and you will see the fit go from underfitt
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=ySaoWrv3T_Q
-title: MIT 6.7960 Fall 2024 — Lec 03. Approximation Theory
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 03. Approximation Theory](https://www.youtube.com/watch?v=ySaoWrv3T_Q)
 

@@ -1,5 +1,5 @@
 ---
-title: "COGS、ReCOGS 與作業三｜Stanford CS224U 主題單元"
+title: "COGS、ReCOGS 與作業三｜Stanford CS224U 作業 3"
 date: 2026-09-29
 category: ai
 type: guide
@@ -20,7 +20,7 @@ glossary:
     context: "CS224U 作業三使用的資料集。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cs224u-compositionality-recogs-hw3-en)
+> :globe: [English version](/posts/ai/2026-09-29-cs224u-compositionality-recogs-hw3-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -31,6 +31,16 @@ glossary:
 [上一篇](/posts/ai/2026-09-29-cs224u-behavioral-evaluation)的結尾留了一個問題：什麼算公平的非 IID 泛化測試？這一篇用一個具體的 benchmark 回答它。
 
 [系列總覽](/posts/ai/2026-08-21-stanford-cs224u-natural-language-understanding)已經貼過那張 COGS 成績表，重點是 structural 幾欄幾乎全是 0，本文不再重貼數字。這裡要講的是：那些 0 是怎麼來的、ReCOGS 怎麼拆解它們，以及作業三要你做什麼。
+
+```youtube
+url: https://www.youtube.com/watch?v=g5zwxUqBzN8
+title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 3: Compositionality I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=tOh-1GYaDl8
+title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 4: COGS and ReCOGS I Spring 2023
+```
 
 ## 組合性是什麼，為什麼要測它
 
@@ -192,16 +202,6 @@ Q2 用的評分函式 `recogs_exact_match` 有三條規則，notebook 各給一�
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=g5zwxUqBzN8
-title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 3: Compositionality I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=tOh-1GYaDl8
-title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 4: COGS and ReCOGS I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 3: Compositionality I Spring 2023](https://www.youtube.com/watch?v=g5zwxUqBzN8)、[Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 4: COGS and ReCOGS I Spring 2023](https://www.youtube.com/watch?v=tOh-1GYaDl8)
 

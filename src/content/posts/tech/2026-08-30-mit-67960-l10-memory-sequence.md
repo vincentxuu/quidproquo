@@ -19,13 +19,18 @@ series:
   order: 15
 ---
 
-> 🌏 [English version](/posts/tech/2026-08-30-mit-67960-l10-memory-sequence-en)
+> :globe: [English version](/posts/tech/2026-08-30-mit-67960-l10-memory-sequence-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**。影片、投影片、作業全公開於 [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/)。本講由 **Sara Beery** 授課，必讀材料為 *RNNs* 講義與 *RNN Stability Analysis / LSTMs*。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=IiHknRHA-Gk
+title: MIT 6.7960 Fall 2024 — Lec 10. Architectures: Memory
+```
 
 ## 為什麼序列需要「記憶」
 
@@ -104,11 +109,6 @@ Transformer（見 L08）的 dense self-attention 在一層內直接連接任意�
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=IiHknRHA-Gk
-title: MIT 6.7960 Fall 2024 — Lec 10. Architectures: Memory
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 10. Architectures: Memory](https://www.youtube.com/watch?v=IiHknRHA-Gk)
 

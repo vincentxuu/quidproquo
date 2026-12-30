@@ -13,7 +13,7 @@ description: "A guide to Lecture 1 of NTU Yun-Nung Chen's Applied Deep Learning,
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-adl2025-ml-dl-introduction)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-adl2025-ml-dl-introduction)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -22,6 +22,16 @@ This is Lecture 1 in [Reading NTU Yun-Nung Chen Applied Deep Learning](/posts/ai
 **Sources**: the [Introduction deck](https://www.csie.ntu.edu.tw/~miulab/f114-adl/doc/250901_Introduction.pdf) (46 pages) and three videos: [1.1 What is ML?](https://youtu.be/Nls5bHxW6i0) (16:45), [1.2 What is DL?](https://youtu.be/asuLb0lLmJY) (41:26), and [1.3 How to Apply?](https://youtu.be/oT4UQj_PXYo) (10:11). The videos are in Mandarin, and page numbers refer to the PDF. Examples marked "made up for this post" are not from the lecture.
 
 This lecture has no mathematical derivation. After reading you should be able to do three things: say why a rule-based program cannot solve certain tasks; compute the output of one neuron; and, given a task, write down its input X and output Y and tell whether it is classification or sequence prediction.
+
+```youtube
+url: https://www.youtube.com/watch?v=Nls5bHxW6i0
+title: ADL 1.1: What is ML? (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=asuLb0lLmJY
+title: ADL 1.2: What is DL? (YouTube)
+```
 
 ## AI, machine learning, and deep learning are not the same thing
 
@@ -243,16 +253,6 @@ Next: [Neural Networks and Backpropagation](/posts/ai/2026-09-30-ntu-adl2025-neu
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=Nls5bHxW6i0
-title: ADL 1.1: What is ML? (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=asuLb0lLmJY
-title: ADL 1.2: What is DL? (YouTube)
-```
 
 Original videos: [ADL 1.1: What is ML? (YouTube)](https://www.youtube.com/watch?v=Nls5bHxW6i0), [ADL 1.2: What is DL? (YouTube)](https://www.youtube.com/watch?v=asuLb0lLmJY), [ADL 1.3: How to Apply? (YouTube)](https://www.youtube.com/watch?v=oT4UQj_PXYo)
 

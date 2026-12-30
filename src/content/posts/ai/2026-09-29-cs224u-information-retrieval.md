@@ -29,7 +29,7 @@ glossary:
     context: "投影片列出的 IR 指標之一，MS MARCO 常用 MRR@10。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cs224u-information-retrieval-en)
+> :globe: [English version](/posts/ai/2026-09-29-cs224u-information-retrieval-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -40,6 +40,16 @@ glossary:
 作業一是分類題：句子給你，你判斷它的情感。作業二換成另一種題型：只給你一個問題，回答所需的證據要自己去找。2023 年的講次表把這個單元叫「Retrieval augmented in-context learning」，拆成兩份投影片，先講資訊檢索（本篇），再講 in-context learning（下一篇），最後在作業二合起來。
 
 這篇回答一個問題：**為什麼一門自然語言理解的課，要花一整個單元講搜尋引擎的技術？**
+
+```youtube
+url: https://www.youtube.com/watch?v=enRb6fp5_hw
+title: Stanford XCS224U: NLU I Information Retrieval, Part 1: Guiding Ideas I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=9YCb-IxtbFQ
+title: Stanford XCS224U: NLU I Information Retrieval, Part 3: IR metrics I Spring 2023
+```
 
 ## 為什麼 NLU 課要講檢索
 
@@ -198,16 +208,6 @@ Potts 在 [IR 第 3 支錄影](https://www.youtube.com/watch?v=9YCb-IxtbFQ) 用�
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=enRb6fp5_hw
-title: Stanford XCS224U: NLU I Information Retrieval, Part 1: Guiding Ideas I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=9YCb-IxtbFQ
-title: Stanford XCS224U: NLU I Information Retrieval, Part 3: IR metrics I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Information Retrieval, Part 1: Guiding Ideas I Spring 2023](https://www.youtube.com/watch?v=enRb6fp5_hw)、[Stanford XCS224U: NLU I Information Retrieval, Part 3: IR metrics I Spring 2023](https://www.youtube.com/watch?v=9YCb-IxtbFQ)
 

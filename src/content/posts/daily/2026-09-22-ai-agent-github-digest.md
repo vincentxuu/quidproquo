@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-22"
 date: 2026-09-22
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-security, agent-memory, mcp-server]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 38
 ---
 
+> :globe: [English version](/posts/daily/2026-09-22-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天候選清單裡沒有一個新框架，五個上榜的專案全在補同一塊：agent 已經好用到能放權限讓它做事，剩下的問題是怎麼替它的行為負責——Microsoft 把提示詞安全搬到程式碼層強制執行，Coder 把 agent 塞進 Terraform 定義的受控環境，MCP 官方除錯工具做到 v2，ai-memory 讓記憶不再綁死單一廠商，Anthropic 自己也把整套金融垂直 agent 同時發成 Cowork plugin 跟 Managed Agent API 範本。能力的競賽在往基礎設施收斂。
 
 ## Trending Repos
 
-### microsoft/agent-governance-toolkit ⭐ 6,303
+### microsoft/agent-governance-toolkit ★ 6,303
 
 [GitHub](https://github.com/microsoft/agent-governance-toolkit)　·　Python（另有 TypeScript／.NET／Rust／Go SDK）　·　MIT
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### akitaonrails/ai-memory ⭐ 7,575
+### akitaonrails/ai-memory ★ 7,575
 
 [GitHub](https://github.com/akitaonrails/ai-memory)　·　Rust　·　MIT
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### anthropics/financial-services ⭐ 35,728
+### anthropics/financial-services ★ 35,728
 
 [GitHub](https://github.com/anthropics/financial-services)　·　Python　·　Apache-2.0
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### modelcontextprotocol/inspector ⭐ 10,916
+### modelcontextprotocol/inspector ★ 10,916
 
 [GitHub](https://github.com/modelcontextprotocol/inspector)　·　TypeScript　·　MIT
 
@@ -61,7 +64,7 @@ series:
 
 ---
 
-### coder/coder ⭐ 16,345
+### coder/coder ★ 16,345
 
 [GitHub](https://github.com/coder/coder)　·　Go　·　AGPL-3.0
 

@@ -13,7 +13,7 @@ description: "台大陳縕儂《深度學習之應用》Fall 2025 第 1 堂導�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-adl2025-ml-dl-introduction-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-adl2025-ml-dl-introduction-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -22,6 +22,16 @@ draft: false
 **本文依據**：[Introduction 講義](https://www.csie.ntu.edu.tw/~miulab/f114-adl/doc/250901_Introduction.pdf)（46 頁），以及三支影片：[1.1 What is ML? 甚麼是機器學習?](https://youtu.be/Nls5bHxW6i0)（16:45）、[1.2 What is DL? 甚麼是深度學習?](https://youtu.be/asuLb0lLmJY)（41:26）、[1.3 How to Apply? 如何應用深度學習?](https://youtu.be/oT4UQj_PXYo)（10:11）。影片以中文講授，頁碼指講義 PDF。標成「本文自編」的例子不是課堂內容。
 
 這一堂沒有數學推導。讀完要能做三件事：說出規則式程式為什麼解不了某些任務；算出一個神經元的輸出；拿到一個任務時寫下它的輸入 X 與輸出 Y，並判斷它是分類還是序列預測。
+
+```youtube
+url: https://www.youtube.com/watch?v=Nls5bHxW6i0
+title: ADL 1.1: What is ML? 甚麼是機器學習?（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=asuLb0lLmJY
+title: ADL 1.2: What is DL? 甚麼是深度學習?（YouTube）
+```
 
 ## AI、機器學習、深度學習不是同一件事
 
@@ -243,16 +253,6 @@ X 是信件的文字，Y 是「是」或「不是」兩類裡的一個，是分�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=Nls5bHxW6i0
-title: ADL 1.1: What is ML? 甚麼是機器學習?（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=asuLb0lLmJY
-title: ADL 1.2: What is DL? 甚麼是深度學習?（YouTube）
-```
 
 原始影片：[ADL 1.1: What is ML? 甚麼是機器學習?（YouTube）](https://www.youtube.com/watch?v=Nls5bHxW6i0)、[ADL 1.2: What is DL? 甚麼是深度學習?（YouTube）](https://www.youtube.com/watch?v=asuLb0lLmJY)、[ADL 1.3: How to Apply? 如何應用深度學習?（YouTube）](https://www.youtube.com/watch?v=oT4UQj_PXYo)
 

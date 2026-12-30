@@ -14,7 +14,7 @@ description: "導讀 Berkeley CS189 Spring 2026 Lecture 1–3 與 Discussion 1�
 draft: false
 ---
 
-> 🌏 [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-01-03-framing-data-mechanics-en)
+> :globe: [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-01-03-framing-data-mechanics-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -30,6 +30,16 @@ draft: false
 | Discussion 1 | 第 2 週 | [題目](https://drive.google.com/file/d/13TjzfhCv8lbf8pxoQjOx4RoEY0oS5-9b/view?usp=sharing) / [解答](https://drive.google.com/file/d/1rvdrRJ6YBEDrIhxeulEjq80H1iI2qwVR/view?usp=sharing) / [Walkthrough](https://www.youtube.com/watch?v=dTdHuJEHOsM&list=PL-ysCubq-Sa8_GGY5otoIkzjneKo-qfW3) | — |
 
 課本是 Bishop 與 Bishop 的《Deep Learning: Foundations and Concepts》，[bishopbook.com](https://www.bishopbook.com) 有免費的線上閱讀版。
+
+```youtube
+url: https://www.youtube.com/watch?v=IzfaWKuxThw
+title: Lecture 2 錄影：Data Tools
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=oVo_RajZ3aE
+title: Lecture 3 錄影：Machine Learning Mechanics - Terminology and Techniques
+```
 
 ## Lec 1：什麼問題該交給 ML
 
@@ -154,16 +164,6 @@ Lecture 3 最後幾頁在講作業：Part 1 是講課內容的應用（書面題
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。官方課表沒有列第 1 講的錄影。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=IzfaWKuxThw
-title: Lecture 2 錄影：Data Tools
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=oVo_RajZ3aE
-title: Lecture 3 錄影：Machine Learning Mechanics - Terminology and Techniques
-```
 
 原始影片：[Lecture 2 錄影：Data Tools](https://www.youtube.com/watch?v=IzfaWKuxThw)、[Lecture 3 錄影：Machine Learning Mechanics - Terminology and Techniques](https://www.youtube.com/watch?v=oVo_RajZ3aE)
 

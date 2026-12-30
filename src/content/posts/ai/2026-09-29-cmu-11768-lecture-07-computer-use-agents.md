@@ -30,7 +30,7 @@ glossary:
     context: "長時程任務幾乎拿不到滿分，靠 rubric 才有非零訊號。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-lecture-07-computer-use-agents-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-lecture-07-computer-use-agents-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -40,6 +40,11 @@ Computer use agent（CUA）和前面幾講的純文字 agent 差在輸入輸出�
 
 - 課程頁：[cmu-agents.com 課表](https://www.cmu-agents.com/)（第 7 講有投影片與[錄影](https://www.youtube.com/watch?v=jwGluLrrqjQ&list=PLSN0qpDfUvTM&index=7)）
 - 本講內容以 2026-09-15 的投影片與錄影為準。講者對 GPT-6 Astra 等產品表現的評語（Fable／Opus 5 只出現在投影片的動作格式表，錄影裡講者沒有評論），凡是查不到公開來源的，文中都標明是講者的說法；能對到官方數字的（例如 [OpenAI 的 GPT-6 Astra 公告](https://openai.com/index/gpt-6-astra/)）另外附上
+
+```youtube
+url: https://www.youtube.com/watch?v=jwGluLrrqjQ
+title: CMU AI Agents 2026: 7. Computer Use Agents
+```
 
 ## CUA 是什麼：observe、reason、act 一直轉
 
@@ -240,7 +245,7 @@ References 裡的 [Mind2Web](https://arxiv.org/abs/2306.06070)、[WebVoyager](ht
 ## 延伸閱讀
 
 - 同系列：[L6 Coding Agents](/posts/ai/2026-09-29-cmu-11768-lecture-06-coding-agents)、[L8 SFT](/posts/ai/2026-09-29-cmu-11768-lecture-08-sft)（本講訓練段的 SFT 細節）
-- 評測設計與 benchmark 汙染：[Stanford CS329Z Week 7：分數別騙自己](/posts/ai/2026-09-10-stanford-cs329z-week7-eval-benchmarks)
+- 評測設計與 benchmark 汙染：[Stanford CS329Z 第 13 堂：分數別騙自己](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)
 - RL 階段的背景：[CS336 Lecture 16：RLVR 與 GRPO](/posts/ai/2026-08-22-cs336-rlvr)
 - SFT 的基礎：[CS336 Lecture 15：SFT 與 RLHF](/posts/ai/2026-08-22-cs336-sft-rlhf)
 - LLM 當評審的偏誤：[Self-Reflection 與 LLM-as-Judge](/posts/ai/2026-03-12-self-reflection-llm-as-judge)
@@ -248,11 +253,6 @@ References 裡的 [Mind2Web](https://arxiv.org/abs/2306.06070)、[WebVoyager](ht
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 7 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程（講者 Jing Yu Koh）。
-
-```youtube
-url: https://www.youtube.com/watch?v=jwGluLrrqjQ
-title: CMU AI Agents 2026: 7. Computer Use Agents
-```
 
 原始影片：[CMU AI Agents 2026: 7. Computer Use Agents](https://www.youtube.com/watch?v=jwGluLrrqjQ)
 

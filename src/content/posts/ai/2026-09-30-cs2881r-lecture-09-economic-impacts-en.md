@@ -20,7 +20,7 @@ glossary:
     context: "Chandar used it in the Q&A to guess where employment might move after AI; Boaz's blog post uses it to explain why computers never lifted the GDP growth rate."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-cs2881r-lecture-09-economic-impacts)
+> :globe: [中文版](/posts/ai/2026-09-30-cs2881r-lecture-09-economic-impacts)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -31,6 +31,11 @@ glossary:
 The [previous post](/posts/ai/2026-09-30-cs2881r-lecture-07-capabilities-vs-safety-en) ended on measuring capability: METR's doubling task horizons and GDPval. This one goes a layer down. Once capability grows, what can we actually see in the labor market today?
 
 Boaz Barak framed the session in one sentence. An AI safety course cares whether AI's effect on the world is good or bad, the economic side is among the most important pieces, and the course would be incomplete without it. Then he handed over to two guests: one looking from inside OpenAI, one looking at administrative data.
+
+```youtube
+url: https://www.youtube.com/watch?v=4vQSMijp_M8
+title: AI Safety (CS 2881) Lecture 9: Economic Impacts of AI
+```
 
 ## What this lecture offers
 
@@ -164,11 +169,6 @@ One thing to do tonight: open the Canaries paper, find the appendix figure behin
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=4vQSMijp_M8
-title: AI Safety (CS 2881) Lecture 9: Economic Impacts of AI
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 9: Economic Impacts of AI](https://www.youtube.com/watch?v=4vQSMijp_M8)
 

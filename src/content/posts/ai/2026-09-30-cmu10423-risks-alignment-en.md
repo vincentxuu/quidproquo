@@ -1,5 +1,5 @@
 ---
-title: "Operational Risks and Alignment Theory: Tests and Assumptions | CMU 10-423 Topic Guide"
+title: "Operational Risks and Alignment Theory: Tests and Assumptions | CMU 10-423 Synthesis Lecture 22"
 date: 2026-09-30
 category: ai
 type: guide
@@ -28,7 +28,7 @@ glossary:
         url: "https://arxiv.org/abs/2307.15043"
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-cmu10423-risks-alignment)
+> :globe: [中文版](/posts/ai/2026-09-30-cmu10423-risks-alignment)
 
 **Video status: recordings require login or course authorization.** [Recording source](#course-video-sources)
 

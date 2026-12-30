@@ -1,0 +1,594 @@
+---
+// 導讀文章底部的「複習」：一次一張的閃卡，和點了才揭曉的選擇題（每個選項都有解析）。
+// 由 src/pages/posts/[...slug].astro 依 post id 查 src/data/review/index.ts，有資料的文章才顯示。
+// 沒有 JavaScript 時，閃卡正反面一起顯示，選擇題底下有展開式答案，內容不會讀不到。
+// 進度存在瀏覽器 localStorage（qpq:review:v1），不用登入；以題目文字的雜湊當鍵，題目改版時舊進度自動失效。
+import type { ReviewItem } from '../data/review';
+
+interface Props {
+  item: ReviewItem;
+}
+
+const { item } = Astro.props;
+
+const esc = (s: string) =>
+  s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+const rich = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const letter = (i: number) => String.fromCharCode(65 + i);
+// 題目文字的短雜湊（FNV-1a），當作進度的鍵
+const key = (s: string) => {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 0x01000193);
+  return (h >>> 0).toString(36);
+};
+---
+
+<section class="review" id="review" aria-labelledby="review-title" data-review data-post={item.post}>
+  <h2 id="review-title">複習</h2>
+  <p class="lede">
+    閃卡 {item.cards.length} 張、選擇題 {item.quiz.length} 題。題目由 Gemini Notebook（NotebookLM）讀這篇導讀後生成，逐題對照導讀修過。先自己想答案，再翻面或作答。<span class="js-only">進度存在這台裝置的瀏覽器，下次回來可以只練還不熟的。</span>
+  </p>
+
+  <h3>閃卡</h3>
+  <div class="deck" data-deck>
+    <div class="deck-bar js-only">
+      <span class="tally" aria-live="polite">記得 <span data-got>0</span>・還不熟 <span data-miss>0</span>・沒練過 <span data-new>{item.cards.length}</span></span>
+      <span class="deck-actions">
+        <button type="button" class="chip" data-filter aria-pressed="false">只練還不熟的</button>
+        <button type="button" class="chip" data-clear-cards>清除閃卡進度</button>
+      </span>
+    </div>
+    <div class="cards">
+      {item.cards.map((c, i) => (
+        <button type="button" class="flash" data-card={i} data-key={key(c.front)} aria-pressed="false" aria-label={`第 ${i + 1} 張閃卡，按一下翻面`}>
+          <span class="side front" set:html={rich(c.front)} />
+          <span class="side back" set:html={rich(c.back)} />
+          <span class="hint-flip" aria-hidden="true">點一下翻面</span>
+        </button>
+      ))}
+    </div>
+    <div class="rate js-only" data-rate hidden>
+      <button type="button" class="step miss" data-mark="miss">還不熟</button>
+      <button type="button" class="step got" data-mark="got">記得了</button>
+    </div>
+    <p class="empty js-only" data-empty hidden>還不熟的都練完了。按「只練還不熟的」回到全部閃卡。</p>
+    <div class="nav">
+      <button type="button" class="step" data-prev aria-label="上一張">← 上一張</button>
+      <span class="count" aria-live="polite"><span data-pos>1</span> / <span data-total>{item.cards.length}</span></span>
+      <button type="button" class="step" data-next aria-label="下一張">下一張 →</button>
+    </div>
+  </div>
+
+  <h3>選擇題</h3>
+  <ol class="quiz">
+    {item.quiz.map((q, qi) => (
+      <li class="qitem" data-q={qi} data-key={key(q.q)} data-answer={q.answer}>
+        <p class="q" set:html={rich(q.q)} />
+        {q.hint && (
+          <details class="hint">
+            <summary>提示</summary>
+            <p set:html={rich(q.hint)} />
+          </details>
+        )}
+        <div class="opts">
+          {q.options.map((o, oi) => (
+            <div class="opt-wrap">
+              <button type="button" class="opt" data-opt={oi}>
+                <span class="key" aria-hidden="true">{letter(oi)}</span>
+                <span set:html={rich(o.text)} />
+              </button>
+              <p class="why" data-why={oi} hidden set:html={rich(o.why)} />
+            </div>
+          ))}
+        </div>
+        <details class="nojs-answer">
+          <summary>答案</summary>
+          <p>
+            {letter(q.answer)}．<span set:html={rich(q.options[q.answer].why)} />
+          </p>
+        </details>
+      </li>
+    ))}
+  </ol>
+  <div class="result" data-result hidden>
+    <p><strong>答對 <span data-score>0</span> / {item.quiz.length}</strong>：答錯的題目，回到文章對應段落再讀一次。</p>
+    <button type="button" class="step" data-retry hidden>只重做答錯的</button>
+    <button type="button" class="step" data-reset>全部重做</button>
+  </div>
+</section>
+
+<script>
+  type CardMark = 'got' | 'miss';
+  interface Saved {
+    cards: Record<string, CardMark>;
+    quiz: Record<string, number>;
+  }
+  const STORE = 'qpq:review:v1';
+  // localStorage 不可用（隱私模式、被封鎖）時照常運作，只是不存進度
+  const readAll = (): Record<string, Saved> => {
+    try {
+      return JSON.parse(localStorage.getItem(STORE) || '{}') || {};
+    } catch {
+      return {};
+    }
+  };
+  const writeAll = (all: Record<string, Saved>) => {
+    try {
+      localStorage.setItem(STORE, JSON.stringify(all));
+    } catch {
+      /* 存不了就算了 */
+    }
+  };
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-review]')) {
+    root.classList.add('js-ready');
+    const post = root.dataset.post || '';
+    const load = (): Saved => {
+      const s = readAll()[post];
+      return { cards: s?.cards ?? {}, quiz: s?.quiz ?? {} };
+    };
+    const save = (mut: (s: Saved) => void) => {
+      const all = readAll();
+      const s = load();
+      mut(s);
+      all[post] = s;
+      writeAll(all);
+    };
+
+    // 閃卡：一次顯示一張，點卡片翻面；翻面後標「記得了／還不熟」並自動換下一張
+    const cards = [...root.querySelectorAll<HTMLButtonElement>('.flash')];
+    const pos = root.querySelector('[data-pos]');
+    const total = root.querySelector('[data-total]');
+    const rate = root.querySelector<HTMLElement>('[data-rate]');
+    const empty = root.querySelector<HTMLElement>('[data-empty]');
+    const filterBtn = root.querySelector<HTMLButtonElement>('[data-filter]');
+    let onlyMiss = false;
+    let deck: number[] = cards.map((_, i) => i);
+    let cur = 0;
+
+    const tally = () => {
+      const marks = load().cards;
+      let got = 0;
+      let miss = 0;
+      for (const c of cards) {
+        const m = marks[c.dataset.key || ''];
+        if (m === 'got') got += 1;
+        else if (m === 'miss') miss += 1;
+      }
+      root.querySelector('[data-got]')!.textContent = String(got);
+      root.querySelector('[data-miss]')!.textContent = String(miss);
+      root.querySelector('[data-new]')!.textContent = String(cards.length - got - miss);
+      if (filterBtn) filterBtn.textContent = `只練還不熟的（${miss}）`;
+      return miss;
+    };
+    const show = (i: number) => {
+      const n = deck.length;
+      cards.forEach((c) => {
+        c.classList.remove('is-current', 'is-flipped');
+        c.setAttribute('aria-pressed', 'false');
+      });
+      if (empty) empty.hidden = n > 0;
+      if (rate) rate.hidden = true;
+      if (!n) {
+        if (pos) pos.textContent = '0';
+        if (total) total.textContent = '0';
+        return;
+      }
+      cur = (i + n) % n;
+      cards[deck[cur]].classList.add('is-current');
+      if (pos) pos.textContent = String(cur + 1);
+      if (total) total.textContent = String(n);
+    };
+    const rebuild = () => {
+      const marks = load().cards;
+      deck = cards.map((_, i) => i).filter((i) => !onlyMiss || marks[cards[i].dataset.key || ''] === 'miss');
+      show(0);
+    };
+    cards.forEach((c) =>
+      c.addEventListener('click', () => {
+        const flipped = c.classList.toggle('is-flipped');
+        c.setAttribute('aria-pressed', String(flipped));
+        if (rate) rate.hidden = !flipped;
+      }),
+    );
+    root.querySelectorAll<HTMLButtonElement>('[data-mark]').forEach((b) =>
+      b.addEventListener('click', () => {
+        const card = cards[deck[cur]];
+        if (!card) return;
+        const mark = b.dataset.mark as CardMark;
+        save((s) => {
+          s.cards[card.dataset.key || ''] = mark;
+        });
+        tally();
+        // 只練還不熟時，記得了的卡從這一輪移出
+        if (onlyMiss && mark === 'got') {
+          deck.splice(cur, 1);
+          show(cur);
+        } else {
+          show(cur + 1);
+        }
+      }),
+    );
+    filterBtn?.addEventListener('click', () => {
+      onlyMiss = !onlyMiss;
+      filterBtn.setAttribute('aria-pressed', String(onlyMiss));
+      rebuild();
+    });
+    root.querySelector('[data-clear-cards]')?.addEventListener('click', () => {
+      save((s) => {
+        s.cards = {};
+      });
+      onlyMiss = false;
+      filterBtn?.setAttribute('aria-pressed', 'false');
+      tally();
+      rebuild();
+    });
+    root.querySelector('[data-prev]')?.addEventListener('click', () => show(cur - 1));
+    root.querySelector('[data-next]')?.addEventListener('click', () => show(cur + 1));
+    root.querySelector('[data-deck]')?.addEventListener('keydown', (e) => {
+      const ke = e as KeyboardEvent;
+      if (ke.key === 'ArrowLeft') show(cur - 1);
+      if (ke.key === 'ArrowRight') show(cur + 1);
+    });
+    tally();
+    if (cards.length) rebuild();
+
+    // 選擇題：點選項後鎖住該題，標出對錯並顯示解析；作答會存起來，回來時還原
+    const items = [...root.querySelectorAll<HTMLElement>('.qitem')];
+    const result = root.querySelector<HTMLElement>('[data-result]');
+    const scoreEl = root.querySelector('[data-score]');
+    const retry = root.querySelector<HTMLElement>('[data-retry]');
+    const answerOf = (item: HTMLElement) => Number(item.dataset.answer);
+    const lock = (item: HTMLElement, i: number) => {
+      const answer = answerOf(item);
+      const opts = [...item.querySelectorAll<HTMLButtonElement>('.opt')];
+      if (!opts[i]) return false;
+      item.classList.add('is-done');
+      opts.forEach((b) => (b.disabled = true));
+      opts[i].classList.add(i === answer ? 'is-right' : 'is-wrong');
+      opts[answer].classList.add('is-right');
+      item.querySelector<HTMLElement>(`[data-why="${i}"]`)!.hidden = false;
+      item.querySelector<HTMLElement>(`[data-why="${answer}"]`)!.hidden = false;
+      return true;
+    };
+    const unlock = (item: HTMLElement) => {
+      item.classList.remove('is-done');
+      item.querySelectorAll<HTMLButtonElement>('.opt').forEach((b) => {
+        b.disabled = false;
+        b.classList.remove('is-right', 'is-wrong');
+      });
+      item.querySelectorAll<HTMLElement>('.why').forEach((w) => (w.hidden = true));
+    };
+    const refreshResult = () => {
+      const saved = load().quiz;
+      let done = 0;
+      let score = 0;
+      for (const item of items) {
+        const pick = saved[item.dataset.key || ''];
+        if (pick === undefined) continue;
+        done += 1;
+        if (pick === answerOf(item)) score += 1;
+      }
+      if (!result || !scoreEl) return;
+      result.hidden = done !== items.length;
+      scoreEl.textContent = String(score);
+      if (retry) retry.hidden = score === items.length;
+    };
+    const saved = load().quiz;
+    for (const item of items) {
+      const k = item.dataset.key || '';
+      if (saved[k] !== undefined && !lock(item, saved[k])) {
+        save((s) => {
+          delete s.quiz[k];
+        });
+      }
+      item.querySelectorAll<HTMLButtonElement>('.opt').forEach((btn, i) =>
+        btn.addEventListener('click', () => {
+          if (item.classList.contains('is-done')) return;
+          lock(item, i);
+          save((s) => {
+            s.quiz[k] = i;
+          });
+          refreshResult();
+        }),
+      );
+    }
+    refreshResult();
+    const redo = (onlyWrong: boolean) => {
+      const picks = load().quiz;
+      const redoItems = items.filter((item) => !onlyWrong || picks[item.dataset.key || ''] !== answerOf(item));
+      save((s) => {
+        for (const item of redoItems) delete s.quiz[item.dataset.key || ''];
+      });
+      redoItems.forEach(unlock);
+      refreshResult();
+      redoItems[0]?.scrollIntoView({ block: 'center' });
+    };
+    retry?.addEventListener('click', () => redo(true));
+    root.querySelector('[data-reset]')?.addEventListener('click', () => redo(false));
+  }
+</script>
+
+<style>
+  .review {
+    margin: var(--space-8) 0;
+    scroll-margin-top: var(--space-6);
+  }
+  h2 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--fs-h3);
+    color: var(--text-primary);
+  }
+  h3 {
+    margin: var(--space-5) 0 var(--space-2);
+    font-size: var(--fs-md);
+    color: var(--text-primary);
+  }
+  .lede {
+    margin: 0 0 var(--space-3);
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  /* 閃卡 */
+  .cards {
+    display: grid;
+    gap: var(--space-3);
+  }
+  .flash {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space-3);
+    width: 100%;
+    min-height: 10rem;
+    padding: var(--space-5) var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: var(--corner-md);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font: inherit;
+    line-height: 1.7;
+    text-align: left;
+    cursor: pointer;
+  }
+  .flash:focus-visible,
+  .opt:focus-visible,
+  .step:focus-visible {
+    outline: 2px solid var(--brand-500);
+    outline-offset: 2px;
+  }
+  .front {
+    font-weight: 600;
+  }
+  .back {
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+  }
+  .hint-flip,
+  .nav,
+  .js-only {
+    display: none;
+  }
+  .js-ready .js-only {
+    display: revert;
+  }
+  .js-ready .js-only[hidden] {
+    display: none;
+  }
+  .js-ready .deck-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    margin-bottom: var(--space-2);
+  }
+  .tally {
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+    font-variant-numeric: tabular-nums;
+  }
+  .deck-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  .chip {
+    min-height: 44px;
+    padding: 0 var(--space-3);
+    border: 1px solid var(--border);
+    border-radius: var(--corner-pill);
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    font: inherit;
+    font-size: var(--fs-sm);
+    cursor: pointer;
+  }
+  .chip[aria-pressed='true'] {
+    border-color: var(--brand-300);
+    background: var(--bg-subtle);
+    color: var(--brand-700);
+  }
+  .chip:focus-visible {
+    outline: 2px solid var(--brand-500);
+    outline-offset: 2px;
+  }
+  .js-ready .rate:not([hidden]) {
+    display: flex;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+  }
+  .rate .step {
+    flex: 1;
+  }
+  .rate .miss {
+    border-color: var(--warning-border);
+  }
+  .rate .got {
+    border-color: var(--success-border);
+  }
+  .empty {
+    margin: var(--space-2) 0;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  /* 有 JS：一次一張，背面翻開才顯示 */
+  .js-ready .flash {
+    display: none;
+  }
+  .js-ready .flash.is-current {
+    display: flex;
+  }
+  .js-ready .back {
+    display: none;
+  }
+  .js-ready .flash.is-flipped {
+    background: var(--bg-subtle);
+  }
+  .js-ready .flash.is-flipped .back {
+    display: block;
+  }
+  .js-ready .hint-flip {
+    display: block;
+    font-size: var(--fs-xs);
+    color: var(--text-muted);
+  }
+  .js-ready .flash.is-flipped .hint-flip {
+    display: none;
+  }
+  .js-ready .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+  }
+  .count {
+    font-size: var(--fs-sm);
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .step {
+    min-height: 44px;
+    padding: 0 var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: var(--corner-pill);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font: inherit;
+    font-size: var(--fs-sm);
+    cursor: pointer;
+  }
+  .step:hover {
+    border-color: var(--brand-500);
+  }
+
+  /* 選擇題 */
+  .quiz {
+    margin: 0;
+    padding-left: var(--space-5);
+  }
+  .qitem {
+    margin: 0 0 var(--space-6);
+  }
+  .q {
+    margin: 0 0 var(--space-2);
+    color: var(--text-primary);
+    font-weight: 600;
+    line-height: 1.7;
+  }
+  .hint {
+    margin: 0 0 var(--space-2);
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+  }
+  .hint > summary,
+  .nojs-answer > summary {
+    cursor: pointer;
+    min-height: 32px;
+  }
+  .hint > summary::marker,
+  .nojs-answer > summary::marker {
+    color: var(--brand-500);
+  }
+  .hint p {
+    margin: var(--space-1) 0 0;
+    line-height: 1.7;
+  }
+  .opts {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .opt {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    width: 100%;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--border);
+    border-radius: var(--corner-md);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font: inherit;
+    line-height: 1.6;
+    text-align: left;
+    cursor: pointer;
+  }
+  .opt:hover:not(:disabled) {
+    border-color: var(--brand-500);
+  }
+  .opt:disabled {
+    cursor: default;
+  }
+  .key {
+    flex: none;
+    min-width: 1.5em;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+  .opt.is-right {
+    border-color: var(--success-border);
+    background: var(--success-bg);
+  }
+  .opt.is-right .key {
+    color: var(--success);
+  }
+  .opt.is-wrong {
+    border-color: var(--danger);
+    background: var(--danger-bg);
+  }
+  .opt.is-wrong .key {
+    color: var(--danger);
+  }
+  .why {
+    margin: var(--space-1) 0 0 var(--space-6);
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  .nojs-answer {
+    margin-top: var(--space-2);
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+  }
+  .js-ready .nojs-answer {
+    display: none;
+  }
+  .result {
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: var(--corner-md);
+    background: var(--bg-subtle);
+  }
+  .result .step {
+    margin-right: var(--space-2);
+  }
+  .result p {
+    margin: 0 0 var(--space-2);
+    color: var(--text-primary);
+    line-height: 1.7;
+  }
+</style>

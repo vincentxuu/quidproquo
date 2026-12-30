@@ -1,5 +1,5 @@
 ---
-title: "Reading NTHU Kao's NLP: Parameter-Efficient Fine-Tuning — Fine-Tuning Large Models Without an A100 Cluster | NTHU Hung-Yu Kao Natural Language Processing Topic Guide"
+title: "Parameter-Efficient Fine-Tuning — Fine-Tuning Large Models Without an A100 Cluster | NTHU Hung-Yu Kao Natural Language Processing Topic Guide"
 date: 2026-09-30
 category: ai
 type: guide
@@ -29,7 +29,7 @@ glossary:
     context: "Prompt Tuning adds them only at the input layer; Prefix Tuning adds them at every layer."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-peft)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-peft)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -40,6 +40,16 @@ glossary:
 Every step of InstructGPT and Llama-2 in the last post touches every parameter in the model. A university lab, a small company, or a student in this course (the syllabus says "No GPU provided") who wants to adapt a 7B model to their own task hits GPU memory first.
 
 This post answers one question: **how do you fine-tune a large model without an A100 cluster?**
+
+```youtube
+url: https://www.youtube.com/watch?v=zgjO_t5eu_E
+title: Week 9 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=zWMHxXc0QvA
+title: Week 9 Thu.
+```
 
 ## Opening: what's left for NLP in the LLM era
 
@@ -216,16 +226,6 @@ One thing to do tonight: open the training script you're using, compute the rati
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=zgjO_t5eu_E
-title: Week 9 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=zWMHxXc0QvA
-title: Week 9 Thu.
-```
 
 Original videos: [Week 9 Tue.](https://www.youtube.com/watch?v=zgjO_t5eu_E)、[Week 9 Thu.](https://www.youtube.com/watch?v=zWMHxXc0QvA)
 

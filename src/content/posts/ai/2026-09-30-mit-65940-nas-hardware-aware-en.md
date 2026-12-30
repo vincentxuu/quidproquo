@@ -27,7 +27,7 @@ glossary:
     context: "L8 slides 26–29, from ProxylessNAS."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-nas-hardware-aware)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-nas-hardware-aware)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -37,6 +37,11 @@ This is part 9 of the [Reading MIT 6.5940](/posts/ai/2026-09-30-mit-65940-course
 - Video: [EfficientML.ai Lecture 8 - Neural Architecture Search Part II](https://www.youtube.com/watch?v=5ty12mNV4Sg)
 
 Using the access grades from the [course map](/posts/learning/2026-08-21-global-ai-cs-course-map-en), Fall 2024 is **A3, enough for self-study**. **Fall 2026 comparison**: as of 2026-09-30, the [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) has released only L1–L6, and the Lecture 8 slide and video links are still empty. This post uses Fall 2024 only.
+
+```youtube
+url: https://www.youtube.com/watch?v=5ty12mNV4Sg
+title: EfficientML.ai Lecture 8 - Neural Architecture Search Part II (MIT 6.5940, Fall 2024)
+```
 
 ## Where the last lecture left off: how do you score a candidate?
 
@@ -179,11 +184,6 @@ If you have one hour: watch the ProxylessNAS-to-OFA stretch of the video (slides
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=5ty12mNV4Sg
-title: EfficientML.ai Lecture 8 - Neural Architecture Search Part II (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 8 - Neural Architecture Search Part II (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=5ty12mNV4Sg)
 

@@ -1,6 +1,7 @@
 ---
 title: "Framework Update | Pydantic AI v2.40.0"
 date: 2026-09-06
+type: digest
 category: daily
 tags: [ai-agent, framework, daily, pydantic-ai]
 lang: en
@@ -10,6 +11,8 @@ series:
   name: "AI Framework Changelog"
   order: 16
 ---
+
+> :globe: [中文版](/posts/daily/2026-09-06-framework-pydantic-ai-2.40.0)
 
 ## Version Info
 

@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜「Protocol Pivoting」跨協定攻擊——同一個 SSRF 漏洞同時出現在 Google、JPMorgan、法國政府的 MCP Server，美國聯邦系統仍未修"
 date: 2026-10-07
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 48
 ---
 
-> 🌏 [English version](/posts/daily/2026-10-07-security-mcp-protocol-pivoting-ssrf-en)
+> :globe: [English version](/posts/daily/2026-10-07-security-mcp-protocol-pivoting-ssrf-en)
 
 ## 事件概述
 

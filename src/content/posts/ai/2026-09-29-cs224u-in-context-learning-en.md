@@ -32,7 +32,7 @@ glossary:
     context: "Mina Lee's guest slides cite this distinction from Dang et al. 2023."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cs224u-in-context-learning)
+> :globe: [中文版](/posts/ai/2026-09-29-cs224u-in-context-learning)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -45,6 +45,16 @@ The previous post covered how to find evidence. This one covers how to put evide
 At the start of the [ICL Part 4 video](https://www.youtube.com/watch?v=0mXbM2j3Dzs), Potts hedges: he's nearly certain someone will discover a more powerful technique within months, making the video look dated. So the point of this unit isn't the specific 2023 tricks. It's how the course defines the problem and how it judges whether a technique is worth using.
 
 The slides have five sections: Origins, Core concepts, The current moment, Techniques, and Suggested methods.
+
+```youtube
+url: https://www.youtube.com/watch?v=0mXbM2j3Dzs
+title: Stanford XCS224U: NLU I In-context Learning, Part 4: Techniques and Suggested Methods I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=eyNLkiQ89KI
+title: Stanford XCS224U: Natural Language Understanding I In-context Learning, Pt 1: Origins I Spring 2023
+```
 
 ## Origins: from n-grams to GPT-3
 
@@ -183,16 +193,6 @@ One thing to do tonight: pick a task you regularly hand to a model, write 10 dev
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=0mXbM2j3Dzs
-title: Stanford XCS224U: NLU I In-context Learning, Part 4: Techniques and Suggested Methods I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=eyNLkiQ89KI
-title: Stanford XCS224U: Natural Language Understanding I In-context Learning, Pt 1: Origins I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I In-context Learning, Part 4: Techniques and Suggested Methods I Spring 2023](https://www.youtube.com/watch?v=0mXbM2j3Dzs), [Stanford XCS224U: Natural Language Understanding I In-context Learning, Pt 1: Origins I Spring 2023](https://www.youtube.com/watch?v=eyNLkiQ89KI)
 

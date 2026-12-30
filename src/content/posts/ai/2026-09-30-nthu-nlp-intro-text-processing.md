@@ -26,7 +26,7 @@ glossary:
     context: "用來解決「查詢和相關文件用了不同的字，餘弦相似度就很低」的問題。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-intro-text-processing-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-intro-text-processing-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -37,6 +37,21 @@ glossary:
 打開一個搜尋框，打「計程車」，你大概也想看到寫著「的士」或「出租车」的文章。對人來說這是同一件事；對一個只會比對字串的程式來說，這三個詞毫無關係。
 
 第一週的投影片就在處理這個落差。它回答一個問題：**在大型語言模型出現以前，電腦怎麼把一堆文字變成可以計算、可以排序的東西？** 答案是一條從資訊檢索長出來的管線，以及這條管線撞牆之後的兩次修補：LSA 和詞向量。
+
+```youtube
+url: https://www.youtube.com/watch?v=X7XJcm9wfFA
+title: Fall 2025 Week 1 Tue. 錄影
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=0hTqSpoNp4o
+title: Fall 2025 Week 1 Thu. 錄影
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=6Z0A4JMptT8
+title: Fall 2025 Week 2 Tue. 錄影
+```
 
 ## 語言對電腦為什麼難
 
@@ -160,21 +175,6 @@ Skip-gram 的訓練流程投影片一步步畫出來：用窗口大小 1 從「T
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：YouTube 公開且可嵌入。字幕核對後，Week 1 兩支涵蓋這份投影片的前段，Week 2 Tue. 涵蓋後段。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=X7XJcm9wfFA
-title: Fall 2025 Week 1 Tue. 錄影
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=0hTqSpoNp4o
-title: Fall 2025 Week 1 Thu. 錄影
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=6Z0A4JMptT8
-title: Fall 2025 Week 2 Tue. 錄影
-```
 
 原始影片：[Fall 2025 Week 1 Tue. 錄影](https://www.youtube.com/watch?v=X7XJcm9wfFA)、[Fall 2025 Week 1 Thu. 錄影](https://www.youtube.com/watch?v=0hTqSpoNp4o)、[Fall 2025 Week 2 Tue. 錄影](https://www.youtube.com/watch?v=6Z0A4JMptT8)
 

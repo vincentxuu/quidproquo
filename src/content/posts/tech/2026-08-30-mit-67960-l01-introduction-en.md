@@ -19,13 +19,18 @@ series:
   order: 2
 ---
 
-> 🌏 [中文版](/posts/tech/2026-08-30-mit-67960-l01-introduction)
+> :globe: [中文版](/posts/tech/2026-08-30-mit-67960-l01-introduction)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Source**: based on **MIT 6.7960 Fall 2024 OCW** (corresponds to OCW Lec 01). Videos, slides, and assignments are all open on [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/). This lecture is the course introduction, taught by Sara Beery according to the OCW video description.
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=6FkRvTtUc-o
+title: MIT 6.7960 Fall 2024 — Lec 01. Introduction to Deep Learning
+```
 
 ## 1. Why deep learning exploded after the 2010s
 
@@ -98,11 +103,6 @@ If you're just auditing:
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=6FkRvTtUc-o
-title: MIT 6.7960 Fall 2024 — Lec 01. Introduction to Deep Learning
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 01. Introduction to Deep Learning](https://www.youtube.com/watch?v=6FkRvTtUc-o)
 

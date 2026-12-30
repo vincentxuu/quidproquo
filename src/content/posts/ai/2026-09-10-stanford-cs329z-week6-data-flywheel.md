@@ -8,15 +8,15 @@ tags: [cs329z, ai-course, stanford, ai-agent, compound-ai-systems]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 7
+  order: 27
 tldr: "第 6 週把 Terminal-Bench 的成果驗收接上 Shankar 資料飛輪：先查 agent 實際改了什麼，再把人工複核的失敗變成開發示範，另外保留測試題。HW1 於 10/30 截止。"
 description: "帶讀 CS329Z 第 6 週 Terminal-Bench 任務定義與 Shankar 資料飛輪：用 CSV 例子設計成果驗收，圖解軌跡如何成為改善資料，並區分開發示範與保留測試。"
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-10-stanford-cs329z-week6-data-flywheel-en)
+> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-week6-data-flywheel-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。本週兩堂的錄影都由 Stanford Online 公開上架（約 73 與 85 分鐘）；第 11 堂在 YouTube 標題上的編號是 Lecture 10。
 
 Week 6 是繳交週。週一（10/26）預定由 Ryan Marten、Alex Shaw 帶來 Terminal-Bench 客座演講，同一天 [HW2](https://cs329z.stanford.edu/) 發布。週三（10/28，Data for Agentic Systems）的主讀物是 [Shreya Shankar](https://www.sh-reya.com/) 的 [Data Flywheels for LLM Applications](https://www.sh-reya.com/blog/ai-engineering-flywheel/)（2024）。週五（10/30）HW1 截止。緊接著 11/4 晚上 11:59 前要交期中 demo 錄影，期中報告在 11/6 到期。
 
@@ -24,9 +24,19 @@ Week 6 是繳交週。週一（10/26）預定由 Ryan Marten、Alex Shaw 帶來 
 
 Shankar 把這一圈拆成三站：評估、監控、持續改進。評估決定成功長什麼樣子，監控確保指標沒有跟現實脫鉤，改進負責把學到的東西放回系統。三站吃的是同一批生產資料，只是用途不同。這篇文章沒有新模型也沒有新演算法，談的是工程紀律：怎麼把每一筆生產資料用到極致。
 
+```youtube
+url: https://www.youtube.com/watch?v=7GW-9ug2nvw
+title: Terminal-Bench: Evaluating AI Agents | Stanford CS329Z Guest Lecture with Alex Shaw & Ryan Marten
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=HbgZFwWj4vY
+title: What Data Do AI Agents Need? | Stanford CS329Z Lecture 10 with John Yang
+```
+
 ## 從終態往回追：資料飛輪怎麼產生可用證據
 
-在繁中客服或公司內部助理裡，「回答看起來合理」與「事情完成」常常不同。這週先把兩者拆開。依[官方課表](https://cs329z.stanford.edu/)，10/26 是 Terminal-Bench 客座課，10/28 談 agent 資料；截至 2026-10-23，兩堂都還未上課，官網尚未連出投影片。以下是依指定材料組織的預習，不能當成課堂逐頁摘要。
+在繁中客服或公司內部助理裡，「回答看起來合理」與「事情完成」常常不同。這週先把兩者拆開。依[官方課表](https://cs329z.stanford.edu/)，10/26 是 Terminal-Bench 客座課，10/28 談 agent 資料；截至 2026-10-23，兩堂都還未上課，官網尚未連出投影片。以下是依指定閱讀組織的預習，不能當成課堂逐頁摘要。
 
 ### 第一步：先寫出環境應有的變化
 
@@ -207,7 +217,7 @@ caption: 本文教學設計；開發示範與保留測試分開，不把示範�
 ### 深入要點
 
 - 指標定義改變與指標實作漂移是不同問題：前者改目標，後者讓量測偏離目標。
-- 被修正的trace能作few-shot材料，但應保留修正原因，不能只留下漂亮答案。
+- 被修正的trace能作few-shot範例，但應保留修正原因，不能只留下漂亮答案。
 
 ### Reviewer 一句話評
 
@@ -276,18 +286,16 @@ Survey 整理 LLM 用於資料標註與生成的方法、應用與挑戰；資�
 
 ## 課程影片來源
 
-[官方錄影規則](https://cs329z.stanford.edu/logistics.html)說明講課錄影由課程 Canvas 提供，需登入取得。本文新增內容依公開論文與指定閱讀撰寫，未取得客座錄影或逐字稿。
-
-課程與錄影入口：
-
-- [官方課程／講次來源](https://cs329z.stanford.edu/)
-- [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
-
-查核日期：2026-10-23。
+- 錄影：[Terminal-Bench: Evaluating AI Agents | Stanford CS329Z Guest Lecture with Alex Shaw & Ryan Marten](https://www.youtube.com/watch?v=7GW-9ug2nvw)（Stanford Online 頻道，2026-11-18 上架，全片約 73 分鐘）。各節時間對照見[第 10 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-10-terminal-bench)。
+- 錄影：[What Data Do AI Agents Need? | Stanford CS329Z Lecture 10 with John Yang](https://www.youtube.com/watch?v=HbgZFwWj4vY)（Stanford Online 頻道，2026-11-24 上架，全片約 85 分鐘）。YouTube 標題的編號是 Lecture 10，影片說明寫明錄於 10/28，就是本週第 11 堂；本堂導讀：[第 11 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents)。
+- 課程播放清單：[Stanford CS329Z Engineering AI Agents | Autumn 2026](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)
+- 查核日期：2026-11-28。
 
 ## 更新紀錄
 
-- 2026-10-23：依第一堂模板重整材料狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。
+- 2026-11-28：Stanford Online 公開上架第 11 堂錄影，嵌入影片並更新影片狀態與來源區。
+- 2026-11-19：Stanford Online 公開上架第 10 堂 Terminal-Bench 客座錄影，嵌入影片、狀態改為已附影片，改寫影片來源區。
+- 2026-10-23：依第一堂模板重整教材狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。
 
 - 2026-10-23：補入已公布的 Terminal-Bench 客座閱讀、自擬成果驗收例子、雙語流程圖與開發／測試分流。客座尚未開講，本文是閱讀導讀，不是講授逐字稿。
 

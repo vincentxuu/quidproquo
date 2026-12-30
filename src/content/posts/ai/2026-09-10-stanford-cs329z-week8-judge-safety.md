@@ -1,24 +1,26 @@
 ---
 title: "請模型當裁判，再幫 agent 上護欄｜Stanford CS329Z 第 8 週"
 date: 2026-09-10
-updated: 2026-10-23
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 9
-tldr: "Week 8 週一用 MT-Bench 與 Anthropic 評測指南建立模型裁判，週三用 PrivacyLens 與四件護欄面對實戰洩漏；週五 paper video 到期，本週交付就是一份會動的裁判分數加一條許可檢查。"
+  order: 29
+tldr: "Week 8 先用 MT-Bench 與 Anthropic 評測指南建立模型裁判，再用 PrivacyLens 與四件護欄面對實戰洩漏；週五 paper video 到期，本週交付就是一份會動的裁判分數加一條許可檢查。"
 description: "帶讀 Stanford CS329Z Week 8 兩大主題：三種 grader、pairwise 與 pointwise 裁判形態、裁判偏誤與校準，以及 PrivacyLens 揭示的行動洩漏與提示注入、紅隊、沙箱、許可四件護欄。"
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety-en)
+> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。本週兩堂錄影都已由 Stanford Online 公開上架：LLM-as-Judge 全片約 80 分鐘（YouTube 編為 Lecture 13）、Agent Safety 全片約 77 分鐘（YouTube 編為 Lecture 14）；YouTube 編號不計客座場次，與本站編號不同，內容就是對應的兩堂。本文依官方課表與指定讀物整理，各節沒有附時間連結，可對照錄影的章節目錄。
 
-Week 8 是裁判週加安全週。週一（11/9）談 LLM-as-Judge 與評測基建。週三（11/11）談 Agent Safety 與 Guardrails。週五 paper video 到期，季度專案進入最後彩排。
+這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、11/16 加入 [SWE-bench 客座演講](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 15 堂 LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)、[第 17 堂 Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)。
+
+Week 8 是裁判週加安全週。LLM-as-Judge 與評測基建在 11/11（週三），Agent Safety 與 Guardrails 在 11/18（週三）。週五 paper video 到期，季度專案進入最後彩排。
 
 開放式回答沒有標準答案，這是整週的起點。傳統選擇題基準量的是知識對錯，例如 [MMLU](https://arxiv.org/abs/2006.03341) 這類多選題。兩個回答可以都對，只有一個讓人想用，這段差距傳統基準看不見。
 
@@ -26,9 +28,20 @@ Week 8 是裁判週加安全週。週一（11/9）談 LLM-as-Judge 與評測基�
 
 下文分別深讀本週六篇主讀物與四篇延伸閱讀。評測部分從 grader 選擇走到裁判偏差、指標生成與回饋歸納；安全部分則從 PrivacyLens 的資訊流情境，走到動態攻防、資料發布、行動指導與部署決策。
 
+
+```youtube
+url: https://www.youtube.com/watch?v=J61-q-mk9y0
+title: LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=svGRZtwuUs4
+title: AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang
+```
+
 ## 把品質判斷與行動授權分開
 
-本週的兩條主線有不同責任：裁判判斷品質，安全機制限制行動。依[官方課表](https://cs329z.stanford.edu/)，11/9 談 judge 與基礎設施，11/11 談安全。截至 2026-10-23 尚未發布這兩堂的公開投影片；以下依指定閱讀預習。繁中客服助理即使語氣自然，也可能把只限內部的客訴資料寄給外部，不能用一個總分掩蓋這種差別。
+本週的兩條主線有不同責任：裁判判斷品質，安全機制限制行動。依[官方課表](https://cs329z.stanford.edu/)，11/11 談 judge 與基礎設施，11/18 談安全。截至 2026-10-23 尚未發布這兩堂的公開投影片；以下依指定閱讀預習。繁中客服助理即使語氣自然，也可能把只限內部的客訴資料寄給外部，不能用一個總分掩蓋這種差別。
 
 ### 先確認哪種證據能判哪件事
 
@@ -566,26 +579,30 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 
 以下對照以 CS329Z 官網課表為準，paper video 在週五到期。週一的三篇主讀物是評測指南、MT-Bench 與 AutoMetrics。週三的三篇是 PrivacyLens、模擬攻防與去匿名化。
 
-- 週一 11/9 LLM-as-Judge & Evaluation Infrastructure：主讀物 Demystifying Evals、MT-Bench、AutoMetrics，以及延伸閱讀 [Zhu 等人 AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn)，本文均已導讀。
-- 週三 11/11 Agent Safety & Guardrails：主讀物 PrivacyLens 等三篇，以及延伸閱讀 [Wen 等人情境化隱私防禦](https://arxiv.org/abs/2603.02983)、[OpenAI 的 prompt injection 威脅模型](https://openai.com/index/prompt-injections/)、[Anthropic RSP v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)，本文均已導讀。
+- 週三 11/11 LLM-as-Judge & Evaluation Infrastructure：主讀物 Demystifying Evals、MT-Bench、AutoMetrics，以及延伸閱讀 [Zhu 等人 AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn)，本文均已導讀。
+- 週三 11/18 Agent Safety & Guardrails：主讀物 PrivacyLens 等三篇，以及延伸閱讀 [Wen 等人情境化隱私防禦](https://arxiv.org/abs/2603.02983)、[OpenAI 的 prompt injection 威脅模型](https://openai.com/index/prompt-injections/)、[Anthropic RSP v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)，本文均已導讀。
 - 課表原文：[CS329Z 官網 Week 8](https://cs329z.stanford.edu/)
 
 ## 課程影片來源
 
-官方 Logistics 頁（2026-10-10 即時讀取）的 Lecture Recordings 一節寫明：講課錄影只能登入課程 Canvas 取得。我實際開啟課程 Canvas 入口（canvas.stanford.edu/courses/233286），被導向 Stanford 登入頁，確認有登入牆。課程官網與搜尋都沒有找到公開的 YouTube 或 OCW 錄影，所以沒有可嵌入的影片。
-
-課程與錄影入口：
-
-- [官方課程／講次來源](https://cs329z.stanford.edu/)
-- [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
-
-查核日期：2026-10-10。
+- 錄影一：[LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang](https://www.youtube.com/watch?v=J61-q-mk9y0)（Stanford Online 頻道，2026-11-28 上架，全片約 80 分鐘，對應本站第 15 堂；官方課表 11/11 這一列的 Video 連結就是這支）。
+- 錄影二：[AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang](https://www.youtube.com/watch?v=svGRZtwuUs4)（Stanford Online 頻道，2026-12-01 上架，全片約 77 分鐘，對應本站第 17 堂；官方課表 11/18 這一列的 Video 連結就是這支）。
+- YouTube 標題不計客座場次，講次編號與本站不同。
+- [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
+- 本文依官方課表與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-12-07。
 
 ## 更新紀錄
 
+- 2026-12-07：本週兩堂錄影（第 15 堂 LLM-as-Judge、第 17 堂 Agent Safety）都已由 Stanford Online 公開上架，狀態改為已附影片並在導言嵌入兩支播放器，改寫影片來源區；週次文網址不再轉址到單堂導讀。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
+
+
+- 2026-12-01：開頭提到的 11/9、11/16 兩堂客座課改成連到各自的導讀。
+- 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，後續講次往後順延：更正本篇的課堂日期，並在開頭指向記錄現行日期的單堂導讀。
+- 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
 - 2026-10-23：逐篇補齊十份讀物的背景、獨立編輯判斷與實作練習；依完整論文釐清 AutoMetrics 流程及 AutoLibra redundancy 定義。
 
-- 2026-10-23：依第一堂模板重整材料狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。
+- 2026-10-23：依第一堂模板重整教材狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。
 
 - 2026-10-23：將既有教學內容補成圖解與必要對照表；本次未重新查證數據、課表或研究結果。
 
@@ -593,6 +610,8 @@ OpenAI 的 [Understanding Prompt Injections](https://openai.com/index/prompt-inj
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-09-12：補上 AutoLibra、CDI、prompt injection 與 RSP 四篇延伸閱讀的實質導讀，並標明 RSP 的歷史版本邊界。
 - 2026-10-10：重查影片狀態。官方 Logistics 頁寫明錄影需登入課程 Canvas，實際開啟入口確認有登入牆，也沒有找到公開錄影；狀態改為需登入。
+
+- 2026-11-09：重查影片狀態。官方 Logistics 頁仍寫明錄影只能登入課程 Canvas 取得，Canvas 入口仍導向 Stanford 登入頁，也沒有找到這門課的公開錄影；狀態不變。
 
 ## 參考資料
 

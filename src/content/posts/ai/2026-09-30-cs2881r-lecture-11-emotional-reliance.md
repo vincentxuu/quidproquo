@@ -20,7 +20,7 @@ glossary:
     context: "Moore et al. 認為治療同盟需要人類特質；NEJM AI 的 Therabot 試驗則報告受試者評分與人類治療師相當。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-cs2881r-lecture-11-emotional-reliance-en)
+> :globe: [English version](/posts/ai/2026-09-30-cs2881r-lecture-11-emotional-reliance-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -31,6 +31,11 @@ glossary:
 **系列位置**：上一篇 [L9：AI 對就業與生產力的早期證據](/posts/ai/2026-09-30-cs2881r-lecture-09-economic-impacts)｜下一篇 [L12：AI 2035 與 GDPval](/posts/ai/2026-09-30-cs2881r-lecture-12-ai-2035)｜[系列總覽](/posts/ai/2026-09-30-cs2881r-course-overview)
 
 [上一篇](/posts/ai/2026-09-30-cs2881r-lecture-09-economic-impacts)看的是總體數字：就業、生產力、成長。這一篇把鏡頭拉到一個人跟一個聊天機器人之間。Boaz 在課末給這個主題的定位是：情感依賴是「遠遠超出分布的輸入」第一個大規模出現的例子，而且不會是最後一個。
+
+```youtube
+url: https://www.youtube.com/watch?v=GNvEjP1DfIs
+title: AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment
+```
 
 ## 這一講的材料
 
@@ -149,16 +154,11 @@ Boaz 先把「AI 與心理健康」拆成幾個面向：不以心理健康為目
 
 - 模型規格裡怎麼寫這類行為：[L4：模型規格與合規](/posts/ai/2026-09-30-cs2881r-lecture-04-model-specs)
 - 訓練流程中的 RLHF 與安全訓練：[L2：現代 LLM 訓練](/posts/ai/2026-09-30-cs2881r-lecture-02-llm-training)
-- LLM-as-judge 的可靠性：[Stanford CS329Z 第 8 週：Judge 與安全](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety)
+- LLM-as-judge 的可靠性：[Stanford CS329Z 第 15 堂：Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)與[第 15 堂：安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)
 
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，本講錄影在清單中。
-
-```youtube
-url: https://www.youtube.com/watch?v=GNvEjP1DfIs
-title: AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment](https://www.youtube.com/watch?v=GNvEjP1DfIs)
 

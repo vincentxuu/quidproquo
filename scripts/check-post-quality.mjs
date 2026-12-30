@@ -1,3 +1,5 @@
+// 文章 frontmatter 與檔名閘門：必填欄位齊全、category 與 lang 在允許清單內、tags 是不重複的小寫 kebab-case、
+// glossary 是陣列、檔名符合 YYYY-MM-DD-<slug>.md；站內文章連結要指向存在的文章。
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
@@ -71,16 +73,30 @@ function isValidDateValue(value) {
 function getContentOutsideCodeFences(content) {
   const lines = content.split('\n');
   const kept = [];
-  let inFence = false;
+  let fenceChar = null;
+  let fenceLen = 0;
 
   for (const line of lines) {
-    if (/^```/.test(line.trim())) {
-      inFence = !inFence;
+    const trimmed = line.trim();
+    if (!fenceChar) {
+      const open = trimmed.match(/^(`{3,}|~{3,})/);
+      if (open) {
+        fenceChar = open[1][0];
+        fenceLen = open[1].length;
+        kept.push('');
+        continue;
+      }
+      kept.push(line);
+    } else {
+      const closeRe = fenceChar === '`'
+        ? new RegExp(`^\`{${fenceLen},}\\s*$`)
+        : new RegExp(`^~{${fenceLen},}\\s*$`);
+      if (closeRe.test(trimmed)) {
+        fenceChar = null;
+        fenceLen = 0;
+      }
       kept.push('');
-      continue;
     }
-
-    kept.push(inFence ? '' : line);
   }
 
   return kept;
@@ -179,6 +195,35 @@ function getTagConsistencyFindings(data, content) {
   return findings;
 }
 
+// tldr 要寫答案（資訊型摘要），不寫預告或論點；規則見 .agents/skills/post/references/writing-guide.md。
+// 這些詞偶爾是正常用法，所以只警告不擋。
+const TLDR_FILLER_PATTERNS = {
+  'zh-TW': [
+    ['自指／指示型', /本篇|這篇|本文|整理了|帶你/],
+    ['否定式對比', /不是[^，。；,]{1,20}[，,]?而?是|不只[^，。；]{1,20}[，,]?(?:更|還)/],
+    ['意義抬高', /真正|關鍵在|重點是|本質上/],
+  ],
+  en: [
+    ['self-reference / indicative', /\bthis (?:post|article|guide|piece)\b|\bwe (?:explore|look at|walk through)\b/i],
+    ['negative parallelism', /\b(?:is|are|it'?s|they'?re) not (?:just |only )?[^.;]{1,40}[,;.—–]\s*(?:but|it'?s|they'?re|it is|they are)\b|\bnot just\b/i],
+    ['significance inflation', /\bthe real (?:question|point|story)\b|\bthe key is\b|\bat its core\b/i],
+  ],
+};
+
+function getTldrFindings(data) {
+  if (typeof data.tldr !== 'string' || !data.tldr.trim()) {
+    return [];
+  }
+
+  const patterns = TLDR_FILLER_PATTERNS[data.lang ?? 'zh-TW'] ?? [];
+  return patterns.flatMap(([label, pattern]) => {
+    const match = data.tldr.match(pattern);
+    return match
+      ? [{ severity: 'warn', message: `tldr 有「${label}」寫法（「${match[0]}」）——tldr 要直接寫答案，見 writing-guide §tldr / description 原則` }]
+      : [];
+  });
+}
+
 function getHeadingStructureFindings(data, content) {
   const findings = [];
   const headingLines = getContentOutsideCodeFences(content)
@@ -228,6 +273,7 @@ function lintPost(file, knownRoutes) {
     ...getFrontmatterFindings(file, data),
     ...getInternalLinkFindings(content, knownRoutes),
     ...getTagConsistencyFindings(data, content),
+    ...getTldrFindings(data),
     ...getHeadingStructureFindings(data, content),
   ];
 

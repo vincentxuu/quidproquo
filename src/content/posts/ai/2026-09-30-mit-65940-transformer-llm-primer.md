@@ -22,7 +22,7 @@ glossary:
     context: "MIT 6.5940 L12 投影片第 73 頁。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-transformer-llm-primer-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-transformer-llm-primer-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -37,6 +37,11 @@ glossary:
 這篇只取**效率視角**：哪個設計吃記憶體、哪個吃算力、後來的變體各省了什麼。Transformer 的完整原理，本站有幾個更適合的起點：[CS224N 第 5 講：從 recurrence 到 Transformer](/posts/ai/2026-08-22-cs224n-transformers)、[CME295 第 1 講](/posts/ai/2026-09-29-cme295-transformer)與[第 2 講](/posts/ai/2026-09-29-cme295-transformer-tricks)、[CS336 的架構與超參數](/posts/ai/2026-08-22-cs336-architectures-hyperparameters)。
 
 第 6 頁的 Lecture Plan 有四段：Transformer 基礎、設計變體、LLM、進階主題（多模態 LLM）。
+
+```youtube
+url: https://www.youtube.com/watch?v=EV6xb4xY708
+title: EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940, Fall 2024)
+```
 
 ## Transformer 基礎：成本藏在哪
 
@@ -167,11 +172,6 @@ Perceiver Resampler 的設計本身就是效率選擇：視覺 token 越少，LL
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=EV6xb4xY708
-title: EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=EV6xb4xY708)
 

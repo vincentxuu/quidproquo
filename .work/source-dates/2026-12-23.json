@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-23",
+  "checkedAt": "2026-12-22T19:41:48.531Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publishedDate": "2026-12-21",
+      "status": "ok",
+      "detail": "2026-12-21（time）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Meta launches Muse Network for agent-to-agent coordination",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "publishedDate": "2026-12-21",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Moonshot AI releases Kimi K3.2 Flash with 1M context",
+      "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Earendil raises $25M seed and releases Pi Roam public alpha",
+      "sourceUrl": "https://earendil.com/posts/announcing-roam-and-seed/",
+      "publishedDate": "2026-12-21",
+      "status": "ok",
+      "detail": "2026-12-21（time）"
+    },
+    {
+      "id": "sig-005",
+      "title": "Pickle raises $73M Series A for personal AI agent in Korea",
+      "sourceUrl": "https://koreatimes.co.kr/business/companies/20261222/ai-agent-pickle-draws-73-mil-investment",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "Cognition brings Devin to iPhone and iPad",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-23（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "OpenAI Agents SDK for Python v0.29.0 adds A2A executor",
+      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+      "publishedDate": "2026-12-21",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-008",
+      "title": "Cloudflare Agents SDK v0.38.0 supports Pi 1.11",
+      "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-22-pi-harness-pi-1-11",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-009",
+      "title": "Pluto Security: zero-click RCE in VS Code-based AI IDEs incl. Cursor and Antigravity (CVE-2026-70094)",
+      "sourceUrl": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypiy2613831.shtml",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（meta:article:published_time）"
+    },
+    {
+      "id": "sig-010",
+      "title": "F5 AI Guardrails SSRF (CVE-2026-144435) added to CISA KEV",
+      "sourceUrl": "https://cybersecuritytracker.ai/vulnerabilities/CVE-2026-144435",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-23（time）"
+    },
+    {
+      "id": "sig-011",
+      "title": "White House AI task force memo: enforce existing laws against AI harms",
+      "sourceUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+      "publishedDate": "2026-12-22",
+      "status": "fetch-failed",
+      "detail": "不是 HTML（application/pdf）"
+    },
+    {
+      "id": "sig-012",
+      "title": "Meta WhatsApp ban on rival AI agents faces India CCI scrutiny",
+      "sourceUrl": "https://economictimes.indiatimes.com/tech/technology/metas-whatsapp-ai-agent-ban-faces-cci-complaint-as-rivals-seek-interim-relief-in-india/articleshow/136952488.cms",
+      "publishedDate": "2026-12-22",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-013",
+      "title": "DIFC enacts updated data protection regulations on AI systems",
+      "sourceUrl": "https://gulfbusiness.com/en/2026/artificial-intelligence/difc-enacts-updated-data-protection-regulations-to-strengthen-ai-governance",
+      "publishedDate": "2026-12-22",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-014",
+      "title": "Central Bank of Kenya tightens AI rules for payment providers",
+      "sourceUrl": "https://cioafrica.co/cbk-tightens-ai-rules-for-payment-providers-over-identity-fraud",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-015",
+      "title": "Brazil Chamber delays AI bill 2338/2023 vote to February 2027",
+      "sourceUrl": "https://latintimes.com/brazil-ai-bill-vote-delayed-february-2027-603248",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-23（json-ld）"
+    },
+    {
+      "id": "sig-016",
+      "title": "Dalpha raises $35M Series A for Social World Models",
+      "sourceUrl": "https://us.acrofan.com/detail.php?number=1030210",
+      "publishedDate": "2026-12-21",
+      "status": "ok",
+      "detail": "2026-12-22（json-ld）"
+    },
+    {
+      "id": "sig-017",
+      "title": "Desert Ant Labs raises €21M seed for on-device AI models",
+      "sourceUrl": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+      "publishedDate": "2026-12-22",
+      "status": "ok",
+      "detail": "2026-12-21（json-ld）"
+    },
+    {
+      "id": "sig-018",
+      "title": "OpenAI introduces GPT-6.2 Cyber for exploit finding and patching",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "publishedDate": "2026-12-21",
+      "status": "mismatch",
+      "detail": "signal 寫 2026-12-21，頁面 2026-12-23（time）"
+    },
+    {
+      "id": "sig-019",
+      "title": "Anthropic reports results of 14-day speed-limit pilot on AI self-improvement",
+      "sourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "publishedDate": "2026-12-21",
+      "status": "ok",
+      "detail": "2026-12-21（json-ld）"
+    }
+  ]
+}

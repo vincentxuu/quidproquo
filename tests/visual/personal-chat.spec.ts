@@ -144,7 +144,7 @@ for (const width of [1140, 1519, 1520, 1920]) {
   test(`article companion stays outside content with a 24px gutter at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/posts/ai/2026-08-30-ask-ai-pipeline-overview/');
-    await page.getByRole('button', { name: '✦ Ask AI', exact: true }).click();
+    await page.getByRole('button', { name: 'Ask AI', exact: true }).click();
     await expect(page.getByRole('region', { name: /目前文章/ })).toBeVisible();
     await expect.poll(async () => page.evaluate(() => {
       const panel = document.querySelector('.chat-sidebar-panel')!.getBoundingClientRect();

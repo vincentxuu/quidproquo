@@ -33,13 +33,18 @@ glossary:
     context: "The email-deletion incident at the start of the lecture happened because compaction lost the instruction to ask first."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-01-what-is-an-agent)
+> :globe: [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-01-what-is-an-agent)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 Lecture 1 of [CMU 11-768 AI Agents](https://www.cmu-agents.com/) (Aug 25, 2026; [recording](https://www.youtube.com/watch?v=UwfjzyLnvMg), [slides](https://www.cmu-agents.com/slides/lecture-01-agents.pdf)) comes in two halves. In the first, Daniel Fried strips an agent down to its minimum: a language model plus a loop that executes tools. In the second, Graham Neubig asks the next question: writing the loop isn't hard, so how do you make it actually work? His answer is a map of "six capabilities × two paths," and the course schedule is laid out along that map.
 
 This post follows the lecture in order: the opening successes and failures, the definition of an agent, the three steps from language model to agent, the six capabilities, the training-versus-harness trade-off, the five components of an agent system, and the course's learning objectives. Format, grading, and assignment details are in the [series overview](/posts/ai/2026-09-29-cmu-11768-course-overview-en).
+
+```youtube
+url: https://www.youtube.com/watch?v=UwfjzyLnvMg
+title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
+```
 
 ## Opening: agents can do big things, and break big things
 
@@ -281,11 +286,6 @@ Long context. Keeping every memory in context affects efficiency, not just accur
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 1, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=UwfjzyLnvMg
-title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
-```
 
 Original videos: [CMU AI Agents 2026: 1. What are Agents and How Do They Work?](https://www.youtube.com/watch?v=UwfjzyLnvMg)
 

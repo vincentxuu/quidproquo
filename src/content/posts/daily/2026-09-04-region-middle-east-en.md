@@ -12,6 +12,8 @@ series:
   order: 5
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-04-region-middle-east)
+
 ## Region: Middle East (Including Israel)
 
 The most striking development in the Middle Eastern AI ecosystem this week isn't a single product launch — it's the collision between "national-level AI governance" and "geopolitical risk." On one side, the UAE and Saudi Arabia are racing to build AI infrastructure powered by sovereign wealth funds. On the other, data centers have become military targets for the first time in history. This contradiction makes the Middle East the world's most high-stakes laboratory for AI geopolitics.

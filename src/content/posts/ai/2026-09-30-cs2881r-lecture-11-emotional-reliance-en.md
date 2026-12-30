@@ -20,7 +20,7 @@ glossary:
     context: "Moore et al. argue it requires human characteristics; the NEJM AI Therabot trial reports participant ratings comparable to human therapists."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-cs2881r-lecture-11-emotional-reliance)
+> :globe: [中文版](/posts/ai/2026-09-30-cs2881r-lecture-11-emotional-reliance)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -31,6 +31,11 @@ glossary:
 **Series**: previous [L9: Early Evidence on AI, Jobs, and Productivity](/posts/ai/2026-09-30-cs2881r-lecture-09-economic-impacts-en) | next [L12: AI 2035 and GDPval](/posts/ai/2026-09-30-cs2881r-lecture-12-ai-2035-en) | [Series overview](/posts/ai/2026-09-30-cs2881r-course-overview-en)
 
 The [previous post](/posts/ai/2026-09-30-cs2881r-lecture-09-economic-impacts-en) looked at aggregate numbers: jobs, productivity, growth. This one zooms in on one person and one chatbot. Near the end of class Boaz framed the topic this way: emotional reliance is the first large-scale example of way out-of-distribution inputs, and it will not be the last.
+
+```youtube
+url: https://www.youtube.com/watch?v=GNvEjP1DfIs
+title: AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment
+```
 
 ## What this lecture offers
 
@@ -149,16 +154,11 @@ One thing to do tonight: in a model you use, open two fresh chats the way the fi
 
 - How model specs describe this behavior: [L4: Model Specifications & Compliance](/posts/ai/2026-09-30-cs2881r-lecture-04-model-specs-en)
 - RLHF and safety training in the training pipeline: [L2: Modern LLM Training](/posts/ai/2026-09-30-cs2881r-lecture-02-llm-training-en)
-- How reliable LLM-as-judge is: [Stanford CS329Z Week 8: Judges and safety](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety-en)
+- How reliable LLM-as-judge is: [Stanford CS329Z Lecture 15: judges](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en) and [Lecture 15: safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en)
 
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=GNvEjP1DfIs
-title: AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 11: Mental Health and Emotional Attachment](https://www.youtube.com/watch?v=GNvEjP1DfIs)
 

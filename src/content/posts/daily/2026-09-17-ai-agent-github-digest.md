@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-17"
 date: 2026-09-17
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-security, agent-memory, agent-framework]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 33
 ---
 
+> :globe: [English version](/posts/daily/2026-09-17-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天上榜的專案分成兩條線：一條是幫 agent 擴充「感官」與「記憶」——讀懂整個網路的 CLI、統一知識/記憶/技能的虛擬檔案系統；另一條是幫 agent 補上「自我懷疑」的機制——Cloudflare 把資安稽核拆成六個階段，硬性規定找到問題的 agent 不能自己判定問題成立，必須換一個從頭嘗試推翻它的 agent。能力在往外擴張的同時，驗證機制也在往內收緊。
 
 ## Trending Repos
 
-### cloudflare/security-audit-skill ⭐ 6,504（+1,249 今日）
+### cloudflare/security-audit-skill ★ 6,504（+1,249 今日）
 
 [GitHub](https://github.com/cloudflare/security-audit-skill)　·　JavaScript　·　MIT
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### vercel/eve ⭐ 5,191
+### vercel/eve ★ 5,191
 
 [GitHub](https://github.com/vercel/eve)　·　TypeScript　·　Apache-2.0
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### volcengine/OpenViking ⭐ 37,736
+### volcengine/OpenViking ★ 37,736
 
 [GitHub](https://github.com/volcengine/OpenViking)　·　Python　·　AGPL-3.0
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### anthropics/knowledge-work-plugins ⭐ 24,221
+### anthropics/knowledge-work-plugins ★ 24,221
 
 [GitHub](https://github.com/anthropics/knowledge-work-plugins)　·　Python　·　Apache-2.0
 
@@ -61,7 +64,7 @@ series:
 
 ---
 
-### Panniantong/Agent-Reach ⭐ 82,445
+### Panniantong/Agent-Reach ★ 82,445
 
 [GitHub](https://github.com/Panniantong/Agent-Reach)　·　Python　·　MIT
 

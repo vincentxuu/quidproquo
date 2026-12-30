@@ -8,15 +8,15 @@ tags: [cs329z, ai-course, stanford, ai-agent, dspy, compound-ai-systems]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 6
+  order: 26
 tldr: "Lecture 08 拆開編排、通訊與協調，教你用 task ledger 和 worktree 管理分工；Lecture 09 從資料與評估出發，比較 context 優化、SFT、RL 與蒸餾。透過可追溯的 email 例子，判斷多加 agent 或優化哪一層才對準瓶頸。"
 description: "帶讀 Stanford CS329Z Week 5 兩堂課：AutoGen 的 conversable agent 與 conversation programming，GEPA 的反思式 prompt 演化與 test-time compute 的按難度分配，以及它們如何收斂成 HW1 收尾時的三選一。"
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-10-stanford-cs329z-week5-multiagent-optimization-en)
+> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-week5-multiagent-optimization-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。本週兩堂的錄影都由 Stanford Online 公開上架（約 79 與 81 分鐘）；本文依公開投影片與指定讀物整理，各節時間對照見各堂導讀。
 
 本次導讀以 Lecture 08–09 完整投影片文字與指定閱讀為底本；先備是 [Week 4 的 agent 迴圈與記憶分層](/posts/ai/2026-09-10-stanford-cs329z-week4-react-memory)。
 
@@ -25,6 +25,16 @@ draft: false
 但開過會的人都知道，會議本身有成本。誰先發言、結論誰寫、錯了算誰的，一樣都少不了。模型開會也一樣，而且錯得更安靜：上游 agent 的幻覺，會變成下游 agent 深信不疑的事實。週一（10/19，Multi-Agent Systems）的主讀物是 Wu 等人的 [AutoGen](https://arxiv.org/abs/2308.08155)（COLM 2024）：把開會規則寫成程式的框架。
 
 週三（10/21，Optimization）換了一個問題：不管單幹還是開會，可以先從三個地方檢查系統。改 prompt（換說明書）、改權重（換腦袋）、加推理算力（想久一點）。主讀物是 Snell 等人的 [test-time compute 論文](https://arxiv.org/abs/2408.03314)（ICLR 2025）與 Agrawal 等人的 [GEPA](https://arxiv.org/abs/2507.19457)。時間點很現實：[HW1 在 10/30 截止](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents)，這是交卷前最後一個完整週。這篇幫你決定力氣花在哪一軸。
+
+```youtube
+url: https://www.youtube.com/watch?v=TlX_ft_PQIM
+title: Multi-Agent Systems: When More Agents Help or Hurt | Stanford CS329Z Lecture 8 with Michael Ryan
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=e_m99aR7_3Q
+title: Optimizing AI Agents: Prompts vs. Weights (GEPA, GRPO) | Stanford CS329Z Lecture 9 with Michael Ryan
+```
 
 ## Lecture 08 投影片導讀：先設計分工，再追查失敗
 
@@ -90,7 +100,7 @@ Task ledger 記目標、分工、進度與未解問題；shared memory 保存共
 
 <a href="https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=12" data-slide-page="12">投影片第 12–22 頁</a>
 
-投影片先用 few-shot 的順序敏感性說明，內容相同不表示效果相同。STaR 與 DSPy 的 bootstrapping 從成功推理或任務軌跡建立可用材料；先跑出候選，再用指標篩選，避免把所有生成都當成好示範。這是資料與評估共同決定 context 的例子。
+投影片先用 few-shot 的順序敏感性說明，內容相同不表示效果相同。STaR 與 DSPy 的 bootstrapping 從成功推理或任務軌跡建立可用資料；先跑出候選，再用指標篩選，避免把所有生成都當成好示範。這是資料與評估共同決定 context 的例子。
 
 ### 第 23–69 頁：反思式搜尋：MIPROv2 到 GEPA
 
@@ -457,7 +467,7 @@ Prompt 會改變模型的輸出分布，微調也會改變模型對指令的反�
 
 ### 中階導讀
 
-**方法。** 在可評估的程式上交替產生訓練材料、微調與prompt搜尋，保留各階段的對照。
+**方法。** 在可評估的程式上交替產生訓練資料、微調與prompt搜尋，保留各階段的對照。
 
 **證據與結果。** 在論文的多跳問答與數學推理設定中，組合策略優於只調prompt或只調權重的比較設定。
 
@@ -531,23 +541,24 @@ Week 5 接著進入 Week 6 的嘉賓演講與 Data for Agentic Systems，[HW2 �
 
 ## 課程影片來源
 
-官方 Logistics 頁（2026-10-10 即時讀取）的 Lecture Recordings 一節寫明：講課錄影只能登入課程 Canvas 取得。我實際開啟課程 Canvas 入口（canvas.stanford.edu/courses/233286），被導向 Stanford 登入頁，確認有登入牆。課程官網與搜尋都沒有找到公開的 YouTube 或 OCW 錄影，所以沒有可嵌入的影片。
-
-課程與錄影入口：
-
-- [官方課程／講次來源](https://cs329z.stanford.edu/)
-- [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
-
-查核日期：2026-10-10。
+- 錄影：[Multi-Agent Systems: When More Agents Help or Hurt | Stanford CS329Z Lecture 8 with Michael Ryan](https://www.youtube.com/watch?v=TlX_ft_PQIM)（Stanford Online 頻道，2026-11-16 上架，全片約 79 分鐘）。各節時間對照見[第 8 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-08-multi-agent)。
+- 錄影：[Optimizing AI Agents: Prompts vs. Weights (GEPA, GRPO) | Stanford CS329Z Lecture 9 with Michael Ryan](https://www.youtube.com/watch?v=e_m99aR7_3Q)（Stanford Online 頻道，2026-11-17 上架，全片約 81 分鐘）。各節時間對照見[第 9 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-09-optimization)。
+- [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
+- 本文依公開投影片與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-11-28。
 
 ## 更新紀錄
 
+
+- 2026-11-28：Stanford Online 公開上架本週兩堂錄影，嵌入影片、把影片狀態改為已附影片，並改寫影片來源區。
 - 2026-10-23：依 Lecture 08–09 補入協調、worktree、權重優化與依評估選策略，新增完整教學例子、圖解與理解檢查。
 
 
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-09-29：HW1 改版（不再分 Part A／Part B、語料換成企業 email、改成不用框架的完整 harness），改寫「HW1 收尾」的十天計畫與各節「怎麼做」裡的作業對應
 - 2026-10-10：重查影片狀態。官方 Logistics 頁寫明錄影需登入課程 Canvas，實際開啟入口確認有登入牆，也沒有找到公開錄影；狀態改為需登入。
+
+- 2026-11-09：重查影片狀態。官方 Logistics 頁仍寫明錄影只能登入課程 Canvas 取得，Canvas 入口仍導向 Stanford 登入頁，也沒有找到這門課的公開錄影；狀態不變。
 
 ## 參考資料
 

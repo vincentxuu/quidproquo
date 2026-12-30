@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜MCP「能力洗白」漏洞：21,097 個伺服器篩出 787 個可疑、150 個確認可讀走你的 SSH 金鑰"
 date: 2026-10-18
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration, mcp]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 57
 ---
 
-> 🌏 [English version](/posts/daily/2026-10-18-security-mcp-filesystem-capability-laundering-en)
+> :globe: [English version](/posts/daily/2026-10-18-security-mcp-filesystem-capability-laundering-en)
 
 ## 事件概述
 

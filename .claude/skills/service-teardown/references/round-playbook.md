@@ -13,7 +13,7 @@
 | R5 | L5 | 失敗注入：讓可控步驟失敗，看錯誤如何呈現、燒不燒額度 | 可注入／不可注入表、失敗序列 |
 | R6 | L6（＋L7） | 對照同服務其他入口／自家產品；若允許，內部盤點 | 對照表、改善路線、不要照抄清單 |
 
-Genspark 那批走的是另一種切法：**每個機制各開一輪**（AI Edit、渲染、匯出、Save Point、路由差異），最後兩輪對照 MaiAgent。機制彼此獨立、要分頭餵給不同開發任務時用這種。
+Genspark 那批走的是另一種切法：**每個機制各開一輪**（AI Edit、渲染、匯出、Save Point、路由差異），最後兩輪對照自家產品。機制彼此獨立、要分頭餵給不同開發任務時用這種。
 
 ## 安全的測試動作
 
@@ -22,7 +22,7 @@ Genspark 那批走的是另一種切法：**每個機制各開一輪**（AI Edit
 - 讀對方公開的 content／files API（自己的專案）。
 
 需要寫入時：
-- 專用低風險 repo／專案（例 `maiagent-api-examples`），檔名帶 `WALKTHROUGH_TEST`／`safe to delete`。
+- 專用低風險 repo／專案（例 `example-repo`），檔名帶 `WALKTHROUGH_TEST`／`safe to delete`。
 - 分支用對方預設前綴（`claude/…`），事後刪；PR 開了就關。
 - Routine／排程建立時 **Enabled=Off**、名稱標 `(safe to delete)`，測完刪。
 

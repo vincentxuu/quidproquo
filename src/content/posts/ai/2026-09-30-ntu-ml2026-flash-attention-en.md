@@ -26,13 +26,18 @@ glossary:
     context: "This is the core trick that lets Flash Attention finish softmax and the weighted sum in one pass."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-ml2026-flash-attention)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-ml2026-flash-attention)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This guide is based on the 3/20 materials of [NTU Hung-yi Lee's Machine Learning 2026 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php) (taught in Mandarin).** It is part 6 of the [Reading NTU Hung-yi Lee Machine Learning 2026 Spring](/posts/ai/2026-09-30-ntu-ml2026-course-overview-en) series. The previous post is [HW2: An AI Agent as an AI Engineer](/posts/ai/2026-09-30-ntu-ml2026-hw2-agent-as-ai-engineer-en). The earlier posts were about agents: [OpenClaw](/posts/ai/2026-09-30-ntu-ml2026-openclaw-anatomy-en) prepends a long system prompt to every message you send, and [Context Engineering](/posts/ai/2026-09-30-ntu-ml2026-context-engineering-en) deals with context that no longer fits. This post moves inside the model: **when inputs run to tens or hundreds of thousands of tokens, why does generation slow down, and how do you speed it up?**
 
 Official materials used: the slides [inference.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/inference.pdf), pages 1–28 (55 pages total; the second half is the [next post on KV Cache](/posts/ai/2026-09-30-ntu-ml2026-kv-cache-en)), the lecture video [加快語言模型生成速度 (1/2)：Flash Attention](https://youtu.be/vXb2QYOUzl4) (in Mandarin), and the [demo Colab](https://colab.research.google.com/drive/1KoeKKIXSXI9b-pYg0kun3-uLQkP6p_hC?usp=sharing) linked on slide 28. Access level is **A3**: slides (pdf/pptx), recording, and demo code are all public. There is no quiz for this lecture; the matching exercises are in [HW3](/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference-en).
+
+```youtube
+url: https://www.youtube.com/watch?v=vXb2QYOUzl4
+title: Video: Speeding up LM generation (1/2): Flash Attention (in Mandarin)
+```
 
 ## Prerequisite: you are expected to know Transformers
 
@@ -150,22 +155,15 @@ His conclusion: Flash Attention gets a several-fold speed-up just by carrying da
 - **Try it**: open the demo Colab, extend `SEQ_LENS` to 8192, and check whether the speed-up keeps growing. Then shrink `B` and `H` and see whether Flash Attention still pays off for short sequences.
 - **Related on this site**: the [Stanford CS336 inference guide](/posts/ai/2026-08-22-cs336-inference-en) covers memory-bound workloads from a roofline angle, and the [CME295 LLM systems guide](/posts/ai/2026-09-29-cme295-llm-systems-en) also covers Flash Attention and inference optimization.
 
-## What this post could and could not verify
+## What this post leaves out
 
-Verified: the structure and text of slides 1–28, the video transcript (from the zh-TW captions on YouTube), the demo Colab's code and saved outputs, and the titles of cited papers (checked on arXiv).
-
-Not verified: which model the real-model demo used. The instructor says Yi-34B in the transcript, while the saved Colab code names `google/gemma-3-4b-it`; the two disagree, so this post draws no conclusion and reports trends only. The timings in the lecture do not match the saved Colab output (the longest saved run did not hit OOM), so the real-model section reports trends only, not seconds. Slides 11–27 are mostly animated figures, so their content is paraphrased from the transcript.
+The lecture and the Colab disagree on which model the real-model demo used: the instructor says Yi-34B, while the saved Colab code names `google/gemma-3-4b-it`. The timings in the lecture also don't match the saved Colab output (the longest saved run did not hit OOM). So the real-model section reports trends only, not seconds. Slides 11–27 are mostly animated figures, so their content follows the instructor's narration.
 
 Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-overview-en) | Previous: [HW2: An AI Agent as an AI Engineer](/posts/ai/2026-09-30-ntu-ml2026-hw2-agent-as-ai-engineer-en) | Next: [Faster Generation, Part 2: KV Cache](/posts/ai/2026-09-30-ntu-ml2026-kv-cache-en)
 
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=vXb2QYOUzl4
-title: Video: Speeding up LM generation (1/2): Flash Attention (in Mandarin)
-```
 
 Original videos: [Video: Speeding up LM generation (1/2): Flash Attention (in Mandarin)](https://www.youtube.com/watch?v=vXb2QYOUzl4)
 
@@ -182,6 +180,7 @@ Content check: verified against the video transcript (2026-10-10): video vXb2QYO
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Matched against the official course page and YouTube: lecture and embedded videos agree and are publicly embeddable, so status is now Videos included.
 - 2026-10-10: Checked the video content against its transcript. The transcript names Yi-34B for the real-model demo while the Colab code names gemma-3-4b-it; the post now states both. Everything else matches.
+- 2026-11-23: Rewrote the closing verification notes as the limits that matter to readers.
 
 ## References
 

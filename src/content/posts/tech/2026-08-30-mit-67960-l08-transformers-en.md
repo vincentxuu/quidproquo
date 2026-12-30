@@ -19,13 +19,18 @@ series:
   order: 13
 ---
 
-> 🌏 [中文版](/posts/tech/2026-08-30-mit-67960-l08-transformers)
+> :globe: [中文版](/posts/tech/2026-08-30-mit-67960-l08-transformers)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Source version**: based on **MIT 6.7960 Fall 2024 OCW**. Videos, slides, and assignments are public at [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/). This lecture is taught by **Phillip Isola**; the required reading is the *Transformers* note (examples are visual, but the architecture applies to any data).
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=Q1HOKrNeh2M
+title: MIT 6.7960 Fall 2024 — Lec 08. Architectures: Transformers
+```
 
 ## The three core ideas
 
@@ -95,11 +100,6 @@ So the Transformer does not "overturn" earlier architectures — it expands the 
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=Q1HOKrNeh2M
-title: MIT 6.7960 Fall 2024 — Lec 08. Architectures: Transformers
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 08. Architectures: Transformers](https://www.youtube.com/watch?v=Q1HOKrNeh2M)
 

@@ -24,13 +24,18 @@ glossary:
         url: "https://github.com/andrewyng/aisuite"
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nccu-genai-09-ai-agents)
+> :globe: [中文版](/posts/ai/2026-09-30-nccu-genai-09-ai-agents)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This guide covers semester 1132 (spring 2025) of Yen-Lung Tsai's NCCU course *Generative AI: Text and Image Synthesis Principles and Practice*.** It is part 9 of the [Reading NCCU Yen-Lung Tsai Generative AI](/posts/ai/2026-09-30-nccu-genai-course-overview-en) series and follows [L08 on RAG](/posts/ai/2026-09-30-nccu-genai-08-rag-en). It is also the last lecture of the text half of the course. Image generation starts next week.
 
 It draws on four official sources: [video 09](https://www.youtube.com/watch?v=49fwh6oc5Nc) (2025-04-15, about 2 h 58 min), the 33-page GenAI09 slides in the instructor's [slide folder](https://drive.google.com/drive/folders/1c6A9Pa-c7cNi5kHUp7j-ccgYBRy9JpeA), the [AI-Demo](https://github.com/yenlung/AI-Demo) notebooks [`【Demo07a】AI代理設計模式_Reflection`](https://yenlung.me/AI07a) and [`【Demo07c】AI代理設計模式_員瑛式思考生成器Two_Stage_CoT版`](https://yenlung.me/AI07c), and the week 9 homework on the [Chang Gung satellite course page](https://yangchihyuan.github.io/courses/GenerativeAI2025) (in Mandarin). Access level: **A3**. One caveat: both notebooks were last committed on 2025-10-28, after the semester ended. **What follows quotes the current repo version, not the one used in class.**
+
+```youtube
+url: https://www.youtube.com/watch?v=49fwh6oc5Nc
+title: 【生成式 AI】09.為什麼大家說2025年是AI Agents元年（YouTube 錄影）
+```
 
 ## Where this week sits in the course
 
@@ -222,11 +227,6 @@ Previous: [L08 RAG: principles and practice](/posts/ai/2026-09-30-nccu-genai-08-
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable (the player response on 2026-10-10 shows playableInEmbed true). The video has no obtainable captions: the recording chapters and times this post cites come from the video description, were checked only against that description, and were not listened to, so there is no "verified against the transcript" mark. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=49fwh6oc5Nc
-title: 【生成式 AI】09.為什麼大家說2025年是AI Agents元年（YouTube 錄影）
-```
 
 Original videos: [【生成式 AI】09.為什麼大家說2025年是AI Agents元年（YouTube 錄影）](https://www.youtube.com/watch?v=49fwh6oc5Nc)
 

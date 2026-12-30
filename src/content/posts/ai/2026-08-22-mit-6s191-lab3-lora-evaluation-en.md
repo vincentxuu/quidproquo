@@ -13,7 +13,7 @@ description: "A bilingual implementation guide for MIT 6.S191 2026 Lab 3: execut
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-mit-6s191-lab3-lora-evaluation)
+> :globe: [中文版](/posts/ai/2026-08-22-mit-6s191-lab3-lora-evaluation)
 
 **Video status: Checked: no corresponding recording link listed on the public official page.** [Source details](#course-video-sources)
 
@@ -43,22 +43,24 @@ Keep a notebook copy, one reproducible end-to-end run, and a short conclusion: w
 This lab has the most dependencies: a Colab GPU, Comet/Opik, and an OpenRouter key. The [official Lab 3 notebook](https://github.com/MITDeepLearning/introtodeeplearning/blob/2026/lab3/LLM_Finetuning.ipynb) warns that capable judges may cost money and free models may be rate-limited; recheck current terms.
 
 ## Course video sources
-Rechecked against the live official course page on 2026-10-10: the public page lists lecture recordings only and no recording dedicated to this article (the lab is provided as official GitHub notebooks).
+Rechecked against the live official course page on 2026-11-09: the public page lists lecture recordings only and no recording dedicated to this article (the lab is provided as official GitHub notebooks).
 
 Course and recording entries:
 
-- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/)
+- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/2026/index.html)
 
-Checked: 2026-10-10.
+Checked: {{course-check}}.
 
 ## Update Log
 
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Live-checked the official public page: it still lists lecture recordings only, with none dedicated to this article, so the status is now “Checked: no corresponding recording link listed on the public official page.”
+- 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live. The course home page now shows the 2027 edition, so the 2026 links point to the 2026 archive page, which still lists the nine public lecture videos; the status is unchanged.
 
 ## References
 
-- [MIT 6.S191 2026 course site](https://introtodeeplearning.com/)
+- [MIT 6.S191 2026 course site](https://introtodeeplearning.com/2026/index.html)
 - [Official 2026 Lab 3 code and notebooks](https://github.com/MITDeepLearning/introtodeeplearning/tree/2026/lab3)
 - [Official repository README](https://github.com/MITDeepLearning/introtodeeplearning/blob/2026/README.md)
 - On this site: [Complete MIT 6.S191 guide](/posts/ai/2026-08-21-mit-6s191-introduction-to-deep-learning-en)

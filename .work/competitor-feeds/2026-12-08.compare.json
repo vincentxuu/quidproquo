@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-08",
+  "signals": 7,
+  "referenceItems": 250,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "the-decoder",
+        "the-ai-daily-in",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Read more",
+      "url": "https://nibbu.online/?utm_source=theneuron"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "juya"
+      ],
+      "title": "Formal Papers",
+      "url": "https://github.com/google-deepmind/formal-papers?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=deepmind-turned-28-000-papers-into-code"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "cutting fully AI-generated songs out of subscription payouts",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "called for limits",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya"
+      ],
+      "title": "Reuters reported",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=deepmind-turned-28-000-papers-into-code"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "prompting guide",
+      "url": "https://www-cdn.anthropic.com/62df988c101af71291b06843b63d39bbd600bed8.pdf?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=deepmind-turned-28-000-papers-into-code"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "A new study estimated that 3.22% of 2026 state supreme court opinions show signs of AI-assisted writing, the highest of any court level studied.",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=deepmind-turned-28-000-papers-into-code"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme"
+      ],
+      "title": "Notion Notetaker",
+      "url": "https://www.notion.com/releases/2026-12-01?utm_source=theneuron"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends-cn"
+      ],
+      "title": "Frontier for All",
+      "url": "https://openaifoundation.org/news/introducing-frontier-for-all?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Rocket Learning",
+      "url": "https://fellowship.sites.openaifoundation.org/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends"
+      ],
+      "title": "Rutgers researchers",
+      "url": "https://www.rutgers.edu/news/what-are-people-asking-chatgpt-researchers-examine-millions-conversations?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "geeknews"
+      ],
+      "title": "released MedGemma 2",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+      "feeds": [
+        "opentrends"
+      ],
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    }
+  ],
+  "noHits": [
+    "sig-002",
+    "sig-004",
+    "sig-005",
+    "sig-006"
+  ],
+  "regionItems": {
+    "us": 94,
+    "china": 32,
+    "middle-east": 6,
+    "europe": 31,
+    "japan": 17,
+    "korea": 13,
+    "india": 26,
+    "taiwan": 7,
+    "global": 24
+  },
+  "regionMatchedItems": {
+    "us": 11,
+    "china": 2,
+    "india": 2,
+    "taiwan": 1,
+    "global": 1
+  },
+  "regionCoveredSignals": {
+    "us": 3,
+    "india": 1,
+    "global": 1
+  }
+}

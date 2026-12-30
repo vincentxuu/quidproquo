@@ -14,11 +14,16 @@ description: "A guide to rational decisions, machine learning, deep learning, LL
 draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-08-22-berkeley-cs188-machine-learning)
+> :globe: [中文版](/posts/learning/2026-08-22-berkeley-cs188-machine-learning)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 [Lectures 19–25](https://inst.eecs.berkeley.edu/~cs188/sp26/) move from rational decisions and value of perfect information to decision trees, linear regression, Naive Bayes, neural networks, language models, and fine-tuning. [Project 5](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj5/) implements the second half in PyTorch through nonlinear regression, digit and language classification, CNNs, attention, and an optional character-GPT.
+
+```youtube
+url: https://www.youtube.com/watch?v=qd1cyMpmbRs
+title: CS188 Spring 2026 Lecture 19: Rational Decisions
+```
 
 ## This is not a replacement for a full deep-learning course
 
@@ -37,11 +42,6 @@ Series navigation: [Previous: Bayes nets and Ghostbusters](/posts/learning/2026-
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist ([CS188 SP26] Live Lectures, 28 videos) were checked live on 2026-10-10; the lecture recording embedded here is listed there as a “Recording”. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=qd1cyMpmbRs
-title: CS188 Spring 2026 Lecture 19: Rational Decisions
-```
 
 Original videos: [CS188 Spring 2026 Lecture 19: Rational Decisions](https://www.youtube.com/watch?v=qd1cyMpmbRs)
 

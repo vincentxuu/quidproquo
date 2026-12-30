@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-24",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.MA new listing Wednesday 2026-12-23 (cs.AI 119 new, cs.MA 8 new + 9 cross); all cs.AI new titles and cs.MA titles screened via web_extract",
+    "layerB": [
+      "HF Daily Papers API (first 30k chars only; no relevant agent paper)",
+      "Semantic Scholar (429 rate limited)"
+    ],
+    "layerC": "lookback not run in depth: no watch entries re-entered"
+  },
+  "generatedAt": "2026-12-23T18:36:54.136167Z",
+  "toolDegradation": "Semantic Scholar API 429; citation signals unavailable. Groundlane MCP worked (web_fetch/web_extract).",
+  "candidates": [
+    {
+      "arxivId": "2612.35728",
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "AAAI 2027 workshop LLM Agents Under Threat in Cyberspace (non-archival)",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not listed",
+      "communitySignals": [
+        "not on HF Daily first page"
+      ],
+      "decision": "selected",
+      "reason": "selected: reach/obedience decomposition overturns the intuition that role separation protects; matched single vs 3 topologies",
+      "todayImportance": "high",
+      "primaryLimitation": "one attack payload, same model for every agent",
+      "hiddenAssumption": "a single topology-unaware compliance_directive payload represents real attackers",
+      "hiddenAssumptionImpact": "direction (relay raises obedience) likely holds; magnitudes and reach could shift with topology-aware attacks",
+      "credibility": "conditional",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-provided",
+      "editorialConfidence": "medium",
+      "presentation": "clear",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.36344",
+      "title": "How Much of Agent-Benchmark Progress Is Certifiable?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "BioClarity AI; IIT Bhubaneswar",
+      "communitySignals": [
+        "not on HF Daily first page"
+      ],
+      "decision": "selected",
+      "reason": "selected: first computable account of selection charge on agent leaderboards, separates new-task vs new-environment claims",
+      "todayImportance": "high",
+      "primaryLimitation": "'new environments' is resampling from benchmark generator; contamination out of scope",
+      "hiddenAssumption": "benchmark environments are draws from a law that also generates future environments",
+      "hiddenAssumptionImpact": "new-environment certificates would not transfer if benchmark was curated; new-task certificates unaffected",
+      "credibility": "conditional",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "full-artifacts",
+      "editorialConfidence": "medium",
+      "presentation": "clear",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.36303",
+      "title": "When Does the Harness Matter for LLM-Driven Discovery?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "Duke; Minnesota; Caltech; RedHat",
+      "communitySignals": [
+        "not on HF Daily first page"
+      ],
+      "decision": "selected",
+      "reason": "selected: controls model and budget unit at once; shows rankings are unstable",
+      "todayImportance": "medium",
+      "primaryLimitation": "author-default configs, no tuning; only two Claude models; $60 cap",
+      "hiddenAssumption": "author-default harness configs represent each harness's quality",
+      "hiddenAssumptionImpact": "rankings describe untuned defaults only; tuning could reorder them",
+      "credibility": "pass",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-provided",
+      "editorialConfidence": "medium",
+      "presentation": "clear",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.36306",
+      "title": "Feedback Is Not a Free Lunch: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not assessed",
+      "communitySignals": [
+        "not on HF Daily first page"
+      ],
+      "decision": "watch",
+      "reason": "same subject area as the selected harness paper but evidence is mostly correlational (best runs per model, a toy BO setting); 15-task matched study shows mixed sign; weaker than selected harness paper's 286-run controlled comparison",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "best-run program diversity reflects exploration cost rather than run noise",
+      "hiddenAssumptionImpact": "mechanism claim weakens, mixed-sign empirical result remains",
+      "relevance": "direct",
+      "todayImportance": "medium"
+    },
+    {
+      "arxivId": "2612.36177",
+      "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not assessed",
+      "communitySignals": [
+        "not on HF Daily first page"
+      ],
+      "decision": "rejected",
+      "reason": "topic (self-improving agents violating visible rules) was covered by 2026-12-23 digest paper 2612.32722; no new angle assessed from abstract",
+      "rejectionCategory": "stale",
+      "relevance": "direct"
+    },
+    {
+      "arxivId": "2612.36294",
+      "title": "Aligning Rule-Governed Agents and Their Evaluation",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not assessed",
+      "communitySignals": [
+        "not on HF Daily first page"
+      ],
+      "decision": "rejected",
+      "reason": "same rule-governed-agent theme as yesterday's digest; not read beyond title",
+      "rejectionCategory": "stale",
+      "relevance": "direct"
+    },
+    {
+      "arxivId": "2612.35807",
+      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not assessed",
+      "communitySignals": [
+        "not on HF Daily first page"
+      ],
+      "decision": "watch",
+      "reason": "title only screened; not read beyond listing, no credibility scan done",
+      "rejectionCategory": "evidence-insufficient",
+      "relevance": "direct"
+    },
+    {
+      "arxivId": "2612.36145",
+      "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not assessed",
+      "communitySignals": [
+        "not on HF Daily first page"
+      ],
+      "decision": "watch",
+      "reason": "title only screened; memory-retrieval method, no body read",
+      "rejectionCategory": "evidence-insufficient",
+      "relevance": "direct"
+    }
+  ]
+}

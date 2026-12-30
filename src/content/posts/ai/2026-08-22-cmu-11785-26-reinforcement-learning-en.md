@@ -14,11 +14,16 @@ series:
   order: 26
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-cmu-11785-26-reinforcement-learning)
+> :globe: [中文版](/posts/ai/2026-08-22-cmu-11785-26-reinforcement-learning)
 
 **Video status: Videos included; playback has not been rechecked individually.** [Source details](#course-video-sources)
 
 This article covers CMU 11-785 Spring 2026 **Lecture 26: Reinforcement Learning**. Its primary evidence is the [official slide deck](https://deeplearning.cs.cmu.edu/S26/documents/slides/Reinforcement_Learning_S26.pdf) and [official YouTube recording](https://youtu.be/NTd9W1rqIYk). It reconstructs only what those materials support and does not invent classroom dialogue or unpublished remarks.
+
+```youtube
+url: https://www.youtube.com/watch?v=NTd9W1rqIYk
+title: Lecture 26 official YouTube recording
+```
 
 ## What this lecture addresses
 
@@ -51,11 +56,6 @@ Close the slides and write the lecture's input, output, objective, and one failu
 ## Course video sources
 
 Recording links have been checked against the official course page for the edition used by this article.
-
-```youtube
-url: https://www.youtube.com/watch?v=NTd9W1rqIYk
-title: Lecture 26 official YouTube recording
-```
 
 Original videos: [Lecture 26 official YouTube recording](https://www.youtube.com/watch?v=NTd9W1rqIYk)
 

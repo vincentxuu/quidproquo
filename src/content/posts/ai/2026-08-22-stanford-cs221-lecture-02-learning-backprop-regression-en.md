@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-02-learning-backprop-regression)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-02-learning-backprop-regression)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article uses only two executable artifacts: [`backpropagation.py`](https://stanford-cs221.github.io/autumn2025-lectures/?trace=backpropagation) and [`linear_regression.py`](https://stanford-cs221.github.io/autumn2025-lectures/?trace=linear_regression). The agenda is deliberately narrow: use tensors and `einsum` to make axes explicit, turn a scalar loss into a computation graph, then connect the same differentiation and update steps to linear regression. Every value, name, shape, and algorithmic step below follows what those two files actually contain.
 
 > Material gap: the source files provide executable lecture artifacts and code, but not classroom Q&A, a complete spoken explanation, additional experimental results, or assignment solutions. This article does not fill those gaps with plausible-sounding claims.
+
+```youtube
+url: https://www.youtube.com/watch?v=ypZJaTqrNdk
+title: Stanford CS221 | Autumn 2025 | Lecture 2: Learning I
+```
 
 ## Agenda: from tensor operations to a learning loop
 
@@ -117,11 +122,6 @@ The lecture’s concrete deliverable is a representation that can be checked ste
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 2, the same term and lecture number this article follows. It matches item 2 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=ypZJaTqrNdk
-title: Stanford CS221 | Autumn 2025 | Lecture 2: Learning I
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 2: Learning I](https://www.youtube.com/watch?v=ypZJaTqrNdk)
 

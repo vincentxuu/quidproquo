@@ -1,0 +1,37 @@
+
+> quidproquo@0.0.1 astro /Users/xiaoxu/Projects/quidproquo
+> astro check
+
+22:18:03 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+22:18:03 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+22:18:05 [content] Syncing content
+node:internal/process/promises:332
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+AstroError [UnknownFilesystemError]
+    at MutableDataStore.writeToDisk (file:///Users/xiaoxu/Projects/quidproquo/node_modules/.pnpm/astro@7.3.2_@astrojs+markdown-remark@7.3.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.3_@_b300464a9d4bd06f0871512eccfebe52/node_modules/astro/dist/content/mutable-data-store.js:450:13)
+    at async MutableDataStore.writeToDisk (file:///Users/xiaoxu/Projects/quidproquo/node_modules/.pnpm/astro@7.3.2_@astrojs+markdown-remark@7.3.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.3_@_b300464a9d4bd06f0871512eccfebe52/node_modules/astro/dist/content/mutable-data-store.js:455:9)
+    at async Timeout._onTimeout (file:///Users/xiaoxu/Projects/quidproquo/node_modules/.pnpm/astro@7.3.2_@astrojs+markdown-remark@7.3.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.3_@_b300464a9d4bd06f0871512eccfebe52/node_modules/astro/dist/content/mutable-data-store.js:279:9) {
+  loc: undefined,
+  title: 'An unknown error occurred while reading or writing files to disk.',
+  hint: 'It can be caused by many things, eg. missing permissions or a file not existing we attempt to read. Check the error cause for more details.',
+  frame: undefined,
+  type: 'AstroError',
+  [cause]: Error: ENOENT: no such file or directory, rename '/Users/xiaoxu/Projects/quidproquo/node_modules/.astro/data-store.json.tmp' -> '/Users/xiaoxu/Projects/quidproquo/node_modules/.astro/data-store.json'
+      at async Object.rename (node:internal/fs/promises:781:10)
+      at async writeFileAtomic (file:///Users/xiaoxu/Projects/quidproquo/node_modules/.pnpm/astro@7.3.2_@astrojs+markdown-remark@7.3.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.3_@_b300464a9d4bd06f0871512eccfebe52/node_modules/astro/dist/content/data-store-writer.js:53:3)
+      at async FileWriter.write (file:///Users/xiaoxu/Projects/quidproquo/node_modules/.pnpm/astro@7.3.2_@astrojs+markdown-remark@7.3.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.3_@_b300464a9d4bd06f0871512eccfebe52/node_modules/astro/dist/content/data-store-writer.js:65:12)
+      at async MutableDataStore.writeToDisk (file:///Users/xiaoxu/Projects/quidproquo/node_modules/.pnpm/astro@7.3.2_@astrojs+markdown-remark@7.3.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.3_@_b300464a9d4bd06f0871512eccfebe52/node_modules/astro/dist/content/mutable-data-store.js:445:24)
+      at async MutableDataStore.writeToDisk (file:///Users/xiaoxu/Projects/quidproquo/node_modules/.pnpm/astro@7.3.2_@astrojs+markdown-remark@7.3.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.3_@_b300464a9d4bd06f0871512eccfebe52/node_modules/astro/dist/content/mutable-data-store.js:455:9)
+      at async Timeout._onTimeout (file:///Users/xiaoxu/Projects/quidproquo/node_modules/.pnpm/astro@7.3.2_@astrojs+markdown-remark@7.3.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.3_@_b300464a9d4bd06f0871512eccfebe52/node_modules/astro/dist/content/mutable-data-store.js:279:9) {
+    errno: -2,
+    code: 'ENOENT',
+    syscall: 'rename',
+    path: '/Users/xiaoxu/Projects/quidproquo/node_modules/.astro/data-store.json.tmp',
+    dest: '/Users/xiaoxu/Projects/quidproquo/node_modules/.astro/data-store.json'
+  }
+}
+
+Node.js v25.6.1
+ ELIFECYCLE  Command failed with exit code 1.

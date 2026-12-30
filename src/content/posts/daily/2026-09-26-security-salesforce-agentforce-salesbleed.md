@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜SalesBleed——Salesforce Agentforce 三個漏洞讓 CRM 資料零點擊外洩、AI Agent 淪為匿名釣魚工具"
 date: 2026-09-26
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 38
 ---
 
-> 🌏 [English version](/posts/daily/2026-09-26-security-salesforce-agentforce-salesbleed-en)
+> :globe: [English version](/posts/daily/2026-09-26-security-salesforce-agentforce-salesbleed-en)
 
 ## 事件概述
 

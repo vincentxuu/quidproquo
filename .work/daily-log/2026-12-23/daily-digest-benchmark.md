@@ -1,0 +1,4 @@
+- 產出雙語報告 `src/content/posts/daily/2026-12-23-benchmark-multi.md` 與 `src/content/posts/daily/2026-12-23-benchmark-multi-en.md`（AI Benchmark Watch order 16），並更新 `src/data/daily-signals/benchmark-snapshot.json`（涵蓋 CursorBench 4.1 易主 GPT-6.3 Astra 67.7% ＋ Opus 5.6 首登全表第 5、Perplexity CLI 並列 AA Coding Agent Index 第一、Claude Opus 5.6 登頂 AA Intelligence Index v5.1）。
+- Groundlane：`web_search` 與 `web_fetch` 皆可用；`web_search` 內部顯示 tavily/brave 不可用，由 Groundlane 內建 fallback 改走 keenable/you；`web_fetch` 對 `perplexity.ai/hub/blog/intelligence-architecture` 單次出現 `MCP response stream carried no JSON-RPC result`，改以 `artificialanalysis.ai` 公告頁核實（未依賴該失敗頁面）。
+- diagram-preview 未跑：無瀏覽器（Playwright chromium 不存在，已 `--skip-if-no-browser`），`check:diagram-geometry` 與 `check:diagram-text` 均已過（2 篇、2 張圖、0 個錯誤）。
+- 依指示停留於 `agent/` 分支、不執行 `pnpm install`、不 git push、不開 PR。

@@ -10,7 +10,7 @@ tldr: "原廠寫的 10 年是「最長壽命」：存放良好、從沒損傷也
 draft: false
 series:
   name: "攀岩裝備"
-  order: 12
+  order: 14
 glossary:
   - term: "最長壽命"
     aliases: ["Lebensdauer", "maximum lifetime", "lifespan"]
@@ -30,7 +30,7 @@ glossary:
     context: "下放時繩子固定磨同一個位置，會在鉤環上磨出銳利的凹槽。"
 ---
 
-> 🌏 [English version](/posts/climbing/2026-10-19-climbing-gear-inspection-retirement-en)
+> :globe: [English version](/posts/climbing/2026-10-19-climbing-gear-inspection-retirement-en)
 
 你的吊帶標籤寫著五年前製造。你查了一下，Petzl 說紡織品最多 10 年，你鬆了一口氣：還有五年。然後你又看到 Black Diamond 說，吊帶正常使用的預期壽命大約三年。到底誰對？
 
@@ -309,9 +309,11 @@ DAV 說掉落本身不會產生髮絲裂紋，看起來沒事通常就沒事；B
 9. [普魯士繩](/posts/climbing/2026-10-24-prusik-cord)：自己打結或買縫好的、尼龍或芳綸。
 10. [岩楔](/posts/climbing/2026-10-24-climbing-nuts)：彎曲或 offset、第一套買幾號。
 11. [活動岩楔](/posts/climbing/2026-10-24-climbing-cams)：第一套帶到幾號、跨品牌號碼對照。
-12. 本篇：檢查、保養與汰換。
+12. [衛星通訊器與 PLB](/posts/climbing/2026-11-01-satellite-messengers-plb)：雙向還是單向、台灣怎麼開通、按下 SOS 之後。
+13. [對講機](/posts/climbing/2026-11-01-climbing-radios)：台灣、歐洲、美國各能合法用哪一種、多繩距怎麼講。
+14. 本篇：檢查、保養與汰換。
 
-第 1 到 11 篇每篇都比較了幾款現行型號，附評測與實測、心得影片。
+第 1 到 13 篇每篇都比較了幾款現行型號，附評測與實測、心得影片。
 
 ## 延伸觀看：器材實測與教學頻道
 
@@ -322,6 +324,7 @@ DAV 說掉落本身不會產生髮絲裂紋，看起來沒事通常就沒事；B
 
 ## 更新紀錄
 
+- 2026-11-01：系列新增衛星通訊器與 PLB、對講機兩篇，本篇改為第 14 篇，系列回顧補上這兩篇
 - 2026-10-24：系列改成一個裝備一篇，本篇改為第 12 篇；吊帶縫線的轉手連結改指向吊帶篇，系列回顧改成完整的 13 篇清單，並指向岩楔、活動岩楔、普魯士繩、粉袋各篇的檢查段落
 - 2026-10-23：補充 HowNOT2、Hard Is Easy 等頻道的器材實測影片與頻道介紹
 

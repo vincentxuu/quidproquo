@@ -10,10 +10,10 @@ series:
   order: 2
 tldr: "I give credit to designs that reduce the work of starting again: knowing what to practice when opening an app, and where to resume after a break. Paths, streaks and social commitments offer different reasons to return."
 description: "A cross-product analysis of getting started, reasons to return and resuming after a break, through empathy, human motivation and experience over time."
-draft: true
+draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-10-26-speaking-practice-consistency)
+> :globe: [中文版](/posts/learning/2026-10-26-speaking-practice-consistency)
 
 I have used plenty of vocabulary and learning apps without finding much motivation to keep practicing. My speaking practice with ChatGPT, Gemini and Grok has also been intermittent. The tools remain available; I do not keep returning.
 

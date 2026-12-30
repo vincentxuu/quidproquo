@@ -21,13 +21,18 @@ series:
   order: 3
 ---
 
-> 🌏 [English version](/posts/tech/2026-10-13-mit-67960-l02-how-to-train-a-neural-net-en)
+> :globe: [English version](/posts/tech/2026-10-13-mit-67960-l02-how-to-train-a-neural-net-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**（對應 OCW Lec 02 How to Train a Neural Net，Sara Beery 主講）。本文依 OCW 官方逐字稿與投影片整理；逐字稿沒有時間戳，所以引用以段落內容定位，不標時間。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=vidCX_dMCu0
+title: MIT 6.7960 Fall 2024 — Lec 02. How to Train a Neural Net
+```
 
 ## 這一堂要回答的問題
 
@@ -251,11 +256,6 @@ Beery 引了 Andrej Karpathy 的 [Software 2.0](https://karpathy.medium.com/soft
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=vidCX_dMCu0
-title: MIT 6.7960 Fall 2024 — Lec 02. How to Train a Neural Net
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 02. How to Train a Neural Net](https://www.youtube.com/watch?v=vidCX_dMCu0)
 

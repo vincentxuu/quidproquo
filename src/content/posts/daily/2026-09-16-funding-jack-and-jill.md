@@ -12,6 +12,8 @@ series:
   order: 35
 ---
 
+> :globe: [English version](/posts/daily/2026-09-16-funding-jack-and-jill-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

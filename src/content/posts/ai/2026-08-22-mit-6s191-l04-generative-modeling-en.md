@@ -13,11 +13,16 @@ description: "A bilingual study note for MIT 6.S191 2026 Lecture 4: core ideas, 
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-mit-6s191-l04-generative-modeling)
+> :globe: [中文版](/posts/ai/2026-08-22-mit-6s191-l04-generative-modeling)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 Lecture 4 of [MIT 6.S191 2026](https://introtodeeplearning.com/) is **Generative Modeling: From Latent Spaces to Diffusion**. It Separates generative from discriminative tasks, organizes VAE and GAN objectives (this lecture's video does not cover diffusion; the speaker defers it to Lecture 6), and leads into Lab 2’s DB-VAE. This note uses only the official 2026 slides and video; it does not mix in similarly named material from 2025.
+
+```youtube
+url: https://www.youtube.com/watch?v=R8V8CbuxryI
+title: MIT 6.S191: Deep Generative Modeling
+```
 
 ## What to take away
 
@@ -46,11 +51,6 @@ Draw a VAE with encoder, sampling, and decoder; label both loss terms before ope
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=R8V8CbuxryI
-title: MIT 6.S191: Deep Generative Modeling
-```
 
 Original videos: [MIT 6.S191: Deep Generative Modeling](https://www.youtube.com/watch?v=R8V8CbuxryI)
 

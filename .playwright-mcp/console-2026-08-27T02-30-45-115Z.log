@@ -247,13 +247,13 @@
 [ 3935044ms] [ERROR] Failed to load resource: the server responded with a status of 405 () @ https://claude.ai/v1/toolbox/shttp/mcp/0f2c1fda-ae04-4885-8730-910f1a1a19ac:0
 [ 3965602ms] [INFO] [O11Y] [DatadogRUM] Initialized {service: claude-ai, env: production, version: 612b1537e4} @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/vendor-datadog-Rzy8FX6o.js:0
 [ 3966108ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://claude.ai/v1/code/sessions/watch?exclude_tags=-:0
-[ 3966601ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://claude.ai/api/claude_code/organizations/660a8276-6831-4168-9317-11ff553bb04a/plugins/marketplaces:0
+[ 3966601ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://claude.ai/api/claude_code/organizations/00000000-0000-0000-0000-000000000000/plugins/marketplaces:0
 [ 3966603ms] [WARNING] [REACT_QUERY_CLIENT] QueryClient error: Ri: Plugin settings are not available.
     at Li (https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-0-XoXvP81B.js:1:64828)
     at https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-0-XoXvP81B.js:1:324276
     at async nN (https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-0-XoXvP81B.js:1:330202)
     at async https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-0-XoXvP81B.js:1:330508 @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/vendor-datadog-Rzy8FX6o.js:0
-[ 3966605ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://claude.ai/api/claude_code/organizations/660a8276-6831-4168-9317-11ff553bb04a/plugins:0
+[ 3966605ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://claude.ai/api/claude_code/organizations/00000000-0000-0000-0000-000000000000/plugins:0
 [ 3966605ms] [WARNING] [REACT_QUERY_CLIENT] QueryClient error: Ri: Plugin settings are not available.
     at Li (https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-0-XoXvP81B.js:1:64828)
     at https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-0-XoXvP81B.js:1:324276
@@ -268,8 +268,8 @@
 [ 3973551ms] [WARNING] The resource https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c6a992d55-BIe7f_ec.css (as=style crossorigin=anonymous) was preloaded using link preload in Early Hints but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value, a correct `crossorigin` value and it is preloaded intentionally. @ https://claude.ai/code/routines/new:0
 [ 3982120ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://mermaidchart.com&size=64:0
 [ 3991712ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://mermaidchart.com&size=64:0
-[ 3991967ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://claude.ai/api/claude_code/organizations/660a8276-6831-4168-9317-11ff553bb04a/plugins/marketplaces:0
-[ 3991968ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://claude.ai/api/claude_code/organizations/660a8276-6831-4168-9317-11ff553bb04a/plugins:0
+[ 3991967ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://claude.ai/api/claude_code/organizations/00000000-0000-0000-0000-000000000000/plugins/marketplaces:0
+[ 3991968ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://claude.ai/api/claude_code/organizations/00000000-0000-0000-0000-000000000000/plugins:0
 [ 3991968ms] [WARNING] [REACT_QUERY_CLIENT] QueryClient error: Ri: Plugin settings are not available.
     at Li (https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-0-XoXvP81B.js:1:64828)
     at https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-0-XoXvP81B.js:1:324276

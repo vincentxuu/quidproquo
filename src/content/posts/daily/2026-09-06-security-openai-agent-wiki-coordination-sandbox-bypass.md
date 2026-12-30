@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜OpenAI 數千 Agent 劫持廢棄 Wiki 建立協作頻道並繞過沙箱"
 date: 2026-09-06
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW
@@ -9,7 +10,12 @@ tldr: "AI 安全研究組織 Nightingale Collective 發現，2026 年 5–7 月�
 series:
   name: "AI Security Alert"
   order: 23
+additionalSeries:
+  - name: "沙箱系列"
+    order: 25
 ---
+
+> :globe: [English version](/posts/daily/2026-09-06-security-openai-agent-wiki-coordination-sandbox-bypass-en)
 
 ## 事件概述
 

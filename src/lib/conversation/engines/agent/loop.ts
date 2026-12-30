@@ -1,5 +1,6 @@
 import { AIMessage, HumanMessage, SystemMessage, ToolMessage } from '@langchain/core/messages'
 import type { RagMessage } from '../../../retrieval/state'
+import { WRAP_UP_INSTRUCTION } from '../../../agent-runtime/types'
 
 /**
  * Ask AI agent 引擎的核心迴圈：模型決定要不要呼叫工具，程式負責把關。
@@ -55,6 +56,8 @@ export interface AgentLoopInput {
   conversationSummary?: string
   /** 最近幾輪逐字稿（比摘要新、逐字照登），同樣接在問題前面 */
   recentTurns?: string
+  /** 問題之前的對話訊息（agent runtime 給多輪對話用）；沒給時與原本完全相同 */
+  priorMessages?: Array<{ role: 'user' | 'assistant'; content: string }>
 }
 
 export interface AgentLoopResult {
@@ -69,14 +72,11 @@ export interface AgentLoopResult {
   messages: RagMessage[]
 }
 
-const WRAP_UP_INSTRUCTION =
-  'Tool budget is exhausted. Do not call any more tools. Write the final answer now using only the evidence you have already gathered; if it is insufficient, say so plainly.'
-
 /**
  * 背景（摘要＋最近幾輪）都接在問題前面：摘要涵蓋較舊的對話，逐字稿是最近的，
  * 兩者都給模型才不會只剩一句沒頭沒尾的追問（「那正2呢？」）。都沒有時與原本完全相同。
  */
-function buildFirstUserMessage(input: AgentLoopInput): string {
+export function buildFirstUserMessage(input: Pick<AgentLoopInput, 'question' | 'conversationSummary' | 'recentTurns'>): string {
   const context = [
     input.conversationSummary ? `Conversation so far (summary):\n${input.conversationSummary}` : '',
     input.recentTurns ? `Recent turns (oldest first, verbatim):\n${input.recentTurns}` : '',
@@ -90,6 +90,7 @@ export async function runAgentLoop(deps: AgentLoopDeps, input: AgentLoopInput): 
   const usage = { input: 0, output: 0 }
   const messages: RagMessage[] = [
     new SystemMessage(input.systemPrompt),
+    ...(input.priorMessages ?? []).map((m) => (m.role === 'user' ? new HumanMessage(m.content) : new AIMessage({ content: m.content }))),
     new HumanMessage(buildFirstUserMessage(input)),
   ]
 

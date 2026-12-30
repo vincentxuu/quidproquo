@@ -22,13 +22,18 @@ series:
   order: 23
 ---
 
-> 🌏 [中文版](/posts/tech/2026-08-30-mit-67960-l18-transfer-learning)
+> :globe: [中文版](/posts/tech/2026-08-30-mit-67960-l18-transfer-learning)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Source**: based on **MIT 6.7960 Fall 2024 OCW** (corresponds to OCW Lec 18). Videos, slides, and assignments are all open on [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/).
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=tNfuZ9Imt3M
+title: MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models
+```
 
 ## Why transfer works
 
@@ -97,11 +102,6 @@ L19 goes deeper into the PEFT that L18 left as a preview (LoRA math derivation, 
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=tNfuZ9Imt3M
-title: MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models](https://www.youtube.com/watch?v=tNfuZ9Imt3M)
 

@@ -30,7 +30,7 @@ glossary:
     context: "第 17 講第 88–98 頁；SPVConv 把 voxel 分支換成稀疏卷積。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-efficient-vision-gan-video-pointcloud-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-efficient-vision-gan-video-pointcloud-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -46,6 +46,16 @@ glossary:
 以下「L16 第 N 頁」「L17 第 N 頁」分別指這兩份 PDF 的頁碼。存取等級 **A3**：投影片與錄影公開，這兩講沒有對應的 lab。2026-09-30 核對。
 
 **Fall 2026 對照**：[Fall 2026 課頁](https://hanlab.mit.edu/courses/2026-fall-65940)保留「Vision Transformer」（11 月 5 日，第 16 講），但 **GAN、Video、Point Cloud 這一講被拿掉**，第 17、18 講改成 Diffusion Model Part I／II。截至 2026-09-30 這幾講都還沒上線。想學第 17 講的內容，目前只能用 Fall 2024 的材料。
+
+```youtube
+url: https://www.youtube.com/watch?v=v0jYDgaVzlk
+title: EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=o_60Yhb79W8
+title: EfficientML.ai Lecture 17 - GAN, Video, Point Cloud (MIT 6.5940, Fall 2024)
+```
 
 ## 為什麼這兩講放在一起
 
@@ -193,16 +203,6 @@ return out
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=v0jYDgaVzlk
-title: EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=o_60Yhb79W8
-title: EfficientML.ai Lecture 17 - GAN, Video, Point Cloud (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=v0jYDgaVzlk)、[EfficientML.ai Lecture 17 - GAN, Video, Point Cloud (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=o_60Yhb79W8)
 

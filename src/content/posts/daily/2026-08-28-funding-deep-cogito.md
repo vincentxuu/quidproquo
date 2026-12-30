@@ -12,6 +12,8 @@ series:
   order: 13
 ---
 
+> :globe: [English version](/posts/daily/2026-08-28-funding-deep-cogito-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

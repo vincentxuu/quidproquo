@@ -1,23 +1,32 @@
 import { DurableObject } from 'cloudflare:workers'
 import type { Env } from '../../lib/config/env'
-import { runLoop, type LoopMessage } from '../../lib/agent/durable-agent'
+import { runLoop, type LoopMessage, type LoopState } from '../../lib/agent/durable-agent'
 import { createKernel } from '../../lib/agent/kernel'
 import { createSessionManager } from '../../lib/agent/session-manager'
 import type { SessionEvent } from '../../lib/agent/events'
-import { fromSessionEvent } from '../../lib/agent/events'
-import { AIMessage, HumanMessage, SystemMessage, ToolMessage } from '@langchain/core/messages'
 import type { BaseMessageLike } from '@langchain/core/messages'
-import { createRawModel, type ProviderApiKeys } from '../../lib/retrieval/model'
-import { resolveProviderApiKeys } from '../../lib/retrieval/provider-key-store'
-import { initialState, type RagRuntimeConfig } from '../../lib/retrieval/state'
+import { resolveProviderKeySets } from '../../lib/retrieval/provider-key-store'
 import { listDefaultSyscalls } from '../../lib/agent/tools/register-defaults'
 import { SandboxProvider } from '../../lib/agent/runner/sandbox'
 import type { RunnerHandle } from '../../lib/agent/runner/types'
 import { resolveCloneUrl } from '../../lib/github/app'
-import { loadServers, discoverTools } from '../../lib/mcp-proxy/registry'
+import { buildRepoContext } from '../../lib/agent/repo-context'
+import { loadServers, discoverTools, mcpServerCredential } from '../../lib/mcp-proxy/registry'
 import { callTool as mcpCallTool } from '../../lib/mcp-proxy/client'
 import type { McpServerConfig, McpToolDefinition } from '../../lib/mcp-proxy/types'
 import { dispatchRoutineNotification } from '../../lib/notification/routine-hook'
+import { recordRoutineRunStatus } from '../../lib/agent/routine-run'
+import { appendSessionEvent, appendSessionMessage } from '../../lib/agent/session-log'
+import {
+  invokeModelWithTools,
+  planModelRequests,
+  resolveModelConfig,
+  toModelMessages,
+  toSystemMessages,
+  withOriginalToolNames,
+  type LangChainToolDef,
+  type ModelFailover,
+} from '../../lib/agent/model-request'
 
 type StartRunOptions = {
   skill?: string
@@ -28,164 +37,6 @@ type StartRunOptions = {
   runnerProvider?: string
   trigger?: string
 }
-
-type ModelProvider = RagRuntimeConfig['defaultProvider']
-
-const DEFAULT_PROVIDER: ModelProvider = 'groq'
-const DEFAULT_MODEL = 'openai/gpt-oss-120b'
-const PROVIDER_ALIASES: Record<string, ModelProvider> = {
-  'llm.groq': 'groq',
-  'llm.openai': 'openai',
-  'llm.anthropic': 'anthropic',
-  'llm.gemini': 'gemini',
-  'llm.openrouter': 'openrouter',
-  groq: 'groq',
-  openai: 'openai',
-  anthropic: 'anthropic',
-  google: 'google',
-  gemini: 'gemini',
-  cloudflare: 'cloudflare',
-  openrouter: 'openrouter',
-  opencode: 'opencode',
-  nvidia: 'nvidia',
-  cerebras: 'cerebras',
-  ollama_cloud: 'ollama_cloud',
-  ollama: 'ollama',
-}
-
-function defaultModelForProvider(provider: ModelProvider): string {
-  const defaults: Partial<Record<ModelProvider, string>> = {
-    groq: DEFAULT_MODEL,
-    openai: 'gpt-4.1-mini',
-    google: 'gemini-3.7-flash',
-    gemini: 'gemini-3.7-flash',
-    openrouter: 'openrouter/auto',
-    opencode: 'deepseek-v4-flash',
-    nvidia: 'deepseek-ai/deepseek-r1',
-    cerebras: 'gpt-oss-120b',
-    cloudflare: '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
-  }
-  return defaults[provider] ?? DEFAULT_MODEL
-}
-
-function resolveModelConfig(raw: string | undefined): RagRuntimeConfig {
-  const base = initialState().config
-  if (!raw) {
-    return { ...base, defaultProvider: DEFAULT_PROVIDER, defaultModel: DEFAULT_MODEL }
-  }
-
-  const trimmed = raw.trim()
-  const providerOnly = PROVIDER_ALIASES[trimmed]
-  if (providerOnly) {
-    return {
-      ...base,
-      defaultProvider: providerOnly,
-      defaultModel: defaultModelForProvider(providerOnly),
-    }
-  }
-
-  const separator = trimmed.indexOf(':')
-  if (separator > 0) {
-    const providerRaw = trimmed.slice(0, separator)
-    const model = trimmed.slice(separator + 1).trim()
-    const provider = PROVIDER_ALIASES[providerRaw]
-    if (provider && model) {
-      return { ...base, defaultProvider: provider, defaultModel: model }
-    }
-  }
-
-  return { ...base, defaultProvider: DEFAULT_PROVIDER, defaultModel: trimmed }
-}
-
-function stringifyModelContent(content: unknown): string {
-  if (typeof content === 'string') return content
-  if (Array.isArray(content)) {
-    return content.map((part) => {
-      if (typeof part === 'string') return part
-      if (part && typeof part === 'object' && 'text' in part) {
-        return String((part as { text?: unknown }).text ?? '')
-      }
-      return JSON.stringify(part)
-    }).filter(Boolean).join('\n')
-  }
-  return content == null ? '' : JSON.stringify(content)
-}
-
-function truncateForPrompt(text: string, maxLength: number): string {
-  if (text.length <= maxLength) return text
-  return `${text.slice(0, maxLength)}\n...[truncated]`
-}
-
-function shellSingleQuote(value: string): string {
-  return `'${value.replace(/'/g, `'\\''`)}'`
-}
-
-async function buildRepoContext(runner: RunnerHandle, repo: string, branch?: string): Promise<string> {
-  const overviewScript = [
-    'cd /workspace',
-    'printf "Repository: "',
-    'printf "%s\\n" ' + shellSingleQuote(repo),
-    branch ? 'printf "Requested branch: "' : '',
-    branch ? 'printf "%s\\n" ' + shellSingleQuote(branch) : '',
-    'printf "Current branch: "',
-    'git rev-parse --abbrev-ref HEAD 2>/dev/null || true',
-    'printf "Latest commit: "',
-    'git log -1 --oneline 2>/dev/null || true',
-    'echo ""',
-    'echo "Top-level files:"',
-    'find . -maxdepth 2 -type f | sed "s#^./##" | sort | head -120',
-  ].filter(Boolean).join('\n')
-
-  const docsScript = [
-    'cd /workspace',
-    'for file in README.md readme.md README package.json pnpm-workspace.yaml pyproject.toml Cargo.toml go.mod deno.json deno.jsonc wrangler.toml wrangler.jsonc; do',
-    '  if [ -f "$file" ]; then',
-    '    echo ""',
-    '    echo "----- $file -----"',
-    '    sed -n "1,120p" "$file"',
-    '  fi',
-    'done',
-  ].join('\n')
-
-  const [overview, docs] = await Promise.all([
-    runner.exec(['sh', '-lc', overviewScript]).catch((error) => ({ exitCode: 1, stdout: '', stderr: String(error) })),
-    runner.exec(['sh', '-lc', docsScript]).catch((error) => ({ exitCode: 1, stdout: '', stderr: String(error) })),
-  ])
-
-  const overviewText = overview.stdout || overview.stderr
-  const docsText = docs.stdout || docs.stderr
-  return truncateForPrompt([
-    'A GitHub repository is already cloned at /workspace for this session.',
-    'Use this repository context when answering. If the request needs details not shown here, say which file or command is needed instead of claiming no repository context exists.',
-    '',
-    '--- Repository overview ---',
-    overviewText,
-    '',
-    '--- Entry files ---',
-    docsText || 'No common entry files found.',
-  ].join('\n'), 18_000)
-}
-
-function loopMessageToLangChain(m: LoopMessage): BaseMessageLike {
-  if (m.role === 'user') return new HumanMessage(m.content)
-  if (m.role === 'tool_result' && m.toolCallId) return new ToolMessage({ content: m.content, tool_call_id: m.toolCallId })
-  if (m.role === 'assistant') {
-    if (m.toolCalls?.length) {
-      return new AIMessage({
-        content: m.content || '',
-        tool_calls: m.toolCalls.map((tc) => ({
-          id: tc.id,
-          name: tc.name,
-          args: (typeof tc.input === 'object' && tc.input !== null ? tc.input : {}) as Record<string, unknown>,
-        })),
-      })
-    }
-    return new AIMessage({ content: m.content })
-  }
-  return new SystemMessage(m.content)
-}
-
-type LangChainToolDef = { type: 'function'; function: { name: string; description: string; parameters: Record<string, unknown> } }
 
 const SANDBOX_TOOL_DEFS: LangChainToolDef[] = [
   {
@@ -378,50 +229,6 @@ function buildToolDefinitions(
   ]
 }
 
-type ToolCallResult = { id: string; name: string; input: unknown }
-
-interface ModelInvokeResult {
-  content: string
-  toolCalls?: ToolCallResult[]
-  stopReason: string
-}
-
-async function invokeModelWithTools(
-  modelConfig: RagRuntimeConfig,
-  apiKeys: ProviderApiKeys,
-  lcMessages: BaseMessageLike[],
-  toolDefs: LangChainToolDef[],
-): Promise<ModelInvokeResult> {
-  const route = {
-    provider: modelConfig.defaultProvider,
-    model: modelConfig.defaultModel,
-    fallback: false,
-  }
-  const rawModel = createRawModel(4096, { route, apiKeys })
-
-  let model = rawModel
-  if (toolDefs.length > 0 && typeof rawModel.bindTools === 'function') {
-    model = rawModel.bindTools(toolDefs) as typeof rawModel
-  }
-
-  const response = await model.invoke(lcMessages as Parameters<typeof model.invoke>[0])
-  const aiMsg = response as unknown as AIMessage
-
-  const content = stringifyModelContent(aiMsg.content)
-  const rawCalls = (aiMsg as unknown as { tool_calls?: Array<{ id?: string; name: string; args: Record<string, unknown> }> }).tool_calls
-  if (rawCalls && rawCalls.length > 0) {
-    return {
-      content,
-      toolCalls: rawCalls.map((tc) => ({
-        id: tc.id || `call_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
-        name: tc.name,
-        input: tc.args,
-      })),
-      stopReason: 'tool_use',
-    }
-  }
-  return { content, stopReason: 'stop' }
-}
 
 export class AgentSessionDO extends DurableObject<Env> {
   constructor(ctx: DurableObjectState, env: Env) {
@@ -454,7 +261,9 @@ export class AgentSessionDO extends DurableObject<Env> {
       }
       const sessionId = body.sessionId ?? url.searchParams.get('sessionId') ?? `sess_${Date.now()}`
       const prompt = body.prompt ?? 'hello'
-      await this.startRun(sessionId, prompt, {
+      // The run outlives the request: callers stop waiting after their own waitUntil
+      // window (30s), so the DO owns the run and records its failure itself.
+      const run = this.startRun(sessionId, prompt, {
         skill: body.skill,
         mode: body.mode,
         model: body.model,
@@ -462,8 +271,17 @@ export class AgentSessionDO extends DurableObject<Env> {
         branch: body.branch,
         runnerProvider: body.runner_provider,
         trigger: 'manual',
+      }).catch(async (error) => {
+        const msg = error instanceof Error ? error.message : String(error)
+        console.error('[session-do] run failed', sessionId, msg)
+        const failedEvent: SessionEvent = { type: 'result', content: `Session failed: ${msg}`, totalTokens: 0, totalCostUsd: 0 }
+        await this.persistEventToD1(sessionId, failedEvent).catch(() => {})
+        this.broadcast(failedEvent)
+        await createSessionManager(this.env.DB).transition(sessionId, 'failed').catch(() => {})
+        await recordRoutineRunStatus(this.env.DB, sessionId, 'failed').catch(() => {})
       })
-      return Response.json({ sessionId })
+      this.ctx.waitUntil(run)
+      return Response.json({ sessionId }, { status: 202 })
     }
     if (url.pathname.endsWith('/approve') && request.method === 'POST') {
       const body = (await request.json().catch(() => ({}))) as { requestId?: string; decision?: string }
@@ -489,7 +307,14 @@ export class AgentSessionDO extends DurableObject<Env> {
       if (!sessionId || !message) {
         return Response.json({ error: 'sessionId and message required' }, { status: 400 })
       }
-      await this.resumeRun(sessionId, message)
+      try {
+        await this.resumeRun(sessionId, message)
+      } catch (error) {
+        // resumeRun marks the session running first; a failure must not leave it there.
+        await createSessionManager(this.env.DB).transition(sessionId, 'failed').catch(() => {})
+        await recordRoutineRunStatus(this.env.DB, sessionId, 'failed').catch(() => {})
+        throw error
+      }
       return Response.json({ ok: true, sessionId })
     }
     if (url.pathname.endsWith('/stop') && request.method === 'POST') {
@@ -564,25 +389,7 @@ export class AgentSessionDO extends DurableObject<Env> {
   }
 
   private async persistEventToD1(sessionId: string, event: SessionEvent): Promise<void> {
-    const seqRow = await this.env.DB.prepare('SELECT COALESCE(MAX(seq), -1) + 1 AS n FROM agent_events WHERE session_id = ?')
-      .bind(sessionId)
-      .first<{ n: number }>()
-    const seq = seqRow?.n ?? 0
-    const row = fromSessionEvent(sessionId, seq, event)
-
-    const result = await this.env.DB.prepare(
-      'INSERT INTO agent_events (session_id, seq, type, payload_json, created_at, event_id) VALUES (?, ?, ?, ?, ?, NULL)',
-    )
-      .bind(row.session_id, row.seq, row.type, row.payload_json, row.created_at)
-      .run()
-
-    const eventId = result.meta?.last_row_id
-    if (eventId) {
-      await this.env.DB.prepare('UPDATE agent_events SET event_id = ? WHERE session_id = ? AND seq = ?')
-        .bind(eventId, sessionId, seq)
-        .run()
-      await this.env.SESSION.put(`session:${sessionId}:last_event`, String(eventId))
-    }
+    await appendSessionEvent(this.env.DB, sessionId, event, this.env.SESSION)
   }
 
   private async startRun(sessionId: string, prompt: string, options: StartRunOptions = {}): Promise<void> {
@@ -627,9 +434,10 @@ export class AgentSessionDO extends DurableObject<Env> {
 
     const kernel = createKernel(this.env)
     const modelConfig = resolveModelConfig(options.model)
-    const apiKeys = await resolveProviderApiKeys(this.env.DB)
-    const toBaseMessage = loopMessageToLangChain
+    const { apiKeys, keyLists } = await resolveProviderKeySets(this.env.DB)
+    const failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
     let runner: RunnerHandle | undefined
+    let saveError: unknown
     let repoContext = ''
 
     if (options.repo && (options.runnerProvider ?? session.runner_provider) === 'sandbox' && this.env.SANDBOX) {
@@ -685,8 +493,16 @@ export class AgentSessionDO extends DurableObject<Env> {
       } catch { /* non-fatal */ }
     }
 
+    const systemTexts = [
+      ...(skillContext ? [`Skill ${options.skill}:\n${skillContext}`] : []),
+      ...(repoContext ? [repoContext] : []),
+      ...(skillCatalog ? [skillCatalog] : []),
+    ]
+    const requestPlan = planModelRequests(toolDefs, systemTexts)
+
+    let loopState: LoopState | undefined
     try {
-      await runLoop(
+      loopState = await runLoop(
         [userMsg],
         {
           sessionId: session.id,
@@ -696,15 +512,15 @@ export class AgentSessionDO extends DurableObject<Env> {
           modelInvoke: async (msgs) => {
             try {
               const lcMessages: BaseMessageLike[] = [
-                ...(skillContext ? [new SystemMessage(`Skill ${options.skill}:\n${skillContext}`)] : []),
-                ...(repoContext ? [new SystemMessage(repoContext)] : []),
-                ...(skillCatalog ? [new SystemMessage(skillCatalog)] : []),
-                ...msgs.map(toBaseMessage),
+                ...toSystemMessages(systemTexts),
+                ...toModelMessages(session.id, msgs, requestPlan),
               ]
-              return await invokeModelWithTools(modelConfig, apiKeys, lcMessages, toolDefs)
+              const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover, session.id)
+              return withOriginalToolNames(result, requestPlan)
             } catch (e) {
+              // A model failure ends the run as failed instead of passing for an answer.
               const msg = e instanceof Error ? e.message : String(e)
-              return { content: `model error: ${msg} (skill: ${options.skill ?? 'none'})`, stopReason: 'stop' }
+              throw new Error(`model error: ${msg}`)
             }
           },
           syscall: async (name, input) => {
@@ -727,7 +543,7 @@ export class AgentSessionDO extends DurableObject<Env> {
             const mcpEntry = mcpTools.get(name)
             if (mcpEntry && mcpEntry.server.url) {
               const headers: Record<string, string> = {}
-              const cred = (apiKeys as Record<string, string>)[mcpEntry.server.name]
+              const cred = mcpServerCredential(mcpEntry.server, apiKeys as Record<string, string>)
               if (cred) headers['Authorization'] = `Bearer ${cred}`
               const result = await mcpCallTool(
                 { url: mcpEntry.server.url, headers },
@@ -755,10 +571,17 @@ export class AgentSessionDO extends DurableObject<Env> {
         },
       )
     } finally {
-      if (runner) await runner.stop().catch(() => {})
+      // stop() commits and pushes the workspace; its failure means the run's changes were lost.
+      if (runner) {
+        saveError = await runner.stop().then(() => undefined, (e: unknown) => e)
+        if (saveError) console.error('[session-do] workspace save failed', session.id, saveError instanceof Error ? saveError.message : saveError)
+      }
     }
+    if (saveError) throw saveError
 
-    await mgr.transition(session.id, 'done')
+    const finalStatus = loopState?.hitMaxTurns ? 'failed' : 'done'
+    await mgr.transition(session.id, finalStatus)
+    await recordRoutineRunStatus(this.env.DB, session.id, finalStatus).catch(() => {})
     await dispatchRoutineNotification(this.env.DB, this.env, session.id)
 
     const resultEvent: SessionEvent = { type: 'result', content: 'Session complete', totalTokens: 0, totalCostUsd: 0 }
@@ -803,7 +626,7 @@ export class AgentSessionDO extends DurableObject<Env> {
 
     const kernel = createKernel(this.env)
     const modelConfig = resolveModelConfig(session.model ?? undefined)
-    const apiKeys = await resolveProviderApiKeys(this.env.DB)
+    const { apiKeys, keyLists } = await resolveProviderKeySets(this.env.DB)
 
     const enabled = await loadEnabledComponents(this.env.DB, sessionId)
     let snapshotToolRoutes = new Map<string, { serverUrl: string; toolName: string; serverName: string }>()
@@ -818,9 +641,12 @@ export class AgentSessionDO extends DurableObject<Env> {
 
     const toolDefs = buildToolDefinitions(false, mcpTools, enabled?.snapshotToolDefs)
     if (enabled) snapshotToolRoutes = enabled.snapshotToolRoutes
+    const failover: ModelFailover = { routeIndex: 0, keyIndex: 0 }
+    const requestPlan = planModelRequests(toolDefs, [])
 
+    let loopState: LoopState | undefined
     try {
-      await runLoop(
+      loopState = await runLoop(
         history,
         {
           sessionId,
@@ -828,11 +654,12 @@ export class AgentSessionDO extends DurableObject<Env> {
           kv: this.env.SESSION,
           modelInvoke: async (msgs) => {
             try {
-              const lcMessages: BaseMessageLike[] = msgs.map(loopMessageToLangChain)
-              return await invokeModelWithTools(modelConfig, apiKeys, lcMessages, toolDefs)
+              const lcMessages = toModelMessages(sessionId, msgs, requestPlan)
+              const result = await invokeModelWithTools(modelConfig, apiKeys, keyLists, lcMessages, requestPlan.wireToolDefs, failover, session.id)
+              return withOriginalToolNames(result, requestPlan)
             } catch (e) {
               const msg = e instanceof Error ? e.message : String(e)
-              return { content: `model error: ${msg}`, stopReason: 'stop' }
+              throw new Error(`model error: ${msg}`)
             }
           },
           syscall: async (name, input) => {
@@ -853,7 +680,7 @@ export class AgentSessionDO extends DurableObject<Env> {
             const mcpEntry = mcpTools.get(name)
             if (mcpEntry && mcpEntry.server.url) {
               const headers: Record<string, string> = {}
-              const cred = (apiKeys as Record<string, string>)[mcpEntry.server.name]
+              const cred = mcpServerCredential(mcpEntry.server, apiKeys as Record<string, string>)
               if (cred) headers['Authorization'] = `Bearer ${cred}`
               const result = await mcpCallTool(
                 { url: mcpEntry.server.url, headers },
@@ -883,7 +710,9 @@ export class AgentSessionDO extends DurableObject<Env> {
       // runLoop error handled by transition below
     }
 
-    await mgr.transition(session.id, 'done')
+    const finalStatus = loopState?.hitMaxTurns ? 'failed' : 'done'
+    await mgr.transition(session.id, finalStatus)
+    await recordRoutineRunStatus(this.env.DB, session.id, finalStatus).catch(() => {})
     await dispatchRoutineNotification(this.env.DB, this.env, session.id)
 
     const resultEvent: SessionEvent = { type: 'result', content: 'Session complete', totalTokens: 0, totalCostUsd: 0 }
@@ -892,15 +721,7 @@ export class AgentSessionDO extends DurableObject<Env> {
   }
 
   private async persistMessage(sessionId: string, msg: LoopMessage): Promise<void> {
-    const seqRow = await this.env.DB.prepare('SELECT COALESCE(MAX(seq), -1) + 1 AS n FROM agent_messages WHERE session_id = ?')
-      .bind(sessionId)
-      .first<{ n: number }>()
-    const seq = seqRow?.n ?? 0
-    await this.env.DB.prepare(
-      'INSERT INTO agent_messages (session_id, seq, role, content_json, tool_call_id, tool_name, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)',
-    )
-      .bind(sessionId, seq, msg.role, JSON.stringify(msg.content), msg.toolCallId ?? null, msg.toolName ?? null, Date.now())
-      .run()
+    await appendSessionMessage(this.env.DB, sessionId, msg)
   }
 
   private async persistLegacyEvent(sessionId: string, type: string, payload: unknown): Promise<void> {

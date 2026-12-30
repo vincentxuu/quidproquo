@@ -1,5 +1,5 @@
 ---
-title: "Reading NTHU Kao's NLP: RAG (Part 1) — Hallucination and Retrievers, from BM25 to DPR and GTR | NTHU Hung-Yu Kao Natural Language Processing Topic Guide"
+title: "RAG (Part 1) — Hallucination and Retrievers, from BM25 to DPR and GTR | NTHU Hung-Yu Kao Natural Language Processing Topic Guide"
 date: 2026-09-30
 category: ai
 type: guide
@@ -25,7 +25,7 @@ glossary:
     context: "The slides say it outperforms Sentence-BERT on semantic similarity tasks."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -36,6 +36,16 @@ glossary:
 The last post was about tuning new knowledge into a model with few parameters. This one takes another route: leave the model alone and find the relevant material before it answers.
 
 This post answers one question: **LLMs make up answers, so how do you find the right material first? And what are sparse and dense vectors each good at?**
+
+```youtube
+url: https://www.youtube.com/watch?v=VHkMHSkJ4I4
+title: Week 10 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=SMVvvbXLYg4
+title: Week 10 Thu.
+```
 
 ## Hallucination and two ways to mitigate it
 
@@ -185,16 +195,6 @@ One thing to do tonight: take a RAG system you work on and write three queries t
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=VHkMHSkJ4I4
-title: Week 10 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=SMVvvbXLYg4
-title: Week 10 Thu.
-```
 
 Original videos: [Week 10 Tue.](https://www.youtube.com/watch?v=VHkMHSkJ4I4)、[Week 10 Thu.](https://www.youtube.com/watch?v=SMVvvbXLYg4)
 

@@ -29,8 +29,8 @@ cat src/data/agent-watchlist.json | jq '.benchmarks[]'
 # E0: 圖解（依 diagram skill 逐節判斷、補 0–3 張圖；雙語版兩版都放）
 # E1: 產英文版（invoke post-translate）
 # E2: 修 check:references WARN
-# E3: 更新 progress.txt Last updated 行
-# E4: targeted verify（check:references + check:lang-parity + check:tw + check:series-order + diagram-preview + progress.txt 格式）
+# E3: 寫當日 routine 紀錄 .work/daily-log/${TODAY}/<skill>.md（不碰 progress.txt）
+# E4: targeted verify（check:references + check:lang-parity + check:tw + check:series-order + diagram-preview）
 # E5: git add / commit / push
 ```
 
@@ -38,27 +38,7 @@ cat src/data/agent-watchlist.json | jq '.benchmarks[]'
 
 ## 搜尋工具優先順序
 
-| 用途 | 工具 | 說明 |
-|---|---|---|
-| **搜尋/發現** | Groundlane `web_search` | 合併結果去重，覆蓋面最廣 |
-| **特定頁面抓取** | Groundlane `web_fetch` | 已知 URL 的頁面內容擷取 |
-| **結構化 API** | 直接呼叫（arxiv API、GitHub `gh` CLI） | 有 API 的來源不用搜尋工具 |
-
-### 搜尋工具 fallback 鏈（遵循全域規則）
-
-依環境可用性自動選擇，優先順序：
-1. **Groundlane MCP**（`web_search` / `web_fetch` / `web_extract`）— 首選
-2. **Groundlane 直接 HTTP**（MCP connector 不可用時）— 用 `WebFetch` POST `https://groundlane.vincent-xu-work.workers.dev/mcp`，繞過 claude.ai connector 層
-3. **Keenable keyless API**（`GET https://api.keenable.ai/v1/search/public`，Header: `X-Keenable-Title: quidproquo`）— 10 萬次/月免費，不需要 API key
-4. **You.com keyless**（`GET https://api.you.com/mcp?profile=free`）— 100 次/天免費，不需要 API key
-5. **雲端 MCP fallback**（以上皆不可用時）— 依序嘗試：`Exa`、`Tavily`、`linkup`、`jina`、`firecrawl`
-6. **內建 `WebFetch`** — 最後手段
-
-判斷方式：先 `ToolSearch` 查 Groundlane MCP 工具是否存在且可呼叫；若不存在或認證失敗，嘗試直接 HTTP POST Groundlane；再失敗則嘗試 Keenable/You.com keyless API；仍失敗才用雲端 MCP 和內建 WebFetch。降級時在 screening record 或輸出中記錄 `toolDegradation: "groundlane unavailable, using Keenable keyless"` 等資訊，確保可追溯。
-
-**禁止的是**：不使用 `stealth_fetch`、`web-fetch/fetch_page`（已退役工具）。
-**不禁止的是**：在 Groundlane 不可用時使用 Exa/Tavily/linkup/jina/firecrawl 作為 fallback——這是全域規則允許的正常降級。
-**Groundlane 失效不是 blocker**：只有整條 fallback 鏈都失敗才登錄 escalation-queue；Keenable keyless 上限 10 RPS，同批最多 3 個 query，遇 429 等 1 秒再單發。完整契約見 `daily-digest` skill。
+公開網頁優先用 Groundlane：`web_search` 搜尋／發現、`web_fetch` 抓已知 URL；有結構化 API 的來源（arxiv API、GitHub `gh` CLI）直接呼叫，不走搜尋工具。Groundlane 失效（未掛載、401、逾時、配額用完）不是 blocker：依序把整條 fallback 鏈走完（Groundlane 直接 HTTP → Keenable keyless → You.com keyless → Exa／Tavily／linkup／jina／firecrawl → 內建 `WebFetch`），照常產出並記 `toolDegradation`；整條都失敗才登錄 escalation-queue。`stealth_fetch`、`web-fetch/fetch_page` 已退役，不准用。端點、限速、判斷方式等完整規則見 `.agents/skills/daily-digest-common/SKILL.md#搜尋工具-fallback-鏈`。
 
 ---
 
@@ -66,24 +46,25 @@ cat src/data/agent-watchlist.json | jq '.benchmarks[]'
 
 ## 搜尋方法
 
-### Step 3a：直接抓取排行榜頁面（主要方法）
+### Step 3a：抓取排行榜資料（結構化／交叉驗證優先）
 
-用 Groundlane `web_fetch` 抓取以下排行榜的最新狀態：
+因多數排行榜官網為前端 JS 渲染、有 bot challenge 或超過 Groundlane 單次輸出上限，不再將官網頁面視為唯一主要入口；改依以下實際可驗證的資料源順序執行（2026-12-21 依 Q-023 決議更新）：
 
-```
-工具：Groundlane MCP → web_fetch
-format: "markdown"
-```
+| 優先級 | Benchmark | 快照欄位 | 主要抓取方式 | 備註／停用說明 |
+|---|---|---|---|---|
+| **P1** | SWE-bench Verified | `swebench_verified_top5` | Bash `curl` 直連 `https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json`（本地解析 `Verified` 子榜） | `swebench.com` 為 JS 渲染且走 Groundlane 會撞輸出上限；GitHub commits API 需 repo scope，改以內容逐位元比對是否更新。 |
+| **P1** | Arena（Agent／Coding Index／Code Arena WebDev） | `lmsys_agent_top5`、`arena_coding_index_top5`、`code_arena_webdev_top5` | Groundlane `web_search` 查 Arena 官方 X 公告＋單一鏡像站（如 `benchlm`／`benchleader`）交叉比對；備選可試 HF `datasets-server`（遇 401 即跳過） | `arena.ai`／`lmarena.ai` 常被 browser challenge 擋下；HF `datasets-server` 自 2026-11-28 起可能回 401（gated/private）。 |
+| **P2** | CursorBench | `cursorbench_top5` | `web_fetch` 查 `cursor.com` 官方頁或 `benchlm` 鏡像交叉比對 | 需核對版本號（`version`）是否一致。 |
+| **P2** | AA Coding Agent Index | `aa_agentic_index_top3` | `web_search` 查官方頁／官方 X 公告與鏡像交叉比對 | 舊路徑 `artificialanalysis.ai/models/capabilities/agentic` 已 404，不直接硬抓。 |
 
-| 優先級 | Benchmark | URL | 掃描頻率 |
-|---|---|---|---|
-| **P1** | LMSYS Chatbot Arena | `https://lmarena.ai/?leaderboard` | 每日 |
-| **P1** | SWE-bench Verified | `https://www.swebench.com/` | 每日 |
-| **P2** | MorphLLM Leaderboard | `https://morphllm.com/leaderboard` | 每日 |
-| **P2** | Open LLM Leaderboard | `https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard` | 每日 |
-| **P3** | Terminal-Bench | `https://qaskills.sh/` | 每週 |
+**已停用／移出每日必掃（不再重試）**：
+- **MorphLLM Leaderboard**（`https://morphllm.com/leaderboard`）：原榜單頁已 404 下架，全網域有 Vercel Security Checkpoint，改版編輯頁欄位無法對應 `morphllm_top3`；快照欄位保留 `null`（deprecated）以維持 schema 相容，不每日抓取。
+- **Open LLM Leaderboard**（Gradio Space）：JS 渲染外殼抓不到實值，移出每日必掃。
+- **Terminal-Bench（`qaskills.sh`）**：舊連結與 Terminal-Bench 無關，已移除。
 
-每個排行榜抓取後，提取前 10 名的模型名稱和分數。
+每個排行榜取得資料後，提取前 5 名（AA Coding Agent Index 為前 3 名）的模型名稱、分數與榜單日期／版本。
+
+> 若單一來源數字無法與官方公告或第二個獨立來源核對一致，記錄於快照 `notes` 並標註「未驗證」，**不觸發發文**。
 
 ### Step 3b：用 Groundlane `web_search` 搜尋新聞信號（補充）
 
@@ -113,17 +94,7 @@ cat src/data/daily-signals/benchmark-snapshot.json 2>/dev/null || echo "{}"
 - 前 3 名的排名變動
 - 分數顯著提升（> 2 個百分點）
 
-每次抓取後更新快照：
-
-```bash
-# 寫入新快照（覆蓋舊的）
-echo '{
-  "date": "'"${TODAY}"'",
-  "lmsys_top3": [...],
-  "swebench_top3": [...],
-  "morphllm_top3": [...]
-}' > src/data/daily-signals/benchmark-snapshot.json
-```
+每次抓取後更新 `src/data/daily-signals/benchmark-snapshot.json`（保留既有欄位結構，`morphllm_top3` 維持 `null`，並於 `notes` 追加當日查核結論與來源限制）。
 
 ---
 
@@ -143,6 +114,7 @@ echo '{
 - 排名 10 名以外的變動
 - 非 Agent 相關的 benchmark 變動（如純 NLP benchmark）
 - 已報導過的同一模型同一分數
+- 單一廠商自報分數（未上官方榜）或第三方聚合站彼此矛盾、無法與官方公告／至少兩個來源核對一致的數字
 
 ---
 
@@ -172,7 +144,9 @@ published_after: "{一週前的 ISO 日期}"
 
 `src/content/posts/daily/${TODAY}-benchmark-{benchmark-slug}.md`
 
-如果多個 benchmark 同時異動，可合併成一篇：`${TODAY}-benchmark-multi.md`
+`{benchmark-slug}` 寫成「榜單＋主角」，讓讀者從網址就知道發生什麼事，例如 `cursorbench-4-1-neon`、`agent-arena-gpt-6-3-astra`。
+
+多個 benchmark 同時異動時合併成一篇，檔名用最重要的一則變動（通常是第一名易主那則）命名，例如 `${TODAY}-benchmark-cursorbench-gpt-6-3-astra.md`。不要用 `multi`、`update`、`changes` 這類看不出內容的字。
 
 ### Frontmatter
 
@@ -185,6 +159,7 @@ tags: [ai-agent, benchmark, daily, {benchmark-slug}]
 lang: zh-TW
 description: "一句話概述排名變動和意義"
 tldr: "誰變第一 + 分數多少 + 這代表什麼"
+  tldr 用純文字、1–2 句、不寫 markdown 語法；規則見 `.agents/skills/daily-digest-common/SKILL.md#tldr-欄位規則`。
 series:
   name: "AI Benchmark Watch"
   order: N
@@ -204,9 +179,9 @@ series:
 
 | 排名 | 模型/Agent | 分數 | 前次分數 | 變化 |
 |---|---|---|---|---|
-| 🥇 | {模型名} | {分數} | {前次} | {+/-} |
-| 🥈 | {模型名} | {分數} | {前次} | {+/-} |
-| 🥉 | {模型名} | {分數} | {前次} | {+/-} |
+| 1 | {模型名} | {分數} | {前次} | {+/-} |
+| 2 | {模型名} | {分數} | {前次} | {+/-} |
+| 3 | {模型名} | {分數} | {前次} | {+/-} |
 | 4 | ... | ... | ... | ... |
 | 5 | ... | ... | ... | ... |
 
@@ -224,7 +199,7 @@ series:
 
 ### 方法論面
  3. 這個 benchmark 的結果可靠嗎？（有無 data contamination 風險？eval gaming？）
- 4. ⚠️ 標注：自測結果 vs 獨立複現
+ 4. 標注：自測結果 vs 獨立複現
 
 ### 產業面
  5. 對 Agent 開發者意味著什麼？（該換模型嗎？成本效益如何？）
@@ -263,10 +238,10 @@ SWE-bench Verified 排行榜今天出現重大洗牌：DeepSeek Coder V3 以 74.
 
 | 排名 | 模型/Agent | 分數 | 前次分數 | 變化 |
 |---|---|---|---|---|
-| 🥇 | DeepSeek Coder V3 | 74.1% | 新上榜 | 🆕 |
-| 🥈 | Claude 4.5 Sonnet | 72.3% | 72.3% (🥇) | ↓1 |
-| 🥉 | Gemini Ultra 2 Coding | 72.0% | 70.5% (🥉) | — |
-| 4 | GPT-5 | 71.8% | 71.8% (🥈) | ↓2 |
+| 1 | DeepSeek Coder V3 | 74.1% | 新上榜 | NEW |
+| 2 | Claude 4.5 Sonnet | 72.3% | 72.3% (1) | ↓1 |
+| 3 | Gemini Ultra 2 Coding | 72.0% | 70.5% (3) | — |
+| 4 | GPT-5 | 71.8% | 71.8% (2) | ↓2 |
 | 5 | Claude 4 Opus | 68.9% | 68.9% (4) | ↓1 |
 
 來源：[swebench.com](https://www.swebench.com/) · 快照日期：2026-08-11
@@ -297,10 +272,10 @@ SWE-bench Verified 是目前最被信任的 coding agent benchmark——每個 t
 - [ ] 排名變化表完整（前 5 名、含前次分數和變化方向）
 - [ ] 分數精確到小數（如 74.1%，不寫 74%）
 - [ ] 來源有排行榜官網 URL
-- [ ] 自測結果標注 ⚠️
+- [ ] 自測結果已標注
 - [ ] 分析有技術面、方法論面、產業面三個層次
 - [ ] benchmark-snapshot.json 已更新
 - [ ] 「今日收穫」是認知差，不是摘要
 - [ ] description 和 tldr 已填寫
 - [ ] 文末有「## 參考資料」區段，每個事實主張附連結（`pnpm check:references` 會擋）
-- [ ] Commit Epilogue 六步完成（圖解 / 英文版 / references WARN / progress.txt / verify / push）— 見 `daily-digest-common`
+- [ ] Commit Epilogue 六步完成（圖解 / 英文版 / references WARN / daily-log / verify / push）— 見 `daily-digest-common`

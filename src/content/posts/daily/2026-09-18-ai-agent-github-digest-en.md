@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-18"
 date: 2026-09-18
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-framework, mcp, developer-tools]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 34
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-18-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending list splits into two ends. On one side, Nous Research open-sources hermes-agent, a general-purpose agent built around a closed learning loop that grows and improves its own skills. On the other, a cluster of tools shows up to patch the specific ways agents go wrong — context windows blown out by tool output, quality drift in vibe coding, and MCP itself becoming a new attack surface. Notable Releases echoes that same security thread: Pydantic AI shipped a release that fixes four security issues in one go, all reachable through `web_fetch_tool` or telemetry instrumentation.
 
 ## Trending Repos
 
-### NousResearch/hermes-agent ⭐ 246,468
+### NousResearch/hermes-agent ★ 246,468
 
 [GitHub](https://github.com/NousResearch/hermes-agent)　·　Python　·　MIT
 
@@ -28,7 +31,7 @@ Today's trending list splits into two ends. On one side, Nous Research open-sour
 
 ---
 
-### mksglu/context-mode ⭐ 23,362
+### mksglu/context-mode ★ 23,362
 
 [GitHub](https://github.com/mksglu/context-mode)　·　TypeScript　·　ELv2
 
@@ -39,7 +42,7 @@ Today's trending list splits into two ends. On one side, Nous Research open-sour
 
 ---
 
-### shinthink/blitzstrike ⭐ 634
+### shinthink/blitzstrike ★ 634
 
 [GitHub](https://github.com/shinthink/blitzstrike)　·　TypeScript　·　MIT
 
@@ -50,7 +53,7 @@ Today's trending list splits into two ends. On one side, Nous Research open-sour
 
 ---
 
-### pliablepixels/gap-trap ⭐ 164
+### pliablepixels/gap-trap ★ 164
 
 [GitHub](https://github.com/pliablepixels/gap-trap)　·　Shell　·　MIT
 

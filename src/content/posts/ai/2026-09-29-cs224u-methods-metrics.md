@@ -22,7 +22,7 @@ glossary:
     context: "避免系統靠只輸出極短、極精確的句子拿高分。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cs224u-methods-metrics-en)
+> :globe: [English version](/posts/ai/2026-09-29-cs224u-methods-metrics-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -31,6 +31,16 @@ glossary:
 用到的官方材料有：投影片 [Methods and metrics](https://web.stanford.edu/class/cs224u/slides/cs224u-methods-2023-handout.pdf) 第 1–41 頁（全份 94 頁）、播放清單的影片 39–41、repo 裡的 [`evaluation_metrics.ipynb`](https://github.com/cgpotts/cs224u/blob/main/evaluation_metrics.ipynb)，以及講次表的指定閱讀 [Resnik and Lin 2010](https://home.cs.colorado.edu/~jbg/teaching/CMSC_773_2012/reading/evaluation.pdf)。存取等級是 **A3（歷史版）**。
 
 資料集、資料切分、模型比較是投影片後半，留給[下一篇](/posts/ai/2026-09-29-cs224u-datasets-model-evaluation)。
+
+```youtube
+url: https://www.youtube.com/watch?v=ORg6bZ3d1Rc
+title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=mbL4uUNtZwY
+title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023
+```
 
 ## 為什麼一門 NLU 課要專門講指標
 
@@ -181,9 +191,9 @@ notebook 版本字串是「CS224u, Stanford, Spring 2023」，作者 Potts。它
 
 它的結構跟投影片平行，每個指標都寫成「定義、範圍、價值、弱點、sklearn 或 NLTK 實作」的固定格式。文末指向 scikit-learn 的 [model evaluation 指南](https://scikit-learn.org/stable/modules/model_evaluation.html)，補充分群、排序、標注者一致性等 notebook 沒涵蓋的指標。
 
-## 這一篇可以確認與不能確認的
+## 這篇沒涵蓋的部分
 
-可以確認：講次表、投影片第 1–41 頁、影片 39–41、notebook 內容與 projects.md 的評分文字。weighted F1 0.81 是我用投影片公式與數字自己算的，投影片上沒有印出最終值。不能確認：Quiz 4 的內容（Canvas 需登入），以及同一單元 Kawin Ethayarajh 客座「Real-world NLP assessments」的內容，講次表上沒有投影片連結，播放清單也沒有影片。
+weighted F1 0.81 是用投影片的公式與數字算出來的，投影片上沒有印出最終值。Quiz 4 的題目在 Canvas 上，需要登入。同一單元 Kawin Ethayarajh 的客座「Real-world NLP assessments」，講次表上沒有投影片連結，播放清單也沒有影片，這篇沒有涵蓋。
 
 延伸閱讀：站上 [CS224N 的 benchmark 與評估導讀](/posts/ai/2026-08-22-cs224n-benchmark-evaluation)談的是 LLM 時代的 benchmark 設計，可以接著讀。
 
@@ -192,16 +202,6 @@ notebook 版本字串是「CS224u, Stanford, Spring 2023」，作者 Potts。它
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=ORg6bZ3d1Rc
-title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=mbL4uUNtZwY
-title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023](https://www.youtube.com/watch?v=ORg6bZ3d1Rc)、[Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023](https://www.youtube.com/watch?v=mbL4uUNtZwY)
 
@@ -217,6 +217,7 @@ title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metri
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-10-10：重查影片狀態。依官方播放清單逐講核對影片 ID 與講次，確認無誤，影片標題改用原標題。
 - 2026-10-10：依字幕核對影片內容。未發現與字幕不符之處，僅加上核對記號。
+- 2026-11-23：文末的查證說明改寫成讀者用得到的限制。
 
 ## 參考資料
 

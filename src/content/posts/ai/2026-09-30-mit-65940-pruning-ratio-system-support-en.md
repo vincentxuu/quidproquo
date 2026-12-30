@@ -22,7 +22,7 @@ glossary:
     context: "6.5940 Lecture 4 uses it to show how fine-grained but regular sparsity can deliver speedups on GPUs."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-pruning-ratio-system-support)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-pruning-ratio-system-support)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -33,6 +33,11 @@ glossary:
 [Lecture 3](/posts/ai/2026-09-30-mit-65940-pruning-granularity-criteria-en) answered two questions: what shape to prune, and which weights to pick. Pruning a real model raises three more. How much should each layer lose? How do you recover the accuracy you lost? And will the hardware actually run the sparse matrix any faster?
 
 Lecture 4 covers those three. Page 2 splits the pruning unit into five questions. Lecture 3 took the first three; this lecture takes "Determine the Pruning Ratio" and "Fine-tune/Train Pruned Neural Network", then adds a long section on system and hardware support.
+
+```youtube
+url: https://www.youtube.com/watch?v=upaZrpXkELc
+title: EfficientML.ai Lecture 4 - Pruning and Sparsity Part II (MIT 6.5940, Fall 2024)
+```
 
 ## Pruning as an optimization problem
 
@@ -171,11 +176,6 @@ The lab is what changed. Fall 2024 released Lab 1 (Pruning) with Lecture 4. Fall
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=upaZrpXkELc
-title: EfficientML.ai Lecture 4 - Pruning and Sparsity Part II (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 4 - Pruning and Sparsity Part II (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=upaZrpXkELc)
 

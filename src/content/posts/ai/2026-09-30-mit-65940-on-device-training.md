@@ -26,7 +26,7 @@ glossary:
     context: "MIT 6.5940 L21 投影片第 74–82 頁，出自 Lin et al., NeurIPS 2022。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-on-device-training-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-on-device-training-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -39,6 +39,11 @@ glossary:
 [L19–L20](/posts/ai/2026-09-30-mit-65940-distributed-training) 講的是在資料中心裡用上千張 GPU 訓練。L21 把方向倒過來：在一支手機、一塊 Jetson，甚至一顆只有 256KB SRAM 的微控制器上訓練。
 
 第 2–3 頁給兩個理由。**客製化**：感測器不斷收到新資料，模型要跟著調整。**隱私**：程式碼、企業資料這類敏感資料不該送上雲端。第 4 頁的 Lecture Plan 分六項：梯度洩漏、訓練記憶體瓶頸、TinyTL、SparseBP、QAS、PockEngine。前一項講隱私，後五項講記憶體。
+
+```youtube
+url: https://www.youtube.com/watch?v=1YuD_5UQxsA
+title: EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)
+```
 
 ## 只分享梯度，其實也不安全
 
@@ -174,11 +179,6 @@ Adam 也能救回大部分精度，但要多 3 倍記憶體，在裝置上用不
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=1YuD_5UQxsA
-title: EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=1YuD_5UQxsA)
 

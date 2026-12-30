@@ -23,7 +23,7 @@ glossary:
     context: "Slides 38–47 use it to connect dialogue planning with model-based planning for web agents."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-adl2025-language-agents)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-adl2025-language-agents)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -38,6 +38,16 @@ This is Lecture 11 in [Reading NTU Yun-Nung Chen Applied Deep Learning](/posts/a
 There is no homework for this lecture. Slides and videos are public, with no extra gaps beyond the series-wide A2 grade. The question it answers: **everyone talks about agents, but what exactly is one, and what do reasoning, memory, planning, and multiple agents each solve?**
 
 After this lecture you should be able to do four things: state the definition of an agent and what a language agent's "internal action" is; write out a ReAct-style trace with observation, thought, and action; say what short-term and long-term memory each hold and which three things matter when retrieving from long-term memory; and compare the costs of three ways of planning. Examples marked "made up for this post" are not from the lecture.
+
+```youtube
+url: https://www.youtube.com/watch?v=R0YBJve0NoI
+title: ADL 11.1: Language Agents Introduction (YouTube, in Mandarin)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=UO527XuWEzg
+title: ADL 11.2: Reasoning (YouTube, in Mandarin)
+```
 
 ## What an agent is, and what language agents add
 
@@ -219,16 +229,6 @@ Next: [Reasoning](/posts/ai/2026-09-30-ntu-adl2025-reasoning-en)
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=R0YBJve0NoI
-title: ADL 11.1: Language Agents Introduction (YouTube, in Mandarin)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=UO527XuWEzg
-title: ADL 11.2: Reasoning (YouTube, in Mandarin)
-```
 
 Original videos: [ADL 11.1: Language Agents Introduction (YouTube, in Mandarin)](https://www.youtube.com/watch?v=R0YBJve0NoI), [ADL 11.2: Reasoning (YouTube, in Mandarin)](https://www.youtube.com/watch?v=UO527XuWEzg), [ADL 11.3: Memory (YouTube, in Mandarin)](https://www.youtube.com/watch?v=nAcLNc-H5Sc), [ADL 11.4: Planning (YouTube, in Mandarin)](https://www.youtube.com/watch?v=ny7qcF1BzaA), [ADL 11.5: Multi-Agent Systems (YouTube, in Mandarin)](https://www.youtube.com/watch?v=0b8NdMfZ8Fs)
 

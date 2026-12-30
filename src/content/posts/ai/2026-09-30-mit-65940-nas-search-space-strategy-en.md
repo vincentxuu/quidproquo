@@ -22,7 +22,7 @@ glossary:
     context: "Lecture 7 stresses that the search space design itself caps what NAS can find."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-nas-search-space-strategy)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-nas-search-space-strategy)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -33,6 +33,11 @@ glossary:
 **Official materials**: [Lec07-Neural-Architecture-Search-I.pdf](https://www.dropbox.com/scl/fi/hxhjhxonwqyw2hfoywzcp/Lec07-Neural-Architecture-Search-I.pdf?rlkey=o6s5dglazyb2o2nrc897ccppg&dl=0) (76 pages; all page numbers below refer to this PDF) and the [Lecture 7 recording](https://www.youtube.com/watch?v=3W146_T8eCs). Access level **A3**: slides and recording are public, and the hands-on work is in [Lab 3](/posts/ai/2026-09-30-mit-65940-lab3-nas-en). Everything below follows the slides, checked on 2026-09-30.
 
 **Fall 2026 comparison**: Fall 2026 Lecture 7 is scheduled for October 1. When I checked the course page on 2026-10-01, neither the slides nor the recording were linked yet.
+
+```youtube
+url: https://www.youtube.com/watch?v=3W146_T8eCs
+title: EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)
+```
 
 ## Where this lecture sits in the NAS unit
 
@@ -190,11 +195,6 @@ One thing to do tonight: write a ResNet bottleneck and a MobileNetV2 inverted bo
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=3W146_T8eCs
-title: EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=3W146_T8eCs)
 

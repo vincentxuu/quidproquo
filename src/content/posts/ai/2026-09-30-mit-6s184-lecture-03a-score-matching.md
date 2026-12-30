@@ -1,5 +1,5 @@
 ---
-title: "A：分數函數、SDE 取樣與 score matching｜MIT 6.S184 第 3 堂"
+title: "A：分數函數、SDE 取樣與 score matching｜MIT 6.S184 第 3.1 堂"
 date: 2026-09-30
 category: ai
 type: guide
@@ -25,7 +25,7 @@ glossary:
     context: "講義 Theorem 22 與 Example 23，DDPM 的 noise prediction loss 就是它的重新參數化。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-6s184-lecture-03a-score-matching-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-6s184-lecture-03a-score-matching-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -38,6 +38,11 @@ glossary:
 這一講的聚焦問題：**什麼是分數函數，為什麼學到它（或學到向量場）就能用 SDE 取樣？** 答案會順便說明 diffusion model 跟 flow matching 是什麼關係。
 
 時間方向跟前面一樣：**t=0 是雜訊，t=1 是資料**。
+
+```youtube
+url: https://www.youtube.com/watch?v=ngC3QnYSVNM
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)
+```
 
 ## 分數函數：往機率更高的方向指
 
@@ -256,11 +261,6 @@ L_DDPM(θ) = E_{t~Unif, z~p_data, ε~N(0,I_d)} ‖ε_t^θ(α_t z + β_t ε) − 
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=ngC3QnYSVNM
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)
-```
 
 原始影片：[MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)](https://www.youtube.com/watch?v=ngC3QnYSVNM)
 

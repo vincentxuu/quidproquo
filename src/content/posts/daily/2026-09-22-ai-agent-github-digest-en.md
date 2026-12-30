@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-22"
 date: 2026-09-22
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-security, agent-memory, mcp-server]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 38
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-22-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Nothing on today's candidate list is a new framework. All five trending projects are backfilling the same gap: agents are already capable enough to be given real permissions, so the open question has shifted to who answers for what they do — Microsoft moves prompt-level safety into code-enforced policy, Coder puts agents inside Terraform-defined controlled environments, the official MCP debugging tool hits v2, ai-memory frees memory from a single vendor, and Anthropic itself ships a full finance-vertical agent suite as both a Cowork plugin and a Managed Agent API template. The capability race is converging toward infrastructure.
 
 ## Trending Repos
 
-### microsoft/agent-governance-toolkit ⭐ 6,303
+### microsoft/agent-governance-toolkit ★ 6,303
 
 [GitHub](https://github.com/microsoft/agent-governance-toolkit)　·　Python (with TypeScript/.NET/Rust/Go SDKs)　·　MIT
 
@@ -28,7 +31,7 @@ Nothing on today's candidate list is a new framework. All five trending projects
 
 ---
 
-### akitaonrails/ai-memory ⭐ 7,575
+### akitaonrails/ai-memory ★ 7,575
 
 [GitHub](https://github.com/akitaonrails/ai-memory)　·　Rust　·　MIT
 
@@ -39,7 +42,7 @@ Nothing on today's candidate list is a new framework. All five trending projects
 
 ---
 
-### anthropics/financial-services ⭐ 35,728
+### anthropics/financial-services ★ 35,728
 
 [GitHub](https://github.com/anthropics/financial-services)　·　Python　·　Apache-2.0
 
@@ -50,7 +53,7 @@ Nothing on today's candidate list is a new framework. All five trending projects
 
 ---
 
-### modelcontextprotocol/inspector ⭐ 10,916
+### modelcontextprotocol/inspector ★ 10,916
 
 [GitHub](https://github.com/modelcontextprotocol/inspector)　·　TypeScript　·　MIT
 
@@ -61,7 +64,7 @@ Nothing on today's candidate list is a new framework. All five trending projects
 
 ---
 
-### coder/coder ⭐ 16,345
+### coder/coder ★ 16,345
 
 [GitHub](https://github.com/coder/coder)　·　Go　·　AGPL-3.0
 

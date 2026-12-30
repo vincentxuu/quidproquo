@@ -22,13 +22,18 @@ series:
   order: 23
 ---
 
-> 🌏 [English version](/posts/tech/2026-08-30-mit-67960-l18-transfer-learning-en)
+> :globe: [English version](/posts/tech/2026-08-30-mit-67960-l18-transfer-learning-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**（對應 OCW Lec 18）。影片、投影片、作業全公開於 [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/)。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=tNfuZ9Imt3M
+title: MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models
+```
 
 ## 為什麼遷移有效
 
@@ -97,11 +102,6 @@ L19 會深入 L18 沒展開的 PEFT（LoRA 數學推導、prefix tuning 細節�
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=tNfuZ9Imt3M
-title: MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 18. Transfer Learning: Models](https://www.youtube.com/watch?v=tNfuZ9Imt3M)
 

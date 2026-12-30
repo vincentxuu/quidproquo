@@ -14,11 +14,16 @@ description: "Berkeley CS188 Spring 2026 Bayes nets、HMM、exact inference、pa
 draft: false
 ---
 
-> 🌏 [English version](/posts/learning/2026-08-22-berkeley-cs188-bayes-ghostbusters-en)
+> :globe: [English version](/posts/learning/2026-08-22-berkeley-cs188-bayes-ghostbusters-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 [Lecture 13–18](https://inst.eecs.berkeley.edu/~cs188/sp26/)從 probability、Bayes nets、exact inference、sampling 一路進到 HMM 與 particle filtering。[Project 4 Ghostbusters](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj4/)把這些概念放進一個具體任務：Pacman 看不見 ghost，只拿得到帶雜訊的 Manhattan distance，要維護位置的 belief distribution 並追上目標。
+
+```youtube
+url: https://www.youtube.com/watch?v=Q9TPylxjNoA
+title: CS188 Spring 2026 Lecture 13: Probability
+```
 
 ## Factor 操作不是機械表格
 
@@ -49,11 +54,6 @@ Join factors 把相容資訊合起來，eliminate 則對不再需要的變數加
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（[CS188 SP26] Live Lectures，28 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影在清單中（課表標為 Recording）。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=Q9TPylxjNoA
-title: CS188 Spring 2026 Lecture 13: Probability
-```
 
 原始影片：[CS188 Spring 2026 Lecture 13: Probability](https://www.youtube.com/watch?v=Q9TPylxjNoA)
 

@@ -12,13 +12,15 @@ series:
   order: 15
 ---
 
+> :globe: [English version](/posts/daily/2026-08-30-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天上榜的幾個專案剛好都在補 coding agent 「感知外界」的能力——chrome-devtools-mcp 讓 agent 真的看得到瀏覽器裡發生什麼事，GitNexus 讓 agent 看得懂程式碼之間的關係而不是逐行猜，context-mode 則想辦法讓 agent 別把有限的 context window 浪費在看不懂的工具輸出上。框架端的異動不多，pydantic-ai 的 `@durable_operation` 算是唯一值得記一筆的架構性補充。
 
 ## Trending Repos
 
-### ChromeDevTools/chrome-devtools-mcp ⭐ 50,162
+### ChromeDevTools/chrome-devtools-mcp ★ 50,162
 
 [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp)　·　TypeScript　·　Apache-2.0
 
@@ -29,7 +31,7 @@ series:
 
 ---
 
-### abhigyanpatwari/GitNexus ⭐ 46,399
+### abhigyanpatwari/GitNexus ★ 46,399
 
 [GitHub](https://github.com/abhigyanpatwari/GitNexus)　·　TypeScript　·　PolyForm Noncommercial
 
@@ -40,7 +42,7 @@ series:
 
 ---
 
-### mksglu/context-mode ⭐ 20,243
+### mksglu/context-mode ★ 20,243
 
 [GitHub](https://github.com/mksglu/context-mode)　·　TypeScript　·　ELv2
 
@@ -51,7 +53,7 @@ series:
 
 ---
 
-### google/skills ⭐ 18,974
+### google/skills ★ 18,974
 
 [GitHub](https://github.com/google/skills)　·　Python　·　Apache-2.0
 
@@ -62,7 +64,7 @@ series:
 
 ---
 
-### livekit/agents ⭐ 13,560
+### livekit/agents ★ 13,560
 
 [GitHub](https://github.com/livekit/agents)　·　Python　·　Apache-2.0
 

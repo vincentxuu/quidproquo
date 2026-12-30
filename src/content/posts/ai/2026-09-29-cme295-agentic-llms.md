@@ -30,7 +30,7 @@ glossary:
     context: "MCP 管 LLM 接工具，A2A 管 agent 接 agent；本講兩者都介紹了。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cme295-agentic-llms-en)
+> :globe: [English version](/posts/ai/2026-09-29-cme295-agentic-llms-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -45,6 +45,11 @@ glossary:
 | 一次呼叫不夠 | agent（ReAct） | 把查資料和呼叫串成迴圈，直到任務完成 |
 
 整講延續第 1 講的泰迪熊：「Where is Cuddly?」「Find a bear near me!」「My teddy bear is cold.」三個問題分別對應三塊。
+
+```youtube
+url: https://www.youtube.com/watch?v=h-7S6HNq0Vg
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 7 - Agentic LLMs
+```
 
 ## RAG：回答之前先查資料
 
@@ -282,11 +287,6 @@ Google 2025 年發表的 [Agent2Agent（A2A）](https://developers.googleblog.co
 ## 課程影片來源
 
 下列影片取自 Stanford Online 的 CME295 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
-
-```youtube
-url: https://www.youtube.com/watch?v=h-7S6HNq0Vg
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 7 - Agentic LLMs
-```
 
 原始影片：[Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 7 - Agentic LLMs](https://www.youtube.com/watch?v=h-7S6HNq0Vg)
 

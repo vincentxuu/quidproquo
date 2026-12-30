@@ -17,21 +17,6 @@ describe('readFlags', () => {
     })
   })
 
-  it('defaults pipelinesUnify flags correctly', () => {
-    const flags = readFlags({} as Env)
-    expect(flags.pipelinesUnify.portedToFlow).toBe(false)
-    expect(flags.pipelinesUnify.adminRedirect).toBe(false)
-    expect(flags.pipelinesUnify.adminJobsWritesEnabled).toBe(true)
-    expect(flags.pipelinesUnify.useFlow('research-brief')).toBe(false)
-  })
-
-  it('parses pipelinesUnify useFlow per pipeline flag', () => {
-    const flags = readFlags({ PIPELINE_RESEARCH_BRIEF_USE_FLOW: 'true' } as Env)
-    expect(flags.pipelinesUnify.useFlow('research-brief')).toBe(true)
-    expect(flags.pipelinesUnify.useFlow('translation')).toBe(false)
-    expect(flags.pipelinesUnify.useFlow('unknown-pipeline')).toBe(false)
-  })
-
   it('parses enabled agent-os flags', () => {
     expect(readFlags({
       AGENT_OS_ENABLED: 'true',

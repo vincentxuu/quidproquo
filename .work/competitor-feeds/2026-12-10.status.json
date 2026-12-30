@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:02:52.591Z",
+  "windowHours": 48,
+  "feeds": [
+    {
+      "id": "africa-ai",
+      "ok": true,
+      "parsed": 20,
+      "kept": 0,
+      "undated": 0
+    },
+    {
+      "id": "geeknews",
+      "ok": true,
+      "parsed": 20,
+      "kept": 12,
+      "undated": 0
+    },
+    {
+      "id": "heise-ki",
+      "ok": true,
+      "parsed": 100,
+      "kept": 51,
+      "undated": 0
+    },
+    {
+      "id": "ithome-ai",
+      "ok": true,
+      "parsed": 30,
+      "kept": 30,
+      "undated": 0
+    },
+    {
+      "id": "itmedia-aiplus",
+      "ok": true,
+      "parsed": 20,
+      "kept": 20,
+      "undated": 0
+    },
+    {
+      "id": "juya",
+      "ok": true,
+      "parsed": 10,
+      "kept": 103,
+      "undated": 0
+    },
+    {
+      "id": "latent-ainews",
+      "ok": true,
+      "parsed": 20,
+      "kept": 3,
+      "undated": 0
+    },
+    {
+      "id": "luojinping",
+      "ok": true,
+      "parsed": 30,
+      "kept": 3,
+      "undated": 0
+    },
+    {
+      "id": "middle-east-ai",
+      "ok": true,
+      "parsed": 20,
+      "kept": 16,
+      "undated": 0
+    },
+    {
+      "id": "opentrends",
+      "ok": true,
+      "parsed": 50,
+      "kept": 50,
+      "undated": 0
+    },
+    {
+      "id": "opentrends-cn",
+      "ok": true,
+      "parsed": 10,
+      "kept": 10,
+      "undated": 0
+    },
+    {
+      "id": "techmeme",
+      "ok": true,
+      "parsed": 15,
+      "kept": 11,
+      "undated": 0
+    },
+    {
+      "id": "the-ai-daily-in",
+      "ok": true,
+      "parsed": 54,
+      "kept": 83,
+      "undated": 0
+    },
+    {
+      "id": "the-decoder",
+      "ok": true,
+      "parsed": 10,
+      "kept": 10,
+      "undated": 0
+    },
+    {
+      "id": "the-neuron",
+      "ok": true,
+      "parsed": 20,
+      "kept": 78,
+      "undated": 0
+    },
+    {
+      "id": "tldr-ai",
+      "ok": true,
+      "parsed": 20,
+      "kept": 44,
+      "undated": 0
+    },
+    {
+      "id": "zenn-sugawara",
+      "ok": true,
+      "parsed": 20,
+      "kept": 2,
+      "undated": 0
+    }
+  ]
+}

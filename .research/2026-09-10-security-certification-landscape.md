@@ -1,7 +1,7 @@
 # 資安證照全景研究——AI Agent 平台開發者的選考策略
 
 > **研究日期**：2026-09-10
-> **對象 Profile**：MaiAgent（AI Agent SaaS 平台）軟體開發者，日常接觸 IAM / WAF / 加密 / 合規但非資安專職，台灣市場，已在準備 AWS AIF-C01
+> **對象 Profile**：AI Agent SaaS 軟體開發者，日常接觸 IAM / WAF / 加密 / 合規但非資安專職，台灣市場，已在準備 AWS AIF-C01
 > **來源等級**：A＝官方一手（ISC2 / CompTIA / GIAC / ISACA 官網）、B＝一手作者（考過的人寫的 review）、C＝高品質二手（StationX / CertCrush / Training Camp 等分析站）、D＝低品質二手
 
 ---

@@ -24,7 +24,7 @@ glossary:
     context: "The slides show 'the the the the the the' getting only 1/6."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-decoding-evaluation)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-decoding-evaluation)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -33,6 +33,16 @@ glossary:
 The official materials are the slides [W5_decoding.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W5_decoding.pdf) (63 pages, titled "Decoding Strategies and Evaluations for Natural Language Generation") and the [Week 7 Tue.](https://www.youtube.com/live/NtPrXea8qSE) recording (about 98 minutes, in Mandarin).
 
 First, which recording to watch. The [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md) puts this deck and the Hugging Face tutorial in the same W7 row, and its Topics column ("Python for text tutorial") is a syllabus template that doesn't match the content. I read the captions for Week 7 Tue.: it runs from the opening on decoding all the way to MMLU, and the professor closes with "that's it for decoding and evaluation today." [Week 7 Thu.](https://www.youtube.com/live/4qDUML9TeHM) that week plays the Hugging Face tutorial (this video has no captions; frames at minutes 5, 25, and 50 show the tutorial slides, so its content could not be checked against a transcript, though in the Tuesday captions the professor announces that Thursday is the TA session), which the previous part covers. For this unit, W7 Tue. alone is enough.
+
+```youtube
+url: https://www.youtube.com/watch?v=NtPrXea8qSE
+title: Week 7 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=4qDUML9TeHM
+title: Week 7 Thu.
+```
 
 ## The setup: training has answers, testing doesn't
 
@@ -162,16 +172,6 @@ On MMLU, the professor notes that such datasets basically provide no training da
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=NtPrXea8qSE
-title: Week 7 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=4qDUML9TeHM
-title: Week 7 Thu.
-```
 
 Original videos: [Week 7 Tue.](https://www.youtube.com/watch?v=NtPrXea8qSE)、[Week 7 Thu.](https://www.youtube.com/watch?v=4qDUML9TeHM)
 

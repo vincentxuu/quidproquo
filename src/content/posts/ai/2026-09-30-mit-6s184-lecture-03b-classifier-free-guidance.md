@@ -1,5 +1,5 @@
 ---
-title: "B：Guidance 與 classifier-free guidance｜MIT 6.S184 第 3 堂"
+title: "B：Guidance 與 classifier-free guidance｜MIT 6.S184 第 3.2 堂"
 date: 2026-09-30
 category: ai
 type: guide
@@ -22,7 +22,7 @@ glossary:
     context: "MIT 6.S184 講義 eq. (63)–(64) 與 Algorithm 5。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-6s184-lecture-03b-classifier-free-guidance-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-6s184-lecture-03b-classifier-free-guidance-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -35,6 +35,11 @@ glossary:
 這一講的主角是 **classifier-free guidance（CFG）**。它的推導只用到兩樣你已經有的東西：Bayes 定理，以及[第 3A 講](/posts/ai/2026-09-30-mit-6s184-lecture-03a-score-matching)的 Proposition 1（高斯路徑下，向量場和 score 可以互換）。如果 Prop. 1 還不熟，先回去看那篇。
 
 時間慣例和整個系列一樣：t=0 是雜訊，t=1 是資料。
+
+```youtube
+url: https://www.youtube.com/watch?v=8oWZ1bHwyRI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)
+```
 
 ## 先統一用詞：guided 不是 conditional
 
@@ -225,11 +230,6 @@ w>1 時，`X_1` 的分佈**不再**是 `p_data(·|y)`。講義說 CFG 主要是�
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=8oWZ1bHwyRI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)
-```
 
 原始影片：[MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)](https://www.youtube.com/watch?v=8oWZ1bHwyRI)
 

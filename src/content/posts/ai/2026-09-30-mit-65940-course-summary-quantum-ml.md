@@ -26,7 +26,7 @@ glossary:
     context: "MIT 6.5940 L23 投影片第 41–42 頁。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-course-summary-quantum-ml-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-course-summary-quantum-ml-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -37,6 +37,16 @@ glossary:
 **系列位置**：上一篇 [L21 裝置端訓練](/posts/ai/2026-09-30-mit-65940-on-device-training)｜本篇是系列最後一篇｜[系列總覽](/posts/ai/2026-09-30-mit-65940-course-overview)
 
 走完 22 講之後，Song Han 用 13 頁投影片把整門課收起來，接著把 L22 的絕大部分和整個 L23 用來講一個看似離題的主題：量子機器學習。本篇先整理課程總結說了什麼，再照 L23 投影片的六個段落走一遍量子 ML。最後回答規劃時的問題：這個主題為什麼收在一門講效率的課最後面。
+
+```youtube
+url: https://www.youtube.com/watch?v=svjjD2uthhQ
+title: EfficientML.ai Lecture 22: Course Summary + Quantum Machine Learning Part 1 (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=ZDk-GsyInt8
+title: EfficientML.ai Lecture 23: Quantum Machine Learning Part 2 (MIT 6.5940, Fall 2024)
+```
 
 ## L22 開頭：13 頁課程總結
 
@@ -204,16 +214,6 @@ SuperCircuit 是設計空間裡閘最多的電路，每個候選 SubCircuit 都�
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=svjjD2uthhQ
-title: EfficientML.ai Lecture 22: Course Summary + Quantum Machine Learning Part 1 (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=ZDk-GsyInt8
-title: EfficientML.ai Lecture 23: Quantum Machine Learning Part 2 (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 22: Course Summary + Quantum Machine Learning Part 1 (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=svjjD2uthhQ)、[EfficientML.ai Lecture 23: Quantum Machine Learning Part 2 (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=ZDk-GsyInt8)
 

@@ -1,6 +1,7 @@
 // astro.config.mjs
 import { defineConfig } from 'astro/config';
 import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { unified } from '@astrojs/markdown-remark';
 import cloudflare from '@astrojs/cloudflare';
 import mdx from '@astrojs/mdx';
@@ -8,13 +9,17 @@ import sitemap from '@astrojs/sitemap';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 import { devCacheIsolation } from './src/plugins/viteDevCache.ts';
-import { remarkReadingTime } from './src/plugins/remarkReadingTime.ts';
 import { remarkYoutubeEmbed } from './src/plugins/remarkYoutubeEmbed.ts';
 import { remarkVideoPractice } from './src/plugins/remarkVideoPractice.ts';
 import { remarkVideoGallery } from './src/plugins/remarkVideoGallery.ts';
 import { remarkFlowDiagram } from './src/plugins/remarkFlowDiagram.ts';
 import { remarkDiagram } from './src/plugins/remarkDiagram.ts';
+import { remarkBodyMap } from './src/plugins/remarkBodyMap.ts';
 import { remarkMathOptIn } from './src/plugins/remarkMathOptIn.ts';
+import { remarkCallout } from './src/plugins/remarkCallout.ts';
+import { remarkCourseCheckDate } from './src/plugins/remarkCourseCheckDate.ts';
+import { rehypeFootnoteLabel } from './src/plugins/rehypeFootnoteLabel.ts';
+import { rehypeNoEmoji } from './src/plugins/rehypeNoEmoji.ts';
 import rehypeKatex from 'rehype-katex';
 
 // Rehype plugin: external links open in new tab
@@ -59,14 +64,39 @@ function rehypeLazyImages() {
 
 function isPublicSitemapPage(page) {
   const { pathname } = new URL(page);
+  // /styleguide/ is an internal component fixture (noindex), not a page to list.
+  if (pathname.replace(/\/$/, '') === '/styleguide') return false;
   return pathname !== '/admin' && !pathname.startsWith('/admin/');
 }
+
+// 前台分析腳本（SiteAnalytics.astro）的 flag 與公開 ID：在這裡用 Node 讀 wrangler.jsonc，
+// 經 vite.define 注入。元件不能自己 import wrangler.jsonc：Vite dev server 拒絕讀它（Denied ID），
+// 每頁會 500。只帶 ANALYTICS_ 開頭的 vars，secret 本來就不在 wrangler.jsonc。
+const siteAnalyticsVars = (() => {
+  try {
+    const vars = JSON.parse(readFileSync(new URL('./wrangler.jsonc', import.meta.url), 'utf8')).vars ?? {};
+    return Object.fromEntries(Object.entries(vars).filter(([key]) => key.startsWith('ANALYTICS_')));
+  } catch {
+    return {};
+  }
+})();
 
 export default defineConfig({
   site: 'https://quidproquo.cc',
   output: 'server',
   // 已發佈文章換檔名時，舊網址一律留一條 301，外站連過來才不會 404。
   redirects: {
+    // Stanford CS329Z：檔名照官方課表堂數重編（2026-12-08），舊網址轉到新網址。
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day': { destination: '/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-19-frontiers-demo-day-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers-en', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-18-proactive-agents-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents-en', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-17-coding-agents-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents-en', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-15-agent-safety-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge', status: 301 },
+    '/posts/ai/2026-09-10-stanford-cs329z-lecture-14-llm-as-judge-en': { destination: '/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en', status: 301 },
     // Agent 隔離邊界：移除重複附錄，保留原文導讀（2026-10-26）。
     '/posts/ai/2026-10-24-agent-isolation-retelling-check': { destination: '/posts/ai/2026-10-24-agent-isolation-openai-red-team-reading', status: 301 },
     '/posts/ai/2026-10-24-agent-isolation-retelling-check-en': { destination: '/posts/ai/2026-10-24-agent-isolation-openai-red-team-reading-en', status: 301 },
@@ -350,6 +380,8 @@ export default defineConfig({
     '/en/series/how-intelligence-becomes-an-enterprise-business': '/en/series/enterprise-intelligence-business',
     '/en/series/who-controls-the-creator-reader-relationship': '/en/series/creator-reader-relationship',
     '/en/series/how-free-content-acquires-customers-for-another-business': '/en/series/free-content-acquisition',
+    // 無程式碼工具實戰登錄前的中文 fallback slug（英文 fallback 剛好等於登錄 slug，不用轉）
+    '/series/無程式碼工具實戰': '/series/no-code-tools-in-practice',
     // Stanford CME295 入口文改名為課程總覽（2026-10-13），檔名與其他課的總覽對齊
     '/posts/ai/2026-09-29-stanford-cme295-transformers-llms': '/posts/ai/2026-09-29-cme295-course-overview',
     '/posts/ai/2026-09-29-stanford-cme295-transformers-llms-en': '/posts/ai/2026-09-29-cme295-course-overview-en',
@@ -363,6 +395,9 @@ export default defineConfig({
   }),
   vite: {
     plugins: [devCacheIsolation(), tailwindcss()],
+    define: {
+      __SITE_ANALYTICS_VARS__: JSON.stringify(siteAnalyticsVars),
+    },
     ssr: {
       external: ['@lanefoundry/gatelane-sdk'],
       // Vite's SSR dep optimizer periodically re-bundles this module (imported by
@@ -406,11 +441,23 @@ export default defineConfig({
     },
   ],
   markdown: {
+    // github-dark 的註解色 #6A737D 在程式碼底色上對比只有約 3:1（低於 WCAG 4.5:1），
+    // /styleguide/ 的對比測試抓到（2026-11-19）；只把這個顏色提亮成 #8B949E，其他語法色不動。
+    shikiConfig: {
+      transformers: [{
+        name: 'readable-comments',
+        span(node) {
+          const style = node.properties?.style;
+          if (typeof style === 'string' && /#6a737d/i.test(style)) node.properties.style = style.replace(/#6a737d/gi, '#8B949E');
+        },
+      }],
+    },
     processor: unified({
       smartypants: false,
       // remarkMathOptIn 必須排第一：它替 frontmatter 有 math: true 的文章重新解析，後面的 plugin 才看得到數學節點。
-      remarkPlugins: [remarkMathOptIn, remarkReadingTime, remarkYoutubeEmbed, remarkVideoPractice, remarkVideoGallery, remarkFlowDiagram, remarkDiagram],
-      rehypePlugins: [rehypeKatex, rehypeExternalLinks, rehypeLazyImages],
+      remarkPlugins: [remarkMathOptIn, remarkCourseCheckDate, remarkYoutubeEmbed, remarkVideoPractice, remarkVideoGallery, remarkFlowDiagram, remarkDiagram, remarkBodyMap, remarkCallout],
+      // rehypeNoEmoji 必須排最後：站上不顯示 emoji，標題 id 與目錄也要用清掉後的文字產生。
+      rehypePlugins: [rehypeKatex, rehypeExternalLinks, rehypeLazyImages, rehypeFootnoteLabel, rehypeNoEmoji],
     }),
   },
   experimental: {

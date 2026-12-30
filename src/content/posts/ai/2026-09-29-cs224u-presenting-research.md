@@ -13,7 +13,7 @@ description: "Stanford CS224U（Spring 2023）Presenting your research 導讀：
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cs224u-presenting-research-en)
+> :globe: [English version](/posts/ai/2026-09-29-cs224u-presenting-research-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -24,6 +24,16 @@ draft: false
 2023 年的[講次表](https://web.stanford.edu/class/cs224u/)把這一講放在最後的「Your projects」單元，期末論文截止是 6 月 10 日上午 11:30（太平洋時間）。
 
 **存取狀態（A3，歷史版）**：投影片、影片、projects.md、講次表上的指定閱讀大多公開。拿不到的是投影片第 3 頁連結的往年範例論文（`restricted/past-final-projects/`，302 轉 Stanford 登入頁）。另外，講次表上 David Goss 那篇〈hints on mathematical style〉的連結，2026-09-29 查核時已是 404。
+
+```youtube
+url: https://www.youtube.com/watch?v=teEA1DACM40
+title: Stanford XCS224U: NLU I Presenting Your Research, Part 2: Writing NLP Papers I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=K-AqbhLJMgU
+title: Stanford XCS224U: NLU I Presenting Your Research, Part 4: Giving Talks I Spring 2023
+```
 
 ## 第一段：期末論文的課程特有要求
 
@@ -194,16 +204,6 @@ projects.md 與投影片都列了同一份清單：關掉會跳出的通知、�
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=teEA1DACM40
-title: Stanford XCS224U: NLU I Presenting Your Research, Part 2: Writing NLP Papers I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=K-AqbhLJMgU
-title: Stanford XCS224U: NLU I Presenting Your Research, Part 4: Giving Talks I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Presenting Your Research, Part 2: Writing NLP Papers I Spring 2023](https://www.youtube.com/watch?v=teEA1DACM40)、[Stanford XCS224U: NLU I Presenting Your Research, Part 4: Giving Talks I Spring 2023](https://www.youtube.com/watch?v=K-AqbhLJMgU)
 其他相關影片（僅文字連結）：[Stanford XCS224U: NLU I Presenting Your Research, Part 1: Your Papers I Spring 2023](https://www.youtube.com/watch?v=L0ISjkoUoZY)、[Stanford XCS224U: NLU I Presenting Your Research, Part 3: NLP Conference Submission I Spring 2023](https://www.youtube.com/watch?v=9tDtzLlfdxM)

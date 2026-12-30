@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="PingFang TC, Noto Sans TC, Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#eef1f6"/>
+<rect x="6" y="6" width="628" height="408" fill="none" stroke="#333" stroke-width="3"/>
+<text x="320" y="38" font-size="20" font-weight="700" fill="#1a1918" text-anchor="middle">六個 embedding API 的 p95 延遲比較</text>
+<text x="320" y="60" font-size="13" font-weight="700" fill="#333" text-anchor="middle">單位：毫秒；每個服務各打 1,000 次請求（虛構資料）</text>
+<rect x="80" y="90" width="390" height="240" fill="#dde3ec"/>
+<line x1="80" y1="330.0" x2="470" y2="330.0" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="330.0" x2="80" y2="330.0" stroke="#333"/>
+<text x="70" y="334.0" font-size="12" font-weight="700" fill="#333" text-anchor="end">0.0</text>
+<line x1="80" y1="312.9" x2="470" y2="312.9" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="312.9" x2="80" y2="312.9" stroke="#333"/>
+<line x1="80" y1="295.7" x2="470" y2="295.7" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="295.7" x2="80" y2="295.7" stroke="#333"/>
+<text x="70" y="299.7" font-size="12" font-weight="700" fill="#333" text-anchor="end">100.0</text>
+<line x1="80" y1="278.6" x2="470" y2="278.6" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="278.6" x2="80" y2="278.6" stroke="#333"/>
+<line x1="80" y1="261.4" x2="470" y2="261.4" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="261.4" x2="80" y2="261.4" stroke="#333"/>
+<text x="70" y="265.4" font-size="12" font-weight="700" fill="#333" text-anchor="end">200.0</text>
+<line x1="80" y1="244.3" x2="470" y2="244.3" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="244.3" x2="80" y2="244.3" stroke="#333"/>
+<line x1="80" y1="227.1" x2="470" y2="227.1" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="227.1" x2="80" y2="227.1" stroke="#333"/>
+<text x="70" y="231.1" font-size="12" font-weight="700" fill="#333" text-anchor="end">300.0</text>
+<line x1="80" y1="210.0" x2="470" y2="210.0" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="210.0" x2="80" y2="210.0" stroke="#333"/>
+<line x1="80" y1="192.9" x2="470" y2="192.9" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="192.9" x2="80" y2="192.9" stroke="#333"/>
+<text x="70" y="196.9" font-size="12" font-weight="700" fill="#333" text-anchor="end">400.0</text>
+<line x1="80" y1="175.7" x2="470" y2="175.7" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="175.7" x2="80" y2="175.7" stroke="#333"/>
+<line x1="80" y1="158.6" x2="470" y2="158.6" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="158.6" x2="80" y2="158.6" stroke="#333"/>
+<text x="70" y="162.6" font-size="12" font-weight="700" fill="#333" text-anchor="end">500.0</text>
+<line x1="80" y1="141.4" x2="470" y2="141.4" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="141.4" x2="80" y2="141.4" stroke="#333"/>
+<line x1="80" y1="124.3" x2="470" y2="124.3" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="124.3" x2="80" y2="124.3" stroke="#333"/>
+<text x="70" y="128.3" font-size="12" font-weight="700" fill="#333" text-anchor="end">600.0</text>
+<line x1="80" y1="107.1" x2="470" y2="107.1" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="107.1" x2="80" y2="107.1" stroke="#333"/>
+<line x1="80" y1="90.0" x2="470" y2="90.0" stroke="#8a94a6" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="74" y1="90.0" x2="80" y2="90.0" stroke="#333"/>
+<text x="70" y="94.0" font-size="12" font-weight="700" fill="#333" text-anchor="end">700.0</text>
+<polygon points="132.5,268.2857142857143 140.5,262.2857142857143 140.5,324 132.5,330" fill="#555" opacity=".5"/>
+<polygon points="92.5,268.2857142857143 100.5,262.2857142857143 140.5,262.2857142857143 132.5,268.2857142857143" fill="#999"/>
+<rect x="92.5" y="268.3" width="40" height="61.7" fill="#e6194b" stroke="#222"/>
+<text x="112.5" y="258.3" font-size="12" font-weight="700" fill="#222" text-anchor="middle">180.00</text>
+<text x="112.5" y="348" font-size="13" font-weight="700" fill="#333" text-anchor="end" transform="rotate(-35 112.5 348)">服務 A</text>
+<polygon points="197.5,258.0 205.5,252.0 205.5,324 197.5,330" fill="#555" opacity=".5"/>
+<polygon points="157.5,258.0 165.5,252.0 205.5,252.0 197.5,258.0" fill="#999"/>
+<rect x="157.5" y="258.0" width="40" height="72.0" fill="#3cb44b" stroke="#222"/>
+<text x="177.5" y="248.0" font-size="12" font-weight="700" fill="#222" text-anchor="middle">210.00</text>
+<text x="177.5" y="348" font-size="13" font-weight="700" fill="#333" text-anchor="end" transform="rotate(-35 177.5 348)">服務 B</text>
+<polygon points="262.5,247.71428571428572 270.5,241.71428571428572 270.5,324 262.5,330" fill="#555" opacity=".5"/>
+<polygon points="222.5,247.71428571428572 230.5,241.71428571428572 270.5,241.71428571428572 262.5,247.71428571428572" fill="#999"/>
+<rect x="222.5" y="247.7" width="40" height="82.3" fill="#ffe119" stroke="#222"/>
+<text x="242.5" y="237.7" font-size="12" font-weight="700" fill="#222" text-anchor="middle">240.00</text>
+<text x="242.5" y="348" font-size="13" font-weight="700" fill="#333" text-anchor="end" transform="rotate(-35 242.5 348)">服務 C</text>
+<polygon points="327.5,117.42857142857142 335.5,111.42857142857142 335.5,324 327.5,330" fill="#555" opacity=".5"/>
+<polygon points="287.5,117.42857142857142 295.5,111.42857142857142 335.5,111.42857142857142 327.5,117.42857142857142" fill="#999"/>
+<rect x="287.5" y="117.4" width="40" height="212.6" fill="#4363d8" stroke="#222"/>
+<text x="307.5" y="107.4" font-size="12" font-weight="700" fill="#222" text-anchor="middle">620.00</text>
+<text x="307.5" y="348" font-size="13" font-weight="700" fill="#333" text-anchor="end" transform="rotate(-35 307.5 348)">服務 D</text>
+<polygon points="392.5,240.85714285714286 400.5,234.85714285714286 400.5,324 392.5,330" fill="#555" opacity=".5"/>
+<polygon points="352.5,240.85714285714286 360.5,234.85714285714286 400.5,234.85714285714286 392.5,240.85714285714286" fill="#999"/>
+<rect x="352.5" y="240.9" width="40" height="89.1" fill="#f58231" stroke="#222"/>
+<text x="372.5" y="230.9" font-size="12" font-weight="700" fill="#222" text-anchor="middle">260.00</text>
+<text x="372.5" y="348" font-size="13" font-weight="700" fill="#333" text-anchor="end" transform="rotate(-35 372.5 348)">服務 E</text>
+<polygon points="457.5,227.14285714285714 465.5,221.14285714285714 465.5,324 457.5,330" fill="#555" opacity=".5"/>
+<polygon points="417.5,227.14285714285714 425.5,221.14285714285714 465.5,221.14285714285714 457.5,227.14285714285714" fill="#999"/>
+<rect x="417.5" y="227.1" width="40" height="102.9" fill="#911eb4" stroke="#222"/>
+<text x="437.5" y="217.1" font-size="12" font-weight="700" fill="#222" text-anchor="middle">300.00</text>
+<text x="437.5" y="348" font-size="13" font-weight="700" fill="#333" text-anchor="end" transform="rotate(-35 437.5 348)">服務 F</text>
+<line x1="80" y1="330" x2="470" y2="330" stroke="#222" stroke-width="2"/><line x1="80" y1="330" x2="80" y2="90" stroke="#222" stroke-width="2"/>
+<text x="24" y="210.0" font-size="13" font-weight="700" fill="#333" text-anchor="middle" transform="rotate(-90 24 210.0)">p95 延遲（ms）</text>
+<rect x="490" y="100" width="130" height="162" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="500" y="120" font-size="13" font-weight="700" fill="#222">圖例</text>
+<rect x="500" y="127" width="14" height="14" fill="#e6194b" stroke="#222"/><text x="522" y="138" font-size="13" font-weight="700" fill="#222">服務 A</text>
+<rect x="500" y="149" width="14" height="14" fill="#3cb44b" stroke="#222"/><text x="522" y="160" font-size="13" font-weight="700" fill="#222">服務 B</text>
+<rect x="500" y="171" width="14" height="14" fill="#ffe119" stroke="#222"/><text x="522" y="182" font-size="13" font-weight="700" fill="#222">服務 C</text>
+<rect x="500" y="193" width="14" height="14" fill="#4363d8" stroke="#222"/><text x="522" y="204" font-size="13" font-weight="700" fill="#222">服務 D</text>
+<rect x="500" y="215" width="14" height="14" fill="#f58231" stroke="#222"/><text x="522" y="226" font-size="13" font-weight="700" fill="#222">服務 E</text>
+<rect x="500" y="237" width="14" height="14" fill="#911eb4" stroke="#222"/><text x="522" y="248" font-size="13" font-weight="700" fill="#222">服務 F</text>
+<rect x="440" y="386" width="190" height="22" fill="#fff" stroke="#333"/><text x="450" y="402" font-size="12" font-weight="700" fill="#333">資料：示範用虛構數字</text>
+</svg>

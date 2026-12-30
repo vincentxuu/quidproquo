@@ -22,18 +22,11 @@ export const GET: APIRoute = async ({ cookies, url }) => {
     // Content stats
     const totalPosts = await db.prepare('SELECT COUNT(*) as c FROM posts').first<{ c: number }>()
     rows.push(`total_posts,${totalPosts?.c ?? 0},${today}`)
+  } catch {
+    // Table may not exist yet
+  }
 
-    // Job stats
-    const jobStats = await db.prepare(`
-      SELECT status, COUNT(*) as c
-      FROM admin_jobs
-      WHERE created_at >= datetime('now', '-' || ? || ' days')
-      GROUP BY status
-    `).bind(days).all<{ status: string; c: number }>()
-    for (const row of jobStats.results || []) {
-      rows.push(`jobs_${row.status},${row.c},${today}`)
-    }
-
+  try {
     // RAG queries
     const ragStats = await db.prepare(`
       SELECT COUNT(DISTINCT trace_id) as c
@@ -41,7 +34,11 @@ export const GET: APIRoute = async ({ cookies, url }) => {
       WHERE started_at >= datetime('now', '-' || ? || ' days')
     `).bind(days).first<{ c: number }>()
     rows.push(`rag_queries,${ragStats?.c ?? 0},${today}`)
+  } catch {
+    // Table may not exist yet
+  }
 
+  try {
     // Glossary lookups
     const glossaryStats = await db.prepare(`
       SELECT COUNT(*) as c
@@ -50,7 +47,7 @@ export const GET: APIRoute = async ({ cookies, url }) => {
     `).bind(days).first<{ c: number }>()
     rows.push(`glossary_lookups,${glossaryStats?.c ?? 0},${today}`)
   } catch {
-    // Tables may not exist yet
+    // Table may not exist yet
   }
 
   return new Response(rows.join('\n'), {

@@ -10,10 +10,10 @@ series:
   order: 3
 tldr: "Recognition, repetition, recall and forming a sentence require different work. I examine which decisions remain with the learner, then assess whether meaning survives a new question rather than relying on a smoothly completed exchange."
 description: "A cross-product analysis of word retrieval and sentence formation through task design, support when stuck, and criteria for expressing an intention independently."
-draft: true
+draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-10-26-speaking-word-retrieval)
+> :globe: [中文版](/posts/learning/2026-10-26-speaking-word-retrieval)
 
 Talking with colleagues about a cold, home cooking or an interview experience, the meaning can be clear in Chinese while the English does not arrive. Sometimes one word is missing. Sometimes I know several words but cannot assemble the sentence I want.
 

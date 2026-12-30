@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-29",
+  "checkedAt": "2026-12-28T19:43:51.804Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+      "sourceUrl": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "publishedDate": "2026-12-27",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-002",
+      "title": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia-chip servers",
+      "sourceUrl": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers",
+      "publishedDate": "2026-12-28",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-003",
+      "title": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+      "sourceUrl": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "publishedDate": "2026-12-28",
+      "status": "ok",
+      "detail": "2026-12-29（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "sourceUrl": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "publishedDate": "2026-12-28",
+      "status": "ok",
+      "detail": "2026-12-28（json-ld）"
+    },
+    {
+      "id": "sig-005",
+      "title": "Anthropic disables Claude Desktop device-check module 'Umber Finch' after users flag data collection",
+      "sourceUrl": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "publishedDate": "2026-12-28",
+      "status": "ok",
+      "detail": "2026-12-28（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "China sends 81-article draft AI law to top legislature for first reading",
+      "sourceUrl": "https://globaltimes.cn/page/202612/1377019.shtml",
+      "publishedDate": "2026-12-28",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-007",
+      "title": "Tencent begins testing cloud storage built for AI agents, including DeepSeek and OpenClaw",
+      "sourceUrl": "https://technode.com/2026/12/28/tencent-begins-testing-cloud-storage-built-for-ai-agents-including-deepseek-and-openclaw/",
+      "publishedDate": "2026-12-28",
+      "status": "ok",
+      "detail": "2026-12-28（json-ld）"
+    },
+    {
+      "id": "sig-008",
+      "title": "Ant Group's inclusionAI adds 'MIT + NO CLAUDE' license barring Anthropic from RefineICL-2",
+      "sourceUrl": "https://technode.com/2026/12/28/ant-group-bars-anthropic-from-using-its-ai-model-as-chinese-platforms-restrict-claude/",
+      "publishedDate": "2026-12-28",
+      "status": "ok",
+      "detail": "2026-12-28（json-ld）"
+    },
+    {
+      "id": "sig-009",
+      "title": "Open-sourcing Ling-3.3-flash for more efficient AI agents",
+      "sourceUrl": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+      "publishedDate": "2026-12-26",
+      "status": "ok",
+      "detail": "2026-12-26（meta:article:published_time）"
+    },
+    {
+      "id": "sig-010",
+      "title": "Auto Routing is now available on AI Gateway",
+      "sourceUrl": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "publishedDate": "2026-12-26",
+      "status": "ok",
+      "detail": "2026-12-27（json-ld）"
+    },
+    {
+      "id": "sig-011",
+      "title": "Saudi Arabia issues 'AI-First' policy for Saudi public bodies",
+      "sourceUrl": "https://www.middleeastainews.com/p/saudi-arabia-issues-ai-first-policy",
+      "publishedDate": "2026-12-27",
+      "status": "ok",
+      "detail": "2026-12-27（json-ld）"
+    },
+    {
+      "id": "sig-012",
+      "title": "Who will build India's first frontier AI model? Government eyes two players",
+      "sourceUrl": "https://www.indiatoday.in/technology/news/story/who-will-build-indias-first-frontier-ai-model-government-eyes-two-players-3069985-2026-12-28",
+      "publishedDate": "2026-12-28",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-013",
+      "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
+      "sourceUrl": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html",
+      "publishedDate": "2026-12-28",
+      "status": "ok",
+      "detail": "2026-12-28（json-ld）"
+    }
+  ]
+}

@@ -26,7 +26,7 @@ glossary:
     context: "Lecture 15, pages 68–72, in the \"Beyond Transformers\" section."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-long-context-llm)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-long-context-llm)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -37,6 +37,11 @@ glossary:
 **Official materials**: [Lec15-Long-Context-LLM.pdf](https://www.dropbox.com/scl/fi/aorbruqhmbu3cpqtnbuyo/Lec15-Long-Context-LLM.pdf?rlkey=i7d5urg0m4mm96wc82nx76lgs&st=nssefmxf&dl=0) (78 pages; all page numbers below refer to this PDF) and the [Lecture 15 recording](https://youtu.be/kgTWKjbnrBA). The F24 schedule puts this lecture on October 29, 2024. Access level **A3**: slides and video are public, and no lab goes with this lecture. Checked on 2026-09-30.
 
 **Fall 2026 comparison**: The [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) also schedules "Long Context LLM" (Lecture 15, November 3). As of 2026-09-30 its slides and video are not up yet.
+
+```youtube
+url: https://www.youtube.com/watch?v=kgTWKjbnrBA
+title: EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940, Fall 2024)
+```
 
 ## What this lecture is about
 
@@ -180,11 +185,6 @@ Page 68 splits an LLM's work into two kinds: communication between tokens (atten
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=kgTWKjbnrBA
-title: EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=kgTWKjbnrBA)
 

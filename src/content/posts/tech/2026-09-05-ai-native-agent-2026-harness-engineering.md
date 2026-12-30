@@ -1,6 +1,7 @@
 ---
 title: "AI-Native Agent 2026：從 Harness Engineering 到 Skill Engineering 的變革"
 date: 2026-09-05
+type: guide
 category: tech
 tags: ["ai-native", "agent", "harness-engineering", "skill-engineering", "2026", "coding-agent"]
 lang: zh-TW

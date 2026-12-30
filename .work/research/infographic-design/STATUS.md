@@ -1,0 +1,53 @@
+# 資訊圖表設計系列：研究進度
+
+- 2026-12-08 使用者確認方向：前段設計（研究證據＋編輯部規範），後段把設計判斷做成 agent skill；範圍＝數據圖、概念圖解／懶人包、解說影片畫面、文章主視覺／情境插畫。
+- 母群與覆蓋矩陣：population.md；研究規則：BRIEF-common.md
+- 6 段研究（A 感知、B 裝飾記憶、C 文字敘事影片、D 規範與概念圖、E1 AI 生成評估、E2 skill 化＋本站個案）
+  - 第一次派出時全部因週額度用完中斷（未寫出任何檔案）
+  - 2026-12-09 續跑同一批 agent，禁止再派子 agent
+- 下一步：六份 seg-*.md 回來 → grep 盤點 🟡/🔴 補查 → 合成 research-note.md → 排弧線、斷崖、範圍卡 → .work/series-plans/<slug>.md 給使用者確認
+- E2 完成（seg-E2-skill-authoring.md）；🟡 9 處待盤點
+- D 完成（seg-D-practice-concept.md）；摘要層級 7 篇＋子題4（非英語圈方法）未飽和，待補查
+- A 完成（seg-A-perception.md）；37 ✅、7 🟡；建議修 form-chooser 圓餅≤3 規則（未改）
+- E1 完成（seg-E1-ai-generation-eval.md）；44/46 ✅；中文關鍵字未搜
+- C 完成（seg-C-text-narrative.md）；35/46 ✅、11 付費摘要；建議改 newsroom-rules 第 7 行（未改）
+- 規劃表草稿：.work/series-plans/infographic-design.md（21 篇，order 0–20），待使用者確認；gap-closure 進行中
+- 2026-12-09 使用者確認規劃表；開始寫 order 0、1
+- 2026-12-09 使用者追加多面向（書籍、組織、經典文章）；派 facet-books／facet-orgs／facet-classics 三個研究；order 0、1 暫停，等規劃表改版
+- facet-books 完成：建議 6 本獨立（Knaflic、Tufte VDQI、Cairo How Charts Lie、Bertin、Neurath/ISOTYPE、McCandless 批評案例）；書本正文動筆前要讀
+- facet-classics 完成：建議 4 篇經典導讀（Minard/Nightingale/Playfair、Snow+Challenger、Rosling、Beck）；已派補查亞洲經典、倒置 y 軸、2023 地圖論文
+- 2026-12-09 facet-orgs、facet-classics 補查、gap-closure 全部完成；規劃表改版為 35 篇（主題 21＋書 5＋經典 5＋組織 4），待使用者確認
+- 2026-12-09 使用者要求再擴充：書＋8、組織一家一篇、經典論文 6、新主題（new-*.md 三份研究中）、台灣經典（facet-taiwan）、各國經典（facet-world-west、facet-world-asia）研究中；完成後重排規劃表
+- facet-taiwan 完成：3 篇經典（颱風潛勢圖、2020 防疫圖卡＋總柴＋口罩地圖、2014 服貿懶人包）；更正：服貿懶人包非簡訊設計所作（簡訊設計 2015-04 成立）→ 規劃表 order 22 範圍卡要改；鮪魚圖 SOPA 首獎已核
+- new-scrolly-slides-tools 完成：捲動 1、簡報 2、設計工具 AI 1
+- 研究中：new-maps-uncertainty、new-a11y-tables-icons、facet-world-west、facet-world-asia、facet-essays-videos、facet-papers、facet-applied（產品／行銷／廣告／服務）
+- new-a11y-tables-icons 完成：建議 4 篇（alt text／無障礙、表格、圖示；色盲併入配色）
+- facet-world-west 完成：新增颶風錐經典 1 篇；Vignelli 併 Beck、Aicher/DOT/英國道路標誌併日本圖記號（擴成日本與歐美）、IZOSTAT 併 Neurath、Clearview 併字級
+- new-maps-uncertainty 完成：建議 5 篇（面積不是人、分級決定結論、Monmonier 書、誤差線、機率畫成可數）
+- facet-world-asia 完成：經典 1 篇（韓國確診者動線＋中國健康碼：資訊設計傷到人）；6 組併入主題篇；更正：木村 1995 金獎為朝日 AERA、Kwon 2021 為 16.1- new-maps-uncertainty 完成：建議 5 篇（面積不是人、分級決定結論、Monmonier 書、誤差線、機率畫成可數）
+- facet-world-asia 完成：經典 1 篇（韓國確診者動線＋中國健康碼：資訊設計傷到人）；6 組併入主題篇；更正：木村 1995 金獎為朝日 AERA、Kwon 2021 為 16.1 百分比（facet-classics 要改）
+- facet-papers 完成：論文導讀 6→9 篇（加 Zacks & Tversky 1999、Mackinlay 1986 APT、Kosara & Haroz 2018）；重複數字要在規劃表決定放哪篇
+- 2026-12-09 額度用完時：facet-essays-videos、facet-applied 仍在跑；下一步＝全部回來後重排規劃表（約 70–80 篇）給使用者確認
+- facet-essays-videos 完成：新增 2 篇（解說影片的經典與證據、資料視覺化宣言怎麼讀）；「解說頻道怎麼更正錯誤」併入 Kurzgesagt 篇；其餘併入既有篇
+- 2026-12-10 規劃表改為 83 篇（order 0–82），待使用者確認
+- 2026-12-10 使用者嫌書少：第一輪升級約 18 本（Tufte×3、Cleveland、Ware、Kosslyn、Cairo×2、Few、Kirk、Schwabish、Yau、Meirelles、Lima、Roam、Data Feminism、Data Sketches、RE:LAB）；派 facet-books-2 補掃學習科學／簡報／統計溝通／資訊建築／字體／視覺思考／中日韓／2020+；回來後合併進規劃表
+- 2026-12-10 規劃表擴為 113 篇（書籍 45）待確認
+- 2026-12-10 使用者確認 113 篇規劃表；開始寫 order 0、1
+- series.ts 已登錄 infographic-design（未 commit）；order 0、1 起草中
+- 2026-12-10 order 0、1 已 commit 9bd04354d（未 push）；order 2–5 四篇並行起草＋自審中
+- 2026-12-10 加開 order 7、11、12、13、15（共 9 篇並行）；書籍導讀 6、8、9、10、14 等待先取得書的正文
+- 2026-12-10 再加開 order 19、23、24、26、27、30、31、32（共 17 篇並行）
+- 2026-12-11 17 篇 commit ab51fc6fa、order 24 圖說修正 57aaed7d0（皆未 push）；共 19/113 篇完成：主題 12/32、論文 4/8、經典 3/16、書籍 0/45、組織 0/12
+- 2026-12-11 第三批 17 篇並行起草：組織 39、40、49、78、80、87、88、94、96、97、106、108；主題 37、41、42、44、46（brief 加了上一批冷讀教訓、written-posts.txt）
+- 2026-12-11 第三批 17 篇完成：三關＋Codex 獨立冷讀（11 篇補跑）＋跨篇核對 13 項已修＋同批與總覽連結補齊；共 36/113（主題 17/32、論文 4/8、經典 3/16、組織 12/12、書籍 0/45）；未 commit
+- 2026-12-12 第三批已 push（4580a5e2f）。第四批 19 篇派工中（未 commit）：50 boxes-lines-arrows、52 larkin-simon-diagrams、59 icons-pictographs、60 bateman-useful-junk、62 icon-comprehension、64 illustration-metaphor、73 explainer-panels、75 segel-heer-narrative、79 scroll-click-static、81 explainer-video-frames、89 mobile-cjk-type、98 studio-newsroom-workflow、102 mackinlay-apt、103 ai-infographic-errors、104 design-tool-ai、107 ai-design-sameness、110 four-kinds-of-judgment、111 diverge-then-converge、112 site-case-gates-passed（檔名前綴 2026-12-10-infographic-）；收尾：Codex 冷讀、跨篇核對、補連結
+- 2026-12-12 第三批部署成功（run 48832468266）。第四批 19 篇初稿全完成；Codex 冷讀：10 篇已依回饋改稿，另 7 篇也已改稿完成；icon-comprehension 冷讀答案在 scratchpad/cold/ans/ 尚未改稿；bateman 由寫稿 agent 自跑 codex。62 改稿、跨篇核對約 20 項、補連結 43 處＋總覽、verify 綠、dev 看圖完成；待使用者確認後 commit
+- 2026-12-12 第四批已 push（11e91b592）。第五批經典 13 篇派工中（11、27、32 早已上線，誤派已停）：48 57 63 68 69 71 72 77 83 85 91 100 101
+- 2026-12-12 第五批 13 篇完成：Codex 冷讀全數改稿、跨篇核對 7 類、補連結（總覽連上 13 篇）、verify 綠、dev 看圖（Snow 篇 NASA 圖改用全尺寸）；待使用者確認後 commit。剩書籍導讀 45 篇（需書正文）
+- 2026-12-14 第六批（書籍導讀，授權公開正文可讀者）派工：61 neurath-isotype、66 dear-data、67 data-sketches、70 data-feminism、109 wilke-fundamentals。公開全文盤點見 books-public-text.md；其餘 40 本只有部分樣章或無公開正文，等使用者決定。
+- 2026-12-14 第六批 5 篇完成：三關＋Codex 冷讀改稿、跨篇核對（cross-check.md 第六批）、written-posts 73 行、dev 截圖正常。pnpm verify 只剩 check:course-videos（CS2680 checkedAt 過期，非本系列）紅。待使用者確認 commit。
+- 2026-12-15 第六批已上線 e4f5ca6ff，5 篇頁面確認。剩 40 本書，已提三組建議（樣章單章導讀／使用者提供電子書／改列延伸閱讀），等使用者回覆。
+- 2026-12-15 第七批 9 篇單章導讀完成：三關＋Codex 冷讀改稿、跨篇核對（cross-check.md 第七批）、written-posts 82 行、verify 全綠、dev 截圖正常。待使用者確認 commit。
+- 2026-12-16 第七批上線 042a812f5，18 頁正式站 200。
+- 2026-12-18 第八批 15 篇＋第九批 16 篇（剩餘 31 本書，二手材料導讀）派工中；完成後收尾三關、跨篇核對、補連結、verify。
+- 2026-12-19 第八批 15 篇＋第九批 16 篇（剩餘 31 本書，二手材料導讀）全數完成：三關、Codex 獨立冷讀改稿、跨篇核對（cross-check.md 第八批與第九批）、總覽補齊 113 篇連結、written-posts 113 行；pnpm verify 全綠。待使用者確認 commit。

@@ -14,11 +14,16 @@ description: "Berkeley CS188 Spring 2026 的 CSP、game trees 與 Project 2 多�
 draft: false
 ---
 
-> 🌏 [English version](/posts/learning/2026-08-22-berkeley-cs188-csp-multi-agent-en)
+> :globe: [English version](/posts/learning/2026-08-22-berkeley-cs188-csp-multi-agent-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 [Lecture 5–8](https://inst.eecs.berkeley.edu/~cs188/sp26/)把兩類問題排在一起：CSP 用變數、domain 與 constraints 壓縮組合搜尋；game trees 則加入會回應你的其他 agent。[Project 2](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj2/)讓 Pacman 面對 ghosts，依序實作 reflex agent、minimax、alpha-beta pruning、expectimax 與 evaluation function。
+
+```youtube
+url: https://www.youtube.com/watch?v=JMP3f3Pd7_8
+title: CS188 Spring 2026 Lecture 5: CSPs I
+```
 
 ## CSP：先縮小選擇，再進入對局
 
@@ -43,11 +48,6 @@ Minimax 假設對手會選讓你最差的動作；alpha-beta 不改答案，只�
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（[CS188 SP26] Live Lectures，28 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影在清單中（課表標為 Recording）。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=JMP3f3Pd7_8
-title: CS188 Spring 2026 Lecture 5: CSPs I
-```
 
 原始影片：[CS188 Spring 2026 Lecture 5: CSPs I](https://www.youtube.com/watch?v=JMP3f3Pd7_8)
 

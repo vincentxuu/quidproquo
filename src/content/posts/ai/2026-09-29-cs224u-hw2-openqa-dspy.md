@@ -22,7 +22,7 @@ glossary:
     context: "作業二提供一份預建的 ColBERT 索引，讓學生不必自己建檢索系統。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cs224u-hw2-openqa-dspy-en)
+> :globe: [English version](/posts/ai/2026-09-29-cs224u-hw2-openqa-dspy-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -35,6 +35,11 @@ glossary:
 Potts 在[作業二 overview 錄影](https://www.youtube.com/watch?v=NQUxBVOJM14)裡說，這個任務在 2018 年大概根本提不出來；2022 年第一次出這份作業時，他還擔心太難。
 
 本文只講題目結構、配分、需要的資源，以及今天照原樣跑會卡在哪。**不提供任何題目的解答。**
+
+```youtube
+url: https://www.youtube.com/watch?v=NQUxBVOJM14
+title: Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023
+```
 
 ## 它在課程裡的位置
 
@@ -187,11 +192,6 @@ dspy-ai==2.4.13
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=NQUxBVOJM14
-title: Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023](https://www.youtube.com/watch?v=NQUxBVOJM14)
 

@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-05-search-modeling-dp)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-05-search-modeling-dp)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article covers **Stanford CS221, Autumn 2025, Lecture 5**, taught by Percy Liang on 2025-10-06. The [course site](https://stanford-cs221.github.io/autumn2025/) provides the schedule and assignments; this article follows the code and prose order of the [executable search artifact](https://stanford-cs221.github.io/autumn2025-lectures/?trace=search).
 
 > Material gap: the source provides this executable lecture only. This article does not fill in route-assignment solutions, other lecture slides, or experiments not shown in the source.
+
+```youtube
+url: https://www.youtube.com/watch?v=fPESauMaJYA
+title: Stanford CS221 | Autumn 2025 | Lecture 5: Search I
+```
 
 ## Motivation: why search still matters
 
@@ -112,11 +117,6 @@ The main lesson is not that DP always beats recursion. Modeling determines which
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 5, the same term and lecture number this article follows. It matches item 5 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=fPESauMaJYA
-title: Stanford CS221 | Autumn 2025 | Lecture 5: Search I
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 5: Search I](https://www.youtube.com/watch?v=fPESauMaJYA)
 

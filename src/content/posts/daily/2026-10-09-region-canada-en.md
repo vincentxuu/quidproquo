@@ -12,6 +12,8 @@ series:
   order: 13
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-09-region-canada)
+
 ## Region: Canada
 
 This is the first time this series covers Canada as a region. Not because this is the first week Canada has had news, but because three threads landed together and sketch a complete "sovereign AI national team" story: the government preparing to take direct equity, enterprises packaging sovereign AI as an exportable service, and official statistics confirming adoption is genuinely accelerating — policy, commercialization, and data all arriving in the same week.

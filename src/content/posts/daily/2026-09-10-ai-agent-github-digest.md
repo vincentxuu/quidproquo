@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-10"
 date: 2026-09-10
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-skills, mcp, multi-agent]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 26
 ---
 
+> :globe: [English version](/posts/daily/2026-09-10-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天 GitHub trending 上衝最快的幾個專案，沒有一個是新模型或新框架——superpowers 定義開發方法論、ECC 做效能優化系統、teamai-cli 做團隊分發，連漲最快的 diagram-design 本質上也是一個「skill」。感覺 agent 生態系正在從「裝了幾個 skill」轉向「怎麼把 skill、記憶、流程系統化管理」。
 
 ## Trending Repos
 
-### obra/superpowers ⭐ 283,899 (+690)
+### obra/superpowers ★ 283,899 (+690)
 
 [GitHub](https://github.com/obra/superpowers)　·　Shell　·　MIT
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### affaan-m/ECC ⭐ 254,988 (+1,151)
+### affaan-m/ECC ★ 254,988 (+1,151)
 
 [GitHub](https://github.com/affaan-m/ECC)　·　JavaScript　·　MIT
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### cathrynlavery/diagram-design ⭐ 36,362 (+2,286)
+### cathrynlavery/diagram-design ★ 36,362 (+2,286)
 
 [GitHub](https://github.com/cathrynlavery/diagram-design)　·　HTML　·　MIT
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### Tencent/teamai-cli ⭐ 2,850 (+563)
+### Tencent/teamai-cli ★ 2,850 (+563)
 
 [GitHub](https://github.com/Tencent/teamai-cli)　·　TypeScript　·　Other
 
@@ -61,7 +64,7 @@ series:
 
 ---
 
-### TauricResearch/TradingAgents ⭐ 103,787 (+367)
+### TauricResearch/TradingAgents ★ 103,787 (+367)
 
 [GitHub](https://github.com/TauricResearch/TradingAgents)　·　Python　·　Apache-2.0
 

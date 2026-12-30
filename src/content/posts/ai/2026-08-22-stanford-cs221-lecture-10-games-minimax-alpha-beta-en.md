@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-10-games-minimax-alpha-beta)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-10-games-minimax-alpha-beta)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article covers **Stanford CS221, Autumn 2025, Lecture 10**, taught by Percy Liang on 2025-10-22. The [official course site](https://stanford-cs221.github.io/autumn2025/) fixes the offering and assignments; the primary artifact is [games](https://stanford-cs221.github.io/autumn2025-lectures/?trace=games). Rather than presenting game search as a list of detached terms, this reading follows the execution order of `main()` in `.work/stanford-cs221-notes/source/games.py`, from the game interface to exact pruning and approximate evaluation.
 
 > Material gap: Official lecture material and video are public; Canvas interactions, assignment solutions, and hidden tests are unavailable.
+
+```youtube
+url: https://www.youtube.com/watch?v=SMOD_GiRzb8
+title: Stanford CS221 | Autumn 2025 | Lecture 10: Games I
+```
 
 ## Reframing the MDP problem as games
 
@@ -151,11 +156,6 @@ The final two speedups have different contracts. Alpha-beta is branch-and-bound 
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 10, the same term and lecture number this article follows. It matches item 10 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=SMOD_GiRzb8
-title: Stanford CS221 | Autumn 2025 | Lecture 10: Games I
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 10: Games I](https://www.youtube.com/watch?v=SMOD_GiRzb8)
 

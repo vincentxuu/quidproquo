@@ -22,7 +22,7 @@ glossary:
     context: "The lecture separates it from the malicious user: here the user is innocent and the attacker supplies the content."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-10-cmu-11768-lecture-13-agent-safety)
+> :globe: [中文版](/posts/ai/2026-10-10-cmu-11768-lecture-13-agent-safety)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -31,6 +31,11 @@ glossary:
 Lecture 13 of [CMU 11-768 AI Agents](https://www.cmu-agents.com/) opens the safety module, subtitled "limiting what agents can access and do." The schedule originally titled it Sandboxing & Credential Management and now says Agent Safety; the content is indeed broader, adding red teaming, monitoring and safety evaluation. Observability and monitoring get their own lecture on Oct 22 (Eric Wallace), so monitoring here is an introduction.
 
 The question this post answers: **what is the minimum you need before letting an agent touch real systems, so you don't learn the lesson from the first incident?**
+
+```youtube
+url: https://www.youtube.com/watch?v=Mbonnq-PUGM
+title: CMU AI Agents 2026: 13. Agentic Safety
+```
 
 ## Five incidents: what going wrong looks like
 
@@ -192,11 +197,6 @@ When events are rare, even a 1% false-positive rate makes more than half the ale
 ## Course video sources
 
 Checked the public recording of CMU 11-768 Fall 2026 Lecture 13; it is published on instructor Graham Neubig's channel, and the title and lecture number match this course. The text is still based on the slides and has not been checked against the recording's content.
-
-```youtube
-url: https://www.youtube.com/watch?v=Mbonnq-PUGM
-title: CMU AI Agents 2026: 13. Agentic Safety
-```
 
 Original video: [CMU AI Agents 2026: 13. Agentic Safety](https://www.youtube.com/watch?v=Mbonnq-PUGM)
 

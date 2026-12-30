@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-23"
 date: 2026-09-23
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-tools, coding-ai, office-automation]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 39
 ---
 
+> :globe: [English version](/posts/daily/2026-09-23-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天成長最快的四個專案沒有一個是新框架，全部在解同一種問題：agent 已經會規劃、會下指令了，但缺的是「能力」——剪片要靠專業轉錄服務理解時間軸，辦公室文件要靠現成的 Canvas 渲染引擎，想用的付費工具要靠別人已經簽好約的帳號。原來限制 agent 的不是推理能力，是它借不借得到人類世界已經蓋好的基礎設施。
 
 ## Trending Repos
 
-### browser-use/video-use ⭐ 25,702 (+155)
+### browser-use/video-use ★ 25,702 (+155)
 
 [GitHub](https://github.com/browser-use/video-use)　·　Python　·　MIT
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### dream-num/univer ⭐ 15,214
+### dream-num/univer ★ 15,214
 
 [GitHub](https://github.com/dream-num/univer)　·　TypeScript　·　Apache-2.0
 
@@ -41,7 +44,7 @@ series:
 
 ---
 
-### superdesigndev/treg ⭐ 2,113 (+197)
+### superdesigndev/treg ★ 2,113 (+197)
 
 [GitHub](https://github.com/superdesigndev/treg)　·　Python　·　Custom（source-available）
 
@@ -52,7 +55,7 @@ series:
 
 ---
 
-### davila7/claude-code-templates ⭐ 31,028 (+113)
+### davila7/claude-code-templates ★ 31,028 (+113)
 
 [GitHub](https://github.com/davila7/claude-code-templates)　·　Python　·　MIT
 
