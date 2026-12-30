@@ -13,13 +13,18 @@ description: "A guide to 'Dissecting the Lobster,' the first lecture of NTU Hung
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-ml2026-openclaw-anatomy)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-ml2026-openclaw-anatomy)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This post is based on the 3/6 lecture of [Machine Learning 2026 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php).** It is part 1 of the [Reading NTU Hung-yi Lee Machine Learning 2026 Spring](/posts/ai/2026-09-30-ntu-ml2026-course-overview-en) series. The official materials are the slide deck [Dissecting the Lobster: How AI Agents Work, Using OpenClaw as an Example](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/intro.pdf) (60 slides, also as [pptx](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/intro.pptx)) and the [lecture recording](https://youtu.be/2rcJdFuNbZQ). Both are in Mandarin. Access is A3: slides and video are public, and this lecture has no assignment or quiz attached.
 
 Slide 16 carries a one-line disclaimer: OpenClaw is an open-source project that changes constantly, and the course focuses on concepts. So does this post. It only takes apart the agent mechanisms the way the lecture presents them. For OpenClaw's installation, channels, gateway, and configuration, see the site's [Reading the OpenClaw Docs](/posts/ai/2026-03-28-openclaw-overview-en) series.
+
+```youtube
+url: https://www.youtube.com/watch?v=2rcJdFuNbZQ
+title: Lecture recording: Dissecting the Lobster (YouTube)
+```
 
 ## What the lobster can do
 
@@ -158,11 +163,6 @@ Series navigation: previous, [series overview](/posts/ai/2026-09-30-ntu-ml2026-c
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=2rcJdFuNbZQ
-title: Lecture recording: Dissecting the Lobster (YouTube)
-```
 
 Original videos: [Lecture recording: Dissecting the Lobster (YouTube)](https://www.youtube.com/watch?v=2rcJdFuNbZQ)
 

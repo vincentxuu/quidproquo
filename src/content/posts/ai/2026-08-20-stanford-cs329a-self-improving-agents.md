@@ -16,7 +16,7 @@ description: "Stanford CS329A Autumn 2025 課程總覽：串起九個公開錄�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-20-stanford-cs329a-self-improving-agents-en)
+> :globe: [English version](/posts/ai/2026-08-20-stanford-cs329a-self-improving-agents-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -25,6 +25,22 @@ draft: false
 它教一個缺口，然後在最後一堂親口說這個缺口目前補到哪、補不到哪。
 
 這篇是課程總覽，整理課程主軸、指定閱讀的分組方式，以及下方各堂導讀的閱讀路線。主系列固定採 Autumn 2025；文末 Winter 2025 的三場客座是歷史補充，不用來填成 Autumn 2025 缺少的場次。
+
+```youtube
+url: https://www.youtube.com/watch?v=6YnLB0XbTnI
+title: Stanford CS329A Self-Improving AI Agents | Part 1 | Course Overview
+captions: en
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=-Ggc37xLj_Y
+title: Stanford CS329A Self-Improving AI Agents | Part 2 | Test-Time Compute Scaling
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=yVnmHSAy3ck
+title: Stanford CS329A Self-Improving AI Agents | Part 6 | Train Time Scaling/Scaling RL
+```
 
 ## 按原課堂次讀這個系列
 
@@ -242,24 +258,8 @@ POET 這個演算法收錄新環境的條件是：**對現有 agent 來說不太
 
 本篇使用官方第 1 堂（影片 Part 1）說明課程定位；單堂概念教學另見上方連結的第 1 堂導讀。下方閱讀路線使用原課堂次，不用影片編號推算。
 
-```youtube
-url: https://www.youtube.com/watch?v=6YnLB0XbTnI
-title: Stanford CS329A Self-Improving AI Agents | Part 1 | Course Overview
-captions: en
-```
-
 
 下列影片取自 Stanford Online 公開的 CS329A Autumn 2025 錄影；2026-10-10 已即時確認Parts 2、6、9（原課第 2、6、20 堂）的影片頁存在且標題與講次相符（Part 9（原課第 20 堂）只留文字連結）。
-
-```youtube
-url: https://www.youtube.com/watch?v=-Ggc37xLj_Y
-title: Stanford CS329A Self-Improving AI Agents | Part 2 | Test-Time Compute Scaling
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=yVnmHSAy3ck
-title: Stanford CS329A Self-Improving AI Agents | Part 6 | Train Time Scaling/Scaling RL
-```
 
 原始影片：[Stanford CS329A Self-Improving AI Agents | Part 2 | Test-Time Compute Scaling](https://www.youtube.com/watch?v=-Ggc37xLj_Y)、[Stanford CS329A Self-Improving AI Agents | Part 6 | Train Time Scaling/Scaling RL](https://www.youtube.com/watch?v=yVnmHSAy3ck)、[第 20 堂（公開影片 Part 9）：Future Research Areas](https://www.youtube.com/watch?v=AyO6wyu4DEg)
 

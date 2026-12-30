@@ -1,6 +1,7 @@
 ---
 title: "AI Agent Arxiv Digest — 2026-10-13"
 date: 2026-10-13
+type: digest
 category: daily
 tags: [ai-agent, arxiv, daily]
 lang: en
@@ -11,7 +12,7 @@ series:
   order: 142
 ---
 
-> 🌏 [中文版](/posts/daily/2026-10-13-ai-agent-arxiv-digest)
+> :globe: [中文版](/posts/daily/2026-10-13-ai-agent-arxiv-digest)
 
 ## Today's Overview
 

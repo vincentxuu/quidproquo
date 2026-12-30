@@ -22,13 +22,17 @@ interface ChatThreadProps {
   onRetry?: (assistantId: string) => void
   /** 貼在輸入框正上方（建議問題） */
   beforeComposer?: ReactNode
+  /** 輸入框同一塊底、輸入框上方（目前文章 chip） */
+  composerTop?: ReactNode
   /** 輸入框下方一行小字（免責、額度） */
   footerNote?: ReactNode
   /** 傳給輸入框 textarea 的 ref，讓父元件可聚焦輸入框（如 Ask AI 面板開啟時） */
   inputRef?: RefObject<HTMLTextAreaElement | null>
+  /** 今日訪客額度已用完時阻止再送出，避免多打一輪 429 */
+  quotaExhausted?: boolean
 }
 
-export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeComposer, footerNote, inputRef }: ChatThreadProps) {
+export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeComposer, composerTop, footerNote, inputRef, quotaExhausted = false }: ChatThreadProps) {
   const { t } = useChatLocale()
   const threadMessages: ThreadMessageLike[] = useMemo(
     () =>
@@ -75,23 +79,23 @@ export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeC
   const handleSubmit = useCallback(
     (message: PromptInputMessage) => {
       const text = message.text.trim()
-      if (text && !loading) onSend(text)
+      if (text && !loading && !quotaExhausted) onSend(text)
     },
-    [onSend, loading],
+    [onSend, loading, quotaExhausted],
   )
 
-  // 回答中可以先打下一題，但 Enter 不送出：PromptInput 送出前會清空 textarea，放行會把字吃掉
+  // 回答中或額度已用完時阻擋 Enter 送出：PromptInput 送出前會清空 textarea，放行會把字吃掉
   const handleKeyDown = useCallback(
     (e: KeyboardEvent<HTMLTextAreaElement>) => {
-      if (loading && e.key === 'Enter' && !e.shiftKey) e.preventDefault()
+      if ((loading || quotaExhausted) && e.key === 'Enter' && !e.shiftKey) e.preventDefault()
     },
-    [loading],
+    [loading, quotaExhausted],
   )
 
   return (
     <AssistantRuntimeProvider runtime={runtime}>
       <ThreadPrimitive.Root className="chat-thread-root flex min-h-0 flex-1 flex-col overflow-hidden">
-        <Conversation className="chat-thread-log min-h-0 flex-1" style={{ background: 'var(--bg-subtle)' }} aria-label={t('chat.log.aria')}>
+        <Conversation className="chat-thread-log min-h-0 flex-1" aria-label={t('chat.log.aria')}>
           {/* scrollClassName 靜態給 overflow-y-auto：use-stick-to-bottom 要到 hydration 後的
               effect 才補 overflow:auto，在那之前 scrollbar-gutter 不生效，傳統捲軸的瀏覽器
               會看到內容左右跳 15px（視覺回歸也因此偶發紅燈）。 */}
@@ -107,11 +111,13 @@ export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeC
           <ConversationScrollButton className="chat-scroll-button" aria-label={t('chat.action.latest')} />
         </Conversation>
         {beforeComposer}
-        <div className="border-t px-3 pt-2 pb-1.5" style={{ borderColor: 'var(--border)', background: 'var(--bg-card)' }}>
-          <PromptInput onSubmit={handleSubmit}>
+        <div className="chat-composer">
+          {composerTop}
+          <PromptInput onSubmit={handleSubmit} className="chat-composer-form">
             <PromptInputTextarea
               ref={inputRef}
-              placeholder={t('chat.placeholder')}
+              placeholder={quotaExhausted ? t('chat.quota.exhausted') : t('chat.placeholder')}
+              disabled={quotaExhausted}
               onKeyDown={handleKeyDown}
               enterKeyHint="send"
               // 字級不覆寫：InputGroupTextarea 本來就是 text-base + md:text-sm，
@@ -120,6 +126,7 @@ export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeC
             />
             <PromptInputSubmit
               status={loading ? 'streaming' : 'ready'}
+              disabled={!loading && quotaExhausted}
               onStop={onStop}
               aria-label={loading ? t('chat.action.stop') : t('chat.action.send')}
               className="chat-send-btn rounded-full"
@@ -127,7 +134,7 @@ export function ChatThread({ messages, loading, onSend, onStop, onRetry, beforeC
             />
           </PromptInput>
           {footerNote && (
-            <div className="mt-1.5 flex items-center gap-3 px-1 text-xs leading-4" style={{ color: 'var(--text-muted)' }}>
+            <div className="chat-composer-note">
               {footerNote}
             </div>
           )}

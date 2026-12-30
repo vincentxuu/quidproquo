@@ -30,7 +30,7 @@ glossary:
     context: "Lecture 17, pages 88–98. SPVConv swaps the voxel branch for sparse convolution."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-efficient-vision-gan-video-pointcloud)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-efficient-vision-gan-video-pointcloud)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -46,6 +46,16 @@ glossary:
 "L16 page N" and "L17 page N" below refer to page numbers in these two PDFs. Access level **A3**: slides and video are public, and no lab goes with these lectures. Checked on 2026-09-30.
 
 **Fall 2026 comparison**: The [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) keeps "Vision Transformer" (Lecture 16, November 5) but **drops the GAN, Video, and Point Cloud lecture**. Lectures 17 and 18 become Diffusion Model Part I and Part II. As of 2026-09-30 none of these are up yet. For now, the Fall 2024 materials are the only way to study Lecture 17's content.
+
+```youtube
+url: https://www.youtube.com/watch?v=v0jYDgaVzlk
+title: EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=o_60Yhb79W8
+title: EfficientML.ai Lecture 17 - GAN, Video, Point Cloud (MIT 6.5940, Fall 2024)
+```
 
 ## Why these two lectures go together
 
@@ -193,16 +203,6 @@ Two threads run through both:
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=v0jYDgaVzlk
-title: EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=o_60Yhb79W8
-title: EfficientML.ai Lecture 17 - GAN, Video, Point Cloud (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=v0jYDgaVzlk), [EfficientML.ai Lecture 17 - GAN, Video, Point Cloud (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=o_60Yhb79W8)
 

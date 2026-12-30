@@ -26,7 +26,7 @@ glossary:
     context: "L3 用它當挑選要剪哪些神經元的準則之一。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-pruning-granularity-criteria-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-pruning-granularity-criteria-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -37,6 +37,11 @@ glossary:
 - Lecture 3 Pruning and Sparsity (Part I)：[投影片](https://www.dropbox.com/scl/fi/6qspcmk8qayy7mft737gh/Lec03-Pruning-I.pdf?rlkey=9jpifc92be0sitiknpbhn9ggf&st=lml94lam&dl=0)（74 頁）、[錄影](https://www.youtube.com/watch?v=EjsB0WgIfUM)
 
 頁碼一律是 PDF 頁數。
+
+```youtube
+url: https://www.youtube.com/watch?v=EjsB0WgIfUM
+title: EfficientML.ai Lecture 3 - Pruning and Sparsity Part I (MIT 6.5940, Fall 2024)
+```
 
 ## 為什麼從剪枝開始
 
@@ -197,11 +202,6 @@ Fall 2026 的 Lab 1 改成 GPU Basics，Lab 2 的主題則是課頁與投影片�
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=EjsB0WgIfUM
-title: EfficientML.ai Lecture 3 - Pruning and Sparsity Part I (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 3 - Pruning and Sparsity Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=EjsB0WgIfUM)
 

@@ -26,7 +26,7 @@ glossary:
     context: "Lecture 10 slides, pages 51–72."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-mcunet-tinyml)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-mcunet-tinyml)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -39,6 +39,11 @@ glossary:
 The first nine lectures (pruning, quantization, NAS, distillation) all answer the question "how do we make a model smaller?" Lecture 10 asks a different one: how small is small enough? That depends on the chip you deploy to. This lecture picks the most extreme target: a microcontroller (MCU). That's a chip that may cost a few dollars, has no operating system, and measures its SRAM in kilobytes.
 
 The Lecture Plan on page 2 has four items: what tinyML is, its challenges, tiny neural network design, and applications (vision, audio, time series and anomaly detection). This post follows that order.
+
+```youtube
+url: https://www.youtube.com/watch?v=uR1KKhIhHEk
+title: EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940, Fall 2024)
+```
 
 ## What tinyML is: shrinking from the cloud to IoT
 
@@ -152,11 +157,6 @@ Pages 88–91: train an autoencoder to reconstruct normal data. In deployment, i
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=uR1KKhIhHEk
-title: EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=uR1KKhIhHEk)
 

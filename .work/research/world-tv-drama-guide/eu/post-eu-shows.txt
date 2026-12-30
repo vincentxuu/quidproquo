@@ -1,0 +1,16 @@
+# 歐拉非英語劇（order 21），15 部。台灣串流判定見 tw-availability-1.md
+Money Heist	紙房子	ES	licensed-old
+Berlin (Money Heist spin-off)	柏林	ES	confirmed
+Elite	菁英殺機	ES	confirmed
+One Hundred Years of Solitude	百年孤寂	CO	confirmed
+The Eternaut	深空永航	AR	confirmed
+Dark	闇	DE	licensed-old
+1899	1899	DE	licensed-old；多語劇，英語列第一，卡片標語言
+Dear Child	親愛的孩子	DE	licensed-old
+Unorthodox	出走布魯克林	DE	licensed-old；意第緒語為主
+La Palma	逃離火山島	NO	confirmed
+Norsemen	維京人的挑戰	NO	licensed-old；挪威語與英語雙版，Netflix 為英語版，卡片標語言
+Borgen	權力的堡壘	DK	licensed-old
+Lupin	亞森·羅蘋	FR	confirmed
+Call My Agent!	找我經紀人	FR	licensed-old
+Senna	洗拿	BR	confirmed；葡萄牙語為主、夾英語

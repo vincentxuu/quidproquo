@@ -1,0 +1,16 @@
+{
+  "end": "2026-12-10",
+  "auditedAt": "2026-12-11T02:00:00Z",
+  "items": [
+    {"key": "2026-12-09/sig-026", "verdict": "correct", "primarySource": false, "evidenceUrl": "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision", "note": "TNW 原始報導：$60M A 輪、估值 $500M、DST Global 領投，與 signal 一致。未找到 White Circle 自家公告，只有媒體來源。"},
+    {"key": "2026-12-09/sig-038", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china", "note": "DOJ 新聞稿 12/8：Shao 被追加起訴，與 Liaw、Chang 共三人；Megaspeed 否認 Shao 是員工見 Reuters、NBC 12/9 報導。"},
+    {"key": "2026-12-05/sig-022", "verdict": "correct", "primarySource": false, "evidenceUrl": "https://www.investmentnews.com/fintech/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents/269315", "note": "InvestmentNews 彙整稿：Zocks 在 AgentExchange 上架 MCP server、背景讀取、權限範圍限制皆一致。未查到 Zocks 自家公告。"},
+    {"key": "2026-12-09/sig-022", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://www.zscaler.com/press/zscaler-unveils-new-innovations-secure-agentic-enterprise", "note": "官方新聞稿涵蓋盤點、Agent Time Machine 重播、端點 AI 防護。細節：OpenAI 是 GPT cyber 模型做攻擊路徑分析；NVIDIA Nemotron 3.5 ASR 用於音訊攻擊防護，不是一般資安分析，屬用詞略寬，未達錯誤。"},
+    {"key": "2026-12-09/sig-013", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://openai.com/safety-alignment/update-aware-reasoning", "note": "OpenAI 12/8 文章：約 50 萬條 rollout、約 40 條、約 0.008%，例子含放棄使用捷徑，與 signal 一致。"},
+    {"key": "2026-12-06/sig-029", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/", "note": "NVIDIA 部落格 12/1 發佈，距 signal 日期 5 天，未過 7 天；野火、農作、災害應變、數小時到數天延遲皆一致。"},
+    {"key": "2026-12-05/sig-027", "verdict": "wrong-date", "primarySource": false, "evidenceUrl": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker", "note": "signal 寫「去年 10 月底至 11 月初」；Perplexity 官方文章與 THN 都寫 2026 年 10 月底至 11 月初，也就是同一年，不是去年。其餘主張（未攻破 Perplexity、另兩家取得更深立足點）一致。signal 主來源 THN 為二手，一手為 Perplexity 部落格。"},
+    {"key": "2026-12-05/sig-025", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://mistral.ai/news/content-authenticity/", "note": "Mistral 官方 12/2：浮水印加 C2PA metadata 的輸出標記，以及偵測 API 與 mistral.ai/verify。signal 沒提 API 預設關閉。sample 的 publishedDate 12-03 與官方 12-02 差一天，不影響主張。"},
+    {"key": "2026-12-04/sig-020", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://www.koreatimes.co.kr/amp/business/tech-science/20261202/state-backed-ai-agents-access-to-rail-booking-raises-fair-competition-concerns", "note": "Korea Times 原始報導：KORAIL 封鎖 Pickle、OpenAI Dot，同日與三個聯盟簽 MOU，並提到非關稅貿易障礙疑慮，與 signal 一致。KORAIL 稱理由是安全、個資與公平，含系統穩定。"},
+    {"key": "2026-12-10/sig-005", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/", "note": "TechCrunch 訪談原始報導：$41M A 輪、General Catalyst 領投、a16z 參與並於 2025 年投 $5M 種子輪、累計 $46M、對標 Salesforce/SAP/ServiceNow，全部一致。"}
+  ]
+}

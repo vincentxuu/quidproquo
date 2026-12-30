@@ -1,5 +1,5 @@
 ---
-title: "台大李宏毅 ML 2026 導讀：Positional Embedding——模型怎麼知道順序、怎麼吃超長輸入｜台大李宏毅 機器學習 主題單元"
+title: "Positional Embedding——模型怎麼知道順序、怎麼吃超長輸入｜台大李宏毅 機器學習 主題單元"
 date: 2026-09-30
 category: ai
 type: guide
@@ -22,13 +22,18 @@ glossary:
     context: "投影片標註它「仍然需要微調模型參數」，並引出之後只壓低頻維度的 frequency-based 方法。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-ml2026-positional-embedding-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-ml2026-positional-embedding-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 **本文依據[台大李宏毅《機器學習 2026 Spring》](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php)3/27 那一週的教材。** 這是[台大李宏毅 機器學習 2026 Spring 導讀](/posts/ai/2026-09-30-ntu-ml2026-course-overview)系列第 9 篇。前兩講在談生成為什麼慢：[Flash Attention](/posts/ai/2026-09-30-ntu-ml2026-flash-attention) 處理記憶體搬運，[KV Cache](/posts/ai/2026-09-30-ntu-ml2026-kv-cache) 處理重複計算，上一篇 [HW3](/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference) 把它們放到 GPU 上量測。這一講換一個問題：**agent 動輒吃進幾十萬 token 的輸入，模型怎麼知道每個 token 在第幾個位置？訓練時沒看過那麼長，測試時又為什麼會壞？**
 
 課表上這一列的標題是「深入模型內部架構：模型如何處理超長輸入」，用到的官方材料是講義 [pos.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/pos.pdf)（64 頁，另有 [pptx](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/pos.pptx)）與影片[如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding](https://youtu.be/Ll-wk8x3G_g)。存取等級是 **A3**：投影片與錄影都公開，本講沒有對應的測驗或排行榜。
+
+```youtube
+url: https://www.youtube.com/watch?v=Ll-wk8x3G_g
+title: 影片：如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding
+```
 
 ## 場景：「你打我」和「我打你」
 
@@ -120,11 +125,9 @@ i 越小頻率越高（秒針），i 越大頻率越低（時針）。投影片�
 
 **怎麼做**：打開你常用的開源模型的 `config.json`，找 `rope_theta` 與 `rope_scaling` 兩個欄位。如果 `rope_scaling` 有值，對照上面的表格看它屬於哪一種方法，再看它宣稱的 context 長度是訓練長度的幾倍。
 
-## 這一篇可以確認與不能確認的
+## 這篇沒涵蓋的部分
 
-可以確認：講義 64 頁的結構、每頁標題、圖上的標註與引用來源；每篇論文的標題與摘要都在 arXiv 核對過；影片標題與上傳者用 YouTube oEmbed 核對過。
-
-不能確認：本文沒有逐字聽寫影片，老師口頭補充的例子與數字沒有寫進來。NTK-Aware 與 Dynamic Scaling 的來源是 Reddit 貼文，投影片只引用了它們的圖，本文沒有另外驗證那些數字。
+這篇依講義 64 頁整理，老師在影片裡口頭補充的例子與數字沒有收進來。NTK-Aware 與 Dynamic Scaling 的來源是 Reddit 貼文，投影片只引用了它們的圖；圖上的數字出自貼文作者自己的測試。
 
 ## 延伸閱讀
 
@@ -136,11 +139,6 @@ i 越小頻率越高（秒針），i 越大頻率越低（時針）。投影片�
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=Ll-wk8x3G_g
-title: 影片：如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding
-```
 
 原始影片：[影片：如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding](https://www.youtube.com/watch?v=Ll-wk8x3G_g)
 
@@ -157,6 +155,7 @@ title: 影片：如何讓 Transformer 知道輸入 Token 的順序？Absolute、
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-10-10：重查影片狀態。對照官方課程頁與 YouTube，講次與嵌入影片一致、可公開嵌入，狀態改為已附影片。
 - 2026-10-10：依字幕核對影片內容。影片主題與文中說法相符，無需修改內文。
+- 2026-11-23：文末的查證說明改寫成讀者用得到的限制。
 
 ## 參考資料
 

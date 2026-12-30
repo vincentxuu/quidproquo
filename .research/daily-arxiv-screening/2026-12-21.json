@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-21",
+  "status": "published",
+  "selectedCount": 2,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/new still Fri 2026-12-18 batch (no new announcement before Mon 2026-12-21 Taipei); batch already mined by 12-18/19/20 digests",
+    "layerB": [
+      "HF Daily Papers API (2026-12-18 entries not yet screened)",
+      "Semantic Scholar via OpenAlex fallback (S2 429)"
+    ],
+    "layerC": "lookback 2026-12-07..2026-12-20: watch 2612.28115, 2612.28658 not re-read (no new signal)"
+  },
+  "generatedAt": "2026-12-20T18:36:54.572820Z",
+  "toolDegradation": "Groundlane paper_lookup used OpenAlex fallback (Semantic Scholar 429); Groundlane web_fetch otherwise worked",
+  "candidates": [
+    {
+      "arxivId": "2612.28290",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "source": [
+        "layerA",
+        "layerB"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "decision": "selected",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "citationVelocity": "0 citations in 4 days (OpenAlex)",
+      "institution": "Georgia Tech + Google Cloud AI",
+      "communitySignals": [
+        "HF Daily Papers 2026-12-18"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 2 local env; Sec 6.1 stage accuracy 17.5/46.8/69.6/73.1; Sec 6.2 + Table 2; App B calibration 67.1%/73.9%"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "per-stage and 5 public benchmarks reported; baselines mostly from other teams reports; internal eval set by authors",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "no weights/code release found in passages read"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "supports pipeline-works claim, not best-in-class claim",
+      "primaryLimitation": "difficulty checks, reward judge and internal eval all model-judged; no human agreement reported",
+      "hiddenAssumption": "model judges (Qwen3.8-27B, frontier model) agree with human judgment of question validity and claim coverage",
+      "hiddenAssumptionImpact": "training signal and internal-set gains could be partly judge artifacts; public benchmark gains would still stand",
+      "presentation": "clear",
+      "presentationReason": "method, settings, caveats stated incl. Chinese-language gap",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "speculative",
+      "reason": "selected: direct search-agent training pipeline with traceable numbers"
+    },
+    {
+      "arxivId": "2612.25628",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "source": [
+        "layerA",
+        "layerB"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "decision": "selected",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "citationVelocity": "no citation data (5 days)",
+      "institution": "multi-lab collaboration (FEAL Team)",
+      "communitySignals": [
+        "HF Daily Papers 2026-12-18"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec 3.3.2 task validation (ref policy>=90%, shortcut/adversarial suites, expert failure review)",
+        "Sec 4.2 Fig2/Table3 results",
+        "Sec 5.3 limitations"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "12 models, 90 families, 9 fields, separate 2,800-run safety audit; single attempt, simulated",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "abstract: 90 experiments released; trajectory release not confirmed"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "supports low-ceiling claim, not real-lab extrapolation",
+      "primaryLimitation": "virtual experiments, single attempts, no human-in-loop, short horizons",
+      "hiddenAssumption": "simulated experiments rebuilt from recordings reflect real instrument failure modes",
+      "hiddenAssumptionImpact": "ranking and failure taxonomy may hold, absolute pass rates on real instruments unknown",
+      "presentation": "clear",
+      "presentationReason": "validation pipeline and limits explicit",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "reason": "selected: safety/stop-judgment eval with rigorous task validation"
+    },
+    {
+      "arxivId": "2612.23707",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety (PARRY)",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "reject",
+      "decision": "rejected",
+      "rejectionCategory": "off-topic",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "institution": "not recorded",
+      "communitySignals": [
+        "HF Daily Papers 2026-12-18"
+      ],
+      "credibility": "not-assessed",
+      "reason": "cs.LG model safety-alignment training (attack success on Qwen models), not agent architecture/evaluation; abstract only read; weaker agent relevance than the two selected"
+    },
+    {
+      "arxivId": "2612.28106",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "decision": "rejected",
+      "rejectionCategory": "off-topic",
+      "credibility": "not-assessed",
+      "reason": "title-level screen only: call-center decision benchmark, narrow domain; not read beyond title; weaker agent link than FEAL"
+    }
+  ]
+}

@@ -26,7 +26,7 @@ glossary:
     context: "L2 第 74 頁用 FLOPS = FLOPs / second 區分兩者。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-basics-efficiency-metrics-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-basics-efficiency-metrics-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -39,6 +39,16 @@ glossary:
 - [Lab 0：PyTorch Tutorial](https://colab.research.google.com/drive/1gvxq7mIAeIBAtmLKH1Q1GknA-GRsK7Q6)（Colab）
 
 以下頁碼都是 PDF 的頁數，投影片角落印的頁碼有時差一兩頁。
+
+```youtube
+url: https://www.youtube.com/watch?v=U7EPZv8Kh9w
+title: EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=I0nKjPpZmMU
+title: EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2024)
+```
 
 ## 問題：模型長得比硬體快
 
@@ -211,16 +221,6 @@ Fall 2026 的 [L1 投影片](https://www.dropbox.com/scl/fi/yi5oq4f9yzg9sikwcxm3
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=U7EPZv8Kh9w
-title: EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=I0nKjPpZmMU
-title: EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=U7EPZv8Kh9w)、[EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=I0nKjPpZmMU)
 

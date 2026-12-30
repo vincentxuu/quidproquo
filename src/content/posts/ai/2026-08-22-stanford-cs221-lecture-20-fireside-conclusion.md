@@ -13,11 +13,16 @@ description: "以官方 Stanford Online 影片整理 CS221 Lecture 20 的三段 
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-20-fireside-conclusion-en)
+> :globe: [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-20-fireside-conclusion-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **Stanford CS221, Autumn 2025, Lecture 20**（2025-12-03）。這場 fireside chat 由 Ken 主持、Percy Liang 回答學生問題。課程順序以[官方網站](https://stanford-cs221.github.io/autumn2025/)為準；主要材料是 [Stanford Online 影片](https://www.youtube.com/watch?v=5u5I5jvWR5k)。
+
+```youtube
+url: https://www.youtube.com/watch?v=5u5I5jvWR5k
+title: Stanford CS221 | Autumn 2025 | Lecture 20: Fireside Chat, Conclusion
+```
 
 ## 材料範圍與閱讀方法
 
@@ -128,11 +133,6 @@ Percy 對「AI 是不是泡沫」的回答很直接：當然有泡沫，但 AI �
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 20 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 20 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=5u5I5jvWR5k
-title: Stanford CS221 | Autumn 2025 | Lecture 20: Fireside Chat, Conclusion
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 20: Fireside Chat, Conclusion](https://www.youtube.com/watch?v=5u5I5jvWR5k)
 

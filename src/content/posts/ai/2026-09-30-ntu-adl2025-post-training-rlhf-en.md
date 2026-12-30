@@ -31,7 +31,7 @@ glossary:
     context: "ADL LLM Adaptation deck, slides 9–11."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-adl2025-post-training-rlhf)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-adl2025-post-training-rlhf)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -46,6 +46,31 @@ Official materials:
 7.1, 7.2, 7.3, and 7.5 have captions. 7.4 and the HW2 briefing have none, so this guide works from transcripts made from their audio. The lectures are in Mandarin. Examples marked "made up for this post" are not from the lecture.
 
 After reading you should be able to do five things: state the difference between specialists and generalists and why a generalist needs an instruction; explain what ability instruction tuning trains and its three limits; name the three steps of RLHF and what the reward model and pairwise comparisons each solve; tell apart the data that RLHF, DPO, and KTO need; and compute how many parameters LoRA trains on one weight matrix.
+
+```youtube
+url: https://www.youtube.com/watch?v=G5O93KOsBCs
+title: ADL 7.1: Post-Training (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=PfSybChNSNc
+title: ADL 7.2: Instruction Tuning / SFT (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=4Md8Y0zAXUE
+title: ADL 7.3: RLHF (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=-hchhJoH3YE
+title: ADL 7.4: InstructGPT & ChatGPT (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=ii2kMoUyNOs
+title: ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) (YouTube)
+```
 
 ## First half: post-training
 
@@ -445,38 +470,13 @@ Other course guides on this site cut the same topics differently:
 - [CS224N Lecture 8: From Instruction Tuning and RLHF to DPO](/posts/ai/2026-08-22-cs224n-post-training-en)
 - [CS224N Lecture 9: Prompting, LoRA, and Parameter-Efficient Adaptation](/posts/ai/2026-08-22-cs224n-efficient-adaptation-en)
 - [CME295 Lecture 5: SFT Can't Teach "Don't Answer Like That", So RLHF and DPO Add the Negative Signal](/posts/ai/2026-09-29-cme295-preference-tuning-en)
-- [CME295 2026 Lecture 4: SFT, PPO, GRPO, and On-Policy Distillation Are One Policy Gradient](/posts/ai/2026-09-29-cme295-rl-with-llms-en)
+- [CME295 2026 Lecture 4: RL with LLMs: Which Gap PPO, GRPO, and On-Policy Distillation Each Fill](/posts/ai/2026-09-29-cme295-rl-with-llms-en)
 
 Next lecture: [Lecture 8, RAG](/posts/ai/2026-09-30-ntu-adl2025-rag-hw3-en)
 
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=G5O93KOsBCs
-title: ADL 7.1: Post-Training (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=PfSybChNSNc
-title: ADL 7.2: Instruction Tuning / SFT (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=4Md8Y0zAXUE
-title: ADL 7.3: RLHF (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=-hchhJoH3YE
-title: ADL 7.4: InstructGPT & ChatGPT (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=ii2kMoUyNOs
-title: ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) (YouTube)
-```
 
 Original videos: [ADL 7.1: Post-Training (YouTube)](https://www.youtube.com/watch?v=G5O93KOsBCs), [ADL 7.2: Instruction Tuning / SFT (YouTube)](https://www.youtube.com/watch?v=PfSybChNSNc), [ADL 7.3: RLHF (YouTube)](https://www.youtube.com/watch?v=4Md8Y0zAXUE), [ADL 7.4: InstructGPT & ChatGPT (YouTube)](https://www.youtube.com/watch?v=-hchhJoH3YE), [ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) (YouTube)](https://www.youtube.com/watch?v=ii2kMoUyNOs), [ADL 2025 Fall Homework 2 (YouTube)](https://www.youtube.com/watch?v=_QiIp0WTRzI)
 

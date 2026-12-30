@@ -8,13 +8,13 @@ lang: en
 description: "Compare a reproducible ticket chain with a primary incident report to examine orchestration and evidence boundaries."
 tldr: "Replay a ticket attack chain and analyze Anthropic’s public incident report, separating evidence, human decisions, evaluation shortcuts, and visibility limits."
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI Security in Practice"
   order: 9
 ---
 
-> 🌏 [繁體中文版](/posts/ai/2026-10-22-ai-security-attack-chains)
+> :globe: [繁體中文版](/posts/ai/2026-10-22-ai-security-attack-chains)
 
 Obtaining data in one authorization test and completing an attack chain are different tasks. A single exploit demonstrates a failed boundary. A chain must connect one stage’s output to the next stage’s preconditions, with evidence at every transition.
 

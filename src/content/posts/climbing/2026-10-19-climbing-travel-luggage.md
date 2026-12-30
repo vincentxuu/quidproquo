@@ -1,6 +1,7 @@
 ---
 title: "出國攀岩的托運主袋與登機包怎麼挑：裝備袋、大背包、旅行背包與 158 cm"
 date: 2026-10-19
+type: guide
 category: climbing
 tags: [climbing, climbing-gear, travel, outdoor-climbing, sport-climbing]
 lang: zh-TW
@@ -9,10 +10,10 @@ tldr: "租車用大型裝備袋，搭大眾運輸選有背帶的裝備袋或大�
 draft: false
 series:
   name: "出國攀岩裝備"
-  order: 4
+  order: 5
 ---
 
-> 🌏 [English version](/posts/climbing/2026-10-19-climbing-travel-luggage-en)
+> :globe: [English version](/posts/climbing/2026-10-19-climbing-travel-luggage-en)
 
 [上一篇](/posts/climbing/2026-10-19-climbing-travel-packing-examples)整理了 45 個攀岩者的打包實例，最常見的分法是繩子和快扣托運，鞋、吊帶、頭盔帶上機。這篇接著回答用什麼袋子裝：托運的主袋選大型裝備袋、大容量背包，還是旅行背包？登機包能不能直接用岩場包？
 

@@ -1,5 +1,5 @@
 ---
-title: "A: Score Functions, SDE Sampling, and Score Matching | MIT 6.S184 Lecture 3"
+title: "A: Score Functions, SDE Sampling, and Score Matching | MIT 6.S184 Lecture 3.1"
 date: 2026-09-30
 category: ai
 type: guide
@@ -25,7 +25,7 @@ glossary:
     context: "Theorem 22 and Example 23 in the notes. DDPM's noise-prediction loss is a reparameterization of it."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-6s184-lecture-03a-score-matching)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-6s184-lecture-03a-score-matching)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -38,6 +38,11 @@ glossary:
 The question for this lecture: **what is a score function, and why does learning it (or learning the vector field) let you sample with an SDE?** The answer also explains how diffusion models relate to flow matching.
 
 The time direction is unchanged: **t=0 is noise, t=1 is data**.
+
+```youtube
+url: https://www.youtube.com/watch?v=ngC3QnYSVNM
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)
+```
 
 ## Score functions point toward higher probability
 
@@ -256,11 +261,6 @@ Series navigation: previous, [L2: Flow Matching](/posts/ai/2026-09-30-mit-6s184-
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=ngC3QnYSVNM
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026)](https://www.youtube.com/watch?v=ngC3QnYSVNM)
 

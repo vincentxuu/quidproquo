@@ -11,10 +11,10 @@ series:
   order: 0
 tldr: "從同一套客服助理出發，學 AI 如何協助找漏洞、AI 系統如何守住資料與工具權限，以及如何用 AI 調查、修補。每條路線都交出可重現的證據。"
 description: "AI 資安實戰系列總覽：共用資料流與授權基礎，分成 AI 輔助攻擊、保護 AI、調查修補三線，串接 CTF、自架雲端與授權環境的練習。"
-draft: true
+draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-overview-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-overview-en)
 
 你替公司做了一個中文客服助理。它會讀知識庫、查工單，也能替客服產生回覆。客戶問得更快、模型答得更順，接著有人問：「換個工單編號，它會不會把別家客戶的資料交出來？」
 

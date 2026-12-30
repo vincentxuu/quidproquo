@@ -9,13 +9,14 @@
  */
 
 import type { SessionEvent } from './events'
-import { fromSessionEvent } from './events'
+import { appendSessionEvent } from './session-log'
 import type { RunnerHandle } from './runner/types'
 import type { SessionMode, ToolPermissionPolicy } from './mode'
 import { shouldRequestApproval, decisionReason } from './mode'
 import { buildToolControlRequest, buildControlRequestEvent } from './control-protocol'
 import { waitForApproval } from './approval-queue'
 import { isPlanModeExitRequest } from './plan-mode'
+import { limitToolResult } from './tool-result-limit'
 
 export type LoopMessage = {
   role: 'user' | 'assistant' | 'tool_result'
@@ -23,15 +24,20 @@ export type LoopMessage = {
   toolCallId?: string
   toolName?: string
   toolCalls?: Array<{ id: string; name: string; input: unknown }>
+  /** Provider fields that must be sent back unchanged on the next turn (e.g. Gemini thought signatures). */
+  providerMetadata?: Record<string, unknown>
 }
 
 export type LoopState = {
   messages: LoopMessage[]
   turnCount: number
   pendingApprovals: Map<string, unknown>
+  /** 輪數用完時模型還在呼叫工具：工作沒做完，不能記成完成 */
+  hitMaxTurns?: boolean
 }
 
-const SANDBOX_TOOLS = new Set(['Bash', 'Read', 'Write', 'Edit', 'Glob', 'Grep'])
+// 與 session-do.ts 的 SANDBOX_TOOL_DEFS 對齊：只執行有提供給模型的工具，模型自己編出的名字走 syscall 回報未知工具
+const SANDBOX_TOOLS = new Set(['Bash', 'Read', 'Write', 'Glob', 'Grep'])
 
 export type HookDecision = 'allow' | 'deny'
 
@@ -54,7 +60,13 @@ export type LoopDeps = {
     content: string
     toolCalls?: Array<{ id: string; name: string; input: unknown }>
     stopReason: string
+    providerMetadata?: Record<string, unknown>
+    answeredBy?: string
+    responseModel?: string
+    usage?: { inputTokens: number; outputTokens: number; cacheReadTokens?: number; costUsd?: number }
   }>
+  /** Called when the model answers without a tool call; a returned text is sent as the next user message and the loop goes on. */
+  onStop?: (reply: { content: string; stopReason: string }) => Promise<string | undefined>
   syscall: (name: string, input: unknown) => Promise<unknown>
   persistMessage: (msg: LoopMessage) => Promise<void>
   persistEvent: (type: string, payload: unknown) => Promise<void>
@@ -79,39 +91,21 @@ export type LoopDeps = {
   hooks?: ToolHook[]
 }
 
-const MAX_TURNS = 30
+// 一支 daily-digest 要讀 skill、抓多個來源、寫中英兩篇、跑檢查再 commit，30 輪連讀完規則都不夠。
+const MAX_TURNS = 150
+/** Cut-off replies in a row before the run gives up. */
+const MAX_TRUNCATED_REPLIES = 3
 
 async function writeEventToD1(
   deps: LoopDeps,
   event: SessionEvent,
 ): Promise<void> {
-  if (!deps.db) return
-
-  const seqRow = await deps.db
-    .prepare('SELECT COALESCE(MAX(seq), -1) + 1 AS n FROM agent_events WHERE session_id = ?')
-    .bind(deps.sessionId)
-    .first<{ n: number }>()
-  const seq = seqRow?.n ?? 0
-  const row = fromSessionEvent(deps.sessionId, seq, event)
-
-  const result = await deps.db
-    .prepare(
-      'INSERT INTO agent_events (session_id, seq, type, payload_json, created_at, event_id) VALUES (?, ?, ?, ?, ?, NULL)',
-    )
-    .bind(row.session_id, row.seq, row.type, row.payload_json, row.created_at)
-    .run()
-
-  const eventId = result.meta?.last_row_id
-  if (eventId) {
-    await deps.db
-      .prepare('UPDATE agent_events SET event_id = ? WHERE session_id = ? AND seq = ?')
-      .bind(eventId, deps.sessionId, seq)
-      .run()
-
-    if (deps.kv) {
-      await deps.kv.put(`session:${deps.sessionId}:last_event`, String(eventId))
-    }
+  // Executors without D1 (the GitHub Actions runner) forward events through emitSessionEvent.
+  if (!deps.db) {
+    await deps.emitSessionEvent?.(event)
+    return
   }
+  await appendSessionEvent(deps.db, deps.sessionId, event, deps.kv)
 }
 
 async function evaluateHooks(
@@ -142,8 +136,10 @@ async function executeTool(
     const inp = input as Record<string, unknown>
     switch (toolName) {
       case 'Bash':
+        // The model sends a shell command line; run it through bash so arguments,
+        // pipes and redirects work. An argv array is executed as given.
         return deps.runner.exec(
-          Array.isArray(inp.command) ? inp.command : [String(inp.command ?? '')],
+          Array.isArray(inp.command) ? inp.command.map(String) : ['bash', '-c', String(inp.command ?? '')],
         )
       case 'Read':
         return deps.runner.readFile(String(inp.file_path ?? inp.path ?? ''))
@@ -151,12 +147,6 @@ async function executeTool(
         await deps.runner.writeFile(
           String(inp.file_path ?? inp.path ?? ''),
           String(inp.content ?? ''),
-        )
-        return { ok: true }
-      case 'Edit':
-        await deps.runner.writeFile(
-          String(inp.file_path ?? inp.path ?? ''),
-          String(inp.content ?? inp.new_content ?? ''),
         )
         return { ok: true }
       case 'Glob':
@@ -208,6 +198,7 @@ export async function runLoop(
     pendingApprovals: new Map(),
   }
 
+  let truncatedReplies = 0
   while (state.turnCount < MAX_TURNS) {
     state.turnCount++
     const res = await deps.modelInvoke(state.messages)
@@ -216,6 +207,7 @@ export async function runLoop(
       role: 'assistant',
       content: res.content,
       ...(res.toolCalls?.length ? { toolCalls: res.toolCalls } : {}),
+      ...(res.providerMetadata ? { providerMetadata: res.providerMetadata } : {}),
     }
     state.messages.push(assistantMsg)
     await deps.persistMessage(assistantMsg)
@@ -225,12 +217,37 @@ export async function runLoop(
       content: res.content,
       stopReason: res.stopReason,
       toolCalls: res.toolCalls?.map((tc) => ({ id: tc.id, name: tc.name, input: tc.input })),
+      ...(res.answeredBy ? { model: res.answeredBy } : {}),
+      ...(res.responseModel ? { responseModel: res.responseModel } : {}),
+      ...(res.usage ? { usage: res.usage } : {}),
     }
     await writeEventToD1(deps, assistantEvent)
     deps.broadcast?.({ type: 'assistant', content: res.content, turn: state.turnCount })
 
+    truncatedReplies = res.stopReason === 'length' ? truncatedReplies + 1 : 0
+    if (truncatedReplies >= MAX_TRUNCATED_REPLIES) {
+      throw new Error(`the reply was cut off at the output limit ${truncatedReplies} times in a row`)
+    }
+    if (res.stopReason === 'length' && res.toolCalls?.length) {
+      // Arguments may be incomplete and later calls may be missing, so none of them run (same as pi's agent loop).
+      for (const tc of res.toolCalls) {
+        const error = `Tool ${tc.name} was not run: the reply hit the output token limit, so its arguments may be cut off and other calls may be missing. Send the call again; write a long file in several parts.`
+        const toolMsg: LoopMessage = { role: 'tool_result', content: `Error: ${error}`, toolCallId: tc.id, toolName: tc.name }
+        state.messages.push(toolMsg)
+        await deps.persistMessage(toolMsg)
+        await writeEventToD1(deps, { type: 'tool_use', toolCallId: tc.id, toolName: tc.name, input: tc.input, error, durationMs: 0 })
+      }
+      continue
+    }
+
     if (!res.toolCalls || res.toolCalls.length === 0 || res.stopReason !== 'tool_use') {
-      break
+      const followUp = await deps.onStop?.({ content: res.content, stopReason: res.stopReason })
+      if (!followUp) break
+      const userMsg: LoopMessage = { role: 'user', content: followUp }
+      state.messages.push(userMsg)
+      await deps.persistMessage(userMsg)
+      await writeEventToD1(deps, { type: 'user', content: followUp })
+      continue
     }
 
     for (const tc of res.toolCalls) {
@@ -304,7 +321,7 @@ export async function runLoop(
         const durationMs = Date.now() - toolUseStart
         const toolMsg: LoopMessage = {
           role: 'tool_result',
-          content: typeof result === 'string' ? result : JSON.stringify(result),
+          content: limitToolResult(typeof result === 'string' ? result : (JSON.stringify(result) ?? ''), tc.name),
           toolCallId: tc.id,
           toolName: tc.name,
         }
@@ -326,7 +343,7 @@ export async function runLoop(
         const durationMs = Date.now() - toolUseStart
         const toolMsg: LoopMessage = {
           role: 'tool_result',
-          content: `Error: ${err}`,
+          content: limitToolResult(`Error: ${err}`, tc.name),
           toolCallId: tc.id,
           toolName: tc.name,
         }
@@ -349,6 +366,7 @@ export async function runLoop(
   }
 
   if (state.turnCount >= MAX_TURNS) {
+    state.hitMaxTurns = true
     const resultEvent: SessionEvent = {
       type: 'result',
       content: `Max turns reached (${state.turnCount})`,

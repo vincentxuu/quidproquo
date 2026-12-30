@@ -13,13 +13,18 @@ description: "逐講讀 Stanford CS221 Autumn 2025 Lecture 12：官方 agenda、
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-12-bayes-joint-inference-en)
+> :globe: [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-12-bayes-joint-inference-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **Stanford CS221, Autumn 2025, Lecture 12**，2025-10-29 由 Percy Liang 主講。課程版本與作業以[官方網站](https://stanford-cs221.github.io/autumn2025/)為準，本講主要材料是 [bayes](https://stanford-cs221.github.io/autumn2025-lectures/?trace=bayes)。
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。
+
+```youtube
+url: https://www.youtube.com/watch?v=ec2rCf4iIqU
+title: Stanford CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I
+```
 
 ## TL;DR
 
@@ -280,11 +285,6 @@ Bayesian network 不同於固定 input → output 的 classifier：medical examp
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 12 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 12 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=ec2rCf4iIqU
-title: Stanford CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I](https://www.youtube.com/watch?v=ec2rCf4iIqU)
 

@@ -12,6 +12,8 @@ series:
   order: 16
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-16-region-middle-east)
+
 ## Region: Middle East (including Israel)
 
 The main thread in Middle East AI this week is a shift away from the "sovereign wealth funds buying their way into AI" narrative that's dominated recent months, toward governments and companies building their own governance systems and products. The UAE's federal Agent Control Tower went live, Saudi's Cycls shipped four localized agents, and Dubai launched a global contest — all treating AI agents as infrastructure worth governing and manufacturing, not just a procurement line item you buy with money. But this week's funding data is a reminder: that building energy is still almost entirely concentrated in two countries.

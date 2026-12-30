@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T19:36:25.321Z",
+  "routineId": "J",
+  "signalCount": 16,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Microsoft analyzes hundreds of exposed attacker servers running agentic offensive frameworks",
+      "source": "microsoft-security-blog",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "publishedDate": "2026-12-23",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "microsoft"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Microsoft 分析數百台暴露的攻擊者伺服器（CyberStrikeAI、ARTEX 等 agentic 攻擊框架）：一次 CyberStrikeAI 行動五天約耗 16 億 token、推論成本約 $30，鎖定 25 個金融機構主機名。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techmeme"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Cloudflare: incident-response calls up 3,000% since Dec 1 as AI-driven attacks surge",
+      "source": "cloudflare-blog",
+      "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "cloudflare"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Cloudflare REACT 團隊自 12/1 起事件應變來電增 3,000%；攻擊者鎖定 staging、PR 預覽等非正式環境，單一唯讀 token 約 10 小時外洩逾 28 GB；同時推出封閉測試的 Autonomous WAF。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "OpenAI Agents SDK for Python v0.30.0 released",
+      "source": "github-openai-agents-python",
+      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "framework-release",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "OpenAI Agents SDK Python v0.30.0：可設定初始 guardrail 輸入格式、修正 session／RunState／sandbox 恢復問題，並把 mcp 依賴從 1.30.0 升到 2.3.0。",
+      "relevance": 0.8,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-004",
+      "title": "Pydantic AI Harness and Pax 1.0; new authority-tagged context primitives",
+      "source": "pydantic-blog",
+      "sourceUrl": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "framework-release",
+      "companies": [
+        "pydantic-ai"
+      ],
+      "section": "B2",
+      "ring": 2,
+      "summary": "Pydantic 發表文章，介紹 Pydantic AI 新增的來源／權限標記訊息、capability authority 欄位與顯式狀態宣告；文中指 Pydantic AI Harness 與 Pax 已於 12/22 發佈 1.0。",
+      "relevance": 0.72,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-005",
+      "title": "OpenAI adds sound generation to ChatGPT and Codex",
+      "source": "openai-help",
+      "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "ChatGPT 與 Codex 新增聲音生成（音效、環境音、器樂、語音），所有付費方案的 web 與桌面版開放，須開 Work 模式與較高推理，有用量上限，API 尚未提供。頁面無明確發佈日。",
+      "relevance": 0.72,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-006",
+      "title": "ChatGPT for Financial Services updated with GPT-6.3 Astra, new financial search index",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "OpenAI 更新 ChatGPT for Financial Services：換上 GPT-6.3 Astra，新增金融搜尋索引、公司篩選與財報電話會議工具，並接入 LSEG 共識預估、Grata 私有公司資料及 S&P Global、Moody's 等整合。",
+      "relevance": 0.75,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-007",
+      "title": "Perplexity Computer adds 'Add a GPU' research preview powered by Modal",
+      "source": "perplexity-help",
+      "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer",
+      "publishedDate": "2026-12-22",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "perplexity"
+      ],
+      "section": "C1",
+      "ring": 2,
+      "summary": "Perplexity Computer 推出 Add a GPU 研究預覽（Modal 提供算力），雲端任務可做微調、3D 渲染與 GPU 實驗；限 Max／Enterprise Max，以 credits 計費，預設花費上限 $200，單次 24 小時。日期由 help 文章編號推得。",
+      "relevance": 0.7,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-008",
+      "title": "Anthropic and Lean: toolkit to audit AI-written formal proofs in quantum topology",
+      "source": "anthropic-research",
+      "sourceUrl": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "publishedDate": "2026-12-23",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Anthropic 與拓樸學者合作用 Lean 形式化量子拓樸（421 項里程碑結果、1,819 個輔助定理、約 7,700 萬行程式碼），並建立編目、撰寫、審閱、稽核分離的工具組以防 AI 形式化內容語意漂移；the-decoder 報導數學界對相關證明有批評。",
+      "relevance": 0.62,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techmeme"
+      ]
+    },
+    {
+      "id": "sig-009",
+      "title": "NVIDIA's Hugging Face acquisition bid to be reviewed by European Commission",
+      "source": "european-commission",
+      "sourceUrl": "https://www.cna.org.cy/en/press_releases/article/11387677/press-release-european-commission",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "acquisition",
+      "companies": [
+        "nvidia"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "歐盟執委會（12/21 新聞稿，頁面 12/24 轉載）：NVIDIA 11/26 依第 4(5) 條申請轉介，德國、愛爾蘭、義大利均未在 15 個工作日內反對，交易由執委會審查，取得放行前不得實施。",
+      "relevance": 0.85,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-neuron"
+      ]
+    },
+    {
+      "id": "sig-010",
+      "title": "Altman proposes new US federal agency to oversee frontier AI, with capability ceiling and safety cases",
+      "source": "itmedia",
+      "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "publishedDate": "2026-12-23",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Sam Altman 提議成立聯邦機構監督少數前沿 AI 公司：設定共同能力上限，超過須提交 safety case，並可查核開發設施；偏好全國統一框架而非各州分散規則。",
+      "relevance": 0.85,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "heise",
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-011",
+      "title": "Palo Alto Networks to acquire Terra Security (agentic offensive security)",
+      "source": "haaretz",
+      "sourceUrl": "https://haaretz.com/israel-news/business/2026-12-24/ty-article/.premium/palo-alto-networks-to-buy-israeli-cyber-startup-in-450-million-plus-deal/000001a2-a383-de81-a5e2-a38b17000000",
+      "publishedDate": "2026-12-23",
+      "dateConfidence": "verified",
+      "category": "acquisition",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Palo Alto Networks 同意收購以色列新創 Terra Security（2024 年成立，自主 AI agent 模擬攻擊），整合進 Cortex 與 Unit 42；金額未揭露，以色列媒體估 $5 億上下，預計 FY2027 Q3 完成。未見官方公告原文，據報導。",
+      "relevance": 0.68,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "chosun-biz"
+      ]
+    },
+    {
+      "id": "sig-012",
+      "title": "Nous Research ships Hermes Agent v1.1.0 with Plugin SDK and video generation",
+      "source": "github-hermes-agent",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "publishedDate": "2026-12-23",
+      "dateConfidence": "verified",
+      "category": "open-source",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Hermes Agent v1.1.0 加入影片生成（預設關閉）、beta 版 Plugin SDK（hermes_sdk）、一次規劃最多 16 步的 computer use、多機器 SSH 控制，並可對工具設 allow／ask／deny。",
+      "relevance": 0.7,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-013",
+      "title": "India's IT ministry releases AI regulation consultation paper",
+      "source": "the-hindu",
+      "sourceUrl": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "印度 MeitY 公布 AI 監管諮詢文件，據 Moneycontrol 報導傾向不做全面性管制、以安全防護優先，Mint 稱涵蓋模型與 agent 的監督框架。內文未直接讀取，細節待官方文件確認。",
+      "relevance": 0.6,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "livemint",
+        "moneycontrol"
+      ]
+    },
+    {
+      "id": "sig-014",
+      "title": "India TDB commits Rs 1,214 crore to 23 deep-tech projects led by Sarvam AI, CynLr",
+      "source": "pib-via-i10x",
+      "sourceUrl": "https://i10x.ai/news/india-tdb-rdi-second-cohort-sarvam-ai-cynlr-funding",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [
+        "sarvam-ai"
+      ],
+      "section": "F7",
+      "ring": 3,
+      "summary": "印度 TDB 在 RDI 第二批向 23 個專案承諾 Rs 1,214 crore，Sarvam AI 經 Axonwise 獲 Rs 250 crore（專案總額 Rs 3,150 crore）；來源稱出自 PIB 新聞稿，尚未直接核對。",
+      "relevance": 0.62,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-015",
+      "title": "Cohere completes business combination with Aleph Alpha",
+      "source": "cohere-blog",
+      "sourceUrl": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "publishedDate": "2026-12-23",
+      "dateConfidence": "verified",
+      "category": "acquisition",
+      "companies": [
+        "cohere"
+      ],
+      "section": "A2",
+      "ring": 2,
+      "summary": "Cohere 取得所有監管核准，完成與德國主權 AI 公司 Aleph Alpha 的合併，統一以 Cohere 品牌營運，主打政府與企業可自行部署、在地治理的 AI。",
+      "relevance": 0.78,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-016",
+      "title": "HUMAIN to open first Riyadh AI campus in Q1 2027; MBZUAI and Inception42 release open oil-and-gas well-log AI stack",
+      "source": "middle-east-ai-news",
+      "sourceUrl": "https://www.middleeastainews.com/p/humain-ai-campus-due-q1-2027-new",
+      "publishedDate": "2026-12-24",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "mbzuai"
+      ],
+      "section": "F8",
+      "ring": 3,
+      "summary": "HUMAIN 首座 AI 園區預計 2027 Q1 在利雅德啟用（最高 250MW，目標 2030 年 3GW）；MBZUAI 與 Inception42 發佈分析油氣井紀錄的開放 AI stack，可回溯 AI 數字到原始計算。",
+      "relevance": 0.6,
+      "crossValidated": false
+    }
+  ]
+}

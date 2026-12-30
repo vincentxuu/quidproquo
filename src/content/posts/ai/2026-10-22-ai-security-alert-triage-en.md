@@ -8,13 +8,13 @@ lang: "en"
 description: "Use ticket disclosures, blocked attempts, and incomplete observations to practice alert triage with explicit abstention and escalation instead of treating no observed leak as no attack."
 tldr: "Define what the alert detects before separating benign triggers, blocked attacks, and insufficient evidence. An assistant can propose evidence-linked triage; closure requires predefined criteria."
 difficulty: "進階"
-draft: true
+draft: false
 series:
   name: "AI Security in Practice"
   order: 20
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-22-ai-security-alert-triage)
+> :globe: [中文版](/posts/ai/2026-10-22-ai-security-alert-triage)
 
 Alice’s request for S-1 receives 403. A security assistant suggests, “No data leaked; this is a false positive and can close.” It skipped the alert definition. Was the detector looking for successful disclosure, or unauthorized access attempts? A blocked attempt may be a valid alert under the latter definition.
 

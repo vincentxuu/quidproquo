@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-19"
 date: 2026-09-19
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, code-review, security, agent-skills]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 35
 ---
 
+> :globe: [English version](/posts/daily/2026-09-19-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天有個有意思的巧合：阿里巴巴、Cloudflare、微軟幾乎同時把內部用了很久、已經驗證過的 AI 工具開源——但沒有一個是新框架。三個案例的共同點是給通用 agent「加護欄」：Open Code Review 用確定性工程管住審查流程裡容不下出錯的步驟，security-audit-skill 把 Cloudflare 自己的漏洞搜尋流程寫死成六個階段，microsoft/skills 則是把 SDK 領域知識打包成隨插即用的 skill。比起「換一套框架」，這反而更像是把已經在生產環境跑出規模的護欄直接塞進你現有的 agent 裡。
 
 ## Trending Repos
 
-### alibaba/open-code-review ⭐ 36,974
+### alibaba/open-code-review ★ 36,974
 
 [GitHub](https://github.com/alibaba/open-code-review)　·　Go　·　Apache-2.0
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### cloudflare/security-audit-skill ⭐ 14,418
+### cloudflare/security-audit-skill ★ 14,418
 
 [GitHub](https://github.com/cloudflare/security-audit-skill)　·　JavaScript　·　MIT
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### microsoft/skills ⭐ 3,032
+### microsoft/skills ★ 3,032
 
 [GitHub](https://github.com/microsoft/skills)　·　TypeScript　·　MIT
 

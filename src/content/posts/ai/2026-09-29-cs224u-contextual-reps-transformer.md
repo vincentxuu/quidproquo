@@ -22,7 +22,7 @@ glossary:
     context: "BERT 用它把詞彙表壓在 3 萬個以內。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cs224u-contextual-reps-transformer-en)
+> :globe: [English version](/posts/ai/2026-09-29-cs224u-contextual-reps-transformer-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -33,6 +33,16 @@ CS224U 2023 年 4 月 5 日那堂的主題是 contextual word representations。
 本篇處理前三節，對應第 [04](https://www.youtube.com/watch?v=FEFeeRONEdw)、[05](https://www.youtube.com/watch?v=yqV_YfBBtK0)、[06](https://www.youtube.com/watch?v=JERXX2Byr90) 支影片。後七節是各個模型家族，放在[下一篇](/posts/ai/2026-09-29-cs224u-contextual-reps-model-families)。
 
 Potts 在第 04 支影片一開頭就說明了取捨：以前的版本會花大約兩週講靜態向量，2023 年這版直接跳到上下文表徵。靜態向量變成課程網站上的[背景材料](https://web.stanford.edu/class/cs224u/background.html)。
+
+```youtube
+url: https://www.youtube.com/watch?v=FEFeeRONEdw
+title: Stanford XCS224U: NLU I Contextual Word Representations, Part 1: Guiding Ideas I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=yqV_YfBBtK0
+title: Stanford XCS224U: NLU I Contextual Word Representations, Part 2: Transformer I Spring 2023
+```
 
 ## 場景：同一個「break」，八種意思
 
@@ -187,16 +197,6 @@ $$\alpha_{ij} = \mathrm{softmax}\left(\frac{(x_i W^Q)^\top (x_j W^K + a^K_{ij})}
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=FEFeeRONEdw
-title: Stanford XCS224U: NLU I Contextual Word Representations, Part 1: Guiding Ideas I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=yqV_YfBBtK0
-title: Stanford XCS224U: NLU I Contextual Word Representations, Part 2: Transformer I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Contextual Word Representations, Part 1: Guiding Ideas I Spring 2023](https://www.youtube.com/watch?v=FEFeeRONEdw)、[Stanford XCS224U: NLU I Contextual Word Representations, Part 2: Transformer I Spring 2023](https://www.youtube.com/watch?v=yqV_YfBBtK0)
 

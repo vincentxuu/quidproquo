@@ -1,4 +1,3 @@
-import { ChatGroq } from '@langchain/groq'
 import { ChatOpenAI } from '@langchain/openai'
 import type { ChatOpenAIFields } from '@langchain/openai'
 import { ChatGoogleGenerativeAI } from '@langchain/google-genai'
@@ -7,6 +6,7 @@ import { env } from 'cloudflare:workers'
 import type { RagRuntimeConfig } from './state'
 import type { BaseMessageLike } from '@langchain/core/messages'
 import { gatelaneCapture } from '../gatelane'
+import { OPENAI_COMPATIBLE_BASE_URLS, opencodeHeaders, workersAiOpenAiBaseUrl } from '../model-routes/providers'
 
 /**
  * Structural response type for chat model invocations.
@@ -30,7 +30,7 @@ export interface ChatModelResponse {
 }
 
 /**
- * Common chat model surface unified across all providers (ChatOpenAI, ChatGroq,
+ * Common chat model surface unified across all providers (ChatOpenAI,
  * ChatGoogleGenerativeAI, Cloudflare Workers AI). Each provider class extends
  * langchain's BaseChatModel and adds its own generic args, so the raw union
  * type isn't easy for TS to narrow. This minimal interface only exposes the
@@ -44,20 +44,16 @@ type Env = {
   AI?: {
     run: (model: string, input: Record<string, unknown>) => Promise<unknown>
   }
-  GROQ_API_KEY?: string
   OPENAI_API_KEY?: string
   GOOGLE_API_KEY?: string
   GEMINI_API_KEY?: string
   OPENROUTER_API_KEY?: string
   OPENCODE_API_KEY?: string
+  OPENCODE_ZEN_API_KEY?: string
   NVIDIA_API_KEY?: string
-  CEREBRAS_API_KEY?: string
-  OLLAMA_API_KEY?: string
-  OLLAMA_CLOUD_API_KEY?: string
+  RUNCRATE_API_KEY?: string
+  ZAI_API_KEY?: string
   ANTHROPIC_API_KEY?: string
-  OLLAMA_API_BASE?: string
-  OLLAMA_HOST?: string
-  OLLAMA_URL?: string
 }
 
 type ModelProvider = RagRuntimeConfig['defaultProvider']
@@ -75,8 +71,8 @@ function resolveRoute(
 ): ModelRoute {
   const stageConfig = stage && config?.stageOverrides ? config.stageOverrides[stage] : undefined
   return {
-    provider: stageConfig?.provider ?? config?.defaultProvider ?? 'groq',
-    model: stageConfig?.model ?? config?.defaultModel ?? 'openai/gpt-oss-120b',
+    provider: stageConfig?.provider ?? config?.defaultProvider ?? 'cloudflare',
+    model: stageConfig?.model ?? config?.defaultModel ?? '@cf/meta/llama-4-scout-17b-16e-instruct',
     fallback: false,
   }
 }
@@ -111,7 +107,7 @@ function adapt(model: InvokableModel): ChatModel {
  * fields we actually need.
  */
 type OpenAIConstructorFields =
-  Omit<ChatOpenAIFields, 'model'> & { apiKey?: string; maxTokens?: number; configuration?: { baseURL?: string } }
+  Omit<ChatOpenAIFields, 'model'> & { apiKey?: string; maxTokens?: number; configuration?: { baseURL?: string; defaultHeaders?: Record<string, string> } }
 
 /**
  * The `@langchain/openai` 1.4.x published `Omit<ChatOpenAIFields, 'model'>`
@@ -144,6 +140,8 @@ export function createRawModel(
     stage?: string
     route?: ModelRoute
     apiKeys?: ProviderApiKeys
+    /** 一段對話的固定 ID；OpenCode Go 要求每段對話帶同一個 `x-opencode-session` */
+    sessionId?: string
   }
 ): InvokableModel {
   const e = env as unknown as Env
@@ -161,61 +159,47 @@ export function createRawModel(
     return new ChatGoogleGenerativeAI(route.model, { apiKey, maxOutputTokens: maxTokens }) as unknown as InvokableModel
   }
 
-  if (route.provider === 'groq') {
-    const apiKey = apiKeys.groq || e.GROQ_API_KEY
-    return new ChatGroq(route.model, {
-      apiKey,
-      maxTokens,
-      maxRetries: 0,
-    } as unknown as import('@langchain/groq').ChatGroqInput) as unknown as InvokableModel
-  }
-
   if (route.provider === 'openrouter') {
     const apiKey = apiKeys.openrouter || apiKeys.OPENROUTER_API_KEY || e.OPENROUTER_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://openrouter.ai/api/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.openrouter)
   }
 
-  if (route.provider === 'opencode') {
-    const apiKey = apiKeys.opencode || apiKeys.OPENCODE_API_KEY || e.OPENCODE_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://opencode.ai/zen/v1')
+  if (route.provider === 'opencode' || route.provider === 'opencode-go') {
+    // Both Console (Zen) and Go share the same OPENCODE_API_KEY (or legacy OPENCODE_ZEN_API_KEY).
+    const apiKey = apiKeys[route.provider] || apiKeys.opencode || apiKeys.OPENCODE_API_KEY || e.OPENCODE_API_KEY || e.OPENCODE_ZEN_API_KEY
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS[route.provider], opencodeHeaders(options?.sessionId))
   }
 
   if (route.provider === 'nvidia') {
     const apiKey = apiKeys.nvidia || apiKeys.NVIDIA_API_KEY || e.NVIDIA_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://integrate.api.nvidia.com/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.nvidia)
   }
 
-  if (route.provider === 'cerebras') {
-    const apiKey = apiKeys.cerebras || apiKeys.CEREBRAS_API_KEY || e.CEREBRAS_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://api.cerebras.ai/v1')
+  if (route.provider === 'runcrate') {
+    const apiKey = apiKeys.runcrate || apiKeys.RUNCRATE_API_KEY || e.RUNCRATE_API_KEY
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.runcrate)
   }
 
-  if (route.provider === 'ollama_cloud') {
-    const apiKey = apiKeys.ollama_cloud || apiKeys.OLLAMA_API_KEY || apiKeys.OLLAMA_CLOUD_API_KEY || e.OLLAMA_API_KEY || e.OLLAMA_CLOUD_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://ollama.com/v1')
-  }
-
-  if (route.provider === 'ollama') {
-    const baseURL = apiKeys.OLLAMA_API_BASE || apiKeys.OLLAMA_HOST || apiKeys.OLLAMA_URL
-      || e.OLLAMA_API_BASE || e.OLLAMA_HOST || e.OLLAMA_URL || 'http://localhost:11434/v1'
-    return createRawOpenAiCompatibleModel(route.model, apiKeys.ollama || apiKeys.OLLAMA_API_KEY || e.OLLAMA_API_KEY || 'ollama', maxTokens, normalizeOpenAiBaseUrl(baseURL))
+  if (route.provider === 'zai') {
+    const apiKey = apiKeys.zai || apiKeys.ZAI_API_KEY || e.ZAI_API_KEY
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.zai)
   }
 
   if (route.provider === 'cloudflare') {
     if (!e.AI) throw new Error('Cloudflare Workers AI binding (AI) is missing')
-    return createRawCloudflareAiModel(e.AI, route.model, maxTokens)
+    return createRawCloudflareAiModel(e.AI, route.model, maxTokens, apiKeys)
   }
 
   if (route.provider === 'anthropic') {
     const apiKey = apiKeys.anthropic || apiKeys.ANTHROPIC_API_KEY || e.ANTHROPIC_API_KEY
-    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, 'https://api.anthropic.com/v1')
+    return createRawOpenAiCompatibleModel(route.model, apiKey, maxTokens, OPENAI_COMPATIBLE_BASE_URLS.anthropic)
   }
 
   throw new Error(`Unsupported provider: ${route.provider}`)
 }
 
 const RETRYABLE_STATUS_CODES = [429, 500, 502, 503, 504]
-const DEFAULT_FALLBACK_CHAIN: ModelProvider[] = ['opencode', 'openrouter', 'nvidia']
+const DEFAULT_FALLBACK_CHAIN: ModelProvider[] = ['openrouter', 'nvidia', 'runcrate', 'zai']
 const CLOUDFLARE_FALLBACK_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast'
 
 export function createResilientModel(
@@ -230,8 +214,11 @@ export function createResilientModel(
   }
 ): InvokableModel {
   const e = env as unknown as Env
+  const disableFallback = options?.config?.disableFallback === true
   const route = options?.route ?? resolveRoute(options?.config, options?.stage)
-  const fallbackProviders = options?.fallbackProviders ?? DEFAULT_FALLBACK_CHAIN.filter(p => p !== route.provider)
+  const fallbackProviders = disableFallback
+    ? []
+    : (options?.fallbackProviders ?? DEFAULT_FALLBACK_CHAIN.filter(p => p !== route.provider))
   const maxRetries = options?.maxRetries ?? 2
 
   const primary = createRawModelSafe(route.provider, route.model, maxTokens, { ...options, apiKeys: options?.apiKeys ?? {} })
@@ -242,12 +229,18 @@ export function createResilientModel(
     if (fb) fallbacks.push(fb)
   }
 
-  if (e.AI) {
-    fallbacks.push(createRawCloudflareAiModel(e.AI, CLOUDFLARE_FALLBACK_MODEL, maxTokens))
+  if (!disableFallback && e.AI) {
+    fallbacks.push(createRawCloudflareAiModel(e.AI, CLOUDFLARE_FALLBACK_MODEL, maxTokens, options?.apiKeys ?? {}))
   }
 
   if (!primary) {
-    if (fallbacks.length === 0) throw new Error(`No working provider available (tried ${route.provider} + ${fallbackProviders.join(', ')})`)
+    if (fallbacks.length === 0) {
+      throw new Error(
+        disableFallback
+          ? `Pinned provider unavailable (disableFallback=true, tried ${route.provider}/${route.model})`
+          : `No working provider available (tried ${route.provider} + ${fallbackProviders.join(', ')})`,
+      )
+    }
     return attachFallbackChain(fallbacks[0], fallbacks.slice(1), maxRetries)
   }
 
@@ -270,43 +263,69 @@ function createRawModelSafe(
 
 function defaultModelForProvider(provider: ModelProvider): string {
   const defaults: Partial<Record<ModelProvider, string>> = {
-    groq: 'openai/gpt-oss-120b',
     openai: 'gpt-4.1-mini',
     google: 'gemini-3.6-flash',
     gemini: 'gemini-3.6-flash',
-    openrouter: 'nvidia/nemotron-3-super-120b-a12b:free',
+    openrouter: 'nvidia/nemotron-3-ultra-550b-a55b:free',
     opencode: 'deepseek-v4-flash',
-    nvidia: 'deepseek-ai/deepseek-r1',
-    cerebras: 'gpt-oss-120b',
+    'opencode-go': 'glm-5.3',
+    nvidia: 'nvidia/nemotron-3-ultra-550b-a55b',
+    runcrate: 'openai/gpt-oss-120b',
+    zai: 'glm-4.5-flash',
   }
   return defaults[provider] ?? 'deepseek-v4-flash'
 }
 
-// [skip-harness] LangChain's withRetry/withFallbacks returns Runnable which has invoke+bindTools
-function attachFallbackChain(primary: InvokableModel, fallbacks: InvokableModel[], maxRetries: number): InvokableModel {
-  const retryFilter = (error: unknown) => {
-    if (error && typeof error === 'object' && 'status' in error) {
-      return RETRYABLE_STATUS_CODES.includes((error as { status: number }).status)
+export function isRetryableModelError(error: unknown): boolean {
+  if (error && typeof error === 'object') {
+    const status = (error as { status?: unknown; statusCode?: unknown }).status
+      ?? (error as { statusCode?: unknown }).statusCode
+    if (typeof status === 'number') {
+      return RETRYABLE_STATUS_CODES.includes(status)
     }
-    const msg = error instanceof Error ? error.message : String(error)
-    return /429|500|502|503|504|rate.limit|timeout|ECONNRESET|ETIMEDOUT/i.test(msg)
   }
+  const msg = error instanceof Error ? error.message : String(error)
+  return /\b(429|500|502|503|504)\b|rate[\s._-]?limit|timeout|ECONNRESET|ETIMEDOUT/i.test(msg)
+}
 
-  const withRetry = (m: InvokableModel) => {
-    const mr = m as Record<string, unknown>
-    if (typeof mr.withRetry === 'function') {
-      return (mr.withRetry as Function).call(m, {
-        stopAfterAttempt: maxRetries,
-        retryIf: retryFilter,
-      }) as InvokableModel
-    }
-    return m
-  }
+function wrapModelWithSelectiveRetry(model: InvokableModel, maxRetries: number): InvokableModel {
+  const maxAttempts = Math.max(1, maxRetries)
+  return new Proxy(model, {
+    get(target, prop, receiver) {
+      if (prop === 'invoke') {
+        return async (...args: unknown[]) => {
+          let lastError: unknown
+          for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+            try {
+              return await (target.invoke as (...a: unknown[]) => Promise<unknown>).apply(target, args)
+            } catch (error) {
+              lastError = error
+              if (attempt >= maxAttempts || !isRetryableModelError(error)) {
+                throw error
+              }
+            }
+          }
+          throw lastError
+        }
+      }
+      if (prop === 'bindTools' && typeof target.bindTools === 'function') {
+        return (...args: unknown[]) => {
+          const bound = (target.bindTools as (...a: unknown[]) => InvokableModel).apply(target, args)
+          return wrapModelWithSelectiveRetry(bound, maxAttempts)
+        }
+      }
+      const value = Reflect.get(target, prop, receiver)
+      return typeof value === 'function' ? value.bind(target) : value
+    },
+  })
+}
 
-  const retriedPrimary = withRetry(primary)
+// [skip-harness] LangChain's withRetry ignores `retryIf`, retrying even 400/401/403; use selective Proxy retry instead.
+export function attachFallbackChain(primary: InvokableModel, fallbacks: InvokableModel[], maxRetries: number): InvokableModel {
+  const retriedPrimary = wrapModelWithSelectiveRetry(primary, maxRetries)
   if (fallbacks.length === 0) return retriedPrimary
 
-  const retriedFallbacks = fallbacks.map(withRetry)
+  const retriedFallbacks = fallbacks.map(fb => wrapModelWithSelectiveRetry(fb, maxRetries))
 
   const rp = retriedPrimary as Record<string, unknown>
   if (typeof rp.withFallbacks === 'function') {
@@ -318,21 +337,60 @@ function attachFallbackChain(primary: InvokableModel, fallbacks: InvokableModel[
   return retriedPrimary
 }
 
-function createRawCloudflareAiModel(ai: NonNullable<Env['AI']>, model: string, maxTokens: number): InvokableModel {
-  return {
+/**
+ * Plain-text calls go through the AI binding. Tool calls go through Workers AI's
+ * OpenAI-compatible endpoint, which returns standard `tool_calls`; it needs an API token
+ * and account id, so without them the model has no `bindTools` and callers that need
+ * tools treat it as unsupported.
+ */
+function createRawCloudflareAiModel(
+  ai: NonNullable<Env['AI']>,
+  model: string,
+  maxTokens: number,
+  apiKeys: ProviderApiKeys,
+): InvokableModel {
+  const textModel = {
     async invoke(messages: BaseMessageLike[]): Promise<unknown> {
       const result = await ai.run(model, {
         messages: toCloudflareMessages(messages),
         max_tokens: maxTokens,
       })
-      return new AIMessage(extractCloudflareText(result))
+      const usage = extractCloudflareUsage(result)
+      return new AIMessage(usage
+        ? { content: extractCloudflareText(result), usage_metadata: usage }
+        : extractCloudflareText(result))
     },
   } as InvokableModel
+
+  const token = apiKeys.CLOUDFLARE_API_TOKEN
+  const accountId = apiKeys.CLOUDFLARE_ACCOUNT_ID
+  if (!token || !accountId) return textModel
+
+  const toolModel = createRawOpenAiCompatibleModel(model, token, maxTokens, workersAiOpenAiBaseUrl(accountId))
+  return Object.assign(textModel, {
+    bindTools: (...args: Parameters<NonNullable<InvokableModel['bindTools']>>) => (toolModel.bindTools as NonNullable<InvokableModel["bindTools"]>)(...args),
+  })
 }
 
-function createRawOpenAiCompatibleModel(model: string, apiKey: string | undefined, maxTokens: number, baseURL: string): InvokableModel {
+/**
+ * 給需要完整 LangChain chat model 物件的框架（LangChain createAgent、LangGraph）：
+ * 其他 provider 與 createRawModel 相同；Workers AI 的工具呼叫走 OpenAI 相容 REST 端點，
+ * 與 createRawModel 的 bindTools 是同一條路，需要後台的 CLOUDFLARE_API_TOKEN／CLOUDFLARE_ACCOUNT_ID。
+ */
+export function createToolCallingChatModel(maxTokens: number, options: { route: ModelRoute; apiKeys?: ProviderApiKeys; sessionId?: string }): InvokableModel {
+  const apiKeys = options.apiKeys ?? {}
+  if (options.route.provider === 'cloudflare') {
+    const token = apiKeys.CLOUDFLARE_API_TOKEN
+    const accountId = apiKeys.CLOUDFLARE_ACCOUNT_ID
+    if (!token || !accountId) throw new Error('Workers AI tool calling needs the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID provider keys')
+    return createRawOpenAiCompatibleModel(options.route.model, token, maxTokens, workersAiOpenAiBaseUrl(accountId))
+  }
+  return createRawModel(maxTokens, { route: options.route, apiKeys, sessionId: options.sessionId })
+}
+
+function createRawOpenAiCompatibleModel(model: string, apiKey: string | undefined, maxTokens: number, baseURL: string, defaultHeaders?: Record<string, string>): InvokableModel {
   if (!apiKey) throw new Error(`API key is missing for OpenAI-compatible provider at ${baseURL}`)
-  const fields: OpenAIConstructorFields = { apiKey, maxTokens, configuration: { baseURL } }
+  const fields: OpenAIConstructorFields = { apiKey, maxTokens, configuration: { baseURL, ...(defaultHeaders ? { defaultHeaders } : {}) } }
   return new ChatOpenAI(model, asOpenAIFields(fields)) as unknown as InvokableModel
 }
 
@@ -367,6 +425,16 @@ function stringifyMessageContent(content: unknown): string {
   return content == null ? '' : String(content)
 }
 
+/** Workers AI 文字模型回傳 `usage.prompt_tokens／completion_tokens`；沒有時回 undefined，呼叫端照舊記 0 */
+function extractCloudflareUsage(result: unknown): { input_tokens: number; output_tokens: number; total_tokens: number } | undefined {
+  if (!result || typeof result !== 'object') return undefined
+  const usage = (result as Record<string, unknown>).usage as Record<string, unknown> | undefined
+  const input = Number(usage?.prompt_tokens)
+  const output = Number(usage?.completion_tokens)
+  if (!Number.isFinite(input) || !Number.isFinite(output)) return undefined
+  return { input_tokens: input, output_tokens: output, total_tokens: input + output }
+}
+
 function extractCloudflareText(result: unknown): string {
   if (typeof result === 'string') return result
   if (result && typeof result === 'object') {
@@ -383,18 +451,13 @@ function extractCloudflareText(result: unknown): string {
   return JSON.stringify(result)
 }
 
-function normalizeOpenAiBaseUrl(raw: string): string {
-  const trimmed = raw.trim().replace(/\/+$/, '')
-  return trimmed.endsWith('/v1') ? trimmed : `${trimmed}/v1`
-}
-
 export function resolveModelRoute(config: RagRuntimeConfig, stage: string): ModelRoute {
   return resolveRoute(config, stage)
 }
 
 /**
- * Reasoning 模型（Groq gpt-oss、DeepSeek R1 等）會把思考過程放在正式回答
- * 之外：Groq 經 ChatGroq 放在 `additional_kwargs.reasoning_content`，
+ * Reasoning 模型（gpt-oss、DeepSeek R1 等）會把思考過程放在正式回答
+ * 之外：部分通道放在 `additional_kwargs.reasoning_content`，
  * OpenRouter/Anthropic 相容通道則可能以 type 為 reasoning/thinking 的
  * content block 回傳。這裡只做寬鬆萃取，拿不到就回空字串，呼叫方自行略過。
  *
@@ -448,7 +511,7 @@ function messagesToCapturePrompt(messages: BaseMessageLike[]): Array<{ role: str
 }
 
 /**
- * Provider clients here (ChatOpenAI/ChatGroq/ChatGoogleGenerativeAI, and the
+ * Provider clients here (ChatOpenAI/ChatGoogleGenerativeAI, and the
  * raw Cloudflare Workers AI wrapper) are never given a request timeout, so a
  * provider that stalls the connection instead of erroring leaves this promise
  * unsettled forever. That hangs the whole RAG pipeline: the SSE stream never

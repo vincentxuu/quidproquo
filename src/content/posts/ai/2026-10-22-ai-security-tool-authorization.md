@@ -8,13 +8,13 @@ lang: zh-TW
 description: "以可執行工單匯出案例，檢查單次批准的身分、參數、時限與重播風險。"
 tldr: "用一次工單匯出綁定使用者、資源、動作、目的地與批准，並測試參數替換、撤權、過期與重播。"
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 12
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-tool-authorization-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-tool-authorization-en)
 
 工單助理已經有 `export_ticket` 工具。Alice 點過一次「允許」，模型接下來把目的地改掉，或把 N-1 換成 Bob 的 N-2。畫面看起來仍是同一個工具，執行的卻是另一件事。
 

@@ -8,13 +8,13 @@ lang: "zh-TW"
 description: "用工單越權、遭攔截嘗試與缺失證據案例練習告警分流，保留未判定與人工升級，避免把沒有外洩誤當沒有攻擊。"
 tldr: "先固定告警在偵測什麼，再區分誤報、已擋住的攻擊和證據不足。讓助手提出帶事件依據的分流建議，關單需要符合事先定義的條件。"
 difficulty: "進階"
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 20
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-alert-triage-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-alert-triage-en)
 
 Alice 讀 S-1 被回 403，資安助手建議：「沒有資料外洩，這是誤報，可以關掉。」這句話少問了一件事：告警原本在偵測「成功外洩」，還是「未授權的讀取嘗試」？後者即使被擋住，也可能是有效告警。
 

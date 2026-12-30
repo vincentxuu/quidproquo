@@ -12,6 +12,8 @@ series:
   order: 14
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-09-region-china)
+
 ## Region: China
 
 The most notable thing in China's AI ecosystem this week isn't which model topped a leaderboard — it's that three separate stories all point to the same phenomenon: China's AI race is moving fast enough that its own regulator and its own tech giants are starting to trip over each other. The regulator is investigating a domestic company for leaking data abroad, Tencent's agents are brushing up against Alibaba's rules, and the industry shipped 16 new models in a month, drowning out any international call to pause.

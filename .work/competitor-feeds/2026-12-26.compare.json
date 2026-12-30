@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-26",
+  "signals": 9,
+  "referenceItems": 301,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "OpenAI 发布 EIM-1 详细调查报告",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "相关链接： https://hunyuan.tencent.com/model/hy-model/update-log https://huggingface.co/tencent/Hy4.1-flash",
+      "url": "https://mp.weixin.qq.com/s/QT5JWD8iG3SmyYFNKGrUvg"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "OpenAI 发布官方专题页，详解人类与 GPT-Ada 协作可编辑 3D 动画",
+      "url": "https://openai.com/index/animating-worlds/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-decoder"
+      ],
+      "title": "模型发布 Google 推出网络防御模型 Gemini Helium for cyber，限获批账号",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "Thinking Machines 公开 4 项评测及 Inkling 2 Mini 对齐前权重",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+      "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+      "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
+      "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "feeds": [
+        "middle-east-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "Fortytwo cuts AI token costs for machine learning research",
+      "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Tencent Cloud jointly completed over 20 sandbox optimizations with MiniMax, accelerating large model reinforcement learning",
+      "url": "https://www.qbitai.com/2026/12/519501.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "AIVA unveils \"AI-Defined Vehicles\" technology, and the embodied intelligence SUV AIVA ME7 is now available for pre-orders",
+      "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Saving Kimi 72% on Hardware Budget: One Person Wrote a JS Engine in Two Days! Why Has OpenAI Not Fully Opened GPT-Ada?",
+      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "When AI Starts Delivering by Outcome: Chain Reactions in Pricing Logic, Job Roles, and Organizations",
+      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Why Efficiency Doesn't Turn Into Profit: An AI-Native Practice of a Beauty Industry SaaS from 60 to 95 Points",
+      "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+      "url": "https://www.tmtpost.com/8253796.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "How AI is Rewriting the Daily Work Routine of Amazonians: A Glimpse into Real-World Workplaces at Amazon Web Services",
+      "url": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "GitLab 19.6 Enhances Agent Development, Upgrades AI Governance and Security Automation Capabilities",
+      "url": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "When computing power becomes an interest-earning asset, Guoyin Leasing targets another business opportunity in the AI industry",
+      "url": "https://www.tmtpost.com/8252822.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Anthropic plans to build a golden library to store thousands of years of human knowledge",
+      "url": "https://www.tmtpost.com/8252005.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Japan's cyberattack victims more than double in 2026 compared to 2025",
+      "url": "https://www.solidot.org/story?sid=86255"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Spending just $5 allows you to copy someone else’s five years of work—AI is creating a cheap sense of superiority",
+      "url": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Large language models abandon safe medical advice when patients resist",
+      "url": "https://www.solidot.org/story?sid=86253"
+    }
+  ],
+  "noHits": [
+    "sig-007"
+  ],
+  "regionItems": {
+    "china": 74,
+    "us": 57,
+    "middle-east": 5,
+    "europe": 17,
+    "india": 49,
+    "japan": 20,
+    "korea": 8,
+    "taiwan": 23,
+    "global": 48
+  },
+  "regionMatchedItems": {
+    "china": 9,
+    "us": 10,
+    "middle-east": 1,
+    "europe": 2,
+    "india": 5,
+    "japan": 1,
+    "taiwan": 1,
+    "global": 4
+  },
+  "regionCoveredSignals": {
+    "china": 3,
+    "us": 2,
+    "global": 4,
+    "india": 3,
+    "europe": 2
+  }
+}

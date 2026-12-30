@@ -13,7 +13,7 @@ description: "A full read-through of Stanford CS230 (Autumn 2025) Lecture 10: st
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-16-cs230-inside-the-model)
+> :globe: [中文版](/posts/ai/2026-08-16-cs230-inside-the-model)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -26,6 +26,11 @@ In 2024 this slot was "closing remarks + AI on the job," running on **2021 slide
 Katanforoosh explains the rename:
 
 > "This lecture used to be called neural network interpretability, but I **broadened the scope**, because there's now a section on frontier models, and **for the models you're playing with out there, the interpretability methods mostly haven't been figured out.**"
+
+```youtube
+url: https://www.youtube.com/watch?v=Ozb1AR_F5MU
+title: Stanford CS230 | Autumn 2025 | Lecture 10: What’s Going On Inside My Model?
+```
 
 ## Opening case: you're a model trainer at a frontier lab
 
@@ -56,7 +61,7 @@ That last one is worth recording:
 
 ---
 
-# Part one: opening up a CNN
+## Part one: opening up a CNN
 
 The scenario: you built an animal classifier for a zoo, and they **won't use it without human supervision** because they don't understand its decision process.
 
@@ -179,7 +184,7 @@ He plays a video of [Yosinski's Deep Visualization Toolbox](https://arxiv.org/ab
 
 ---
 
-# Part two: frontier models
+## Part two: frontier models
 
 ## CNNs vs. modern models
 
@@ -287,7 +292,7 @@ A student asks about the future of synthetic data, and his answer is balanced:
 
 He cites Epoch AI's research, saying low-quality text data, audio-visual data and high-quality data will be exhausted in that order over the coming years (he says himself that he forgets the exact numbers).
 
-> **⚠️ The classroom's staging doesn't match the paper.** Epoch AI's [*Will we run out of data?*](https://epoch.ai/publications/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data) (Villalobos et al., 2024) gives a **single estimate**, not three per-modality dates: **the stock of public human text, adjusted for quality and duplication, is around 300 trillion tokens, and will be fully used between 2026 and 2032 on current trends** — sooner with overtraining (the paper mentions 5x overtraining exhausting it in 2027, 100x in 2025). The "2025 / 2027 / 2030" set of numbers from class **has no counterpart in this paper.**
+> **:warning: The classroom's staging doesn't match the paper.** Epoch AI's [*Will we run out of data?*](https://epoch.ai/publications/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data) (Villalobos et al., 2024) gives a **single estimate**, not three per-modality dates: **the stock of public human text, adjusted for quality and duplication, is around 300 trillion tokens, and will be fully used between 2026 and 2032 on current trends** — sooner with overtraining (the paper mentions 5x overtraining exhausting it in 2027, 100x in 2025). The "2025 / 2027 / 2030" set of numbers from class **has no counterpart in this paper.**
 
 **Why "we generate more data than we consume" isn't a rebuttal** — this argument is good:
 
@@ -318,11 +323,6 @@ The last thing worth keeping is his honesty: **this whole methodology currently 
 The videos below come from Stanford Online’s official CS230 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 10 (1:46:54, matching "1 hour 47 minutes"; the speaker is Kian, who says in the first person that he "broadened the scope" of the lecture). Checked item by item against the captions, all appear: the 200-billion-parameter checkpoint regression and MoE routers, saliency using pre-softmax scores, integrated gradients, occlusion (Pomeranian, Afghan hound), GAP and Grad-CAM, gradient ascent (Dalmatian, a crowd of geese, flamingos), dataset search with the top five images, deconvolution and transposed convolution, flipping filters and switches, Zeiler & Fergus and Yosinski, two-layer transformers and induction heads, Chinchilla 70B vs GPT-3 175B, GPT-5 costing "hundreds of millions", n-gram contamination detection and Llama 4, The Pile, non-English tokens rising from 12% to 19%, experience replay, "99% of Python code is already online", and Epoch AI. The article's note that the Epoch figures do not match the paper is the site's own check and was not compared against the captions. No body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=Ozb1AR_F5MU
-title: Stanford CS230 | Autumn 2025 | Lecture 10: What’s Going On Inside My Model?
-```
 
 Original videos: [Stanford CS230 | Autumn 2025 | Lecture 10: What’s Going On Inside My Model?](https://www.youtube.com/watch?v=Ozb1AR_F5MU)
 

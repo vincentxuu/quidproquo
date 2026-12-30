@@ -12,6 +12,8 @@ series:
   order: 18
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-23-region-oceania)
+
 ## Region: Oceania
 
 This week's throughline in Oceania is "wide adoption, shallow integration" — CPA Australia put a number on that gap, and the same week's New Zealand and Australian political and legal debates both point to the same underlying cause: regulatory uncertainty is keeping businesses from pushing AI into core operations.

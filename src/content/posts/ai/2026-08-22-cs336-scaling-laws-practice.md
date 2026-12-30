@@ -13,13 +13,18 @@ description: "Stanford CS336 Spring 2026 Lecture 11 導讀：WSD schedule、IsoF
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-cs336-scaling-laws-practice-en)
+> :globe: [English version](/posts/ai/2026-08-22-cs336-scaling-laws-practice-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **CS336 Spring 2026 Lecture 11: Scaling — case study and details**，2026 年 5 月 4 日由 Tatsunori Hashimoto 主講。主要來源是官方 [`lecture_11.pdf`](https://github.com/stanford-cs336/lectures/blob/main/lecture_11.pdf)。
 
 Lecture 9 說明 scaling law 的原理；這一講檢查公開團隊實際怎麼做。真正困難的不只是選 model size 與 token count，還要讓 initialization、learning rate、batch size 和 schedule 在規模改變時仍可比較。
+
+```youtube
+url: https://www.youtube.com/watch?v=vTfEyOyzV9E
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws
+```
 
 ## 公開 recipe 的共同骨架
 
@@ -66,11 +71,6 @@ Maximum update parameterization（μP）會調整 initialization 與 layer-speci
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 11（Scaling Laws 第二講，講者 Tatsu）。字幕涵蓋 MiniCPM、DeepSeek、Qwen、Llama 的 scaling recipe、WSD 與 cosine schedule、learning rate／batch size grid、μP、IsoFLOPs。逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=vTfEyOyzV9E
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11: Scaling Laws](https://www.youtube.com/watch?v=vTfEyOyzV9E)
 

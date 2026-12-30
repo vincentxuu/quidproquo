@@ -12,7 +12,7 @@ on:
         description: Maximum embedding batches processed by this deploy
         required: false
         type: number
-        default: 20
+        default: 100
       lock_group:
         description: Concurrency group for this invocation
         required: false
@@ -41,7 +41,7 @@ on:
         description: Safety limit for one maintenance run
         required: false
         type: number
-        default: 600
+        default: 100
 
 jobs:
   sync:
@@ -66,7 +66,7 @@ jobs:
           version: 10.33.3
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - name: Sync pending posts to production D1

@@ -25,13 +25,18 @@ glossary:
     context: "L12 用同一張照片示範：原圖 → Canny 描邊 → ControlNet 生成新圖。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nccu-genai-12-controlnet-fooocus-en)
+> :globe: [English version](/posts/ai/2026-09-30-nccu-genai-12-controlnet-fooocus-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 **本文依據政大蔡炎龍「生成式 AI：文字與圖像生成的原理與實務」2025 春季（政大學期代碼 1132）版。** 這是[政大蔡炎龍 生成式AI 導讀](/posts/ai/2026-09-30-nccu-genai-course-overview)系列第 12 篇，接續 [L11 文字生圖 AI 的原理及實作](/posts/ai/2026-09-30-nccu-genai-11-text-to-image)。
 
 用到的官方材料有三份：[第 12 講錄影](https://www.youtube.com/watch?v=3TdC6xb1RfY)（2025-05-06，3 小時 12 分）、投影片 [GenAI12 ControlNet 與 Fooocus](https://drive.google.com/file/d/15-cHR3PSoGVmXj0yrrzCksDJQ1fcVtir/view)（33 頁），以及[長庚衛星班課程頁](https://yangchihyuan.github.io/courses/GenerativeAI2025)上的第十二週作業說明。存取等級是 **A3**：錄影、投影片、作業題目與評分標準都公開。這一講沒有對應的 [AI-Demo](https://github.com/yenlung/AI-Demo) notebook，實作用的是 [Fooocus](https://github.com/lllyasviel/Fooocus) 這套開源軟體本身。
+
+```youtube
+url: https://www.youtube.com/watch?v=3TdC6xb1RfY
+title: 【生成式 AI】12. ControlNet 與 Fooocus（YouTube 錄影，2025-05-06）
+```
 
 ## 本週在課程中的位置
 
@@ -210,11 +215,6 @@ pip install -r requirements_versions.txt
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入（2026-10-10 播放器回應 playableInEmbed 為 true）。影片沒有可取得的字幕，本篇引用的錄影章節時間與主題都是影片說明欄的標示，只對照說明欄、沒有逐段聽過內容，因此不加「已依字幕核對」標記。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=3TdC6xb1RfY
-title: 【生成式 AI】12. ControlNet 與 Fooocus（YouTube 錄影，2025-05-06）
-```
 
 原始影片：[【生成式 AI】12. ControlNet 與 Fooocus（YouTube 錄影，2025-05-06）](https://www.youtube.com/watch?v=3TdC6xb1RfY)
 

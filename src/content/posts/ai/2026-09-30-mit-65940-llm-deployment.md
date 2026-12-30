@@ -29,7 +29,7 @@ glossary:
     context: "第 13 講量化段的第一個技術，對應 weight-activation quantization。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-llm-deployment-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-llm-deployment-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -40,6 +40,11 @@ glossary:
 **官方材料**：[Lec13-LLM-Deployment.pdf](https://www.dropbox.com/scl/fi/aa5ea0hrc68cn3fh18nan/Lec13-LLM-Deployment.pdf?rlkey=gzq9yiddx4bnh14bxomtfmcoj&dl=0)（93 頁，以下頁碼皆指這份 PDF）、[第 13 講錄影](https://youtu.be/sTz2tXG1T0c)。存取等級 **A3**：投影片與錄影公開，對應練習是 [Lab 4 與 Lab 5](/posts/ai/2026-09-30-mit-65940-lab4-lab5-llm-on-laptop)。以下內容以投影片為準，2026-09-30 核對。
 
 **Fall 2026 對照**：[Fall 2026 課頁](https://hanlab.mit.edu/courses/2026-fall-65940)把第 13 講（10 月 27 日）改名為「LLM Quantization and Deployment」，截至 2026-09-30 投影片與錄影還沒上線，無法比對內容。
+
+```youtube
+url: https://www.youtube.com/watch?v=sTz2tXG1T0c
+title: EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940, Fall 2024)
+```
 
 ## 這一講在解什麼
 
@@ -211,11 +216,6 @@ QServe 的兩個對策：
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=sTz2tXG1T0c
-title: EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=sTz2tXG1T0c)
 

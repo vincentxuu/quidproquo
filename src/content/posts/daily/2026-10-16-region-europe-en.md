@@ -12,6 +12,8 @@ series:
   order: 15
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-16-region-europe)
+
 ## Region: Europe
 
 The most notable thing in European AI this week is that regulators and capital moved almost simultaneously — in opposite directions. The EU's AI Office issued the AI Act's first real "rogue agent" investigation against two US labs, while NVIDIA, the same week, pledged $250M toward agent safety research in the UK. One hand is investigating agent failures; the other is funding agent safety research. Europe wants to be both the rule-maker and the capital magnet, and this week those two roles collided.

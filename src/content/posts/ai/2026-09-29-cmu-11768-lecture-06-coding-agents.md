@@ -27,7 +27,7 @@ glossary:
     context: "L6 後半的評測與訓練環境幾乎都沿用它的題目格式。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-lecture-06-coding-agents-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-lecture-06-coding-agents-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -36,6 +36,11 @@ glossary:
 他把「會寫程式的 AI」分成三個層次：寫出一段程式（單次補全）、改一個 repo（同時動多個檔案）、做完整的軟體開發（需求、實作、審查、部署、維護的整個生命週期）。任何 agent 都有三個原料——prompt、工具、LLM。prompt 在前幾堂（[L4 Skills and Memory](/posts/ai/2026-09-29-cmu-11768-lecture-04-skills-memory) 與 [L5 Planning](/posts/ai/2026-09-29-cmu-11768-lecture-05-planning)）已經談過，這堂專注在後兩者：模型怎麼學會寫程式，agent 又該拿什麼工具。
 
 這篇照課堂順序走七段：程式模型的訓練、生成程式的評測、agentic coding 的迴圈、工具組設計、coding agent 的評測與訓練、前端開發、inner loop 之外的開發任務。最後一段「預測程式行為的模型」課堂上時間不夠沒講，本篇依投影片補上。
+
+```youtube
+url: https://www.youtube.com/watch?v=1BWeH1oOM7k
+title: CMU AI Agents 2026: 6. Agents for Coding and Software Development
+```
 
 ## 一、會寫程式的模型
 
@@ -243,7 +248,7 @@ L6 是 Capabilities 模組之後的第一個 Domain，把前五講的零件（�
 
 ## 延伸閱讀
 
-- 站內：[Stanford CS329Z Week 9：寫程式的智慧體](/posts/ai/2026-09-10-stanford-cs329z-week9-coding-agents)（SWE-agent 的 ACI 與 OpenHands 平台）
+- 站內：[Stanford CS329Z 第 18 堂：寫程式的智慧體](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)（SWE-agent 的 ACI 與 OpenHands 平台）
 - 站內：[Coding agent 的編輯工具取捨](/posts/ai/2026-08-25-coding-agent-edit-tool-tradeoffs)
 - 站內：[Coding agent 的工具組設計哲學](/posts/ai/2026-08-30-coding-agent-toolset-design-philosophy)
 - 站內：[Coding agent 的驗證關卡](/posts/ai/2026-08-25-coding-agent-verification-gate)
@@ -251,11 +256,6 @@ L6 是 Capabilities 模組之後的第一個 Domain，把前五講的零件（�
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 6 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=1BWeH1oOM7k
-title: CMU AI Agents 2026: 6. Agents for Coding and Software Development
-```
 
 原始影片：[CMU AI Agents 2026: 6. Agents for Coding and Software Development](https://www.youtube.com/watch?v=1BWeH1oOM7k)
 

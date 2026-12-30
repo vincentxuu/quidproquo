@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-16"
 date: 2026-09-16
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, developer-tools, mcp, code-review]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 32
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-16-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending projects share a shift in focus, from "how smart is the agent" to "how do you manage what an agent leaves behind." Open Code Review bets that a purely language-model-driven review process is unreliable, and answers by hard-coding whatever can be hard-coded and leaving only judgment calls to the model. Atlas bets that when multiple coding agents take turns on the same codebase, what actually gets lost isn't the code but the reasoning behind each change. OpenResearch takes that same "leave an auditable trail" logic and moves it from code review to running experiments. Three different angles, one shared anxiety: the faster agents move, the harder it gets for a human to reconstruct what happened afterward.
 
 ## Trending Repos
 
-### alibaba/open-code-review ⭐ 28,008 (#1 on today's GitHub Trending)
+### alibaba/open-code-review ★ 28,008 (#1 on today's GitHub Trending)
 
 [GitHub](https://github.com/alibaba/open-code-review)　·　Go　·　Apache-2.0
 
@@ -28,7 +31,7 @@ Today's trending projects share a shift in focus, from "how smart is the agent" 
 
 ---
 
-### pacifio/atlas ⭐ 4,545
+### pacifio/atlas ★ 4,545
 
 [GitHub](https://github.com/pacifio/atlas)　·　Rust　·　MIT
 
@@ -39,7 +42,7 @@ Today's trending projects share a shift in focus, from "how smart is the agent" 
 
 ---
 
-### alphaXiv/OpenResearch ⭐ 3,168
+### alphaXiv/OpenResearch ★ 3,168
 
 [GitHub](https://github.com/alphaXiv/OpenResearch)　·　Rust　·　MIT
 
@@ -50,7 +53,7 @@ Today's trending projects share a shift in focus, from "how smart is the agent" 
 
 ---
 
-### melgarafael/DeskcommCRM ⭐ 2,714
+### melgarafael/DeskcommCRM ★ 2,714
 
 [GitHub](https://github.com/melgarafael/DeskcommCRM)　·　TypeScript　·　MIT
 
@@ -61,7 +64,7 @@ Today's trending projects share a shift in focus, from "how smart is the agent" 
 
 ---
 
-### JustVugg/colibri ⭐ 33,463
+### JustVugg/colibri ★ 33,463
 
 [GitHub](https://github.com/JustVugg/colibri)　·　C　·　Apache-2.0
 

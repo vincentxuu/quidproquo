@@ -30,7 +30,7 @@ glossary:
     context: "Longformer and Mistral 7B use it to cut compute on long sequences; stacking many layers still lets information reach distant tokens indirectly."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cme295-transformer-tricks)
+> :globe: [中文版](/posts/ai/2026-09-29-cme295-transformer-tricks)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -41,6 +41,11 @@ This post covers Lecture 2 of the 2025 edition of Stanford's [CME295](/posts/ai/
 [Lecture 1](/posts/ai/2026-09-29-cme295-transformer-en) assembled the [original 2017 Transformer](https://arxiv.org/abs/1706.03762). But the LLM you use today has swapped out almost all of its position encoding, normalization, and attention, and kept only the decoder half. Lecture 2 is that refit list: which parts of the same machine got replaced, why, and which model families grew out of keeping different halves.
 
 The slides run in five sections: position embeddings → layer normalization → attention approximation → a taxonomy of Transformer models → a deep dive on BERT. The first three are part upgrades; the last two are about how the whole machine split into families.
+
+```youtube
+url: https://www.youtube.com/watch?v=yT84Y5zCnaA
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks
+```
 
 ## Position information: from "add a vector" to "rotate by an angle"
 
@@ -244,11 +249,6 @@ These questions are adapted from Part II of the [2025 midterm](https://cme295.st
 ## Course video sources
 
 The videos below come from Stanford Online’s official CME295 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=yT84Y5zCnaA
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks](https://www.youtube.com/watch?v=yT84Y5zCnaA)
 

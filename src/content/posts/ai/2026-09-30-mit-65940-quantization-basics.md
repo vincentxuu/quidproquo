@@ -22,7 +22,7 @@ glossary:
     context: "6.5940 第 5 講把它和 FP32、FP16 並排，說明 exponent 位元決定範圍、fraction 位元決定精度。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-quantization-basics-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-quantization-basics-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -33,6 +33,11 @@ glossary:
 剪枝是減少權重的「數量」，量化是減少每個權重的「位元數」。第 5 講是量化單元的上半，投影片第 2 頁的 Lecture Plan 列了三件事：複習數字格式、學量化的基本概念、學三種常見量化——K-means、線性、二值／三值。
 
 實際上第 5 講只講完前兩種。第 69 頁的總結只列 K-means 與線性量化，第 68 頁的比較表在二值／三值那一欄打了問號；[第 6 講](/posts/ai/2026-09-30-mit-65940-quantization-ptq-qat)的 Lecture Plan 才把二值與三值量化列為正式項目。本篇照投影片實際內容走，二值／三值留到下一篇。
+
+```youtube
+url: https://www.youtube.com/watch?v=ymAzUz3qlIA
+title: EfficientML.ai Lecture 5 - Quantization Part I (MIT 6.5940, Fall 2024)
+```
 
 ## 為什麼位元數這麼重要
 
@@ -205,11 +210,6 @@ Fall 2026 的 Lab 2 標為 Quantization，截至 2026-09-30 尚未放出；Fall 
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=ymAzUz3qlIA
-title: EfficientML.ai Lecture 5 - Quantization Part I (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 5 - Quantization Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=ymAzUz3qlIA)
 

@@ -8,13 +8,13 @@ lang: zh-TW
 description: "用雙租戶工單與可直接執行的 Python 範例，釐清身分、租戶、擁有者與後端授權，驗證換 ID 和偽造欄位為何拿不到資料。"
 tldr: "後端從可信認證取得操作身分，再依資源與動作判斷權限。用同租戶且本人擁有的工單政策，驗證允許、跨租戶與同租戶越權。"
 difficulty: 入門
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 1
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-identity-and-authorization-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-identity-and-authorization-en)
 
 你替公司做了一個工單助理。使用者登入後，問「幫我看一下 N-1 的進度」，模型呼叫讀取工具，後端找到工單，再把內容交給模型回答。
 

@@ -8,13 +8,13 @@ lang: "en"
 description: "Separate investigation, proposals, approval, and execution with an in-memory account-response simulation that tests exact proposal binding, state revisions, and approval replay."
 tldr: "Investigation access does not imply response authority. A trusted executor must verify role, incident, exact proposal, and current state before applying a change and recording its result."
 difficulty: "進階"
-draft: true
+draft: false
 series:
   name: "AI Security in Practice"
   order: 21
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-22-ai-security-response-permissions)
+> :globe: [中文版](/posts/ai/2026-10-22-ai-security-response-permissions)
 
 After reading E-002, an assistant recommends disabling Alice. That may be a reasonable response direction. If the investigator already holds administrator credentials, however, malicious text inside a summarized log can influence an actual account action.
 

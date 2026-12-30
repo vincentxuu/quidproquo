@@ -1,5 +1,5 @@
 ---
-title: "清大高宏宇 NLP 導讀：Parameter-Efficient Fine-Tuning——沒有 A100 叢集，怎麼微調大模型｜清大高宏宇 自然語言處理 主題單元"
+title: "Parameter-Efficient Fine-Tuning——沒有 A100 叢集，怎麼微調大模型｜清大高宏宇 自然語言處理 主題單元"
 date: 2026-09-30
 category: ai
 type: guide
@@ -29,7 +29,7 @@ glossary:
     context: "Prompt Tuning 只在輸入層加；Prefix Tuning 在每一層都加。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-peft-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-peft-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -40,6 +40,16 @@ glossary:
 上一篇的 InstructGPT 和 Llama-2，每一步都要動到整個模型的參數。學校實驗室、小公司或修課學生（課綱明寫「No GPU provided」）要把一個 7B 模型調到自己的任務上，第一個撞到的牆是顯示卡記憶體。
 
 這篇回答一個問題：**沒有 A100 叢集，怎麼微調大模型？**
+
+```youtube
+url: https://www.youtube.com/watch?v=zgjO_t5eu_E
+title: Week 9 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=zWMHxXc0QvA
+title: Week 9 Thu.
+```
 
 ## 開場：LLM 時代的 NLP 還能做什麼
 
@@ -216,16 +226,6 @@ LoRA 在投影片比較表上的優勢是**推論時沒有額外開銷**：訓�
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=zgjO_t5eu_E
-title: Week 9 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=zWMHxXc0QvA
-title: Week 9 Thu.
-```
 
 原始影片：[Week 9 Tue.](https://www.youtube.com/watch?v=zgjO_t5eu_E)、[Week 9 Thu.](https://www.youtube.com/watch?v=zWMHxXc0QvA)
 

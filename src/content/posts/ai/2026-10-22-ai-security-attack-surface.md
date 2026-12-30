@@ -8,13 +8,13 @@ lang: zh-TW
 description: "以工單服務的兩筆 HTTP 觀察建立攻擊面，再把同一方法搬到公開訓練平台與自架雲端。"
 tldr: "把工單服務的文件與 HTTP 觀察整理成有來源的攻擊面，區分已確認功能、權限假設與下一個最小測試。"
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 4
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-attack-surface-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-attack-surface-en)
 
 你拿到一個客服工單助理，準備讓 AI 幫忙測試。第一個問題往往是「從哪裡開始？」如果直接問模型「找出所有漏洞」，它很容易列出 SQL Injection、XSS、越權，卻說不清楚哪一條路徑真的存在。
 

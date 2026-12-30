@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-11-games-td-nash)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-11-games-td-nash)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article covers **Stanford CS221, Autumn 2025, Lecture 11**, taught by Percy Liang on 2025-10-27. The [official course site](https://stanford-cs221.github.io/autumn2025/) fixes the offering and assignments; the primary artifact is [td_learning and simultaneous_games](https://stanford-cs221.github.io/autumn2025-lectures/?trace=td_learning). The account below follows the order of the two source files and does not fill their gaps with material from another lecture or with unstated intuition.
 
 > Material gap: Official lecture material and video are public; Canvas interactions, assignment solutions, and hidden tests are unavailable. This article keeps that boundary explicit rather than inventing evidence.
+
+```youtube
+url: https://www.youtube.com/watch?v=9CKRoKFdS5Y
+title: Stanford CS221 | Autumn 2025 | Lecture 11: Games II
+```
 
 ## The lecture's route
 
@@ -201,11 +206,6 @@ Together, the two files demonstrate a recurrence, a tabular TD update, self-play
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 11, the same term and lecture number this article follows. It matches item 11 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=9CKRoKFdS5Y
-title: Stanford CS221 | Autumn 2025 | Lecture 11: Games II
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 11: Games II](https://www.youtube.com/watch?v=9CKRoKFdS5Y)
 

@@ -18,13 +18,18 @@ series:
   order: 14
 ---
 
-> 🌏 [中文版](/posts/tech/2026-08-30-mit-67960-l09-hackers-guide)
+> :globe: [中文版](/posts/tech/2026-08-30-mit-67960-l09-hackers-guide)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Source version**: based on **MIT 6.7960 Fall 2024 OCW**. Videos, slides, and assignments are public at [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/). This lecture is taught by **Phillip Isola**; references include *Recipes for Training Neural Networks* and Google's *Rules of ML*.
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=DC2Hw9DiLCg
+title: MIT 6.7960 Fall 2024 — Lec 09. Hacker's Guide to Deep Learning
+```
 
 ## What gap this lecture fills
 
@@ -98,11 +103,6 @@ The value of this lecture is not any single trick but **establishing a controlla
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=DC2Hw9DiLCg
-title: MIT 6.7960 Fall 2024 — Lec 09. Hacker's Guide to Deep Learning
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 09. Hacker's Guide to Deep Learning](https://www.youtube.com/watch?v=DC2Hw9DiLCg)
 

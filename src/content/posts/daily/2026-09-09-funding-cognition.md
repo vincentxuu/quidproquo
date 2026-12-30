@@ -12,6 +12,8 @@ series:
   order: 26
 ---
 
+> :globe: [English version](/posts/daily/2026-09-09-funding-cognition-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

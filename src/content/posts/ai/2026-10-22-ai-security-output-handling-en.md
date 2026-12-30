@@ -8,13 +8,13 @@ lang: en
 description: "Examine model-output consumers through HTML text, destination URLs, and narrow report operations."
 tldr: "Identify the consumer before validating output. HTML, URLs, and operation arguments require different controls; valid JSON, escaping, and authorization are separate properties."
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI Security in Practice"
   order: 14
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-22-ai-security-output-handling)
+> :globe: [中文版](/posts/ai/2026-10-22-ai-security-output-handling)
 
 Alice's summary contains an image whose URL triggers an outbound request when rendered. Another workflow passes a model-generated “report command” straight to a shell. Both begin as model text; the dangerous interpretation happens downstream.
 

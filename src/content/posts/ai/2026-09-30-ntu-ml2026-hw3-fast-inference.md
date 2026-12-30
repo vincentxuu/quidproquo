@@ -1,5 +1,5 @@
 ---
-title: "台大李宏毅 ML 2026 導讀：HW3 LLM Fast Inference——讀七篇加速論文，再在 GPU 上量 speculative decoding、FlashAttention 與 vLLM｜台大李宏毅 機器學習 主題單元"
+title: "HW3 LLM Fast Inference——讀七篇加速論文，再在 GPU 上量 speculative decoding、FlashAttention 與 vLLM｜台大李宏毅 機器學習 作業 3"
 date: 2026-09-30
 category: ai
 type: guide
@@ -22,13 +22,18 @@ glossary:
     context: "作業要比較 normal prompt 與 simple prompt 下的 alpha 與執行時間。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 **本文依據[台大李宏毅《機器學習 2026 Spring》](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php)的 HW3。** 這是[台大李宏毅 機器學習 2026 Spring 導讀](/posts/ai/2026-09-30-ntu-ml2026-course-overview)系列第 8 篇。前兩篇講了 [Flash Attention](/posts/ai/2026-09-30-ntu-ml2026-flash-attention) 和 [KV Cache](/posts/ai/2026-09-30-ntu-ml2026-kv-cache)，這份作業要你真的在 GPU 上量看看，也把課堂上跳過的 Speculative Decoding 補回來。
 
 用到的官方材料：作業說明 [hw3.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw3.pdf)（63 頁，後半是中英兩版題目）、[作業 Colab](https://colab.research.google.com/drive/1vZNo6_PlaP2fvMqr3g5KoQA0rN79m24O?usp=sharing)（40 個 cell），以及課程頁列出的助教說明影片 [ML 2026 Spring HW3 LLM Fast Inference](https://youtu.be/rXfp9Yo5HwU)。課程頁寫 3/20 公告，PDF 寫截止時間是 2026/04/09 23:59:59（UTC+8），不收遲交。助教是馮柏翰、吳岳霖、蘇炳揚。
+
+```youtube
+url: https://www.youtube.com/watch?v=rXfp9Yo5HwU
+title: 助教影片：ML 2026 Spring HW3 LLM Fast Inference
+```
 
 ## 存取等級：A3，但沒有官方解答
 
@@ -136,22 +141,15 @@ PDF 介紹 [vLLM](https://github.com/vllm-project/vllm) 是結合多種技術的
 
 站上的 [Stanford CS336 推論導讀](/posts/ai/2026-08-22-cs336-inference)有 speculative decoding 與 KV cache 的另一種講法，[CME295 LLM 系統導讀](/posts/ai/2026-09-29-cme295-llm-systems)也整理了推論最佳化；vLLM 本身的架構見 [vLLM 推論引擎](/posts/ai/2026-03-14-vllm-inference-engine)。
 
-## 這一篇可以確認與不能確認的
+## 這篇沒涵蓋的部分
 
-可以確認：hw3.pdf 全文與內嵌連結、Colab 的 markdown 與程式（模型 ID、TODO 位置、實驗參數）、課程頁的公告日、助教影片的標題與上傳者（YouTube oEmbed）、七篇論文與 FlashAttention-4 的標題（在 arXiv 核對過）。
-
-不能確認：助教影片沒有字幕可抓，本文沒有逐字聽寫，影片中額外的提示沒有寫進來。官方解答沒有公開，本文刻意不提供任何題目的答案。n-gram 加速的實作細節只依 Colab 程式裡的 `prompt_lookup_num_tokens` 參數描述。
+助教影片沒有字幕，影片中額外的提示沒有收進來。官方解答沒有公開，這篇也刻意不提供任何題目的答案。n-gram 加速的實作細節只依 Colab 程式裡的 `prompt_lookup_num_tokens` 參數描述。
 
 系列導覽：[系列總覽](/posts/ai/2026-09-30-ntu-ml2026-course-overview)｜上一篇 [加快生成（下）：KV Cache](/posts/ai/2026-09-30-ntu-ml2026-kv-cache)｜下一篇 [Positional Embedding 與超長輸入](/posts/ai/2026-09-30-ntu-ml2026-positional-embedding)
 
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=rXfp9Yo5HwU
-title: 助教影片：ML 2026 Spring HW3 LLM Fast Inference
-```
 
 原始影片：[助教影片：ML 2026 Spring HW3 LLM Fast Inference](https://www.youtube.com/watch?v=rXfp9Yo5HwU)
 
@@ -168,6 +166,7 @@ title: 助教影片：ML 2026 Spring HW3 LLM Fast Inference
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-10-10：重查影片狀態。對照官方課程頁與 YouTube，講次與嵌入影片一致、可公開嵌入，狀態改為已附影片。
 - 2026-10-10：嘗試依字幕核對影片內容，但影片沒有可取得的字幕，影片口述內容未核對；本文對作業的說明僅依 PDF 與 Colab。
+- 2026-11-23：文末的查證說明改寫成讀者用得到的限制。
 
 ## 參考資料
 

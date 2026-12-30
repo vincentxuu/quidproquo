@@ -8,13 +8,13 @@ lang: "zh-TW"
 description: "沿著工單讀取路徑檢查 AI 審碼建議，用固定授權矩陣區分缺檢查、部分修補與安全反例，交出可重跑的發現。"
 tldr: "先追身分、物件與回傳路徑，再驗證正常和越權案例。審碼評論只提出假說，實際回覆與獨立政策才決定漏洞是否成立。"
 difficulty: "進階"
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 17
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-code-review-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-code-review-en)
 
 你把工單 API 丟給 AI 審查，收到一句：「這裡可能有越權。」接著補上租戶判斷，AI 回覆「問題已解決」。如果 Alice 還能讀到同公司的 Bob 的工單，這次審查就漏掉了真正的產品政策。
 

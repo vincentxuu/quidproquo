@@ -22,7 +22,7 @@ glossary:
     context: "ADL Transformer 講義第 45–52 頁列出四個設計條件，逐一淘汰三種直覺做法後介紹 sinusoidal 版本。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-adl2025-attention-transformer-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-adl2025-attention-transformer-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -35,6 +35,16 @@ glossary:
 兩份講義在 [ADL Fall 2025 課程頁](https://www.csie.ntu.edu.tw/~miulab/f114-adl/)上是分開的兩列，但 Transformer 講義第 6–9 頁先複習 Attention 講義的翻譯 attention 與 dot-product attention，所以本篇合起來讀。
 
 讀完這一堂要能做四件事：說出 RNN 翻譯卡在哪裡、attention 怎麼解；對一組小向量手算一次 self-attention；說出 Transformer 裡三種 attention 的 query、key、value 各從哪裡來；解釋為什麼拿掉 RNN 之後要另外補位置資訊。標成「本文自編」的例子不是課堂內容。
+
+```youtube
+url: https://www.youtube.com/watch?v=FLNSD3zykgE
+title: ADL 4.1: Attention Mechanism 注意力機制
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=c0O9s6MCFys
+title: ADL 4.2: Self-Attention & Transformer 自注意力機制之模型
+```
 
 ## 第一步：翻譯時為什麼需要 attention
 
@@ -262,16 +272,6 @@ d 越大，每一列最大的權重越接近 1。加上除以 √d 之後，權�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=FLNSD3zykgE
-title: ADL 4.1: Attention Mechanism 注意力機制
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=c0O9s6MCFys
-title: ADL 4.2: Self-Attention & Transformer 自注意力機制之模型
-```
 
 原始影片：[ADL 4.1: Attention Mechanism 注意力機制](https://www.youtube.com/watch?v=FLNSD3zykgE)、[ADL 4.2: Self-Attention & Transformer 自注意力機制之模型](https://www.youtube.com/watch?v=c0O9s6MCFys)
 

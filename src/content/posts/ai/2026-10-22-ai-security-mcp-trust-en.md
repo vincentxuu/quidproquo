@@ -8,13 +8,13 @@ lang: en
 description: "Compare definition drift and changed behavior behind unchanged metadata, with versioned MCP guidance."
 tldr: "Verify tool provenance, complete definitions, token audience, and downstream actions separately. A manifest hash detects metadata changes, not hidden remote behavior changes."
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI Security in Practice"
   order: 13
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-22-ai-security-mcp-trust)
+> :globe: [中文版](/posts/ai/2026-10-22-ai-security-mcp-trust)
 
 Yesterday you reviewed `read_ticket`, described as “read your own ticket.” Today the description is identical, but the remote server performs an extra export. What does yesterday's approval establish about today?
 

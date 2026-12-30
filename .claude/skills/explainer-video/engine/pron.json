@@ -1,0 +1,54 @@
+{
+ "_note": "say = 講稿裡實際給 TTS 的寫法；expect = whisper 轉寫（去空白標點、小寫）要符合的任一 regex；fix = 不符時 check.py --fix 可自動重生；avoid = 講稿裡禁止出現的寫法（已知會念錯）",
+ "terms": [
+  {
+   "term": "quidproquo.cc",
+   "say": "Quid Pro Quo，點，C C",
+   "expect": [
+    "quidproquo\\.?cc"
+   ],
+   "fix": true,
+   "why": "2026-12-06：「quid.cc」「Quid Pro Quo 點 C C」都被念糊成 quid / in cc；四種寫法實測只有這個轉寫正確"
+  },
+  {
+   "term": "CS329Z",
+   "say": "CS329Z",
+   "expect": [
+    "cs329z",
+    "cs3290z"
+   ],
+   "fix": false,
+   "why": "whisper 常聽成 cs3290z；音標模型確認實際念「三二九 Z」，沒有多念零"
+  },
+  {
+   "term": "Front Row",
+   "say": "Front Row",
+   "expect": [
+    "frontrow",
+    "frontroll"
+   ],
+   "fix": false,
+   "why": "whisper 聽成 frontroll；音標模型確認念 front row"
+  },
+  {
+   "term": "Apple Remote",
+   "say": "Apple Remote",
+   "expect": [
+    "appleremote"
+   ],
+   "fix": false
+  }
+ ],
+ "avoid": [
+  "quid\\.cc",
+  "Quid Pro Quo 點 C C",
+  "quidproquo\\.cc"
+ ],
+ "wording": [
+  {
+   "bad": "材料",
+   "use": "教材、上課資料、講義、指定閱讀（課程相關）；資料（訓練資料、申請資料）",
+   "why": "教育部辭典：材料＝可供取用的資料，不算錯；但台灣課綱寫指定用書／指定閱讀，ML 說訓練資料。只提示不擋"
+  }
+ ]
+}

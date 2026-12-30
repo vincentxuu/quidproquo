@@ -1,0 +1,543 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:03:27Z",
+  "routineId": "J",
+  "signalCount": 29,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Perplexity to sunset Claude Opus 4.5 and Sonnet 4.5 on its Agent/Orchestrator APIs on Jan 22, 2027",
+      "source": "perplexity-docs",
+      "sourceUrl": "https://docs.perplexity.ai/docs/agent-api/models",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "pricing-change",
+      "companies": [
+        "perplexity",
+        "anthropic"
+      ],
+      "section": "C1",
+      "ring": 2,
+      "summary": "Perplexity 公告 2027-01-22 在 Agent API 與 Orchestrator API 下架 anthropic/claude-opus-4-5 與 claude-sonnet-4-5，未指定替代模型；現役 5.5 牌價比 4.5 更低，遷移反而降價（Sonnet ↓33.3%、Opus ↓20%）。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "dataphoenix",
+        "perplexity-community"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "OpenAI deprecations page: gpt-5 family shuts down Dec 11, 2026",
+      "source": "openai-developers",
+      "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "pricing-change",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 官方 deprecations 頁：gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro 與具名快照版將於 2026-12-11 停用，建議替代為 GPT-6.2 Sol／6.1 Terra／6 Luna；通知日為 2026-06-11，截止日就是明天。",
+      "relevance": 0.85,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "perplexity-docs"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "Group-IB Heist on Autopilot: AI agent spent 54 hours inside a financial firm, reaching 15.6M records; 54 financial institutions touched Aug-Dec 2026",
+      "source": "group-ib",
+      "sourceUrl": "https://group-ib.com/blog/cybersuperman-ai-agent",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "group-ib"
+      ],
+      "section": "",
+      "ring": 2,
+      "summary": "Group-IB 從攻擊者暴露伺服器回收 AI agent 工作筆記：同一 CyberStrikeAI 對話生成 2,192 個 Razor webshell 範本，54 小時內從未授權模板注入打進 AD、Azure 與 16 台 SQL linked server，觸及 1,560 萬筆記錄；8 月至 12 月初統計觸及 54 家金融機構（數字為 Group-IB 自家統計，含未驗證級別）。",
+      "relevance": 0.95,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "ibs-intelligence",
+        "financex-magazine"
+      ]
+    },
+    {
+      "id": "sig-004",
+      "title": "Exa raises $500M Series D at $7B valuation, led by Menlo Ventures",
+      "source": "exa-blog",
+      "sourceUrl": "https://exa.ai/blog/announcing-series-d",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [
+        "exa"
+      ],
+      "section": "C1",
+      "ring": 2,
+      "summary": "做 agent 搜尋的 Exa 完成 $500M Series D，Menlo 領投，估值 $7B（七個月前 Series C 為 $2.2B）；ARR 破 $1 億，客戶逾 8,000 家；使命擴張到航班、金融文件、交通與在地商家等非網頁資料。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techcrunch",
+        "menlovc"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "Hercules raises $41M Series A to bring vibe coding to businesses",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Fig 創辦人 Brendan Falk 的 Hercules 完成 $41M Series A，General Catalyst 領投、a16z 跟投（另有 2025 年 $5M 種子輪），累計 $46M；專攻製造、營造、物流業的 CRM/ERP/供應鏈系統，對手是 Salesforce、SAP、ServiceNow 而非 Lovable、Replit。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "aifunding-me"
+      ]
+    },
+    {
+      "id": "sig-006",
+      "title": "Rogo raises $400M Series E at $3.75B valuation, ARR passes $100M",
+      "source": "reuters",
+      "sourceUrl": "https://piqmarkets.com/story/rogo-raises-400m-at-3-75b-valuation-as-ai-revenue-passes-100m",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "賣 AI 軟體給華爾街的 Rogo 完成 $400M Series E，估值 $37.5 億，Bessemer 與 General Catalyst 共同領投；ARR 破 $1 億（今年內成長逾五倍），服務 500+ 金融機構含七家大型投行，席次逾 6 萬，並在設計抽取 M&A 交易費的收費模式。",
+      "relevance": 0.85,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "aol-reuters"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Mastra @mastra/core 1.89.0: run-level pinning, Gateway credits API, six breaking changes",
+      "source": "github",
+      "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra%2Fcore%401.89.0",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "framework-release",
+      "companies": [
+        "mastra"
+      ],
+      "section": "B2",
+      "ring": 2,
+      "summary": "Mastra 1.89.0 修多伺服器 evented run 中途換模型的 bug：run 啟動解析值 pin 住、切換從下一趟生效；新增 fetchCredits()、Factory boards phase 驅動、build logs 分頁與工具核准卡；breaking changes 六項集中 Factory 與 playground UI。",
+      "relevance": 0.85,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-008",
+      "title": "LangGraph 1.3.1: message-write performance patch",
+      "source": "github",
+      "sourceUrl": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "framework-release",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "LangGraph 1.3.1 為效能 patch：避免已 stamp 的 message writes 複製、跨 superstep 維護 message ID 索引，無新功能（1.3.0 已於昨日報導）。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-009",
+      "title": "Ideogram 4.6 Dev open-weights image editing model released",
+      "source": "ideogram",
+      "sourceUrl": "https://ideogram.ai/models/4.6-dev",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "ideogram"
+      ],
+      "section": "C6",
+      "ring": 3,
+      "summary": "Ideogram 釋出 9.3B 開源權重圖片編輯模型：Qwen3-VL-8B-Instruct 編碼（13 層中間狀態接合）、12 步 flow-matching 無 CFG、量化權重單張 24GB GPU 可跑；權重採 Non-Commercial 協議（年營收 <$1M 免費），程式碼 Apache-2.0。Rapidata 多步編輯榜第一名為託管 Precise Edit 模式，官方明說 Dev 版結果會不同。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "huggingface",
+        "explainx-blog"
+      ]
+    },
+    {
+      "id": "sig-010",
+      "title": "Omega: Future AGI open-sources always-on multi-agent framework",
+      "source": "github",
+      "sourceUrl": "https://github.com/future-agi/omega",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "open-source",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Future AGI 今日在 GitHub 公開 Omega（Apache-2.0，TypeScript + Python SDK）：常駐型多 agent 框架，目標驅動、跨 crash 持續運行，宣稱內建 Omega Memory、400 連接器與虛擬 MCP 路由、33 家模型供應商；上線首日 14 stars，效能數字為官方宣稱未獨立驗證。",
+      "relevance": 0.75,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-011",
+      "title": "HKUDS/Game-Anything: agent-native learning games, 5,615 stars in four days",
+      "source": "github",
+      "sourceUrl": "https://github.com/HKUDS/Game-Anything",
+      "publishedDate": "2026-12-06",
+      "dateConfidence": "verified",
+      "category": "open-source",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "HKUDS 開源 Game-Anything：把想學的主題用 AI 變成互動遊戲（AGX 平台），知識嵌進遊戲規則、即時回饋、重玩調策略；12/6 建立四天 5,615 stars、517 forks，MIT 授權。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-012",
+      "title": "rust-blender-mcp: Blender MCP server in Rust with transactional tool calls",
+      "source": "github",
+      "sourceUrl": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "publishedDate": "2026-12-03",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Rust 寫的 Blender MCP server：21 個型別工具（建模/材質/UV/烘焙/動畫/渲染/匯出），batch 最多 200 操作全有全無、每變更一次 undo 附 scene diff、失敗 rollback；Apache-2.0，1,190 stars。同週的 Meshmuse（1,424 stars）走內嵌擴充套件路線，兩條路線同週破千星。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "github-meshmuse"
+      ]
+    },
+    {
+      "id": "sig-013",
+      "title": "GemBridge: remote MCP bridge letting cloud web AIs work on local repos",
+      "source": "github",
+      "sourceUrl": "https://github.com/mingzi206-gh/GemBridge",
+      "publishedDate": "2026-12-06",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "GemBridge 用遠端 MCP（/mcp + OAuth 2.1）與非同步任務閘道，讓 Gemini Web、Claude Web、Meta Muse 直接操作本機 repo：免自備網域、僅兩 Python 依賴、變更前快照與一鍵回滾、可代理既有 stdio MCP server。MIT，313 stars。",
+      "relevance": 0.8,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-014",
+      "title": "mekiki: pre-install typosquat guard for AI agents (MCP + CLI + hook)",
+      "source": "github",
+      "sourceUrl": "https://github.com/sahenjp/mekiki",
+      "publishedDate": "2026-12-04",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "mekiki 在 agent 安裝套件前驗證真實性與安全：hook 偵測 lodahs 類錯拼假包並以 exit 2 阻擋，另有 repo 實數據比較（compare）與 lockfile 審計（audit），不外送程式碼與秘密；Rust、MIT，129 stars。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-015",
+      "title": "Google expands Gemini agent globally for businesses, adds third-party models",
+      "source": "kucoin-news",
+      "sourceUrl": "https://www.kucoin.com/news/flash/google-expands-gemini-ai-agent-for-businesses-globally",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google 12/9 啟動 Gemini Agent 全球分階段推廣：新增團隊 minis、Google Workspace 整合與 Anthropic/OpenAI 第三方模型支援，Google Cloud Identity／Microsoft Entra ID 管理存取；定位從「回答問題」轉向「直接做完工作」。",
+      "relevance": 0.85,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "poniak-times"
+      ]
+    },
+    {
+      "id": "sig-016",
+      "title": "Snowflake Cortex: OpenAI GPT-6.2 Sol and Astra generally available",
+      "source": "snowflake-docs",
+      "sourceUrl": "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-10-openai-gpt-62-sol-astra-ga",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "openai",
+        "snowflake"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Snowflake 於 12/10 宣布 openai-gpt-6.2-sol 與 openai-gpt-6.2-astra 在 AI Functions、Cortex Inference 與 Cortex Agents 正式 GA。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-017",
+      "title": "Tether AI Research releases TranscribePsy2 speech models",
+      "source": "hf-blog",
+      "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Tether AI Research 釋出第二代開放語音辨識 TranscribePsy2：0.6B 版覆蓋 25 種歐洲語言、在 Open ASR Leaderboard 各測試集勝過 NVIDIA Parakeet-TDT-0.6B-v3（官方宣稱），250M-EU-sub 錯誤比上代少四分之一；兩者皆可 GGUF 在手機與 GPU 運行。",
+      "relevance": 0.65,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "unite-ai"
+      ]
+    },
+    {
+      "id": "sig-018",
+      "title": "StartupBlink: Taiwan named 'The Machine Room of Global AI'",
+      "source": "cna",
+      "sourceUrl": "https://cna.com.tw/news/afe/202612100193.aspx",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "StartupBlink 12/9 發布 AI 專題報告，稱台灣為「全球 AI 的機房」：約 2/3 先進晶片產能與約 90% AI 伺服器組裝在台，34 萬+ 工程師；國發會表示將以 AI 新十大建設與創新雨林生態系政策推進，定位從硬體重鎮轉向 AI 應用創新樞紐。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "ndc-press-release"
+      ]
+    },
+    {
+      "id": "sig-019",
+      "title": "TSMC November revenue jumps 63.5% YoY on AI chip demand",
+      "source": "cnbc",
+      "sourceUrl": "https://cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "tsmc"
+      ],
+      "section": "",
+      "ring": 2,
+      "summary": "台積電 11 月營收 NT$561.91B（約 $17B），年增 63.5%、月減 4.3%；前 11 月營收年增 45.3% 至 NT$5,047.52B。台灣 11 月出口年增 44.8% 至 $92.73B，AI 相關需求為主要動能。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "tsmc-official"
+      ]
+    },
+    {
+      "id": "sig-020",
+      "title": "EU AI Act enforcement takes shape: Digital Omnibus prohibitions apply from Dec 2",
+      "source": "jdsupra",
+      "sourceUrl": "https://www.jdsupra.com/legalnews/the-ai-act-s-enforcement-architecture-8260471/",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Digital Omnibus（Regulation (EU) 2026/1744）新增兩項禁止規定自 12/2 起適用，AI Act 執法架構逐步成形；首批執法決定顯示資料保護機關以既有法律讀入 AI Act 執法。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "mitratech",
+        "lexology"
+      ]
+    },
+    {
+      "id": "sig-021",
+      "title": "Anthropic launches async tools for Messages API and Managed Agents",
+      "source": "opentools",
+      "sourceUrl": "https://opentools.ai/news/claude-async-tools-managed-agents-permission-policies-pause-guide",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Anthropic 12/9 推出 async tools（Messages API 與 Managed Agents beta）：慢速工具呼叫非阻塞執行，agent 可在工具等待期間繼續工作，並附權限政策與 agent 暫停開關。單一主來源待官方文件複核。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "fresh-weights"
+      ]
+    },
+    {
+      "id": "sig-022",
+      "title": "Weight Space Labs introduces Theta, a foundation model trained on neural network weights",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [],
+      "section": "",
+      "ring": 4,
+      "summary": "瑞士新創 Weight Space Labs 發布 Theta：以 50,000 個神經網路權重為訓練資料的「權重基礎模型」，可壓縮網路權重並重建，HF 與 GitHub 已釋出三個 Theta 模型與範例程式。",
+      "relevance": 0.6,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "weightspacelabs"
+      ]
+    },
+    {
+      "id": "sig-023",
+      "title": "NVIDIA Nemotron 4 family spotlighted for enterprise agents",
+      "source": "nvidia-forums",
+      "sourceUrl": "https://forums.developer.nvidia.com/t/nemotron-4-persistent-memory-sparse-attention-for-focus-a-component-catalog-for-the-whole-picture/391643",
+      "publishedDate": "2026-12-09",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "nvidia"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "NVIDIA 在 GTC 資訊中揭露 Nemotron 4 家族（12/1 公告）：Super 層定位長時間運行的 coding 與知識工作 agent，搭配 persistent memory 與稀疏注意力；9 日有企業 agent 部署報導跟進。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "securitybrief",
+        "hpcwire"
+      ]
+    },
+    {
+      "id": "sig-024",
+      "title": "Smartpress launches MCP server and connectors for AI assistants",
+      "source": "advfn",
+      "sourceUrl": "https://uk.advfn.com/stock-market/share-news/Smartpress-Launches-MCP-Server-Connectors-for-AI/99878492",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [],
+      "section": "",
+      "ring": 4,
+      "summary": "美國商業印刷商 Smartpress.com 12/10 發布 MCP server 與連接器，讓 AI 助手接入其印刷服務。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-025",
+      "title": "Introhive adds workflow tools to its MCP server for Copilot and Claude",
+      "source": "ai-brief",
+      "sourceUrl": "https://dailyaibrief.com/news/introhive-mcp-server-workflow-tools-SkcoFZo4",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [],
+      "section": "",
+      "ring": 4,
+      "summary": "Introhive 的 MCP server 新增 workflow 工具，已連接 Microsoft Copilot 與 Anthropic Claude。",
+      "relevance": 0.6,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "title": "Black Forest Labs acquires Swiss robotics startup Mimic for a nine-figure sum",
+      "source": "wired",
+      "sourceUrl": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "acquisition",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "德國 AI 開發商 Black Forest Labs 以九位數金額收購瑞士機器人新創 Mimic，成立 Black Forest Labs Robotics 部門。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techmeme",
+        "opentrends"
+      ],
+      "id": "sig-026"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "source": "the-verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "The Verge 報導 Anthropic 阻擋 Claude 用於可能破解加密的網路安全研究；單一主來源，待官方確認。",
+      "relevance": 0.65,
+      "crossValidated": false,
+      "crossValidationSources": [],
+      "id": "sig-027"
+    },
+    {
+      "title": "South Korea to build AI-based cybersecurity model under new national strategy",
+      "source": "yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261210004751315",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "韓國總統府國家安保室公布國家資安戰略：開發 AI 自動化威脅偵測/分析/回應系統與國家級資安 AI 模型，總統李在明指示對十大國家戰略技術領域設施進行資安檢查。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "korean-vibe"
+      ],
+      "id": "sig-028"
+    },
+    {
+      "title": "Meta launches Muse personal AI agent in the UAE with regional partners",
+      "source": "the-national",
+      "sourceUrl": "https://thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae",
+      "publishedDate": "2026-12-10",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 3,
+      "summary": "Meta 在 UAE 上線 Muse 個人 AI agent：可跨應用代辦訂菜、叫車、退費等任務，由 Muse Spark 驅動，合作夥伴含 Bayut、Careem、Carrefour、Noon 等區域品牌，長任務可離線持續並在需要核准時回來請示。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": [],
+      "id": "sig-029"
+    }
+  ]
+}

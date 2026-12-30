@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T20:10:00Z",
+  "routineId": "J",
+  "signalCount": 16,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Google introduces Gemini Helium: $1.50/$7.50 per 1M tokens, 1M context, rolling out in API, AI Studio and Gemini app",
+      "source": "google-blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google 發佈 Gemini Helium，主打高用量與平行 subagent 場景：預設思考設定下與 Gemini Hydrogen 同分、輸出 token 少 40% 以上；定價每百萬 token 輸入 $1.50、輸出 $7.50，context 1M。Artificial Analysis Intelligence Index v5.1 在 xhigh 得 55 分（Hydrogen 為 50）。今天起進 Gemini API、AI Studio、Antigravity 與 Gemini app。性能數字為 Google 自報。",
+      "relevance": 0.95,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-002",
+      "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video in ChatGPT and the API",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 發佈語音模型 GPT-Live-1.2，原生支援全雙工影片：ChatGPT 能同時聽、說、看（鏡頭或螢幕分享），並同步進 API。OpenAI 自報在 5 項影片 benchmark 中 4 項高於或持平其他模型、5 項語音 benchmark 中 4 項最高。",
+      "relevance": 0.88,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-003",
+      "title": "Mistral 5 Nano and Flash: open-weight models claim 2 of top 5 open spots on Artificial Analysis index",
+      "source": "mistral-news",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "publishedDate": "2026-12-17",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "mistral"
+      ],
+      "section": "A2",
+      "ring": 1,
+      "summary": "Mistral 發佈 Mistral 5 系列的 Nano 與 Flash 兩個開放權重模型。官方稱兩者在 Artificial Analysis Intelligence Index 的開放權重榜占前五中的兩席，Flash 比 Mistral Large 4 高 45 個百分點、勝過 DeepSeek 與 Kimi 最新模型；並主打可在自家基礎設施跑資安防禦。數字為 Mistral 自報。",
+      "relevance": 0.9,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-004",
+      "title": "Morgan Stanley works with Claude: reconciliation agent in production, Opus 5.5 agents across fund administration",
+      "source": "claude-com",
+      "sourceUrl": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 公布 Morgan Stanley 案例：不到五個月做出以 Claude Sonnet 4.6 為底的對帳 agent，上線首月處理 18,000 筆差異（breaks），並計畫換成 Opus 5.5。Morgan Stanley Fund Services（服務 350+ 避險基金客戶、近 $1 兆受管資產）也把 Opus 5.5 agent 放進每日對帳、NAV、投資人服務、財報與稅務流程。屬廠商自述的客戶案例。",
+      "relevance": 0.82,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-005",
+      "title": "JPMorgan rolls out 25+ specialised AI agents to nearly 11,000 wealth advisors",
+      "source": "cnbc",
+      "sourceUrl": "https://cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "publishedDate": "2026-12-17",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "據 CNBC 報導，JPMorgan 向 10,893 位財富顧問（管理 $5.01 兆客戶資產）上線一個含 25 個以上專責 agent 的平台，涵蓋授信承作、投資組合分析、信託與稅務；由一個 AI 協調器依任務挑 agent 與模型（難題用前沿模型、簡單題用輕量模型）。JPMorgan 官方稿未見，以 CNBC 訪談 Private Bank AI 主管 Mo Khalifa 為準。",
+      "relevance": 0.8,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-006",
+      "title": "ServiceNow patches critical unauthenticated sandbox escape in AI Platform (CVE-2026-138442, CVSS 9.3)",
+      "source": "cve-org",
+      "sourceUrl": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+      "publishedDate": "2026-12-17",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "servicenow"
+      ],
+      "section": "D10",
+      "ring": 2,
+      "summary": "ServiceNow 於 12/17 修補 AI Platform 的未驗證沙箱逃逸漏洞 CVE-2026-138442（CVSS v4 9.3），可讓未登入者繞過腳本沙箱執行任意程式碼；同批另有兩個漏洞。CVE 紀錄稱修補前偵測到「有限度利用」，但 ServiceNow 自家公告 KB3241765 稱未發現惡意利用證據，兩份說法不一致。託管實例已修，自管客戶需更新。",
+      "relevance": 0.88,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "thehackernews"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Box and Anthropic expand partnership: Box plugin for Claude adds MCP file uploads and industry skills",
+      "source": "box-blog",
+      "sourceUrl": "https://blog.box.com/box-and-anthropic-expand-partnership-power-secure-agentic-work-across-enterprise-content",
+      "publishedDate": "2026-12-17",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Box 與 Anthropic 擴大合作：Box plugin for Claude 採用 Anthropic 新的 MCP File Uploads，讓 Claude agent 在既有 Box 權限下讀取、編輯、存回試算表與簡報等複雜檔案，並新增金融服務與生命科學的 skills。Box 稱此做法可省 context window 與 token。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "siliconangle",
+        "techzine"
+      ]
+    },
+    {
+      "id": "sig-008",
+      "title": "Microsoft Agent Framework python-1.29.0: loop budgets and signals, ag-ui and Claude package breaking changes",
+      "source": "github-microsoft-agent-framework",
+      "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "unverified",
+      "category": "framework-release",
+      "companies": [
+        "microsoft"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Microsoft Agent Framework Python 1.29.0 為 AgentLoopMiddleware 加上 token、成本與時間預算與 loop signals，MCP 工具與 prompt telemetry 帶上 MCP server 身分。破壞性變更：ag-ui 不再在 ACTIVITY_SNAPSHOT 放 executor 輸入與完成資料；Claude 套件預設逐字送 prompt，且需 Claude Agent SDK 0.2.158 以上。release 頁面本身沒標日期，日期取自彙整站。",
+      "relevance": 0.68,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-009",
+      "title": "Ellipsis Health raises $70M Series B led by CVS Health Ventures and Salesforce for Sage AI care manager",
+      "source": "businesswire",
+      "sourceUrl": "https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care",
+      "publishedDate": "2026-12-17",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [
+        "salesforce"
+      ],
+      "section": "A1",
+      "ring": 3,
+      "summary": "醫療語音 AI 公司 Ellipsis Health 完成 $70M B 輪，由 CVS Health Ventures 與 Salesforce 共同領投，Khosla Ventures 等跟投。資金用於擴張 AI 照護管理員 Sage（客戶含 CVS Health、Duke Health），公司稱過去 12 個月成長八倍；估值未公開。",
+      "relevance": 0.6,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "fiercehealthcare",
+        "siliconangle"
+      ]
+    },
+    {
+      "id": "sig-010",
+      "title": "South Korea to pilot AI-agent shopping and payment services and open an 'AI Agent Open Lab' in 2027",
+      "source": "yonhap",
+      "sourceUrl": "https://yna.co.kr/view/AKR20261218058500017",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "韓國科技部與 NIA 在 12/18 的「Agentic AI Connect 2026」公布明年政策：與金融業者、電商與 AI 安全業者實證 AI agent 代購與代付服務，驗證項目含 agent 身分確認、使用者授權委託與意圖驗證、交易追蹤；並設「AI Agent Open Lab」，提供企業診斷 agent 風險的顧問與沙箱。TTA 預計明年上半年開始企業諮詢，下半年分階段開沙箱與支援中心。",
+      "relevance": 0.76,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "zdnet-korea",
+        "newsis"
+      ]
+    },
+    {
+      "id": "sig-011",
+      "title": "India to summon Meta over WhatsApp ban on rival general-purpose AI assistants after Muse launch",
+      "source": "hindustan-times",
+      "sourceUrl": "https://hindustantimes.com/business/govt-to-summon-meta-over-whatsapp-restrictions-on-rival-ai-assistants-amid-muse-launch-101797610359409.html",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "印度資訊科技部長 Vaishnaw 12/18 表示將找 Meta 說明為何禁止第三方通用 AI 助理使用 WhatsApp Business API（12/14 起停用 Instinct 等），而 Meta 自家 agent Muse 兩天前剛在印度上線。報導指英國、以色列、義大利、巴西等地監管機關已對同一政策採取行動。各報導皆源自 PTI 通訊稿，未算獨立交叉驗證。",
+      "relevance": 0.78,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-012",
+      "title": "Schumer: AI guardrails will be top priority for new Democratic-controlled Congress",
+      "source": "channelnewsasia",
+      "sourceUrl": "https://channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據路透社（CNA 轉載），即將出任參議院多數黨領袖的 Schumer 12/18 表示，AI 護欄是明年 1 月起新國會的最高優先事項，各委員會主席已在研議前六個月內推動的立法。美國立法方向預期從前一屆偏重發展轉向管制。",
+      "relevance": 0.62,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-013",
+      "title": "LINE Thailand plans AI agent service by mid-2027 inside group chats, eyes 1-2 acquisitions",
+      "source": "bangkok-post",
+      "sourceUrl": "https://bangkokpost.com/business/general/3374375/line-to-introduce-ai-agents-revive-startup-investment",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 4,
+      "summary": "LINE 泰國表示將在 2027 年中推出 AI agent 服務（放進聊天室，協助約時間與群組事務），同時重啟新創投資計畫，目標 2027 年完成 1 至 2 筆投資或併購，鎖定 B2B 工具。LINE 泰國用戶逾 5,600 萬。",
+      "relevance": 0.52,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "bangkokbiznews"
+      ]
+    },
+    {
+      "id": "sig-014",
+      "title": "Anthropic launches Claude Conjectures: open catalog of biology hypotheses found by Claude, up to $100M in grants, VIA-align open-sourced",
+      "source": "anthropic-blog",
+      "sourceUrl": "https://www.anthropic.com/conjectures",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 公開 Claude Conjectures：由 Claude 以「genome gazing」（餵入最多 64,000 個鹼基的原始 DNA、不靠專用軟體）等方法找出的生物學假說目錄，並提供最高 $1 億美元補助給科學家驗證；同時開源蛋白質結構比對演算法 VIA-align。頁面未標日期，日期取自參考源當日報導。這些假說尚未經獨立驗證。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "theverge"
+      ]
+    },
+    {
+      "id": "sig-015",
+      "title": "Thinking Machines Lab releases Inkling Interaction, a full-duplex real-time voice, video and screen model",
+      "source": "thinkingmachines-news",
+      "sourceUrl": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "unverified",
+      "category": "model-release",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Thinking Machines Lab 推出 Inkling Interaction（約 410B 總參數、11.6B 活躍），為全雙工即時語音／影片／螢幕互動模型，可在對話同時分出平行串流跑 agent 任務再合併。Playground 目前僅美國 18 歲以上免費，每日最多 15 場、每場 6 分鐘。頁面未標日期，日期取自參考源當日報導。",
+      "relevance": 0.75,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-016",
+      "title": "Google to require permission for AI agents and autonomous browsers on its ad platforms from January 2027 (The Decoder)",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
+      "publishedDate": "2026-12-18",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "據 The Decoder 報導，Google Ad Manager 團隊更新 Platform Program Policies 的「禁止行為」，2027 年 1 月起 AI agent 與自動化瀏覽器未經許可不得存取其廣告平台（含讀取與修改帳戶、廣告活動），改走官方 API。尚未在 Google 公開說明頁確認新條文，單一媒體來源。",
+      "relevance": 0.66,
+      "crossValidated": false,
+      "crossValidationSources": []
+    }
+  ]
+}

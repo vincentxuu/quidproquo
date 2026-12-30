@@ -26,7 +26,7 @@ glossary:
     context: "L3 uses it as one criterion for choosing which neurons to prune."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-pruning-granularity-criteria)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-pruning-granularity-criteria)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -37,6 +37,11 @@ Official materials covered here:
 - Lecture 3 Pruning and Sparsity (Part I): [slides](https://www.dropbox.com/scl/fi/6qspcmk8qayy7mft737gh/Lec03-Pruning-I.pdf?rlkey=9jpifc92be0sitiknpbhn9ggf&st=lml94lam&dl=0) (74 pages), [video](https://www.youtube.com/watch?v=EjsB0WgIfUM)
 
 All page numbers are PDF page numbers.
+
+```youtube
+url: https://www.youtube.com/watch?v=EjsB0WgIfUM
+title: EfficientML.ai Lecture 3 - Pruning and Sparsity Part I (MIT 6.5940, Fall 2024)
+```
 
 ## Why start with pruning
 
@@ -197,11 +202,6 @@ Open the [Fall 2024 Lab 1](https://colab.research.google.com/drive/1Fagq3JQBzCiz
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=EjsB0WgIfUM
-title: EfficientML.ai Lecture 3 - Pruning and Sparsity Part I (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 3 - Pruning and Sparsity Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=EjsB0WgIfUM)
 

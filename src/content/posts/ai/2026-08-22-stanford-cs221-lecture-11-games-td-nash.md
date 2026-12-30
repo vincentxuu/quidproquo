@@ -13,13 +13,18 @@ description: "逐講讀 Stanford CS221 Autumn 2025 Lecture 11：官方 agenda、
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-11-games-td-nash-en)
+> :globe: [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-11-games-td-nash-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **Stanford CS221, Autumn 2025, Lecture 11**，2025-10-27 由 Percy Liang 主講。課程版本與作業以[官方網站](https://stanford-cs221.github.io/autumn2025/)為準，本講主要材料是 [td_learning and simultaneous_games](https://stanford-cs221.github.io/autumn2025-lectures/?trace=td_learning)。下面只沿著兩份 source 的教學順序整理，不把其他講次或常識硬塞進來。
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。因此本文不替這些部分補上不存在的數據或結論。
+
+```youtube
+url: https://www.youtube.com/watch?v=9CKRoKFdS5Y
+title: Stanford CS221 | Autumn 2025 | Lecture 11: Games II
+```
 
 ## 這一講的路線
 
@@ -189,11 +194,6 @@ source 用三個 payoff 圖示例子對照：zero-sum Morra 的 Nash equilibrium
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 11 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 11 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=9CKRoKFdS5Y
-title: Stanford CS221 | Autumn 2025 | Lecture 11: Games II
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 11: Games II](https://www.youtube.com/watch?v=9CKRoKFdS5Y)
 

@@ -25,7 +25,7 @@ glossary:
     context: "講義第 38–47 頁用它串起對話規劃與 web agent 的 model-based planning。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-adl2025-language-agents-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-adl2025-language-agents-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -40,6 +40,16 @@ glossary:
 這一堂沒有對應作業，講義與影片都公開，沒有額外缺口，系列整體的存取分級是 A2。它要回答的問題是：**大家都在講 agent，它到底是什麼？推理、記憶、規劃、多代理各自解決什麼？**
 
 讀完這一堂要能做四件事：說出 agent 的定義，以及 language agent 的「內部行動」是什麼；用 observation、thought、action 寫出一段 ReAct 式的過程；說明短期記憶與長期記憶各放什麼、檢索長期記憶時要看哪三件事；比較三種規劃方式的代價。標成「本文自編」的例子不是課堂內容。
+
+```youtube
+url: https://www.youtube.com/watch?v=R0YBJve0NoI
+title: ADL 11.1: Language Agents Introduction（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=UO527XuWEzg
+title: ADL 11.2: Reasoning（YouTube）
+```
 
 ## Agent 是什麼，language agent 又多了什麼
 
@@ -221,16 +231,6 @@ Action：打開櫃子
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=R0YBJve0NoI
-title: ADL 11.1: Language Agents Introduction（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=UO527XuWEzg
-title: ADL 11.2: Reasoning（YouTube）
-```
 
 原始影片：[ADL 11.1: Language Agents Introduction（YouTube）](https://www.youtube.com/watch?v=R0YBJve0NoI)、[ADL 11.2: Reasoning（YouTube）](https://www.youtube.com/watch?v=UO527XuWEzg)、[ADL 11.3: Memory（YouTube）](https://www.youtube.com/watch?v=nAcLNc-H5Sc)、[ADL 11.4: Planning（YouTube）](https://www.youtube.com/watch?v=ny7qcF1BzaA)、[ADL 11.5: Multi-Agent Systems（YouTube）](https://www.youtube.com/watch?v=0b8NdMfZ8Fs)
 

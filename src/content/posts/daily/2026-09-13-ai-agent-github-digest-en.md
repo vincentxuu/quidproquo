@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-13"
 date: 2026-09-13
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, mcp, developer-tools, agent-security]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 29
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-13-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending projects share a direction: agents aren't just "helping you write code" anymore — they're starting to handle real work that requires autonomous decisions. worktrunk solves the infrastructure problem of running multiple agents in parallel, DeskcommCRM lets an agent run customer relationships directly, CloddsBot uses the x402 protocol to let agents pay each other without a human approving every transaction, and pentagi has an agent plan and execute its own penetration tests. The boundary of autonomy is pushing from "writing code" toward "spending money" and "taking action."
 
 ## Trending Repos
 
-### max-sixty/worktrunk ⭐ 7,140 (+137)
+### max-sixty/worktrunk ★ 7,140 (+137)
 
 [GitHub](https://github.com/max-sixty/worktrunk)　·　Rust　·　MIT OR Apache-2.0
 
@@ -28,7 +31,7 @@ Today's trending projects share a direction: agents aren't just "helping you wri
 
 ---
 
-### melgarafael/DeskcommCRM ⭐ 1,707 (+505)
+### melgarafael/DeskcommCRM ★ 1,707 (+505)
 
 [GitHub](https://github.com/melgarafael/DeskcommCRM)　·　TypeScript　·　MIT
 
@@ -39,7 +42,7 @@ Today's trending projects share a direction: agents aren't just "helping you wri
 
 ---
 
-### alsk1992/CloddsBot ⭐ 2,411 (+377)
+### alsk1992/CloddsBot ★ 2,411 (+377)
 
 [GitHub](https://github.com/alsk1992/CloddsBot)　·　TypeScript　·　MIT
 
@@ -50,7 +53,7 @@ Today's trending projects share a direction: agents aren't just "helping you wri
 
 ---
 
-### vxcontrol/pentagi ⭐ 23,286 (+193)
+### vxcontrol/pentagi ★ 23,286 (+193)
 
 [GitHub](https://github.com/vxcontrol/pentagi)　·　Go　·　Custom license (includes an EULA)
 

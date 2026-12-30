@@ -30,7 +30,7 @@ glossary:
     context: "Hooper's Beta lists sidepulls, gastons and wide moves that bend the wrist sideways as common mechanisms in climbers."
 ---
 
-> 🌏 [中文版](/posts/climbing/2026-10-18-finger-injuries-other)
+> :globe: [中文版](/posts/climbing/2026-10-18-finger-injuries-other)
 
 The previous post, [Finger Pulley Injuries](/posts/climbing/2026-10-18-finger-pulley-injury-en), covered what to do after a pop. Plenty of finger pain comes without a pop: a knuckle that is puffy every morning, one finger that stings on every small crimp, or a deep ache in the palm since that one-finger pocket.
 
@@ -73,7 +73,7 @@ Persistent swelling after a minor pulley rupture can also be long-term tenosynov
 
 ## 2. Capsulitis: swollen in the morning, better after climbing
 
-[Schöffl and colleagues' 2025 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11788292/) followed 50 climbers with 69 joints affected by capsulitis. The most common site was the **proximal interphalangeal joint of the middle finger** (the PIP, the first knuckle of the finger); overall, more than 80% were PIP joints. Most patients described morning stiffness and swelling, reduced range of motion and pain, which often improves after activity.
+[Schöffl and colleagues' 2025 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11788292/) followed 50 climbers with 69 joints affected by capsulitis. The most common site was the **proximal interphalangeal joint of the middle finger** (the PIP, the middle joint of the finger); overall, more than 80% were PIP joints. Most patients described morning stiffness and swelling, reduced range of motion and pain, which often improves after activity.
 
 That "it stops hurting once I'm climbing" pattern makes it easy to ignore. The study's definition was swelling, pain and tenderness with effusion for more than 6 weeks, after excluding pulley and collateral ligament injuries, so diagnosis still needs an exam and ultrasound.
 

@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Visual Studio 與 SSMS 的 Copilot 多一個點就能改自己設定——CVE-2026-103572"
 date: 2026-10-15
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection, privilege-escalation]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 53
 ---
 
-> 🌏 [English version](/posts/daily/2026-10-15-security-visual-studio-copilot-trailing-dot-rce-en)
+> :globe: [English version](/posts/daily/2026-10-15-security-visual-studio-copilot-trailing-dot-rce-en)
 
 ## 事件概述
 

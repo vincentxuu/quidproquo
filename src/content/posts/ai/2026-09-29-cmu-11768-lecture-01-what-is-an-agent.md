@@ -33,13 +33,18 @@ glossary:
     context: "本講開場的刪信事故，就是壓縮時弄丟了「先問我再動手」這條指示。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-lecture-01-what-is-an-agent-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-lecture-01-what-is-an-agent-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 [CMU 11-768 AI Agents](https://www.cmu-agents.com/) 的第一講（2026-08-25，[錄影](https://www.youtube.com/watch?v=UwfjzyLnvMg)、[投影片](https://www.cmu-agents.com/slides/lecture-01-agents.pdf)）分成兩半。前半由 Daniel Fried 把 agent 拆到最小：一個語言模型，加上一個會執行工具的迴圈。後半由 Graham Neubig 問下一個問題：迴圈寫出來不難，要怎麼讓它真的做得好？他的答案是一張「六種能力 × 兩條路」的地圖，整門課的課表就是照這張地圖排的。
 
 這篇照課堂順序走：開場的成功與失敗案例、agent 的定義、從語言模型走到 agent 的三步、六種能力、訓練與 harness 的取捨、agent 系統的五個組成，最後是這門課的學習目標。課程形式、評分和作業細節放在[系列總覽](/posts/ai/2026-09-29-cmu-11768-course-overview)。
+
+```youtube
+url: https://www.youtube.com/watch?v=UwfjzyLnvMg
+title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
+```
 
 ## 開場：agent 已經能做大事，也會闖大禍
 
@@ -281,11 +286,6 @@ Neubig 接著強調：agent 比你在其他機器學習課碰過的東西都複�
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 1 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=UwfjzyLnvMg
-title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
-```
 
 原始影片：[CMU AI Agents 2026: 1. What are Agents and How Do They Work?](https://www.youtube.com/watch?v=UwfjzyLnvMg)
 

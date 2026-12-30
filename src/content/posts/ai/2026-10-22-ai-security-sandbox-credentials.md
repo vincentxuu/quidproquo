@@ -8,13 +8,16 @@ lang: zh-TW
 description: "實跑 macOS 檔案與網路拒絕探測，並區分環境繼承、API 能力與完整隔離。"
 tldr: "用作業系統限制實測合成檔案與網路，再獨立檢查短效、限資源的授權；程式內允許清單不是 OS 沙盒，通訊方式也不會限制程序能力。"
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 15
+additionalSeries:
+  - name: "沙箱系列"
+    order: 22
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-sandbox-credentials-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-sandbox-credentials-en)
 
 工單工具的參數政策寫得再好，若它執行的 Python 程式可以讀整個家目錄、連任意網址，甚至繼承部署管理金鑰，一個工具漏洞就可能越過原本的工單邊界。
 

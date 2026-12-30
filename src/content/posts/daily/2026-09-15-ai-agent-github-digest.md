@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-15"
 date: 2026-09-15
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, developer-tools, mcp, agent-governance]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 31
 ---
 
+> :globe: [English version](/posts/daily/2026-09-15-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天上榜的五個專案沒有一個在比「agent 更聰明」，比的都是「一大群 agent 怎麼被管好」：OpenBot 管的是 agent 能不能做某個動作，teamai-cli 管的是 agent 手上該有哪些 skill 和規則，agent-launcher 管的是該用哪個 CLI 開哪個 agent，AgentVerse-OS 管的是 agent 該在哪個隔離工作區裡跑，YourDesk 則是反過來把「agent 能碰到的範圍」擴大到一整台遠端桌面。coding agent 生態走到現在，新的基礎建設不是模型本身，是圍著模型長出來的治理層。
 
 ## Trending Repos
 
-### CopilotKit/OpenBot ⭐ 4,881
+### CopilotKit/OpenBot ★ 4,881
 
 [GitHub](https://github.com/CopilotKit/OpenBot)　·　TypeScript　·　MIT
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### Tencent/teamai-cli ⭐ 4,508
+### Tencent/teamai-cli ★ 4,508
 
 [GitHub](https://github.com/Tencent/teamai-cli)　·　TypeScript　·　自訂授權（非 OSI 開源）
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### VaderChen/YourDesk ⭐ 226
+### VaderChen/YourDesk ★ 226
 
 [GitHub](https://github.com/VaderChen/YourDesk)　·　Go　·　自訂授權（非 OSI 開源）
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### agent-launch/agent-launcher ⭐ 130
+### agent-launch/agent-launcher ★ 130
 
 [GitHub](https://github.com/agent-launch/agent-launcher)　·　TypeScript　·　MIT
 
@@ -61,7 +64,7 @@ series:
 
 ---
 
-### agentverse-os/AgentVerse-OS ⭐ 160
+### agentverse-os/AgentVerse-OS ★ 160
 
 [GitHub](https://github.com/agentverse-os/AgentVerse-OS)　·　Rust　·　Apache-2.0
 

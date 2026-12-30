@@ -28,7 +28,7 @@ glossary:
     context: "L8 投影片第 26–29 頁，出自 ProxylessNAS。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-nas-hardware-aware-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-nas-hardware-aware-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -38,6 +38,11 @@ glossary:
 - 錄影 [EfficientML.ai Lecture 8 - Neural Architecture Search Part II](https://www.youtube.com/watch?v=5ty12mNV4Sg)
 
 存取等級沿用[課程地圖](/posts/learning/2026-08-21-global-ai-cs-course-map)的分級：Fall 2024 是 **A3 足以自學**。**Fall 2026 對照**：截至 2026-09-30，[Fall 2026 課程頁](https://hanlab.mit.edu/courses/2026-fall-65940)只放出 L1–L6，第 8 講的投影片與錄影還是空連結，所以本篇只用 Fall 2024。
+
+```youtube
+url: https://www.youtube.com/watch?v=5ty12mNV4Sg
+title: EfficientML.ai Lecture 8 - Neural Architecture Search Part II (MIT 6.5940, Fall 2024)
+```
 
 ## 上一篇留下的問題：搜尋空間與策略有了，每個候選怎麼打分？
 
@@ -180,11 +185,6 @@ OFA 的訓練順序是「先大後小」，逐步打開四個可變維度：
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=5ty12mNV4Sg
-title: EfficientML.ai Lecture 8 - Neural Architecture Search Part II (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 8 - Neural Architecture Search Part II (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=5ty12mNV4Sg)
 

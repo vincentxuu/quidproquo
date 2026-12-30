@@ -5,7 +5,7 @@ category: ai
 type: deep-dive
 tags: [ai-agent, reasoning, test-time-compute, llm, cost-optimization]
 lang: zh-TW
-tldr: "資源受限下的 agent 決策是 bounded rationality 的復活：Rational Metareasoning 用 VOC 獎勵省 20–37% token、BATS 證明沒有 budget awareness 加預算也沒用、FrugalGPT cascade 最高省 98% 成本、Speculative Actions 降 20% 延遲。三約束最後收斂成一條 Pareto 曲線，主線是「從人手調旋鈕走向模型自己做資源理性決策」。"
+tldr: "資源受限下的 agent 決策是 bounded rationality 的復活：Rational Metareasoning 用 VOC 獎勵省 20–37% token、BATS 證明沒有 budget awareness 加預算也沒用、FrugalGPT cascade 在單一資料集上追平 GPT-4 時省 98% 成本、Speculative Actions 降 20% 延遲。三約束最後收斂成一條 Pareto 曲線，主線是「從人手調旋鈕走向模型自己做資源理性決策」。"
 description: "從 metareasoning、compute-optimal scaling 到 budget-aware planning，整理 LLM agent 在 token、tool call、latency 三重約束下做最優決策的理論框架與工程手法：BATS、FrugalGPT、RouteLLM、Speculative Actions、Probe&Prefill。"
 draft: false
 ---
@@ -42,7 +42,7 @@ Anthropic 在 [Effective context engineering for AI agents](https://www.anthropi
 
 ## 工程層二：tool-call 經濟學與 router / cascade
 
-**模型級聯（cascade）的邏輯是「先便宜後貴，夠好就停」**。開山之作 FrugalGPT（arXiv:2305.05176）把 LLM 從便宜到貴排成 cascade，依序查詢直到回答夠可靠才停——**匹配 GPT-4 表現的同時最高省 98% 成本**。RouteLLM（arXiv:2406.18665）則用偏好資料學一個 router，把 query 分派到強模型或弱模型。Anthropic 在 [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) 的對應 pattern 也是 routing：簡單問題給 Haiku，困難問題給 Sonnet / Opus。
+**模型級聯（cascade）的邏輯是「先便宜後貴，夠好就停」**。開山之作 FrugalGPT（arXiv:2305.05176）把 LLM 從便宜到貴排成 cascade，依序查詢直到回答夠可靠才停——**追平最佳單一模型時最高省 98% 成本**——但 98% 只出現在 HEADLINES（金價新聞分類）一個資料集，另外兩個資料集是 73.3% 與 59.2%，而且用的是 2023 年 3 月的價格（細節見 [FrugalGPT：98% 只在一個資料集](/posts/ai/2026-12-17-llm-auto-model-cascade)）。RouteLLM（arXiv:2406.18665）則用偏好資料學一個 router，把 query 分派到強模型或弱模型。Anthropic 在 [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) 的對應 pattern 也是 routing：簡單問題給 Haiku，困難問題給 Sonnet / Opus。
 
 **減少冗餘 tool call** 有個反直覺的發現：「LLM Agents Already Know When to Call Tools」（arXiv:2605.09252）證明**「該不該呼叫工具」可以從模型生成前的 hidden state 線性解碼出來，AUROC 0.89–0.96**——比模型自己「講出來的推理」還準。意思是模型其實已經知道何時該叫工具，只是生成時沒照做。據此提出的 Probe&Prefill（輕量線性 probe + prefill 引導語）**減少 48% tool call、準確率僅掉 1.7%**，對照最佳 baseline 同準確率下只省 6%。
 
@@ -85,6 +85,10 @@ token 與 tool call 同屬「成本」，可以折進同一個錢的維度；lat
 適用邊界也要誠實：這套 budget-aware / 多 agent / test-time compute 的機制，適合開放式、難度高、可驗證、子任務可並行的任務（coding、deep research、web 搜尋）。簡單任務不適合——Anthropic 明說「多數情況下，優化單次 LLM call + retrieval + in-context examples 就夠了」，複雜度只在確實改善結果時才加。未解的坑：VOC 很難準確估計（停太早 vs 想太久）、信心校準不可靠會讓 cascade 的閘門誤判、並行會製造冗餘 tool call。
 
 「最優」從來不是一個點，而是一條 Pareto 曲線。從 2024 年 Snell 的 compute-optimal、到 2025 年 BATS 的統一成本指標、再到 2026 年 Anthropic 把 thinking budget 收進 adaptive thinking 由模型自決——三年的主線就是：**從人手調旋鈕，走向模型自己做資源理性決策**。
+
+## 更新紀錄
+
+- 2026-12-21：FrugalGPT「最高省 98%」補上成立條件（只在 HEADLINES 一個資料集，另兩個為 73.3%、59.2%，2023-03 價格），依論文 Table 3 重新核對；其他段落未改動、未重新查證。
 
 ## 參考資料
 

@@ -21,7 +21,7 @@ glossary:
     context: "TODO6 in HW2 scores the eval set with it, and requires generating each full answer with the generator."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-pytorch-hw2-arithmetic)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-pytorch-hw2-arithmetic)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -33,6 +33,16 @@ The post draws on two sets of material in the [IKMLab course repo](https://githu
 - **Assignment 2**: the [folder](https://github.com/IKMLab/NTHU_Natural_Language_Processing/tree/main/2025/Assignments/Assignment2) holds the handout [NLP_HW2_arithmetic.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment2/NLP_HW2_arithmetic.pdf), the starter [main.ipynb](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment2/main.ipynb), `arithmetic_train.csv`, and `arithmetic_eval.csv`. There is also a [walkthrough video](https://youtu.be/nFQCFaRs0kE) titled "Week 5 Thu. - Assignment 2"; the [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md) lists HW2 in the W5 row.
 
 Access level is **A3**: the handout, starter code, and full data are public. Solutions and grading scripts are on NTU COOL. Fall 2026 has not released HW2 yet, so everything here is the 2025 version.
+
+```youtube
+url: https://www.youtube.com/watch?v=INIrdjLVMEU
+title: Fall 2025 W4 Tue TA session recording
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=nFQCFaRs0kE
+title: 2025 HW2 walkthrough video
+```
 
 ## The TA session: a toolbox for the assignment
 
@@ -135,16 +145,6 @@ The handout asks for results as text rather than only images, to make grading ea
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=INIrdjLVMEU
-title: Fall 2025 W4 Tue TA session recording
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=nFQCFaRs0kE
-title: 2025 HW2 walkthrough video
-```
 
 Original videos: [Fall 2025 W4 Tue TA session recording](https://www.youtube.com/watch?v=INIrdjLVMEU)、[2025 HW2 walkthrough video](https://www.youtube.com/watch?v=nFQCFaRs0kE)
 

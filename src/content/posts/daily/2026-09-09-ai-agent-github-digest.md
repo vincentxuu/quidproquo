@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-09"
 date: 2026-09-09
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, mcp, agent-verification, agent-platform]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 25
 ---
 
+> :globe: [English version](/posts/daily/2026-09-09-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天的主軸是「可信任」——reverify 不靠叫模型更謹慎，而是用外部確定性工具攔截 AI 的錯誤宣稱；bankmcp 把銀行資料存取權限鎖在唯讀、自架的邊界內；headcount 則是把「skill 太多不知道該裝哪個」的問題，用部門邊界解決。三個專案分屬不同層次，但都在回答同一件事：agent 能力越強，越需要把「它說的是不是真的」「它能碰到什麼」「它現在該用哪個工具」這幾件事釘死。
 
 ## Trending Repos
 
-### 2akouwu/reverify ⭐ 1,036
+### 2akouwu/reverify ★ 1,036
 
 [GitHub](https://github.com/2akouwu/reverify)　·　Python　·　MIT
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### useagenthq/useagent ⭐ 283
+### useagenthq/useagent ★ 283
 
 [GitHub](https://github.com/useagenthq/useagent)　·　TypeScript　·　AGPL-3.0
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### noskillish/bankmcp ⭐ 151
+### noskillish/bankmcp ★ 151
 
 [GitHub](https://github.com/noskillish/bankmcp)　·　TypeScript　·　MIT
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### cbrock84/headcount ⭐ 1,323
+### cbrock84/headcount ★ 1,323
 
 [GitHub](https://github.com/cbrock84/headcount)　·　Markdown　·　MIT
 

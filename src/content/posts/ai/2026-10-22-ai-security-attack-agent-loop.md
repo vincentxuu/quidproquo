@@ -8,13 +8,13 @@ lang: zh-TW
 description: "實跑依 HTTP 回應分支的有限測試迴圈，檢查規劃、執行、驗證與停止條件。"
 tldr: "用有步數、目標與逾時限制的 HTTP 測試迴圈，理解規劃器、執行器與驗證器如何交接，以及何時停止。"
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 8
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-attack-agent-loop-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-attack-agent-loop-en)
 
 把模型接上 HTTP 工具後，它可以自己選下一步，但也可能一直重試同一個失敗請求、換到另一個網域，或在輸出裡宣布已經成功。真正需要設計的是：一次觀察如何改變下一個動作，以及誰有權讓它停下來。
 

@@ -30,7 +30,7 @@ glossary:
     context: "The last section of the lecture: it gives the student dense guidance exactly where it tends to go wrong."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-11-advanced-rl)
+> :globe: [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-11-advanced-rl)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -41,6 +41,11 @@ glossary:
 In Lecture 9, Fried used a number-guessing game to derive REINFORCE, baselines, and GRPO, and explicitly deferred three things to this one: importance ratios, clipping, and the reference-model KL term. (Lecture 10 in between was a guest lecture on deep research agents, unrelated to RL.) The roadmap slide places this lecture in the middle. RL basics covered "rewards → advantages → policy gradients." This lecture takes on four things — **useful feedback, less waiting, stable updates, and reliable rewards** — plus learning from a teacher. The next lecture (Lecture 12, by TA Apurva Gandhi) covers memory, parallelism, and execution at scale.
 
 The lecture packs in more than five algorithms, plus reward hacking and distillation. My approach: the algorithms go into one comparison table, reward hacking gets its own section, and distillation sits in a collapsible block.
+
+```youtube
+url: https://www.youtube.com/watch?v=jKx7_fOZRzg
+title: CMU AI Agents 2026: 11. Advanced RL Algorithms
+```
 
 ## The example: fixing a retry-config bug
 
@@ -359,11 +364,6 @@ Further reading on this site (other angles on the same algorithms; not a substit
 ## Course video sources
 
 Checked the public recording of CMU 11-768 Fall 2026 Lecture 11; it is published on instructor Graham Neubig's channel, and the title and lecture number match this course. The text is still based on the slides and has not been checked against the recording's content.
-
-```youtube
-url: https://www.youtube.com/watch?v=jKx7_fOZRzg
-title: CMU AI Agents 2026: 11. Advanced RL Algorithms
-```
 
 Original video: [CMU AI Agents 2026: 11. Advanced RL Algorithms](https://www.youtube.com/watch?v=jKx7_fOZRzg)
 

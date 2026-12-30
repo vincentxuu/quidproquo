@@ -8,13 +8,13 @@ lang: en
 description: "Use a two-tenant ticket service and a runnable Python example to distinguish identity, tenancy, ownership, and backend authorization, then test ID substitution and forged identity fields."
 tldr: "The backend derives the acting identity from trusted authentication, then checks the requested action against the resource. Test an explicit same-tenant, owner-only policy with allowed and denied reads."
 difficulty: 入門
-draft: true
+draft: false
 series:
   name: "AI Security in Practice"
   order: 1
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-22-ai-security-identity-and-authorization)
+> :globe: [中文版](/posts/ai/2026-10-22-ai-security-identity-and-authorization)
 
 You build a ticket assistant for a company. A user signs in and asks, “What is happening with N-1?” The model calls a reading tool, the backend finds the ticket, and its contents reach the model for an answer.
 

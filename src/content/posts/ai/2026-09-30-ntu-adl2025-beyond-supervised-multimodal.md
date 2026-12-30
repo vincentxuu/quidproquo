@@ -26,7 +26,7 @@ glossary:
     context: "ADL Beyond Supervised Learning 講義第 60–70 頁；CLIP 把它用在圖片與文字之間。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-adl2025-beyond-supervised-multimodal-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-adl2025-beyond-supervised-multimodal-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -50,6 +50,26 @@ glossary:
 標成「本文自編」的例子不是課堂內容。
 
 讀完要能做五件事：用潛在因子的說法解釋無標註的資料為什麼有用；說出 auto-encoder 與 VAE 的差別，以及 VAE 為什麼能生成；說明 dual learning 需要什麼樣的任務、回饋從哪裡來；分清楚自我預測與對比學習，並算出 triplet loss；解釋 CLIP 怎麼做到不另外訓練就能分類影像。
+
+```youtube
+url: https://www.youtube.com/watch?v=j5XknQ4MGw0
+title: ADL 14.1: Beyond Supervised Learning
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=I3by1PGKBMM
+title: ADL 14.3: Variational Auto-Encoder (VAE)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=5CJW10uSj80
+title: ADL 14.5: Self-Supervised Learning
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=Q0-8988uEiU
+title: ADL 14.7: Multimodality
+```
 
 ## 為什麼沒有標註的資料也有用
 
@@ -390,26 +410,6 @@ Model-as-a-server。多一個負責監聽、判斷何時該說話的模型，判
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=j5XknQ4MGw0
-title: ADL 14.1: Beyond Supervised Learning
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=I3by1PGKBMM
-title: ADL 14.3: Variational Auto-Encoder (VAE)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=5CJW10uSj80
-title: ADL 14.5: Self-Supervised Learning
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=Q0-8988uEiU
-title: ADL 14.7: Multimodality
-```
 
 原始影片：[14.1 Beyond Supervised Learning](https://www.youtube.com/watch?v=j5XknQ4MGw0)、[14.2 Auto-Encoder](https://www.youtube.com/watch?v=rQyhxK-fDyI)、[14.3 Variational Auto-Encoder (VAE)](https://www.youtube.com/watch?v=I3by1PGKBMM)、[14.4 Dual Learning](https://www.youtube.com/watch?v=zDe-RNd38bQ)、[14.5 Self-Supervised Learning](https://www.youtube.com/watch?v=5CJW10uSj80)、[14.6 CLIP & DALL·E 2](https://www.youtube.com/watch?v=-UpU_dfq_IU)、[14.7 Multimodality](https://www.youtube.com/watch?v=Q0-8988uEiU)
 

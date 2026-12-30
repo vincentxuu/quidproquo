@@ -8,13 +8,13 @@ lang: en
 description: "Choose a local fixture, CTF instance, self-hosted cloud copy, or authorized system based on your experiment. Record versions, initial state, and outcome criteria with an offline checker."
 tldr: "Use a resettable copy to examine application logic, preserve cloud conditions to examine deployment boundaries, and follow the agreed scope for real systems. Keep the question and outcome criteria when changing environments, and record what changed."
 difficulty: 入門
-draft: true
+draft: false
 series:
   name: "AI Security in Practice"
   order: 3
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-22-ai-security-experiment-environments)
+> :globe: [中文版](/posts/ai/2026-10-22-ai-security-experiment-environments)
 
 You have tested ticket access on your own computer. Before asking AI to help find vulnerabilities, should you move to the cloud, choose a CTF challenge, or test a system your organization has authorized?
 

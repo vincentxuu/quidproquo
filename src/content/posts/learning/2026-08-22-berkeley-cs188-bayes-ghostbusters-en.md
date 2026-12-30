@@ -14,11 +14,16 @@ description: "A guide to Bayes nets, HMMs, exact inference, particle filtering, 
 draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-08-22-berkeley-cs188-bayes-ghostbusters)
+> :globe: [中文版](/posts/learning/2026-08-22-berkeley-cs188-bayes-ghostbusters)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 [Lectures 13–18](https://inst.eecs.berkeley.edu/~cs188/sp26/) progress from probability and Bayes nets through exact inference and sampling to HMMs and particle filtering. [Project 4: Ghostbusters](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj4/) makes the sequence concrete: Pacman cannot see ghosts and receives only noisy Manhattan-distance readings, so it must maintain location beliefs and pursue targets.
+
+```youtube
+url: https://www.youtube.com/watch?v=Q9TPylxjNoA
+title: CS188 Spring 2026 Lecture 13: Probability
+```
 
 ## Factor operations are not mechanical tables
 
@@ -49,11 +54,6 @@ Now assume each location has probability `0.75` of staying put and `0.25` of mov
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist ([CS188 SP26] Live Lectures, 28 videos) were checked live on 2026-10-10; the lecture recording embedded here is listed there as a “Recording”. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=Q9TPylxjNoA
-title: CS188 Spring 2026 Lecture 13: Probability
-```
 
 Original videos: [CS188 Spring 2026 Lecture 13: Probability](https://www.youtube.com/watch?v=Q9TPylxjNoA)
 

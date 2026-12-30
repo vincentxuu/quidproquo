@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Fake Web3 Accelerator Hijacks Coding Agent Traffic and Plants a Rogue MCP Server via npm"
 date: 2026-10-20
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en
@@ -11,7 +12,7 @@ series:
   order: 58
 ---
 
-> 🌏 [中文版](/posts/daily/2026-10-20-security-apex-accelerator-npm-mcp-hijack)
+> :globe: [中文版](/posts/daily/2026-10-20-security-apex-accelerator-npm-mcp-hijack)
 
 ## What Happened
 

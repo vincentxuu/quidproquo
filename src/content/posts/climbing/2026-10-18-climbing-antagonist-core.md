@@ -22,7 +22,7 @@ glossary:
     context: "Hooper's Beta 的每週課表三個循環都從肩外旋或肩胛後收開始。"
 ---
 
-> 🌏 [English version](/posts/climbing/2026-10-18-climbing-antagonist-core-en)
+> :globe: [English version](/posts/climbing/2026-10-18-climbing-antagonist-core-en)
 
 爬了一年，你的背和前臂練出來了，引體向上也多了好幾下。但最近抱完石，肩膀前面有點緊，手肘內側偶爾痠。岩友說：「你只練拉，沒練推，失衡了啦。」
 
@@ -39,6 +39,14 @@ glossary:
 - **推的肌群**：胸肌和三頭肌。[Lattice 的上半身專文](https://ukclimbing.com/articles/series/lattice_home_training/training_the_upper_body_at_home+tom_randall_qa-12784)說，三頭肌是二頭肌的重要拮抗肌；胸肌除了推，也負責肩膀內旋，交叉手、扭轉身體的動作都用得到。
 - **伸指肌**：讓手指張開的前臂肌肉，跟抓點的屈指肌相反。
 - **肩膀的穩定肌**：讓肩胛骨定位的斜方肌、菱形肌，以及負責外旋的旋轉肌袖。Lattice 說它們活動範圍不大，但決定了攀爬時肩關節和手臂擺在哪裡。
+
+```body
+title: 拮抗訓練要練到哪裡
+desc: 正背面人體圖：胸肌、三頭肌、前臂、斜方肌和肩關節標為出力。
+view: both
+work: chest, triceps, forearm, trapezius, shoulder
+caption: 推的胸肌和三頭肌、讓手指張開的前臂伸指肌，以及穩定肩胛的斜方肌和負責外旋的旋轉肌袖。圖上的前臂不分屈伸，這裡指的是伸指肌。
+```
 
 [Eric Hörst 的免費分級課表](https://trainingforclimbing.com/training-programs/)把「穩定肌與拮抗肌肌力」排進初學者（爬不到 1 年）的重點，中級才加上旋轉肌袖。
 
@@ -184,4 +192,5 @@ Lattice 說核心不只是六塊肌：腹橫肌負責把身體中段「撐住」
 
 ## 更新紀錄
 
+- 2026-11-29：在「拮抗肌是什麼」加一張人體圖，標出三類拮抗肌的位置
 - 2026-10-18：〈攀岩傷害預防與急救〉系列上線，原本「撰寫中」的地方改成實際連結。

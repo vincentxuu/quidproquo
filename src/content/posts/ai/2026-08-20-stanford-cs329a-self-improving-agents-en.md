@@ -16,7 +16,7 @@ description: "An Autumn 2025 course overview linking nine recorded sessions, thr
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-20-stanford-cs329a-self-improving-agents)
+> :globe: [中文版](/posts/ai/2026-08-20-stanford-cs329a-self-improving-agents)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -25,6 +25,22 @@ draft: false
 It teaches a gap — and then, in its final lecture, says plainly how much of that gap current methods actually close.
 
 This is the course overview: the central argument, the reading groups, and a route into the individual guides below. The main series follows Autumn 2025. The Winter 2025 guest talks later in this article are historical supplements, not replacements for missing Autumn 2025 sessions.
+
+```youtube
+url: https://www.youtube.com/watch?v=6YnLB0XbTnI
+title: Stanford CS329A Self-Improving AI Agents | Part 1 | Course Overview
+captions: en
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=-Ggc37xLj_Y
+title: Stanford CS329A Self-Improving AI Agents | Part 2 | Test-Time Compute Scaling
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=yVnmHSAy3ck
+title: Stanford CS329A Self-Improving AI Agents | Part 6 | Train Time Scaling/Scaling RL
+```
 
 ## Read the series by syllabus session
 
@@ -256,24 +272,8 @@ The 2026-10-11 source update verifies the nine-video-to-syllabus mapping and the
 
 Video Part 1 provides the course positioning used in this overview; its concepts are taught separately in the session 1 guide linked above. The learning route uses syllabus session numbers, not video Part numbers.
 
-```youtube
-url: https://www.youtube.com/watch?v=6YnLB0XbTnI
-title: Stanford CS329A Self-Improving AI Agents | Part 1 | Course Overview
-captions: en
-```
-
 
 The videos below come from the public CS329A Autumn 2025 recordings on Stanford Online; on 2026-10-10 the video pages for Parts 2, 6 and 9 were confirmed to exist with titles matching the lectures (Part 9 is a text link only).
-
-```youtube
-url: https://www.youtube.com/watch?v=-Ggc37xLj_Y
-title: Stanford CS329A Self-Improving AI Agents | Part 2 | Test-Time Compute Scaling
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=yVnmHSAy3ck
-title: Stanford CS329A Self-Improving AI Agents | Part 6 | Train Time Scaling/Scaling RL
-```
 
 Original videos: [Stanford CS329A Self-Improving AI Agents | Part 2 | Test-Time Compute Scaling](https://www.youtube.com/watch?v=-Ggc37xLj_Y), [Stanford CS329A Self-Improving AI Agents | Part 6 | Train Time Scaling/Scaling RL](https://www.youtube.com/watch?v=yVnmHSAy3ck), [Session 20 / Part 9: Future Research Areas](https://www.youtube.com/watch?v=AyO6wyu4DEg)
 

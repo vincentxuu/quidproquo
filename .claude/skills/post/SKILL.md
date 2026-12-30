@@ -1,6 +1,6 @@
 ---
 name: post
-description: Convert a conversation, notes, or experience into a structured Markdown post under a category directory in src/content/posts/ on quidproquo.cc. Use when user says 寫成文章 / 記錄一下 / 寫成介紹文 / 寫成深入介紹 / write post / deep dive, or asks for a new model-family introduction, or pastes notes/transcripts and asks to publish. Do NOT use to edit an already-existing post — use the `post-update` skill instead.
+description: Turn notes, a conversation, or experience into a new bilingual post in src/content/posts/. Use when user says 寫成文章 / 記錄一下 / 寫成介紹文 / 寫成深入介紹 / write post / deep dive, asks for a new model-family introduction, or pastes notes/transcripts to publish. Not for editing an existing post — use post-update.
 ---
 
 # post skill
@@ -20,6 +20,7 @@ description: Convert a conversation, notes, or experience into a structured Mark
 | 「寫成文章」「記錄一下」「write post」 | `templates/tech-post.md` | 踩坑 / 問題解決 |
 | 「寫成介紹文」「寫成深入介紹」「deep dive」 | `templates/tech-deep-dive.md` | 工具 / 技術 / 架構介紹 |
 | 「模型家族介紹」「新增模型家族」 | `templates/model-family.md` | 家族主篇（先讀專用規格） |
+| 「岩場介紹」「寫一個岩場」 | `templates/crag-guide.md`（英文 `crag-guide-en.md`） | 單一岩場／岩區導覽（先讀專用規格） |
 | 其他分類 | `templates/general-post.md` | 自由結構 |
 
 ## 支援的分類
@@ -53,7 +54,7 @@ description: Convert a conversation, notes, or experience into a structured Mark
 
 1. **先有規劃表再寫第一篇。** 新系列先跑 `series-curriculum-design`，把規劃表存成 `.work/series-plans/<series-slug>.md`，使用者確認後寫上 `使用者確認：YYYY-MM-DD`。`check:series-plan` 會擋沒有規劃表的新系列。
 2. **入口是入門，不是事件。** order 0（或 1）是總覽：這個領域是什麼、整個流程長什麼樣、系列每篇在流程的哪裡、讀完能做到什麼。單篇事件文、查證文、新聞評論不能事後改標成第 0 篇；要收進系列就放到能看懂它的位置（通常是附錄）。
-3. **先寫總覽＋第 1 篇給使用者看，再往下寫。** 沒有人即時看的工作（雲端 session、routine、背景 agent）每批最多 2 篇，交出後停下等回覆，不接著寫下一批。
+3. **先寫總覽＋第 1 篇給使用者看，再往下寫。** 沒有人即時看的工作（雲端 session、routine、背景 agent）每批最多 2 篇，交出後停下等回覆，不接著寫下一批。給使用者看的這批先停在本機，使用者對內容核准後才 push；什麼回覆算核准、確認行怎麼寫，照 `user-approval` skill。
 4. **每篇都要三份審稿。** commit 前 `.work/reviews/<文章 slug>.md`（檔名去掉 `-en`，中英共用）要有 `## post-verify`、`## post-review`、`## post-polish` 三節，各記結論與修了什麼。只跑查證不算審稿：post-verify 只管句子對不對，不管讀不讀得懂、該寫的寫了沒。`check:series-plan` 會擋受管系列中缺紀錄的文章。
 
 本站踩過：「從零開始的資安獵人」從一篇查證文事後升格成第 0 篇，接著兩天內每批四篇寫完 12 篇。13 份 post-verify 報告都寫了「教學品質交 post-review／post-polish」，一次都沒執行；使用者讀到時整個系列要重寫（2026-10-14）。
@@ -69,7 +70,11 @@ description: Convert a conversation, notes, or experience into a structured Mark
 
 課程總覽、單堂／跨堂、作業、週次文章，動筆前直接讀 `references/course-guide-contract.md`，把範圍卡存到 `.work/`。按文章角色對齊學習目標、正文例子與自我檢查；中文完整標題採「主題｜課程 第 N 堂」，英文用 Lecture N，不從 series.order 推原課堂次。教學重寫完成前依規格列正文證據，無例子／無判準則修正文，不靠 verify 綠宣稱教學完成。
 
-岩場／岩區導覽（〈日本岩場〉〈義大利岩場〉這類單篇與總覽）動筆前讀 `references/crag-guide-contract.md`：固定 H2、依程度分級路線表、`scripts/climbing-grade-convert.mjs --check` 換算、封閉類事實的一手來源要求。
+書籍導讀（導讀一本書或書中一章，含閱讀地圖類系列）動筆前讀 `references/book-guide-contract.md`：每篇先把事件或論點本身講完，再談作者寫法與後來的修正；規劃用語（L1、order、回扣）、抽象標籤與固定標籤 H2 不進正文；交稿前做只給正文的冷讀。
+
+岩場／岩區導覽（〈日本岩場〉〈義大利岩場〉這類單篇與總覽）動筆前讀 `references/crag-guide-contract.md`，單篇用 `templates/crag-guide.md`、英文版用 `templates/crag-guide-en.md`（以仁壽峰中英兩篇為範本）：固定 H2、依程度分級路線表、`scripts/climbing-grade-convert.mjs --check` 換算、封閉類事實的一手來源要求。
+
+攀岩器材與保護系統文章（繩子、確保器、鉤環、吊帶、頭盔、岩楔／cam、固定點、bolt、確保、檢查汰換）預設補實測影片：先找 HowNOT2 與 Hard Is Easy，每篇 3–5 支嵌在對應段落、文末加頻道介紹。研究前先定日期門檻（評測、影片、價格預設只收 2024 年以後）、先用 `scripts/yt-candidates.mjs` 掃頻道清單再用關鍵字補漏；挑片、查證、雜訊排除、限制寫法與標準稿見 `references/climbing-gear-videos.md`。
 
 ### 1b. 多來源導讀與英文練習
 
@@ -85,7 +90,7 @@ Podcast 採「原音＋逐字稿練習」：提供官方音訊入口、經核對
 
 未核實原音文字時，練習區標待補，不能從中文反譯冒充英文原話；未確認全文轉載授權時，連回官方全文，不重新散布整集逐字稿或完整翻譯。只有文字的來源提供閱讀／表達練習，不標為原音 shadowing。
 
-**課程影片狀態**：課程導讀文章開頭一律有「影片狀態」行。判定「已附影片」或「沒有錄影」都要即時查原始來源（播放清單、講師頻道），並在 `scripts/config/course-videos.json` 登錄 video ID 或 `null` 加 `checkedAt`；`pnpm verify` 的 `check:course-videos` 對所有課程系列強制一致（嵌入、狀態、中英、查核日期）。細節見 `post-update` skill「課程影片狀態」。播放器放哪裡、導言怎麼交代片長、各節的時間連結與自我檢查，見 `references/course-guide-contract.md`「影片與正文的搭配」。
+**課程影片狀態**：課程導讀文章開頭一律有「影片狀態」行。判定「已附影片」或「沒有錄影」都要即時查原始來源（播放清單、講師頻道），並在 `scripts/config/course-videos.json` 登錄 video ID 或 `null` 加 `checkedAt`；`pnpm verify` 的 `check:course-videos` 對所有課程系列強制一致（嵌入、狀態、中英、查核日期）。沒附影片的文章，「課程影片來源」的查核日期寫 `{{course-check}}`，日期由 `scripts/config/course-video-checks.json` 的課程登錄提供。細節見 `post-update` skill「課程影片狀態」。播放器放哪裡、導言怎麼交代片長、各節的時間連結與自我檢查，見 `references/course-guide-contract.md`「影片與正文的搭配」。
 
 ### 2. 體裁閘門（1500 字以上必過）
 
@@ -94,7 +99,11 @@ Podcast 採「原音＋逐字稿練習」：提供官方音訊入口、經核對
 - **對象**：前三段要讓沒接觸過的人知道它是什麼
 - **主脊**：按判決／按部件／按時間／按論證——選一個
 - **動作**：每個建議都要能寫出一句今晚就能做的動作
-- **圖解**（不限字數，短文也要想）：有多步驟流程、分支決策、元件關係、定位比較、層級或時間順序的內容，規劃 1–3 張圖，不要全部塞成文字段落。**先跑 `../diagram/SKILL.md` 選圖型**（架構、流程、循序、狀態機、時間軸、泳道、象限、分層、韋恩、金字塔、樹狀、巢狀、循環、前後對照、比較矩陣），圖型要配合內容，不要每篇都是同一種方框箭頭圖。逐步請求流程可用 `flow-diagram`（`references/writing-guide.md#逐步動畫流程圖flow-diagram`），節點很多的依賴圖可用 mermaid（`references/writing-guide.md#mermaid只留給大型依賴圖`）
+- **圖解**（不限字數，短文也要想）：有多步驟流程、分支決策、元件關係、定位比較、層級或時間順序的內容，規劃 1–3 張圖，不要全部塞成文字段落。每張圖先寫六欄 **visual brief**：①讀者要回答什麼 ②目標（被點開／記住／看懂）③核心一句話 ④資料與出處 ⑤路由與形式 ⑥參考與驗收。接著讀 `../infographic-design/SKILL.md` 核心判斷與 `references/form-chooser.md` 第 0–2 節，照下面三題路由：
+  - **技術結構 → `diagram`**：主體是架構、部署、流程、循序、狀態機、資料流、依賴、時間軸、泳道、象限、分層、韋恩、金字塔、樹狀、巢狀、循環、前後對照、比較矩陣這類「誰連誰、什麼順序」的圖；讀 `../diagram/SKILL.md` 選圖型，圖型要配合內容，不要每篇都是同一種方框箭頭圖。
+  - **查值／看名次／一句結論 → 不畫圖**：用表格、大數字或一句話，不要硬加圖。
+  - **其他視覺 → `infographic-design`**：比較、占比、機率、地圖、概念隱喻、主視覺、插畫、視覺故事，走 `../infographic-design/SKILL.md` 的獨立 SVG／HTML／插畫或重點圖流程；**不要塞進 `diagram` 的框線圖**。
+  逐步請求流程可用 `flow-diagram`（`references/writing-guide.md#逐步動畫流程圖flow-diagram`），節點很多的依賴圖可用 mermaid（`references/writing-guide.md#mermaid只留給大型依賴圖`）
 - **影片**：來源是 YouTube 影片時，用 `youtube` fence 嵌入（格式見 `references/writing-guide.md#影片嵌入youtube`），中英版各一次
 
 寫的當下遵守：每個主張最多一個數字、引述只在原話比轉述更有力時用、但書不堆疊、不替來源加上它沒有的主張。
@@ -108,8 +117,9 @@ Podcast 採「原音＋逐字稿練習」：提供官方音訊入口、經核對
 | 路徑 | `YYYY-MM-DD-<slug>.md` | `YYYY-MM-DD-<slug>-en.md` |
 | `lang` | `zh-TW` | `en` |
 | `title` / `tldr` / `description` | 中文 | 自然英文（不是機翻） |
-| 跨語言連結 | `> 🌏 [English version](/posts/<category>/YYYY-MM-DD-<slug>-en)` | `> 🌏 [中文版](/posts/<category>/YYYY-MM-DD-<slug>)` |
+| 跨語言連結 | `> :globe: [English version](/posts/<category>/YYYY-MM-DD-<slug>-en)` | `> :globe: [中文版](/posts/<category>/YYYY-MM-DD-<slug>)` |
 | 其餘 frontmatter | 相同 | 相同；系列顯示名稱依已登錄的語言名，模型家族按專用規格 |
+| `tldr` 注意 | 前端不會把 frontmatter 當 markdown 渲染，請用純文字，不要寫 `**`、`[]()` 等語法；建議 1–2 句話，只講最核心的一個重點 | 同上 |
 
 英文版規則：
 - code block 不動（只翻中文註解）
@@ -184,4 +194,4 @@ git commit -m "post(<category>): <title summary>"
 - 寫作風格：`references/writing-guide.md`
 - frontmatter schema：`references/frontmatter-schema.md`
 - 反合理化清單：`references/anti-shortcuts.md`
-- 模板：`templates/tech-post.md`、`templates/tech-deep-dive.md`、`templates/general-post.md`
+- 模板：`templates/tech-post.md`、`templates/tech-deep-dive.md`、`templates/general-post.md`、`templates/crag-guide.md`、`templates/crag-guide-en.md`

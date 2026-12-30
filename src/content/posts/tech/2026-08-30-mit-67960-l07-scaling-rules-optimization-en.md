@@ -19,13 +19,18 @@ series:
   order: 12
 ---
 
-> 🌏 [中文版](/posts/tech/2026-08-30-mit-67960-l07-scaling-rules-optimization)
+> :globe: [中文版](/posts/tech/2026-08-30-mit-67960-l07-scaling-rules-optimization)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Source version**: based on **MIT 6.7960 Fall 2024 OCW**. Videos, slides, and assignments are public at [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/). This lecture is taught by **Jeremy Bernstein**; the required reading is his note *Steepest Descent*.
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=VcGPE4s_oNw
+title: MIT 6.7960 Fall 2024 — Lec 07. Scaling Rules for Optimization
+```
 
 ## Why devote a whole lecture to "scaling rules for optimization"
 
@@ -103,11 +108,6 @@ The most direct engineering lesson: the next time you scale from 100M to 10B par
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=VcGPE4s_oNw
-title: MIT 6.7960 Fall 2024 — Lec 07. Scaling Rules for Optimization
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 07. Scaling Rules for Optimization](https://www.youtube.com/watch?v=VcGPE4s_oNw)
 

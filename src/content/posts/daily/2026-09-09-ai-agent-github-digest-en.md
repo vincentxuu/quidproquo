@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-09"
 date: 2026-09-09
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, mcp, agent-verification, agent-platform]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 25
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-09-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's throughline is trust — reverify doesn't ask the model to be more careful, it hands the checking to a deterministic tool outside the model; bankmcp locks bank data access behind a read-only, self-hosted boundary; headcount solves "too many skills, which one do I install" with department boundaries instead. Three different layers, one same question: the more capable agents get, the more you need to pin down what's actually true, what they can touch, and which tool they should reach for right now.
 
 ## Trending Repos
 
-### 2akouwu/reverify ⭐ 1,036
+### 2akouwu/reverify ★ 1,036
 
 [GitHub](https://github.com/2akouwu/reverify)　·　Python　·　MIT
 
@@ -28,7 +31,7 @@ Today's throughline is trust — reverify doesn't ask the model to be more caref
 
 ---
 
-### useagenthq/useagent ⭐ 283
+### useagenthq/useagent ★ 283
 
 [GitHub](https://github.com/useagenthq/useagent)　·　TypeScript　·　AGPL-3.0
 
@@ -39,7 +42,7 @@ Today's throughline is trust — reverify doesn't ask the model to be more caref
 
 ---
 
-### noskillish/bankmcp ⭐ 151
+### noskillish/bankmcp ★ 151
 
 [GitHub](https://github.com/noskillish/bankmcp)　·　TypeScript　·　MIT
 
@@ -50,7 +53,7 @@ Today's throughline is trust — reverify doesn't ask the model to be more caref
 
 ---
 
-### cbrock84/headcount ⭐ 1,323
+### cbrock84/headcount ★ 1,323
 
 [GitHub](https://github.com/cbrock84/headcount)　·　Markdown　·　MIT
 

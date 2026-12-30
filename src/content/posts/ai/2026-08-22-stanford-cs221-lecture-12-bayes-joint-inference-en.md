@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-12-bayes-joint-inference)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-12-bayes-joint-inference)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article covers **Stanford CS221, Autumn 2025, Lecture 12**, taught by Percy Liang on 2025-10-29. The [official course site](https://stanford-cs221.github.io/autumn2025/) fixes the offering and assignments; the primary artifact is [bayes](https://stanford-cs221.github.io/autumn2025-lectures/?trace=bayes).
 
 > Material gap: Official lecture material and video are public; Canvas interactions, assignment solutions, and hidden tests are unavailable.
+
+```youtube
+url: https://www.youtube.com/watch?v=ec2rCf4iIqU
+title: Stanford CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I
+```
 
 ## TL;DR: what this lecture actually builds
 
@@ -296,11 +301,6 @@ Autoregressive language models connect the same factorization to token sequences
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 12, the same term and lecture number this article follows. It matches item 12 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=ec2rCf4iIqU
-title: Stanford CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 12: Bayesian Networks I](https://www.youtube.com/watch?v=ec2rCf4iIqU)
 

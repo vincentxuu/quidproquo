@@ -8,13 +8,13 @@ lang: "zh-TW"
 description: "用同一工單漏洞比較租戶修補、owner 修補與全部拒絕，建立攻擊、功能、掃描與目標版本四層驗收。"
 tldr: "修補要同時擋住越權、保留正常功能，並在實際目標重跑。告警消失和本機副本通過，各自只能證明其中一部分。"
 difficulty: "進階"
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 18
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-patch-verification-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-patch-verification-en)
 
 AI 替 F-17 補上租戶檢查，跨公司的測試失敗了，看起來修好了。可是 Alice 讀 Bob 的 N-2 仍成功。另一個建議更乾脆：全部回 403。漏洞確實不能利用，客服也不能工作了。
 

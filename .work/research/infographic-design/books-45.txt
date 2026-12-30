@@ -1,0 +1,45 @@
+6|Cleveland《The Elements of Graphing Data》
+8|Bertin《圖形符號學》
+9|Munzner《Visualization Analysis and Design》
+10|Ware《Information Visualization: Perception for Design》
+14|Few《Show Me the Numbers》
+16|Cairo《How Charts Lie》
+17|Cairo《The Functional Art》
+18|Cairo《The Truthful Art》
+20|Tufte《The Visual Display of Quantitative Information》
+21|Tufte《Envisioning Information》
+22|Knaflic《Storytelling with Data》
+25|Minto《金字塔原理》
+28|Tufte《Beautiful Evidence》
+29|Reynolds《簡報禪》與 Duarte《slide:ology》
+33|Huff《How to Lie with Statistics》（別讓統計數字騙了你）
+34|Wong《WSJ Guide to Information Graphics》與 Few 的批評
+35|Alan Smith《How Charts Work》
+36|Schwabish《Better Data Visualizations》（資料視覺化圖表全書）
+38|Kosslyn《Graph Design for the Eye and Mind》
+43|Monmonier《How to Lie with Maps》
+45|Spiegelhalter《The Art of Statistics》與《The Art of Uncertainty》
+47|Gigerenzer《Risk Savvy》（機率陷阱）
+51|Christiansen《Building Science Graphics》
+53|Tversky《Mind in Motion》
+54|Meirelles《Design for Information》
+55|Lima《Visual Complexity》與《The Book of Trees》
+56|Roam《The Back of the Napkin》
+58|Tufte《Visual Explanations》
+61|Neurath 與 Isotype（含 IZOSTAT、民國統計圖）
+65|McCandless《Information is Beautiful》與它受到的批評
+66|Lupi & Posavec《Dear Data》與資料人文主義
+67|Bremer & Wu《Data Sketches》
+70|D'Ignazio & Klein《Data Feminism》
+74|Wurman《Information Anxiety》（資訊焦慮）
+76|McCloud《Understanding Comics》
+82|Mayer《Multimedia Learning》
+84|佐藤雅彦《新しい分かり方》
+86|Rosling《Factfulness》（真確）
+90|Lupton《Thinking with Type》（圖解字型思考指南）與 Bringhurst
+92|柯志杰、蘇煒翔《字型散步 Next》
+93|日本図解書：木村博之與櫻田潤
+95|RE:LAB《人人都能上手的資訊圖表設計術》
+99|Kirk《Data Visualisation: A Handbook for Data Driven Design》
+105|Yau《Visualize This》2 版
+109|Wilke《Fundamentals of Data Visualization》

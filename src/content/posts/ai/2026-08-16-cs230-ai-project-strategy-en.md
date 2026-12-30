@@ -13,7 +13,7 @@ description: "A full read-through of Stanford CS230 (Autumn 2025) Lecture 6: a s
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-16-cs230-ai-project-strategy)
+> :globe: [中文版](/posts/ai/2026-08-16-cs230-ai-project-strategy)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -24,6 +24,11 @@ This post covers **[Lecture 6: AI Project Strategy](https://www.youtube.com/watc
 **One warning first**: the [official syllabus](https://cs230.stanford.edu/syllabus/) entry for Lecture 6 lists "career advice / paper reading / healthcare AI guest" with 2024 slides — **that's stale.** The class actually recorded is AI Project Strategy, and the first sentence is "continue our discussion on AI project strategy." Careers is Lecture 9.
 
 The lecture uses two examples: the first half is **trigger-word detection for a voice-controlled lamp** (a single end-to-end model), the second is an **AI deep researcher** (a multi-component pipeline). That second half is the most directly portable content in the whole series for LLM applications.
+
+```youtube
+url: https://www.youtube.com/watch?v=s6JVGzABKho
+title: Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy
+```
 
 ## Why teach this
 
@@ -57,9 +62,9 @@ Then:
 
 **How to do a literature search** (concrete enough to copy directly):
 
-❌ The wrong way: read paper one to 100%, then read paper two to 100%.
+✗ The wrong way: read paper one to 100%, then read paper two to 100%.
 
-✅ His way: a few searches to pull up a pile of resources → **skim all of them** → notice citations while skimming and follow them → find the one that actually matters (it might be the seventh) → **only then invest in reading it properly.**
+✓ His way: a few searches to pull up a pile of resources → **skim all of them** → notice citations while skimming and follow them → find the one that actually matters (it might be the seventh) → **only then invest in reading it properly.**
 
 > "The number of resources you actually finish is very small, but you spend a lot of time **bouncing around** building rough understanding of a wider set of papers."
 
@@ -124,7 +129,7 @@ Concretely here: TTS can generate an enormous training set, but the cost is — 
 
 **Sound adds** — add two waveforms directly and it sounds like the phrase spoken over that background noise. So: background noise (abundant online, **check the license terms**) + a few clean recordings of "Robert turn on" → add → a lot of positives.
 
-**⚠️ But there's a trap here, the most elegant insight in the lecture:**
+**:warning: But there's a trap here, the most elegant insight in the lecture:**
 
 > "If you do exactly what I just described, you **won't get a Robert-turn-on detector, you'll get a voice activity detector.** Because there's a lot of background noise, and the only time anyone speaks they're saying 'Robert turn on' — so the model only has to decide **whether someone is talking**, which is far easier than actually recognizing the phrase."
 
@@ -251,11 +256,6 @@ As for the trigger-word half, one insight holds up perfectly today: **"you'll ge
 The videos below come from Stanford Online’s official CS230 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 6 (Andrew Ng; 1:15:18 matches "1 hour 15 minutes", and the captions open with "continue our discussion on AI project strategy"). Checked item by item against the captions, all appear: the Robert lamp, starting with a literature search and skimming, emailing paper authors (about 10 minutes, roughly 50% reply), video games having only about 20 car types, 100 training clips / 25 dev / 0 test, 97% accuracy equal to print zero, the 1:10 and 1:30 imbalance remarks, duplicating positives and lengthening the window, the "voice activity detector" trap, debugging rather than development, one problem a day and the 4-hour / 3-week training cycles, "twice as long", nasa.gov vs bobsbackyardastronomyblog.com, 10 to 100 queries, percentages not needing to sum to 100%, and "three, four hours" of error analysis. The captions never mention slides, so "no dedicated slides" cannot be confirmed from them but is not contradicted. No body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=s6JVGzABKho
-title: Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy
-```
 
 Original videos: [Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy](https://www.youtube.com/watch?v=s6JVGzABKho)
 

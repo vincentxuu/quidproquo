@@ -14,7 +14,7 @@ description: "A guide to Berkeley CS189 Spring 2026 Lectures 1–3 and Discussio
 draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-01-03-framing-data-mechanics)
+> :globe: [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-01-03-framing-data-mechanics)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -30,6 +30,16 @@ Most machine learning courses start deriving algorithms in week one. CS189 Sprin
 | Discussion 1 | Week 2 | [Worksheet](https://drive.google.com/file/d/13TjzfhCv8lbf8pxoQjOx4RoEY0oS5-9b/view?usp=sharing) / [Solutions](https://drive.google.com/file/d/1rvdrRJ6YBEDrIhxeulEjq80H1iI2qwVR/view?usp=sharing) / [Walkthrough](https://www.youtube.com/watch?v=dTdHuJEHOsM&list=PL-ysCubq-Sa8_GGY5otoIkzjneKo-qfW3) | — |
 
 The textbook is Bishop and Bishop's *Deep Learning: Foundations and Concepts*. [bishopbook.com](https://www.bishopbook.com) hosts a free online reading version.
+
+```youtube
+url: https://www.youtube.com/watch?v=IzfaWKuxThw
+title: Lecture 2 recording: Data Tools
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=oVo_RajZ3aE
+title: Lecture 3 recording: Machine Learning Mechanics - Terminology and Techniques
+```
 
 ## Lec 1: which problems belong to ML
 
@@ -154,16 +164,6 @@ These map almost one-to-one onto the prerequisites behind the HW1 written questi
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. The official schedule lists no recording for Lecture 1. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=IzfaWKuxThw
-title: Lecture 2 recording: Data Tools
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=oVo_RajZ3aE
-title: Lecture 3 recording: Machine Learning Mechanics - Terminology and Techniques
-```
 
 Original videos: [Lecture 2 recording: Data Tools](https://www.youtube.com/watch?v=IzfaWKuxThw)、[Lecture 3 recording: Machine Learning Mechanics - Terminology and Techniques](https://www.youtube.com/watch?v=oVo_RajZ3aE)
 

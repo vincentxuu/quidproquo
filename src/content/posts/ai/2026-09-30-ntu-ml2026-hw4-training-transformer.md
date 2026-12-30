@@ -22,7 +22,7 @@ glossary:
     context: "HW4 要求 FID 與 PDR 同時過門檻才算通過 baseline。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-ml2026-hw4-training-transformer-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-ml2026-hw4-training-transformer-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -35,6 +35,11 @@ glossary:
 - 助教說明影片 [ML 2026 Spring HW4 -- Training Transformers](https://youtu.be/QrqdoGf35Iw)
 
 存取等級：題目、範例程式、資料集都公開，屬於 **A3**；缺的是評分鏈，下面會說明。
+
+```youtube
+url: https://www.youtube.com/watch?v=QrqdoGf35Iw
+title: 影片：ML 2026 Spring HW4 -- Training Transformers
+```
 
 ## 任務：把圖片當成一串 token
 
@@ -123,11 +128,6 @@ Colab 裡的預設 GPT-2 設定與這張表一致（`n_embd` 64、`n_head` 2、`
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=QrqdoGf35Iw
-title: 影片：ML 2026 Spring HW4 -- Training Transformers
-```
 
 原始影片：[影片：ML 2026 Spring HW4 -- Training Transformers](https://www.youtube.com/watch?v=QrqdoGf35Iw)
 

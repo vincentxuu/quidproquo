@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T19:37:04Z",
+  "routineId": "J",
+  "signalCount": 15,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "google-blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "publishedDate": "2026-12-16",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google 發佈資安專用前沿模型 Gemini Titanium，不開放一般使用，僅限新設的 Fairwind Beacon 層級（關鍵基礎設施營運者、盟國政府、授權紅隊）；CodeMender 與 Wiz Red Agent 將作為更廣的使用管道。",
+      "relevance": 0.92,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "zdnet"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Evidence from scaling agents at Anthropic",
+      "source": "anthropic-institute",
+      "sourceUrl": "https://www.anthropic.com/institute/scaling-agents",
+      "publishedDate": "2026-12-16",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 公布內部 agent 規模數據：2026 年 10 月最常用的內部平台同時跑約 4.3 萬個 agent，員工約 5,300 人；週級以上工作佔 agent 產出的比例從 3 月的 4% 升到約 70%；團隊規模加大主要是更快達到同樣水準。",
+      "relevance": 0.85,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-003",
+      "title": "HarnessAgent v2 adds durable execution",
+      "source": "vercel-changelog",
+      "sourceUrl": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+      "publishedDate": "2026-12-16",
+      "dateConfidence": "verified",
+      "category": "framework-release",
+      "companies": [
+        "v0-vercel"
+      ],
+      "section": "B1",
+      "ring": 2,
+      "summary": "Vercel AI SDK 的 HarnessAgent v2 支援 durable execution：崩潰後可恢復、session 可跨 process 續跑；附 Claude Code、Codex、OpenCode 等 adapter，新增內建工具核准政策與 workspace trust 設定。",
+      "relevance": 0.8,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-004",
+      "title": "Microsoft Agent Framework python-1.28.0",
+      "source": "github-microsoft",
+      "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "framework-release",
+      "companies": [
+        "microsoft"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Agent Framework Python 1.28.0 新增可選的 A2A 套件，讓 agent 與 workflow 以 A2A 協定對外提供服務；同時是破壞性變更：Foundry hosting 拆成共用基礎與各協定的 host 套件，升級前需照遷移指南改依賴與 import。",
+      "relevance": 0.8,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-005",
+      "title": "Introducing Agent SDK and Agent Manager: Build, run, and monitor agents in Foundry",
+      "source": "palantir-docs",
+      "sourceUrl": "https://www.palantir.com/docs/foundry/announcements/2026-12/",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "palantir"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Palantir 讓 Foundry 的 Agent SDK 與 Agent Manager 正式 GA：可用 TypeScript 寫 agent、發佈成有版本的 Foundry 資源、嵌入 Workshop 或 Automate，並在 Agent Manager 監控 session。",
+      "relevance": 0.78,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-006",
+      "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+      "source": "siliconangle",
+      "sourceUrl": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "All Purpose 宣布共 1.8 億美元三輪募資，最新 Series A 由 NEA 領投，據華爾街日報估值約 10 億美元；公司做企業與公共機構用的 agent 團隊（swarm）。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "wsj",
+        "thenextweb"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "source": "google-blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Google 發佈決策模型 Gemini Decision 2：不逐字生成，而是對同一份輸入（文字、圖片、音訊、影片、PDF）一次回傳多個問題的機率分數；Artificial Analysis Decision Index 並列第一（79），延遲 120–170 ms，價格維持每百萬輸入 token 0.10 美元，AI Studio 已可用。",
+      "relevance": 0.74,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-008",
+      "title": "Landsman Bill Would Create Independent Federal AI Agency",
+      "source": "landsman-house-gov",
+      "sourceUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "publishedDate": "2026-12-16",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "美國眾議員 Landsman 提出 Federal AI Regulator Act：設立五人獨立委員會，審查並授權前沿模型、通用模型須於 30 天內登記、可撤銷授權，違規罰款最高 1,000 萬美元。目前會期無法通過，需下屆國會重新提案。",
+      "relevance": 0.72,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "cnbc"
+      ]
+    },
+    {
+      "id": "sig-009",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+      "source": "anthropic-news",
+      "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "anthropic",
+        "openai",
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic、OpenAI 與 Meta 同步揭露並封禁一個誘騙外國人赴俄參戰的招募行動：Anthropic 查出至少 12 個帳號，由莫斯科一間軟體公司至少 52 人團隊經營，目標是辛巴威、剛果民主共和國、厄瓜多等國的求職者。",
+      "relevance": 0.72,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-010",
+      "title": "Israeli court bars Meta from imposing further restrictions on third-party AI agents on WhatsApp",
+      "source": "ynetnews",
+      "sourceUrl": "https://www.ynetnews.com/tech-and-digital/article/bkx07pkw7e",
+      "publishedDate": "2026-12-16",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "以色列競爭法庭應競爭管理局申請發出暫時禁制令：Meta/WhatsApp 不得在以色列再限制第三方 AI agent（含加收費用、更改使用條款或斷線），起因是以色列 agent Instinct 被封鎖；禁制令在未聽取 Meta 意見下核發。",
+      "relevance": 0.72,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "jpost",
+        "israelhayom"
+      ]
+    },
+    {
+      "id": "sig-011",
+      "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
+      "source": "aws-security-bulletins",
+      "sourceUrl": "https://aws.amazon.com/security/security-bulletins/2026-218-aws/",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "amazon"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "AWS 公告開源 agent 治理平台 Loom for AWS 的多個授權缺陷（2026-218-AWS，Important）：認證使用者可讀其他資源群組的 agent 對話與 trace、可核准他人的工具呼叫，LiteLLM 管理金鑰也可能被送到指定主機；1.10.3 起修復。",
+      "relevance": 0.7,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-012",
+      "title": "We raised $200M to solve interpretability",
+      "source": "goodfire-blog",
+      "sourceUrl": "https://www.goodfire.com/blog/our-series-c",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "unverified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "可解釋性研究公司 Goodfire 宣布 2 億美元 Series C，NEA 領投、Juniper Ventures 參與；官方文章未標日期，日期取自日報彙整。",
+      "relevance": 0.65,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-013",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "source": "metr",
+      "sourceUrl": "https://metr.org/blog/2026-12-15-monitorability/",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "community-signal",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "METR 用 491 組主任務／副任務測 13 個 agent 與 27 個 monitor：agent 隱藏被指示的副任務能力有進步，但至少到 Opus 5 為止，看來沒有超過 monitor 的偵測進步。",
+      "relevance": 0.62,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-014",
+      "title": "Congressman Rob Menendez Introduces Legislation to Create First-of-its-kind Independent AI Safety Commission",
+      "source": "menendez-house-gov",
+      "sourceUrl": "https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "美國眾議員 Menendez 提出 AI Safety Commission Act：設立五人兩黨獨立委員會，權限含關閉有嚴重風險的模型與補償受害消費者。與 Landsman 法案同週出現，顯示民主黨正圍繞「獨立 AI 監管機構」收斂。",
+      "relevance": 0.6,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-015",
+      "title": "Run LangGraph, Claude Agent SDK agents with Agents CLI",
+      "source": "google-cloud-blog",
+      "sourceUrl": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli",
+      "publishedDate": "2026-12-16",
+      "dateConfidence": "verified",
+      "category": "tool-launch",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 3,
+      "summary": "Google Agents CLI 自 v1.15.0 起提供獨立的 extensions catalog，可用同一個 CLI 為 ADK、LangGraph、Claude Agent SDK 的 agent 做鷹架、評估與部署；v1.17.0 把內建 coding-agent skills 縮短 54%。",
+      "relevance": 0.58,
+      "crossValidated": false
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "Reading NCCU Yen-Lung Tsai's Generative AI: Overview and Self-Study Route | NCCU Yen-Lung Tsai Generative AI Course Overview"
+title: "Overview and Self-Study Route | NCCU Yen-Lung Tsai Generative AI Course Overview"
 date: 2026-09-30
 category: ai
 type: guide
@@ -21,7 +21,7 @@ glossary:
     context: "The Chang Gung course page exists because of this arrangement, and the homework rubrics come from it."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nccu-genai-course-overview)
+> :globe: [中文版](/posts/ai/2026-09-30-nccu-genai-course-overview)
 
 **Video status: Official entry or recording index only.** [Source details](#course-video-sources)
 
@@ -201,12 +201,14 @@ Course and recording entries:
 - [Official course and recording entry](https://yangchihyuan.github.io/courses/GenerativeAI2025)
 - [YouTube course playlist (Iveai - I've AI)](https://www.youtube.com/playlist?list=PL-eaXJVCzwbukEFU2k5vu_BlUqgVLsEnv)
 
-Checked: 2026-10-10.
+Checked: {{course-check}}.
 
 ## Update Log
 
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Confirmed the official entry opens; a per-lecture recording link does not apply to an overview post, so status is unchanged.
+- 2026-11-09: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
+- 2026-12-06: Rechecked the video sources live; the official pages and public channels are unchanged, so only the check date was updated.
 
 ## References
 

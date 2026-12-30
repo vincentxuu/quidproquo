@@ -13,7 +13,7 @@ description: "台大陳縕儂《深度學習之應用》Fall 2025 第 2 堂導�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-adl2025-neural-network-backprop-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-adl2025-neural-network-backprop-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -32,6 +32,16 @@ draft: false
 2.5 有掛在課程頁上，但不在 [2025 Fall 播放清單](https://www.youtube.com/playlist?list=PLOAQYZPRn2V7gGW7bEjGnHD3BVQepF82o)裡，只照清單看會漏掉；表中的頁碼範圍是依講義裡的章節標題頁對應，不是影片時間軸。
 
 讀完這一堂要能做四件事：把一筆資料變成固定長度的向量；說出一層神經元為什麼做不了 XOR、兩層為什麼可以；對一個神經元算出 loss 的梯度並更新一次參數；用一次 forward 加一次 backward 算出每一層的梯度。標成「本文自編」的例子不是課堂內容。
+
+```youtube
+url: https://www.youtube.com/watch?v=YfNmHxDHE-M
+title: ADL 2.1: How to Train a Model?（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=AySPuO7vOvA
+title: ADL 2.2: What is a Model?（YouTube）
+```
 
 ## 訓練一個模型，就是回答三個問題
 
@@ -380,16 +390,6 @@ Forward：a¹ = σ(1) ≈ 0.7311；z² = 0.7311，y = σ(0.7311) ≈ 0.6750；C 
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=YfNmHxDHE-M
-title: ADL 2.1: How to Train a Model?（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=AySPuO7vOvA
-title: ADL 2.2: What is a Model?（YouTube）
-```
 
 原始影片：[ADL 2.1: How to Train a Model?（YouTube）](https://www.youtube.com/watch?v=YfNmHxDHE-M)、[ADL 2.2: What is a Model?（YouTube）](https://www.youtube.com/watch?v=AySPuO7vOvA)、[ADL 2.3: What does the "Good" Function Mean?（YouTube）](https://www.youtube.com/watch?v=OjX-O9uuug8)、[ADL 2.4: How can we Pick the "Best" Function?（YouTube）](https://www.youtube.com/watch?v=Uo3ZavxQyCs)、[ADL 2.5: Backpropagation（YouTube）](https://www.youtube.com/watch?v=BHgssEwMxsY)
 

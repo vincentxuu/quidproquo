@@ -14,11 +14,16 @@ series:
   order: 21
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-cmu-11785-21-representations-autoencoders)
+> :globe: [中文版](/posts/ai/2026-08-22-cmu-11785-21-representations-autoencoders)
 
 **Video status: Videos included; playback has not been rechecked individually.** [Source details](#course-video-sources)
 
 This article covers CMU 11-785 Spring 2026 **Lecture 21: Representations and Autoencoders**. Its primary evidence is the [official slide deck](https://deeplearning.cs.cmu.edu/S26/documents/slides/lec21.representations.pdf) and [official YouTube recording](https://youtu.be/mc_OF_arFyk). It reconstructs only what those materials support and does not invent classroom dialogue or unpublished remarks.
+
+```youtube
+url: https://www.youtube.com/watch?v=mc_OF_arFyk
+title: Lecture 21 official YouTube recording
+```
 
 ## What this lecture addresses
 
@@ -51,11 +56,6 @@ Close the slides and write the lecture's input, output, objective, and one failu
 ## Course video sources
 
 Recording links have been checked against the official course page for the edition used by this article.
-
-```youtube
-url: https://www.youtube.com/watch?v=mc_OF_arFyk
-title: Lecture 21 official YouTube recording
-```
 
 Original videos: [Lecture 21 official YouTube recording](https://www.youtube.com/watch?v=mc_OF_arFyk)
 

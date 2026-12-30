@@ -14,7 +14,7 @@ description: "Berkeley CS189 Spring 2026 Lecture 14 與 16 導讀：MLE 與 MAP�
 draft: false
 ---
 
-> 🌏 [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-14-16-mle-map-bias-variance-entropy-en)
+> :globe: [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-14-16-mle-map-bias-variance-entropy-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -26,6 +26,16 @@ draft: false
 - **Logistic regression 的損失**：原本是「最大化 likelihood」，Lec 16 會把它重新解釋成 cross-entropy，也就是兩個分布之間差多少 bits。
 
 這兩講上完隔週就是期中考（3/17），所以文末附一套用官方考題自評的流程。
+
+```youtube
+url: https://www.youtube.com/watch?v=Z1KuNG9HyiQ
+title: Lecture 14 錄影：MLE, MAP and Bias-Variance Trade-off
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=ArSadC8hY-Q
+title: Lecture 16 錄影：Entropy, Information, and Logistic Regression
+```
 
 ## 教材在哪、能拿到什麼
 
@@ -146,16 +156,6 @@ draft: false
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=Z1KuNG9HyiQ
-title: Lecture 14 錄影：MLE, MAP and Bias-Variance Trade-off
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=ArSadC8hY-Q
-title: Lecture 16 錄影：Entropy, Information, and Logistic Regression
-```
 
 原始影片：[Lecture 14 錄影：MLE, MAP and Bias-Variance Trade-off](https://www.youtube.com/watch?v=Z1KuNG9HyiQ)、[Lecture 16 錄影：Entropy, Information, and Logistic Regression](https://www.youtube.com/watch?v=ArSadC8hY-Q)
 

@@ -13,13 +13,18 @@ description: "逐講讀 Stanford CS221 Autumn 2025 Lecture 5，依官方可執�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-05-search-modeling-dp-en)
+> :globe: [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-05-search-modeling-dp-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **Stanford CS221, Autumn 2025, Lecture 5**，2025-10-06 由 Percy Liang 主講。官方課表、講義與作業入口在[課程網站](https://stanford-cs221.github.io/autumn2025/)，本文按[本講的可執行 search artifact](https://stanford-cs221.github.io/autumn2025-lectures/?trace=search) 的程式與文字順序整理。
 
 > 材料缺口：source 只提供這份可執行講義的內容；本文沒有補寫 source 未展示的 route 作業解答、其他課堂投影片或未公開實驗結果。
+
+```youtube
+url: https://www.youtube.com/watch?v=fPESauMaJYA
+title: Stanford CS221 | Autumn 2025 | Lecture 5: Search I
+```
 
 ## 動機：為什麼現在還要談 search
 
@@ -112,11 +117,6 @@ beam width=1 時等同 greedy search；beam width 趨近無限時，會走向 ex
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 5 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 5 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=fPESauMaJYA
-title: Stanford CS221 | Autumn 2025 | Lecture 5: Search I
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 5: Search I](https://www.youtube.com/watch?v=fPESauMaJYA)
 

@@ -3,7 +3,7 @@
 > 建立日期：2026-08-18。
 > 對象文章：`src/content/posts/ai/2026-08-16-scanned-pdf-ocr-benchmark.md`
 > （〈掃描 PDF 實測：10 種解析工具丟進考古題，結果差多少？〉，系列「文件解析實戰」order 6）。
-> 觸發：使用者指向 MaiAgent Model Arena（`https://maiagent-ocr-arena.maiagent.workers.dev/`）當參考，
+> 觸發：使用者指向 一個 OCR 模型比較站當參考，
 > 問「還可以用哪些來測試」。
 > 這是規劃文件，不是進度表。實際完成狀態以 `progress.txt` 與 git log 為準。
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 一、從 MaiAgent Model Arena 抄什麼
+## 一、從 OCR 模型比較站 抄什麼
 
 ### 觀察方法
 
@@ -384,7 +384,7 @@ L5 是這份規劃裡最強的一步：原文已經跑完 61 份考卷的人工�
 
 ## 參考來源
 
-- MaiAgent Model Arena（本次觀察對象）—— `https://maiagent-ocr-arena.maiagent.workers.dev/`，
+- OCR 模型比較站（本次觀察對象），
   引擎與情境資料取自其 `/api/engines`、`/api/scenarios`（2026-08-18）
 - [olmOCR 2 —— Ai2 官方 blog](https://allenai.org/blog/olmocr-2)
 - [datalab-to/chandra —— GitHub](https://github.com/datalab-to/chandra)

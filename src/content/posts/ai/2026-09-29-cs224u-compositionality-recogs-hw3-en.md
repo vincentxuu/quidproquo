@@ -1,5 +1,5 @@
 ---
-title: "COGS, ReCOGS, and Assignment 3 | Stanford CS224U Topic Guide"
+title: "COGS, ReCOGS, and Assignment 3 | Stanford CS224U Assignment 3"
 date: 2026-09-29
 category: ai
 type: guide
@@ -20,7 +20,7 @@ glossary:
     context: "The dataset for CS224U Assignment 3."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cs224u-compositionality-recogs-hw3)
+> :globe: [中文版](/posts/ai/2026-09-29-cs224u-compositionality-recogs-hw3)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -31,6 +31,16 @@ glossary:
 The [previous post](/posts/ai/2026-09-29-cs224u-behavioral-evaluation-en) ended on an open question: what counts as a fair non-IID generalization test? This one answers it with a concrete benchmark.
 
 The [series overview](/posts/ai/2026-08-21-stanford-cs224u-natural-language-understanding-en) already reproduced the COGS results table, whose headline is that the structural columns are almost all zeros. I won't repeat the numbers. This post covers where those zeros came from, how ReCOGS takes them apart, and what Assignment 3 asks you to do.
+
+```youtube
+url: https://www.youtube.com/watch?v=g5zwxUqBzN8
+title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 3: Compositionality I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=tOh-1GYaDl8
+title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 4: COGS and ReCOGS I Spring 2023
+```
 
 ## What compositionality is and why test it
 
@@ -192,16 +202,6 @@ One thing to do tonight: download the 7 MB recogs.tgz, load `train.tsv` and `gen
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=g5zwxUqBzN8
-title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 3: Compositionality I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=tOh-1GYaDl8
-title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 4: COGS and ReCOGS I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 3: Compositionality I Spring 2023](https://www.youtube.com/watch?v=g5zwxUqBzN8), [Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 4: COGS and ReCOGS I Spring 2023](https://www.youtube.com/watch?v=tOh-1GYaDl8)
 

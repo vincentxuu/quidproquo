@@ -8,13 +8,13 @@ lang: "en"
 description: "Preserve original timestamps, collection times, source identity, and event IDs while turning real HTTP audits and a separate synthetic gap fixture into traceable timelines."
 tldr: "Normalize time without discarding provenance. One ticket read establishes that read; an assistant claim, missing logs, and a later denial cannot substitute for the underlying evidence."
 difficulty: "進階"
-draft: true
+draft: false
 series:
   name: "AI Security in Practice"
   order: 19
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-22-ai-security-incident-timeline)
+> :globe: [中文版](/posts/ai/2026-10-22-ai-security-incident-timeline)
 
 The assistant says, “I exported all customer tickets.” The API audit contains one successful Alice/S-1 read. If an AI summary becomes “complete customer-data breach,” fluent writing has expanded the incident beyond its evidence.
 

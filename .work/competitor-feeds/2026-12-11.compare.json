@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-11",
+  "signals": 23,
+  "referenceItems": 432,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "the-decoder",
+        "tldr-ai",
+        "opentrends"
+      ],
+      "title": "found a dwarf planet candidate",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=microsoft-wants-ai-limits-in-law"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "rolled out new protections",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "itmedia-aiplus",
+        "opentrends"
+      ],
+      "title": "Comics to Gemini Notebook",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=microsoft-wants-ai-limits-in-law"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Jensen Huang tells Congress that Nvidia plans to retain ownership of systems supplied to regional clouds, rather than sell them, giving it visibility into users (Michael Acton/Financial Times)",
+      "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Claude Explore lets you browse artifacts your colleagues shared and remix one, like a teammate's task tracker, into your own version (beta on web and desktop).",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "juya",
+        "techmeme",
+        "the-ai-daily-in"
+      ],
+      "title": "AI 早报 2026-12-10 视频版 ： YouTube ｜ 哔哩哔哩 概览 要闻 Google 启动 Google AI Ultra 第三方编程工具接入试点",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Google Quantum AI 与 MIT 达成量子计算机部署协议",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya"
+      ],
+      "title": "measured real ChatGPT and Codex queries",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends"
+      ],
+      "title": "warned of possible material fines",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends"
+      ],
+      "title": "topped Apple's 2026 list",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "Whalesync Workflows",
+      "url": "https://www.producthunt.com/products/whalesync?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-added-a-24-hour-chatgpt-timeout"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Hugging Face",
+      "url": "https://huggingface.co/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=watch-aws-installs-an-ai-chip-every-14-seconds"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "Canva Cora turns your one brief into editable decks, sites, and social posts, starting in the US, UK, Canada, Australia, and New Zealand—free to try.",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=microsoft-wants-ai-limits-in-law"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "相关链接： https://mp.weixin.qq.com/s/Q0tHqVS5GxU3rNl2XHVNng",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+    },
+    {
+      "feeds": [
+        "juya",
+        "ithome-ai"
+      ],
+      "title": "Arena 推出 Arena 3D Leaderboard",
+      "url": "https://arena.ai/blog/introducing-the-arena-3d-leaderboard"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code (Reuters)",
+      "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms (Google)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage (Aisha Malik/TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "The UK AISI releases drafts of its first three frontier AI best practices: monitor high-risk internal deployments, disclose R&D automation, and document risks (AI Security Institute)",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "World Mechanics launches with $30M to open the black box of physical AI",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Former iOS Soul Designer Is Re-inventing the Phone for AI",
+      "url": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Previously paying the 'Apple Tax' when buying a Mac, now avoiding the 'AI Tax'",
+      "url": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends"
+      ],
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "feeds": [
+        "opentrends"
+      ],
+      "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
+      "url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/"
+    }
+  ],
+  "noHits": [
+    "sig-004",
+    "sig-007",
+    "sig-009",
+    "sig-011",
+    "sig-012",
+    "sig-013",
+    "sig-014",
+    "sig-021",
+    "sig-022",
+    "sig-023",
+    "sig-024",
+    "sig-025"
+  ],
+  "regionItems": {
+    "china": 93,
+    "us": 110,
+    "middle-east": 9,
+    "europe": 51,
+    "taiwan": 30,
+    "japan": 21,
+    "india": 59,
+    "korea": 9,
+    "global": 50
+  },
+  "regionMatchedItems": {
+    "us": 22,
+    "china": 15,
+    "europe": 3,
+    "taiwan": 1,
+    "india": 11,
+    "global": 5
+  },
+  "regionCoveredSignals": {
+    "us": 7,
+    "global": 2,
+    "india": 5,
+    "china": 4,
+    "taiwan": 1
+  }
+}

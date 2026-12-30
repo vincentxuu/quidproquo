@@ -26,7 +26,7 @@ glossary:
     context: "MIT 6.S184 講義 Example 35；雜訊設成 [mask] 時就是 masked diffusion language model（Example 39）。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-6s184-lecture-05-discrete-diffusion-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-6s184-lecture-05-discrete-diffusion-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -41,6 +41,11 @@ glossary:
 這一講的好消息是：你在[第 2 講](/posts/ai/2026-09-30-mit-6s184-lecture-02-flow-matching)學過的配方一步都不用改。講義 §7.2 開頭列的三步就是 flow matching 的三步：(1) 造一條從雜訊到資料的機率路徑；(2) 推出條件與邊際的訓練目標；(3) 不模擬就能學會邊際目標。變的只是每一步裡的物件。
 
 時間慣例和整個系列一樣：t=0 是雜訊，t=1 是資料。
+
+```youtube
+url: https://www.youtube.com/watch?v=d0kmyEJN2hI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026)
+```
 
 ## 先看對照表：每個連續物件都有離散版
 
@@ -367,11 +372,6 @@ Slides 5 有一頁討論離散擴散與自回歸模型的取捨，每一點都�
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=d0kmyEJN2hI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026)
-```
 
 原始影片：[MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026)](https://www.youtube.com/watch?v=d0kmyEJN2hI)
 

@@ -13,13 +13,18 @@ description: "Stanford CS336 Spring 2026 Lecture 2 導讀：PyTorch tensor、ein
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-cs336-resource-accounting-en)
+> :globe: [English version](/posts/ai/2026-08-22-cs336-resource-accounting-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **CS336 Spring 2026 Lecture 2: PyTorch (einops), resource accounting**，2026 年 4 月 1 日由 Percy Liang 主講。主要來源是官方可執行講義 [`lecture_02.py`](https://github.com/stanford-cs336/lectures/blob/main/lecture_02.py)。
 
 第一講把 efficiency 放到課程中央；第二講立刻要求你把它算出來。問題不再是籠統的「這個模型很大」。你要問訓練 70B 模型需要多少運算、八張 H100 裝得下多大的 AdamW 模型，以及操作受算力或記憶體頻寬限制。
+
+```youtube
+url: https://www.youtube.com/watch?v=kuYAsz7zspQ
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)
+```
 
 ## 所有東西最後都是 tensor
 
@@ -84,11 +89,6 @@ Optimizer 的算術成本通常不像矩陣乘法那麼大，卻可能受 memory
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 2（PyTorch (einops)，講者 Percy）。字幕涵蓋 einops／einsum、bf16／fp32、H100、AdamW、arithmetic intensity 與 roofline、MFU、backward 約為 forward 兩倍與 6×參數×token 的估算、gradient accumulation 與 checkpointing。逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=kuYAsz7zspQ
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops)](https://www.youtube.com/watch?v=kuYAsz7zspQ)
 

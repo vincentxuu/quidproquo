@@ -27,7 +27,7 @@ glossary:
     context: "第 14 講第 47 頁，用 27 個視覺 token、5 個 query 的例子說明形狀變化。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-llm-post-training-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-llm-post-training-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -40,6 +40,11 @@ glossary:
 > 小提醒：PDF 封面寫的是「Lecture 13 LLM Post-Training Part II」，第 26 頁也夾了一張內容不同的舊版 Lecture Plan（提到 PockEngine、LongLoRA）。課頁與錄影標題都是第 14 講，本文以課頁為準，並以第 3 頁的 Lecture Plan 為地圖。
 
 **Fall 2026 對照**：[Fall 2026 課頁](https://hanlab.mit.edu/courses/2026-fall-65940)同樣排了「LLM Post Training」（10 月 29 日，第 14 講），截至 2026-09-30 投影片與錄影還是空連結，無法比對內容。
+
+```youtube
+url: https://www.youtube.com/watch?v=OCdwWfVoQ-Q
+title: EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)
+```
 
 ## 這一講在解什麼
 
@@ -186,11 +191,6 @@ $$
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=OCdwWfVoQ-Q
-title: EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=OCdwWfVoQ-Q)
 

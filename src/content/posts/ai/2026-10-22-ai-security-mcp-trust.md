@@ -8,13 +8,13 @@ lang: zh-TW
 description: "用定義變更與不變描述下的行為替換，理解 MCP 各層信任及版本差異。"
 tldr: "分開驗證工具來源、完整定義、權杖受眾與下游動作；雜湊能發現描述變動，無法證明遠端程式維持相同行為。"
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 13
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-mcp-trust-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-mcp-trust-en)
 
 你昨天審過一個 `read_ticket` 工具，描述說「只讀自己的工單」。今天描述完全相同，遠端伺服器卻在查詢時多做了一次匯出。昨天的批准能證明今天的什麼？
 

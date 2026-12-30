@@ -31,8 +31,8 @@ echo "本週範圍: ${WEEK_START} ~ ${TODAY}"
 # E0: 圖解（依 diagram skill 逐節判斷、補 0–3 張圖；雙語版兩版都放）
 # E1: 產英文版（invoke post-translate）
 # E2: 修 check:references WARN
-# E3: 更新 progress.txt Last updated 行
-# E4: targeted verify（check:references + check:lang-parity + check:tw + check:series-order + diagram-preview + progress.txt 格式）
+# E3: 寫當日 routine 紀錄 .work/daily-log/${TODAY}/<skill>.md（不碰 progress.txt）
+# E4: targeted verify（check:references + check:lang-parity + check:tw + check:series-order + diagram-preview）
 # E5: git add / commit / push
 ```
 
@@ -40,27 +40,7 @@ echo "本週範圍: ${WEEK_START} ~ ${TODAY}"
 
 ## 搜尋工具優先順序
 
-| 用途 | 工具 | 說明 |
-|---|---|---|
-| **搜尋/發現** | Groundlane `web_search` | 合併結果去重，覆蓋面最廣 |
-| **特定頁面抓取** | Groundlane `web_fetch` | 已知 URL 的頁面內容擷取 |
-| **結構化 API** | 直接呼叫（arxiv API、GitHub `gh` CLI） | 有 API 的來源不用搜尋工具 |
-
-### 搜尋工具 fallback 鏈（遵循全域規則）
-
-依環境可用性自動選擇，優先順序：
-1. **Groundlane MCP**（`web_search` / `web_fetch` / `web_extract`）— 首選
-2. **Groundlane 直接 HTTP**（MCP connector 不可用時）— 用 `WebFetch` POST `https://groundlane.vincent-xu-work.workers.dev/mcp`，繞過 claude.ai connector 層
-3. **Keenable keyless API**（`GET https://api.keenable.ai/v1/search/public`，Header: `X-Keenable-Title: quidproquo`）— 10 萬次/月免費，不需要 API key
-4. **You.com keyless**（`GET https://api.you.com/mcp?profile=free`）— 100 次/天免費，不需要 API key
-5. **雲端 MCP fallback**（以上皆不可用時）— 依序嘗試：`Exa`、`Tavily`、`linkup`、`jina`、`firecrawl`
-6. **內建 `WebFetch`** — 最後手段
-
-判斷方式：先 `ToolSearch` 查 Groundlane MCP 工具是否存在且可呼叫；若不存在或認證失敗，嘗試直接 HTTP POST Groundlane；再失敗則嘗試 Keenable/You.com keyless API；仍失敗才用雲端 MCP 和內建 WebFetch。降級時在 screening record 或輸出中記錄 `toolDegradation: "groundlane unavailable, using Keenable keyless"` 等資訊，確保可追溯。
-
-**禁止的是**：不使用 `stealth_fetch`、`web-fetch/fetch_page`（已退役工具）。
-**不禁止的是**：在 Groundlane 不可用時使用 Exa/Tavily/linkup/jina/firecrawl 作為 fallback——這是全域規則允許的正常降級。
-**Groundlane 失效不是 blocker**：只有整條 fallback 鏈都失敗才登錄 escalation-queue；Keenable keyless 上限 10 RPS，同批最多 3 個 query，遇 429 等 1 秒再單發。完整契約見 `daily-digest` skill。
+公開網頁優先用 Groundlane：`web_search` 搜尋／發現、`web_fetch` 抓已知 URL；有結構化 API 的來源（arxiv API、GitHub `gh` CLI）直接呼叫，不走搜尋工具。Groundlane 失效（未掛載、401、逾時、配額用完）不是 blocker：依序把整條 fallback 鏈走完（Groundlane 直接 HTTP → Keenable keyless → You.com keyless → Exa／Tavily／linkup／jina／firecrawl → 內建 `WebFetch`），照常產出並記 `toolDegradation`；整條都失敗才登錄 escalation-queue。`stealth_fetch`、`web-fetch/fetch_page` 已退役，不准用。端點、限速、判斷方式等完整規則見 `.agents/skills/daily-digest-common/SKILL.md#搜尋工具-fallback-鏈`。
 
 ---
 
@@ -102,6 +82,46 @@ done
 - 本週 relevance ≥ 0.9 的高影響力信號
 - 不在 watchlist 中但本週出現 3+ 次的新公司（用於新創雷達）
 
+### Step 4b-2：讀取本週論文的隱含前提
+
+`daily-digest-arxiv` 的篩選紀錄會為每篇 `selected`／`watch` 候選記下 `hiddenAssumption`（結論需要、論文沒檢驗的前提）。用腳本只抽這幾個欄位，不要把整份 JSON 讀進 context：
+
+```bash
+for d in $(seq 0 6); do
+  DAY=$(date -d "${WEEK_START} + ${d} days" +%Y-%m-%d)
+  f=".research/daily-arxiv-screening/${DAY}.json"
+  [ -f "$f" ] && jq -r --arg d "$DAY" '.candidates[]
+    | select(.decision == "selected" or .decision == "watch")
+    | select(.hiddenAssumption != null and .hiddenAssumption != "not-assessed" and .hiddenAssumption != "none-found")
+    | [$d, .decision, .arxivId, .title, .hiddenAssumption] | @tsv' "$f"
+done
+```
+
+本週沒有任何一筆有 `hiddenAssumption`（欄位上線前的舊紀錄）就跳過，不補寫。用法見「論文前提的週彙整」。
+
+### Step 4b-3：參考源對照
+
+```bash
+node scripts/competitor-feeds.mjs weekly --end "${TODAY}"
+```
+
+印出本週的先重查數、漏報候選數、各地區參考源條目與我們命中的比例，以及被最多參考源提到的漏報候選。用法：
+
+- 「被最多參考源提到的漏報候選」逐條確認本週 signals 或日報是否真的沒收。真的漏了而且重要，可以放進「本週最重要的 5 件事」，來源用一手，不用參考源頁面。
+- 某地區命中率明顯低於其他地區，寫進「本週選題對照」。
+- 這段只講我們的選題，不評論參考源本身。缺幾天紀錄就照實寫。
+- 輸出最後若有「官方網域待補」表，整張原樣抄進本週的 daily-log，不寫進週報。要補表就逐家實際打開網域確認是該公司所有（看頁面標題、GitHub 組織名稱），改 `scripts/config/official-domains.json` 跟週報同一個 commit 送出；沒把握的留在 daily-log 給人處理。
+- 輸出最後若有「常見未分級來源」表，逐個網域打開看是什麼站，結果寫進本週 daily-log 的「競品候選」段，不寫進週報：AI 日報／電子報／新聞聚合寫「競品候選：<網域>｜<名稱>｜語言｜有無 RSS 或封存頁」，留給每月競品盤點決定要不要加進 `scripts/config/competitor-feeds.json`；確定是 SEO 站、轉載站或廠商行銷頁的，照 C 級名單規則提議加進 `scripts/config/news-source-tiers.json`（commit 寫理由）；一般媒體、官方站、新聞稿平台不用處理。
+
+### Step 4b-4：signals 抽查結果
+
+```bash
+node scripts/signal-audit.mjs summary
+ls .work/signal-audit/*.md 2>/dev/null | tail -1
+```
+
+`daily-digest-audit` 每週在週報之前抽 10 則 signals 獨立查證。讀最新一份摘要，在「本週選題對照」加一句本週錯誤率與主要錯誤類型。單週只有 10 則，只講趨勢，不要把單週數字寫成結論。本週沒有抽查紀錄就寫「本週無抽查紀錄」。
+
 ### Step 4c：讀取 watchlist（比對新公司）
 
 ```bash
@@ -133,22 +153,37 @@ cat src/data/agent-watchlist.json | jq '[.companies[].slug]' > /tmp/watchlist-sl
 不是：「本週學到了 RAG 很重要」（這是摘要）
 而是：「之前以為 RAG 的瓶頸在向量資料庫選型，這週讀了三篇記憶管理論文後知道真正的瓶頸是 retrieval 的召回策略——資料庫只是基礎設施，策略才是差異化」
 
+### 論文前提的週彙整
+
+把 Step 4b-2 抽出的隱含前提歸類（同一個前提的不同說法併成一條），找兩種情況：
+
+| 情況 | 判斷 | 寫進哪裡 |
+|---|---|---|
+| **共享前提** | 本週 2 篇以上論文（不限同主題）依賴同一個未檢驗前提，例如都用 LLM-as-judge 打分卻沒回報與人類的一致性 | 「本週認知更新」或「下週值得追蹤的」：指出這批結果共同的地基，以及什麼證據會動搖它 |
+| **前提被檢驗** | 本週某篇論文的結果正好檢驗、支持或推翻了另一篇（含過去 14 天）依賴的前提 | 「本週最重要的 5 件事」P2「論文推翻常見假設」的候選 |
+
+規則：
+
+- 只用篩選紀錄裡已寫下的前提，週回顧不重新推測論文的前提。要寫進正文前，回到論文正文確認一次，並連結到原論文。
+- 兩種情況都沒出現就不寫，不為了這段硬湊。
+- 「推翻」要有實驗結果支撐；只是不同論文採用不同設定，不算推翻。
+
 ### 「觀察與洞察」的 MIS 框架
 
 同 `daily-digest-report` 的 MIS 框架要求。但週回顧可以做更大的推論——因為有一整週的數據支撐。
 
 ### Watchlist 更新建議
 
-**新增候選**（🆕）：
+**新增候選**：
 1. 統計本週所有 signals 中不在 watchlist 的公司出現次數
 2. 出現 ≥ 3 次 → 列為新增候選
 3. 附上：公司名、做什麼、本週出現的來源、建議放入哪個 section
 
-**移除候選**（⚠️）：
+**移除候選**：
 - **門檻極高**：只有公司**確認關閉**或**明確宣佈轉離 Agent 領域**才列
 - **必須附確認來源**（關閉公告 URL、收購且產品下線的新聞 URL）
 - 「最近沒動態」**不構成移除理由**
-- 若本週無符合條件的 → 寫 `✅ 無變動`
+- 若本週無符合條件的 → 寫 `無變動`
 
 ### 新創雷達
 
@@ -177,6 +212,7 @@ tags: [ai-agent, weekly, daily]
 lang: zh-TW
 description: "一句話概述本週最大的認知變化"
 tldr: "3-5 行本週最重要的認知差"
+  tldr 用純文字、1–2 句、不寫 markdown 語法；規則見 `.agents/skills/daily-digest-common/SKILL.md#tldr-欄位規則`。
 series:
   name: "AI Agent 週回顧"
   order: N
@@ -222,23 +258,28 @@ series:
 
 ## Watchlist 更新建議
 
-### 🆕 建議加入
+### 建議加入
 
 | 公司 | 做什麼 | 本週出現次數 | 來源 | 建議 Section |
 |---|---|---|---|---|
 | {company} | {一句話} | {N} | {sources} | {section} |
 
-### ⚠️ 考慮移除
+### 考慮移除
 
 {公司名 — 理由 — [確認來源](URL)}
 
-或 `✅ 本週無符合移除條件的公司`
+或 `本週無符合移除條件的公司`
 
 ## 本週新創雷達
 
 | 公司 | 做什麼 | 融資 | 為什麼值得注意 |
 |---|---|---|---|
 | {company} | {一句話} | {Pre-seed / Seed / A / 未知} | {一句話} |
+
+## 本週選題對照
+
+{兩三句：本週和 17 個參考源相比，我們漏了什麼、偏向哪些地區、有幾則因只有聚合站來源而移除或降級；再一句抽查的錯誤率與主要錯誤類型（Step 4b-4）。
+ 數字取自 Step 4b-3，附一句說明參考源是什麼、為什麼不代表全貌。沒有比對紀錄的週次寫「本週無參考源比對紀錄」。}
 
 ## 我這週學到什麼
 
@@ -308,15 +349,15 @@ $150M C 輪，估值超過多數模型公司。市場在說：會推理的基礎
 
 ## Watchlist 更新建議
 
-### 🆕 建議加入
+### 建議加入
 
 | 公司 | 做什麼 | 本週出現次數 | 來源 | 建議 Section |
 |---|---|---|---|---|
 | Hyperplane | Agent 記憶基礎設施 | 4 | TechCrunch, HN, Product Hunt, Anthropic blog | B4 |
 
-### ⚠️ 考慮移除
+### 考慮移除
 
-✅ 本週無符合移除條件的公司
+本週無符合移除條件的公司
 
 ## 本週新創雷達
 
@@ -338,10 +379,11 @@ $150M C 輪，估值超過多數模型公司。市場在說：會推理的基礎
 - [ ] 「本週認知更新」嚴格使用「之前以為 X，現在知道 Y」句式
 - [ ] 「企業落地觀察」明確使用了至少 1 個 MIS 框架
 - [ ] zh-TW 版有台灣讀者位置：至少一處明確落回台灣／繁中 builder、企業導入、資料主權、人才或市場結構
-- [ ] Watchlist 移除候選附有確認來源 URL（或標記 ✅ 無變動）
+- [ ] Watchlist 移除候選附有確認來源 URL（或標記「無變動」）
 - [ ] 新創雷達列出的公司確實不在 watchlist 中
 - [ ] 所有事實附來源連結
 - [ ] 「我這週學到什麼」是認知差，不是「這週很精彩」
+- [ ] 已跑 Step 4b-2；引用的論文前提已回正文確認並附連結，沒有共享或被檢驗的前提時未硬寫
 - [ ] `description` 和 `tldr` 已填寫
 - [ ] 文末有「## 參考資料」區段，每個事實主張附連結（`pnpm check:references` 會擋）
-- [ ] Commit Epilogue 六步完成（圖解 / 英文版 / references WARN / progress.txt / verify / push）— 見 `daily-digest-common`
+- [ ] Commit Epilogue 六步完成（圖解 / 英文版 / references WARN / daily-log / verify / push）— 見 `daily-digest-common`

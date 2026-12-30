@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜SiYuan MCP 檔案工具路徑穿越漏洞群——「補丁補一半」讓 Agent 繞過敏感路徑防護"
 date: 2026-09-28
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 40
 ---
 
-> 🌏 [English version](/posts/daily/2026-09-28-security-siyuan-mcp-path-traversal-en)
+> :globe: [English version](/posts/daily/2026-09-28-security-siyuan-mcp-path-traversal-en)
 
 ## 事件概述
 

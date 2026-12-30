@@ -26,7 +26,7 @@ glossary:
     context: "本篇的記憶方法大多從軌跡出發，再決定要保留多少細節。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-lecture-04-skills-memory-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-lecture-04-skills-memory-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -41,6 +41,11 @@ glossary:
 - **生命週期**：什麼時候該取用、檢查、修改、淘汰一個 skill？
 
 [上一講（L3）](/posts/ai/2026-09-29-cmu-11768-lecture-03-context-management)處理的是單一任務內的 context 管理；這一講處理的是跨任務的記憶。投影片在[官網](https://www.cmu-agents.com/slides/lecture-04-memory-and-skills.pdf)，錄影在 [YouTube](https://www.youtube.com/watch?v=6zigF2a-2Pw&list=PLSN0qpDfUvTM&index=4)。
+
+```youtube
+url: https://www.youtube.com/watch?v=6zigF2a-2Pw
+title: CMU AI Agents 2026: 4. Memory and Skills for Agents
+```
 
 ## 更新 agent 的三個位置
 
@@ -345,7 +350,7 @@ ASI 也測了跨網站：在 WebArena 上歸納的 `sort_listings` 預期點一�
 
 ## 延伸閱讀
 
-- [Stanford CS329Z 導讀 Week 4：ReAct 與 MemGPT](/posts/ai/2026-09-10-stanford-cs329z-week4-react-memory)
+- [Stanford CS329Z 第 6 堂：ReAct](/posts/ai/2026-09-10-stanford-cs329z-lecture-06-design-patterns)與[第 7 堂：MemGPT](/posts/ai/2026-09-10-stanford-cs329z-lecture-07-memory)
 - [LLM Agent 的技能管理：從 Voyager 到 MUSE-Autoskill 的 Skill Lifecycle 全景](/posts/ai/2026-06-06-llm-agent-skill-lifecycle)
 - [Hermes Agent 的記憶與技能](/posts/ai/2026-08-18-hermes-agent-memory-skills)
 - [Agent Memory 系統：從 RAG 到 Read-Write 記憶的演化](/posts/ai/2026-03-19-agent-memory-systems)
@@ -353,11 +358,6 @@ ASI 也測了跨網站：在 WebArena 上歸納的 `sort_listings` 預期點一�
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 4 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=6zigF2a-2Pw
-title: CMU AI Agents 2026: 4. Memory and Skills for Agents
-```
 
 原始影片：[CMU AI Agents 2026: 4. Memory and Skills for Agents](https://www.youtube.com/watch?v=6zigF2a-2Pw)
 

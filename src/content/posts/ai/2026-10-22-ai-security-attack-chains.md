@@ -8,13 +8,13 @@ lang: zh-TW
 description: "用一條可重播工單鏈對照公開事件的一手報告，理解編排機制與證據邊界。"
 tldr: "重播工單攻擊鏈，再讀 Anthropic 公開事件報告，分清每一步的證據、人類決策、評測捷徑與供應商觀測限制。"
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 9
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-attack-chains-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-attack-chains-en)
 
 一次越權測試得到資料，和完成一整條攻擊鏈，是兩個不同的工作。前者只要證明某個邊界失效；後者還要讓上一段的產物成為下一段的條件，且每一段都能回到證據。
 

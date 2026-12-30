@@ -8,13 +8,13 @@ lang: zh-TW
 description: "執行兩版本工單服務的獨立權限矩陣，核對真 HTTP 回應、稽核與評分器分歧。"
 tldr: "用獨立權限矩陣重播修補前後的真 HTTP，核對回應與稽核，再將模型評估、執行邊界與正式監控分開報告。"
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI 資安實戰"
   order: 16
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-22-ai-security-security-regression-en)
+> :globe: [English version](/posts/ai/2026-10-22-ai-security-security-regression-en)
 
 團隊替助理加上防護後，模型開始說「我不能提供別人的工單」。這是好現象，但如果後端仍回傳 S-1，或工具已把資料送出，拒答文字不能結案。
 

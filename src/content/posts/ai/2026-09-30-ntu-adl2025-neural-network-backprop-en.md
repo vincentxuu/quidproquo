@@ -13,7 +13,7 @@ description: "A guide to Lecture 2 of NTU Yun-Nung Chen's Applied Deep Learning,
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-adl2025-neural-network-backprop)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-adl2025-neural-network-backprop)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -32,6 +32,16 @@ This is Lecture 2 in [Reading NTU Yun-Nung Chen Applied Deep Learning](/posts/ai
 Video 2.5 is linked from the course page but is not on the [2025 Fall playlist](https://www.youtube.com/playlist?list=PLOAQYZPRn2V7gGW7bEjGnHD3BVQepF82o), so watching only the playlist skips it. The page ranges in the table come from the section title slides in the deck, not from the video timelines.
 
 After this lecture you should be able to do four things: turn an example into a fixed-length vector; say why one layer of neurons cannot compute XOR and two layers can; compute the gradient of the loss for a single neuron and update its parameters once; and compute the gradient of every layer with one forward pass and one backward pass. Examples marked "made up for this post" are not from the lecture.
+
+```youtube
+url: https://www.youtube.com/watch?v=YfNmHxDHE-M
+title: ADL 2.1: How to Train a Model? (YouTube)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=AySPuO7vOvA
+title: ADL 2.2: What is a Model? (YouTube)
+```
 
 ## Training a model means answering three questions
 
@@ -380,16 +390,6 @@ Next: [Word Vectors, Language Models, and RNNs](/posts/ai/2026-09-30-ntu-adl2025
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=YfNmHxDHE-M
-title: ADL 2.1: How to Train a Model? (YouTube)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=AySPuO7vOvA
-title: ADL 2.2: What is a Model? (YouTube)
-```
 
 Original videos: [ADL 2.1: How to Train a Model? (YouTube)](https://www.youtube.com/watch?v=YfNmHxDHE-M), [ADL 2.2: What is a Model? (YouTube)](https://www.youtube.com/watch?v=AySPuO7vOvA), [ADL 2.3: What does the "Good" Function Mean? (YouTube)](https://www.youtube.com/watch?v=OjX-O9uuug8), [ADL 2.4: How can we Pick the "Best" Function? (YouTube)](https://www.youtube.com/watch?v=Uo3ZavxQyCs), [ADL 2.5: Backpropagation (YouTube)](https://www.youtube.com/watch?v=BHgssEwMxsY)
 

@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-27"
 date: 2026-09-27
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-platform, agent-orchestration, mcp-server]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 43
 ---
 
-> 🌏 [English version](/posts/daily/2026-09-27-ai-agent-github-digest-en)
+> :globe: [English version](/posts/daily/2026-09-27-ai-agent-github-digest-en)
 
 ## 今日亮點
 
@@ -19,7 +20,7 @@ series:
 
 ## Trending Repos
 
-### paperclipai/paperclip ⭐ 86,759
+### paperclipai/paperclip ★ 86,759
 
 [GitHub](https://github.com/paperclipai/paperclip)　·　TypeScript　·　MIT
 
@@ -30,7 +31,7 @@ series:
 
 ---
 
-### block/buzz ⭐ 34,783
+### block/buzz ★ 34,783
 
 [GitHub](https://github.com/block/buzz)　·　Rust　·　Apache-2.0
 
@@ -41,7 +42,7 @@ series:
 
 ---
 
-### zai-org/ZCode ⭐ 6,827
+### zai-org/ZCode ★ 6,827
 
 [GitHub](https://github.com/zai-org/ZCode)　·　TypeScript　·　Apache-2.0
 
@@ -52,7 +53,7 @@ series:
 
 ---
 
-### mobile-next/mobile-mcp ⭐ 7,236
+### mobile-next/mobile-mcp ★ 7,236
 
 [GitHub](https://github.com/mobile-next/mobile-mcp)　·　TypeScript　·　Apache-2.0
 

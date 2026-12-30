@@ -1,7 +1,7 @@
 ---
 title: "AI Agent 工程：不靠框架，從一個 chat-completion 呼叫做出 agent harness｜Stanford CS329Z 課程總覽"
 date: 2026-08-21
-updated: 2026-10-23
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag]
@@ -12,36 +12,41 @@ series:
 additionalSeries:
   - name: "Stanford CS 主線課程導讀"
     order: 16
-tldr: "CS329Z 是 Stanford 的 AI agent 工程課：先不靠框架手刻 RAG、工具呼叫與 agent 迴圈，再看 DSPy 這類框架抽掉了什麼，兩份作業分別是做 agent harness 與設計 agent 評估。課綱、指定閱讀、前九堂投影片與第一份作業的起始碼、資料和公開測試都拿得到；錄影要以選課身分登入 Canvas。"
-description: "Stanford CS329Z Engineering AI Agents 自學路線：從 RAG、工具與迴圈走到 context、記憶、多智慧體協調與優化，整理前九堂官方投影片、HW1 起始碼及 Terminal-Bench 客座指定閱讀。"
+tldr: "CS329Z 是 Stanford 的 AI agent 工程課：先不靠框架手刻 RAG、工具呼叫與 agent 迴圈，再看 DSPy 這類框架抽掉了什麼，兩份作業分別是做 agent harness 與設計 agent 評估。課綱、指定閱讀、前十一堂投影片與第一份作業的起始碼、資料和公開測試都拿得到；錄影已由 Stanford Online 在 YouTube 公開上架（第 1–19 堂已上架）。"
+description: "Stanford CS329Z Engineering AI Agents 自學路線：從 RAG、工具與迴圈走到 context、記憶、多智慧體協調與優化，整理前十一堂官方投影片（含 Terminal-Bench 客座與 agent 資料）及 HW1 起始碼。"
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
+> :globe: [English version](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片（第 1 場代表影片）。** [影片來源與說明](#課程影片來源)。各堂錄影由 Stanford Online 在 YouTube 公開上架，第 1–19 堂已上架；各堂導讀嵌入對應錄影，第 1 堂全片約 70 分鐘。
+
+```youtube
+url: https://www.youtube.com/watch?v=DGI4vucR71w
+title: What Are AI Agents? Agentic Systems Explained | Stanford CS329Z Lecture 1 with Diyi Yang
+```
 
 [CS329Z: Engineering AI Agents](https://cs329z.stanford.edu/) 是 Stanford 電腦科學系 2026 年秋季的三學分課。名字裡的關鍵字是 **Engineering**。它不是把最新的 agent 論文排成十週讀完，而是要學生把一套 agentic 系統從零做出來、量出來，然後在 Demo Day 上把它演一遍。
 
 課程官網開宗明義給的框架是「compound AI systems」：由 LLM、檢索器、工具、優化器多個元件組成、彼此互動的系統。官網說這代表 AI 應用建構方式的一次根本改變。整學期的三條軸線寫在第一堂的描述裡——拆解（decomposition）、資料（data）、評估（evaluation）。
 
-自學這門課，可以沿著「先做出來，再讓它可靠」讀下去：前段手刻檢索與工具，中段管理 context、記憶與多智慧體，接著用資料和評估決定如何優化。本文整理材料入口與起步方式；第 4、5 週導讀已補入實際投影片，第 6 週接上 Terminal-Bench 指定閱讀。錄影仍須課程 Canvas 權限。
+自學這門課，可以沿著「先做出來，再讓它可靠」讀下去：前段手刻檢索與工具，中段管理 context、記憶與多智慧體，接著用資料和評估決定如何優化。本文整理教材入口與起步方式；系列改為一堂一篇：第 1～11 堂已依實際投影片逐頁帶讀，第 12 堂以後依課表與指定閱讀預習。錄影由 Stanford Online 在 YouTube 公開上架，第 1–19 堂已上架。
 
 ## 把系列讀成一次接得起來的工程練習
 
-[官方課程](https://cs329z.stanford.edu/)的路徑很清楚：先做核心元件，再組 agent harness，接著用資料改善，最後證明它真的有效。本系列依第一堂導讀的方式重整：分清官方材料與本文解釋，沿機制展開，以例子連起來，再給出有答案判準的理解檢查。對要做繁中公司助理的讀者，每週都可以接回同一個工作問題。
+[官方課程](https://cs329z.stanford.edu/)的路徑很清楚：先做核心元件，再組 agent harness，接著用資料改善，最後證明它真的有效。本系列依第一堂導讀的方式重整：分清官方教材與本文解釋，沿機制展開，以例子連起來，再給出有答案判準的理解檢查。對要做繁中公司助理的讀者，每一堂都可以接回同一個工作問題。
 
 ### 從請求開始，把證據一路留下來
 
-先用本文自擬任務：「從公司信件說明為什麼交付延期。」檢索要找支持與反例，工具要回傳實際結果，記憶要保存有用狀態，不能把猜測變成事實。從[第一堂](/posts/ai/2026-09-09-stanford-cs329z-compound-ai-systems)開始，沿系列順序讀後續週次。每增加一個元件，都問下一次模型呼叫看得到什麼，以及哪項證據證明動作確實發生。
+先用本文自擬任務：「從公司信件說明為什麼交付延期。」檢索要找支持與反例，工具要回傳實際結果，記憶要保存有用狀態，不能把猜測變成事實。從[第一堂](/posts/ai/2026-09-09-stanford-cs329z-lecture-01-compound-ai-systems)開始，沿系列順序一堂一堂讀下去。每增加一個元件，都問下一次模型呼叫看得到什麼，以及哪項證據證明動作確實發生。
 
 ### 找到失敗位置，再決定改哪一層
 
 漏掉原信，先查檢索與索引；交接後語意變形，先查交接契約；答案正確但太貴，才談成本優化。多 agent、長 context 與增加推理都是有成本的實驗。留下一條可重播軌跡，做一項有界修改，在同一任務與評分器下比較，才知道改動有沒有對準問題。
 
-### 先讀材料狀態，再決定怎麼使用導讀
+### 先讀教材狀態，再決定怎麼使用導讀
 
-截至 2026-10-23，官網連出 Lecture 01–09。後續週次目前是依課表與指定閱讀寫的預習，不能當成尚未發生的課堂紀錄；閱讀 Digest 也與主線解釋分開。自學者可用公開投影片與論文，[錄影則需課程 Canvas 權限](https://cs329z.stanford.edu/logistics.html)。有文章導讀，不表示有公開影片。
+截至 2026-10-29，官網連出 Lecture 01–11（到 10/28 的 Data for Agentic Systems）。第 12 堂以後目前是依課表與指定閱讀寫的預習，不能當成尚未發生的課堂紀錄；閱讀 Digest 也與主線解釋分開。自學者可用公開投影片與論文，[錄影也已公開上架](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)（第 1–19 堂已上架）。
 
 **理解檢查**：助理找到正確信件，寫出合理解釋，並說已寄信，還缺什麼證據？**答案判準**：先確認解釋有保留原信的不確定性；寄送則要有實際工具結果與對應授權。「已完成」一句話無法證明這兩件事。
 
@@ -91,9 +96,9 @@ DSPy 出自 Stanford NLP。[Omar Khattab](https://omarkhattab.com/) 在 Stanford
 
 ## 作業長什麼樣
 
-**截止日期**：HW1 10/5 出、10/30 交；專案提案 10/9 交；HW2 10/26 出、11/20 交；期中 demo 錄影 11/4 交、期中報告 11/6 交；論文影片 11/13 交；論文影片互評（兩支）11/30 交；期末報告與系統 demo 在 12/7–12/11 的期末週，時間未定。有明列時間的提交截止為晚間11:59（太平洋時間）；發布日沒有公告時間，期末展示與報告時段仍待公告。
+**截止日期**：HW1 10/5 出、10/30 交；專案提案 10/9 交；HW2 10/26 出、11/20 交；期中 demo 錄影 11/4 交、期中報告 11/6 交；論文影片 11/13 交；論文影片互評（兩支）11/30 交；期末報告在 12/7–12/11 的期末週，Final Project Demo Day 定在 12/9（週三）下午 3:30–6:30，地點待公告。有明列時間的提交截止為晚間11:59（太平洋時間）；發布日沒有公告時間，期末報告的截止時段仍待公告。
 
-兩份作業合計一成半，各自綁一場口頭測驗。[現行Logistics](https://cs329z.stanford.edu/logistics.html)寫十分鐘、閉書；第一堂投影片曾寫十五分鐘，兩份材料有差異。實際安排應依教學團隊最新公告，不自行指定投影片優先。
+兩份作業合計一成半，各自綁一場口頭測驗。[現行Logistics](https://cs329z.stanford.edu/logistics.html)寫十分鐘、閉書；第一堂投影片曾寫十五分鐘，兩份教材有差異。實際安排應依教學團隊最新公告，不自行指定投影片優先。
 
 **HW1: Build an Agentic Harness**（第 3 到 6 週）。做一個公司內部用的 AI 助理，而且**不准用任何 agent 框架**：只有一個 chat-completion 呼叫，其餘全是你自己寫的程式碼。語料是一份真實的企業 email 封存。你先寫能在上面檢索與推理的 LLM 管線，再一路長成完整的 agent harness：工具、終端機、記憶、加上人類審核（human in the loop）。**這是整門課的分水嶺**，因為課程的核心主張整個壓在這一份上。
 
@@ -124,7 +129,7 @@ DSPy 出自 Stanford NLP。[Omar Khattab](https://omarkhattab.com/) 在 Stanford
 
 > **HW2: Data for Agents** (Weeks 6–8). Given a staff-provided agent, collect and curate data to optimize its performance — data selection, quality filtering, finding maximally informative examples, synthetic data generation, and building optimization data (SFT or preference pairs). Deliverable: a curated dataset, a data card, and an analysis.
 
-課程沒有說明為什麼刪。可以確認的只有兩件事：資料那兩堂課還在課表上（第 11、12 堂，Data for Agentic Systems），現在沒有作業掛在它們後面；以及論文影片與同儕互評是在同一個 commit 裡補進來的。
+課程沒有說明為什麼刪。可以確認的只有兩件事：資料那兩堂課還在課表上（第 11 堂 Data for Agentic Systems、第 12 堂 Data Selection & Quality），現在沒有作業掛在它們後面；以及論文影片與同儕互評是在同一個 commit 裡補進來的。
 
 接下來三十小時內，評分表被連改四次，專案的比重一路加到一半。原本叫 oral exam 的那兩場也在這輪改名成 HW-based quiz。
 
@@ -144,9 +149,9 @@ DSPy 出自 Stanford NLP。[Omar Khattab](https://omarkhattab.com/) 在 Stanford
 
 ## 自學者實際拿得到什麼
 
-先講結論：**拿得到課綱、閱讀清單，以及一堂一堂放出來的投影片；HW1 起始碼與測試也已公開；錄影仍需登入 Canvas。**
+先講結論：**拿得到課綱、閱讀清單，以及一堂一堂放出來的投影片；HW1 起始碼與測試也已公開；錄影由 Stanford Online 在 YouTube 公開上架，第 1–19 堂已上架。**
 
-**拿得到：前九堂投影片，而且不用登入。** 截至 2026-10-23，[官方課表](https://cs329z.stanford.edu/)已連到 10/21 的 Optimization。自學可以照下面的順序讀：
+**拿得到：前十一堂投影片，而且不用登入。** 截至 2026-10-29，[官方課表](https://cs329z.stanford.edu/)已連到 10/28 的 Data for Agentic Systems。自學可以照下面的順序讀：
 
 | 日期 | 講次 | 官方投影片 |
 |---|---|---|
@@ -159,17 +164,21 @@ DSPy 出自 Stanford NLP。[Omar Khattab](https://omarkhattab.com/) 在 Stanford
 | 10/14 | Lecture 7: Agent Memory Architectures | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) |
 | 10/19 | Lecture 8: Multi-Agent Systems | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) |
 | 10/21 | Lecture 9: Optimization | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) |
+| 10/26 | Lecture 10: Guest Lecture — Terminal-Bench | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) |
+| 10/28 | Lecture 11: Data for Agentic Systems | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) |
 
-第二堂實際講的是給開發者的模型內部知識；同週指定的 Anthropic workflow 分類是另一份閱讀。第三到第五堂接著走 RAG、工具與框架。新公開的第六、七堂把迴圈延伸成 context 與記憶設計，第八、九堂再回答要不要分工、該優化哪一層。
+第二堂實際講的是給開發者的模型內部知識；Anthropic 的 workflow 分類則是第六堂的指定閱讀。第三到第五堂接著走 RAG、工具與框架。新公開的第六、七堂把迴圈延伸成 context 與記憶設計，第八、九堂再回答要不要分工、該優化哪一層。第十堂由 Terminal-Bench 作者講怎麼寫評估任務、驗證器與任務版本，第十一堂整理 agent 資料的兩種形式、五種來源，以及資料會意外教會模型的捷徑。
 
 | 自學階段 | 要回答的工程問題 | 本站導讀 |
 |---|---|---|
-| 做出元件：Lecture 1–5 | 哪一步是檢索、模型判斷或程式控制？ | [第 1 週](/posts/ai/2026-09-09-stanford-cs329z-compound-ai-systems)、[第 2 週](/posts/ai/2026-09-10-stanford-cs329z-week2-workflows-rag)、[第 3 週](/posts/ai/2026-09-10-stanford-cs329z-week3-tools-dspy) |
-| 留住進度：Lecture 6–7 | 工具輸出太長時保留什麼？跨 session 記住什麼？ | [第 4 週：context 與記憶](/posts/ai/2026-09-10-stanford-cs329z-week4-react-memory) |
-| 分工與改善：Lecture 8–9 | 平行收益能否抵過協調成本？資料與評估足以支持優化嗎？ | [第 5 週：協調與優化](/posts/ai/2026-09-10-stanford-cs329z-week5-multiagent-optimization) |
-| 驗收成果：Week 6 指定閱讀 | agent 說完成之後，環境真的符合要求嗎？ | [第 6 週：Terminal-Bench 與資料飛輪](/posts/ai/2026-09-10-stanford-cs329z-week6-data-flywheel) |
+| 做出元件：Lecture 1–5 | 哪一步是檢索、模型判斷或程式控制？ | [第 1 堂](/posts/ai/2026-09-09-stanford-cs329z-lecture-01-compound-ai-systems)、[第 2 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-02-llms-for-builders)、[第 3 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-03-rag)、[第 4 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-04-tool-use)、[第 5 堂](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks) |
+| 留住進度：Lecture 6–7 | 工具輸出太長時保留什麼？跨 session 記住什麼？ | [第 6 堂：context](/posts/ai/2026-09-10-stanford-cs329z-lecture-06-design-patterns)與[第 7 堂：記憶](/posts/ai/2026-09-10-stanford-cs329z-lecture-07-memory) |
+| 分工與改善：Lecture 8–9 | 平行收益能否抵過協調成本？資料與評估足以支持優化嗎？ | [第 8 堂：協調](/posts/ai/2026-09-10-stanford-cs329z-lecture-08-multi-agent)與[第 9 堂：優化](/posts/ai/2026-09-10-stanford-cs329z-lecture-09-optimization) |
+| 驗收與資料：Lecture 10–11 | agent 說完成之後，環境真的符合要求嗎？訓練資料會意外教會它什麼？ | [第 10 堂：Terminal-Bench](/posts/ai/2026-09-10-stanford-cs329z-lecture-10-terminal-bench)與[第 11 堂：資料飛輪](/posts/ai/2026-09-10-stanford-cs329z-lecture-11-data-for-agents) |
+| 資料與評估：Lecture 12–15 | 哪些資料值得留？四元組寫完整了，才能相信裁判嗎？ | [第 12 堂：資料選擇](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection)、[第 13 堂：benchmark](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)、[第 14 堂：Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、[第 15 堂：LLM 裁判](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge) |
+| 安全與應用：Lecture 16–19 與 Demo Day | agent 可以做什麼？在程式碼與個人助理情境能走多遠？ | [第 16 堂：SWE-bench 客座](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)、[第 17 堂：安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)、[第 18 堂：coding agent](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)、[第 19 堂：personal agent](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents)、[最終回：Demo Day 與延伸前沿主題](/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers) |
 
-這張表是本文安排的閱讀路線。第 6 週客座尚未開講，該週新增內容依公開論文與指定閱讀撰寫；第 7 週以後仍以課表指定閱讀導讀為主，不當作已取得的課堂口述。
+這張表是本文安排的閱讀路線。堂次編號依官方投影片檔名；11/9 與 11/16 加入兩堂客座後，後面的講次往後順延，第 18、19 堂的投影片還沒掛上，編號依課表順序推算。第 12 堂以後的導讀仍以課表指定閱讀為主（部分堂次的投影片後來已公開，導讀尚未依投影片改寫），不當作已取得的課堂口述；第 14 堂爐邊對談沒有讀物，導讀依錄影字幕寫成；第 16 堂 SWE-bench 客座的導讀依錄影字幕與指定讀物寫成。感恩節週（11/23、11/25）停課，原訂 12/2 的前沿主題課已移除。
 
 **拿得到：整份閱讀清單，而且每一條都是可點的連結。** 指定閱讀與補充閱讀，大半指向 arXiv，其餘指向 [BAIR 那篇 compound AI systems 部落格文](https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/)、[MCP 規格](https://modelcontextprotocol.io/specification/2025-06-18)、[Anthropic 的 Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) 等公開頁面。沒有一條鎖在 Canvas 後面。
 
@@ -177,11 +186,11 @@ DSPy 出自 Stanford NLP。[Omar Khattab](https://omarkhattab.com/) 在 Stanford
 
 **拿得到：課程網站的原始碼與修改史。** 上一節那些課綱變動就是從這裡讀出來的。
 
-**拿不到（至少現在）：錄影。** 課堂有錄，但官網寫的是錄影放在 Canvas，要用選課生身分登入。第一堂投影片則寫「Lecture slides and videos will be posted online」。兩個說法還沒對上，公開錄影會不會出現，要再等等看。
+**拿得到（陸續上架）：錄影。** Stanford Online 在 YouTube 開了[課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)，2026-11-09 至 11-18 約每天一堂，依序上架第 1–10 堂（第 10 堂是 Terminal-Bench 客座）；11-24 至 11-30 接著上架第 11–16 堂（含 11/9 Andrew Ng 爐邊對談與 11/16 SWE-bench 客座），12-01 至 12-04 接著上架第 17–19 堂。第一堂投影片寫的「Lecture slides and videos will be posted online」正在兌現，後續堂次陸續上架。
 
-**拿得到：HW1 起始碼、資料與公開測試。** 官網 Logistics 頁已連到[官方 starter repo](https://github.com/cs329z/assignment1-harness)，裡面有作業講義、壓縮的企業郵件封存、Cardinal Energy 文件、待實作的 adapter、確定性與 live 測試，以及模擬使用者評估。Cardinal Energy 是虛構公司；講義把另一份 email archive 說明為真實企業郵件。這已足夠讓自學者照正式介面開工，但 starter 並不是完成的解答。
+**拿得到：HW1 起始碼、資料與公開測試。** 官網 Logistics 頁已連到[官方 starter repo](https://github.com/cs329z/assignment1-harness)，裡面有作業講義、壓縮的企業郵件封存、Cardinal Energy 文件、待實作的 adapter、確定性與 live 測試，以及模擬使用者評估。Cardinal Energy 是虛構公司；講義把另一份 email archive 說明為真實企業郵件。這已足夠讓自學者照正式介面開工，但 starter 並不是完成的解答。HW2 已在 10/26 發布，不過官網截止日期表沒有連出公開檔案，cs329z 的 GitHub 組織也還沒有 HW2 repo（2026-10-29 查）。
 
-**客座閱讀：10/26 主題已確定為 Terminal-Bench。** [官方課表](https://cs329z.stanford.edu/)已列講者 Ryan Marten、Alex Shaw，指定閱讀為專案站與論文；11/16 仍標 TBA。10/26 尚未開講，公開論文可先讀，但不能當作客座錄影或講授紀錄。
+**拿得到：10/26 Terminal-Bench 客座的投影片。** [官方課表](https://cs329z.stanford.edu/)列出講者 Ryan Marten、Alex Shaw，[投影片](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf)、專案站與論文都能讀；Terminal-Bench 客座的錄影已在 2026-11-18 公開上架。11/16 的另一場客座是 SWE-bench，由 Carlos Jimenez 與 Alexander Wettig（Anthropic）主講，沒有投影片；錄影 2026-11-30 上架，見[第 16 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)。
 
 還有一件跟教材無關但值得看的東西：這門課的誠信條款花了一整段講怎麼用 AI 工具，語氣跟大多數學校的禁令很不一樣。
 
@@ -224,7 +233,7 @@ Part 1 先做 email 優先級分類、每日摘要、從零寫 BM25，以及多�
 | 面向 | 判斷 |
 | --- | --- |
 | 來源權威 | 當期課程範圍與已公告截止日的一手來源 |
-| 取得方式 | 公開材料可讀，錄影另需Canvas權限 |
+| 取得方式 | 公開教材可讀，錄影由Stanford Online陸續公開上架 |
 | 證據邊界 | 課表仍可能變更，未發布投影片不代表內容已講授 |
 
 ### 領域背景
@@ -235,12 +244,12 @@ Part 1 先做 email 優先級分類、每日摘要、從零寫 BM25，以及多�
 
 歡迎詞先把agent放進複合系統，再要求學生手刻RAG、工具與迴圈，之後回看框架抽象。HW1把元件接成harness；HW2則用不同grader與四元組規格評估既有agent。口試要求學生說明自己交出的程式；Logistics允許經驗證的AI生成程式碼，但不允許AI代寫專案報告。
 
-課表也是材料發布地圖：投影片發布後才掛連結。未來主題描述證明的是計畫範圍，不能當作講師已說過的內容。因此，後續週次會明示目前是指定閱讀預習。
+課表也是教材發布地圖：投影片發布後才掛連結。未來主題描述證明的是計畫範圍，不能當作講師已說過的內容。因此，後續各堂會明示目前是指定閱讀預習。
 
 ### 深入要點
 
 - 課堂討論範圍與作業實作規則不同：課堂可以拆解框架，作業仍可禁止使用框架。
-- 公開文件與錄影權限分開；看得到課程頁，不表示影片也公開。
+- 公開文件與錄影的發布時程分開；看得到課程頁，不表示該堂影片已上架。
 
 ### Reviewer 一句話評
 
@@ -248,7 +257,7 @@ Part 1 先做 email 優先級分類、每日摘要、從零寫 BM25，以及多�
 
 ### 給你的 take-away
 
-挑一週的學習目標，做出一個能證明理解的最小產物，並準備解釋它有效的證據。
+挑一堂的學習目標，做出一個能證明理解的最小產物，並準備解釋它有效的證據。
 
 ## 讀物 2｜官方專案要求
 
@@ -292,16 +301,27 @@ Agent展示容易隱藏選題、失敗與安裝條件。專案規格要求把這
 
 ## 課程影片來源
 
-[官方 Logistics 頁](https://cs329z.stanford.edu/logistics.html)說明錄影由課程 Canvas 提供，需登入取得。本次投影片地圖與週導讀更新依公開教材撰寫，未取得需認證的錄影或逐字稿。
+- 課程播放清單：[Stanford CS329Z Engineering AI Agents | Autumn 2026](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)（Stanford Online 頻道）
+- 第 1–10 堂已於 2026-11-09 至 11-18 公開上架，第 11–16 堂於 11-24 至 11-30 上架，第 17–19 堂於 12-01 至 12-04 上架；期末 Demo Day（12/9）尚未舉行。各堂導讀嵌入對應錄影，本篇導言嵌第 1 堂（全片約 70 分鐘）。
+- 查核日期：2026-12-07。上架前「錄影需登入課程 Canvas」的說法已不再適用。
 
 課程與錄影入口：
 
 - [官方課程／講次來源](https://cs329z.stanford.edu/)
 - [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
 
-查核日期：2026-10-23。
-
 ## 更新紀錄
+
+- 2026-12-07：錄影上架狀態更新到第 1–19 堂（第 17–19 堂於 12/1–12/4 上架，Demo Day 尚未舉行），各堂導讀同步嵌入對應錄影；清理與已復活週次文衝突的舊轉址，週次文網址改連回週次文本身。
+
+- 2026-12-01：錄影上架狀態更新到第 1–16 堂（11/16 以前的課堂都已上架），刪掉「清單內另有兩支影片尚未公開」。
+- 2026-12-01：第 16 堂 SWE-bench 客座的導讀上線，閱讀路線表與自學資源段落改為連結；更正自學資源段落的錄影上架日期（11/18 上架的是 Terminal-Bench 客座，SWE-bench 客座是 11/30）。
+- 2026-12-01：第 14 堂 Andrew Ng 爐邊對談的導讀上線，閱讀路線表改為連結，並註明這篇依錄影字幕寫成。
+- 2026-12-01：官網在 11/9（Andrew Ng 爐邊對談）、11/16（SWE-bench 客座）加入兩堂客座課，後續講次往後順延、前沿主題課移除：更新閱讀路線表的講次與 Demo Day 日期（12/9 下午 3:30–6:30）。
+- 2026-11-19：Stanford Online 於 2026-11-13 至 11-18 再上架第 5–10 堂錄影，同步更新已上架範圍、Terminal-Bench 客座的錄影取得方式與查核日期。
+- 2026-11-13：Stanford Online 於 YouTube 公開上架課程錄影（第 1–4 堂），總覽嵌入第 1 堂代表影片、改寫影片狀態與來源區，同步更新 tldr 與自學資源清單。
+- 2026-10-29：系列由一週一篇改為一堂一篇（第 1–19 堂，第 16 堂客座待公布），閱讀路線表補到第 19 堂，舊週文網址轉到對應堂次。
+- 2026-10-29：投影片地圖擴充到 Lecture 11（Terminal-Bench 客座、Data for Agentic Systems），改寫閱讀路線與客座段落中「尚未開講」的說法，補 HW2 起始檔尚未公開的現況，並重查錄影取得方式。
 
 - 2026-10-23：將上課資訊與截止日期併回相關段落，歷史統計與查證紀錄移入研究筆記。
 

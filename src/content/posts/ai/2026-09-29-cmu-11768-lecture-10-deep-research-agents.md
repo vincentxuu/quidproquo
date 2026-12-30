@@ -26,7 +26,7 @@ glossary:
     context: "BrowseComp-Plus 在固定語料裡刻意放進這類文件。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-lecture-10-deep-research-agents-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-lecture-10-deep-research-agents-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -35,6 +35,11 @@ glossary:
 [CMU 11-768 AI Agents](https://www.cmu-agents.com/) 是 Daniel Fried 與 Graham Neubig 在 2026 秋季開的 agent 課，Domains 模組依序講 coding agent、computer use agent，第三個領域就是 deep research。第 10 講（9/24）由 [Akari Asai](https://akariasai.github.io/) 客座主講，她是 [OpenScholar](https://arxiv.org/abs/2411.14199)（arXiv:2411.14199，Nature 2026）的第一作者、[DR Tulu](https://arxiv.org/abs/2511.19399)（arXiv:2511.19399，ICML 2026）的共同第一作者，所以這一講有一半是在講她自己怎麼做這件事。
 
 Deep research agent 指的是：接到一個需要多次搜尋、跨多份文件綜合的研究問題，自己規劃、搜尋、反思、再搜尋，最後交出一份附引用的長答案。投影片把一堂課切成三塊——**評測**（benchmark、rubric、引用支持）、**建模**（怎麼學會搜尋與綜合）、**檢索**（怎麼替 agent 的下一步找到證據）。這篇照同樣的順序走。
+
+```youtube
+url: https://www.youtube.com/watch?v=nKUBrXFQBUM
+title: CMU AI Agents 2026: 10. Deep Research
+```
 
 ## 一次搜尋和很多次搜尋差在哪
 
@@ -324,16 +329,11 @@ L10 是 Domains 模組的第三講，也是 Training 模組中間插進來的一
 - [Deep Research Agent 怎麼蓋：多輪搜尋規劃、衝突調和、可驗證結論](/posts/ai/2026-06-04-autonomous-deep-research-agent)
 - [從搜尋結果到可靠引用：URL 去重、來源分級與 Claim-Source Mapping](/posts/ai/2026-08-22-search-results-reliable-citations)
 - [CS336 Lecture 16：RLVR 用可驗證獎勵擴大推理，但 GRPO 不是免費的 PPO](/posts/ai/2026-08-22-cs336-rlvr)
-- [Stanford CS329Z 導讀 Week 7：分數別騙自己，資料再做大——期中驗收週](/posts/ai/2026-09-10-stanford-cs329z-week7-eval-benchmarks)
+- [Stanford CS329Z 第 13 堂：分數別騙自己](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks)與[第 12 堂：資料選擇](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection)
 
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 10 講的公開錄影（Akari Asai 主講）；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=nKUBrXFQBUM
-title: CMU AI Agents 2026: 10. Deep Research
-```
 
 原始影片：[CMU AI Agents 2026: 10. Deep Research](https://www.youtube.com/watch?v=nKUBrXFQBUM)
 

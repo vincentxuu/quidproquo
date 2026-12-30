@@ -165,6 +165,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'llm-auto-model-routing',
+    category: 'ai-agents',
+    names: { 'zh-TW': 'AI Auto Model——自動選模與 LLM 路由', en: 'AI Auto Model: Automatic Model Selection and LLM Routing' },
+    descriptions: {
+      'zh-TW': '按下 Auto 之後，系統替每個請求決定模型、推理強度、供應商與失敗後換誰。從十個產品怎麼做，到規則、學習式與級聯三條路線，再到怎麼判斷值不值得、長對話裡換模型的代價與上線後看不見的失效；每篇都回到同一個問題：對照的基線是什麼。',
+      en: 'After you click Auto, the system decides the model, reasoning effort, provider, and fallback for every request. From how ten products do it, through rules, learned routers, and cascades, to judging whether routing pays off, the cost of switching models in long conversations, and the failures that never show up in error rates; every post comes back to one question: what is the baseline?',
+    },
+  },
+  {
     slug: 'ask-ai-practice',
     category: 'ai-agents',
     names: { 'zh-TW': 'Ask AI 實戰', en: 'Ask AI in Practice' },
@@ -185,10 +194,10 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
   {
     slug: 'browser-automation-mcp',
     category: 'engineering',
-    names: { 'zh-TW': '瀏覽器自動化與 MCP', en: 'Browser Automation and MCP' },
+    names: { 'zh-TW': 'AI 瀏覽器自動化', en: 'AI Browser Automation' },
     descriptions: {
-      'zh-TW': '讓 agent 開瀏覽器的幾條路線：Playwright、Puppeteer、Chrome DevTools 三個 MCP server 的取捨，視覺驅動的 Midscene，以及各家 CLI agent 內建瀏覽器能力的差別。重點在什麼情況下哪條路線會失敗。',
-      en: 'The routes for putting a browser in an agent’s hands: the trade-offs between the Playwright, Puppeteer and Chrome DevTools MCP servers, vision-driven Midscene, and how the CLI agents differ in what they can drive natively. Focused on where each route breaks.',
+      'zh-TW': '讓 AI 操作瀏覽器，從上到下拆成五層：給 coding agent 的工具、寫程式用的 AI SDK、自己決定下一步的 agent、把動作送進瀏覽器的 driver 與協定，以及用什麼瀏覽器、跑在哪裡。每篇談一層裡的一個選擇，重點在它什麼時候會失敗。',
+      en: 'Putting a browser in an AI’s hands, taken apart layer by layer: tools for coding agents, AI SDKs you script against, agents that pick their own next step, the drivers and protocols that carry each action, and which browser runs where. Each post covers one choice in one layer, focused on where it breaks.',
     },
   },
   {
@@ -229,57 +238,12 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
-    slug: 'laos-crags',
-    category: 'climbing',
-    names: { 'zh-TW': '寮國岩場', en: 'Laos Climbing Crags' },
-    descriptions: {
-      'zh-TW': '從他曲的 Pha Tam Kam 與 Tha Falang、萬榮的喀斯特岩壁到龍坡邦的河壁，按風格、級數、季節與交通選目的地。每篇分開介紹路線、接近方式、住宿、岩栓與醫療風險。',
-      en: 'Choose Lao climbing destinations by style, grade, season and transport, from Pha Tam Kam and Tha Falang in Thakhek to the karst walls of Vang Vieng and the river walls of Luang Prabang. Each guide covers routes, approaches, lodging, bolts and medical risk.',
-    },
-  },
-  {
-    slug: 'vietnam-crags',
-    category: 'climbing',
-    names: { 'zh-TW': '越南岩場', en: 'Vietnam Climbing Crags' },
-    descriptions: {
-      'zh-TW': '從諒山 Hữu Lũng 的 267 條果園石灰岩運攀，到吉婆島的海島屋頂與蘭夏灣的沙灘運動攀岩與深水抱石，按風格、級數、季節、潮汐與交通選目的地。每篇分開介紹路線、接近方式、通行費、封閉與在地規範。',
-      en: 'Choose Vietnamese climbing destinations by style, grade, season, tide and transport, from the 267 orchard limestone sport routes at Hữu Lũng to island roofs on Cat Ba and beach sport climbing plus deep water soloing in Lan Hạ Bay. Each guide covers routes, approaches, access fees, closures and local rules.',
-    },
-  },
-  {
-    slug: 'building-knowledge-bases',
-    category: 'learning',
-    names: { 'zh-TW': '知識庫怎麼建', en: 'Building Knowledge Bases' },
-    descriptions: {
-      'zh-TW': '同一套問題走三遍：給未來的自己（個人筆記）、給同事（團隊 wiki）、給模型（RAG 用的 AI 知識庫）。每段都回答收什麼、怎麼整理、怎麼找到、誰來維護，方法作者的主張和實證研究分開寫。',
-      en: 'The same four questions asked three times: for your future self (personal notes), for colleagues (team wikis), and for a model (an AI knowledge base for RAG). Each part covers what to keep, how to organize it, how it gets found, and who maintains it, with method authors’ claims kept apart from empirical research.',
-    },
-  },
-  {
-    slug: 'malaysia-crags',
-    category: 'climbing',
-    names: { 'zh-TW': '馬來西亞岩場', en: 'Malaysia Climbing Crags' },
-    descriptions: {
-      'zh-TW': '從玻璃市的石灰岩運攀、蘭卡威的私人岩場與深水抱石，到黑風洞、怡保、刁曼島多段與砂拉越洞穴。每個岩場分開介紹路線、接近方式、在地規範、岩栓狀態與指南書。',
-      en: 'From Perlis limestone sport climbing and Langkawi’s private crags and deep-water soloing to Batu Caves, Ipoh, Tioman multipitch and Sarawak caves. Each crag guide covers routes, approaches, local rules, bolt condition and guidebooks.',
-    },
-  },
-  {
-    slug: 'thailand-crags',
-    category: 'climbing',
-    names: { 'zh-TW': '泰國岩場', en: 'Thailand Climbing Crags' },
-    descriptions: {
-      'zh-TW': '從喀比半島的 Tonsai 與 Railay、Ao Nang 本島的 North Wall 與 Chong Phli，到清邁 Crazy Horse、清道、華富里、北標與龜島抱石，按風格、級數、季節與交通選目的地。每篇分開介紹具名路線、接近方式、進入規定、岩栓狀態與指南書。',
-      en: 'Choose Thai climbing destinations by style, grade, season and transport, from Tonsai and Railay on the Krabi peninsula and the Ao Nang mainland crags to Crazy Horse, Chiang Dao, Lopburi, Nam Pha Pa Yai and Koh Tao bouldering. Each guide covers named routes, approaches, access rules, bolt condition and guidebooks.',
-    },
-  },
-  {
     slug: 'climbing-gear-travel',
     category: 'climbing',
     names: { 'zh-TW': '出國攀岩裝備', en: 'Climbing Travel Gear' },
     descriptions: {
-      'zh-TW': '帶裝備出國攀岩時讀：依目的地決定帶什麼、繩要多長，攀岩裝備怎麼過安檢與航司行李規定，2020 年後攀岩者實際怎麼分托運與登機，再挑托運主袋、岩場包和多繩距攀登包。裝備本身怎麼挑與保養，交給「攀岩裝備」系列。',
-      en: 'For climbers flying abroad with their gear: what to bring for each destination and how long a rope you need, how climbing gear fares at airport security and under airline baggage rules, how climbers actually split checked and cabin luggage (examples from 2020 on), then choosing a checked bag, crag pack and multipitch pack. How to choose and care for each piece of gear is covered in the Climbing Gear series.',
+      'zh-TW': '帶裝備出國攀岩時讀：依目的地決定帶什麼、繩要多長、挑哪一條繩，攀岩裝備怎麼過安檢與航司行李規定，2020 年後攀岩者實際怎麼分托運與登機，再挑托運主袋、岩場包和多繩距攀登包。裝備本身怎麼挑與保養，交給「攀岩裝備」系列。',
+      en: 'For climbers flying abroad with their gear: what to bring for each destination, how long a rope you need and which one to buy, how climbing gear fares at airport security and under airline baggage rules, how climbers actually split checked and cabin luggage (examples from 2020 on), then choosing a checked bag, crag pack and multipitch pack. How to choose and care for each piece of gear is covered in the Climbing Gear series.',
     },
   },
   {
@@ -317,6 +281,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     descriptions: {
       'zh-TW': '把資料從外面弄進來的整條路：搜尋要租雲端 API 還是自己架、爬取工具怎麼選、被反爬擋住怎麼辦，最後怎麼把這些接成一條研究流程。每篇談一個決定，讀完能拼出一套自己的取得管道。',
       en: 'The full path for getting data in from outside: renting a cloud search API versus self-hosting one, choosing among the scraping tools, what to do when anti-bot defenses block you, and how to wire it all into a research pipeline. One decision per post.',
+    },
+  },
+  {
+    slug: 'always-on-agents',
+    category: 'ai-agents',
+    names: { 'zh-TW': '常駐型 AI agent', en: 'Always-On AI Agents' },
+    descriptions: {
+      'zh-TW': '關掉 app 還會自己決定做什麼的 agent。先拆它們的零件與「會自己醒來」的三個等級，再依「它在哪台電腦上跑」分四條路線看各家的設計取捨，最後談它們怎麼出錯、值不值得、出事誰負責、怎麼從唯讀開始用。',
+      en: 'Agents that keep deciding what to do after you close the app. The series takes apart their components and the three levels at which they wake, follows four routes defined by whose computer they run on, then covers how they go wrong, whether they are worth it, who is liable, and how to start read-only.',
     },
   },
   {
@@ -380,6 +353,33 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     descriptions: {
       'zh-TW': '每日 AI 動態速覽。',
       en: 'A daily digest of AI developments.',
+    },
+  },
+  {
+    slug: 'ai-common-failures',
+    category: 'ai-agents',
+    names: { 'zh-TW': 'AI 通病', en: 'AI Common Failures' },
+    descriptions: {
+      'zh-TW': '針對 AI 相關寫作與介紹文章的常見通病，如否定式對比、意義抬高、指示型摘要、過度概括，說明如何認出與修正。',
+      en: 'Common pitfalls in AI-related writing and introductions, such as negative contrast, overstated significance, instructive summaries, and overgeneralization — how to spot and fix them.',
+    },
+  },
+  {
+    slug: 'ai-agent-security-tooling-map',
+    category: 'ai-agents',
+    names: { 'zh-TW': 'AI Agent 資安工具地圖', en: 'AI Agent Security Tooling Map' },
+    descriptions: {
+      'zh-TW': '圖解 AI Agent 資安工具的版圖與關係，釐清各工具在防禦、偵測與回應層的定位。',
+      en: 'Mapping the landscape of AI agent security tools, clarifying each tool\u2019s role in defense, detection, and response layers.',
+    },
+  },
+  {
+    slug: 'agent-isolation-boundaries',
+    category: 'ai-agents',
+    names: { 'zh-TW': 'Agent 隔離邊界', en: 'Agent Isolation Boundaries' },
+    descriptions: {
+      'zh-TW': '探討 Agent 與主機、網路、資料之間的隔離邊界，以及如何確保 Agent 動作不越界。',
+      en: 'Exploring isolation boundaries between agents and hosts, networks, and data, and how to keep agent actions within bounds.',
     },
   },
   {
@@ -561,8 +561,8 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     category: 'courses',
     names: { 'zh-TW': 'Stanford CS329Z 導讀', en: 'Reading Stanford CS329Z' },
     descriptions: {
-      'zh-TW': 'Stanford CS329Z Fall 2026 自學導讀：前九堂投影片附頁碼對照，各週指定閱讀分篇深讀，從 agent 迴圈、記憶與協調走到評估、安全及主動式助理。',
-      en: 'A self-study guide to Stanford CS329Z Fall 2026: page-linked guides to nine slide decks and individual reading digests, from agent loops, memory and coordination to evaluation, safety and proactive assistants.',
+      'zh-TW': 'Stanford CS329Z Fall 2026 自學導讀：一堂一篇，投影片附頁碼對照，指定閱讀分篇深讀，從 agent 迴圈、記憶與協調走到評估、安全及主動式助理；錄影由 Stanford Online 公開上架（第 1–19 堂已上架）。',
+      en: 'A self-study guide to Stanford CS329Z Fall 2026: one post per lecture with page-linked slide guides and individual reading digests, from agent loops, memory and coordination to evaluation, safety and proactive assistants; recordings are published publicly by Stanford Online (Lectures 1–19 up).',
     },
   },
   {
@@ -1083,6 +1083,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'understanding-benchmarks',
+    category: 'ai-agents',
+    names: { 'zh-TW': '認識 benchmark', en: 'Understanding AI Benchmarks' },
+    descriptions: {
+      'zh-TW': '模型發布表上的每個分數是怎麼量出來的、為什麼會失真、主要的 benchmark 各自在量什麼，以及怎麼自己建一個量得準的評測。',
+      en: 'How each score on a model release table is measured, why it gets distorted, what the major benchmarks actually measure, and how to build an evaluation of your own that measures what you mean.',
+    },
+  },
+  {
     slug: 'ai-native-sdlc-playbook',
     category: 'ai-agents',
     names: { 'zh-TW': 'AI-Native SDLC Playbook', en: 'AI-Native SDLC Playbook' },
@@ -1139,6 +1148,16 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
       en: 'How free content leads to ads, tool subscriptions, brokerage partnerships, and affiliate revenue, using cases such as cnYES, CMoney, BigGo Finance, and Fugle to map conversion paths, unit economics, and AI-search risk.',
     },
   },
+  // 2026-11-12 上線時未登錄，中英各走 fallback slug；2026-12-06 補規劃表與審稿紀錄後登錄。
+  {
+    slug: 'no-code-tools-in-practice',
+    category: 'business',
+    names: { 'zh-TW': '無程式碼工具實戰', en: 'No-Code Tools in Practice' },
+    descriptions: {
+      'zh-TW': '把還在用紙本、LINE 或 Excel 跑的流程做成 App：按現場確認、申請審核、報名名單、庫存資產、巡檢稽核五種任務各實作一次，比較 AppSheet、Power Apps、Glide、Airtable 的資料來源、手機體驗、權限、AI 功能、授權成本與系統整合。',
+      en: 'Turning workflows that still run on paper, LINE messages, or Excel into apps: one hands-on build for each of five task types—on-site confirmation, requests and approvals, sign-up lists, inventory and assets, inspections and audits—comparing AppSheet, Power Apps, Glide, and Airtable on data sources, mobile experience, permissions, AI features, licensing cost, and integration.',
+    },
+  },
   {
     slug: 'ai-agent-memory',
     category: 'ai-agents',
@@ -1155,6 +1174,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     descriptions: {
       'zh-TW': '每週整理 AI Agent 領域的重要發布、論文與工具變化。',
       en: 'A weekly roundup of notable releases, papers, and tooling changes in the AI agent space.',
+    },
+  },
+  {
+    slug: 'ai-agent-monthly-report',
+    category: 'updates',
+    names: { 'zh-TW': 'AI Agent 月報', en: 'AI Agent Monthly Report' },
+    descriptions: {
+      'zh-TW': '每月整理 AI Agent 領域改變判斷的變化：月對月指標、三條主線、上期判斷回顧、更正與下月驗證。',
+      en: 'A monthly report on what changed judgments in the AI agent space: month-over-month metrics, three main threads, a review of past claims, corrections, and conditions to check next month.',
     },
   },
   {
@@ -1248,6 +1276,15 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'world-tv-drama-guide',
+    category: 'other',
+    names: { 'zh-TW': '各國影劇導讀', en: 'World TV Drama Guide' },
+    descriptions: {
+      'zh-TW': '想找下一部劇、但不知道從哪國劇開始時讀：先看美劇、韓劇、日劇、陸劇、台劇、英劇與歐洲拉美劇在集數、續訂、尺度上差在哪，再看每國的片單。片單由獎項、影評人投票、觀眾評分、收視數據、話題指標、劇迷口碑交叉比對，每部附推薦來源與台灣合法串流連結。',
+      en: 'For when you want your next show but do not know which country to start with: how American, Korean, Japanese, Chinese, Taiwanese, British and European or Latin American dramas differ in episode count, renewals and content, then a watchlist for each. Picks are cross-checked across awards, critics polls, audience ratings, viewing data, buzz metrics and fan communities, and each comes with its recommendation sources and legal streaming links in Taiwan.',
+    },
+  },
+  {
     slug: 'climbing-disciplines',
     category: 'climbing',
     names: { 'zh-TW': '其他攀登類型', en: 'Other Climbing Disciplines' },
@@ -1270,8 +1307,8 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     category: 'climbing',
     names: { 'zh-TW': '攀岩裝備', en: 'Climbing Gear' },
     descriptions: {
-      'zh-TW': '從買第一雙攀岩鞋開始：先租還是先買、鞋子多緊才對、吊帶與頭盔怎麼試穿、繩子與確保器怎麼搭配，以及原廠怎麼規定檢查與汰換。只講選購判準、標準數字與退役規則，不推薦型號。',
-      en: 'Starting from your first pair of climbing shoes: what to rent and what to buy, how tight shoes should be, how to fit a harness and helmet, how ropes and belay devices go together, and what manufacturers say about inspection and retirement. Selection criteria, standards, and retirement rules only, no model picks.',
+      'zh-TW': '一個裝備一篇，照花錢的順序走：先租還是先買，接著是攀岩鞋、粉袋、吊帶、確保器、鉤環、頭盔、快扣、繩子、普魯士繩、岩楔與活動岩楔，最後是原廠怎麼規定檢查與汰換。每篇先講選購判準，再比較現行型號，附 2024 年後的評測與心得影片。',
+      en: 'One piece of gear per guide, in the order you spend money: what to rent and what to buy, then shoes, chalk bag, harness, belay device, carabiners, helmet, quickdraws, rope, prusik cord, nuts and cams, ending with what manufacturers say about inspection and retirement. Each guide covers the buying criteria first, then compares current models, with reviews and hands-on videos from 2024 on.',
     },
   },
   {
@@ -1293,12 +1330,66 @@ const SERIES_DEFINITIONS: SeriesDefinition[] = [
     },
   },
   {
+    slug: 'crack-climbing',
+    category: 'climbing',
+    names: { 'zh-TW': '裂隙攀登技術', en: 'Crack Climbing Technique' },
+    descriptions: {
+      'zh-TW': '讀完〈裂隙怎麼爬〉之後，按尺寸把每種塞法練到能用：手掌、腳塞、指裂、薄手、拳、寬裂、擠身縫與煙囪，再到 layback、斜裂與屋簷，最後是膠帶手套、訓練，以及日本與韓國的裂隙岩場。每種技巧都附 2020 年以後、不同岩場與不同攀岩者的教學和攀爬影片，也講手大小怎麼改變答案。',
+      en: 'After the crack-climbing primer, work through each size until it holds: hands, feet, fingers, off-fingers, fists, offwidths, squeezes and chimneys, then laybacks, leaning cracks and roofs, and finally tape gloves, training, and the crack crags of Japan and Korea. Every technique comes with 2020-or-later lessons and ascent videos from different crags and climbers, and each post covers how hand size changes the answer.',
+    },
+  },
+  {
     slug: 'english-speaking-practice',
     category: 'learning',
     names: { 'zh-TW': '英文口說練習', en: 'English Speaking Practice' },
     descriptions: {
-      'zh-TW': '從具體溝通任務出發，逐家介紹線上真人平台、AI 工具與語言學校，搭配課前準備、課中回饋與課後重說。',
-      en: 'Task-based speaking practice with individual guides to live tutoring platforms, AI tools, and language schools, connecting preparation, feedback, and repetition.',
+      'zh-TW': '從練習方法與跟讀研究出發，接到日常、旅遊、衝浪、攀岩、工作與面試教材，再選擇真人平台、AI 工具或語言學校，安排回饋與複習。',
+      en: 'A complete speaking practice path: methods and shadowing research, everyday and specialist scenarios, tutoring platforms, AI tools, language schools, feedback and review.',
+    },
+  },
+  {
+    slug: 'chinese-voice-generation',
+    category: 'ai-agents',
+    names: { 'zh-TW': '中文聲音製作', en: 'Chinese Voice Generation' },
+    descriptions: {
+      'zh-TW': '做中文旁白、課程摘要與雙人對話的選型路線：先分清 ASR 與 TTS，用人耳聲調測試驗字準，再依需求走免費量產（edge＋發音表）、設計聲音（Gemini）、託管生成器（NotebookLM）或微調自己的聲音。',
+      en: 'Routes to Chinese narration, course summaries, and two-host dialogue: separate ASR from TTS first, verify pronunciation by ear with a tone test pack, then choose free-tier volume production (Edge plus a lexicon), designed voices (Gemini), hosted generators (NotebookLM), or fine-tuning your own voice.',
+    },
+  },
+  {
+    slug: 'daodao-community-ops',
+    category: 'business',
+    names: { 'zh-TW': '島島阿學怎麼經營', en: 'How DaoDao Runs a Learning Community' },
+    descriptions: {
+      'zh-TW': '島島阿學原本想直接幫學習者養成學習習慣，後來轉向幫助開課、帶社群的老師與引導者，再用共同挑戰讓不同取向的人都有地方加入。這個系列拆解這套做法：三種學習形式各自負責什麼、軟體在哪裡頂替人、錢從哪來、怎麼量，以及怎麼讓社群不靠少數人撐下去。',
+      en: 'DaoDao set out to help learners build habits directly, then turned to helping the teachers and facilitators who run courses and communities, with open co-challenges for people with any goal. This series takes the approach apart: what each of three learning formats is for, where software stands in for people, who pays, what to measure, and how a community keeps going without resting on a few people.',
+    },
+  },
+  {
+    slug: 'mass-irrationality',
+    category: 'learning',
+    names: { 'zh-TW': '群體非理性閱讀地圖', en: 'The Mass Irrationality Reading Map' },
+    descriptions: {
+      'zh-TW': '從 1841 年的金融狂熱敘事到 2024 年的錯誤資訊辯論，用十一本書搭一條解釋鏈：群體非理性在歷史上怎麼反覆出現、群眾心理與認知科學怎麼解釋它、文化與制度怎麼放大它、當代平台機制又怎麼讓它更難被糾正。每篇導讀一本書，並列後來研究修正了什麼。',
+      en: 'Eleven books, one explanation chain: why collective delusions keep recurring in history, what crowd psychology and cognitive science say about why, how culture and institutions amplify them, and what contemporary platform mechanics change. Each post reads one book against later research, with the criticisms alongside.',
+    },
+  },
+  {
+    slug: 'human-body-basics',
+    category: 'learning',
+    names: { 'zh-TW': '認識人體', en: 'Understanding the Human Body' },
+    descriptions: {
+      'zh-TW': '從肌肉、骨骼、能量到疼痛與老化，用系統性回顧和教科書認識人體怎麼運作，並標明每個說法的證據確定性。不給訓練處方，只說哪些有證據、哪些只是關聯、哪些查不到。',
+      en: 'How the body works, from muscle, bone and energy to pain and ageing, read through systematic reviews and textbooks, with the certainty of evidence marked for each claim. No training prescriptions: what has evidence, what is only association, and what could not be found.',
+    },
+  },
+  {
+    slug: 'infographic-design',
+    category: 'learning',
+    names: { 'zh-TW': '資訊圖表設計', en: 'Infographic Design' },
+    descriptions: {
+      'zh-TW': '從一張圖要被點開、被記住還是被看懂開始，依序談選形式、重點與顏色、標題與標註、地圖與不確定性、概念圖與插畫、懶人包與解說影片，最後談怎麼把設計判斷寫成 agent skill。主題篇對照研究證據，穿插經典書籍、論文、作品與組織的導讀，並標明每條規則是有實驗、編輯部共識還是作者主張。',
+      en: 'Starting from whether a graphic should be clicked, remembered or understood, the series covers choosing a form, emphasis and colour, titles and annotation, maps and uncertainty, concept diagrams and illustration, explainers and video, and finally how to turn design judgement into an agent skill. Topic posts are checked against research and interleaved with readings of classic books, papers, works and organisations, each rule marked as experimental evidence, newsroom consensus or author opinion.',
     },
   },
 ];
@@ -1394,6 +1485,18 @@ export function getSeriesMeta(name: string) {
     },
     category: definition?.category,
   };
+}
+
+const SERIES_SLUG_CACHE = new Map<string, string>();
+
+/** getSeriesMeta(name).slug without allocating a fresh meta object on every call. */
+export function getSeriesSlug(name: string): string {
+  let slug = SERIES_SLUG_CACHE.get(name);
+  if (slug === undefined) {
+    slug = getSeriesMeta(name).slug;
+    SERIES_SLUG_CACHE.set(name, slug);
+  }
+  return slug;
 }
 
 export function getSeriesMetaBySlug(slug: string) {

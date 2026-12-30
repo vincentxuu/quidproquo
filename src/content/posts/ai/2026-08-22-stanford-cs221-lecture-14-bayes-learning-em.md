@@ -13,13 +13,18 @@ description: "逐講讀 Stanford CS221 Autumn 2025 Lecture 14：官方 agenda、
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-14-bayes-learning-em-en)
+> :globe: [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-14-bayes-learning-em-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **Stanford CS221, Autumn 2025, Lecture 14**，官方課程表將它列為 2025-11-05 的 Bayesian Networks III。課程版本以[官方網站](https://stanford-cs221.github.io/autumn2025/)為準；本文逐段依 [bayes_learning](https://stanford-cs221.github.io/autumn2025-lectures/?trace=bayes_learning) 的可執行 source 重建。重點不是把 EM 背成一個黑盒，而是跟著程式走完「完整資料如何計數、缺資料後如何加權計數」這條線。
 
 > 材料缺口：官方課程頁公開課程表，lectures repository 與可執行講義公開；Canvas 影片、課堂白板互動、作業解答與隱藏測資不在這份公開材料中。以下不把那些缺口用其他學期的講義補起來。
+
+```youtube
+url: https://www.youtube.com/watch?v=4d9V6Sxa6gU
+title: Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning
+```
 
 ## 先把 Bayesian network 放回原位
 
@@ -123,11 +128,6 @@ M-step 重新掃過 weighted data。對每個 `(x, weight)`，`counts_g[x["G"]]`
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 14 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 14 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=4d9V6Sxa6gU
-title: Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning](https://www.youtube.com/watch?v=4d9V6Sxa6gU)
 

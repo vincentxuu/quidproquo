@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-14",
+  "status": "no-publication",
+  "selectedCount": 0,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI /new still shows batch Fri 2026-12-11 (89 new submissions); same batch already mined on 12-12 and 12-13 (5 papers selected). No new announcement batch yet; cs.CL/cs.MA not rescanned.",
+    "layerB": ["HF Daily Papers API (first page: 2612.09231, 2612.08451, 2612.14114; all already screened or off-topic)"],
+    "layerC": "lookback from 2026-12-12 to 2026-12-13; no watch candidate gained new signals (code release / replication / venue)"
+  },
+  "generatedAt": "2026-12-13T18:40:00Z",
+  "toolDegradation": ["Groundlane web_search Q1-Q3 not run; Semantic Scholar not queried (no candidate reached shortlist)"],
+  "candidates": [
+    {"arxivId": "2612.17228", "title": "AgentOpt v0.2 Technical Report", "decision": "watch", "rejectionCategory": "stronger-competitor", "reason": "12-13 已列 watch；今天沒有新的 code、複現或 venue 信號，不足以克服衰減。優化方向與已發表的 ASSAY（成對狀態對照）相比證據較薄。", "hiddenAssumption": "not-assessed"},
+    {"arxivId": "2612.08451", "title": "EffiMem: Efficient Multimodal Agent Memory", "decision": "rejected", "rejectionCategory": "stronger-competitor", "reason": "12-13 已判定；今天無新信號。61-87% 時間節省只在 AndroTMem-Bench 與 MMLongBench-Doc 兩個基準上，且未檢驗跨環境遷移，今天的 digest 不足以以此取代整個空窗。"},
+    {"arxivId": "2612.14114", "title": "Preserving Task Principles in Recursive Self-Play", "decision": "rejected", "rejectionCategory": "stronger-competitor", "reason": "12-13 已判定；屬訓練方法（self-play 梯度投影），對 Agent 建構的直接影響弱於已發表的 harness 驗證方法；今天無新信號。"},
+    {"arxivId": "2612.09231", "title": "OmniDiMM: Bridging 1D, 2D, and 3D", "decision": "rejected", "rejectionCategory": "off-topic", "reason": "多模態 3D 基礎模型，與 Agent 無直接關係。"}
+  ]
+}

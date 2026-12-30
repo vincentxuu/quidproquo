@@ -30,13 +30,23 @@ glossary:
     context: "原始 Transformer 論文用它提高翻譯的 BLEU 分數。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cme295-transformer-en)
+> :globe: [English version](/posts/ai/2026-09-29-cme295-transformer-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 Stanford [CME295](/posts/ai/2026-09-29-cme295-course-overview) 第 1 講「Transformer」。主要來源是 2025 版的[錄影](https://www.youtube.com/watch?v=Ub3GoFaUcds)與 [135 頁投影片](https://cme295.stanford.edu/slides/fall25-cme295-lecture1.pdf)，另外對照 2026 年 9 月 25 日剛上的新版[錄影](https://www.youtube.com/watch?v=114i2Kz-LZA)與[投影片](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf)。
 
 整堂課只用一句例句：「A cute teddy bear is reading.」這句話先被切成 token、變成向量，再交給 RNN，然後說明 RNN 為什麼撐不住，最後由 Transformer 翻成法文「Un ours en peluche mignon lit.」。跟著這句話走一遍，就是這一講的全部路線。
+
+```youtube
+url: https://www.youtube.com/watch?v=Ub3GoFaUcds
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=114i2Kz-LZA
+title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers
+```
 
 ## 第一步：把句子切成 token
 
@@ -165,16 +175,6 @@ flowchart LR
 ## 課程影片來源
 
 第一支取自 Stanford Online 的 CME295 Autumn 2025 官方播放清單（第 1 講）；第二支是官方 2026 課表（https://cme295.stanford.edu/syllabus/）第 1 講所列的 Autumn 2026 錄影。兩支的講次標題與影片 ID 已於 2026-10-10 即時對照，相符。
-
-```youtube
-url: https://www.youtube.com/watch?v=Ub3GoFaUcds
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=114i2Kz-LZA
-title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers
-```
 
 原始影片：[Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer](https://www.youtube.com/watch?v=Ub3GoFaUcds)、[Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers](https://www.youtube.com/watch?v=114i2Kz-LZA)
 

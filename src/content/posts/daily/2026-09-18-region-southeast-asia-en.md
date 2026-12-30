@@ -12,6 +12,8 @@ series:
   order: 9
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-18-region-southeast-asia)
+
 ## Region: Southeast Asia
 
 Southeast Asia's AI agent ecosystem shows a stark gap this week: nearly all regional funding is flowing into Singapore, with neighboring countries' combined total not even reaching one percent of Singapore's figure. At the same time, Malaysia has clearly signaled it wants to close the gap through policy, and Grab has demonstrated at the enterprise level how a homegrown super app can build its own agent platform. This is the first standalone region-focus piece on Southeast Asia, and it's worth looking at funding, policy, and enterprise capability together.

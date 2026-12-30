@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-15",
+  "checkedAt": "2026-12-14T19:36:51.970Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "publishedDate": "2026-12-14",
+      "status": "ok",
+      "detail": "2026-12-15（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "publishedDate": "2026-12-14",
+      "status": "ok",
+      "detail": "2026-12-14（time）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Make your own phone widgets with Claude",
+      "sourceUrl": "https://claude.com/resources/articles/make-widgets",
+      "publishedDate": "2026-12-14",
+      "status": "ok",
+      "detail": "2026-12-14（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "OpenAI Agents SDK for Python v1.0.0-alpha.7",
+      "sourceUrl": "https://github.com/openai/openai-agents-python/releases",
+      "publishedDate": "2026-12-14",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-005",
+      "title": "Qwen Code v0.30.0",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "publishedDate": "2026-12-13",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-006",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "sourceUrl": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+      "publishedDate": "2026-12-13",
+      "status": "ok",
+      "detail": "2026-12-13（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "sourceUrl": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991",
+      "publishedDate": "2026-12-14",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-008",
+      "title": "South Korea to Offer AI Agent Access via Text, Calls and Apps",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps",
+      "publishedDate": "2026-12-14",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-009",
+      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+      "publishedDate": "2026-12-14",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-010",
+      "title": "CBK Bars AI-Only Account Approvals Under New Payments Onboarding Rules",
+      "sourceUrl": "https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules",
+      "publishedDate": "2026-12-14",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-011",
+      "title": "How EchoStar put AI in every employee's hands with AWS Quick",
+      "sourceUrl": "https://aws.amazon.com/blogs/industries/how-echostar-put-ai-in-every-employees-hands-with-aws-quick",
+      "publishedDate": "2026-12-14",
+      "status": "ok",
+      "detail": "2026-12-15（meta:article:published_time）"
+    }
+  ]
+}

@@ -1,24 +1,26 @@
 ---
 title: "（最終回）：從等指令到先出手——proactive agent 與 Demo Day｜Stanford CS329Z 第 11 週"
 date: 2026-09-10
-updated: 2026-10-23
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag, compound-ai-systems]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 11
-tldr: "最終回讀 Week 11：週一用 GUM 論文把等指令的 reactive 助理升級成會觀察、推測、先出手的 proactive agent，週三把 multimodal、long-running 與 production observability 收成三個 open problems；文末附 Demo Day 前檢查清單與全系列 11 篇地圖。"
-description: "帶讀 Stanford CS329Z Week 11 主讀物 Shaikh 等人的 General User Models：命題架構、Gumbo 助理、隱私信任兩難，以及 12 月 2 日 open problems 框架與 Demo Day 行前準備。"
+  order: 31
+tldr: "最終回讀 Week 11：先用 GUM 論文把等指令的 reactive 助理升級成會觀察、推測、先出手的 proactive agent，再把 multimodal、long-running 與 production observability 收成三個 open problems；文末附 Demo Day 前檢查清單與全系列 11 篇地圖。"
+description: "帶讀 Stanford CS329Z Week 11 主讀物 Shaikh 等人的 General User Models：命題架構、Gumbo 助理、隱私信任兩難，以及 open problems 框架與 Demo Day 行前準備。"
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-10-stanford-cs329z-week11-proactive-demos-en)
+> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-week11-proactive-demos-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。Proactive Agents 的錄影已由 Stanford Online 公開上架，全片約 62 分鐘（YouTube 標題不計客座場次，把這堂編為 Lecture 16，與本站第 19 堂編號不同，內容就是這一堂）；期末 Demo Day（12/9）在官方課表沒有影片連結。本文依官方課表與指定讀物整理，各節沒有附時間連結，想看講者怎麼講某一段時，可對照錄影的章節目錄。
 
-想像兩種助理。第一種永遠等你開口，你沒說，它就不動。第二種會看：你收到朋友的婚禮邀請，它先查好租西裝的地點與預算，把結果放在你面前。第一種叫 reactive，第二種叫 [proactive agent](https://arxiv.org/abs/2505.10831)，Week 11 的週一談的正是第二種。
+這份週導讀依撰寫時的週次課表整理；之後課表有變動（11/9 加入 [Andrew Ng 爐邊對談](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside)、11/16 加入 [SWE-bench 客座演講](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest)，感恩節週停課），各堂目前的日期與錄影狀態以單堂導讀為準：[第 18 堂 Coding & Software Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-18-coding-agents)（11/30）、[第 19 堂 Personal Agents](/posts/ai/2026-09-10-stanford-cs329z-lecture-19-proactive-agents)（12/2）、[最終回：期末 Demo Day](/posts/ai/2026-09-10-stanford-cs329z-demo-day-frontiers)（12/9）。
+
+想像兩種助理。第一種永遠等你開口，你沒說，它就不動。第二種會看：你收到朋友的婚禮邀請，它先查好租西裝的地點與預算，把結果放在你面前。第一種叫 reactive，第二種叫 [proactive agent](https://arxiv.org/abs/2505.10831)，Week 11 的 Personal Agents 課（12/2 週三）談的正是第二種。
 
 差別不在模型大小，在誰先出手。reactive agent 的迴圈起點是你的指令，proactive agent 的迴圈起點是它對你的觀察。觀察需要一雙眼睛，推測需要一個使用者模型，出手需要一套何時該打斷的規矩。這三件東西，剛好就是本週主讀物的三個主角。
 
@@ -29,11 +31,17 @@ draft: false
 | 何時出現 | 回應請求 | 評估有用程度與打擾成本 |
 | 本文追問 | 任務能否完成 | 觀察、記憶與打斷是否合宜 |
 
-Week 11 的安排很像收官。週一（Proactive Agents）的主讀物是 Shaikh 等人的 [General User Models](https://arxiv.org/abs/2505.10831)，另有 Next Action Prediction 延伸論文與隱私信任的討論。週三（Open Problems & Final Demos）沒有單一讀物。課程把 multimodal、web 與 computer-use、science agent、long-running 架構、production observability 攤開，收斂成三個開放方向。以下對週三的整理標示為課程視角，而非某篇論文的主張。paper video 的 peer review 也在週一截止，Demo Day 排在 finals week；專案題目依現行官方要求自選，連到課程核心主題。
+Week 11 的安排很像收官。12/2（週三，Personal Agents）的主讀物是 Shaikh 等人的 [General User Models](https://arxiv.org/abs/2505.10831)，另有 Next Action Prediction 延伸論文與隱私信任的討論。原課表的 Open Problems & Final Demos 沒有單一讀物，把 multimodal、web 與 computer-use、science agent、long-running 架構、production observability 攤開，收斂成三個開放方向。這堂後來從課表移除，課程改以期末 Demo Day 收尾。以下對這部分的整理標示為原課表的視角，而非某篇論文的主張。paper video 的 peer review 也在週一截止，Demo Day 排在 finals week 的 12/9（週三）下午 3:30–6:30，地點待公告；專案題目依現行官方要求自選，連到課程核心主題。
+
+
+```youtube
+url: https://www.youtube.com/watch?v=qGPH0rxoBwE
+title: Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang
+```
 
 ## 主動協助之前，先回答觀察、推測與介入
 
-[官方課表](https://cs329z.stanford.edu/)把 11/30 排為 Proactive Agents，12/2 排為 Frontiers & Open Problems；final demo 在 12/7–11 考試週，確切時間地點仍待公告。截至 2026-10-23 尚無這兩堂的公開投影片。以下分開讀 GUM、Next Action Prediction 與開放問題，避免把未來課堂或系統展示寫成已驗收產品。
+[官方課表](https://cs329z.stanford.edu/)把 12/2 排為 Personal Agents，原訂的 Frontiers & Open Problems 已移除；Final Project Demo Day 在考試週的 12/9 下午 3:30–6:30，地點待公告。Personal Agents 這堂尚未掛上投影片。以下分開讀 GUM、Next Action Prediction 與開放問題，避免把未來課堂或系統展示寫成已驗收產品。
 
 ### 觀察不是使用者意圖的同義詞
 
@@ -80,7 +88,7 @@ GUM 以Propose、Retrieve、Revise、Audit維護自然語言命題與信心，�
 
 例子很有說服力。第一作者的 GUM 替他找到婚禮租西裝的地點，還自動受限於他的預算。GUM 也能幫 prompt 補上脈絡：你正在寫哪一段、讀過哪篇論文，於是 help me with this section 這種沒頭沒尾的請求也能直接可用。這正是 [Week 2](/posts/ai/2026-09-10-stanford-cs329z-week2-workflows-rag) RAG 想補的 grounding，只是來源從檢索庫換成你的電腦使用痕跡。
 
-[GUM 論文](https://arxiv.org/html/2505.10831)在以電子郵件為材料的評估中，報告命題平均準確度 76.15%；信心分數為 10 的命題，在該受測樣本裡被評為全部正確。這不保證未來高信心命題都正確。另有五位參與者使用五天的螢幕部署，提供小規模的校準與使用經驗證據，不能外推為普遍效果。
+[GUM 論文](https://arxiv.org/html/2505.10831)在以電子郵件為資料的評估中，報告命題平均準確度 76.15%；信心分數為 10 的命題，在該受測樣本裡被評為全部正確。這不保證未來高信心命題都正確。另有五位參與者使用五天的螢幕部署，提供小規模的校準與使用經驗證據，不能外推為普遍效果。
 
 [Gumbo](https://generalusermodels.github.io/) 是建在 GUM 上的示範應用。它持續看螢幕、養一份 GUM、從中挖掘建議。挖到之後不急著打斷你，先算一筆期望效用：建議有用的機率乘上好處，對上打擾錯誤的成本。這套算法來自 [Horvitz 的 mixed-initiative 框架](https://dl.acm.org/doi/10.1145/302979.303030)，GUM 剛好補上它當年最缺的現成成本效益估計。
 
@@ -291,25 +299,27 @@ WebShop 在模擬電商環境用自然語言購物指令測搜尋與選擇，連
 
 ## 本週 Course Material 對照
 
-- 週一 11/30 Proactive Agents：主讀物 GUM（本文已導讀）；延伸閱讀 [Shaikh 等人 Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923)。它把「從多模態電腦使用痕跡預測下一步行動」形式化成任務，並提出結合參數與上下文學習的 LongNAP 模型。資料來自 20 位使用者的連續手機使用紀錄。團隊用 vision-language 模型標出超過 36 萬個行動。評估以 LLM-as-judge 對預測與真實下一步的相似度打分，LongNAP 明顯優於監督微調與提示基線。
-- 週三 12/2 Open Problems & Final Demos：無單一主讀物。延伸閱讀 [OSWorld](https://arxiv.org/abs/2404.07972)（真實作業系統中的開放式電腦任務基準）與 [WebShop](https://arxiv.org/abs/2207.01206)（模擬電商站上的語言 grounding 基準）。兩者的具體數字見上文週三一節。
+- 週三 12/2 Personal Agents：主讀物 GUM（本文已導讀）；延伸閱讀 [Shaikh 等人 Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923)。它把「從多模態電腦使用痕跡預測下一步行動」形式化成任務，並提出結合參數與上下文學習的 LongNAP 模型。資料來自 20 位使用者的連續手機使用紀錄。團隊用 vision-language 模型標出超過 36 萬個行動。評估以 LLM-as-judge 對預測與真實下一步的相似度打分，LongNAP 明顯優於監督微調與提示基線。
+- Open Problems & Final Demos：原排 12/2，已從課表移除，課程改以 12/9 下午 3:30–6:30 的 Final Project Demo Day 收尾；原本就沒有單一主讀物。延伸閱讀 [OSWorld](https://arxiv.org/abs/2404.07972)（真實作業系統中的開放式電腦任務基準）與 [WebShop](https://arxiv.org/abs/2207.01206)（模擬電商站上的語言 grounding 基準）。兩者的具體數字見上文讀物 4、5。
 - Week 10（11/23、11/25）：官方課表兩堂均標為 `No Class — Thanksgiving Recess`，指定與延伸閱讀皆為空。
 - 課表原文：[CS329Z 官網 Week 11](https://cs329z.stanford.edu/)
 
 ## 課程影片來源
 
-官方 Logistics 頁（2026-10-10 即時讀取）的 Lecture Recordings 一節寫明：講課錄影只能登入課程 Canvas 取得。我實際開啟課程 Canvas 入口（canvas.stanford.edu/courses/233286），被導向 Stanford 登入頁，確認有登入牆。課程官網與搜尋都沒有找到公開的 YouTube 或 OCW 錄影，所以沒有可嵌入的影片。
-
-課程與錄影入口：
-
-- [官方課程／講次來源](https://cs329z.stanford.edu/)
-- [官方 Logistics 頁（Lecture Recordings 一節）](https://cs329z.stanford.edu/logistics.html)
-
-查核日期：2026-10-10。
+- 錄影：[Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang](https://www.youtube.com/watch?v=qGPH0rxoBwE)（Stanford Online 頻道，2026-12-04 上架，全片約 62 分鐘）。YouTube 標題不計客座場次，把本站第 19 堂編為 Lecture 16；官方課表 12/2 這一列的 Video 連結就是這支。期末 Demo Day（12/9）尚未舉行，官網課表這一列沒有影片連結。
+- [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
+- 本文依官方課表與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-12-07。
 
 ## 更新紀錄
 
-- 2026-10-23：依第一堂模板重整材料狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。
+- 2026-12-07：Proactive Agents 的錄影已由 Stanford Online 公開上架（12/4 上架），狀態改為已附影片並嵌入播放器，改寫影片來源區；週次文網址不再轉址到單堂導讀。期末 Demo Day（12/9）尚未舉行。本文仍依官方課表與指定讀物整理，未依錄影字幕核對內容。
+
+
+- 2026-12-01：開頭提到的 11/9、11/16 兩堂客座課改成連到各自的導讀。
+- 2026-12-01：官網在 11/9、11/16 加入兩堂客座課，後續講次往後順延：更正本篇的課堂日期，註明前沿主題課已移除、Demo Day 定在 12/9 下午 3:30–6:30，並在開頭指向記錄現行日期的單堂導讀。
+- 2026-11-28：即時重查影片來源。Stanford Online 已陸續公開上架本課程錄影，本篇涵蓋的講次尚未上架，狀態不變，只更新查核日期。
+- 2026-10-23：依第一堂模板重整教材狀態、機制、情境與理解檢查；將指定閱讀深讀與課堂預習分開。
 
 - 2026-10-23：將既有教學內容補成圖解與必要對照表；本次未重新查證數據、課表或研究結果。
 
@@ -317,6 +327,8 @@ WebShop 在模擬電商環境用自然語言購物指令測搜尋與選擇，連
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-09-12：在系列回顧與課表對照中明示 Week 10 為感恩節停課週，避免 Week 9 直接跳到 Week 11 造成漏文疑慮。
 - 2026-10-10：重查影片狀態。官方 Logistics 頁寫明錄影需登入課程 Canvas，實際開啟入口確認有登入牆，也沒有找到公開錄影；狀態改為需登入。
+
+- 2026-11-09：重查影片狀態。官方 Logistics 頁仍寫明錄影只能登入課程 Canvas 取得，Canvas 入口仍導向 Stanford 登入頁，也沒有找到這門課的公開錄影；狀態不變。
 
 ## 參考資料
 

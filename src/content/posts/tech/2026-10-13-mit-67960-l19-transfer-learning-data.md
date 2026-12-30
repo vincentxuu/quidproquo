@@ -22,13 +22,18 @@ series:
   order: 24
 ---
 
-> 🌏 [English version](/posts/tech/2026-10-13-mit-67960-l19-transfer-learning-data-en)
+> :globe: [English version](/posts/tech/2026-10-13-mit-67960-l19-transfer-learning-data-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**（對應 OCW Lec 19 Transfer Learning: Data，Sara Beery 主講）。本文依 OCW 官方逐字稿與投影片整理；逐字稿沒有時間戳，引用以段落內容定位。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=RUdQMHV-7KM
+title: MIT 6.7960 Fall 2024 — Lec 19. Transfer Learning: Data
+```
 
 ## 這一堂要回答的問題
 
@@ -234,11 +239,6 @@ Beery 認為 GPT 這類模型做的就是大規模的元學習，而且靠序列
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。OCW 錄影列表把這堂標為 Transfer Learning: Data，投影片標題是 Transfer Learning II，是同一堂。
-
-```youtube
-url: https://www.youtube.com/watch?v=RUdQMHV-7KM
-title: MIT 6.7960 Fall 2024 — Lec 19. Transfer Learning: Data
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 19. Transfer Learning: Data](https://www.youtube.com/watch?v=RUdQMHV-7KM)
 

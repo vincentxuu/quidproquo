@@ -30,7 +30,7 @@ glossary:
     context: "本篇 harness 層的最後一塊，也是作業 A1 Part 2 要實作的東西。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-lecture-03-context-management-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-lecture-03-context-management-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -39,6 +39,11 @@ glossary:
 問題很好懂：[上一講](/posts/ai/2026-09-29-cmu-11768-lecture-02-tool-use)的工具呼叫每用一次，歷史就長一截，下一次呼叫要把整段歷史再送進模型一次。這一講回答兩個問題：模型**吃不吃得下**這麼長的輸入（容量），系統**養不養得起**（效率）。
 
 **怎麼讀這篇**：本講有兩層。模型層在講注意力架構、位置編碼、訓練資料，是做模型的人的事；harness 層在講 prompt cache 和 compaction，是每個寫 agent 的人每天都會碰到的事。只寫 agent 不訓練模型的讀者，可以先跳到「Harness 層」。模型層每一節都先給直覺，公式收在折疊區；如果想先補注意力與推論的基礎，站內的 [CS336 Lecture 4：Attention 與 MoE](/posts/ai/2026-08-22-cs336-attention-moe) 和 [CS336 Lecture 10：推論](/posts/ai/2026-08-22-cs336-inference) 是很好的前置。
+
+```youtube
+url: https://www.youtube.com/watch?v=AiwCCvFW1uE
+title: CMU AI Agents 2026: 3. Long Context Modeling for Agents
+```
 
 ## Agent 的 context 為什麼長得這麼快
 
@@ -77,7 +82,7 @@ Neubig 在 OpenRouter 上指給大家看：同一個模型，不同 provider 的
 
 ---
 
-# 模型層：讓模型吃得下百萬 token
+## 模型層：讓模型吃得下百萬 token
 
 ## 直覺：限制每一步要比較幾次
 
@@ -309,7 +314,7 @@ Neubig 分享一個團隊衝突：做模型的人說「我要 Kimi Delta Attenti
 
 ---
 
-# Harness 層：寫 agent 的人每天要管的事
+## Harness 層：寫 agent 的人每天要管的事
 
 ## Prompt cache：前綴一樣就不用重算
 
@@ -454,16 +459,11 @@ Neubig 講了一個 OpenHands 早期的故事。他們認為自己做出了最�
 - [CS336 Lecture 4：Attention 不只一種，MoE 也不是免費擴大模型](/posts/ai/2026-08-22-cs336-attention-moe)：本篇模型層的前置
 - [CS336 Lecture 10：LLM 推論的核心不是少算，而是少讀權重與 KV cache](/posts/ai/2026-08-22-cs336-inference)：prefill／decode 與 KV cache 的系統觀點
 - [Context Engineering：為什麼你的 AI Agent 問題出在資訊，不在模型](/posts/ai/2026-03-24-context-engineering-guide)：harness 層的實務整理
-- [Stanford CS329Z 導讀 Week 4：ReAct 與 MemGPT](/posts/ai/2026-09-10-stanford-cs329z-week4-react-memory)：MemGPT 外存記憶的另一種講法
+- [Stanford CS329Z 第 6 堂：ReAct](/posts/ai/2026-09-10-stanford-cs329z-lecture-06-design-patterns)與[第 7 堂：MemGPT](/posts/ai/2026-09-10-stanford-cs329z-lecture-07-memory)：MemGPT 外存記憶的另一種講法
 
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 3 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=AiwCCvFW1uE
-title: CMU AI Agents 2026: 3. Long Context Modeling for Agents
-```
 
 原始影片：[CMU AI Agents 2026: 3. Long Context Modeling for Agents](https://www.youtube.com/watch?v=AiwCCvFW1uE)
 

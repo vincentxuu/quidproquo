@@ -8,13 +8,13 @@ lang: en
 description: "Test retrieval isolation, policy epochs, cache dependencies, and queries after revocation."
 tldr: "Authorize every retrieval before data reaches the model. Cache hits and post-revocation responses must also respect current access to their source data."
 difficulty: 進階
-draft: true
+draft: false
 series:
   name: "AI Security in Practice"
   order: 11
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-22-ai-security-rag-permissions)
+> :globe: [中文版](/posts/ai/2026-10-22-ai-security-rag-permissions)
 
 Alice asks for a refund update. The assistant accurately summarizes Bob's N-2 refund. The answer is correct, but it violates our owner-only policy. Retrieval-augmented generation supplies evidence for answers; it does not automatically authorize access to that evidence.
 

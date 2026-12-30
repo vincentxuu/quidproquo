@@ -12,6 +12,8 @@ series:
   order: 30
 ---
 
+> :globe: [English version](/posts/daily/2026-09-11-funding-euno-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

@@ -30,7 +30,7 @@ glossary:
     context: "The lecture uses it to show how diffusion moves from images to text."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cme295-current-trends)
+> :globe: [中文版](/posts/ai/2026-09-29-cme295-current-trends)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -39,6 +39,11 @@ This post covers Lecture 9, "Current trends," of the 2025 edition of Stanford [C
 The first eight lectures took a sentence all the way to a model that reasons, uses tools, and can be graded. The last lecture pushes outward in two directions. First, can a Transformer look at pictures? Second, does an LLM really have to write left to right, one token at a time? The agenda has four parts: Recap, Beyond Transformer-based LLMs, Diffusion LLMs, and Closing thoughts.
 
 This lecture is not on the exam, and it is the most scattered of the nine. This post follows two threads in depth, the Vision Transformer and diffusion LLMs, and skims the rest. The math of diffusion is left for a separate post once the 2026 edition's dedicated lecture is out.
+
+```youtube
+url: https://www.youtube.com/watch?v=Q86qzJ1K1Ss
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends
+```
 
 ## The whole quarter in eight pictures
 
@@ -260,11 +265,6 @@ Lecture 9 is not covered by the [2025 final exam](https://cme295.stanford.edu/ex
 ## Course video sources
 
 The videos below come from Stanford Online’s official CME295 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=Q86qzJ1K1Ss
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends](https://www.youtube.com/watch?v=Q86qzJ1K1Ss)
 

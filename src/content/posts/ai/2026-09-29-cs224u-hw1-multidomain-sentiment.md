@@ -28,7 +28,7 @@ glossary:
         url: "https://aclanthology.org/2021.acl-long.186/"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cs224u-hw1-multidomain-sentiment-en)
+> :globe: [English version](/posts/ai/2026-09-29-cs224u-hw1-multidomain-sentiment-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -41,6 +41,11 @@ glossary:
 它是整門課作業節奏的樣板。Potts 在 [作業一 overview 錄影](https://www.youtube.com/watch?v=PzvvtyK0QOk) 開頭就說，後面每份作業都照同樣的節奏與想法設計。所以這份的結構值得先看懂。
 
 本文只講題目結構、配分、需要的資源，以及今天照原樣跑會卡在哪。**不提供任何題目的解答。**
+
+```youtube
+url: https://www.youtube.com/watch?v=PzvvtyK0QOk
+title: Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off
+```
 
 ## 它在課程裡的位置
 
@@ -156,11 +161,6 @@ SST 那一側的風險看起來比較小：`SetFit/sst5` 在 Hub 上是純資料
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=PzvvtyK0QOk
-title: Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off
-```
 
 原始影片：[Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off](https://www.youtube.com/watch?v=PzvvtyK0QOk)
 

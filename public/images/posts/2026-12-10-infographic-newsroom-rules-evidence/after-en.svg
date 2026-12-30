@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="PingFang TC, Noto Sans TC, Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#fbfaf7"/>
+<text x="24" y="40" font-size="21" font-weight="700" fill="#1a1918">Kaohsiung scores lowest, 6 points behind Taipei</text>
+<text x="24" y="66" font-size="15" fill="#5c5853">Customer satisfaction, out of 100 (made-up data)</text>
+<text x="98" y="124" font-size="16" fill="#3d3a36" text-anchor="end" font-weight="400">Taipei</text>
+<rect x="110" y="104" width="293.7" height="30" fill="#c9c5bd"/>
+<text x="411.7" y="124" font-size="15" fill="#5c5853" font-weight="400">89</text>
+<text x="98" y="174" font-size="16" fill="#3d3a36" text-anchor="end" font-weight="400">Hsinchu</text>
+<rect x="110" y="154" width="290.4" height="30" fill="#c9c5bd"/>
+<text x="408.4" y="174" font-size="15" fill="#5c5853" font-weight="400">88</text>
+<text x="98" y="224" font-size="16" fill="#3d3a36" text-anchor="end" font-weight="400">Taichung</text>
+<rect x="110" y="204" width="287.1" height="30" fill="#c9c5bd"/>
+<text x="405.1" y="224" font-size="15" fill="#5c5853" font-weight="400">87</text>
+<text x="98" y="274" font-size="16" fill="#3d3a36" text-anchor="end" font-weight="400">Tainan</text>
+<rect x="110" y="254" width="283.8" height="30" fill="#c9c5bd"/>
+<text x="401.8" y="274" font-size="15" fill="#5c5853" font-weight="400">86</text>
+<text x="98" y="324" font-size="16" fill="#c8102e" text-anchor="end" font-weight="700">Kaohsiung</text>
+<rect x="110" y="304" width="273.9" height="30" fill="#c8102e"/>
+<text x="391.9" y="324" font-size="15" fill="#c8102e" font-weight="700">83</text>
+<text x="423.9" y="324" font-size="14" fill="#c8102e" font-weight="700">6 points behind Taipei</text>
+<line x1="110" y1="96" x2="110" y2="346" stroke="#3d3a36" stroke-width="1"/>
+<text x="110.0" y="366" font-size="13" fill="#8a857d" text-anchor="middle">0</text>
+<text x="275.0" y="366" font-size="13" fill="#8a857d" text-anchor="middle">50</text>
+<text x="440.0" y="366" font-size="13" fill="#8a857d" text-anchor="middle">100</text>
+<text x="24" y="400" font-size="13" fill="#8a857d">Data: made-up numbers for illustration</text>
+</svg>

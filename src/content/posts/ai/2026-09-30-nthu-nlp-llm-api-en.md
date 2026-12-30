@@ -18,13 +18,18 @@ glossary:
     context: "The lab uses it to pin NLI results to a format like {\"result\": \"NEUTRAL\"}."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-llm-api)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-llm-api)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Version note**: This post is based on [llm_api_tutorial.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/llm_api_tutorial.pdf), listed in the W12 row of the [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md) for Hung-Yu Kao's Natural Language Processing course at National Tsing Hua University (NTHU), Fall 2025, and on `llm_api.ipynb` and `utils.py` in [LLM_API_lab](https://github.com/IKMLab/NTHU_Natural_Language_Processing/tree/main/2025/Reference/LLM_API_lab). The slide cover is dated **2024/11/21**, so this is the 2024 session reused. The recording is [the W12 Thursday one](https://www.youtube.com/live/xGwQYvya_Ag) (labeled "Video2(LLM_API)" in the schedule, 2025-11-19, 56:35, in Mandarin). It has no caption track, so I did not check it section by section. I checked every fact against the official materials on 2026-09-30. Access level **A3**: slides and notebook are public, but the `prompts.yaml` the notebook loads is not in the repo (see below).
 
 **Series**: previous [RAG, Part 2: from ODQA to Self-RAG](/posts/ai/2026-09-30-nthu-nlp-rag-qa-advanced-en) | next [RAG labs 1/2 + HW4](/posts/ai/2026-09-30-nthu-nlp-rag-lab-hw4-en) | [Series overview](/posts/ai/2026-09-30-nthu-nlp-kao-course-guide-en)
+
+```youtube
+url: https://www.youtube.com/watch?v=xGwQYvya_Ag
+title: W12 Thursday recording (Fall 2025, in Mandarin)
+```
 
 ## Why use an API
 
@@ -33,7 +38,7 @@ Slide 3 gives two blunt reasons:
 - Using the ChatGPT web page for NLP tasks means copying and pasting by hand, which is slow
 - Testing data on the web page runs into "Too many requests in 1 hour. Try again later."
 
-Once your data runs past a dozen rows, and you want accuracy numbers or a prompt comparison, you need code. For picking a model, the slides point to the [Chatbot Arena leaderboard](https://lmarena.ai/?leaderboard).
+Once your data runs past a dozen rows, and you want accuracy numbers or a prompt comparison, you need code. For picking a model, the slides point to the [Chatbot Arena leaderboard](https://arena.ai/leaderboard) (now called Arena).
 
 ## The 2024 price table is history now
 
@@ -133,11 +138,6 @@ Change the hypothesis to “Mei has no animals”: the label is `CONTRADICTION`.
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
 
-```youtube
-url: https://www.youtube.com/watch?v=xGwQYvya_Ag
-title: W12 Thursday recording (Fall 2025, in Mandarin)
-```
-
 Original videos: [W12 Thursday recording (Fall 2025, in Mandarin)](https://www.youtube.com/watch?v=xGwQYvya_Ag)
 
 Course and recording entries:
@@ -148,6 +148,7 @@ Checked: 2026-10-10.
 
 ## Update Log
 
+- 2026-11-23: LMArena was renamed Arena in 2026-01 and moved to arena.ai; links and names updated.
 - 2026-10-11: Added an invented conceptual example and comprehension check while preserving the original materials and video-verification scope.
 
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.

@@ -1,0 +1,16 @@
+{
+  "end": "2026-12-24",
+  "auditedAt": "2026-12-25T02:10:00Z",
+  "items": [
+    {"key": "2026-12-23/sig-006", "verdict": "correct", "primarySource": false, "evidenceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad", "note": ""},
+    {"key": "2026-12-24/sig-005", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://claude.com/changelog/projects-can-message-each-other", "note": ""},
+    {"key": "2026-12-20/sig-003", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0", "note": ""},
+    {"key": "2026-12-18/sig-017", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise", "note": ""},
+    {"key": "2026-12-24/sig-002", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/", "note": ""},
+    {"key": "2026-12-22/sig-008", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api", "note": ""},
+    {"key": "2026-12-23/sig-004", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://earendil.com/posts/announcing-roam-and-seed/", "note": ""},
+    {"key": "2026-12-20/sig-010", "verdict": "correct", "primarySource": false, "evidenceUrl": "https://en.fnnews.com/news/202612181532028097", "note": ""},
+    {"key": "2026-12-22/sig-002", "verdict": "correct", "primarySource": true, "evidenceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/", "note": ""},
+    {"key": "2026-12-22/sig-010", "verdict": "wrong-date", "primarySource": true, "evidenceUrl": "https://claude.com/changelog/proxy-for-self-hosted-claude-code", "note": "sample 的 publishedDate 為 2026-12-21；Claude changelog 頁面標示發佈日為 Dec 18, 2026（差 3 天）。內容主張（Team/Enterprise、需 Claude Tag、Anthropic 檢查請求並注入憑證、部分 session 資料仍送到 Anthropic）都與一手來源一致，只有日期欄位錯。"}
+  ]
+}

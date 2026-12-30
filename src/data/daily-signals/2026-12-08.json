@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T03:00:00Z",
+  "routineId": "J",
+  "signalCount": 7,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Meta launches Muse AI assistant in the EU",
+      "source": "politico-eu",
+      "sourceUrl": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/",
+      "publishedDate": "2026-12-07",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Meta 的個人 AI agent Muse 在歐盟上線（iOS、Android、網頁），歐盟執委會表示 Meta 事前有通知。Muse 能代用戶操作，與歐盟 AI Act 與 DMA 的互動是接下來要看的點。",
+      "relevance": 0.85,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "macrumors"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "source": "anthropic-claude-com",
+      "sourceUrl": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "publishedDate": "2026-12-07",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 的 forward deployed engineer 團隊公開企業 agent 上線方法：5 個階段、13 個步驟，從選題、設計、eval 到 production shadow mode 與 go/no-go。重點是把時間花在 agent 周邊的存取、審核與簽核。",
+      "relevance": 0.75,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-003",
+      "title": "Viktor raises $100M Series B at $2B valuation for Slack/Teams AI coworker",
+      "source": "wowtale",
+      "sourceUrl": "https://en.wowtale.net/2026/12/08/236320/",
+      "publishedDate": "2026-12-07",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據 WOWTALE 報導，華沙新創 Viktor 完成 1 億美元 B 輪、估值 20 億美元，由 DST Global 領投，距 A 輪 7 個月；同步推出可跨天執行目標的 Viktor Jobs，不可逆動作前要求人工核可。未見公司官方公告。",
+      "relevance": 0.7,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-004",
+      "title": "Cohere releases Transcribe 2 and Transcribe 2 Nano open-weight ASR models",
+      "source": "cohere-blog",
+      "sourceUrl": "https://cohere.com/blog/transcribe-2",
+      "publishedDate": "2026-12-08",
+      "dateConfidence": "unverified",
+      "category": "model-release",
+      "companies": [
+        "cohere"
+      ],
+      "section": "A2",
+      "ring": 2,
+      "summary": "Cohere 發佈 2B 的 Transcribe 2 與 450M 的 Nano 開源語音辨識模型（Apache 2.0），官方稱 Transcribe 2 在 Hugging Face Open ASR Leaderboard 英文與多語賽道都是開源第一，英文 WER 4.39%，支援 14 種語言。",
+      "relevance": 0.6,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "RBI deputy governor: supervision must adapt as AI agents act on behalf of customers",
+      "source": "reuters",
+      "sourceUrl": "https://economictimes.indiatimes.com/tech/artificial-intelligence/rbi-needs-to-adapt-supervision-for-agentic-ai-deputy-governor-says/articleshow/136530016.cms",
+      "publishedDate": "2026-12-07",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "印度央行副總裁 Swaminathan J 在央行週一公布的演講（11 月 20 日發表）中說，銀行要能定義 agent 可做什麼、強制執行限制，並讓客戶監控、限制或撤銷 agent 授權。路透同時提到印度正草擬允許 AI agent 在 UPI 付款的指引。",
+      "relevance": 0.65,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-006",
+      "title": "Singapore: experts urge consumer safeguards as MAS warns against giving AI agents bank logins",
+      "source": "straits-times",
+      "sourceUrl": "https://www.straitstimes.com/tech/pay-for-goods-or-bills-with-an-ai-agent-improve-consumer-literacy-first-say-experts",
+      "publishedDate": "2026-12-06",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "新加坡專家呼籲在 agent 代付帳單與購物上線前先做消費者素養與能力評估；MAS 總裁 11 月 19 日已警告消費者別把金融帳戶登入資料交給 AI agent，指出金融機構尚未訂好 agent 的存取條款與管道。",
+      "relevance": 0.6,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-007",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder, points users to Replit",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "publishedDate": "2026-12-06",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "replit"
+      ],
+      "section": "B1",
+      "ring": 3,
+      "summary": "Anything 宣布關閉 AI app builder：12 月 11 日停用編輯器、2027 年 1 月 4 日停止託管、3 月 4 日前要匯出資料，並建議用戶遷移到 Replit。一年前才以 1 億美元估值募資，顯示 vibe-coding 市場整併。",
+      "relevance": 0.65,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "anything-closure-notice"
+      ]
+    }
+  ]
+}

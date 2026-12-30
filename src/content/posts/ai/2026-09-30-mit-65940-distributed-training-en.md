@@ -26,7 +26,7 @@ glossary:
     context: "MIT 6.5940 Lecture 20 slides, pages 26–52; from Lin et al., ICLR 2018."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-distributed-training)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-distributed-training)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -46,6 +46,16 @@ But "add more GPUs" runs into two problems, one per lecture:
 
 - **The model does not fit on one GPU**: you have to split it (L19).
 - **Once split, GPUs have to talk to each other**: communication becomes the bottleneck (L20).
+
+```youtube
+url: https://www.youtube.com/watch?v=LcOM-nZdqxw
+title: EfficientML.ai Lecture 19 - Distributed Training Part 1 (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=lOVcPooetrM
+title: EfficientML.ai Lecture 20 - Distributed Training Part 2 (MIT 6.5940, Fall 2024)
+```
 
 ## Four ways to split
 
@@ -217,16 +227,6 @@ for iter in range(1, max_iters + 1):
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=LcOM-nZdqxw
-title: EfficientML.ai Lecture 19 - Distributed Training Part 1 (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=lOVcPooetrM
-title: EfficientML.ai Lecture 20 - Distributed Training Part 2 (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 19 - Distributed Training Part 1 (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=LcOM-nZdqxw), [EfficientML.ai Lecture 20 - Distributed Training Part 2 (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=lOVcPooetrM)
 

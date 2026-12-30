@@ -30,7 +30,7 @@ glossary:
     context: "Longformer 和 Mistral 7B 都用它降低長序列的計算量，疊很多層後仍能間接看到遠處。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cme295-transformer-tricks-en)
+> :globe: [English version](/posts/ai/2026-09-29-cme295-transformer-tricks-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -41,6 +41,11 @@ glossary:
 [第 1 講](/posts/ai/2026-09-29-cme295-transformer)組好了一台 2017 年的[原始 Transformer](https://arxiv.org/abs/1706.03762)。可是你今天用的 LLM，位置編碼、正規化、attention 的做法幾乎都換過了，而且只留下 decoder 那一半。第 2 講就是這張改裝清單：同一台機器，哪些零件被換掉、為什麼換，以及拆成不同半邊之後長出了哪些模型家族。
 
 投影片分五段：位置編碼 → layer normalization → attention approximation → Transformer 模型分類 → BERT 深入拆解。前三段是「零件升級」，後兩段是「整台機器怎麼分家」。
+
+```youtube
+url: https://www.youtube.com/watch?v=yT84Y5zCnaA
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks
+```
 
 ## 位置資訊：從「加一個向量」到「轉一個角度」
 
@@ -244,11 +249,6 @@ BERT 這一支沒有消失。投影片說它在業界「凡是跟 encoding 有�
 ## 課程影片來源
 
 下列影片取自 Stanford Online 的 CME295 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
-
-```youtube
-url: https://www.youtube.com/watch?v=yT84Y5zCnaA
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks
-```
 
 原始影片：[Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks](https://www.youtube.com/watch?v=yT84Y5zCnaA)
 

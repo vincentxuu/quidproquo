@@ -25,7 +25,7 @@ glossary:
     context: "The lecture lists it as SFT's third gap; on-policy RL makes the model face its own mistakes during training."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-09-rl-basics)
+> :globe: [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-09-rl-basics)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -34,6 +34,11 @@ glossary:
 This post is based on the [recording](https://www.youtube.com/watch?v=paAcPaaYZGM) and the [slides](https://www.cmu-agents.com/slides/lecture-09-rl-basics.pdf). Fried opens by describing the lecture as a bridge from last week's SFT to policy gradients, which he calls the simplest and also one of the most elegant forms of reinforcement learning. The whole lecture compresses to one sentence: **every method computes log-probabilities of the actions the agent itself took; they differ only in the weight they multiply by.**
 
 I follow the lecture's order and keep all the math in collapsible sections. If you only want the intuition, you can skip every "Mechanism" block and still follow along.
+
+```youtube
+url: https://www.youtube.com/watch?v=paAcPaaYZGM
+title: CMU AI Agents 2026: 9. Reinforcement Learning Basics
+```
 
 ## The setup: guess a number between 1 and 16
 
@@ -368,11 +373,6 @@ Further reading on this site (the same algorithms from other angles; not a subst
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 9, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=paAcPaaYZGM
-title: CMU AI Agents 2026: 9. Reinforcement Learning Basics
-```
 
 Original videos: [CMU AI Agents 2026: 9. Reinforcement Learning Basics](https://www.youtube.com/watch?v=paAcPaaYZGM)
 

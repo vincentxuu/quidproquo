@@ -13,7 +13,7 @@ description: "品味修煉系列第一篇。為什麼品味在 AI 時代反而�
 draft: false
 ---
 
-> 🌏 [English version](/posts/learning/2026-08-20-taste-as-amplifier-en)
+> :globe: [English version](/posts/learning/2026-08-20-taste-as-amplifier-en)
 
 工具把執行成本壓到極低之後，差距不是縮小了，是放大了。
 
@@ -29,7 +29,7 @@ draft: false
 
 Paul Graham 在 2002 年寫了 [Taste for Makers](https://paulgraham.com/taste.html)，列出好設計的 14 個特徵——簡潔、解決對的問題、看起來容易但其實很難。2021 年他又寫了 [Is There Such a Thing as Good Taste?](https://paulgraham.com/goodtaste.html)，用反證法：如果品味不存在，那好的藝術就不存在，那藝術家就不可能擅長自己的工作——這顯然是錯的。
 
-[經理人雜誌](https://www.managertoday.com.tw/articles/view/71976)的框架更操作化：品味是**模式辨識**（大量接觸建立「普通 vs 出色」的基線）加上**判斷準則的建立與辯護**（說出 WHY，接受反駁，更新準則）。關鍵在後半：品味不是偏好本身，而是對品質差異的感知，以及讓判斷接受修正的能力。
+余鎮文在〈[判斷的重量：AI 時代的「品味」是什麼？](https://vincentcwyu.substack.com/p/ai-e06)〉裡給的框架更操作化：品味是**模式辨識**（大量接觸建立「普通 vs 出色」的基線）加上**判斷準則的建立與辯護**（說出 WHY，接受反駁，更新準則）。關鍵在後半：品味不是偏好本身，而是對品質差異的感知，以及讓判斷接受修正的能力。
 
 如果你願意被反駁，你的品味就會進步。如果你不願意，你只是在表演品味。
 
@@ -38,6 +38,46 @@ Paul Graham 在 2002 年寫了 [Taste for Makers](https://paulgraham.com/taste.h
 品味不是一個東西，是好幾種判斷力的組合。我交叉比對了 11 個品味框架（Paul Graham、Shreyas Doshi、Julie Zhuo、Logan Lincoln、NN/g、Intercom、PostHog）、設計心理學（Don Norman、Christopher Alexander）、YC 的創業判斷體系（Kevin Hale、Michael Seibel、Dalton Caldwell、Garry Tan、Peter Thiel）、Steve Jobs 和 Jony Ive 的設計哲學、以及行銷理論（Rory Sutherland、Byron Sharp、April Dunford），整理出 31 個可以獨立訓練的維度，按八層分。
 
 不是每篇都用全部——每篇挑 2–3 個最切題的維度切入。這張表是掃描用的檢查清單，不是考試。
+
+```diagram
+title: 31 個維度分七層：由下往上練
+desc: 由下而上是基本功、人與市場、後果思考、上層建築、創業者視角、行銷與感知，最上層是 AI 時代的新盲區。
+caption: 維度清單見下方各表；每篇只挑 2–3 個維度切入。
+---
+<svg viewBox="0 0 440 472">
+  <path class="dg-axis" d="M36 440V48" marker-end="url(#arrow)"/>
+  <text class="dg-sub" x="36" y="32" text-anchor="middle" dominant-baseline="central">上層</text>
+  <text class="dg-sub" x="36" y="456" text-anchor="middle" dominant-baseline="central">基礎</text>
+  <rect class="dg-box dg-box--accent" x="72" y="16" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="44" dominant-baseline="central">L7</text>
+  <text class="dg-label" x="124" y="32" dominant-baseline="central">AI 時代</text>
+  <text class="dg-sub" x="124" y="56" dominant-baseline="central">認知投降偵測</text>
+  <rect class="dg-box" x="72" y="80" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="108" dominant-baseline="central">L6</text>
+  <text class="dg-label" x="124" y="96" dominant-baseline="central">行銷與感知</text>
+  <text class="dg-sub" x="124" y="120" dominant-baseline="central">感知重構・心智可得性・定位判斷</text>
+  <rect class="dg-box" x="72" y="144" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="172" dominant-baseline="central">L5</text>
+  <text class="dg-label" x="124" y="160" dominant-baseline="central">創業者視角</text>
+  <text class="dg-sub" x="124" y="184" dominant-baseline="central">髒活盲區・反直覺・手工・執念・獨立思考</text>
+  <rect class="dg-box" x="72" y="208" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="236" dominant-baseline="central">L4</text>
+  <text class="dg-label" x="124" y="224" dominant-baseline="central">上層建築</text>
+  <text class="dg-sub" x="124" y="248" dominant-baseline="central">克制・文化・創造力・連貫性・校準</text>
+  <rect class="dg-box" x="72" y="272" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="300" dominant-baseline="central">L3</text>
+  <text class="dg-label" x="124" y="288" dominant-baseline="central">後果思考</text>
+  <text class="dg-sub" x="124" y="312" dominant-baseline="central">系統・二階・反演・第一性原理・超線性・時間</text>
+  <rect class="dg-box" x="72" y="336" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="364" dominant-baseline="central">L2</text>
+  <text class="dg-label" x="124" y="352" dominant-baseline="central">人與市場</text>
+  <text class="dg-sub" x="124" y="376" dominant-baseline="central">人性・反人性・倫理・市場・訊號感知</text>
+  <rect class="dg-box" x="72" y="400" width="352" height="56" rx="6"/>
+  <text class="dg-sub" x="92" y="428" dominant-baseline="central">L1</text>
+  <text class="dg-label" x="124" y="416" dominant-baseline="central">基本功</text>
+  <text class="dg-sub" x="124" y="440" dominant-baseline="central">工藝・同理心・領域知識・本能・在意・喜悅</text>
+</svg>
+```
 
 ### 基本功——看懂東西
 
@@ -77,7 +117,7 @@ Paul Graham 在 2002 年寫了 [Taste for Makers](https://paulgraham.com/taste.h
 | **超線性思維** | 回報曲線是凸的嗎？會 compound 嗎？ |
 | **時間體驗** | 第 1 天 vs 第 30 天 vs 第 365 天，體驗加深還是劣化？ |
 
-六個方向的思考工具：系統往外看、二階往前推、反演從終點回推、第一性原理往下挖、超線性看曲線形狀、時間體驗看展開。[Farnam Street 整理的 Munger 心智模型](https://fs.blog/inversion/)裡，反演（Invert, always invert）是殺掉爛注最有效的工具。[Gary Klein 在 HBR 寫的 pre-mortem](https://hbr.org/2007/09/performing-a-project-premortem)——假設專案已經失敗，逆推原因——讓辨識未來失敗原因的能力提高 30%。Paul Graham 的 [Superlinear Returns](https://paulgraham.com/superlinear.html) 點出多數人用線性思考，但最重要的結果是超線性的。
+六個方向的思考工具：系統往外看、二階往前推、反演從終點回推、第一性原理往下挖、超線性看曲線形狀、時間體驗看展開。[Farnam Street 整理的 Munger 心智模型](https://fs.blog/inversion/)裡，反演（Invert, always invert）是殺掉爛注最有效的工具。[Gary Klein 在 HBR 寫的 pre-mortem](https://hbr.org/2007/09/performing-a-project-premortem)——假設專案已經失敗，逆推原因——讓人產出的失敗理由數量約增加三成（原研究量的是理由數量，不是判斷正確率）。Paul Graham 的 [Superlinear Returns](https://paulgraham.com/superlinear.html) 點出多數人用線性思考，但最重要的結果是超線性的。
 
 ### 上層建築——品味的品味
 
@@ -139,9 +179,16 @@ Rory Sutherland 在[《Alchemy》](https://www.harriman-house.com/alchemy)裡的
 
 ---
 
+## 更新紀錄
+
+- 2026-12-20：補入 31 維度七層分層圖。
+- 2026-12-19：更正 premortem 的 30% 措辭——原研究量的是產出理由數量，非辨識正確率。
+- 2026-10-25：品味框架的引用改為余鎮文 Substack 原文（原先引用的經理人雜誌版本是轉載）。
+
 ## 參考資料
 
 **品味方法論**
+- [余鎮文 — 判斷的重量：AI 時代的「品味」是什麼？（2026）](https://vincentcwyu.substack.com/p/ai-e06)
 - [Paul Graham — Taste for Makers (2002)](https://paulgraham.com/taste.html)
 - [Paul Graham — Is There Such a Thing as Good Taste? (2021)](https://paulgraham.com/goodtaste.html)
 - [Dieter Rams — Ten Principles for Good Design](https://www.vitsoe.com/us/about/good-design)

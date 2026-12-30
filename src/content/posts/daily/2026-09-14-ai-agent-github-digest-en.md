@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-14"
 date: 2026-09-14
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, developer-tools, model-inference, agent-skills]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 30
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-14-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending runs on two parallel tracks: on one side, agents are pushing into increasingly specialized verticals — OpenMontage wraps an entire video post-production pipeline into agent skills, Alibaba puts its "rule engine + LLM agent" hybrid code review system on GitHub, and OpenResearch turns coding agents like Claude Code and Codex into experiment-running researchers. On the other side, there's the infrastructure work that makes all of this cheaper and safer to run — colibri uses pure C to squeeze 2.8T-parameter MoE models onto consumer GPUs, and tech-leads-club wants to establish supply-chain verification for agent skills before the trust problem becomes unmanageable.
 
 ## Trending Repos
 
-### JustVugg/colibri ⭐ 29,375 (+960)
+### JustVugg/colibri ★ 29,375 (+960)
 
 [GitHub](https://github.com/JustVugg/colibri)　·　C　·　Apache-2.0
 
@@ -28,7 +31,7 @@ Today's trending runs on two parallel tracks: on one side, agents are pushing in
 
 ---
 
-### tech-leads-club/agent-skills ⭐ 5,538 (+215)
+### tech-leads-club/agent-skills ★ 5,538 (+215)
 
 [GitHub](https://github.com/tech-leads-club/agent-skills)　·　TypeScript　·　Custom license
 
@@ -39,7 +42,7 @@ Today's trending runs on two parallel tracks: on one side, agents are pushing in
 
 ---
 
-### alphaXiv/OpenResearch ⭐ 1,939 (+304)
+### alphaXiv/OpenResearch ★ 1,939 (+304)
 
 [GitHub](https://github.com/alphaXiv/OpenResearch)　·　Rust　·　MIT
 
@@ -50,7 +53,7 @@ Today's trending runs on two parallel tracks: on one side, agents are pushing in
 
 ---
 
-### calesthio/OpenMontage ⭐ 58,268 (+383)
+### calesthio/OpenMontage ★ 58,268 (+383)
 
 [GitHub](https://github.com/calesthio/OpenMontage)　·　Python　·　AGPL-3.0
 
@@ -61,7 +64,7 @@ Today's trending runs on two parallel tracks: on one side, agents are pushing in
 
 ---
 
-### alibaba/open-code-review ⭐ 23,168 (+438)
+### alibaba/open-code-review ★ 23,168 (+438)
 
 [GitHub](https://github.com/alibaba/open-code-review)　·　Go　·　Apache-2.0
 

@@ -13,11 +13,16 @@ description: "A bilingual study note for MIT 6.S191 2026 Lecture 3: core ideas, 
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-mit-6s191-l03-computer-vision)
+> :globe: [中文版](/posts/ai/2026-08-22-mit-6s191-l03-computer-vision)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 Lecture 3 of [MIT 6.S191 2026](https://introtodeeplearning.com/) is **Computer Vision: How Convolution Preserves Spatial Structure**. It Moves from image tensors, convolution, and pooling to recognition systems, preparing for MNIST and face detection in Lab 2. This note uses only the official 2026 slides and video; it does not mix in similarly named material from 2025.
+
+```youtube
+url: https://www.youtube.com/watch?v=pqIcoskUuWs
+title: MIT 6.S191: Convolutional Neural Networks
+```
 
 ## What to take away
 
@@ -46,11 +51,6 @@ Compute one 3×3 convolution on a tiny image, then compare your shape with PyTor
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=pqIcoskUuWs
-title: MIT 6.S191: Convolutional Neural Networks
-```
 
 Original videos: [MIT 6.S191: Convolutional Neural Networks](https://www.youtube.com/watch?v=pqIcoskUuWs)
 

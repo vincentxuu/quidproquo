@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | AI Memory Framework MemOS Hit by Supply Chain Attack — npm/PyPI Packages Shipped a Credential Stealer That Reads Your Prompts"
 date: 2026-09-25
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en
@@ -11,7 +12,7 @@ series:
   order: 37
 ---
 
-> 🌏 [中文版](/posts/daily/2026-09-25-security-memtensor-sckit-supply-chain)
+> :globe: [中文版](/posts/daily/2026-09-25-security-memtensor-sckit-supply-chain)
 
 ## Summary
 

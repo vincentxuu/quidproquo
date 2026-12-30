@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-14-bayes-learning-em)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-14-bayes-learning-em)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article covers **Stanford CS221, Autumn 2025, Lecture 14**, listed on the official schedule as Bayesian Networks III on November 5, 2025. The [official course site](https://stanford-cs221.github.io/autumn2025/) identifies the offering; the article follows the executable [bayes_learning](https://stanford-cs221.github.io/autumn2025-lectures/?trace=bayes_learning) source in sequence. The useful thread is not “EM as a black box,” but the change from counting complete assignments to counting weighted assignments when a variable is hidden.
 
 > Material gap: the official course page, lectures repository, and executable lecture artifact are public; Canvas recordings, classroom whiteboard interactions, assignment solutions, and hidden tests are not part of this public source. I do not fill those gaps with another year's lecture notes.
+
+```youtube
+url: https://www.youtube.com/watch?v=4d9V6Sxa6gU
+title: Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning
+```
 
 ## Put the Bayesian network back in context
 
@@ -127,11 +132,6 @@ The same checklist also marks the limits supported by this material. Fully obser
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 14, the same term and lecture number this article follows. It matches item 14 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=4d9V6Sxa6gU
-title: Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 14: Bayesian Networks and Learning](https://www.youtube.com/watch?v=4d9V6Sxa6gU)
 

@@ -26,13 +26,23 @@ glossary:
     context: "投影片說這些 token 的設定可以在推論時調整，在精確度與流暢度之間取捨。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-rag-qa-advanced-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-rag-qa-advanced-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **版本說明**：本文依據清大資工高宏宇《自然語言處理》Fall 2025（114-1）的 [W11_RAG.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W11_RAG.pdf) 第 60–125 頁，以及 [W11 週二](https://www.youtube.com/live/chIewpk4-q0)、[W11 週四](https://www.youtube.com/live/cRSaBtoTDag)兩支錄影的中文字幕軌。事實皆於 2026-09-30 打開官方材料核對。存取等級 **A3**：投影片與錄影公開，本單元沒有對應作業（實作放在 [RAG 助教課與 HW4](/posts/ai/2026-09-30-nthu-nlp-rag-lab-hw4)）。
 
 **系列位置**：上一篇 [RAG（上）：幻覺與檢索器](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers)｜下一篇 [LLM API 助教課](/posts/ai/2026-09-30-nthu-nlp-llm-api)｜[系列總覽](/posts/ai/2026-09-30-nthu-nlp-kao-course-guide)
+
+```youtube
+url: https://www.youtube.com/watch?v=chIewpk4-q0
+title: W11 週二錄影（Fall 2025）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=cRSaBtoTDag
+title: W11 週四錄影（Fall 2025）
+```
 
 ## 這一篇接在哪裡，錄影對到哪裡
 
@@ -152,16 +162,6 @@ glossary:
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=chIewpk4-q0
-title: W11 週二錄影（Fall 2025）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=cRSaBtoTDag
-title: W11 週四錄影（Fall 2025）
-```
 
 原始影片：[W11 週二錄影（Fall 2025）](https://www.youtube.com/watch?v=chIewpk4-q0)、[W11 週四錄影（Fall 2025）](https://www.youtube.com/watch?v=cRSaBtoTDag)、[W12 週二錄影（Fall 2025）](https://www.youtube.com/watch?v=XGWuVpVTwTQ)
 

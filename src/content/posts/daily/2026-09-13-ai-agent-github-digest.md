@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-13"
 date: 2026-09-13
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, mcp, developer-tools, agent-security]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 29
 ---
 
+> :globe: [English version](/posts/daily/2026-09-13-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天 trending 上的專案有個共同方向：agent 不再只是「幫你寫程式」，而是開始處理需要自主決策的真實事務——worktrunk 解決的是同時管理多個 agent 平行工作的基礎設施問題，DeskcommCRM 讓 agent 直接經營客戶關係，CloddsBot 用 x402 協定讓 agent 之間可以互相付錢辦事不用人核准每一筆，pentagi 則讓 agent 自己規劃並執行滲透測試。自主性的邊界，正從「寫程式」往「花錢」「動手」推進。
 
 ## Trending Repos
 
-### max-sixty/worktrunk ⭐ 7,140 (+137)
+### max-sixty/worktrunk ★ 7,140 (+137)
 
 [GitHub](https://github.com/max-sixty/worktrunk)　·　Rust　·　MIT OR Apache-2.0
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### melgarafael/DeskcommCRM ⭐ 1,707 (+505)
+### melgarafael/DeskcommCRM ★ 1,707 (+505)
 
 [GitHub](https://github.com/melgarafael/DeskcommCRM)　·　TypeScript　·　MIT
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### alsk1992/CloddsBot ⭐ 2,411 (+377)
+### alsk1992/CloddsBot ★ 2,411 (+377)
 
 [GitHub](https://github.com/alsk1992/CloddsBot)　·　TypeScript　·　MIT
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### vxcontrol/pentagi ⭐ 23,286 (+193)
+### vxcontrol/pentagi ★ 23,286 (+193)
 
 [GitHub](https://github.com/vxcontrol/pentagi)　·　Go　·　自訂授權（含 EULA）
 

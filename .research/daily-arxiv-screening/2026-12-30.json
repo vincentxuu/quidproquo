@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-30",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.CL/cs.MA new, announcement batch Tuesday 2026-12-29 (170+142+15 new submissions); titles screened, abstracts read for 14",
+    "layerB": [
+      "HF Daily Papers API (limit=100) read directly; none of the selected papers appear; Semantic Scholar queried, 429 rate limited"
+    ],
+    "layerC": "lookback 2026-12-16 to 2026-12-29; earlier watch entries not re-read, no new signals checked"
+  },
+  "generatedAt": "2026-12-30T03:10:00+08:00",
+  "toolDegradation": "groundlane sign-in refused (OAuth) -> direct curl for arXiv listing, abs and HTML pages, HF API; Semantic Scholar 429",
+  "candidates": [
+    {
+      "arxivId": "2612.43858",
+      "title": "Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "selected",
+      "reason": "Selected: paired design (same history with and without the note) shows a false note cuts checking from 97% to 27% across 7 models; runs that did use the rows rarely adopted the error (15 of 603).",
+      "institution": "TU Munich, TU Darmstadt, TU Ilmenau",
+      "credibility": "conditional",
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "7 models, 8 to 33 pairs or clusters per test, mostly single runs, mostly generated data, one note template, DeepSeek plays the colleagues; per-experiment pre-specification in Appendix B",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "no public code/data link found in HTML body; text refers to Supplement S3 run records"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "headline counts trace to Table 1 and abstract; scope limited to stated setup",
+      "primaryLimitation": "Small per-model samples, mostly single runs, mostly generated data; no human baseline",
+      "hiddenAssumption": "A stated-instruction-free agent that skips the data would have been right to check; the paper treats the rows as always settling the answer by construction",
+      "hiddenAssumptionImpact": "Where evidence leaves the answer open (authors note section C.8) a note can also bias reading; the skip-checking finding survives but the 'always repeats the error' framing weakens",
+      "communitySignals": [
+        "not on HF Daily Papers top 100"
+      ],
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "presentation": "clear"
+    },
+    {
+      "arxivId": "2612.44139",
+      "title": "Past Success Can Make Language Agents Overlook Relevant Memories",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "selected",
+      "reason": "Selected: holds the retrieved list fixed and changes one outcome label; swapping two labels exposes errors without relevance judgments; delaying outcomes restores 33 of 36 lost recommendations.",
+      "institution": "Shanghai University et al.",
+      "credibility": "conditional",
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "MultiWOZ 2.2 only, 480 cases, four models; recommendation task 78 cases per model; relevance of recorded retrieval unresolved in 481 of 840 searches",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "no public code link found in HTML body"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "controlled edit design; numbers trace to abstract and takeaways; single dataset",
+      "primaryLimitation": "One dataset (MultiWOZ 2.2) with synthetic outcome edits; real booking failures can be caused by facts that matter to a later request",
+      "hiddenAssumption": "Synthetic success/failure labels on booking dialogues behave like the outcome labels real agent memory stores carry",
+      "hiddenAssumptionImpact": "If real labels are noisier or less salient the effect size shrinks, but the design still shows the mechanism exists",
+      "communitySignals": [
+        "not on HF Daily Papers top 100"
+      ],
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "presentation": "clear"
+    },
+    {
+      "arxivId": "2612.41743",
+      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "ICAART 2027 accepted (author footnote)",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "selected",
+      "reason": "Selected: separates schema validity from value correctness across 25 models; steering gain is 33 type repairs and net +1 value failure.",
+      "institution": "University of North Texas; Connected Analytic Services",
+      "credibility": "pass",
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "25 open-weight models 3B-32B on GTA, 8 on 1,598 BFCL calls; probing and steering only on Llama-3.1-8B-Instruct at one selected setting",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "no public code link found in HTML body"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "diagnostic claims are narrow and numbers trace to tables; steering case study is a single model",
+      "primaryLimitation": "Open-weight models up to 32B only; reference matching can mark valid alternative values wrong",
+      "hiddenAssumption": "BFCL/GTA reference answers cover the acceptable values for each argument",
+      "hiddenAssumptionImpact": "Some 'incorrect values' are valid alternatives (authors acknowledge); the 83% share would drop but schema enforcement alone still leaves most failures",
+      "communitySignals": [
+        "not on HF Daily Papers top 100"
+      ],
+      "relevance": "direct",
+      "novelty": "adaptation",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "presentation": "clear"
+    },
+    {
+      "arxivId": "2612.43880",
+      "title": "Auditing RAG and Agent-Memory Evaluations with Measured Error Rates",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "Memory-evaluation audit (Mem0 on 400 LoCoMo questions) is relevant, but a memory-evaluation slot is already taken by Past Success; only abstract and intro skimmed, answer-key auditor flags are half false on real keys.",
+      "rejectionCategory": "stronger-competitor",
+      "institution": "single author",
+      "credibility": "not-assessed",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.42782",
+      "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "Strong topic (rules lost after context compaction) but body not read; tool-argument slot already filled by Right Format, Wrong Value and the harness result needs baseline check.",
+      "rejectionCategory": "stronger-competitor",
+      "credibility": "not-assessed",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.43913",
+      "title": "How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "Audit of 1,295 papers is interesting meta-evaluation, but it is about papers rather than agent behavior; weaker practical link than the selected three.",
+      "rejectionCategory": "stronger-competitor",
+      "credibility": "not-assessed",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.44307",
+      "title": "When Every Layer Says Success: Independent Measurement of Silent Policy Misses in Cross-System AI Workflows",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "rejected",
+      "reason": "Key evidence is thin: 4 of 5 eligible obligation-focused runs, 0 of 12 in natural workflows, 128 runs total; too small to carry a headline.",
+      "rejectionCategory": "evidence-insufficient",
+      "credibility": "reject"
+    },
+    {
+      "arxivId": "2612.44278",
+      "title": "Don't Summarize, Tether: Breaking Epistemic Decoupling in Long-Horizon Search Agent",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "Method paper with 3 benchmarks and 7 baselines but only abstract read; memory slot filled by the selected paper with cleaner controlled design.",
+      "rejectionCategory": "stronger-competitor",
+      "credibility": "not-assessed",
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.43872",
+      "title": "Nominal Independence: Correction, Corroboration, and Trust in LLM Multi-Agent Systems",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "rejected",
+      "reason": "Position/theory paper; the multi-agent verification angle is covered with experiments by the selected Noted, Not Checked.",
+      "rejectionCategory": "stronger-competitor",
+      "credibility": "not-assessed"
+    },
+    {
+      "arxivId": "2612.45280",
+      "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "rejected",
+      "reason": "Theory with small real-decision experiments from two unnamed models; no way to tie to deployed agents today.",
+      "rejectionCategory": "evidence-insufficient",
+      "credibility": "not-assessed"
+    },
+    {
+      "arxivId": "2612.43324",
+      "title": "Same Website, Different Implementations: Rethinking Robustness of Web Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "WebVariants (9 sites x 5 implementations, 1,140 instances) is a good robustness benchmark but only abstract read; lower today importance than the selected three.",
+      "rejectionCategory": "stronger-competitor",
+      "credibility": "not-assessed",
+      "hiddenAssumption": "not-assessed"
+    }
+  ]
+}
