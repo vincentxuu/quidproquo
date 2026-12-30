@@ -251,15 +251,13 @@ function stagedPlan() {
   const posts = entries.filter((e) => isPost(e.path) && e.status !== 'D').map((e) => e.path);
   const quote = (files) => files.map((f) => `'${f.replaceAll("'", "'\\''")}'`).join(' ');
   // 查證過程外洩：只要動到文章就逐篇檢查，退回完整 verify 時也一樣（全站模式只計數，擋不到它）。
-  // 圖表：暫存文章有 ```diagram／```flow-diagram 就逐篇截圖檢查（文字重疊、壓線、手機字太小）。
-  // 只在 --staged 跑：每篇約 5–10 秒，全站跑會讓 CI 隨圖變多越來越慢。
-  const diagramPosts = posts.filter((p) => /^```(?:diagram|flow-diagram)$/m.test(readFileSync(resolve(ROOT, p), 'utf8')));
+  // 圖表：本機 --staged 不起 Playwright 瀏覽器截圖（避免多 agent 共用記憶體壓力），
+  // 靜態幾何與文字邊界由 check:diagram-geometry / check:diagram-text 把關，瀏覽器視覺檢查交由 CI。
   const leakStep = posts.length > 0 ? [
     ['process-leak (staged)', `node scripts/check-process-leak.mjs ${quote(posts)}`],
     ['series-plan (staged)', `node scripts/check-series-plan.mjs --staged ${quote(posts)}`],
     ['crag-coverage (staged)', `node scripts/check-crag-coverage.mjs ${quote(posts)}`],
     ['route-video-fences (staged)', `node scripts/check-route-video-fences.mjs ${quote(posts)}`],
-    ...diagramPosts.map((p) => [`diagram-preview (staged): ${p}`, `pnpm exec tsx scripts/diagram-preview.ts ${quote([p])} --skip-if-no-browser`]),
   ] : [];
   // 課程影片查核日期過期是「時間到了」，不是這次 commit 造成的：pre-commit 只擋暫存的文章，
   // 其餘過期項目印 WARN；全站過期由 CI 的完整 verify 擋 deploy（2026-11-09 全站同日過期擋住所有 commit）。
@@ -295,11 +293,17 @@ let header = '=== pnpm verify ===';
 if (process.argv.includes('--staged')) {
   const plan = stagedPlan();
   if (plan.full) {
-    steps = [...FULL_STEPS.map((s) => (s[0] === 'check:course-videos' ? plan.courseVideosStep : s)), ...plan.extra];
-    header = `=== pnpm verify --staged → 完整 verify（暫存區含 ${plan.reason}）===`;
+    // 本機 pre-commit 跳過 astro check（型別檢查交給 CI 的完整 pnpm verify），其餘輕量規則與回歸測試照跑。
+    steps = [
+      ...FULL_STEPS
+        .filter(([name]) => name !== 'astro check (types)')
+        .map((s) => (s[0] === 'check:course-videos' ? plan.courseVideosStep : s)),
+      ...plan.extra,
+    ];
+    header = `=== pnpm verify --staged → 輕量全站 verify（跳過 astro check，交由 CI；暫存區含 ${plan.reason}）===`;
   } else {
     steps = plan.steps;
-    header = `=== pnpm verify --staged（${plan.count} 個暫存檔、${steps.length} 項檢查；完整 verify 在 CI）===`;
+    header = `=== pnpm verify --staged（${plan.count} 個暫存檔、${steps.length} 項檢查；astro check 與瀏覽器截圖交由 CI）===`;
   }
 }
 
