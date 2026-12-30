@@ -10,7 +10,7 @@ description: "A guide to Opik's trace data model, the two evaluation styles (Tes
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-25-opik-llm-agent-tracing-evaluation)
+> :globe: [中文版](/posts/ai/2026-10-25-opik-llm-agent-tracing-evaluation)
 
 When an agent goes wrong in production, the failure is usually in the middle: a tool call returned nothing, retrieval pulled the wrong passage, a one-word prompt change caused a regression. Whether to add tracing and evaluation depends on whether you can live with only seeing the final answer. This post uses [Opik](https://github.com/comet-ml/opik) to show what a complete setup looks like: what it records, how it scores, how to attach it to LangGraph, and what choosing it costs (license, self-hosting effort, cloud quotas).
 

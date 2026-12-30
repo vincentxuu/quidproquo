@@ -10,7 +10,7 @@ description: "介紹 Opik 的 trace 資料結構、Test Suite 與 Dataset 兩種
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-25-opik-llm-agent-tracing-evaluation-en)
+> :globe: [English version](/posts/ai/2026-10-25-opik-llm-agent-tracing-evaluation-en)
 
 Agent 上線之後，出問題的往往是中間某一步：工具呼叫回了空值、檢索拿到錯的段落、prompt 改一個字就退步。要不要為 agent 加上追蹤與評估，取決於你能不能接受「只看最後的回答」。這篇用 [Opik](https://github.com/comet-ml/opik) 說明一套完整的做法長什麼樣子：它記錄什麼、怎麼評分、怎麼接到 LangGraph，以及選它的理由與代價（授權、自架成本、雲端額度）。
 
