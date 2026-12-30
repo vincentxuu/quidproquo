@@ -10,7 +10,7 @@ description: "介紹 Serena 的符號層級工具、LSP 與 JetBrains 兩種後�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-25-serena-semantic-code-tools-mcp-en)
+> :globe: [English version](/posts/ai/2026-10-25-serena-semantic-code-tools-mcp-en)
 
 Coding agent 讀程式碼的預設做法是 grep 加讀檔：搜尋字串、打開整個檔案、再用行號或字串比對去改。在大型專案裡，這既耗 context，也容易改錯地方。[Serena](https://github.com/oraios/serena) 的主張是反過來，讓 agent 像人用 IDE 那樣，以「符號」（函式、類別、方法）為單位查找與修改。這篇說明它提供哪些工具、兩種後端差在哪裡、怎麼接到 Claude Code，以及導入前要先知道的限制。
 

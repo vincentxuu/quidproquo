@@ -10,7 +10,7 @@ description: "A guide to Serena's symbol-level tools, the differences between it
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-25-serena-semantic-code-tools-mcp)
+> :globe: [中文版](/posts/ai/2026-10-25-serena-semantic-code-tools-mcp)
 
 A coding agent's default way of reading code is grep plus reading whole files: search for a string, open the file, then edit by line number or text match. In a large project that burns context and makes wrong edits easy. [Serena](https://github.com/oraios/serena) takes the opposite approach and lets the agent work the way a person uses an IDE, by symbol: functions, classes, and methods. This guide covers the tools it provides, how its two backends differ, how to connect it to Claude Code, and the limits to know before adopting it.
 
