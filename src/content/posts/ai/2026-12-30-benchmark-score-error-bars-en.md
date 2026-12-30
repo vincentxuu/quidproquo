@@ -304,7 +304,7 @@ Answer: No—the 5-point gap sits inside the error bar. At 100 items around 70%�
 
 Criterion: recognizing that the standard error is roughly 4.5 points and that a 5-point gap sits within the noise is enough. If 75% vs. 70% initially felt like a clear win, look back at the N = 50 / 100 / 1,000 table—and note that on a 50-item benchmark, the SE climbs past 6.5 points, making a 5-point gap even less informative.
 
-Next, Part 3, "Contamination: the exam was seen," opens the distortions section: even with 10,000 items shrinking statistical error below 1 point, what happens when the model saw the test questions before the exam?
+Next, Part 3, [Contamination: How Models See the Exam](/posts/ai/2026-12-30-benchmark-data-contamination-en), opens the distortions section: even with 10,000 items shrinking statistical error below 1 point, what happens when the model saw the test questions before the exam?
 
 ## References
 
@@ -319,4 +319,8 @@ Next, Part 3, "Contamination: the exam was seen," opens the distortions section:
 - [Measuring what Matters: Construct Validity in Large Language Model Benchmarks (Bean et al., 2025)](https://arxiv.org/abs/2511.04703)
 - [Introducing SWE-bench Verified (OpenAI, 2024)](https://openai.com/index/introducing-swe-bench-verified/)
 - [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces (2026)](https://arxiv.org/abs/2601.11868)
-- On this site: [Taking a benchmark apart](/posts/ai/2026-11-24-benchmark-anatomy-en), [Why Can a Sample Say Something About a Population or Model?](/posts/learning/2026-08-29-im-stat-sampling-clt-en), [Which Test Fits a Two-Group Mean or Proportion Difference?](/posts/learning/2026-08-29-im-stat-two-sample-comparisons-en), [How Does Bayesian Inference Connect Prior, Data, and Posterior?](/posts/learning/2026-08-29-im-stat-bayesian-inference-en), [How Do You Write an ML/AI Evaluation Report That Is More Than a Leaderboard Score?](/posts/learning/2026-08-29-im-stat-ml-ai-evaluation-report-en)
+- On this site: [Taking a benchmark apart](/posts/ai/2026-11-24-benchmark-anatomy-en), [Contamination: How Models See the Exam](/posts/ai/2026-12-30-benchmark-data-contamination-en), [Why Can a Sample Say Something About a Population or Model?](/posts/learning/2026-08-29-im-stat-sampling-clt-en), [Which Test Fits a Two-Group Mean or Proportion Difference?](/posts/learning/2026-08-29-im-stat-two-sample-comparisons-en), [How Does Bayesian Inference Connect Prior, Data, and Posterior?](/posts/learning/2026-08-29-im-stat-bayesian-inference-en), [How Do You Write an ML/AI Evaluation Report That Is More Than a Leaderboard Score?](/posts/learning/2026-08-29-im-stat-ml-ai-evaluation-report-en)
+
+## Changelog
+
+- 2026-12-30: Added link to Part 3, "Contamination: How Models See the Exam".

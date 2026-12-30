@@ -157,7 +157,7 @@ The 25 parts fall into five sections, ordered from the visible to the invisible:
 | 0 | Overview: the life of a score (this post) | Which stages does a benchmark score pass through from question to leaderboard, and how does each go wrong? |
 | 1 | [Taking a benchmark apart](/posts/ai/2026-11-24-benchmark-anatomy-en) | Which components make up a benchmark, and what does each do? |
 | 2 | [How big is a score's error?](/posts/ai/2026-12-30-benchmark-score-error-bars-en) | Two models are 3 points apart; is that a real difference? |
-| 3 | Contamination: the exam was seen | How does a model end up having "seen the exam," how much does that inflate the score, and how do you detect it? |
+| 3 | [Contamination: the exam was seen](/posts/ai/2026-12-30-benchmark-data-contamination-en) | How does a model end up having "seen the exam," how much does that inflate the score, and how do you detect it? |
 | 4 | Saturation: the exam is too easy | Why do scores stop being useful once everyone is above 90, and which designs delay that day? |
 | 5 | Measuring what you mean to measure | Does a benchmark called "reasoning" actually measure reasoning? |
 | 6 | Same model, different scores | Why does the same model's score swing by tens of points when you change the harness, API provider, or inference engine? |
@@ -233,4 +233,4 @@ A few earlier posts on the site work as side reading. [How to Read a Model's Rep
 
 ## Changelog
 
-- 2026-12-30: Added link to Part 2, "How Big Is the Error on a Benchmark Score?".
+- 2026-12-30: Added links to Part 2 ("How Big Is the Error on a Benchmark Score?") and Part 3 ("Contamination: How Models See the Exam").

@@ -306,7 +306,7 @@ step: 只有兩個聚合分數時，用單模型標準誤公式粗估並確認�
 
 判準：能說出單模型標準誤約 4.5 分、5 分差距落在誤差內，就算過關。若原本覺得 75% 比 70% 領先不少，回頭再看一眼速查表。換成 50 題考卷，標準誤會放大到 6.5 分以上，差 5 分更說明不了什麼。
 
-下一篇〈污染：考題被看過了〉進入本系列的「失真」段。就算把考卷做到 10,000 題、把統計誤差壓到 1 分以下，如果模型考前看過題目，精確的分數又會怎麼騙人？
+下一篇[〈污染：考題被看過了〉](/posts/ai/2026-12-30-benchmark-data-contamination)進入本系列的「失真」段。就算把考卷做到 10,000 題、把統計誤差壓到 1 分以下，如果模型考前看過題目，精確的分數又會怎麼騙人？
 
 ## 參考資料
 
@@ -321,4 +321,8 @@ step: 只有兩個聚合分數時，用單模型標準誤公式粗估並確認�
 - [Measuring what Matters: Construct Validity in Large Language Model Benchmarks（Bean et al., 2025）](https://arxiv.org/abs/2511.04703)：445 篇 benchmark 論文僅 16.0% 做統計檢定
 - [Introducing SWE-bench Verified（OpenAI, 2024）](https://openai.com/index/introducing-swe-bench-verified/)：500 題人工篩選版
 - [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces（2026）](https://arxiv.org/abs/2601.11868)：89 題終端機 agent 評測
-- 站內：[拆開一個 benchmark](/posts/ai/2026-11-24-benchmark-anatomy)、[抽樣、標準誤與中央極限定理導讀](/posts/learning/2026-08-29-im-stat-sampling-clt)、[兩樣本比較指南](/posts/learning/2026-08-29-im-stat-two-sample-comparisons)、[貝氏推論導讀](/posts/learning/2026-08-29-im-stat-bayesian-inference)、[ML/AI 評估報告怎麼寫，才不只是貼排行榜分數？](/posts/learning/2026-08-29-im-stat-ml-ai-evaluation-report)
+- 站內：[拆開一個 benchmark](/posts/ai/2026-11-24-benchmark-anatomy)、[污染：考題被看過了](/posts/ai/2026-12-30-benchmark-data-contamination)、[抽樣、標準誤與中央極限定理導讀](/posts/learning/2026-08-29-im-stat-sampling-clt)、[兩樣本比較指南](/posts/learning/2026-08-29-im-stat-two-sample-comparisons)、[貝氏推論導讀](/posts/learning/2026-08-29-im-stat-bayesian-inference)、[ML/AI 評估報告怎麼寫，才不只是貼排行榜分數？](/posts/learning/2026-08-29-im-stat-ml-ai-evaluation-report)
+
+## 更新紀錄
+
+- 2026-12-30：補上第 3 篇〈污染：考題被看過了〉連結。

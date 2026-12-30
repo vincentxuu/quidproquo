@@ -7,7 +7,7 @@ Last updated: 2026-12-30
 
 ## In progress
 - **品味修煉系列（`taste-cultivation`）**：order 1–14 中英已全部公開（12-20 補三張圖）；第二幕排定 2027-03-19 對帳回看（規劃表 `.work/series-plans/taste-cultivation.md`）。
-- **認識 benchmark 系列（`understanding-benchmarks`）**：25 篇規劃（`.work/series-plans/understanding-benchmarks.md`），order 0–2 中英已上線；下一篇 order 3（污染：考題被看過了）。
+- **認識 benchmark 系列（`understanding-benchmarks`）**：25 篇規劃（`.work/series-plans/understanding-benchmarks.md`），order 0–3 中英已上線；下一篇 order 4（飽和：考卷太簡單了）。
 - **裂隙攀登技術系列（`crack-climbing`）**：13 篇規劃（`.work/series-plans/crack-climbing.md`），order 0–3 已上線；下一批 order 4（薄手）、5（拳）。
 - **Stanford CS329Z 後續**：L1–19 錄影已嵌、L15／17／18／19 已於 12-30 依官方公開投影片補齊實體頁碼導讀（獨立語意審稿待補）；Demo Day（12/9）官網仍無公開錄影，若日後上架再更新最終回。
 - **收藏館 `/collection` Phase 2**：`src/data/media-collection.json` 現有 10 部作品，1 部已評（進擊的巨人）、9 部待站主跑 `scripts/collection-review.mjs` 補評分與一句話；後續接 `collection-add`、`collection-deep`（規格 `docs/product/collection/collection PRD.md`）。
@@ -21,7 +21,7 @@ Last updated: 2026-12-30
 3. 補跑 Lighthouse / axe 無障礙與效能驗證並回填 `docs/TODO.md`；收尾 `design-system.md §5.2` 後台元件規格。
 
 ## Recently completed
-- **2026-12-30**：重查 `cs2680`、`stanford-cs329z` 及 39 門即將到期課程（`a116e2983`，`check:course-videos` 842 篇 WARN 清零）；合併 4 個舊 PR（`#215`／`#223`／`#224`／`#225`）；發布 `llm-api-key-leaks` 與 `cyber-verification-program-guide` 中英雙版（全站 `draft: true` 清零）；調整 `scripts/verify.mjs` 本機 `--staged` 跳過 `astro check` 與瀏覽器截圖；依官方投影片改寫 CS329Z 第 15／17／18／19 堂中英 8 檔；發布「認識 benchmark」第 2 篇〈一個分數的誤差有多大〉中英雙版並回填第 0／1 篇連結。
+- **2026-12-30**：重查 `cs2680`、`stanford-cs329z` 及 39 門即將到期課程（`a116e2983`，`check:course-videos` 842 篇 WARN 清零）；合併 4 個舊 PR（`#215`／`#223`／`#224`／`#225`）；發布 `llm-api-key-leaks` 與 `cyber-verification-program-guide` 中英雙版（全站 `draft: true` 清零）；調整 `scripts/verify.mjs` 本機 `--staged` 跳過 `astro check` 與瀏覽器截圖；依官方投影片改寫 CS329Z 第 15／17／18／19 堂中英 8 檔；發布「認識 benchmark」第 2 篇〈一個分數的誤差有多大〉與第 3 篇〈污染：考題被看過了〉中英雙版並完成系列回填。
 - **2026-12-25**（PR #297）：收斂 Claude Code 權限至安全指令清單。
 - **2026-12-24**（PR #293／#294）：去識別化 agent 工具與 skill 文章範例；整理測試紀錄、研究筆記與英文關於頁。
 - **2026-12-21–22**（PR #290、`c830ff449`、`acbbe3064`、`9358aa1fb`、`3b4fff767`、`72a0e6a82`）：合併 Ask AI 系統提示避免 Gemini 拒收；結案 Q-002、Q-034（最後 38 筆課程標題重疊）、Q-035（529 篇播放器搬移）、Q-057（標記自動 PR 開關未實作並暫緩）、Q-058（日報連續 11 天正常）；發布路由器上線流程與失效專文。
