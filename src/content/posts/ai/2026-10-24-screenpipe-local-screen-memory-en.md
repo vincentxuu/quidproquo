@@ -10,7 +10,7 @@ description: "A guide to Screenpipe's event-driven capture, SQLite storage, MCP 
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-10-24-screenpipe-local-screen-memory)
+> :globe: [中文版](/posts/ai/2026-10-24-screenpipe-local-screen-memory)
 
 Your agent does not know which document you were reading, which meeting you just left, or what code you copied a minute ago. [Screenpipe](https://github.com/screenpipe/screenpipe) lets the computer remember for it: it captures screen and audio locally, stores them in SQLite, and lets tools like Claude and Cursor query the history over [MCP](/posts/ai/2026-03-22-mcp-model-context-protocol) (in Chinese). This guide covers how it works, how to connect it to an agent, and the three most important things to settle before installing it: the license, the default telemetry, and how far its permissions reach.
 

@@ -10,7 +10,7 @@ description: "介紹 Screenpipe 的事件驅動擷取、SQLite 儲存、MCP 與 
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-24-screenpipe-local-screen-memory-en)
+> :globe: [English version](/posts/ai/2026-10-24-screenpipe-local-screen-memory-en)
 
 你的 agent 不知道你剛才在看什麼文件、開了哪個會議、複製過哪段程式碼。[Screenpipe](https://github.com/screenpipe/screenpipe) 的做法是讓電腦自己記下來：在本機持續擷取螢幕與音訊，存進 SQLite，再讓 Claude、Cursor 這類工具透過 [MCP](/posts/ai/2026-03-22-mcp-model-context-protocol) 查詢。這篇說明它怎麼運作、怎麼接上 agent，以及在你把它裝上去之前最重要的三件事：授權、預設的遙測、權限能管到哪裡。
 
