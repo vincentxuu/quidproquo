@@ -13,7 +13,7 @@ description: "清大高宏宇《自然語言處理》系列收尾：Fall 2025 �
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-term-project-2026-changes-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-term-project-2026-changes-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -22,6 +22,16 @@ draft: false
 前 18 篇照 Fall 2025 的教材走完了一學期。這一篇處理兩件前面沒講的事：2025 年占三成的期末專題要做什麼，以及 2026 年的課改了哪些地方。
 
 用到的官方材料：2025 的 [W0_Syllabus.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W0_Syllabus.pdf) 與 [Course_summary.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/Course_summary.pdf)、[2025 課表](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md) W14–W16 列的錄影、2026 的 [Syllabus-115.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2026/Slides/Syllabus-115.pdf) 與 [repo 首頁課表](https://github.com/IKMLab/NTHU_Natural_Language_Processing)。存取等級：Fall 2025 是 **A3 足以自學**，但期末專題這一塊只到課綱層級；Fall 2026 是 **A2（進行中）**。評級定義見[全球 AI／CS 課程地圖](/posts/learning/2026-08-21-global-ai-cs-course-map)。
+
+```youtube
+url: https://www.youtube.com/watch?v=_hzMv789JQ8
+title: Week 14 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=03_BDLu3DDU
+title: Week 15 Tue.
+```
 
 ## 2025：期末專題占 30%
 
@@ -157,16 +167,6 @@ HW1 的主題仍是 Word Analogy，說明影片是 [4nktsdfU24k](https://youtu.b
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=_hzMv789JQ8
-title: Week 14 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=03_BDLu3DDU
-title: Week 15 Tue.
-```
 
 原始影片：[Week 14 Tue.](https://www.youtube.com/watch?v=_hzMv789JQ8)、[Week 15 Tue.](https://www.youtube.com/watch?v=03_BDLu3DDU)、[Week 15 Thu.](https://www.youtube.com/watch?v=w48WxRz6LXE)、[Week 16 Tue.](https://www.youtube.com/watch?v=3AsbuOlSWpQ)、[Week 16 Thu.](https://www.youtube.com/watch?v=jQUHM3MQisw)
 

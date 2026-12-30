@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-16",
+  "signals": 7,
+  "referenceItems": 403,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "the-decoder",
+        "tldr-ai",
+        "the-ai-daily-in",
+        "ithome-ai",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "DeepSeek V4.1-Flash",
+      "url": "https://onthewire.ai/article/deepseek-moves-its-flash-api-to-v4-1-flash-1214-and-releases-mit-licensed-weight?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-s-new-skydive-runs-your-mac"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "raised new funding",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-s-new-skydive-runs-your-mac"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "the-ai-daily-in",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Microsoft Azure",
+      "url": "https://links.tldrnewsletter.com/ySTSRm"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "post about keeping people in the loop",
+      "url": "https://openai.com/index/preserving-human-understanding/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-s-new-skydive-runs-your-mac"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "began driverless runs",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-s-new-skydive-runs-your-mac"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-decoder",
+        "tldr-ai"
+      ],
+      "title": "Claude Auto picks the model and effort level for each new chat, so you don't have to (Enterprise beta).",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-s-new-skydive-runs-your-mac"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "Google Search Live",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=open-weight-models-took-62-of-ai-traffic"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "heise-ki",
+        "the-ai-daily-in"
+      ],
+      "title": "Google’s Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=open-weight-models-took-62-of-ai-traffic"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "ithome-ai",
+        "opentrends"
+      ],
+      "title": "Meta’s Muse for Small Business",
+      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=open-weight-models-took-62-of-ai-traffic"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+      "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Doubao Mobile Agent to be Offline Tonight, What Have Early Pioneers Gained from Their Trial and Error?",
+      "url": "https://www.tmtpost.com/8239965.html"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends-cn"
+      ],
+      "title": "Multiverse Computing",
+      "url": "https://multiversecomputing.com/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=watch-run-more-ai-with-less-computer"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "develop AI more safely",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=claude-users-want-safer-ai"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "built a legal-help product",
+      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=claude-users-want-safer-ai"
+    },
+    {
+      "feeds": [
+        "juya",
+        "itmedia-aiplus"
+      ],
+      "title": "OpenAI 正式合并 ChatGPT 的 Chat 和 Work",
+      "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends"
+      ],
+      "title": "模型发布 可灵推出视频模型 Kling 4.5 Preview",
+      "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends"
+      ],
+      "title": "字节跳动发布 3D 生成模型 Seed3D 3.0，最高支持 8K 纹理",
+      "url": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "密码学研究者呼吁 Anthropic、OpenAI 向同行开放前沿 AI 模型",
+      "url": "https://cryptography-letter.ai/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Google launches Lyria 4, a music generation model that plans a timestamped song outline before rendering audio and lets users edit one section or instrument (Google)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine (New York Times)",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&smid=url-share"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model built on Mistral with a 128K-token context window and fast and accurate modes (Frederic Lardinois/The New Stack)",
+      "url": "https://thenewstack.io/nvidia-nemotron-decision-model/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "At the G20 summit, Trump says the US \"rejects any attempt to construct a globalist regime to restrict or overregulate SI\" and he will discuss guardrails with Xi (Reuters)",
+      "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "GPT-6.3 Astra users praise it for conversation, coding, 3D, music, and its persistent mode, but some report increased sycophancy and broader misalignment issues (Zvi Mowshowitz/Don't Worry About the Vase)",
+      "url": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "A draft G20 communique refers to AI as \"Super Intelligence\" in the text; a footnote says it adopted the terminology \"out of respect for the US presidency\" (Alberto Nardelli/Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/features/2026-12-15/us-cargo-theft-surges-as-crime-rings-target-ai-chips-and-crypto-gear"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenFace (Website)",
+      "url": "https://openface.co/?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Apple's iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Real-world test of Apple AI official version for Chinese mainland: iPhone and Mac both usable, half joy and half worry",
+      "url": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Alibaba Releases World Model HappyOyster 1.5: Adds Real-Time Text Command Control, 1-Second Response Time",
+      "url": "https://www.qbitai.com/2026/12/517377.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "App Review | Recently worth-watching Apps",
+      "url": "https://sspai.com/post/120675"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Google Releases A2UI 1.0, Supports Bidirectional Function Calling for Agent-Oriented Interfaces",
+      "url": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Can You Just Plug AI into Existing R&D Processes to Boost Efficiency?",
+      "url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "AI begins challenging cryptography, Internet undergoes large-scale encryption migration",
+      "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Integrating AI Agent into Android App is not so simple: A real experience from an Android developer",
+      "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "South Korea's nationwide AI service experiences frequent failures on first day of launch",
+      "url": "https://www.solidot.org/story?sid=86175"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "\"Huang Renxun and Zuckerberg Don't Understand AI,\" Amodei Amplifies Silicon Valley's Hatred, But He Doesn't Care",
+      "url": "https://www.infoq.cn/article/RPMz84PtrU38XctDIx0E?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "A 50-Year-Old Programming Masterpiece Faces AI-Powered Overhaul, 88-Year-Old Turing Laureate Forced to \"Close the Door\": \"I Can Never Catch Up\"",
+      "url": "https://www.infoq.cn/article/NhOYAe5cBsvFk6Sq3pX1?utm_source=rss&utm_medium=article"
+    }
+  ],
+  "noHits": [
+    "sig-002",
+    "sig-004",
+    "sig-005",
+    "sig-006",
+    "sig-007"
+  ],
+  "regionItems": {
+    "china": 76,
+    "us": 144,
+    "middle-east": 4,
+    "europe": 36,
+    "japan": 20,
+    "india": 33,
+    "korea": 12,
+    "taiwan": 29,
+    "global": 49
+  },
+  "regionMatchedItems": {
+    "us": 15,
+    "china": 5,
+    "europe": 1,
+    "korea": 1,
+    "global": 1
+  },
+  "regionCoveredSignals": {
+    "us": 2,
+    "china": 1,
+    "global": 1
+  }
+}

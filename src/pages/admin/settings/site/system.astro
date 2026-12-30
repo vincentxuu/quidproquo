@@ -80,12 +80,12 @@ import '@/styles/globals.css';
           <label for="deep-research-storage">儲存策略</label>
           <div class="setting-input">
             <select id="deep-research-storage" class="select">
-              <option value="auto">Auto（DEEP_RESEARCH_KV → SESSION → D1）</option>
+              <option value="auto">Auto（依序選可用的儲存）</option>
               <option value="d1">只用 D1</option>
               <option value="deep_research_kv">只用 DEEP_RESEARCH_KV</option>
               <option value="session">只用 SESSION KV</option>
             </select>
-            <span id="deep-research-storage-note" class="setting-note">binding 仍需在 Cloudflare / wrangler 設定。</span>
+            <span id="deep-research-storage-note" class="setting-note">Auto 依序用 DEEP_RESEARCH_KV → SESSION → D1。binding 仍需在 Cloudflare / wrangler 設定。</span>
           </div>
         </div>
       </div>
@@ -232,7 +232,7 @@ import '@/styles/globals.css';
       `DEEP_RESEARCH_KV: ${bindings.deep_research_kv ? 'ready' : 'missing'}`,
       `SESSION: ${bindings.session ? 'ready' : 'missing'}`,
     ];
-    note.textContent = `${parts.join(' / ')}。binding 仍需在 Cloudflare / wrangler 設定。`;
+    note.textContent = `Auto 依序用 DEEP_RESEARCH_KV → SESSION → D1。${parts.join(' / ')}。binding 仍需在 Cloudflare / wrangler 設定。`;
   }
 
   document.getElementById('save-settings').addEventListener('click', saveSettings);

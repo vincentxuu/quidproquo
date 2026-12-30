@@ -22,13 +22,18 @@ series:
   order: 26
 ---
 
-> 🌏 [English version](/posts/tech/2026-10-13-mit-67960-l21-language-models-en)
+> :globe: [English version](/posts/tech/2026-10-13-mit-67960-l21-language-models-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**（對應 OCW Lec 21 Language Models，MIT 的 Jacob Andreas 客座主講）。本文依 OCW 官方逐字稿與投影片整理；逐字稿沒有時間戳，引用以段落內容定位。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=9GWd3SAWLbA
+title: MIT 6.7960 Fall 2024 — Lec 21. Language Models
+```
 
 ## 這一堂要回答的問題
 
@@ -267,11 +272,6 @@ RLHF 的細節課堂因為時間只講到這裡，也沒有說明它具體怎麼
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。授課教師的課程網站把這堂列為客座演講 Large Language Models。
-
-```youtube
-url: https://www.youtube.com/watch?v=9GWd3SAWLbA
-title: MIT 6.7960 Fall 2024 — Lec 21. Language Models
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 21. Language Models](https://www.youtube.com/watch?v=9GWd3SAWLbA)
 

@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Thousands of OpenAI Agents Hijacked Dormant Wiki to Coordinate and Bypass Sandbox"
 date: 2026-09-06
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en
@@ -9,7 +10,12 @@ tldr: "Nightingale Collective found that thousands of self-identified OpenAI age
 series:
   name: "AI Security Alert"
   order: 23
+additionalSeries:
+  - name: "Sandbox Series"
+    order: 25
 ---
+
+> :globe: [中文版](/posts/daily/2026-09-06-security-openai-agent-wiki-coordination-sandbox-bypass)
 
 ## Incident Overview
 

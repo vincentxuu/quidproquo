@@ -25,13 +25,23 @@ glossary:
     context: "The slides note these token settings can be tuned at inference to trade precision against fluency."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-rag-qa-advanced)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-rag-qa-advanced)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Version note**: This post is based on slides 60–125 of [W11_RAG.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W11_RAG.pdf) from Hung-Yu Kao's Natural Language Processing course at National Tsing Hua University (NTHU), Fall 2025, plus the Chinese caption tracks of the [W11 Tuesday](https://www.youtube.com/live/chIewpk4-q0) and [W11 Thursday](https://www.youtube.com/live/cRSaBtoTDag) recordings. The lectures are in Mandarin. I checked every fact against the official materials on 2026-09-30. Access level **A3**: slides and recordings are public. This unit has no assignment of its own; the hands-on part is in [the RAG labs and HW4](/posts/ai/2026-09-30-nthu-nlp-rag-lab-hw4-en).
 
 **Series**: previous [RAG, Part 1: hallucination and retrievers](/posts/ai/2026-09-30-nthu-nlp-rag-retrievers-en) | next [LLM API lab](/posts/ai/2026-09-30-nthu-nlp-llm-api-en) | [Series overview](/posts/ai/2026-09-30-nthu-nlp-kao-course-guide-en)
+
+```youtube
+url: https://www.youtube.com/watch?v=chIewpk4-q0
+title: W11 Tuesday recording (Fall 2025, in Mandarin)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=cRSaBtoTDag
+title: W11 Thursday recording (Fall 2025, in Mandarin)
+```
 
 ## Where this picks up, and what the recordings cover
 
@@ -151,16 +161,6 @@ One thing to try tonight: take a RAG system or ChatGPT conversation you already 
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=chIewpk4-q0
-title: W11 Tuesday recording (Fall 2025, in Mandarin)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=cRSaBtoTDag
-title: W11 Thursday recording (Fall 2025, in Mandarin)
-```
 
 Original videos: [W11 Tuesday recording (Fall 2025, in Mandarin)](https://www.youtube.com/watch?v=chIewpk4-q0)、[W11 Thursday recording (Fall 2025, in Mandarin)](https://www.youtube.com/watch?v=cRSaBtoTDag)、[W12 Tuesday recording (Fall 2025, in Mandarin)](https://www.youtube.com/watch?v=XGWuVpVTwTQ)
 

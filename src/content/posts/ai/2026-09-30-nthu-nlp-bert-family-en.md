@@ -22,7 +22,7 @@ glossary:
     context: "T5's default corrupts 15% of tokens with an average span length of 3."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-bert-family)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-bert-family)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -31,6 +31,16 @@ glossary:
 The official material for this lecture is [W4_bert_and_its_family.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W4_bert_and_its_family.pdf) (58 slides), titled "ELMo, BERT, GPT, and T5 (BERT and its Family)", with recordings [Week 6 Tue.](https://www.youtube.com/live/U5HypcXrIgY) and [Week 6 Thu.](https://www.youtube.com/live/RNlcZjzbhDo) (in Mandarin). The [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md) places it in W6. The W9 row's Topics column does say "ELMo, BERT, GPT, and T5", but the file attached there is the PEFT deck. The Topics column is a syllabus template; this guide goes by the attached files.
 
 The outline: recap of word embeddings and RNNs, then from word embeddings to pretrained language models (ELMo), then pretraining with Transformers (encoder BERT, encoder-decoder T5, decoder GPT), then GPT-3's in-context learning and large language models.
+
+```youtube
+url: https://www.youtube.com/watch?v=U5HypcXrIgY
+title: Week 6 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=RNlcZjzbhDo
+title: Week 6 Thu.
+```
 
 ## Starting point: one "record", two meanings
 
@@ -229,16 +239,6 @@ Slide 58's takeaways close the three roads in three lines: the BERT family pretr
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=U5HypcXrIgY
-title: Week 6 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=RNlcZjzbhDo
-title: Week 6 Thu.
-```
 
 Original videos: [Week 6 Tue.](https://www.youtube.com/watch?v=U5HypcXrIgY)、[Week 6 Thu.](https://www.youtube.com/watch?v=RNlcZjzbhDo)
 

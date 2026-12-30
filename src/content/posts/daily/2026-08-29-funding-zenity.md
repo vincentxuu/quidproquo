@@ -12,6 +12,8 @@ series:
   order: 16
 ---
 
+> :globe: [English version](/posts/daily/2026-08-29-funding-zenity-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

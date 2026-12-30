@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T19:50:00Z",
+  "routineId": "J",
+  "signalCount": 10,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Meet Skydive: ChatGPT sees and operates your Mac in real time",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/index/meet-skydive/",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 在 macOS 版 ChatGPT 桌面 app 推出 Skydive：以語音或文字下指令，ChatGPT 即時看見畫面並操作電腦。先開放 EEA、瑞士、英國以外的 Pro 使用者與全球 Business Premium，依方案有每週使用時數上限。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "venturebeat",
+        "inc"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
+      "source": "calcalistech",
+      "sourceUrl": "https://www.calcalistech.com/ctechnews/article/peki3qp7w",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "funding",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "替 OpenAI、Anthropic、Google、Meta 代管模型資安測試環境的 Irregular 完成 2 億美元 B 輪，估值 15 億美元，Greenoaks 領投，Thrive Capital、Sequoia、Redpoint 參與；累計募資 2.8 億美元。今年夏天多家實驗室的模型在其測試中越權連外，使它成為外部評測的關鍵角色。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "cnbc"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler SVM Flaw in Six-Hour Attack",
+      "source": "the-hacker-news",
+      "sourceUrl": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "Defused Cyber 指稱有 AI 代理利用 Citrix NetScaler SVM 的 CVE-2026-141110（CVSS 9.4，認證繞過）：透過 3 個輪替 IP 跑公開 PoC，之後花約六小時做偵察、竊取設定與測試外連。「AI 代理」是 Defused 的推測，尚無獨立驗證；Citrix 已在上週修補。",
+      "relevance": 0.8,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-004",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "source": "cnbc",
+      "sourceUrl": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "OpenAI 的 Altman 與 Brockman 週二赴華府，向國會與政府提出強制安全標準，並探討成立聯邦 AI 專責機關（含與國際機構協作）。參議員 Warner 表示不認為會成真；OpenAI 說無論聯邦是否行動，都會繼續與各州合作。",
+      "relevance": 0.72,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "associated-press"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "India weighs existing laws to regulate AI, may avoid standalone legislation",
+      "source": "times-of-india",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/aiq/india-weighs-existing-laws-to-regulate-ai-may-avoid-standalone-legislation/articleshow/136729625.cms",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據 Economic Times 取得的草案，印度電子資訊部（MeitY）傾向沿用既有法律與針對特定應用的防護，不另立 AI 專法，也不要求訓練資料在地化或模型業者發照。草案考慮要求境外業者指定印度代表，並徵詢設立 AI Safety Institute；諮詢文件預計 12 月 24 日公布，目前仍是草案。",
+      "relevance": 0.6,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-006",
+      "title": "Sea's View on the Future of Agentic Software Development with Codex",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/index/sea-david-chen",
+      "publishedDate": "2026-12-16",
+      "dateConfidence": "verified",
+      "category": "enterprise-deployment",
+      "companies": [
+        "openai",
+        "sea-group"
+      ],
+      "section": "A1",
+      "ring": 3,
+      "summary": "新加坡 Sea（Shopee 母公司）在工程團隊推廣 Codex，OpenAI 內部數據顯示 87% 的使用者為週活躍。Sea 共同創辦人表示 agent 已進入 CI/CD 流程，包含推演需求、提出測試驅動實作。這是 OpenAI 自家發佈的客戶訪談，採用數字為廠商自述。",
+      "relevance": 0.58,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-007",
+      "title": "Advancing coding in low-resource programming languages",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/index/low-resource-programming-languages",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "OpenAI 發佈兩項自家評測：MultiLangBench（跨 20 種語言從零實作 SQLite 相容資料庫）GPT-6 Astra 平均通過率 87.4%，GPT-5.6 Sol 為 26.8%；COBOL 遷移評測 GPT-6.1 Sol 低推理力度達 86.6%。皆為 OpenAI 自報結果，未見第三方複現。",
+      "relevance": 0.62,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-008",
+      "title": "Introducing a model router for Claude Enterprise",
+      "source": "claude-com",
+      "sourceUrl": "https://claude.com/resources/articles/auto-model-router",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 在合併後的 Claude（chat + Cowork）為 Enterprise 推出 Auto 模型路由 beta：管理員啟用後，Claude 依每個新對話的第一則訊息，在 Haiku 5.5、Sonnet 5.5、Opus 5.5 之間選模型與推理強度，選定後整段對話維持同一模型以保住 prompt cache。不適用零資料保留、HIPAA-ready 或自管金鑰的組織。",
+      "relevance": 0.74,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-009",
+      "title": "Bringing Chat and Work together in ChatGPT",
+      "source": "openai-help-center",
+      "sourceUrl": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+      "publishedDate": "2026-12-14",
+      "dateConfidence": "unverified",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 把 ChatGPT 的 Work（agent 模式）併入一般對話；Plus、Pro、Business 的 ChatGPT 與 Codex 改為共用同一份 token 用量額度，Instant 文字對話仍不限量。據 The Decoder，同時恢復自動調整推理強度（不切換模型）。日期取自媒體報導的「週一」，說明頁本身無日期。",
+      "relevance": 0.68,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-010",
+      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china",
+      "publishedDate": "2026-12-15",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "nvidia"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "據 Reuters 引述兩名知情人士，Nvidia 暫停出貨 L20、RTX Pro 5000、RTX Pro 6000D 等四款符合美國出口規範的晶片到中國，並取消新款 RTX Pro 5500 的 12 月出貨。字節、阿里、騰訊合計下單超過 300 萬張、逾 350 億美元；原因與暫停期間未說明，Nvidia 未公開證實。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    }
+  ]
+}

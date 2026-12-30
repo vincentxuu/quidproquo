@@ -1,5 +1,5 @@
 ---
-title: "B: Guidance and Classifier-Free Guidance | MIT 6.S184 Lecture 3"
+title: "B: Guidance and Classifier-Free Guidance | MIT 6.S184 Lecture 3.2"
 date: 2026-09-30
 category: ai
 type: guide
@@ -22,7 +22,7 @@ glossary:
     context: "MIT 6.S184 notes, eqs. (63)–(64) and Algorithm 5."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-6s184-lecture-03b-classifier-free-guidance)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-6s184-lecture-03b-classifier-free-guidance)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -35,6 +35,11 @@ Up to this point, the course's models can only "generate an image." You can't sa
 The star is **classifier-free guidance (CFG)**. Its derivation needs only two things you already have: Bayes' rule, and Proposition 1 from [Lecture 3A](/posts/ai/2026-09-30-mit-6s184-lecture-03a-score-matching-en) (for Gaussian paths, vector fields and scores are interchangeable). If Prop. 1 is shaky, go back to that post first.
 
 The time convention matches the rest of the series: t=0 is noise, t=1 is data.
+
+```youtube
+url: https://www.youtube.com/watch?v=8oWZ1bHwyRI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)
+```
 
 ## First, vocabulary: guided is not conditional
 
@@ -225,11 +230,6 @@ Both the notes and slides use Stable Diffusion 3 as an example. Slides 3 gives S
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=8oWZ1bHwyRI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026)](https://www.youtube.com/watch?v=8oWZ1bHwyRI)
 

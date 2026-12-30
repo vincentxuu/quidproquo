@@ -25,7 +25,7 @@ glossary:
     context: "Used to fix the case where a query and a relevant document use different words, so their cosine similarity is low."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-intro-text-processing)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-intro-text-processing)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -36,6 +36,21 @@ glossary:
 Type "taxi" into a search box and you probably also want pages that say "cab." To a person these are the same thing. To a program that only compares strings, they have nothing in common. The slides' own example is three different Chinese words for taxi.
 
 Week 1 is about that gap. It answers one question: **before large language models, how did a computer turn a pile of text into something it could compute on and rank?** The answer is a pipeline that grew out of information retrieval, plus two patches applied after that pipeline hit a wall: LSA and word vectors.
+
+```youtube
+url: https://www.youtube.com/watch?v=X7XJcm9wfFA
+title: Fall 2025 Week 1 Tue. recording
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=0hTqSpoNp4o
+title: Fall 2025 Week 1 Thu. recording
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=6Z0A4JMptT8
+title: Fall 2025 Week 2 Tue. recording
+```
 
 ## Why language is hard for computers
 
@@ -159,21 +174,6 @@ The 2026 main README links [W1_NLP_brief_v2.pdf](https://github.com/IKMLab/NTHU_
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: the YouTube videos are public and embeddable. After reading the captions, the two Week 1 videos cover the first part of this deck and Week 2 Tue. covers the later part. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=X7XJcm9wfFA
-title: Fall 2025 Week 1 Tue. recording
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=0hTqSpoNp4o
-title: Fall 2025 Week 1 Thu. recording
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=6Z0A4JMptT8
-title: Fall 2025 Week 2 Tue. recording
-```
 
 Original videos: [Fall 2025 Week 1 Tue. recording](https://www.youtube.com/watch?v=X7XJcm9wfFA)、[Fall 2025 Week 1 Thu. recording](https://www.youtube.com/watch?v=0hTqSpoNp4o)、[Fall 2025 Week 2 Tue. recording](https://www.youtube.com/watch?v=6Z0A4JMptT8)
 

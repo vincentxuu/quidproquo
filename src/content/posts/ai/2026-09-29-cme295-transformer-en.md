@@ -30,13 +30,23 @@ glossary:
     context: "The original Transformer paper used it to improve translation BLEU scores."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cme295-transformer)
+> :globe: [中文版](/posts/ai/2026-09-29-cme295-transformer)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This post covers Lecture 1, "Transformer," of Stanford's [CME295](/posts/ai/2026-09-29-cme295-course-overview-en). The main sources are the 2025 [recording](https://www.youtube.com/watch?v=Ub3GoFaUcds) and its [135-page slide deck](https://cme295.stanford.edu/slides/fall25-cme295-lecture1.pdf), cross-checked against the new edition released on September 25, 2026 ([recording](https://www.youtube.com/watch?v=114i2Kz-LZA), [slides](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf)).
 
 The whole lecture runs on one example sentence: "A cute teddy bear is reading." It gets split into tokens, turned into vectors, handed to an RNN, and then we see why the RNN can't cope, until finally a Transformer translates it into French: "Un ours en peluche mignon lit." Follow that sentence from start to finish and you've covered the entire lecture.
+
+```youtube
+url: https://www.youtube.com/watch?v=Ub3GoFaUcds
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=114i2Kz-LZA
+title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers
+```
 
 ## Step 1: Split the sentence into tokens
 
@@ -165,16 +175,6 @@ These questions are adapted from Part I of the [2025 midterm](https://cme295.sta
 ## Course video sources
 
 The first video comes from Stanford Online’s official CME295 Autumn 2025 playlist (Lecture 1); the second is the Autumn 2026 recording listed for Lecture 1 on the official 2026 syllabus (https://cme295.stanford.edu/syllabus/). Lecture titles and video IDs were checked live on 2026-10-10 and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=Ub3GoFaUcds
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=114i2Kz-LZA
-title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer](https://www.youtube.com/watch?v=Ub3GoFaUcds), [Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 1 - Transformers](https://www.youtube.com/watch?v=114i2Kz-LZA)
 

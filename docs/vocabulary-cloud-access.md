@@ -36,7 +36,7 @@ Worker 驗證 Access JWT 的簽章、issuer、audience、有效期限及明確 e
 
 載入會替換畫面上的對話，切換前留一份本機備份，提供「還原切換前對話」。刪除雲端副本不清除目前本機內容。雲端修改使用 revision；其他裝置先更新時回傳 conflict，停止自動同步並保留本機內容，使用者重新載入後再決定如何儲存。POST 也檢查客戶端預期 owner，登入帳號改變時不能把舊帳號對話悄悄寫入新帳號。
 
-`/api/chat` 的 checkpoint、log 及語意快取 thread scope 由已驗證 Access subject 加 client thread ID 雜湊產生，不接受 client ID 直接查 DB。訪客每次取得新的 scope，不讀取或寫入延續性 checkpoint；訪客對話脈絡仍由原有本機逐字稿的近期訊息提供。舊版未分 owner 的 checkpoint 不會再被公開 ID 讀到。
+`/api/chat` 的 checkpoint、log 及登入者的語意快取 thread scope 由已驗證 Access subject 加 client thread ID 雜湊產生，不接受 client ID 直接查 DB。訪客每次取得新的 scope，不讀取或寫入延續性 checkpoint；訪客的語意快取不綁 thread，訪客之間共用（命名空間仍依引擎、文章脈絡與近期對話分開），否則永遠不會命中；訪客對話脈絡仍由原有本機逐字稿的近期訊息提供。舊版未分 owner 的 checkpoint 不會再被公開 ID 讀到。
 
 D1 migrations `0037_vocabulary.sql`、`0038_personal_progress.sql`、`0039_personal_chat.sql` 的遠端套用、Worker vars 設定及部署是另外的啟用步驟。
 

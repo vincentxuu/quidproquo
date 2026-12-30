@@ -12,7 +12,7 @@ draft: false
 
 LLM 自己沒辦法解析 PDF 或 DOCX 的二進位格式，但 Claude 偏偏能讀能寫 — 從掃描件 OCR、表單填寫、跨頁表格抽取，到生成可下載 .pptx，都跑得起來。它不是靠某個神奇的 `pdf_tool`，而是把這些能力拆成三層：**LLM 看到的通用 tool、SKILL.md 指令、容器內預裝的 Python library**。這篇拆解這個架構，順便看 Anthropic 自己開源的 [`docx`](https://github.com/anthropics/skills/tree/main/skills/docx) / [`pdf`](https://github.com/anthropics/skills/tree/main/skills/pdf) / [`pptx`](https://github.com/anthropics/skills/tree/main/skills/pptx) / [`xlsx`](https://github.com/anthropics/skills/tree/main/skills/xlsx) skill 怎麼長。
 
-> 本文「sandbox」與「container」互換使用。Claude 的做法是用 container 實作 sandbox — container 強調 Docker / gVisor 這層技術實作，sandbox 強調安全隔離（不能逃逸到主機）。實務上 Anthropic 很可能用 [gVisor](https://gvisor.dev/) 之類的 runtime，跟 MaiAgent Code Interpreter 用 `runsc` 是同個套路。
+> 本文「sandbox」與「container」互換使用。Claude 的做法是用 container 實作 sandbox — container 強調 Docker / gVisor 這層技術實作，sandbox 強調安全隔離（不能逃逸到主機）。實務上 Anthropic 很可能用 [gVisor](https://gvisor.dev/) 之類的 runtime。
 
 ## 三層架構
 

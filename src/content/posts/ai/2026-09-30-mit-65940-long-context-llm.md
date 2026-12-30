@@ -28,7 +28,7 @@ glossary:
     context: "第 15 講第 68–72 頁的「Beyond Transformers」段。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-long-context-llm-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-long-context-llm-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -39,6 +39,11 @@ glossary:
 **官方材料**：[Lec15-Long-Context-LLM.pdf](https://www.dropbox.com/scl/fi/aorbruqhmbu3cpqtnbuyo/Lec15-Long-Context-LLM.pdf?rlkey=i7d5urg0m4mm96wc82nx76lgs&st=nssefmxf&dl=0)（78 頁，以下頁碼皆指這份 PDF）、[第 15 講錄影](https://youtu.be/kgTWKjbnrBA)。F24 課頁把這講排在 2024 年 10 月 29 日。存取等級 **A3**：投影片與錄影公開，這一講沒有對應的 lab。2026-09-30 核對。
 
 **Fall 2026 對照**：[Fall 2026 課頁](https://hanlab.mit.edu/courses/2026-fall-65940)同樣排了「Long Context LLM」（11 月 3 日，第 15 講），截至 2026-09-30 投影片與錄影還沒上線。
+
+```youtube
+url: https://www.youtube.com/watch?v=kgTWKjbnrBA
+title: EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940, Fall 2024)
+```
 
 ## 這一講在解什麼
 
@@ -182,11 +187,6 @@ Window attention 很省，但**開頭的 token 一被踢出 cache，模型就崩
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=kgTWKjbnrBA
-title: EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=kgTWKjbnrBA)
 

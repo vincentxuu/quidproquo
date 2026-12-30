@@ -13,11 +13,16 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-20-fireside-conclusion)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-20-fireside-conclusion)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article covers **Stanford CS221, Autumn 2025, Lecture 20**, dated 2025-12-03. It is not a lecture that derives a new algorithm from slides. It is a fireside chat led by the course moderator, Ken, with Percy Liang answering student questions, followed by Percy’s closing thanks to the class. The [official course site](https://stanford-cs221.github.io/autumn2025/) and this series’ official schedule establish the offering and lecture order; the primary artifact is the [official Stanford Online video](https://www.youtube.com/watch?v=5u5I5jvWR5k).
+
+```youtube
+url: https://www.youtube.com/watch?v=5u5I5jvWR5k
+title: Stanford CS221 | Autumn 2025 | Lecture 20: Fireside Chat, Conclusion
+```
 
 ## Materials and Reading Method
 
@@ -134,11 +139,6 @@ This is an editorial synthesis of the recording, not a closing list Percy reads 
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 20, the same term and lecture number this article follows. It matches item 20 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=5u5I5jvWR5k
-title: Stanford CS221 | Autumn 2025 | Lecture 20: Fireside Chat, Conclusion
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 20: Fireside Chat, Conclusion](https://www.youtube.com/watch?v=5u5I5jvWR5k)
 

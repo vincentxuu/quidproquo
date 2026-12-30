@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T19:36:12.674Z",
+  "routineId": "J",
+  "signalCount": 8,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "deepmind-blog",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedDate": "2026-12-27",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google DeepMind 為 Gemini 加上專門的密碼分析防護，阻止模型協助破解廣泛使用的加密。Anthropic 日前也為 Claude 更新過類似的網路安全防護，前沿模型廠商開始針對這類能力單獨設限。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Orlando Health confirms AI-powered ARTEX cyberattack behind IT outage",
+      "source": "thenextweb",
+      "sourceUrl": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+      "publishedDate": "2026-12-26",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "美國 Orlando Health 證實，使用 AI 駭客工具 ARTEX 的攻擊迫使部分 IT 系統下線，院方表示已控制事態。這是 ARTEX 類 agent 化攻擊框架首度被醫院證實為事件起因。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "bleepingcomputer"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "source": "straitstimes",
+      "sourceUrl": "https://straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+      "publishedDate": "2026-12-27",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "財新報導，駭客在聖誕夜用 AI 工具攻擊逾 50 家中國第三方支付機構的結算帳戶，其中一家損失數百萬元人民幣。細節仍以財新轉述為主，官方尚未公布調查結果。",
+      "relevance": 0.72,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "bloomberg",
+        "moneycontrol"
+      ]
+    },
+    {
+      "id": "sig-004",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They're Free for Everyone to Use",
+      "source": "wired",
+      "sourceUrl": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "publishedDate": "2026-12-26",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google 把 Gemini 的自訂智能體 Gems 升級為 Skills，可在對話內組合使用，並向全部使用者開放。Skills 這種封裝格式又多了一個大型消費端採用者。",
+      "relevance": 0.75,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-005",
+      "title": "Ling-Harness 1.0.0: Ant Group open-sources terminal coding agent for long-horizon tasks",
+      "source": "github-inclusionai",
+      "sourceUrl": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
+      "publishedDate": "2026-12-25",
+      "dateConfidence": "unverified",
+      "category": "open-source",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "螞蟻集團 inclusionAI 開源 Ling-Harness 1.0.0，MIT 授權的終端 coding agent，基於 pi 打造，主打數小時長任務，具備輸出復原、錨點式壓縮與平行子 agent。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "emergent-fm"
+      ]
+    },
+    {
+      "id": "sig-006",
+      "title": "SDAIA issues 'AI First' policy to boost government adoption",
+      "source": "sabq",
+      "sourceUrl": "https://sabq.org/en/article/sdaia-issues-ai-first-policy-to-boost-government-adoption",
+      "publishedDate": "2026-12-27",
+      "dateConfidence": "unverified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "沙烏地資料與人工智慧局（SDAIA）發布「AI First」政策，要求公部門在採用 AI 時評估其價值與替代方案。據媒體報導，未見英文官方全文。",
+      "relevance": 0.6,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-007",
+      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "source": "aljazeera",
+      "sourceUrl": "https://aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+      "publishedDate": "2026-12-25",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "南韓海關稱疑似 AI 輔助的網路攻擊可能外洩 86 萬名入境旅客資料，目前仍是「疑似」，調查結論未出。",
+      "relevance": 0.6,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "scmp",
+        "korea-herald"
+      ]
+    },
+    {
+      "id": "sig-008",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
+      "publishedDate": "2026-12-26",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "alibaba-qwen"
+      ],
+      "section": "F1",
+      "ring": 3,
+      "summary": "據 The Decoder 報導，阿里巴巴發布音樂生成模型 HappyShrimp 2.0，可生成最長 10 分鐘的歌曲並複製歌手音色；本次未見官方公告，故歸為產品動態而非模型發佈。",
+      "relevance": 0.52,
+      "crossValidated": false,
+      "crossValidationSources": []
+    }
+  ]
+}

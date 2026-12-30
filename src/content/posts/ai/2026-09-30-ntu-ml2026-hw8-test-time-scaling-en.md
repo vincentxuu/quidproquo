@@ -26,13 +26,18 @@ glossary:
     context: "HW8 calls DeepThinkLLM.deepthink() from the official deepconf package in offline mode."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-ml2026-hw8-test-time-scaling)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-ml2026-hw8-test-time-scaling)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This post covers HW8 of [NTU Hung-yi Lee's Machine Learning 2026 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php).** It is part 17 of the series [Reading NTU Hung-yi Lee Machine Learning 2026 Spring](/posts/ai/2026-09-30-ntu-ml2026-course-overview-en). Official materials: the slides [hw8.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw8.pdf), the [assignment Colab](https://colab.research.google.com/drive/1_z4JryPWnITLAwtytVwu75FZMx9giT3R?usp=sharing) (34 cells), and the TA's [walkthrough video](https://youtu.be/KAbM5gM6Isw). The course page lists it as released 5/15 and due 2026/06/04 23:59 (UTC+8), with TAs 江履方, 陳品睿, 尹廷安, and 林育正. Grades were due by 2026/06/07.
 
 Access rating: **A3 minus grading**. The slides print all 20 questions in both Chinese and English, and the Colab can be downloaded and run by anyone. The only things you can't get are the NTU COOL quiz itself and the grades. This assignment doesn't use JudgeBoi.
+
+```youtube
+url: https://www.youtube.com/watch?v=KAbM5gM6Isw
+title: HW8 walkthrough video (YouTube)
+```
 
 ## Prerequisite: 2025 Lecture 7 on Reasoning
 
@@ -137,11 +142,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=KAbM5gM6Isw
-title: HW8 walkthrough video (YouTube)
-```
 
 Original videos: [HW8 walkthrough video (YouTube)](https://www.youtube.com/watch?v=KAbM5gM6Isw)
 

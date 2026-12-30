@@ -18,6 +18,20 @@ export interface GlossaryEntry {
 
 export const DEFAULT_GLOSSARY_TERMS: GlossaryEntry[] = [
   {
+    term: 'KMS',
+    aliases: ['Key Management Service', '金鑰管理服務'],
+    definition: '集中管理加密金鑰與金鑰使用權限的服務。應用依身分取得加密或解密能力，不必把主金鑰寫入原始碼。',
+    definition_en: 'A service for managing cryptographic keys and permissions to use them. Applications obtain encryption or decryption capabilities through their identities rather than embedding master keys in source code.',
+    links: [{ label: 'AWS KMS concepts', url: 'https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html' }],
+  },
+  {
+    term: 'Secret Manager',
+    aliases: ['Secrets Manager', '秘密儲存服務'],
+    definition: '集中保存、授權存取與管理 API key 等秘密的服務。能讀取秘密的應用仍須保護取用後的明文。',
+    definition_en: 'A service for storing, authorizing access to, and managing secrets such as API keys. Applications allowed to retrieve a secret must still protect the plaintext after retrieval.',
+    links: [{ label: 'AWS Secrets Manager best practices', url: 'https://docs.aws.amazon.com/secretsmanager/latest/userguide/best-practices.html' }],
+  },
+  {
     term: '遙控無人機',
     aliases: ['無人機', 'UAS', 'RPAS', 'drone'],
     definition: '由地面操作人以無線電控制、機上無人搭乘的航空器。台灣民航法把 250 公克以上者納入管理。',
@@ -2732,6 +2746,30 @@ export const DEFAULT_GLOSSARY_TERMS: GlossaryEntry[] = [
     context_en: 'The main Week 1 reading of Stanford CS329Z, and what the "Engineering" in the course title means: results are engineered, not just scaled.',
     links: [{ label: 'BAIR 原文', url: 'https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/' }],
     links_en: [{ label: 'BAIR original post', url: 'https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/' }],
+  },
+  {
+    term: 'ASR',
+    aliases: ['Automatic Speech Recognition', '語音辨識', '自動語音辨識'],
+    definition: '把語音轉成文字的技術（speech-to-text）。輸入是波形，輸出是文字、標點與時間戳；和 TTS 方向相反。',
+    definition_en: 'Speech-to-text: converts audio waveforms into text, with punctuation and timestamps. It runs in the opposite direction from TTS.',
+    advanced: '常用錯誤率是 CER（中文逐字）或 WER（英文逐詞）。但 ASR 內建語言模型會把聽到的音糾偏成合理文字，聲調唸錯時轉寫可能仍是「對的字」，所以 CER 低不等於發音準。',
+    advanced_en: 'Error is usually reported as CER (per character, for Chinese) or WER (per word, for English). But ASR language models correct what they hear into plausible text, so a wrong tone can still transcribe as the right character — a low CER does not prove accurate pronunciation.',
+    context: '本站聲音系列用 ASR 做生成音檔的自動檢查，並以人耳聲調測試覆核。',
+    context_en: 'Used on this site to auto-check generated audio, with ear-based tone tests as the deciding check.',
+    links: [{ label: 'Cohere Transcribe 文件', url: 'https://docs.cohere.com/docs/transcribe' }],
+    links_en: [{ label: 'Cohere Transcribe docs', url: 'https://docs.cohere.com/docs/transcribe' }],
+  },
+  {
+    term: 'TTS',
+    aliases: ['Text-to-Speech', '文字轉語音', '語音合成'],
+    definition: '把文字轉成語音的技術（text-to-speech）。輸入是文字，輸出是波形；和 ASR 方向相反。',
+    definition_en: 'Text-to-speech: converts text into audio waveforms. It runs in the opposite direction from ASR.',
+    advanced: '聲音來源分三種：預設聲（廠商內建音色）、設計聲音（用文字描述或提示生成持久音色）、複製（用參考錄音模仿特定人的音色）。三者字準由模型決定，不由參考音品質單獨決定。',
+    advanced_en: 'Voices come from three sources: preset voices shipped by the provider, designed voices created from a text description, and cloned voices modelled on a reference recording. Pronunciation accuracy depends on the model, not only on reference quality.',
+    context: '本站聲音系列比較三種來源的中文聲調準確度。',
+    context_en: 'This site\'s voice series compares pronunciation accuracy across the three sources.',
+    links: [{ label: 'Gemini TTS 文件', url: 'https://ai.google.dev/gemini-api/docs/speech-generation' }],
+    links_en: [{ label: 'Gemini TTS docs', url: 'https://ai.google.dev/gemini-api/docs/speech-generation' }],
   },
 ]
 export { normalizeGlossaryTerms, resolveGlossaryForLang } from './entries'

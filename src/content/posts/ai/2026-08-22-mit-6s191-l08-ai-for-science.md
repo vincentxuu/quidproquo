@@ -13,11 +13,16 @@ description: "MIT 6.S191 2026 Lecture 8 雙語學習筆記：核心概念、觀�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-mit-6s191-l08-ai-for-science-en)
+> :globe: [English version](/posts/ai/2026-08-22-mit-6s191-l08-ai-for-science-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 [MIT 6.S191 2026](https://introtodeeplearning.com/) 第 8 講是 **AI for Science：把領域結構放進學習流程**。以科學發現循環為主線，說明 simulator、AI emulator 與實驗如何合作，而不是把科學簡化成通用預測。這篇只依 2026 官方投影片與影片整理；不把 2025 的同名內容混進來。
+
+```youtube
+url: https://www.youtube.com/watch?v=rZACoZD8AG8
+title: MIT 6.S191: AI for Science
+```
 
 ## 這一講要帶走什麼
 
@@ -46,11 +51,6 @@ draft: false
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=rZACoZD8AG8
-title: MIT 6.S191: AI for Science
-```
 
 原始影片：[MIT 6.S191: AI for Science](https://www.youtube.com/watch?v=rZACoZD8AG8)
 

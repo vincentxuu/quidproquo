@@ -26,7 +26,7 @@ glossary:
     context: "投影片以 BERT、GPT 為例，並用「蘋果公司」與「蘋果派」說明。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-word-embeddings-language-models-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-word-embeddings-language-models-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -37,6 +37,16 @@ glossary:
 「Please turn your homework …」下一個字是什麼？over？in？你大概猜得到，而且猜得很準。第二週的投影片從這個問題開始：**預測下一個字這件事，怎麼從數次數一路走到神經網路？**
 
 [上一篇](/posts/ai/2026-09-30-nthu-nlp-intro-text-processing)從資訊檢索的角度，把文字變成了向量。這一篇換成語言模型的角度。投影片第一頁的標題是「GAI Motivation」，列出監督式學習（文字分類、問答系統）的兩個問題：缺訓練資料、領域知識有限；下一頁接著說，產生句子最常見的方式就是一個字接一個字寫下去。
+
+```youtube
+url: https://www.youtube.com/watch?v=cqp5a39eyJQ
+title: Fall 2025 Week 2 Thu. 錄影
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=LFeFc0VtKRI
+title: Fall 2025 Week 3 Tue. 錄影
+```
 
 ## 統計語言模型：數 n-gram
 
@@ -169,16 +179,6 @@ RNN 就是為序列設計的。投影片的比喻是「Moving average 進階版�
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：YouTube 公開且可嵌入。字幕核對後，Week 2 Thu. 涵蓋投影片前段（到 perplexity），Week 3 Tue. 涵蓋後段。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=cqp5a39eyJQ
-title: Fall 2025 Week 2 Thu. 錄影
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=LFeFc0VtKRI
-title: Fall 2025 Week 3 Tue. 錄影
-```
 
 原始影片：[Fall 2025 Week 2 Thu. 錄影](https://www.youtube.com/watch?v=cqp5a39eyJQ)、[Fall 2025 Week 3 Tue. 錄影](https://www.youtube.com/watch?v=LFeFc0VtKRI)
 

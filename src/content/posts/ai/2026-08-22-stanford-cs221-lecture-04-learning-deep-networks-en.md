@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-04-learning-deep-networks)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-04-learning-deep-networks)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article covers **Stanford CS221, Autumn 2025, Lecture 4**, taught by Percy Liang on 2025-10-01. The [course site](https://stanford-cs221.github.io/autumn2025/) provides the schedule and assignments; the primary artifact is [deep_learning](https://stanford-cs221.github.io/autumn2025-lectures/?trace=deep_learning).
 
 > Material gap: Executable PyTorch examples are public; the recording is available separately in the official playlist.
+
+```youtube
+url: https://www.youtube.com/watch?v=89NND-Ca0yY
+title: Stanford CS221 | Autumn 2025 | Lecture 4: Learning III
+```
 
 ## The route through the lecture
 
@@ -76,11 +81,6 @@ The fourth method is a stochastic optimizer. A full-data gradient sums contribut
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 4, the same term and lecture number this article follows. It matches item 4 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=89NND-Ca0yY
-title: Stanford CS221 | Autumn 2025 | Lecture 4: Learning III
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 4: Learning III](https://www.youtube.com/watch?v=89NND-Ca0yY)
 

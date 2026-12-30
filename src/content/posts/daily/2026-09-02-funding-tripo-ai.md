@@ -12,6 +12,8 @@ series:
   order: 19
 ---
 
+> :globe: [English version](/posts/daily/2026-09-02-funding-tripo-ai-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

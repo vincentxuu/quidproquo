@@ -26,7 +26,7 @@ glossary:
     context: "MIT 6.5940 Lecture 18 slides, pages 37–39; from Rombach et al., CVPR 2022."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-diffusion-efficiency)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-diffusion-efficiency)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -39,6 +39,11 @@ glossary:
 Picture yourself editing a photo with Stable Diffusion on a laptop. You only want to paint out a horse in the corner. When you hit generate, the model redraws the entire image from noise forty times, even though you touched less than 2% of the pixels. This lecture asks how much of that work is wasted.
 
 The Lecture Plan on page 6 has three parts. Part one covers diffusion basics: DDPM, conditional generation, latent diffusion, image editing, personalization. Part two covers fast sampling: DDIM and distillation. Part three covers acceleration: sparsity, quantization, parallelism. You can find the first two parts in other courses. The third is almost entirely MIT HAN Lab's own research, and it is what this course adds.
+
+```youtube
+url: https://www.youtube.com/watch?v=LXrqmQrscf0
+title: EfficientML.ai Lecture 18 - Diffusion Models (MIT 6.5940, Fall 2024)
+```
 
 ## Why it is slow: DDPM's two processes
 
@@ -152,11 +157,6 @@ The comparison on page 89 is convincing. The original takes 12.3 s on one GPU. N
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=LXrqmQrscf0
-title: EfficientML.ai Lecture 18 - Diffusion Models (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 18 - Diffusion Models (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=LXrqmQrscf0)
 

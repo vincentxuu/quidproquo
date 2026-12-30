@@ -14,11 +14,16 @@ description: "A self-study guide to CSPs, game trees, and the multi-agent Pacman
 draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-08-22-berkeley-cs188-csp-multi-agent)
+> :globe: [中文版](/posts/learning/2026-08-22-berkeley-cs188-csp-multi-agent)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 [Lectures 5–8](https://inst.eecs.berkeley.edu/~cs188/sp26/) place two problem types together. CSPs use variables, domains, and constraints to reduce combinatorial search; game trees add other agents that respond. In [Project 2](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj2/), Pacman faces ghosts while you implement a reflex agent, minimax, alpha-beta pruning, expectimax, and an evaluation function.
+
+```youtube
+url: https://www.youtube.com/watch?v=JMP3f3Pd7_8
+title: CS188 Spring 2026 Lecture 5: CSPs I
+```
 
 ## CSPs: reduce choices before entering the game
 
@@ -43,11 +48,6 @@ Series navigation: [Previous: Search and heuristics](/posts/learning/2026-08-22-
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist ([CS188 SP26] Live Lectures, 28 videos) were checked live on 2026-10-10; the lecture recording embedded here is listed there as a “Recording”. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=JMP3f3Pd7_8
-title: CS188 Spring 2026 Lecture 5: CSPs I
-```
 
 Original videos: [CS188 Spring 2026 Lecture 5: CSPs I](https://www.youtube.com/watch?v=JMP3f3Pd7_8)
 

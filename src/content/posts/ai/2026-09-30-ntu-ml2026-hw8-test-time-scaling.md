@@ -26,13 +26,18 @@ glossary:
     context: "HW8 直接呼叫官方 deepconf 套件的 DeepThinkLLM.deepthink()，以 offline 模式執行。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-ml2026-hw8-test-time-scaling-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-ml2026-hw8-test-time-scaling-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 **本文依據[台大李宏毅《機器學習 2026 Spring》](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php)的 HW8。** 這是[台大李宏毅 機器學習 2026 Spring 導讀](/posts/ai/2026-09-30-ntu-ml2026-course-overview)系列第 17 篇。官方材料有：作業投影片 [hw8.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw8.pdf)、[作業 Colab](https://colab.research.google.com/drive/1_z4JryPWnITLAwtytVwu75FZMx9giT3R?usp=sharing)（34 個 cell），以及助教的[說明影片](https://youtu.be/KAbM5gM6Isw)。課程頁寫 5/15 公告、截止 2026/06/04 23:59（UTC+8），助教是江履方、陳品睿、尹廷安、林育正，成績在 2026/06/07 前公布。
 
 存取分級是 **A3 減評分**：投影片裡印了全部 20 題的中英文版，Colab 可以公開下載執行。唯一拿不到的是 NTU COOL 上的測驗本身與成績。這份作業不走 JudgeBoi。
+
+```youtube
+url: https://www.youtube.com/watch?v=KAbM5gM6Isw
+title: HW8 說明影片（YouTube）
+```
 
 ## 先備：2025 年第七講 Reasoning
 
@@ -137,11 +142,6 @@ Part 2 的兩題就是：截圖 Colab 的準確率表（Q19），並依截圖回
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=KAbM5gM6Isw
-title: HW8 說明影片（YouTube）
-```
 
 原始影片：[HW8 說明影片（YouTube）](https://www.youtube.com/watch?v=KAbM5gM6Isw)
 

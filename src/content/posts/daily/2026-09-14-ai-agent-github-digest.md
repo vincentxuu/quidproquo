@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-14"
 date: 2026-09-14
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, developer-tools, model-inference, agent-skills]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 30
 ---
 
+> :globe: [English version](/posts/daily/2026-09-14-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天的 trending 呈現兩條並行的路線：一邊是 agent 開始把觸手伸進更專門的垂直領域——OpenMontage 把整套影片後期製作流程包進 agent skill，alibaba 把 code review 拆成「規則引擎 + LLM agent」的混合架構搬上 GitHub，OpenResearch 讓你把 Claude Code、Codex 這些 coding agent 直接變成跑實驗的研究員；另一邊則是讓這些 agent 更便宜、更安全地跑起來的基礎工程——colibri 用純 C 把 2.8T 參數的 MoE 模型塞進一般人的顯卡，tech-leads-club 則想先把「agent skill」這個新型態套件的供應鏈治理好。
 
 ## Trending Repos
 
-### JustVugg/colibri ⭐ 29,375 (+960)
+### JustVugg/colibri ★ 29,375 (+960)
 
 [GitHub](https://github.com/JustVugg/colibri)　·　C　·　Apache-2.0
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### tech-leads-club/agent-skills ⭐ 5,538 (+215)
+### tech-leads-club/agent-skills ★ 5,538 (+215)
 
 [GitHub](https://github.com/tech-leads-club/agent-skills)　·　TypeScript　·　自訂授權
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### alphaXiv/OpenResearch ⭐ 1,939 (+304)
+### alphaXiv/OpenResearch ★ 1,939 (+304)
 
 [GitHub](https://github.com/alphaXiv/OpenResearch)　·　Rust　·　MIT
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### calesthio/OpenMontage ⭐ 58,268 (+383)
+### calesthio/OpenMontage ★ 58,268 (+383)
 
 [GitHub](https://github.com/calesthio/OpenMontage)　·　Python　·　AGPL-3.0
 
@@ -61,7 +64,7 @@ series:
 
 ---
 
-### alibaba/open-code-review ⭐ 23,168 (+438)
+### alibaba/open-code-review ★ 23,168 (+438)
 
 [GitHub](https://github.com/alibaba/open-code-review)　·　Go　·　Apache-2.0
 

@@ -14,11 +14,16 @@ description: "A project-centered guide to MDPs, value iteration, Q-learning, and
 draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-08-22-berkeley-cs188-mdp-reinforcement-learning)
+> :globe: [中文版](/posts/learning/2026-08-22-berkeley-cs188-mdp-reinforcement-learning)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 Search assumes successors can be enumerated. Reinforcement learning must act under uncertain outcomes and delayed rewards. [Lectures 9–12](https://inst.eecs.berkeley.edu/~cs188/sp26/) establish MDPs and then RL; [Project 3](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj3/) implements value iteration, Q-learning, epsilon-greedy exploration, and approximate Q-learning.
+
+```youtube
+url: https://www.youtube.com/watch?v=0CDpYf1KpOc
+title: CS188 Spring 2026 Lecture 9: MDPs I
+```
 
 ## Separate planning from learning
 
@@ -37,11 +42,6 @@ Series navigation: [Previous: CSPs and multi-agent search](/posts/learning/2026-
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist ([CS188 SP26] Live Lectures, 28 videos) were checked live on 2026-10-10; the lecture recording embedded here is listed there as a “Recording”. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=0CDpYf1KpOc
-title: CS188 Spring 2026 Lecture 9: MDPs I
-```
 
 Original videos: [CS188 Spring 2026 Lecture 9: MDPs I](https://www.youtube.com/watch?v=0CDpYf1KpOc)
 

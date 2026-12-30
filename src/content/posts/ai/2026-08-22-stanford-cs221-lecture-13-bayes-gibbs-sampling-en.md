@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-13-bayes-gibbs-sampling)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-13-bayes-gibbs-sampling)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article follows **Stanford CS221, Autumn 2025, Lecture 13**. The [official course site](https://stanford-cs221.github.io/autumn2025/) fixes the offering; the executable lecture artifact is [gibbs_sampling](https://stanford-cs221.github.io/autumn2025-lectures/?trace=gibbs_sampling). The discussion below follows the execution order in `source/gibbs_sampling.py`. Rather than hiding the mathematics behind a finished sampler, the source exposes `ProbTable`, `Bernoulli`, `sample_dict`, and `normalize_dict` so that distributions, updates, and counts remain visible.
 
 > Material gap: the official executable lecture and course site are public. This article does not treat Canvas-only interactions, assignment solutions, or hidden tests as known material. The public lecture repository is the lecture artifact, not a complete record of every classroom activity.
+
+```youtube
+url: https://www.youtube.com/watch?v=Dk7Kqqehzjk
+title: Stanford CS221 | Autumn 2025 | Lecture 13: Bayesian Networks and Gibbs Sampling
+```
 
 ## TL;DR
 
@@ -190,11 +195,6 @@ When reading or implementing this source, three calculations should be reproduci
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 13, the same term and lecture number this article follows. It matches item 13 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=Dk7Kqqehzjk
-title: Stanford CS221 | Autumn 2025 | Lecture 13: Bayesian Networks and Gibbs Sampling
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 13: Bayesian Networks and Gibbs Sampling](https://www.youtube.com/watch?v=Dk7Kqqehzjk)
 

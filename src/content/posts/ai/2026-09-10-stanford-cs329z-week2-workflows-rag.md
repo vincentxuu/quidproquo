@@ -8,19 +8,29 @@ tags: [cs329z, ai-course, stanford, ai-agent, rag, compound-ai-systems]
 lang: zh-TW
 series:
   name: "Stanford CS329Z 導讀"
-  order: 3
+  order: 23
 tldr: "Week 2 把模型內部接到檢索工程：Lecture 02 拆解解碼、注意力、訓練、推論與 context 預算；Lecture 03 從 chunk、索引、稀疏／稠密檢索講到 reranking 與 agentic RAG。另以指定讀物補足 workflow 選型、RAG 與 ColBERT 實驗。"
 description: "逐段對照 CS329Z Lecture 02／03 實體頁碼，解釋模型與 RAG 的工程取捨，再深入讀 Anthropic 的 agent 與 context 指南、RAG 和 ColBERT 論文。"
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-10-stanford-cs329z-week2-workflows-rag-en)
+> :globe: [English version](/posts/ai/2026-09-10-stanford-cs329z-week2-workflows-rag-en)
 
-**影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
+**影片狀態：已附影片。** [影片來源與說明](#課程影片來源)。本週兩堂的錄影都由 Stanford Online 公開上架（約 78 與 77 分鐘）；本文依公開投影片與指定讀物整理，各節時間對照見各堂導讀。
 
 Week 2 的兩堂課是刻意排成先後手的。週一主讀物是 Anthropic 的 [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents)：先想清楚什麼值得做成 agent，免得一開工就過度工程。週三主讀物是 Lewis 等人的 [RAG 論文](https://arxiv.org/abs/2005.11401)：第一個複合系統的完整配方，課堂投影片再補上索引、檢索、reranking 與 agentic RAG。兩篇合起來，[HW1](/posts/ai/2026-08-21-stanford-cs329z-engineering-ai-agents) 第一段 email 檢索管線的施工圖就齊了。
 
 官方投影片與指定讀物分工不同。以下先依實體頁碼帶讀兩堂課，再保留主讀物與延伸閱讀的深入解說。本文提出的例子與自測題是教學練習，不是官方作業解答；重複動畫、課務與章節分隔頁合併說明。
+
+```youtube
+url: https://www.youtube.com/watch?v=Vr1NzH8bT44
+title: LLMs for Agent Builders: Context Engineering | Stanford CS329Z Lecture 2 with Michael Ryan
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=psLc-46GqY0
+title: RAG Explained: From BM25 to Agentic RAG | Stanford CS329Z Lecture 3 with Diyi Yang
+```
 
 ## Lecture 02 投影片導讀
 
@@ -90,7 +100,7 @@ Prefill 先處理輸入，decode 再逐步產生輸出。圖中保留下來的 k
 
 <a href="https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=160" data-slide-page="160">投影片第 160–176 頁</a>
 
-最後把 system prompt、歷史、記憶、工具結果與附件列成同一份 context 預算。重點包括避免肥大、按需檢索、盡量維持可重用的前綴、用 eval 比較取捨，以及 compaction 時保存關鍵限制。Recursive LM 是另一種把大量材料放在外部、按需操作的課堂方向。結尾回顧全課並銜接 RAG。
+最後把 system prompt、歷史、記憶、工具結果與附件列成同一份 context 預算。重點包括避免肥大、按需檢索、盡量維持可重用的前綴、用 eval 比較取捨，以及 compaction 時保存關鍵限制。Recursive LM 是另一種把大量資料放在外部、按需操作的課堂方向。結尾回顧全課並銜接 RAG。
 
 自測時先保存完整事件，再製作送入模型的精簡版本。檢查任務目標、未完成步驟與使用者禁止事項是否還在。這讓「減少 token」有明確的驗收條件，也銜接下面 Anthropic 的延伸閱讀。
 
@@ -384,7 +394,7 @@ MaxSim 讓每個 query token 在文件中找最相近 token，再加總。這個
 
 ## 它在課程裡的位置
 
-Week 2 是 HW1 的備料週：作業下週一才發，但週三的 RAG 材料就是檢索底座——HW1 要你不靠任何 agent 框架，只用 chat-completion 呼叫加自己的程式碼，先做出能在企業 email 封存裡檢索、推理的管線。Week 3 的 tool use（[MCP](https://modelcontextprotocol.io/) 在那週進場）把工具接進來，Week 4 的 ReAct 與 memory 把迴圈和記憶的形狀定下來，管線就一步步長成完整的 agent harness。讀 Anthropic 那篇時記住它的煞車皮：每加一個 pattern，先證明簡單版不夠。
+Week 2 是 HW1 的備料週：作業下週一才發，但週三的 RAG 教材就是檢索底座——HW1 要你不靠任何 agent 框架，只用 chat-completion 呼叫加自己的程式碼，先做出能在企業 email 封存裡檢索、推理的管線。Week 3 的 tool use（[MCP](https://modelcontextprotocol.io/) 在那週進場）把工具接進來，Week 4 的 ReAct 與 memory 把迴圈和記憶的形狀定下來，管線就一步步長成完整的 agent harness。讀 Anthropic 那篇時記住它的煞車皮：每加一個 pattern，先證明簡單版不夠。
 
 ## 本週 Course Material 對照
 
@@ -395,10 +405,16 @@ Week 2 是 HW1 的備料週：作業下週一才發，但週三的 RAG 材料就
 
 ## 課程影片來源
 
-[官方 Logistics 頁](https://cs329z.stanford.edu/logistics.html)寫明，課堂錄影須登入課程 Canvas 取得。本文依公開 PDF 與指定讀物帶讀，沒有把受限錄影當作已觀看材料。錄影取得方式於 2026-10-23 依官方頁面核對。
+- 錄影：[LLMs for Agent Builders: Context Engineering | Stanford CS329Z Lecture 2 with Michael Ryan](https://www.youtube.com/watch?v=Vr1NzH8bT44)（Stanford Online 頻道，2026-11-10 上架，全片約 78 分鐘）。各節時間對照見[第 2 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-02-llms-for-builders)。
+- 錄影：[RAG Explained: From BM25 to Agentic RAG | Stanford CS329Z Lecture 3 with Diyi Yang](https://www.youtube.com/watch?v=psLc-46GqY0)（Stanford Online 頻道，2026-11-11 上架，全片約 77 分鐘）。各節時間對照見[第 3 堂導讀](/posts/ai/2026-09-10-stanford-cs329z-lecture-03-rag)。
+- [全課程播放清單](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)、[官方課程／講次來源](https://cs329z.stanford.edu/)
+- 本文依公開投影片與指定讀物整理，沒有依錄影字幕核對內容。
+- 查核日期：2026-11-28。
 
 ## 更新紀錄
 
+
+- 2026-11-28：Stanford Online 公開上架本週兩堂錄影，嵌入影片、把影片狀態改為已附影片，並改寫影片來源區。
 - 2026-10-23：依兩堂官方 PDF 補成逐段投影片導讀，加入頁碼對照、機制與自測，保留並分開指定讀物解說。
 
 - 2026-10-23：補入workflow／agent 對照表與 RAG 架構圖，只將既有解說視覺化，未重新查核事實。

@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜AWS AgentCore 預設開啟的 shell 工具，讓 prompt injection 能讀出 Identity vault 裡的明文憑證"
 date: 2026-09-22
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 35
 ---
 
-> 🌏 [English version](/posts/daily/2026-09-22-security-aws-agentcore-shell-credential-exfiltration-en)
+> :globe: [English version](/posts/daily/2026-09-22-security-aws-agentcore-shell-credential-exfiltration-en)
 
 
 ## 事件概述

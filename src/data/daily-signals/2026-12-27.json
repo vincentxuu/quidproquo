@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T03:30:00Z",
+  "routineId": "J",
+  "signalCount": 3,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "DeepSeek Search API now supports image search",
+      "source": "deepseek-api-docs",
+      "sourceUrl": "https://api-docs.deepseek.com/updates/",
+      "publishedDate": "2026-12-25",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "deepseek"
+      ],
+      "section": "F1",
+      "ring": 2,
+      "summary": "DeepSeek 在 API 更新日誌宣布 Search API 支援圖片搜尋：可用文字搜圖，或以圖搜相似圖，並可附文字描述與圖中區域；結果含圖片與文字，圖片搜尋與文字搜尋同價。對需要多模態檢索的 agent 多了一個官方工具。",
+      "relevance": 0.74,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-002",
+      "title": "Nvidia open-sources nano-code2video, an agent harness that builds editable 3D scenes from code",
+      "source": "nvlabs-github",
+      "sourceUrl": "https://github.com/NVlabs/nanolize",
+      "publishedDate": "2026-12-25",
+      "dateConfidence": "verified",
+      "category": "open-source",
+      "companies": [
+        "nvidia"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Nvidia 研究員 Yukang Chen 團隊開源 nano-code2video（Apache-2.0），讓 agent 寫程式在 Blender 裡產生可編輯的 3D 場景並同步鏡頭與聲音。據 i10x 整理其自家紀錄，10 秒影片需 96 至 171 分鐘，示範並非單次無人值守完成。",
+      "relevance": 0.62,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "China to speed up data rules supporting legal AI training and inference",
+      "source": "bloomberg",
+      "sourceUrl": "https://bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "publishedDate": "2026-12-26",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "據央視報導，中國國家數據局將加快制定規則，支持合法取得的資料用於 AI 訓練與推理。據 TNW 整理，草案也設計了訓練資料瑕疵時模型可保留的安排，細節以正式文件為準；本則依 Bloomberg 轉述央視，未取得原始公告。",
+      "relevance": 0.66,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "zaobao",
+        "thenextweb"
+      ]
+    }
+  ]
+}

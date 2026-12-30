@@ -25,7 +25,7 @@ glossary:
     context: "Pages 12–15 of the Inference & Eval slides, marked 'Data Dependent'; the same deck also covers GPTQ."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-adl2025-ta-recitations)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-adl2025-ta-recitations)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -45,6 +45,16 @@ After reading, you should be able to do six things:
 4. Work out how much LoRA cuts the trainable parameters, and explain what extra problem QLoRA solves.
 5. Use hand-worked examples of the capacity factor and the load-balancing loss to explain why MoE routing is hard to train.
 6. Work a 2-bit quantization error by hand, and name the three settings that most often bite when deploying with vLLM.
+
+```youtube
+url: https://www.youtube.com/watch?v=zuiACAhRUzA
+title: ADL TA Recitation: PyTorch Tutorial (YouTube, in Mandarin)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=RYkEoCkJWeA
+title: ADL TA Recitation: PyTorch Debugging (YouTube, in Mandarin)
+```
 
 ## The big picture
 
@@ -842,16 +852,6 @@ Series overview: [Reading NTU Yun-Nung Chen Applied Deep Learning 2025 Fall](/po
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=zuiACAhRUzA
-title: ADL TA Recitation: PyTorch Tutorial (YouTube, in Mandarin)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=RYkEoCkJWeA
-title: ADL TA Recitation: PyTorch Debugging (YouTube, in Mandarin)
-```
 
 Original videos: [ADL TA Recitation: PyTorch Tutorial (YouTube, in Mandarin)](https://www.youtube.com/watch?v=zuiACAhRUzA), [ADL TA Recitation: PyTorch Debugging (YouTube, in Mandarin)](https://www.youtube.com/watch?v=RYkEoCkJWeA), [ADL TA Recitation: NLP Project Lifecycle (YouTube, in Mandarin)](https://www.youtube.com/watch?v=anK1_PK464k), [ADL TA Recitation: Underlying Logic of NLP Projects (YouTube, in Mandarin)](https://www.youtube.com/watch?v=255ZzsTTHoU), [ADL TA Recitation: LLM LoRA Training (YouTube, in Mandarin)](https://www.youtube.com/watch?v=eGQMzbhokg0), [ADL TA Recitation: LLM Basics (YouTube, in Mandarin)](https://www.youtube.com/watch?v=BBw-ki4_06o), [ADL TA Recitation: Transformer Architecture (YouTube, in Mandarin)](https://www.youtube.com/watch?v=TzhCZOILzlI), [ADL TA Recitation: Mixture-of-Experts (MoE) Architecture (YouTube, in Mandarin)](https://www.youtube.com/watch?v=AgZuF7lsu-8), [ADL TA Recitation: LLM Inference & Evaluation (YouTube, in Mandarin)](https://www.youtube.com/watch?v=mulWMLla-AM), [ADL TA Recitation: LLM Deployment (YouTube, in Mandarin)](https://www.youtube.com/watch?v=4JPJkLxW84w)
 

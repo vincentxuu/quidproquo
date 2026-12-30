@@ -25,7 +25,7 @@ glossary:
         url: "https://ai-2027.com/"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-cs2881r-lecture-06-recursive-self-improvement-en)
+> :globe: [English version](/posts/ai/2026-09-30-cs2881r-lecture-06-recursive-self-improvement-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -34,6 +34,11 @@ glossary:
 先說明一個文風轉換。[上一篇 L10](/posts/ai/2026-09-30-cs2881r-lecture-10-interpretability) 看的是單一模型的內部：activation、steering vector、CoT。這一篇把鏡頭拉遠到整個產業的速度：如果 AI 開始替人類做 AI 研發，進步曲線會長什麼樣？工具也從線性代數換成成長經濟學的微分方程。導讀把官方第 6 講排在第 10 講之後，是因為「偵測工具」和「時間軸」是兩種不同的問題，先把前者講完，再處理後者。
 
 課站替這一講寫的聚焦問題只有一句：Is AI R&D an "AI-complete" task？意思是：要自動化 AI 研發，是不是得先有能做所有事的通用 AI，還是一個只會寫程式、跑實驗的窄 AI 就夠了？
+
+```youtube
+url: https://www.youtube.com/watch?v=wzep3Rnv6iw
+title: AI Safety (CS 2881) Lecture 6: Recursive Self Improvement
+```
 
 ## 開場討論：預測的數字越多，越要小心
 
@@ -190,11 +195,6 @@ AI 2027 的起飛階段依序是：superhuman coder 讓研發加速約 5 倍，s
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，本講錄影在清單中。
-
-```youtube
-url: https://www.youtube.com/watch?v=wzep3Rnv6iw
-title: AI Safety (CS 2881) Lecture 6: Recursive Self Improvement
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 6: Recursive Self Improvement](https://www.youtube.com/watch?v=wzep3Rnv6iw)
 

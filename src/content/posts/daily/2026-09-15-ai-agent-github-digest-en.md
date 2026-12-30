@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-15"
 date: 2026-09-15
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, developer-tools, mcp, agent-governance]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 31
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-15-ai-agent-github-digest)
+
 ## Today's Highlights
 
 None of today's five trending projects are competing on "which agent is smarter." They're all competing on "how do you keep a growing fleet of agents under control": OpenBot governs what an agent is allowed to do, teamai-cli governs which skills and rules an agent carries, agent-launcher governs which CLI opens which agent, AgentVerse-OS governs which isolated workspace an agent runs in, and YourDesk goes the other way — expanding what an agent can reach, to an entire remote desktop. At this point in the coding-agent ecosystem, the new infrastructure isn't the model itself — it's the governance layer growing up around it.
 
 ## Trending Repos
 
-### CopilotKit/OpenBot ⭐ 4,881
+### CopilotKit/OpenBot ★ 4,881
 
 [GitHub](https://github.com/CopilotKit/OpenBot)　·　TypeScript　·　MIT
 
@@ -28,7 +31,7 @@ None of today's five trending projects are competing on "which agent is smarter.
 
 ---
 
-### Tencent/teamai-cli ⭐ 4,508
+### Tencent/teamai-cli ★ 4,508
 
 [GitHub](https://github.com/Tencent/teamai-cli)　·　TypeScript　·　Custom license (not OSI-approved)
 
@@ -39,7 +42,7 @@ None of today's five trending projects are competing on "which agent is smarter.
 
 ---
 
-### VaderChen/YourDesk ⭐ 226
+### VaderChen/YourDesk ★ 226
 
 [GitHub](https://github.com/VaderChen/YourDesk)　·　Go　·　Custom license (not OSI-approved)
 
@@ -50,7 +53,7 @@ None of today's five trending projects are competing on "which agent is smarter.
 
 ---
 
-### agent-launch/agent-launcher ⭐ 130
+### agent-launch/agent-launcher ★ 130
 
 [GitHub](https://github.com/agent-launch/agent-launcher)　·　TypeScript　·　MIT
 
@@ -61,7 +64,7 @@ None of today's five trending projects are competing on "which agent is smarter.
 
 ---
 
-### agentverse-os/AgentVerse-OS ⭐ 160
+### agentverse-os/AgentVerse-OS ★ 160
 
 [GitHub](https://github.com/agentverse-os/AgentVerse-OS)　·　Rust　·　Apache-2.0
 

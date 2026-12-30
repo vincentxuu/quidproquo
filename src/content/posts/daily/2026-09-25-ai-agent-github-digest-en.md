@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-25"
 date: 2026-09-25
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-orchestration, agent-memory, agent-sdk]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 41
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-25-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's four fastest-growing projects happen to sit at four different layers of the agent lifecycle — google/ax decides where an agent runs, strands-agents/harness-sdk decides how it runs, HKUDS/CLI-Anything decides what it can operate, and vectorize-io/hindsight decides what it remembers. When the infrastructure layer fills in this densely all at once, it's not just model capability improving — the whole agent supply chain is catching up.
 
 ## Trending Repos
 
-### google/ax ⭐ 10,083 (+1,376)
+### google/ax ★ 10,083 (+1,376)
 
 [GitHub](https://github.com/google/ax)　·　Go　·　Apache-2.0
 
@@ -28,7 +31,7 @@ Today's four fastest-growing projects happen to sit at four different layers of 
 
 ---
 
-### strands-agents/harness-sdk ⭐ 8,178 (+463)
+### strands-agents/harness-sdk ★ 8,178 (+463)
 
 [GitHub](https://github.com/strands-agents/harness-sdk)　·　Python　·　Apache-2.0
 
@@ -39,7 +42,7 @@ Today's four fastest-growing projects happen to sit at four different layers of 
 
 ---
 
-### HKUDS/CLI-Anything ⭐ 50,241 (+415)
+### HKUDS/CLI-Anything ★ 50,241 (+415)
 
 [GitHub](https://github.com/HKUDS/CLI-Anything)　·　Python　·　Apache-2.0
 
@@ -50,7 +53,7 @@ Today's four fastest-growing projects happen to sit at four different layers of 
 
 ---
 
-### vectorize-io/hindsight ⭐ 27,594 (+1,607)
+### vectorize-io/hindsight ★ 27,594 (+1,607)
 
 [GitHub](https://github.com/vectorize-io/hindsight)　·　Python　·　MIT
 

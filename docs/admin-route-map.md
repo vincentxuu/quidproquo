@@ -34,9 +34,9 @@ Guard：`src/pages/admin/_guard.ts` 提供 `ensureConsoleUmbrella()`。
 
 | 頁面 | 用途 | 主要 API |
 |---|---|---|
-| `/admin/routines` | Routine 列表 | `routines` |
-| `/admin/routines/new` | 新增 Routine | `routines` |
-| `/admin/routines/:id` | Routine 詳情 | `routines/:id` |
+| `/admin/routines` | Routine 列表；「新增任務 → 手動設定」開新增對話框 | `routines`、`repos`、`settings/models` |
+| `/admin/routines/new` | 轉址到 `/admin/routines?new=1`，在列表頁開「新排程任務」對話框 | — |
+| `/admin/routines/:id` | Routine 詳情；「編輯」開同一個表單對話框，「立即執行」連到新 session | `routines/:id` |
 
 ### Flows
 
@@ -58,6 +58,7 @@ Guard：`src/pages/admin/_guard.ts` 提供 `ensureConsoleUmbrella()`。
 | `/admin/settings/site/pipelines` | 內容 pipeline | `site/pipelines/*` |
 | `/admin/settings/site/jobs` | Pipeline job 列表 | `site/jobs/*` |
 | `/admin/settings/site/stats` | 站台統計 | `site/stats/*` |
+| `/admin/settings/site/analytics` | 讀者分析（CF／GA4／PostHog／Clarity） | `site/analytics` |
 | `/admin/settings/site/rag` | RAG flags／engine | `site/rag*` |
 | `/admin/settings/site/traces` | RAG 追蹤（Langfuse） | `site/traces/*` |
 | `/admin/settings/site/deep-research` | Deep Research 歷史 | `site/deep-research/*` |

@@ -12,6 +12,8 @@ series:
   order: 66
 ---
 
+> :globe: [English version](/posts/daily/2026-10-24-ai-interview-daily-en)
+
 ## 今日主題
 
 星期六是 Paper Reading，練的不是背論文結論，是面試官把一篇論文丟給你、要你當場討論「這個設計好在哪、哪裡會出問題、換成你們公司的系統你會怎麼調整」的那種討論題。這類題型常出現在 research-oriented 的 AI 職位或 onsite 的 system design round 裡,考的是你能不能把論文的抽象設計快速對應到實際系統的邊界條件,而不是流利地複述摘要。今天選的論文是 2026-10-20 掛上 arXiv 的 MAS-Guard,主題是「怎麼把 agent 的安全防護,從單一 agent 擴大到多代理人系統」,跟 Thursday 的 LLM & Agent Engineering 主題直接相關,剛好可以拿來練這種論文討論題。

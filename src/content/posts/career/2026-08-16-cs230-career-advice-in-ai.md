@@ -13,7 +13,7 @@ description: "Stanford CS230（2025 秋季）Lecture 9 完整導讀：Andrew Ng 
 draft: false
 ---
 
-> 🌏 [English version](/posts/career/2026-08-16-cs230-career-advice-in-ai-en)
+> :globe: [English version](/posts/career/2026-08-16-cs230-career-advice-in-ai-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -27,6 +27,11 @@ draft: false
 **時間錨點**：上課當天早上 **Gemini 3 發表**，Ng 現場說「今天早上才出，我還沒空玩」。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=AuZoDsNmG_s
+title: Stanford CS230 | Autumn 2025 | Lecture 9: Career Advice in AI
+```
 
 ## AI 的進展有沒有變慢
 
@@ -118,7 +123,7 @@ draft: false
 
 ---
 
-# 第二部分：Laurence Moroney
+## 第二部分：Laurence Moroney
 
 ## 開場：投了 300 份履歷都失敗的 10x 工程師
 
@@ -201,9 +206,9 @@ Moroney 花了很久才找出問題——直到他故意給了一場很硬的面
 
 | 輸入 | 結果 |
 |---|---|
-| 亞裔、印度裔、黑人、拉丁裔 | ✅ 都正常生成 |
-| **Caucasian** | ❌ **「這可能導致有害的刻板印象與偏見」而拒絕** |
-| **white** | ❌ 而且**它說「我目前不生成人物圖像」——它剛剛才生成了一堆人物圖像** |
+| 亞裔、印度裔、黑人、拉丁裔 | ✓ 都正常生成 |
+| **Caucasian** | ✗ **「這可能導致有害的刻板印象與偏見」而拒絕** |
+| **white** | ✗ 而且**它說「我目前不生成人物圖像」——它剛剛才生成了一堆人物圖像** |
 
 **他繞過去的辦法**：輸入「**愛爾蘭女性**」→ 順利生成。**但每一張圖她都是紅髮。**
 
@@ -285,7 +290,7 @@ Moroney 花了很久才找出問題——直到他故意給了一場很硬的面
 
 他順帶引了一個數字：**McKinsey 的報告顯示企業裡約 85% 的 AI 專案失敗**，主因之一是**範圍沒有被界定好**。
 
-> **⚠️ 這個引用查不到對應的報告。** 我找不到 McKinsey 有「85% 的 AI 專案失敗」這個數字。
+> **:warning: 這個引用查不到對應的報告。** 我找不到 McKinsey 有「85% 的 AI 專案失敗」這個數字。
 > 那個時間點被廣泛引用的失敗率是 **MIT NANDA 的《The GenAI Divide: State of AI in Business 2025》：
 > 約 95% 的企業 GenAI pilot 沒有帶來可衡量的損益影響**——那是 MIT 不是 McKinsey，而且是 95% 不是 85%。
 > McKinsey 自己那份《The state of AI in 2025》講的是另一件事：**企業層級的 EBIT 影響「仍然罕見」，
@@ -340,7 +345,7 @@ Moroney 花了很久才找出問題——直到他故意給了一場很硬的面
 
 他引的數據點：「我最近讀到一篇關於 Y Combinator 的文章，**YC 裡 80% 的公司在用小模型，尤其是中國的模型。**」
 
-> **⚠️ 這個引用的來源和數字都對不上。** 那個 80% 不是出自 Y Combinator 的文章。
+> **:warning: 這個引用的來源和數字都對不上。** 那個 80% 不是出自 Y Combinator 的文章。
 > 原始出處是 **The Economist 引述 a16z 合夥人 Martin Casado** 的一句話：來 a16z 提案的新創，
 > **「我會說有 80% 的機率他們在用中國的開源模型」**——講的是 a16z 的案源，不是 YC 的投資組合。
 > 而且 **Casado 本人隨後公開修正了這個被輾轉傳開的版本**：
@@ -369,7 +374,7 @@ Moroney 花了很久才找出問題——直到他故意給了一場很硬的面
 
 同樣的邏輯適用於**律師事務所、醫療院所**——任何隱私重要的地方。
 
-### ⚠️ 這裡和上一篇直接衝突
+### :warning: 這裡和上一篇直接衝突
 
 > 「我看到未來兩三年開發者在這一側最需要的技能會是 **fine-tuning**——拿一個開源模型，針對特定下游任務去微調它。」
 
@@ -452,11 +457,6 @@ ARM 的 **SME（Scalable Matrix Extensions）** 讓 AI 工作負載跑在 **CPU*
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 9（長度 1:45:09 與文中「1 小時 45 分」相符）。字幕由 Andrew Ng 先講、再介紹 Laurence Moroney 接手（約占字幕前四分之一），Moroney 部分約占其餘。逐項對過字幕，皆有對應：Gemini 3 當天早上發表、METR 與「每七個月翻倍」、工程師：PM 比例 4:1／7:1／8:1、Java 金流後端的學生、300 多個職缺的試算表與 10x 工程師、996、棒球與寫書、愛爾蘭女性生圖、技術債與房貸類比、macOS Swift UI、Replit 與「so what」、泡沫與 Titanic、pets.com、7B 等於昨天的 50B、Alipay 相簿搜尋、冰球影片、敘利亞證書（10 萬美元／年）、冰場非營利（15 萬美元／年）、威爾斯腦癌研究者、Google 面試兩次失敗與 20 多本書。「McKinsey 85%」與「YC 80%」兩個數字，講者確實是這樣說的，文中另附查證註記。三處修正：（1）觀看數與排名：2026-10-10 頁面顯示約 45.8 萬次，次於 Lecture 1（約 73 萬）與 Lecture 8（約 51 萬），原寫「第二高流量」已改；（2）「前 20 分鐘」字幕無時間碼，改為依字幕位置推估的「約前 20 多分鐘」；其餘無需修改。
 
-```youtube
-url: https://www.youtube.com/watch?v=AuZoDsNmG_s
-title: Stanford CS230 | Autumn 2025 | Lecture 9: Career Advice in AI
-```
-
 原始影片：[Stanford CS230 | Autumn 2025 | Lecture 9: Career Advice in AI](https://www.youtube.com/watch?v=AuZoDsNmG_s)
 
 課程與錄影入口：
@@ -465,8 +465,6 @@ title: Stanford CS230 | Autumn 2025 | Lecture 9: Career Advice in AI
 - [官方課程／講次來源](https://cs230.stanford.edu/syllabus/)
 
 查核日期：2026-10-10。
-
-# 第一部分：Andrew Ng
 
 ## 更新紀錄
 

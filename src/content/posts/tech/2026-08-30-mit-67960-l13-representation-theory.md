@@ -19,13 +19,18 @@ series:
   order: 18
 ---
 
-> 🌏 [English version](/posts/tech/2026-08-30-mit-67960-l13-representation-theory-en)
+> :globe: [English version](/posts/tech/2026-08-30-mit-67960-l13-representation-theory-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**。影片、投影片、作業全公開於 [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/)。本講由 **Jeremy Bernstein** 授課，選讀含 *Kernel Methods for Deep Learning* 與 *Neural Networks as Gaussian Processes*。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=-eC0-5mXHQg
+title: MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory
+```
 
 ## 歸納偏置：架構在「替你做假設」
 
@@ -99,11 +104,6 @@ NN–GP 描述的是**隨機初始化**的網路。那訓練之後呢？ **神�
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=-eC0-5mXHQg
-title: MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory](https://www.youtube.com/watch?v=-eC0-5mXHQg)
 

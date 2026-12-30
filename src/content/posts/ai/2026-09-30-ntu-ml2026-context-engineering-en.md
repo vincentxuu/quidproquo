@@ -1,5 +1,5 @@
 ---
-title: "Reading NTU ML 2026: Context Engineering — Compression, Filtering, On-Demand Loading, and Whether to Hand the Context to the LLM | NTU Hung-yi Lee Machine Learning Topic Guide"
+title: "Context Engineering — Compression, Filtering, On-Demand Loading, and Whether to Hand the Context to the LLM | NTU Hung-yi Lee Machine Learning Topic Guide"
 date: 2026-09-30
 category: ai
 type: guide
@@ -22,13 +22,18 @@ glossary:
     context: "The slides write it as C(t+1) ← F(C(t), I(t), O(t)) and hand F to the LLM."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-ml2026-context-engineering)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-ml2026-context-engineering)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This post follows the 3/13 week of [NTU Hung-yi Lee's Machine Learning 2026 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php) (taught in Mandarin).** It is part 3 of the [Reading NTU Hung-yi Lee Machine Learning 2026 Spring](/posts/ai/2026-09-30-ntu-ml2026-course-overview-en) series. The previous post covered [HW1: defending against malicious instructions](/posts/ai/2026-09-30-ntu-ml2026-hw1-malicious-instruction-defense-en). Part 1, [Dissecting the Lobster](/posts/ai/2026-09-30-ntu-ml2026-openclaw-anatomy-en), showed that OpenClaw stuffs SOUL.md and MEMORY.md into the system prompt and compresses and prunes conversations. This post takes the next question: **when the context doesn't fit, what stays, what goes, and who decides?**
 
 Official materials used: pages 1–33 of the slide deck [agent_era.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/agent_era.pdf) (61 pages in total; the second half belongs to the next post), and the lecture video [AI Agent (1/3): Context Engineering basics](https://youtu.be/urwDLyNa9FU) (in Mandarin). Access level is **A3**: slides (pdf/pptx) and the recording are public. This lecture has no quiz or leaderboard attached.
+
+```youtube
+url: https://www.youtube.com/watch?v=urwDLyNa9FU
+title: Video: AI Agent (1/3): Context Engineering basics
+```
 
 ## Why Context Engineering
 
@@ -110,11 +115,9 @@ The slides walk through three examples:
 
 Slide 33 closes with a question mark: **hand everything to the LLM?** The slides don't answer it. My reading: ACON needs paired success and failure trajectories, AgentFold needs fine-tuning, and Context-Folding needs process rewards. Handing F to the LLM doesn't mean humans step away. The human job becomes designing the training signal that teaches the LLM to manage context.
 
-## What this post can and cannot confirm
+## After reading
 
-Confirmed: the structure of slides 1–33, chart titles, and cited sources, plus the title and abstract of every paper above (all checked on arXiv). Video titles and uploaders were checked via YouTube oEmbed.
-
-Not confirmed: I did not transcribe the video, so examples, numbers, and commentary given only verbally are not included. Chart numbers are read from the papers' original figures as shown on the slides; check the papers for experimental conditions.
+This post follows slides 1–33; examples, numbers, and commentary the lecturer gave only aloud in the video are not included. Chart numbers are read from the papers' original figures as shown on the slides; see the papers for experimental conditions.
 
 **Try this**: pick one agent workflow you use most. Estimate how one long task's context splits across system prompt, tool descriptions, tool outputs, and conversation. If tool outputs dominate, try Hard Clear or file offloading first. If tool descriptions dominate, consider on-demand loading.
 
@@ -125,11 +128,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=urwDLyNa9FU
-title: Video: AI Agent (1/3): Context Engineering basics
-```
 
 Original videos: [Video: AI Agent (1/3): Context Engineering basics](https://www.youtube.com/watch?v=urwDLyNa9FU)
 
@@ -146,6 +144,7 @@ Content check: verified against the video transcript (2026-10-10): video urwDLyN
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Matched against the official course page and YouTube: lecture and embedded videos agree and are publicly embeddable, so status is now Videos included.
 - 2026-10-10: Checked the video content against its transcript. The video matches what the post says; no body text needed changing.
+- 2026-11-23: Rewrote the closing verification notes as the limits that matter to readers.
 
 ## References
 

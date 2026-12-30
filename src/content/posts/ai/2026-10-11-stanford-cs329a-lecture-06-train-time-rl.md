@@ -13,7 +13,7 @@ tldr: "組內回饋必須能區分好壞；正解篩選、相對優勢與取樣�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-11-stanford-cs329a-lecture-06-train-time-rl-en)
+> :globe: [English version](/posts/ai/2026-10-11-stanford-cs329a-lecture-06-train-time-rl-en)
 
 **影片狀態：已附影片。** 官方錄影文字轉錄已取得；字幕類型、原音回聽與跟讀播放器尚待核對。
 
@@ -22,6 +22,12 @@ draft: false
 本文以官方當堂閱讀 [STaR](https://arxiv.org/html/2203.14465)、[DeepSeekMath](https://arxiv.org/html/2402.03300) 與 [DAPO](https://arxiv.org/html/2503.14476) 的方法章節為底本，並對照官方錄影文字轉錄，重組成概念教學，不是課堂口述逐字稿。適合知道語言模型會依前文預測下一個 token、但還沒寫過 RL 訓練迴圈的人。讀完要能判斷：一批候選是否提供有用的回饋，而不是只看算力花了多少。
 
 需要先補先備概念，可先讀[候選生成](/posts/ai/2026-10-11-stanford-cs329a-lecture-02-test-time-compute)與[驗證](/posts/ai/2026-10-11-stanford-cs329a-lecture-03-robust-verification)。
+
+```youtube
+url: https://www.youtube.com/watch?v=yVnmHSAy3ck
+title: Stanford CS329A — Lecture 6
+captions: en
+```
 
 ## 先把成功路徑留成資料
 
@@ -66,12 +72,6 @@ DAPO 還分別調整 clipping 上界以維持探索、採 token 層級的 loss �
 ## 課程影片來源
 
 [Stanford Online — Part 6](https://www.youtube.com/watch?v=yVnmHSAy3ck)
-
-```youtube
-url: https://www.youtube.com/watch?v=yVnmHSAy3ck
-title: Stanford CS329A — Lecture 6
-captions: en
-```
 
 ## 參考資料
 

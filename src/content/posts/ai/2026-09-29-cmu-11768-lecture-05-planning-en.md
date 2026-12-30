@@ -23,13 +23,18 @@ glossary:
     context: "Used here to explain why one temporary error propagates through the rest of a long-horizon task."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-05-planning)
+> :globe: [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-05-planning)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 Lecture 5 of [CMU 11-768 AI Agents](https://www.cmu-agents.com/) (September 8, 2026, taught by Daniel Fried; [series overview](/posts/ai/2026-09-29-cmu-11768-course-overview-en)) covers planning and task decomposition, ending with a first look at multi-agent systems. Fried frames the topic as a trade-off from the start: the more an agent sticks to one plan, the easier it is for a person to understand and control; the more flexible it is, the better it copes with problems that surface mid-task. The whole lecture looks for positions along that axis.
 
 Slides are on the [course site](https://www.cmu-agents.com/slides/lecture-05-planning.pdf) and the recording is on [YouTube](https://www.youtube.com/watch?v=S8v-dR4s29M&list=PLSN0qpDfUvTM&index=5).
+
+```youtube
+url: https://www.youtube.com/watch?v=S8v-dR4s29M
+title: CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi-Agent Coordination
+```
 
 ## Opening case: buying the lab a GPU workstation
 
@@ -328,18 +333,13 @@ Four open problems:
 
 ## Further reading
 
-- [Reading Stanford CS329Z Week 5: One Agent or a Meeting — Multi-Agent Systems and the Three Optimization Axes](/posts/ai/2026-09-10-stanford-cs329z-week5-multiagent-optimization-en)
+- [Reading Stanford CS329Z Lecture 8: multi-agent systems](/posts/ai/2026-09-10-stanford-cs329z-lecture-08-multi-agent-en) and [Lecture 9: three optimization axes](/posts/ai/2026-09-10-stanford-cs329z-lecture-09-optimization-en)
 - [AI-Native SDLC Playbook L4: Plan Mode — Write the Plan Before Writing Code](/posts/ai/2026-09-12-ai-native-sdlc-playbook-04-plan-mode-en)
 - [Multi-Agent Error Propagation and Recovery](/posts/ai/2026-06-04-multi-agent-error-propagation-recovery-en)
 
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 5, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=S8v-dR4s29M
-title: CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi-Agent Coordination
-```
 
 Original videos: [CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi-Agent Coordination](https://www.youtube.com/watch?v=S8v-dR4s29M)
 

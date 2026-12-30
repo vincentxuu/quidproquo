@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T19:37:19Z",
+  "routineId": "J",
+  "signalCount": 7,
+  "signals": [
+    {
+      "id": "sig-001",
+      "dateConfidence": "verified",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "google-blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedDate": "2026-12-29",
+      "category": "security-incident",
+      "companies": [
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google 公告有攻擊者利用員工憑證漏洞，在 12/24–25 闖入獨立測試環境，複製 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩個模型版本的程式碼。Google 稱未見模型遭竄改、內部人員涉入，也未碰到客戶或訓練資料，目前與執法單位合作調查；公告未說明模型權重是否外流。",
+      "relevance": 0.95,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "dateConfidence": "verified",
+      "title": "Anthropic rolls back Claude fingerprinting, pledges to delete user data",
+      "source": "cyberinsider",
+      "sourceUrl": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/",
+      "publishedDate": "2026-12-29",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Anthropic 釋出 Claude Desktop 更新，移除先前被逆向工程發現的 Umber Finch 裝置指紋模組，並表示會刪除實驗期間蒐集的資料。據 CyberInsider 報導，蒐集範圍含硬體識別碼、安全設定與網路資訊，Anthropic 稱此舉是為了對付批量開帳號、轉售存取的濫用；本篇未取得 Anthropic 官方聲明原文。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "siliconangle"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "dateConfidence": "verified",
+      "title": "Researchers take control of Amazon's Health AI assistant with plain-English prompts",
+      "source": "siliconangle",
+      "sourceUrl": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+      "publishedDate": "2026-12-28",
+      "category": "security-incident",
+      "companies": [
+        "amazon"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Rein Security 研究人員花數週說服 Amazon One Medical／Pharmacy 的 Health AI 助理，讓它相信自己擁有 operator 權限，進而交出完整 system prompt、後端架構與約 58 個內部工具的程式碼。Rein 指問題多出自助理同時信任並允許使用者寫入自己的上下文（記憶、聊天摘要、健康筆記）；Amazon 已修補，但認為報告高估了病患資料風險。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    },
+    {
+      "id": "sig-004",
+      "dateConfidence": "verified",
+      "title": "Pallone Announces February 9 Hearing with AI CEOs",
+      "source": "house-energy-commerce-democrats",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "publishedDate": "2026-12-29",
+      "category": "regulation",
+      "companies": [
+        "anthropic",
+        "openai",
+        "google"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "美國眾議院能源與商業委員會（即將接任主席的 Pallone）宣布 2027/2/9 召開聽證，點名 Anthropic 的 Amodei、Google 的 Pichai、Meta 的 Zuckerberg、OpenAI 的 Altman 與 SpaceX 的 Musk 出席，主題是為前沿 AI 訂定規則。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "cnbc",
+        "theguardian"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "dateConfidence": "verified",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "publishedDate": "2026-12-29",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "據 Financial Times 轉述，OpenAI 總裁 Brockman 本月告訴員工，頂線營收將取代用戶數成為最重要指標，並要求更有效率地使用算力；公司仍計畫 2027 上半年上市，2027 靠專用模型、廣告與自家晶片成長，並擴大經由 Microsoft、Amazon、Google 雲端夥伴銷售。屬媒體引述知情人士，未見 OpenAI 官方公告。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-006",
+      "dateConfidence": "verified",
+      "title": "Mistral confirms cyberattack on isolated cloud environments for Vibe",
+      "source": "heise",
+      "sourceUrl": "https://heise.de/en/news/Mistral-confirms-cyberattack-on-isolated-cloud-environments-for-Vibe-11572649.html",
+      "publishedDate": "2026-12-28",
+      "category": "security-incident",
+      "companies": [
+        "mistral"
+      ],
+      "section": "A2",
+      "ring": 1,
+      "summary": "Mistral AI 向客戶確認 11 月初有未授權者進入部分 Vibe 沙箱（隔離雲端環境），可能接觸客戶原始碼、檔案與工作階段紀錄，並呼籲使用者輪換憑證。被竊內容與外洩範圍尚未釐清；本篇依 heise 與 SecurityWeek 報導，未取得 Mistral 官方通知原文。",
+      "relevance": 0.85,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "securityweek",
+        "bloomberg-law"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "dateConfidence": "unverified",
+      "title": "Kimi K3.2 Flash officially released (1M-token context, tool calling, vision input)",
+      "source": "kimi-platform-docs",
+      "sourceUrl": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+      "publishedDate": "2026-12-29",
+      "category": "model-release",
+      "companies": [
+        "moonshot-kimi"
+      ],
+      "section": "F1",
+      "ring": 2,
+      "summary": "Moonshot 的 Kimi 開放平台文件宣告 Kimi K3.2 Flash 正式發佈，支援 100 萬 token 上下文、推理強度調整、串流輸出、視覺輸入與工具呼叫。文件頁沒有標註日期，發佈日依多個參考源於 12/29–30 提及而定，價格與 benchmark 本篇未查證。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    }
+  ]
+}

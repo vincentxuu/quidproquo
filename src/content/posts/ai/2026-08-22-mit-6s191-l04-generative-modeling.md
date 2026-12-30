@@ -13,11 +13,16 @@ description: "MIT 6.S191 2026 Lecture 4 雙語學習筆記：核心概念、觀�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-mit-6s191-l04-generative-modeling-en)
+> :globe: [English version](/posts/ai/2026-08-22-mit-6s191-l04-generative-modeling-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 [MIT 6.S191 2026](https://introtodeeplearning.com/) 第 4 講是 **生成模型：從潛在空間到 diffusion**。區分生成與判別問題，整理 VAE 與 GAN 的學習目標（本講影片沒有講 diffusion，講者把它留到 Lecture 6），並接到 Lab 2 的 DB-VAE。這篇只依 2026 官方投影片與影片整理；不把 2025 的同名內容混進來。
+
+```youtube
+url: https://www.youtube.com/watch?v=R8V8CbuxryI
+title: MIT 6.S191: Deep Generative Modeling
+```
 
 ## 這一講要帶走什麼
 
@@ -46,11 +51,6 @@ VAE 把輸入編碼成分布、從 latent space 取樣，再解碼重建；GAN �
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=R8V8CbuxryI
-title: MIT 6.S191: Deep Generative Modeling
-```
 
 原始影片：[MIT 6.S191: Deep Generative Modeling](https://www.youtube.com/watch?v=R8V8CbuxryI)
 

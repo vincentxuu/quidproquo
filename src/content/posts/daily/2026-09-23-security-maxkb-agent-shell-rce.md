@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜MaxKB AI Agent 掛上工具就預設開 shell，CVSS 10.0 讓 prompt injection 直接變 root RCE"
 date: 2026-09-23
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 36
 ---
 
-> 🌏 [English version](/posts/daily/2026-09-23-security-maxkb-agent-shell-rce-en)
+> :globe: [English version](/posts/daily/2026-09-23-security-maxkb-agent-shell-rce-en)
 
 
 ## 事件概述

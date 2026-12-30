@@ -22,7 +22,7 @@ glossary:
     context: "HW4 requires FID and PDR to pass their thresholds at the same time."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-ml2026-hw4-training-transformer)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-ml2026-hw4-training-transformer)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -35,6 +35,11 @@ The course page lists HW4 as released on 3/27 and due 04/16/2026 23:59, with TAs
 - The TA walkthrough video [ML 2026 Spring HW4 -- Training Transformers](https://youtu.be/QrqdoGf35Iw)
 
 Access level: the spec, sample code and dataset are all public, which makes this **A3**. What is missing is the grading chain, covered below.
+
+```youtube
+url: https://www.youtube.com/watch?v=QrqdoGf35Iw
+title: Video: ML 2026 Spring HW4 -- Training Transformers
+```
 
 ## The task: an image as a sequence of tokens
 
@@ -123,11 +128,6 @@ An invented small image has four tokens `[2,5,1,3]`, not official Pokémon data.
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=QrqdoGf35Iw
-title: Video: ML 2026 Spring HW4 -- Training Transformers
-```
 
 Original videos: [Video: ML 2026 Spring HW4 -- Training Transformers](https://www.youtube.com/watch?v=QrqdoGf35Iw)
 

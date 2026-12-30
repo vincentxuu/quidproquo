@@ -20,13 +20,18 @@ series:
   order: 19
 ---
 
-> 🌏 [中文版](/posts/tech/2026-08-30-mit-67960-l14-generative-basics)
+> :globe: [中文版](/posts/tech/2026-08-30-mit-67960-l14-generative-basics)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Source version**: based on **MIT 6.7960 Fall 2024 OCW**. Videos, slides, and assignments are public at [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/). This lecture is taught by **Phillip Isola**; the required reading is *Generative Models*.
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=hJlrAHqGOS8
+title: MIT 6.7960 Fall 2024 — Lec 14. Generative Models: Basics
+```
 
 ## The ultimate goal of generative models
 
@@ -95,11 +100,6 @@ The next batch (L15, L16) goes deep on VAEs and conditional generation (text-to-
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=hJlrAHqGOS8
-title: MIT 6.7960 Fall 2024 — Lec 14. Generative Models: Basics
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 14. Generative Models: Basics](https://www.youtube.com/watch?v=hJlrAHqGOS8)
 

@@ -25,7 +25,7 @@ glossary:
     context: "MIT 6.S184 notes Example 35; with [mask] as the noise, it becomes a masked diffusion language model (Example 39)."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-6s184-lecture-05-discrete-diffusion)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-6s184-lecture-05-discrete-diffusion)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -40,6 +40,11 @@ The notes open §7 bluntly: a discrete state space has **no mathematical diffusi
 The good news: the recipe from [Lecture 2](/posts/ai/2026-09-30-mit-6s184-lecture-02-flow-matching-en) stays exactly the same. The three steps listed at the start of §7.2 are the flow matching steps: (1) build a probability path from noise to data; (2) derive conditional and marginal training targets; (3) learn the marginal target without simulation. Only the objects inside each step change.
 
 The time convention matches the rest of the series: t=0 is noise and t=1 is data.
+
+```youtube
+url: https://www.youtube.com/watch?v=d0kmyEJN2hI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026)
+```
 
 ## Start with the map: every continuous object has a discrete twin
 
@@ -366,11 +371,6 @@ The notes' answer is that these principles were never specific to flows or CTMCs
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=d0kmyEJN2hI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026)](https://www.youtube.com/watch?v=d0kmyEJN2hI)
 

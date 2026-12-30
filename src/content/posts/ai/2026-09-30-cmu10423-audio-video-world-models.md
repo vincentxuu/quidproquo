@@ -1,5 +1,5 @@
 ---
-title: "音訊、影片與世界模型：三份教材的閱讀入口｜CMU 10-423 主題單元"
+title: "音訊、影片與世界模型：三份教材的閱讀入口｜CMU 10-423 統整 第 24–26 堂"
 date: 2026-09-30
 category: ai
 type: guide
@@ -28,7 +28,7 @@ glossary:
         url: "https://arxiv.org/abs/2402.15391"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-cmu10423-audio-video-world-models-en)
+> :globe: [English version](/posts/ai/2026-09-30-cmu10423-audio-video-world-models-en)
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 

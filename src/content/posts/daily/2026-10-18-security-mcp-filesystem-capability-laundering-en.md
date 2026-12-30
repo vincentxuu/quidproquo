@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | MCP \"Filesystem Capability Laundering\": 787 of 21,097 Servers Flagged, 150 Confirmed to Read Your SSH Keys"
 date: 2026-10-18
+type: digest
 category: daily
 tags: [ai-agent, security, daily, data-exfiltration, mcp]
 lang: en
@@ -11,7 +12,7 @@ series:
   order: 57
 ---
 
-> 🌏 [繁體中文版](/posts/daily/2026-10-18-security-mcp-filesystem-capability-laundering)
+> :globe: [繁體中文版](/posts/daily/2026-10-18-security-mcp-filesystem-capability-laundering)
 
 ## What Happened
 

@@ -13,7 +13,7 @@ tldr: "多樣性、驗證、資料選擇與效率是不同瓶頸；研究計畫�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-11-stanford-cs329a-lecture-20-future-research-en)
+> :globe: [English version](/posts/ai/2026-10-11-stanford-cs329a-lecture-20-future-research-en)
 
 **影片狀態：已附影片。** 官方錄影文字轉錄已取得；字幕類型、原音回聽與跟讀播放器尚待核對。
 
@@ -22,6 +22,12 @@ draft: false
 官方課表沒有列這一堂的指定閱讀。本文以 [Stanford Online 的 Part 9 官方錄影](https://www.youtube.com/watch?v=AyO6wyu4DEg) 文字轉錄為底本，整理課堂研究方向；不是把其他論文拼成指定閱讀，也不宣稱每個方向已解決。適合已理解生成、驗證與回饋循環，準備設計小型研究專案的人。
 
 需要先補先備概念，可先讀[長任務評估](/posts/ai/2026-10-11-stanford-cs329a-lecture-17-long-horizon-evaluation)。
+
+```youtube
+url: https://www.youtube.com/watch?v=AyO6wyu4DEg
+title: Stanford CS329A — Lecture 20
+captions: en
+```
 
 ## 三個瓶頸，分別需要不同證據
 
@@ -68,12 +74,6 @@ B 組新測試仍對十四題，但用掉 A 的三倍生成成本，能宣稱更
 ## 課程影片來源
 
 [Stanford Online — Part 9](https://www.youtube.com/watch?v=AyO6wyu4DEg)
-
-```youtube
-url: https://www.youtube.com/watch?v=AyO6wyu4DEg
-title: Stanford CS329A — Lecture 20
-captions: en
-```
 
 ## 參考資料
 

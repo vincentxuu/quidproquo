@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-07-mdp-value-iteration)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-07-mdp-value-iteration)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article covers **Stanford CS221, Autumn 2025, Lecture 7**, taught by Percy Liang on 2025-10-13. The [official course site](https://stanford-cs221.github.io/autumn2025/) fixes the offering, assignments, and lecture context. The article follows the executable [official `mdp` lecture artifact](https://stanford-cs221.github.io/autumn2025-lectures/?trace=mdp), with the data structures and update order translated into a readable derivation. The recording can be cross-checked through the [official Stanford Online CS221 playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN), and the lecture source is in the [official lecture repository](https://github.com/stanford-cs221/autumn2025-lectures).
 
 > Material gap: The official lecture artifact and video are public; the local `mdp.py` does not provide the full spoken lecture, Canvas interactions, assignment solutions, or hidden tests. The claims below therefore stay with what the source directly demonstrates or what follows from its equations. Details from another term, unseen video material, or intuition are not presented as Lecture 7 conclusions.
+
+```youtube
+url: https://www.youtube.com/watch?v=2ZtF1j3n6XE
+title: Stanford CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes
+```
 
 ## 1. Start with search: why an MDP is needed
 
@@ -160,11 +165,6 @@ Do not just memorize “take the max”; audit the contract. Does the state reta
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 7, the same term and lecture number this article follows. It matches item 7 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=2ZtF1j3n6XE
-title: Stanford CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 7: Markov Decision Processes](https://www.youtube.com/watch?v=2ZtF1j3n6XE)
 

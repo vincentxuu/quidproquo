@@ -26,7 +26,7 @@ glossary:
     context: "ADL 第 12 堂用它說明為什麼可以提早砍掉走歪的推理路徑。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-adl2025-reasoning-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-adl2025-reasoning-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -35,6 +35,16 @@ glossary:
 這一堂沒有公開投影片，影片也沒有字幕。本文是把五支影片的音訊轉成逐字稿後整理的，所以內容是老師的口述；文中標了「投影片」的數字，是我從影片畫面上的投影片讀到的；其餘歸給老師的數字是她口述的。標成「本文自編」的例子不是課堂內容。
 
 讀完這一堂要能做五件事：說出 test-time scaling 與 learning to reason 差在哪裡；算 pass@k；用多數決、答案信心、ORM、PRM 各選一次答案；說明為什麼訓練資料不能只留完美的推理；說出 R1-Zero 與 R1 的差別。
+
+```youtube
+url: https://www.youtube.com/watch?v=paTmY2nZ8XI
+title: 12.1 What is Reasoning?
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=VHNdIld9sAg
+title: 12.2 Short CoT
+```
 
 ## 為什麼大家突然都在談推理
 
@@ -248,16 +258,6 @@ R1-Zero 是純 RL：只用答案對錯當 reward，不給推理範例。它的�
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=paTmY2nZ8XI
-title: 12.1 What is Reasoning?
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=VHNdIld9sAg
-title: 12.2 Short CoT
-```
 
 原始影片：[12.1 What is Reasoning?](https://www.youtube.com/watch?v=paTmY2nZ8XI)、[12.2 Short CoT](https://www.youtube.com/watch?v=VHNdIld9sAg)、[12.3 Test-Time Scaling](https://www.youtube.com/watch?v=wc0SKCyXbaA)、[12.4 Learning to Reason](https://www.youtube.com/watch?v=VBhFnYMPeO4)、[12.5 RL for Reasoning](https://www.youtube.com/watch?v=WT2f7nBLGJA)
 

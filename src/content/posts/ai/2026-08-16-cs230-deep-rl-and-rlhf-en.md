@@ -13,7 +13,7 @@ description: "A full read-through of Stanford CS230 (Autumn 2025) Lecture 5: why
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-16-cs230-deep-rl-and-rlhf)
+> :globe: [中文版](/posts/ai/2026-08-16-cs230-deep-rl-and-rlhf)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -24,6 +24,16 @@ This post covers **[Lecture 5: Deep Reinforcement Learning](https://www.youtube.
 This is a **substituted lecture**. He says up front that the week was supposed to cover network interpretability and LLM visualization, but the students hadn't reached attention maps and CNNs yet, so teaching it in week five would be too far ahead — interpretability moved later (it became Lecture 10).
 
 The structure is roughly the first 80% deriving Q-learning and DQN from scratch, then about 15 minutes on **RLHF** (YouTube's auto chapters start it around 1:30:24) — and that last part is the most valuable piece here for anyone building LLM applications.
+
+```youtube
+url: https://www.youtube.com/watch?v=4E27qlfYw0A
+title: Stanford CS230 | Autumn 2025 | Lecture 5: Deep Reinforcement Learning
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=WXuK6gekU1Y
+title: AlphaGo - The Movie | Full award-winning documentary
+```
 
 ## Why RL matters
 
@@ -150,7 +160,7 @@ Implementation detail: that term inside Y is technically differentiable, but **w
 
 **A stumble mentioned in class**: running the same preprocessing across 50-odd Atari games, they uniformly stripped the color channels, "and in one of them — I think it was Seaquest — **the fish disappeared**, and that game became unwinnable."
 
-> **⚠️ I couldn't find any corroboration for this.** He says in class himself that he doesn't remember which game. The **documented** analogous problem in Atari preprocessing is a different one: **flickering** — some objects only appear on even or odd frames, and DQN's fix is to take the **element-wise maximum over two consecutive frames.** That's a different mechanism from "removing color made objects disappear." The classroom version may be a garbled recollection of it.
+> **:warning: I couldn't find any corroboration for this.** He says in class himself that he doesn't remember which game. The **documented** analogous problem in Atari preprocessing is a different one: **flickering** — some objects only appear on even or odd frames, and DQN's fix is to take the **element-wise maximum over two consecutive frames.** That's a different mechanism from "removing color made objects disappear." The classroom version may be a garbled recollection of it.
 
 (Grayscale itself really is part of standard DQN preprocessing: the original paper converts RGB to grayscale, downsamples to 110×84, then crops to 84×84.)
 
@@ -221,7 +231,7 @@ PPO has the notion of **expected advantage**: not how good this action is, but *
 
 ---
 
-# Second half: RLHF
+## Second half: RLHF
 
 > "This is the leap that separates **GPT-2 and ChatGPT** in your memory."
 
@@ -318,16 +328,6 @@ And the practical significance of the RLHF mapping table: **when you're debuggin
 The videos below come from Stanford Online’s official CS230 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match; the second is the AlphaGo documentary related to this lecture (not a course recording).
 
 Content check: verified against the video transcript (2026-10-10): Two videos: (1) 4E27qlfYw0A is Lecture 5 (Deep Reinforcement Learning, Kian; 1:45:01 matches "1 hour 45 minutes", and the captions open with the swap that moved the interpretability lecture later); its transcript was read. (2) WXuK6gekU1Y is DeepMind's official upload of the documentary "AlphaGo - The Movie" (1:30:28, not a course recording); its transcript was read to confirm it is that film, and consists of narration and interviews, not lecture content. For the lecture, checked item by item against the captions, all appear: the three objections to supervised Go, teach by example vs experience, advertising, fog of war, the recycling Q table with gamma = 0.9, the Bellman equation, Breakout preprocessing (grayscale, four frames) and "park the bus", terminal states, experience replay and prioritized sweeping, epsilon = 5%, the bike ride across campus, sumo, the Netflix AlphaGo documentary, PPO, InstructGPT's 13,000 pairs, reward models, sparse rewards, and Karpathy's video "from 4 days ago" (the lecturer did not play it, only said he would post it). The Seaquest story is "I think it was CQS, I forgot which one" in the captions, consistent with the article. One fix: "the last 20 minutes on RLHF" does not match YouTube's auto chapters (RLHF Introduction starts around 1:30:24 of 1:45:01, about 15 minutes), so it now says roughly the first 80% is Q-learning/DQN and the last 15 minutes or so is RLHF.
-
-```youtube
-url: https://www.youtube.com/watch?v=4E27qlfYw0A
-title: Stanford CS230 | Autumn 2025 | Lecture 5: Deep Reinforcement Learning
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=WXuK6gekU1Y
-title: AlphaGo - The Movie | Full award-winning documentary
-```
 
 Original videos: [Stanford CS230 | Autumn 2025 | Lecture 5: Deep Reinforcement Learning](https://www.youtube.com/watch?v=4E27qlfYw0A), [AlphaGo - The Movie | Full award-winning documentary](https://www.youtube.com/watch?v=WXuK6gekU1Y), [Reinforcement learning is terrible – Andrej Karpathy](https://www.youtube.com/watch?v=36OBX5lQjGc)
 

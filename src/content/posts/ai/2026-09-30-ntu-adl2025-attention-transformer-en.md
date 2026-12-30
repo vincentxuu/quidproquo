@@ -21,7 +21,7 @@ glossary:
     context: "Slides 45–52 of the ADL Transformer deck list four design criteria, rule out three naive schemes, and then introduce the sinusoidal version."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-adl2025-attention-transformer)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-adl2025-attention-transformer)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -34,6 +34,16 @@ The [previous post](/posts/ai/2026-09-30-ntu-adl2025-sequence-modeling-rnn-en) e
 The two decks are separate rows on the [ADL Fall 2025 course page](https://www.csie.ntu.edu.tw/~miulab/f114-adl/), but pages 6–9 of the Transformer deck review the translation attention and dot-product attention from the Attention deck, so this post reads them together.
 
 After this lecture you should be able to do four things: say where RNN translation gets stuck and how attention fixes it; compute self-attention by hand for a few small vectors; say where the query, key, and value come from in each of the Transformer's three kinds of attention; and explain why position information has to be added once the RNN is removed. Examples marked "made up for this post" are not from the lecture.
+
+```youtube
+url: https://www.youtube.com/watch?v=FLNSD3zykgE
+title: ADL 4.1: Attention Mechanism
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=c0O9s6MCFys
+title: ADL 4.2: Self-Attention & Transformer
+```
 
 ## Step one: why translation needs attention
 
@@ -261,16 +271,6 @@ As d grows, the largest weight in each row approaches 1. With the division by �
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=FLNSD3zykgE
-title: ADL 4.1: Attention Mechanism
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=c0O9s6MCFys
-title: ADL 4.2: Self-Attention & Transformer
-```
 
 Original videos: [ADL 4.1: Attention Mechanism](https://www.youtube.com/watch?v=FLNSD3zykgE), [ADL 4.2: Self-Attention & Transformer](https://www.youtube.com/watch?v=c0O9s6MCFys)
 

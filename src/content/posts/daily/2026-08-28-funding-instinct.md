@@ -12,6 +12,8 @@ series:
   order: 12
 ---
 
+> :globe: [English version](/posts/daily/2026-08-28-funding-instinct-en)
+
 ## 融資資訊
 
 | 項目 | 值 |

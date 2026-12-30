@@ -27,7 +27,7 @@ glossary:
     context: "Lecture 14, page 47, illustrated with 27 visual tokens and 5 queries."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-llm-post-training)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-llm-post-training)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -40,6 +40,11 @@ glossary:
 > A heads-up: the PDF cover says "Lecture 13 LLM Post-Training Part II", and page 26 contains an older, different Lecture Plan (mentioning PockEngine and LongLoRA). The course page and the video title both call this Lecture 14. This post follows the course page and uses the Lecture Plan on page 3 as its map.
 
 **Fall 2026 comparison**: The [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) also schedules "LLM Post Training" (Lecture 14, October 29). As of 2026-09-30 its slide and video links are still empty, so there is nothing to compare yet.
+
+```youtube
+url: https://www.youtube.com/watch?v=OCdwWfVoQ-Q
+title: EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)
+```
 
 ## What this lecture is about
 
@@ -186,11 +191,6 @@ The last part needs no training. It's about how you ask:
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=OCdwWfVoQ-Q
-title: EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=OCdwWfVoQ-Q)
 

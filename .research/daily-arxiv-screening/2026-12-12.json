@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-12",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.MA/cs.AI /new batch Fri 2026-12-11 (cs.MA 24 entries; cs.AI titles scanned; cs.CL /new not scanned)",
+    "layerB": [
+      "HF Daily Papers API (first page only)",
+      "Semantic Scholar (1/3 queried OK, 2/3 HTTP 429)"
+    ],
+    "layerC": "lookback not run this round (time budget); no re-entered candidates"
+  },
+  "generatedAt": "2026-12-11T23:30:00Z",
+  "toolDegradation": [
+    "Groundlane Q1-Q3 web_search not run; arXiv list via web_extract + export API via web_fetch",
+    "Semantic Scholar 429 for 2612.17333 and 2612.17271",
+    "cs.CL /new and Layer C 14-day lookback skipped"
+  ],
+  "candidates": [
+    {
+      "arxivId": "2612.16477",
+      "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+      "decision": "selected",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "institution": "Dalian Maritime University (single author)",
+      "communitySignals": [],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Abstract/Contributions: 1,498 runs, McNemar/Holm tests",
+        "Sec.5 audit protocol",
+        "Appendix D"
+      ],
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-provided",
+      "editorialConfidence": "medium",
+      "primaryLimitation": "16 paired E2E tasks; version/OS-bound",
+      "hiddenAssumption": "tested harness versions' defaults persist",
+      "hiddenAssumptionImpact": "failure-semantics framing holds; specific fail-open rates may change per release",
+      "presentation": "clear",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "reason": "入選：失敗語意量測直接影響 hook 作為安全邊界的判斷",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass"
+    },
+    {
+      "arxivId": "2612.17333",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "decision": "selected",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "institution": "Meta FAIR; UC Berkeley; Princeton",
+      "communitySignals": [],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Abstract + Introduction only (HTML extract short; per-model tables not read)"
+      ],
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "partial-artifacts",
+      "editorialConfidence": "medium",
+      "primaryLimitation": "frontier bar set by experts/stronger agents, unverified independently",
+      "hiddenAssumption": "frontier bar represents frontier-lab-level performance",
+      "hiddenAssumptionImpact": "3.4% becomes a statement about this bar only",
+      "presentation": "clear",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "speculative",
+      "reason": "入選：能力邊界角度，補足安全與方法兩篇",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass"
+    },
+    {
+      "arxivId": "2612.17271",
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "decision": "selected",
+      "venue": "NeurIPS 2026 LCFM Workshop",
+      "citationCount": null,
+      "institution": "UC Berkeley",
+      "communitySignals": [],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec.3-5 text; Fig.4/Table 1 numeric values not readable in extract"
+      ],
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-provided",
+      "editorialConfidence": "low",
+      "primaryLimitation": "gain magnitudes not verified from tables",
+      "hiddenAssumption": "agent failures are discrete and independent (paper's own limitation)",
+      "hiddenAssumptionImpact": "in correlated multi-turn tasks, gains degrade",
+      "presentation": "mixed",
+      "relevance": "direct",
+      "novelty": "adaptation",
+      "todayImportance": "medium",
+      "practicalLink": "speculative",
+      "reason": "入選：方法角度；證據僅有條件通過，文章已降低語氣",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass"
+    },
+    {
+      "arxivId": "2612.15592",
+      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "hiddenAssumption": "self-built simulated-tool benchmark has 100% utility results; untested on real harnesses",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "SAC 2027 accepted，但評測是作者自建的模擬工具 ScopeBench，且與入選的 When the Gate Fails 同屬安全；後者量測真實 harness，證據更廣"
+    },
+    {
+      "arxivId": "2612.08451",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "hiddenAssumption": "GUI/doc benchmarks represent real multimodal agent workloads",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "HF Daily Papers 上榜、有 repo，但 12-05 發表、僅讀摘要；成本節省限於 GUI／文件基準，今日重要性低於入選三篇"
+    },
+    {
+      "arxivId": "2612.14114",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 7,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "hiddenAssumption": "Constraint Fidelity metrics capture principle adherence",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "HF Daily Papers 上榜，僅讀摘要；Qwen API-Bank +4.61pp 的增益幅度小於入選論文的主題衝擊"
+    },
+    {
+      "arxivId": "unresolved-title-only",
+      "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "僅以 cs.AI /new 標題層級初篩，未讀摘要；主題相關但證據未評估，未與入選三篇的正文證據比較"
+    },
+    {
+      "arxivId": "unresolved-title-only",
+      "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "僅以 cs.AI /new 標題層級初篩，未讀摘要；主題相關但證據未評估，未與入選三篇的正文證據比較"
+    },
+    {
+      "arxivId": "unresolved-title-only",
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "僅以 cs.AI /new 標題層級初篩，未讀摘要；主題相關但證據未評估，未與入選三篇的正文證據比較"
+    },
+    {
+      "arxivId": "unresolved-title-only",
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "僅以 cs.AI /new 標題層級初篩，未讀摘要；主題相關但證據未評估，未與入選三篇的正文證據比較"
+    },
+    {
+      "arxivId": "unresolved-title-only",
+      "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "credibility": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "僅以 cs.AI /new 標題層級初篩，未讀摘要；主題相關但證據未評估，未與入選三篇的正文證據比較"
+    }
+  ]
+}

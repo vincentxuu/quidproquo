@@ -31,7 +31,7 @@ glossary:
     context: "ADL LLM Adaptation 講義第 9–11 頁。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-adl2025-post-training-rlhf-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-adl2025-post-training-rlhf-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -46,6 +46,31 @@ glossary:
 7.1、7.2、7.3、7.5 有字幕。7.4 與 HW2 說明影片沒有字幕，本文用音訊轉成的逐字稿整理。標成「本文自編」的例子不是課堂內容。
 
 讀完要能做五件事：說出專才與通才的差別，以及通才為什麼需要 instruction；解釋 instruction tuning 在訓練什麼能力、有哪三個限制；說出 RLHF 的三個步驟，以及 reward model 與成對比較各解決什麼問題；分清楚 RLHF、DPO、KTO 需要的資料各是什麼；算出 LoRA 在一個權重矩陣上要訓練多少參數。
+
+```youtube
+url: https://www.youtube.com/watch?v=G5O93KOsBCs
+title: ADL 7.1: Post-Training 預訓練完還要後訓練（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=PfSybChNSNc
+title: ADL 7.2: Instruction Tuning / SFT 讓模型學習理解指令（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=4Md8Y0zAXUE
+title: ADL 7.3: RLHF 從人類反饋中學習（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=-hchhJoH3YE
+title: ADL 7.4: InstructGPT & ChatGPT 驚艷眾人的對話式 AI（YouTube）
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=ii2kMoUyNOs
+title: ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) 如何低成本微調模型（YouTube）
+```
 
 ## 前半：Post-Training
 
@@ -445,38 +470,13 @@ r × (d + k) = 4 × 2048 = 8,192 個。完整微調是 1024 × 1024 = 1,048,576 
 - [CS224N 第 8 堂：從 instruction tuning、RLHF 到 DPO](/posts/ai/2026-08-22-cs224n-post-training)
 - [CS224N 第 9 堂：Prompting、LoRA 與參數高效微調](/posts/ai/2026-08-22-cs224n-efficient-adaptation)
 - [CME295 第 5 堂：SFT 教不會「別這樣回答」，RLHF 與 DPO 怎麼補上負面訊號](/posts/ai/2026-09-29-cme295-preference-tuning)
-- [CME295 2026 第 4 堂：SFT、PPO、GRPO、on-policy distillation 其實是同一條 policy gradient](/posts/ai/2026-09-29-cme295-rl-with-llms)
+- [CME295 2026 第 4 堂：LLM 的強化學習：PPO、GRPO、on-policy distillation 各補上哪一個缺口](/posts/ai/2026-09-29-cme295-rl-with-llms)
 
 下一堂：[第 8 堂 RAG](/posts/ai/2026-09-30-ntu-adl2025-rag-hw3)
 
 ## 課程影片來源
 
 以下影片已於 2026-10-10 對照官方課程頁與官方 YouTube 播放清單（講次編號與標題相符）；不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=G5O93KOsBCs
-title: ADL 7.1: Post-Training 預訓練完還要後訓練（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=PfSybChNSNc
-title: ADL 7.2: Instruction Tuning / SFT 讓模型學習理解指令（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=4Md8Y0zAXUE
-title: ADL 7.3: RLHF 從人類反饋中學習（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=-hchhJoH3YE
-title: ADL 7.4: InstructGPT & ChatGPT 驚艷眾人的對話式 AI（YouTube）
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=ii2kMoUyNOs
-title: ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) 如何低成本微調模型（YouTube）
-```
 
 原始影片：[ADL 7.1: Post-Training 預訓練完還要後訓練（YouTube）](https://www.youtube.com/watch?v=G5O93KOsBCs)、[ADL 7.2: Instruction Tuning / SFT 讓模型學習理解指令（YouTube）](https://www.youtube.com/watch?v=PfSybChNSNc)、[ADL 7.3: RLHF 從人類反饋中學習（YouTube）](https://www.youtube.com/watch?v=4Md8Y0zAXUE)、[ADL 7.4: InstructGPT & ChatGPT 驚艷眾人的對話式 AI（YouTube）](https://www.youtube.com/watch?v=-hchhJoH3YE)、[ADL 7.5: Parameter-Efficient Fine-Tuning (Adaptor, LoRA) 如何低成本微調模型（YouTube）](https://www.youtube.com/watch?v=ii2kMoUyNOs)、[ADL 2025 Fall Homework 2（YouTube）](https://www.youtube.com/watch?v=_QiIp0WTRzI)
 

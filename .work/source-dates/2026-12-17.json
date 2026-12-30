@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-17",
+  "checkedAt": "2026-12-16T19:37:05.745Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-17（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Evidence from scaling agents at Anthropic",
+      "sourceUrl": "https://www.anthropic.com/institute/scaling-agents",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-15（time）"
+    },
+    {
+      "id": "sig-003",
+      "title": "HarnessAgent v2 adds durable execution",
+      "sourceUrl": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Microsoft Agent Framework python-1.28.0",
+      "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0",
+      "publishedDate": "2026-12-15",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-005",
+      "title": "Introducing Agent SDK and Agent Manager: Build, run, and monitor agents in Foundry",
+      "sourceUrl": "https://www.palantir.com/docs/foundry/announcements/2026-12/",
+      "publishedDate": "2026-12-15",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-006",
+      "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+      "sourceUrl": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-16（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-16（json-ld）"
+    },
+    {
+      "id": "sig-008",
+      "title": "Landsman Bill Would Create Independent Federal AI Agency",
+      "sourceUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（meta:article:published_time）"
+    },
+    {
+      "id": "sig-009",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+      "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-15（json-ld）"
+    },
+    {
+      "id": "sig-010",
+      "title": "Israeli court bars Meta from imposing further restrictions on third-party AI agents on WhatsApp",
+      "sourceUrl": "https://www.ynetnews.com/tech-and-digital/article/bkx07pkw7e",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（json-ld）"
+    },
+    {
+      "id": "sig-011",
+      "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
+      "sourceUrl": "https://aws.amazon.com/security/security-bulletins/2026-218-aws/",
+      "publishedDate": "2026-12-15",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-012",
+      "title": "We raised $200M to solve interpretability",
+      "sourceUrl": "https://www.goodfire.com/blog/our-series-c",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-15（time）"
+    },
+    {
+      "id": "sig-013",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "sourceUrl": "https://metr.org/blog/2026-12-15-monitorability/",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-15（json-ld）"
+    },
+    {
+      "id": "sig-014",
+      "title": "Congressman Rob Menendez Introduces Legislation to Create First-of-its-kind Independent AI Safety Commission",
+      "sourceUrl": "https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission",
+      "publishedDate": "2026-12-15",
+      "status": "ok",
+      "detail": "2026-12-16（meta:date）"
+    },
+    {
+      "id": "sig-015",
+      "title": "Run LangGraph, Claude Agent SDK agents with Agents CLI",
+      "sourceUrl": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（json-ld）"
+    }
+  ]
+}

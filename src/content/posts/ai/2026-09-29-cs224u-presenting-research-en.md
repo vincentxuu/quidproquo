@@ -13,7 +13,7 @@ description: "A guide to Stanford CS224U's (Spring 2023) Presenting your researc
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cs224u-presenting-research)
+> :globe: [中文版](/posts/ai/2026-09-29-cs224u-presenting-research)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -24,6 +24,16 @@ The sources are the course's [Presenting your research slides](https://web.stanf
 The 2023 [schedule](https://web.stanford.edu/class/cs224u/) put this lecture in the closing "Your projects" unit. The final paper was due June 10 at 11:30 am Pacific.
 
 **Access (A3, historical edition):** the slides, videos, projects.md, and most of the schedule's readings are public. The past example papers linked on slide 3 (`restricted/past-final-projects/`) redirect to a Stanford login. Also, the schedule's link to David Goss's "hints on mathematical style" returned 404 when checked on 2026-09-29.
+
+```youtube
+url: https://www.youtube.com/watch?v=teEA1DACM40
+title: Stanford XCS224U: NLU I Presenting Your Research, Part 2: Writing NLP Papers I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=K-AqbhLJMgU
+title: Stanford XCS224U: NLU I Presenting Your Research, Part 4: Giving Talks I Spring 2023
+```
 
 ## Part 1: course-specific rules for the final paper
 
@@ -194,16 +204,6 @@ Take something you wrote recently (a design doc, a blog post, a report) and run 
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=teEA1DACM40
-title: Stanford XCS224U: NLU I Presenting Your Research, Part 2: Writing NLP Papers I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=K-AqbhLJMgU
-title: Stanford XCS224U: NLU I Presenting Your Research, Part 4: Giving Talks I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I Presenting Your Research, Part 2: Writing NLP Papers I Spring 2023](https://www.youtube.com/watch?v=teEA1DACM40), [Stanford XCS224U: NLU I Presenting Your Research, Part 4: Giving Talks I Spring 2023](https://www.youtube.com/watch?v=K-AqbhLJMgU)
 Other related videos (text links only): [Stanford XCS224U: NLU I Presenting Your Research, Part 1: Your Papers I Spring 2023](https://www.youtube.com/watch?v=L0ISjkoUoZY), [Stanford XCS224U: NLU I Presenting Your Research, Part 3: NLP Conference Submission I Spring 2023](https://www.youtube.com/watch?v=9tDtzLlfdxM)

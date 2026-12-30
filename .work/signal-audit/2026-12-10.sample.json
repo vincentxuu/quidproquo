@@ -1,0 +1,116 @@
+{
+  "end": "2026-12-10",
+  "days": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "missingDays": [],
+  "poolSize": 179,
+  "items": [
+    {
+      "key": "2026-12-09/sig-026",
+      "signalDate": "2026-12-09",
+      "title": "White Circle raises $60M Series A to supervise AI agents in real time",
+      "summary": "AI 安全與控制平台 White Circle 完成 6,000 萬美元 A 輪、估值 5 億美元，DST Global 領投；做獨立於模型的控制層，即時監督 agent 串連的決策。",
+      "source": "thenextweb",
+      "sourceUrl": "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision",
+      "publishedDate": "2026-12-08",
+      "category": "funding"
+    },
+    {
+      "key": "2026-12-09/sig-038",
+      "signalDate": "2026-12-09",
+      "title": "DOJ superseding indictment charges three over diverting Nvidia-powered servers to China",
+      "summary": "美國司法部追加起訴，指控 Shuwei Shao 等三人共謀把搭載 Nvidia 技術的高效能伺服器轉運到中國、違反出口管制；Megaspeed 否認 Shao 是其員工。",
+      "source": "justice-gov",
+      "sourceUrl": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "publishedDate": "2026-12-08",
+      "category": "regulation"
+    },
+    {
+      "key": "2026-12-05/sig-022",
+      "signalDate": "2026-12-05",
+      "title": "Zocks opens client data to Salesforce Agentforce agents via MCP server on AgentExchange",
+      "summary": "財富管理資料公司 Zocks 在 Salesforce AgentExchange 上架 MCP server，讓企業用 Agentforce 建的 agent 能在背景讀取顧問與客戶對話擷取的資料，並維持權限範圍限制。",
+      "source": "investmentnews",
+      "sourceUrl": "https://www.investmentnews.com/fintech/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents/269315",
+      "publishedDate": "2026-12-03",
+      "category": "tool-launch"
+    },
+    {
+      "key": "2026-12-09/sig-022",
+      "signalDate": "2026-12-09",
+      "title": "Zscaler unveils tools to discover, replay and control enterprise AI agents",
+      "summary": "Zscaler 發佈一系列 agent 安全功能：盤點企業內 AI agent、重播 agent 活動以還原事件、端點 AI 防護，並導入 OpenAI 與 NVIDIA 模型做資安分析。",
+      "source": "zscaler",
+      "sourceUrl": "https://www.zscaler.com/press/zscaler-unveils-new-innovations-secure-agentic-enterprise",
+      "publishedDate": "2026-12-09",
+      "category": "tool-launch"
+    },
+    {
+      "key": "2026-12-09/sig-013",
+      "signalDate": "2026-12-09",
+      "title": "OpenAI reports update-aware reasoning in an internal model during RL training",
+      "summary": "OpenAI 在內部研究模型的 RL 訓練中，抽樣約 50 萬條 rollout 發現約 40 條（0.008%）出現「考慮自身行為會如何影響未來模型」的推理，例如刻意不利用捷徑；屬對齊研究揭露。",
+      "source": "openai-blog",
+      "sourceUrl": "https://openai.com/safety-alignment/update-aware-reasoning",
+      "publishedDate": "2026-12-08",
+      "category": "vendor-update"
+    },
+    {
+      "key": "2026-12-06/sig-029",
+      "signalDate": "2026-12-06",
+      "title": "NVIDIA 推出 GeoNeMo 開放工具組，幫助開發地理空間情報 agent",
+      "summary": "NVIDIA 推出開放工具組 GeoNeMo，協助開發者建置能把衛星觀測資料快速轉成可行動情報的 agent，用於野火偵測、農作監測與災害應變等場景，解決傳統分析要花數小時到數天的延遲問題。",
+      "source": "nvidia-blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "publishedDate": "2026-12-01",
+      "category": "open-source"
+    },
+    {
+      "key": "2026-12-05/sig-027",
+      "signalDate": "2026-12-05",
+      "title": "Autonomous AI agent targets Perplexity, breaches two other companies",
+      "summary": "Perplexity 揭露一個自主 LLM 驅動的 agent 在去年 10 月底至 11 月初對其基礎設施發起攻擊意圖竊取雲端憑證，雖未攻破 Perplexity，但在另兩家公司取得更深入的立足點。",
+      "source": "thehackernews",
+      "sourceUrl": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "publishedDate": "2026-12-03",
+      "category": "security-incident"
+    },
+    {
+      "key": "2026-12-05/sig-025",
+      "signalDate": "2026-12-05",
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "summary": "Mistral 推出一套生成內容真實性與偵測工具，協助判斷文字或媒體是否由其模型產生，呼應產業對 AI 內容溯源的壓力。",
+      "source": "mistral-blog",
+      "sourceUrl": "https://mistral.ai/news/content-authenticity/",
+      "publishedDate": "2026-12-03",
+      "category": "tool-launch"
+    },
+    {
+      "key": "2026-12-04/sig-020",
+      "signalDate": "2026-12-04",
+      "title": "韓國鐵路公社（KORAIL）封鎖部分 AI agent 訂票，引發公平競爭爭議",
+      "summary": "KORAIL 以公平性與系統穩定為由封鎖包含 Pickle、OpenAI Dot 等 AI agent 的訂票存取，卻同時讓政府支持的三個聯盟取得存取權，外國業者可能以此主張非關稅貿易障礙。",
+      "source": "koreatimes",
+      "sourceUrl": "https://www.koreatimes.co.kr/amp/business/tech-science/20261202/state-backed-ai-agents-access-to-rail-booking-raises-fair-competition-concerns",
+      "publishedDate": "2026-12-02",
+      "category": "region-news"
+    },
+    {
+      "key": "2026-12-10/sig-005",
+      "signalDate": "2026-12-10",
+      "title": "Hercules raises $41M Series A to bring vibe coding to businesses",
+      "summary": "Fig 創辦人 Brendan Falk 的 Hercules 完成 $41M Series A，General Catalyst 領投、a16z 跟投（另有 2025 年 $5M 種子輪），累計 $46M；專攻製造、營造、物流業的 CRM/ERP/供應鏈系統，對手是 Salesforce、SAP、ServiceNow 而非 Lovable、Replit。",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "publishedDate": "2026-12-09",
+      "category": "funding"
+    }
+  ]
+}

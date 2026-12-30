@@ -1,0 +1,21 @@
+# 英劇 1（order 19）：犯罪、懸疑與驚悚，20 部。台灣串流判定見 tw-availability-1/2.md
+Adolescence	混沌少年時	confirmed
+Baby Reindeer	馴鹿寶貝	confirmed
+Black Mirror	黑鏡	confirmed
+Dept. Q	懸案解碼	confirmed
+Unforgotten	遺骨懸案	confirmed
+Blue Lights	藍光警報	confirmed（只有 S3）
+Slow Horses	外放特務組	confirmed；英美合拍（Apple TV+）
+The Day of the Jackal	豺狼之日	confirmed；英美合拍（Sky/Peacock）
+Fool Me Once	逝者不安息	confirmed
+Death in Paradise	天堂島疑雲	confirmed（S14–S15）
+Luther	路德探長	confirmed
+Ludwig	謎探路德維希	confirmed
+Time	分秒必爭	confirmed（只有 S3）
+The Gentlemen	紳士追殺令	confirmed
+Bodyguard	內政保鑣	licensed-old（2018）
+Peaky Blinders	浴血黑幫	licensed-old（2022）
+Top Boy	上層男孩	licensed-old（2023）
+Vigil	守夜號	licensed-old（2021）
+Chloe	追密	licensed-old（2022）
+Bad Sisters	不良姐妹	confirmed；愛爾蘭背景、英美合拍

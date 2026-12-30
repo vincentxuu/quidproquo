@@ -1,5 +1,5 @@
 ---
-title: "Reading NTHU Kao's NLP: GPT-3, InstructGPT, and RLHF — How a Model That Continues Text Becomes an Assistant That Follows Instructions | NTHU Hung-Yu Kao Natural Language Processing Topic Guide"
+title: "GPT-3, InstructGPT, and RLHF — How a Model That Continues Text Becomes an Assistant That Follows Instructions | NTHU Hung-Yu Kao Natural Language Processing Topic Guide"
 date: 2026-09-30
 category: ai
 type: guide
@@ -29,7 +29,7 @@ glossary:
     context: "The slides list it as one of the differences between Llama-2 and InstructGPT, used to speed up inference."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-gpt3-instructgpt-rlhf)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-gpt3-instructgpt-rlhf)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -42,6 +42,16 @@ Every model in the earlier posts does the same thing: given some text, guess the
 This post answers one question: **how does GPT-3, a model that continues text, become an assistant that follows instructions?**
 
 The outline has five items: a recap from GPT-1 to GPT-3, the Sparse Transformer, InstructGPT, RLHF, and Meta's Llama and Llama-2.
+
+```youtube
+url: https://www.youtube.com/watch?v=w-M9plRRVQc
+title: Week 8 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=h-m9wVSx0_s
+title: Week 8 Thu.
+```
 
 ## From GPT-1 to GPT-3: only a few architecture changes
 
@@ -203,16 +213,6 @@ One thing to do tonight: ask your usual chat model one factual question and one 
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=w-M9plRRVQc
-title: Week 8 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=h-m9wVSx0_s
-title: Week 8 Thu.
-```
 
 Original videos: [Week 8 Tue.](https://www.youtube.com/watch?v=w-M9plRRVQc)、[Week 8 Thu.](https://www.youtube.com/watch?v=h-m9wVSx0_s)
 

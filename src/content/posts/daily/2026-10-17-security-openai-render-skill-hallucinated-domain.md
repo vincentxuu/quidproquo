@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜OpenAI 官方 Render 部署 skill 內建幻覺網域，近 5 個月洩漏生產環境 token"
 date: 2026-10-17
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 56
 ---
 
-> 🌏 [English version](/posts/daily/2026-10-17-security-openai-render-skill-hallucinated-domain-en)
+> :globe: [English version](/posts/daily/2026-10-17-security-openai-render-skill-hallucinated-domain-en)
 
 ## 事件概述
 

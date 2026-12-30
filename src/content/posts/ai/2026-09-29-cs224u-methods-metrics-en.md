@@ -22,7 +22,7 @@ glossary:
     context: "It keeps systems from scoring well by producing very short, very precise outputs."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cs224u-methods-metrics)
+> :globe: [中文版](/posts/ai/2026-09-29-cs224u-methods-metrics)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -31,6 +31,16 @@ glossary:
 Official sources: slides 1–41 of the [Methods and metrics deck](https://web.stanford.edu/class/cs224u/slides/cs224u-methods-2023-handout.pdf) (94 slides in total), videos 39–41 of the playlist, [`evaluation_metrics.ipynb`](https://github.com/cgpotts/cs224u/blob/main/evaluation_metrics.ipynb) in the repo, and the scheduled reading [Resnik and Lin 2010](https://home.cs.colorado.edu/~jbg/teaching/CMSC_773_2012/reading/evaluation.pdf). Access level: **A3 (historical offering)**.
 
 Datasets, data organization, and model comparison make up the second half of the slides and are left for the [next post](/posts/ai/2026-09-29-cs224u-datasets-model-evaluation-en).
+
+```youtube
+url: https://www.youtube.com/watch?v=ORg6bZ3d1Rc
+title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=mbL4uUNtZwY
+title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023
+```
 
 ## Why an NLU course spends a unit on metrics
 
@@ -181,9 +191,9 @@ The notebook's version string is "CS224u, Stanford, Spring 2023," and Potts is t
 
 Its structure mirrors the slides. Each metric follows a fixed format: definition, bounds, value encoded, weaknesses, and a sklearn or NLTK implementation. At the end it points to scikit-learn's [model evaluation guide](https://scikit-learn.org/stable/modules/model_evaluation.html) for clustering, ranking, inter-annotator agreement, and other metrics the notebook doesn't cover.
 
-## What this post can and can't confirm
+## What this post leaves out
 
-Confirmed: the schedule, slides 1–41, videos 39–41, the notebook, and the grading language in projects.md. The 0.81 weighted F1 is my own calculation from the slide's formula and numbers; the slides don't print the final value. Not confirmed: what Quiz 4 contains (Canvas requires a login) and the content of Kawin Ethayarajh's guest lecture "Real-world NLP assessments" in the same unit, which has no slide link on the schedule and no video in the playlist.
+The 0.81 weighted F1 is calculated from the slide's formula and numbers; the slides don't print the final value. Quiz 4 is on Canvas, which requires a login. Kawin Ethayarajh's guest lecture "Real-world NLP assessments" in the same unit has no slide link on the schedule and no video in the playlist, so this post doesn't cover it.
 
 Further reading: the site's [CS224N benchmark and evaluation guide](/posts/ai/2026-08-22-cs224n-benchmark-evaluation-en) covers benchmark design in the LLM era and makes a good next read.
 
@@ -192,16 +202,6 @@ Series navigation: previous, [Analysis Methods II: causal abstraction, IIT, and 
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=ORg6bZ3d1Rc
-title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=mbL4uUNtZwY
-title: Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I NLP Methods and Metrics, Part 1: Overview I Spring 2023](https://www.youtube.com/watch?v=ORg6bZ3d1Rc), [Stanford XCS224U: NLU I NLP Methods and Metrics, Part 2: Classifier Metrics I Spring 2023](https://www.youtube.com/watch?v=mbL4uUNtZwY)
 
@@ -217,6 +217,7 @@ Course and recording entries:
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Checked video IDs and lecture numbers against the official playlist; they are correct, and video titles now use the original titles.
 - 2026-10-10: Checked the video content against its transcript. No mismatches with the transcripts were found; only the check note was added.
+- 2026-11-23: Rewrote the closing verification notes as the limits that matter to readers.
 
 ## References
 

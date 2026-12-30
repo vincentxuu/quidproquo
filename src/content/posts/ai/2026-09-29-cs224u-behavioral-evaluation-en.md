@@ -21,7 +21,7 @@ glossary:
     context: "The CS224U slides set it side by side with standard IID evaluation as two five-step procedures."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cs224u-behavioral-evaluation)
+> :globe: [中文版](/posts/ai/2026-09-29-cs224u-behavioral-evaluation)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -32,6 +32,16 @@ glossary:
 The first three units were about models and architectures. The fourth turns to how we gather evidence and mark progress. At the start of [screencast 25](https://www.youtube.com/watch?v=l_w05N0QGLk), Potts says this unit looks only at input/output behavior; the next one goes inside the model.
 
 The deck runs 80 pages. Its Compositionality and (Re)COGS sections tie into Assignment 3, so they get [their own post](/posts/ai/2026-09-29-cs224u-compositionality-recogs-hw3-en). This one covers the other six sections.
+
+```youtube
+url: https://www.youtube.com/watch?v=l_w05N0QGLk
+title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 1: Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=sZPxZm8HfaE
+title: Stanford XCS224U I Behavioral Eval of NLU Models, Pt 2: Analytical Considerations I Spring 2023
+```
 
 ## Varieties of evaluation
 
@@ -179,16 +189,6 @@ One thing to do tonight: take any classifier you have and write five minimal pai
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=l_w05N0QGLk
-title: Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 1: Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=sZPxZm8HfaE
-title: Stanford XCS224U I Behavioral Eval of NLU Models, Pt 2: Analytical Considerations I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: NLU I Behavioral Evaluation of NLU Models, Part 1: Overview I Spring 2023](https://www.youtube.com/watch?v=l_w05N0QGLk), [Stanford XCS224U I Behavioral Eval of NLU Models, Pt 2: Analytical Considerations I Spring 2023](https://www.youtube.com/watch?v=sZPxZm8HfaE)
 

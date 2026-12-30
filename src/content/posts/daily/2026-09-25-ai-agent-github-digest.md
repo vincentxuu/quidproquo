@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-25"
 date: 2026-09-25
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-orchestration, agent-memory, agent-sdk]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 41
 ---
 
+> :globe: [English version](/posts/daily/2026-09-25-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天四個成長最快的專案剛好卡在 agent 生命週期的四個不同層——google/ax 決定 agent「跑在哪裡」，strands-agents/harness-sdk 決定 agent「怎麼跑」，HKUDS/CLI-Anything 決定 agent「能操作什麼」，vectorize-io/hindsight 決定 agent「記得什麼」。基礎設施層一次補到這個密度，代表這波不只是模型能力在進步，是整條 agent 供應鏈都在補位。
 
 ## Trending Repos
 
-### google/ax ⭐ 10,083 (+1,376)
+### google/ax ★ 10,083 (+1,376)
 
 [GitHub](https://github.com/google/ax)　·　Go　·　Apache-2.0
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### strands-agents/harness-sdk ⭐ 8,178 (+463)
+### strands-agents/harness-sdk ★ 8,178 (+463)
 
 [GitHub](https://github.com/strands-agents/harness-sdk)　·　Python　·　Apache-2.0
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### HKUDS/CLI-Anything ⭐ 50,241 (+415)
+### HKUDS/CLI-Anything ★ 50,241 (+415)
 
 [GitHub](https://github.com/HKUDS/CLI-Anything)　·　Python　·　Apache-2.0
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### vectorize-io/hindsight ⭐ 27,594 (+1,607)
+### vectorize-io/hindsight ★ 27,594 (+1,607)
 
 [GitHub](https://github.com/vectorize-io/hindsight)　·　Python　·　MIT
 

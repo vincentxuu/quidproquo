@@ -26,7 +26,7 @@ glossary:
     context: "第二場講座用它把 GPT-2 Small 的訓練時鐘從 6.01 天壓到 3.37 天。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cs224u-guest-lectures-en)
+> :globe: [English version](/posts/ai/2026-09-29-cs224u-guest-lectures-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -35,6 +35,16 @@ glossary:
 2023 年春季的 [CS224U 課程網站](https://web.stanford.edu/class/cs224u/)，在 Apr 5 起的第一個單元（Domain adaptation for supervised sentiment）裡列了四項材料：作業一說明、Contextual word representations，以及兩份由別人主講的投影片——[Diffusion objectives for text](https://web.stanford.edu/class/cs224u/slides/lisa-224u-diffusion.pdf)（Lisa）和 [Fantastic language models and how to build them](https://web.stanford.edu/class/cs224u/slides/sidd-fantastic-lms-cs224u.pdf)（Sidd）。兩位講者 [Xiang (Lisa) Li](https://xiangli1999.github.io/) 與 [Sidd Karamcheti](https://www.siddkaramcheti.com/) 都列在課程網站的 Teaching team 名單上，所以嚴格說不是校外客座，是團隊成員帶的專題。
 
 本系列把這兩場從單元一搬到最後，理由很單純：[第 4 篇](/posts/ai/2026-09-29-cs224u-contextual-reps-model-families)剛講完 GPT、BERT、ELECTRA 這些模型家族，緊接著塞一個「文字也能用擴散生成」和一整套分散式訓練工程，等於同一段路上連跳兩個大台階。它們跟作業、期末專案都沒有直接關係，是「課程主線之外，2023 年這群人還在想什麼」的切片。
+
+```youtube
+url: https://www.youtube.com/watch?v=4-kuJpVrr7M
+title: Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 1 I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=JVKtPZsiv4k
+title: Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 2 I Spring 2023
+```
 
 ## 這兩場拿得到什麼
 
@@ -162,16 +172,6 @@ Karamcheti 的投影片副標寫著「Stanford || Zoom || Folks 2x-ing the Recor
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=4-kuJpVrr7M
-title: Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 1 I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=JVKtPZsiv4k
-title: Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 2 I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 1 I Spring 2023](https://www.youtube.com/watch?v=4-kuJpVrr7M)、[Stanford XCS224U: NLU I Fantastic Language Models and How to Build Them, Part 2 I Spring 2023](https://www.youtube.com/watch?v=JVKtPZsiv4k)
 

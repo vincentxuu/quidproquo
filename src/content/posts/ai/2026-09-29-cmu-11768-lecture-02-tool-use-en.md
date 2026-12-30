@@ -26,13 +26,18 @@ glossary:
     context: "With parallel calls, results come back out of order and the call ID is the only way to match them."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-02-tool-use)
+> :globe: [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-02-tool-use)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 [CMU 11-768 AI Agents](https://www.cmu-agents.com/) is a Fall 2026 graduate course from Carnegie Mellon's Language Technologies Institute (LTI), taught by Daniel Fried and Graham Neubig. It runs from tools, context, memory, and planning through training, safety, and interaction. Lecture 2 (Aug 27; [slides](https://www.cmu-agents.com/slides/lecture-02-tool-use.pdf), [recording](https://www.youtube.com/watch?v=jXChFB4JSyw)) is Neubig on Tool Use. He opens with a definition: calling tools is the most fundamental thing that separates an agent from a language model.
 
 This lecture is not "how to add a `tools` parameter to your API call." It cuts tool calling open from top to bottom: why models need tools, what a tool call looks like at the token level, how the harness parses and dispatches it, how to guarantee well-formed output, how REST and MCP differ, how to run calls in parallel, and how to evaluate the whole thing. These are exactly the pieces [Assignment 1 (Harness)](/posts/ai/2026-09-29-cmu-11768-assignment-1-harness-en) makes you write by hand. This guide follows the lecture order and flags where each section shows up in A1.
+
+```youtube
+url: https://www.youtube.com/watch?v=jXChFB4JSyw
+title: CMU AI Agents 2026: 2. Tool Use for Language Model Agents
+```
 
 ## What a tool is, and when it's worth calling
 
@@ -212,7 +217,7 @@ The schedule lists four:
 ## Further reading
 
 - [Reading CMU 11-768: series overview](/posts/ai/2026-09-29-cmu-11768-course-overview-en): a map of the whole course and index of posts
-- [Reading Stanford CS329Z Week 3: tools and DSPy](/posts/ai/2026-09-10-stanford-cs329z-week3-tools-dspy-en): another course on tools and DSPy from a system-design angle
+- [Reading Stanford CS329Z Lecture 4: tools](/posts/ai/2026-09-10-stanford-cs329z-lecture-04-tool-use-en) and [Lecture 5: DSPy](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks-en): another course on tools and DSPy from a system-design angle
 - [MCP (Model Context Protocol): The Standardized Protocol for AI Agent Tool Invocation](/posts/ai/2026-03-22-mcp-model-context-protocol-en)
 - [MCP vs CLI vs API: The Real Boundaries of Agent Tool Interfaces](/posts/ai/2026-04-18-mcp-vs-cli-vs-api-agent-tool-interface-en): complements this lecture's REST vs MCP section
 - [Code Mode: Moving Tool Definitions from Context into Code](/posts/ai/2026-05-10-code-mode-mcp-runtime-pattern-en): the CodeAct idea implemented on top of MCP
@@ -220,11 +225,6 @@ The schedule lists four:
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 2, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=jXChFB4JSyw
-title: CMU AI Agents 2026: 2. Tool Use for Language Model Agents
-```
 
 Original videos: [CMU AI Agents 2026: 2. Tool Use for Language Model Agents](https://www.youtube.com/watch?v=jXChFB4JSyw)
 

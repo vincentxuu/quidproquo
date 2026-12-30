@@ -13,11 +13,16 @@ description: "A bilingual study note for MIT 6.S191 2026 Lecture 8: core ideas, 
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-mit-6s191-l08-ai-for-science)
+> :globe: [中文版](/posts/ai/2026-08-22-mit-6s191-l08-ai-for-science)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 Lecture 8 of [MIT 6.S191 2026](https://introtodeeplearning.com/) is **AI for Science: Putting Domain Structure into Learning**. It Uses the scientific-discovery loop to show how simulators, AI emulators, and experiments cooperate instead of reducing science to generic prediction. This note uses only the official 2026 slides and video; it does not mix in similarly named material from 2025.
+
+```youtube
+url: https://www.youtube.com/watch?v=rZACoZD8AG8
+title: MIT 6.S191: AI for Science
+```
 
 ## What to take away
 
@@ -46,11 +51,6 @@ Draw the data flow among hypothesis, experiment, simulator, and AI emulator for 
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=rZACoZD8AG8
-title: MIT 6.S191: AI for Science
-```
 
 Original videos: [MIT 6.S191: AI for Science](https://www.youtube.com/watch?v=rZACoZD8AG8)
 

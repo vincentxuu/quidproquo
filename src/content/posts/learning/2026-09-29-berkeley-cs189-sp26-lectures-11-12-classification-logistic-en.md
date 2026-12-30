@@ -14,7 +14,7 @@ description: "A guide to Berkeley CS189 Spring 2026 (Listgarten / Dimakis) Lectu
 draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-11-12-classification-logistic)
+> :globe: [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-11-12-classification-logistic)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -27,6 +27,16 @@ The spine of these two lectures is that **the same classification problem can be
 1. Why the LDA boundary is a line and the QDA boundary curves.
 2. Why logistic regression is "more general" than LDA but not necessarily better.
 3. Why 95% accuracy can mean a completely useless classifier.
+
+```youtube
+url: https://www.youtube.com/watch?v=oid6SvXy8Kw
+title: Lecture 11 recording: Classification
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=xBCpwQt8A5w
+title: Lecture 12 recording: Logistic Regression, Classifier Accuracy
+```
 
 ## Three ways to build a classifier
 
@@ -196,16 +206,6 @@ On this site:
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=oid6SvXy8Kw
-title: Lecture 11 recording: Classification
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=xBCpwQt8A5w
-title: Lecture 12 recording: Logistic Regression, Classifier Accuracy
-```
 
 Original videos: [Lecture 11 recording: Classification](https://www.youtube.com/watch?v=oid6SvXy8Kw)、[Lecture 12 recording: Logistic Regression, Classifier Accuracy](https://www.youtube.com/watch?v=xBCpwQt8A5w)
 

@@ -19,13 +19,18 @@ series:
   order: 18
 ---
 
-> 🌏 [中文版](/posts/tech/2026-08-30-mit-67960-l13-representation-theory)
+> :globe: [中文版](/posts/tech/2026-08-30-mit-67960-l13-representation-theory)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 > **Source version**: based on **MIT 6.7960 Fall 2024 OCW**. Videos, slides, and assignments are public at [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/). This lecture is taught by **Jeremy Bernstein**; optional readings include *Kernel Methods for Deep Learning* and *Neural Networks as Gaussian Processes*.
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=-eC0-5mXHQg
+title: MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory
+```
 
 ## Inductive bias: the architecture "makes assumptions for you"
 
@@ -99,11 +104,6 @@ Next lecture (L14) turns to generative models: from density / energy models to G
 
 ## Course video sources
 Rechecked against the live MIT OCW Fall 2024 gallery on 2026-10-10: the lecture number matches and the video is public and embeddable. Lecture numbering and topics follow OCW.
-
-```youtube
-url: https://www.youtube.com/watch?v=-eC0-5mXHQg
-title: MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory
-```
 
 Original videos: [MIT 6.7960 Fall 2024 — Lec 13. Representation Learning: Theory](https://www.youtube.com/watch?v=-eC0-5mXHQg)
 

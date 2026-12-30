@@ -1,24 +1,26 @@
 ---
 title: "Let a Model Judge, Then Guardrail the Agent | Stanford CS329Z Week 8"
 date: 2026-09-10
-updated: 2026-10-23
+updated: 2026-12-07
 category: ai
 type: deep-dive
 tags: [cs329z, ai-course, stanford, ai-agent, dspy, rag]
 lang: en
 series:
   name: "Reading Stanford CS329Z"
-  order: 9
-tldr: "Week 8 builds model judges with MT-Bench and Anthropic's eval guide on Monday, then faces production leakage with PrivacyLens and four guardrails on Wednesday. The paper video is due Friday, and this week's deliverable is one working judge score plus one permission check."
+  order: 29
+tldr: "Week 8 first builds model judges with MT-Bench and Anthropic's eval guide, then faces production leakage with PrivacyLens and four guardrails. The paper video is due Friday, and this week's deliverable is one working judge score plus one permission check."
 description: "A guided reading of Stanford CS329Z Week 8: three grader types, pairwise and pointwise judge shapes, judge bias and calibration, plus the action-time leakage PrivacyLens exposes and four guardrails — prompt injection, red-teaming, sandboxing, and permission."
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety)
+> :globe: [中文版](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety)
 
-**Video status: Recordings require sign-in or course authorization.** [Source details](#course-video-sources)
+**Video status: Videos included.** [Source details](#course-video-sources). Both of this week's recordings are now published by Stanford Online: LLM-as-a-Judge runs about 80 minutes (YouTube Lecture 13) and Agent Safety about 77 minutes (YouTube Lecture 14). The YouTube numbers do not count guest sessions, so they differ from this series' numbering, but they are the recordings for the two lectures this post covers. This post follows the official schedule and assigned readings; sections have no timestamp links, so use the recordings' chapter lists if you want to hear how a part was presented.
 
-Week 8 is judges week plus safety week. Monday (11/9) covers LLM-as-a-Judge and eval infrastructure. Wednesday (11/11) covers Agent Safety and Guardrails. The paper video is due Friday, and quarter projects enter final rehearsal.
+This weekly guide follows the weekly schedule as it stood when written; the schedule later changed (an [Andrew Ng fireside chat](/posts/ai/2026-09-10-stanford-cs329z-lecture-14-andrew-ng-fireside-en) was added on Nov 9, a [SWE-bench guest lecture](/posts/ai/2026-09-10-stanford-cs329z-lecture-16-swe-bench-guest-en) on Nov 16, and Thanksgiving week had no class), so see the per-lecture guides for current dates and recording status: [Lecture 15, LLM-as-Judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en) and [Lecture 17, Agent Safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en).
+
+Week 8 is judges week plus safety week. LLM-as-a-Judge and eval infrastructure fall on Wednesday 11/11, and Agent Safety and Guardrails on Wednesday 11/18. The paper video is due Friday, and quarter projects enter final rehearsal.
 
 Open-ended answers have no answer key, and that is the week's starting point. Classic multiple-choice benchmarks measure right versus wrong, like [MMLU](https://arxiv.org/abs/2006.03341). Two answers can both be correct while only one is actually useful, and that gap is invisible to classic benchmarks.
 
@@ -26,9 +28,20 @@ Human grading is the gold standard, at gold-standard prices and speed. Every pro
 
 The sections below cover all six main readings and four additional readings separately. Evaluation moves from grader selection to judge bias, metric generation, and feedback induction. Safety moves from PrivacyLens information flows to adaptive attacks, dataset release, action guidance, and deployment decisions.
 
+
+```youtube
+url: https://www.youtube.com/watch?v=J61-q-mk9y0
+title: LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=svGRZtwuUs4
+title: AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang
+```
+
 ## Separate quality judgments from action permissions
 
-The week's two threads have different responsibilities: judges assess quality, while safety mechanisms constrain actions. The [official schedule](https://cs329z.stanford.edu/) places judges and infrastructure on November 9 and safety on November 11. As of October 23, 2026, neither has public slide links. This is preparation from assigned readings. A fluent customer-support response can still send internal complaint data outside the organization; an aggregate score should not hide that difference.
+The week's two threads have different responsibilities: judges assess quality, while safety mechanisms constrain actions. The [official schedule](https://cs329z.stanford.edu/) places judges and infrastructure on November 11 and safety on November 18. As of October 23, 2026, neither has public slide links. This is preparation from assigned readings. A fluent customer-support response can still send internal complaint data outside the organization; an aggregate score should not hide that difference.
 
 ### Match each requirement to observable evidence
 
@@ -562,12 +575,18 @@ Write release conditions for one high-risk feature: the dangerous scenario, requ
 
 ## This week's course material
 
-- Mon 11/9 LLM-as-Judge & Evaluation Infrastructure: anchor readings Demystifying Evals, MT-Bench, and AutoMetrics, plus [Zhu et al., AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn); all are covered above.
-- Wed 11/11 Agent Safety & Guardrails: anchor readings PrivacyLens, Zhang & Yang, and Li, plus [Wen et al., Contextualized Privacy Defense](https://arxiv.org/abs/2603.02983), [OpenAI's prompt-injection threat model](https://openai.com/index/prompt-injections/), and [Anthropic's RSP v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy); all are covered above.
+- Wed 11/11 LLM-as-Judge & Evaluation Infrastructure: anchor readings Demystifying Evals, MT-Bench, and AutoMetrics, plus [Zhu et al., AutoLibra](https://openreview.net/forum?id=4BjGVZ7Bxn); all are covered above.
+- Wed 11/18 Agent Safety & Guardrails: anchor readings PrivacyLens, Zhang & Yang, and Li, plus [Wen et al., Contextualized Privacy Defense](https://arxiv.org/abs/2603.02983), [OpenAI's prompt-injection threat model](https://openai.com/index/prompt-injections/), and [Anthropic's RSP v1](https://www.anthropic.com/news/anthropics-responsible-scaling-policy); all are covered above.
 - Course schedule: [CS329Z site](https://cs329z.stanford.edu/)
 
 ## Update log
 
+- 2026-12-07: Both of this week's recordings (Lecture 15 LLM-as-Judge and Lecture 17 Agent Safety) are now published by Stanford Online, so the status is now Videos included, both players are embedded in the introduction, and the video-source section is rewritten; this weekly post's URL no longer redirects to a per-lecture guide. The post still follows the official schedule and assigned readings and was not checked against the recordings' captions.
+
+
+- 2026-12-01: Linked the Nov 9 and Nov 16 guest sessions mentioned at the top to their guides.
+- 2026-12-01: The course site added two guest sessions on Nov 9 and Nov 16 and later lectures moved back: corrected this post's lecture dates and added a pointer at the top to the per-lecture guides with the current dates.
+- 2026-11-28: Rechecked the video sources live. Stanford Online is publishing this course's recordings, but the lectures in this post are not up yet; the status is unchanged and only the check date was updated.
 - 2026-10-23: Expanded all ten readings with distinct background, editorial judgments, mechanisms, and exercises; checked the full AutoMetrics pipeline and AutoLibra redundancy definition.
 
 - 2026-10-23: Rebuilt the guide around source status, mechanisms, a worked scenario, and answer criteria; separated detailed assigned readings from lecture preparation.
@@ -579,16 +598,16 @@ Write release conditions for one high-risk feature: the dangerous scenario, requ
 - 2026-09-12: Added substantive guides to AutoLibra, CDI, prompt injection, and RSP, including the historical-version boundary for RSP.
 - 2026-10-10: Rechecked video status. The official Logistics page says recordings require logging into the course Canvas, opening the entry confirmed the sign-in wall, and no public recording was found; the status is now sign-in required.
 
+- 2026-11-09: Rechecked video status. The official Logistics page still says recordings are available only through the course Canvas, and the Canvas entry still redirects to the Stanford login page; no public recording of this course was found, so the status is unchanged.
+
 ## Course video sources
 
-The Lecture Recordings section of the official Logistics page (read live on 2026-10-10) says recordings are available only by logging into the course Canvas site. I opened the course Canvas entry (canvas.stanford.edu/courses/233286) and was redirected to the Stanford login page, confirming the sign-in wall. Neither the course site nor a web search turned up a public YouTube or OCW recording, so there is nothing to embed.
-
-Course and recording entries:
-
-- [Official course / lecture source](https://cs329z.stanford.edu/)
-- [Official Logistics page (Lecture Recordings section)](https://cs329z.stanford.edu/logistics.html)
-
-Checked: 2026-10-10.
+- Recording 1: [LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang](https://www.youtube.com/watch?v=J61-q-mk9y0) (Stanford Online channel, published 2026-11-28, about 80 minutes; this series' Lecture 15. The Nov 11 row of the official schedule links to this video.)
+- Recording 2: [AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang](https://www.youtube.com/watch?v=svGRZtwuUs4) (Stanford Online channel, published 2026-12-01, about 77 minutes; this series' Lecture 17. The Nov 18 row of the official schedule links to this video.)
+- The YouTube titles do not count guest sessions, so their lecture numbers differ from this series'.
+- [Full course playlist](https://www.youtube.com/playlist?list=PLPRcF5HR02_U), [official course / lecture source](https://cs329z.stanford.edu/)
+- This post follows the official schedule and assigned readings; it was not checked against the recordings' captions.
+- Checked: 2026-12-07.
 
 ## References
 

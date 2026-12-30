@@ -22,7 +22,7 @@ glossary:
     context: "Slides 55–56 illustrate it with a model that predicts 'the' where the answer is 'a'."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-transformers)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-transformers)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -31,6 +31,16 @@ glossary:
 The official material for this lecture is [W3_Transformers.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W3_Transformers.pdf) (65 slides), and the recordings are [Week 4 Thu.](https://www.youtube.com/live/tr5QyN5TswM) and [Week 5 Tue.](https://www.youtube.com/live/Dpswwk6UMCc) (the latter was originally attached to the sub-word lecture; reading its captions showed it covers the second half of this deck) (lectures are in Mandarin; slides are mostly English). The file name says W3, but it sits in the W4 row of the [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md), next to that Tuesday's PyTorch tutorial. The week number is left over from an older numbering, so this guide goes by the slides and recording actually attached to the row. The row's Topics column says "Basic machine learning for text"; that is a syllabus template that does not match the slides, and this guide does not cite it.
 
 The slides have six parts: issues with RNNs, attention as a solution, self-attention, the Transformer encoder-decoder, the Transformer's achievements, and Transformer variants. This guide follows that order in five layers: scenario, intuition, mechanism, back to the model, going deeper.
+
+```youtube
+url: https://www.youtube.com/watch?v=tr5QyN5TswM
+title: Week 4 Thu.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=Dpswwk6UMCc
+title: Week 5 Tue.
+```
 
 ## Scenario: John lives in New York, but the RNN forgot John
 
@@ -179,16 +189,6 @@ The last slide shows a training-cost chart from the [Stanford AI Index Report 20
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: the YouTube videos are public and embeddable. After reading the captions, Week 4 Thu. covers the first half (RNNs and attention up to the start of self-attention) and Week 5 Tue. covers the second half. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=tr5QyN5TswM
-title: Week 4 Thu.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=Dpswwk6UMCc
-title: Week 5 Tue.
-```
 
 Original videos: [Week 4 Thu.](https://www.youtube.com/watch?v=tr5QyN5TswM)、[Week 5 Tue.](https://www.youtube.com/watch?v=Dpswwk6UMCc)
 

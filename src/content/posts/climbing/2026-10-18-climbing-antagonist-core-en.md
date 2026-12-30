@@ -22,7 +22,7 @@ glossary:
     context: "All three circuits in Hooper's Beta's weekly routine start with external rotation or scapular retraction."
 ---
 
-> 🌏 [中文版](/posts/climbing/2026-10-18-climbing-antagonist-core)
+> :globe: [中文版](/posts/climbing/2026-10-18-climbing-antagonist-core)
 
 After a year of climbing, your back and forearms have filled out and you can do a few more pull-ups. But lately, after bouldering, the front of your shoulder feels tight and the inside of your elbow aches now and then. A friend says: "You only pull, you never push. You're imbalanced."
 
@@ -39,6 +39,14 @@ Antagonists work in the opposite direction. For climbers there are three main gr
 - **Pushing muscles**: pecs and triceps. [Lattice's upper-body article](https://ukclimbing.com/articles/series/lattice_home_training/training_the_upper_body_at_home+tom_randall_qa-12784) notes that the triceps are an important antagonist to the biceps, and that the pecs, besides pushing, internally rotate the shoulder, which you use in cross-throughs and twisting moves.
 - **Finger extensors**: the forearm muscles that open your fingers, opposite to the flexors that grip.
 - **Shoulder stabilisers**: the trapezius and rhomboids that position the shoulder blade, and the rotator cuff muscles that externally rotate. Lattice says these don't move through a large range, but they decide where your shoulder joint and arm sit while you climb.
+
+```body
+title: Where antagonist training works
+desc: Front and back body map: chest, triceps, forearm, trapezius and shoulder joint are marked as working.
+view: both
+work: chest, triceps, forearm, trapezius, shoulder
+caption: The pushing pecs and triceps, the forearm muscles that open the fingers, the trapezius that steadies the shoulder blade, and the rotator cuff that externally rotates. The map does not split the forearm into flexors and extensors; here it means the extensors.
+```
 
 [Eric Hörst's free tiered programs](https://trainingforclimbing.com/training-programs/) list "stabilizer and antagonist-muscle strength" among the priorities for beginners (under a year of climbing), adding rotator cuff strength at the intermediate level.
 
@@ -184,4 +192,5 @@ However well you train, your body can't repair without enough food and sleep. Th
 
 ## Update Log
 
+- 2026-11-29: Added a body map in "What is an antagonist" showing the three antagonist groups
 - 2026-10-18: The Climbing Injuries and First Aid series is now published; replaced "in progress" mentions with links.

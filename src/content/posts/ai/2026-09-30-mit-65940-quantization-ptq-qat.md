@@ -26,7 +26,7 @@ glossary:
     context: "QAT 能運作的關鍵技巧。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-quantization-ptq-qat-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-quantization-ptq-qat-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -37,6 +37,11 @@ glossary:
 **官方材料**：[Lec06-Quantization-II.pdf](https://www.dropbox.com/scl/fi/qt970xoje5d1btek4a8cl/Lec06-Quantization-II.pdf?rlkey=lalxz5ed2hez0olwu4e4gokbj&dl=0)（82 頁，以下頁碼皆指這份 PDF）、[第 6 講錄影](https://youtu.be/wrcgWm_nUeE)。存取等級 **A3**：投影片與錄影公開，練習題在 [Lab 2](/posts/ai/2026-09-30-mit-65940-lab2-quantization)。以下內容以投影片為準，2026-09-30 核對。
 
 **Fall 2026 對照**：Fall 2026 的[第 6 講投影片](https://www.dropbox.com/scl/fi/4zry0dea0hrykoa2aoqp0/Lec06-Quantization-II.pdf?rlkey=cb7gol6t8jcrb8kyyxpxwjzfb&dl=0)（80 頁）與[錄影](https://www.youtube.com/watch?v=_sHTMuOQY5A)已經上線。Lecture Plan 五項一字不差。逐頁比對只少了兩頁：一頁重複的線性量化回顧，以及 HAQ 在 edge／cloud 硬體上的位元分配圖（F24 第 80 頁）。
+
+```youtube
+url: https://www.youtube.com/watch?v=wrcgWm_nUeE
+title: EfficientML.ai Lecture 6 - Quantization Part II (MIT 6.5940, Fall 2024)
+```
 
 ## 上一講留下的問題
 
@@ -222,11 +227,6 @@ g_W = ∂L/∂W = ∂L/∂Q(W)
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=wrcgWm_nUeE
-title: EfficientML.ai Lecture 6 - Quantization Part II (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 6 - Quantization Part II (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=wrcgWm_nUeE)
 

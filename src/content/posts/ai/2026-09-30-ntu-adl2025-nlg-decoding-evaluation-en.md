@@ -24,7 +24,7 @@ glossary:
     context: "Slide 9 of the NLG Evaluation deck stresses that it evaluates the generative model itself, not any single output."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-adl2025-nlg-decoding-evaluation)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-adl2025-nlg-decoding-evaluation)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -41,6 +41,16 @@ The earlier lectures taught a model to learn a distribution over the next word. 
 There is no homework attached to this lecture. The series-wide [access grade](/posts/ai/2026-09-30-ntu-adl2025-course-overview-en) is A2, and this lecture has no gaps of its own: slides and videos are all public. The TA session from the same week, LLM Inference & Evaluation, is covered in the series' [TA sessions post](/posts/ai/2026-09-30-ntu-adl2025-ta-recitations-en).
 
 After this lecture you should be able to do four things: describe the gap that teacher forcing creates and why it is not serious for LLMs; pick words for a small example with greedy, beam search, top-k, and nucleus sampling; say what temperature changes and what it does not; and tell output-level metrics such as BLEU and ROUGE from the model-level metric perplexity, computing each once by hand. Examples marked "made up for this post" are not from the lecture.
+
+```youtube
+url: https://www.youtube.com/watch?v=1d9WhPS6gv8
+title: ADL 9.1: Natural Language Generation (YouTube, in Mandarin)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=agHrC93u7w8
+title: ADL 9.2: Decoding Algorithms (YouTube, in Mandarin)
+```
 
 ## From language models to conditional LMs
 
@@ -278,16 +288,6 @@ Next: [Bias, Safety, Hallucination, and Alignment + Final Project](/posts/ai/202
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official course page and official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=1d9WhPS6gv8
-title: ADL 9.1: Natural Language Generation (YouTube, in Mandarin)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=agHrC93u7w8
-title: ADL 9.2: Decoding Algorithms (YouTube, in Mandarin)
-```
 
 Original videos: [ADL 9.1: Natural Language Generation (YouTube, in Mandarin)](https://www.youtube.com/watch?v=1d9WhPS6gv8), [ADL 9.2: Decoding Algorithms (YouTube, in Mandarin)](https://www.youtube.com/watch?v=agHrC93u7w8), [ADL 9.3: Generation Control (YouTube, in Mandarin)](https://www.youtube.com/watch?v=Jxg6MLpgKPM), [ADL 9.4: NLG Evaluation (YouTube, in Mandarin)](https://www.youtube.com/watch?v=gAsEAga1icM), [ADL 9.5: RL for NLG (YouTube, in Mandarin)](https://www.youtube.com/watch?v=Ly67whCaS4M)
 

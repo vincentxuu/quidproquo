@@ -30,7 +30,7 @@ glossary:
     context: "The main metric on reasoning benchmarks; k=1 looks at a single generation."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cme295-llm-reasoning)
+> :globe: [中文版](/posts/ai/2026-09-29-cme295-llm-reasoning)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -39,6 +39,11 @@ This post covers Lecture 6 of the 2025 edition of Stanford [CME295](/posts/ai/20
 The slides draw the boundary of "reasoning" with two questions. "What is the course code of Stanford's Transformers & LLMs class?" is not reasoning: you either remember it or you don't. "The bear was born in 2020. How old is this bear now?" is, because you have to work out what year it is and then subtract. The slides' tentative definition is one line: reasoning = ability to solve a problem.
 
 The previous lecture ([Lecture 5: preference tuning](/posts/ai/2026-09-29-cme295-preference-tuning-en)) used [PPO](https://arxiv.org/abs/1707.06347) to make models say what people want to hear. This one asks whether the same RL toolkit can teach a model to think before it answers.
+
+```youtube
+url: https://www.youtube.com/watch?v=k5Fh-UgTuCo
+title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning
+```
 
 ## Step 1: write the reasoning, then the answer
 
@@ -257,11 +262,6 @@ These are paraphrased from Part II, "LLM reasoning," of the [2025 final exam](ht
 ## Course video sources
 
 The videos below come from Stanford Online’s official CME295 Autumn 2025 playlist; on 2026-10-10 the lecture title and video ID were checked live against the playlist and match.
-
-```youtube
-url: https://www.youtube.com/watch?v=k5Fh-UgTuCo
-title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning
-```
 
 Original videos: [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning](https://www.youtube.com/watch?v=k5Fh-UgTuCo)
 

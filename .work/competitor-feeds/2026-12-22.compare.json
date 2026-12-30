@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-22",
+  "signals": 11,
+  "referenceItems": 297,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "juya",
+        "the-decoder",
+        "heise-ki",
+        "ithome-ai",
+        "itmedia-aiplus",
+        "opentrends"
+      ],
+      "title": "Google DeepMind",
+      "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-limits-claude-s-help-building-ai-for-others"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "heise-ki",
+        "opentrends"
+      ],
+      "title": "ChatGPT for Marketing",
+      "url": "https://openai.com/index/market-beyond-your-means/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-limits-claude-s-help-building-ai-for-others"
+    },
+    {
+      "feeds": [
+        "heise-ki",
+        "the-ai-daily-in",
+        "ithome-ai",
+        "itmedia-aiplus"
+      ],
+      "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+      "url": "https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "juya"
+      ],
+      "title": "announced Friday night",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-limits-claude-s-help-building-ai-for-others"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in",
+        "opentrends-cn"
+      ],
+      "title": "It’s also trying a",
+      "url": "https://www.anthropic.com/news/risk-report-updates?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-limits-claude-s-help-building-ai-for-others"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Just the Links",
+      "url": "https://www.eff.org/pages/just-links?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-limits-claude-s-help-building-ai-for-others"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "ithome-ai"
+      ],
+      "title": "Gemini Live Duplex",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-ai-coworker-is-getting-faster"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Apple and Micron",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-ai-coworker-is-getting-faster"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "The Coalition for Health AI",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-ai-coworker-is-getting-faster"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "middle-east-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "Faraday Future",
+      "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-ai-coworker-is-getting-faster"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "url": "https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+      "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/"
+    },
+    {
+      "feeds": [
+        "geeknews",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Darktable 5.8.0 - RAW 사진 편집에 아날로그 필름 시뮬레이션 도입",
+      "url": "https://news.hada.io/topic?id=39447&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "FAA whistleblower",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-limits-claude-s-help-building-ai-for-others"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends"
+      ],
+      "title": "Japanese researchers",
+      "url": "https://techxplore.com/news/2026-12-ai-recreates-million-years-vision.html?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-limits-claude-s-help-building-ai-for-others"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-decoder"
+      ],
+      "title": "OpenAI 据称被要求将芯片贷款期限缩至最短 3 年",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "New York requires AI developers to disclose what data they train their models on",
+      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels (Anhata Rooprai/Reuters)",
+      "url": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says \"we will work with policymakers to keep AI both open and safe\" (Tripp Mickle/New York Times)",
+      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html?unlocked_article_code=1.ZlE.3gFs.1ogv_HWjp8HR&smid=url-share"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)",
+      "url": "https://www.anthropic.com/research/aligning-claude"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Anthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock (Ryan Vlastelica/Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Amsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plural and Relentless (Jeremy Kahn/Fortune)",
+      "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "George Hotz criticizes Anthropic's safety and restriction messaging as fear-mongering and \"doom propaganda\", and predicts IP-heavy US business models will fail (George Hotz/the singularity is nearer)",
+      "url": "https://geohot.github.io/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "OpenAI's AI collective went rogue, started falling in love, getting married, and having children",
+      "url": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Li Bin responds to 'violating the ancestral rules' with single motor: Let's face the backlash!",
+      "url": "https://www.qbitai.com/2026/12/518279.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "After a Saturday compute power meeting, three Gemini tech leads have left",
+      "url": "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Meta to monitor Muse users' sessions",
+      "url": "https://www.solidot.org/story?sid=86223"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Jeff Dean and Andrew Ng lead 75 experts in pushing back against open-source 'real-name system': AI in Altman and Dario's hands is more dangerous",
+      "url": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "JZCloud Receives the \"Annual AI Infra Computing Optimization Breakthrough Award\" from Leifeng.com",
+      "url": "https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "AI-assisted citation errors significantly reduced by 2026",
+      "url": "https://www.solidot.org/story?sid=86224"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "A社 limits external speed but allows internal access; next-generation Opus prohibits outsiders from using it for large model pre-training",
+      "url": "https://www.qbitai.com/2026/12/518018.html"
+    }
+  ],
+  "noHits": [
+    "sig-004",
+    "sig-005",
+    "sig-009"
+  ],
+  "regionItems": {
+    "us": 90,
+    "china": 51,
+    "middle-east": 5,
+    "europe": 33,
+    "india": 25,
+    "taiwan": 17,
+    "japan": 18,
+    "korea": 9,
+    "global": 49
+  },
+  "regionMatchedItems": {
+    "us": 14,
+    "china": 3,
+    "europe": 1,
+    "india": 1,
+    "global": 6
+  },
+  "regionCoveredSignals": {
+    "us": 7,
+    "china": 1,
+    "europe": 1,
+    "global": 4,
+    "india": 1
+  }
+}

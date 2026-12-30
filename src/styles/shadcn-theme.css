@@ -1,0 +1,37 @@
+/* shadcn/ui 語意名 → tokens.css，全站唯一一份（Chat 與後台共用）。
+   shadcn 元件與 Tailwind utility（bg-primary、text-muted-foreground…）只透過這裡取色；
+   值一律在 tokens.css，深色由 [data-theme="dark"] 覆寫 tokens.css 自動切換，這裡不寫任何字面色。
+   由 src/styles/chat.css（前台 Chat）與 src/styles/globals.css（後台）各自 @import。 */
+
+/* 按鈕等元件外觀 recipe（React buttonVariants 輸出的 class 定義在這裡） */
+@import "./ui-recipes.css";
+
+/* 深色由 [data-theme] 切換（全站同一份偏好）；沒這行 dark: 會改吃系統設定，跟 token 對不上 */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-background: var(--bg-page);
+  --color-foreground: var(--text-primary);
+  --color-primary: var(--brand-700);
+  --color-primary-foreground: var(--text-on-solid);
+  --color-secondary: var(--bg-subtle);
+  --color-secondary-foreground: var(--text-primary);
+  --color-accent: var(--bg-muted);
+  --color-accent-foreground: var(--text-primary);
+  --color-muted: var(--bg-subtle);
+  --color-muted-foreground: var(--text-secondary);
+  --color-destructive: var(--danger);
+  --color-border: var(--border);
+  --color-input: var(--border-strong);
+  --color-ring: var(--brand-500);
+  --color-popover: var(--bg-card);
+  --color-popover-foreground: var(--text-primary);
+  --color-card: var(--bg-card);
+  --color-card-foreground: var(--text-primary);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --radius-sm: var(--corner-sm);
+  --radius-md: var(--corner-md);
+  --radius-lg: var(--corner-md);
+  --radius-xl: var(--corner-lg);
+}

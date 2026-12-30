@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Obsidian MCP 伺服器三連漏洞——任意 vault 讀寫與 DNS rebinding 繞過"
 date: 2026-10-13
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection, privilege-escalation]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 52
 ---
 
-> 🌏 [English version](/posts/daily/2026-10-13-security-obsidian-tc-mcp-vault-auth-bypass-en)
+> :globe: [English version](/posts/daily/2026-10-13-security-obsidian-tc-mcp-vault-auth-bypass-en)
 
 ## 事件概述
 

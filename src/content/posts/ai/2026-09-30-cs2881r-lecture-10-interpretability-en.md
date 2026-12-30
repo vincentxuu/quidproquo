@@ -32,7 +32,7 @@ glossary:
     context: "Bowen Baker used this definition in L10 to separate two failures: the information is not in the CoT, or it is there but the monitor cannot read it."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-cs2881r-lecture-10-interpretability)
+> :globe: [中文版](/posts/ai/2026-09-30-cs2881r-lecture-10-interpretability)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -48,6 +48,11 @@ L10 answered along two paths. One reads the reasoning the model writes out, its 
 | Leo Gao | OpenAI | panel (from about 1:46) | SAEs and where interpretability fits |
 
 The course site lists four subtopics for the lecture: Activations, Sparse Auto Encoders (SAE), Black box models, and Chain of thought. This post covers all four, in the order the speakers actually used. Bowen said at the start that they would go "in reverse order of the stack": first the CoT, which is closer to an internal monologue, then activations, which are closer to signals in the brain.
+
+```youtube
+url: https://www.youtube.com/watch?v=79otWC2FQlE
+title: AI Safety (CS 2881) Lecture 10: Mechanistic Intepretability
+```
 
 ## Opening: being able to read a brain does not mean it cannot fool you
 
@@ -241,11 +246,6 @@ Some student questions worth noting:
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=79otWC2FQlE
-title: AI Safety (CS 2881) Lecture 10: Mechanistic Intepretability
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 10: Mechanistic Intepretability](https://www.youtube.com/watch?v=79otWC2FQlE)
 

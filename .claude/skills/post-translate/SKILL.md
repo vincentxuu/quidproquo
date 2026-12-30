@@ -1,6 +1,6 @@
 ---
 name: post-translate
-description: "Translate an existing zh-TW post under a category directory in src/content/posts/ into an English version, write it to the same category folder with `lang: en`, and link the two posts to each other. Use when user says 翻成英文 / 翻成 en / translate post / 出個英文版 and references an existing zh-TW post by URL, slug, filename, or title keyword. Skip when the source post is already `lang: en`."
+description: Translate an existing zh-TW post in src/content/posts/ into English, saved in the same category folder with lang en, and cross-link the two posts. Use when user says 翻成英文 / 翻成 en / translate post / 出個英文版 and references an existing zh-TW post. Skip when the source post is already English.
 ---
 
 # post-translate skill
@@ -95,12 +95,12 @@ cp src/content/posts/<category>/YYYY-MM-DD-<zh-slug>.md \
 
 zh-TW 版（原文）開頭加：
 ```markdown
-> 🌏 [English version](/posts/<category>/<en-slug>)
+> :globe: [English version](/posts/<category>/<en-slug>)
 ```
 
 en 版開頭加：
 ```markdown
-> 🌏 [中文版](/posts/<category>/<zh-slug>)
+> :globe: [中文版](/posts/<category>/<zh-slug>)
 ```
 
 實際 URL 結構先看 `src/pages/posts/[...slug].astro` 與 `src/pages/en/` 的路由怎麼吃 slug，**不要瞎猜**。

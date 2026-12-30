@@ -22,13 +22,18 @@ series:
   order: 28
 ---
 
-> 🌏 [English version](/posts/tech/2026-10-13-mit-67960-l24-inference-methods-en)
+> :globe: [English version](/posts/tech/2026-10-13-mit-67960-l24-inference-methods-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**（對應 OCW Lec 24 Inference Methods for Deep Learning，Phillip Isola 主講）。本文依 OCW 官方逐字稿與投影片整理；逐字稿沒有時間戳，引用以段落內容定位。這是 2024 年秋季新增的一堂，講者說明關於 o1 的部分是他的推測。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=mbgFTqKxR7A
+title: MIT 6.7960 Fall 2024 — Lec 24. Inference Methods for Deep Learning
+```
 
 ## 這一堂要回答的問題
 
@@ -263,11 +268,6 @@ AlphaGo 就是這樣：樹搜尋找出最好的走法，再蒸餾成一個不必
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=mbgFTqKxR7A
-title: MIT 6.7960 Fall 2024 — Lec 24. Inference Methods for Deep Learning
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 24. Inference Methods for Deep Learning](https://www.youtube.com/watch?v=mbgFTqKxR7A)
 

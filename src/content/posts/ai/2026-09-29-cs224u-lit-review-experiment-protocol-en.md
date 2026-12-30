@@ -13,13 +13,23 @@ description: "A step-by-step guide to the first two final-project deliverables i
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cs224u-lit-review-experiment-protocol)
+> :globe: [中文版](/posts/ai/2026-09-29-cs224u-lit-review-experiment-protocol)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This post is based on the Spring 2023 edition of CS224U.** It is part 15 of the [Reading Stanford CS224U](/posts/ai/2026-08-21-stanford-cs224u-natural-language-understanding-en) series. The previous part, [Methods and Metrics II](/posts/ai/2026-09-29-cs224u-datasets-model-evaluation-en), covered baselines, splits, and statistical comparison. This part puts that methodology into the two documents the final project actually asks you to submit.
 
 The CS224U final project is half the grade, in three deliverables: a literature review, an experiment protocol, and a final paper. The series overview's [final-project section](/posts/ai/2026-08-21-stanford-cs224u-natural-language-understanding-en) already covers the grading axes: results don't count, but metric choice, methodological strength, and honesty about limits do. This post doesn't repeat them. It does one thing: **it breaks the first two deliverables into steps you can follow.** The final paper gets the [next part](/posts/ai/2026-09-29-cs224u-presenting-research-en).
+
+```youtube
+url: https://www.youtube.com/watch?v=Bc-2yPz8cGA
+title: Stanford XCS224U: Natural Language Understanding I Lit Review Overview I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=myAuZuXXPcI
+title: Stanford XCS224U: Natural Language Understanding I Experiment Protocol Overview I Spring 2023
+```
 
 ## What both deliverables are for
 
@@ -158,16 +168,6 @@ Once those two are filled in, Data and Metrics usually follow.
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=Bc-2yPz8cGA
-title: Stanford XCS224U: Natural Language Understanding I Lit Review Overview I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=myAuZuXXPcI
-title: Stanford XCS224U: Natural Language Understanding I Experiment Protocol Overview I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: Natural Language Understanding I Lit Review Overview I Spring 2023](https://www.youtube.com/watch?v=Bc-2yPz8cGA), [Stanford XCS224U: Natural Language Understanding I Experiment Protocol Overview I Spring 2023](https://www.youtube.com/watch?v=myAuZuXXPcI)
 

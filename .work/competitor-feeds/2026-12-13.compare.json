@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-13",
+  "signals": 13,
+  "referenceItems": 313,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "tldr-ai",
+        "the-decoder",
+        "the-ai-daily-in",
+        "itmedia-aiplus",
+        "ithome-ai",
+        "opentrends"
+      ],
+      "title": "Google AI Ultra",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-decoder",
+        "the-ai-daily-in",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "first).",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "DeepMind's AlphaFold Kinome",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "opentrends"
+      ],
+      "title": "TIME's profile of Dario Amodei",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "raised a $20M seed",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Dana-Farber's system",
+      "url": "https://www.dana-farber.org/newsroom/news-releases/2026/ai-generated-patient-neighborhoods-could-guide-treatment-insights-for-cancer?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya"
+      ],
+      "title": "acquired robotics startup mimic",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "traced some unwanted AI behavior to pretraining data",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "raised $100M at a $1.35B valuation",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-meta-aim-ai-at-disease"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "OpenAI 披露 GPT-6.2 Astra 冷冻电镜分析结果",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
+      "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
+      "url": "https://www.nature.com/articles/d41586-026-04061-4"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)",
+      "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    },
+    {
+      "feeds": [
+        "latent-ainews",
+        "geeknews"
+      ],
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Most of proposed data center projects in Texas have not found customers",
+      "url": "https://www.solidot.org/story?sid=86153"
+    }
+  ],
+  "noHits": [
+    "sig-001",
+    "sig-004",
+    "sig-005",
+    "sig-006",
+    "sig-007",
+    "sig-008",
+    "sig-009",
+    "sig-010",
+    "sig-011",
+    "sig-012"
+  ],
+  "regionItems": {
+    "us": 53,
+    "china": 90,
+    "middle-east": 4,
+    "europe": 27,
+    "india": 53,
+    "africa": 1,
+    "japan": 17,
+    "korea": 12,
+    "taiwan": 21,
+    "global": 35
+  },
+  "regionMatchedItems": {
+    "us": 9,
+    "china": 3,
+    "europe": 4,
+    "india": 2,
+    "japan": 1,
+    "korea": 1,
+    "global": 2
+  },
+  "regionCoveredSignals": {
+    "india": 1,
+    "us": 1,
+    "europe": 1,
+    "global": 1
+  }
+}

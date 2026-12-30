@@ -22,7 +22,7 @@ glossary:
     context: "本講把它和「惡意使用者」分開：這裡使用者是無辜的，攻擊者是內容的提供者。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-10-cmu-11768-lecture-13-agent-safety-en)
+> :globe: [English version](/posts/ai/2026-10-10-cmu-11768-lecture-13-agent-safety-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -31,6 +31,11 @@ glossary:
 [CMU 11-768 AI Agents](https://www.cmu-agents.com/) 的第 13 講是安全模組的第一堂，副標題是「限制 agent 能存取什麼、能做什麼」。官方課表原本寫的講題是 Sandboxing & Credential Management，現在改成 Agent Safety；內容也確實更寬，除了沙盒與憑證，還包括 red teaming、監控和安全評測。可觀測性與監控會在 10/22 另有一堂（Eric Wallace 主講），所以這講的監控只是入門。
 
 這篇要回答的問題是：**你要讓 agent 碰真實系統，最少需要做哪幾件事，才不會在第一個事故裡學到教訓？**
+
+```youtube
+url: https://www.youtube.com/watch?v=Mbonnq-PUGM
+title: CMU AI Agents 2026: 13. Agentic Safety
+```
 
 ## 五個事件：出事長什麼樣子
 
@@ -187,11 +192,6 @@ agent 可能在做了不安全的動作之後，仍交出一個看起來有用�
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 13 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，標題與講次對應本課程。本篇內文依投影片撰寫，尚未依錄影內容核對或補充。
-
-```youtube
-url: https://www.youtube.com/watch?v=Mbonnq-PUGM
-title: CMU AI Agents 2026: 13. Agentic Safety
-```
 
 原始影片：[CMU AI Agents 2026: 13. Agentic Safety](https://www.youtube.com/watch?v=Mbonnq-PUGM)
 

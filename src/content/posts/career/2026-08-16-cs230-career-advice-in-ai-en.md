@@ -13,7 +13,7 @@ description: "A full read-through of Stanford CS230 (Autumn 2025) Lecture 9: And
 draft: false
 ---
 
-> 🌏 [中文版](/posts/career/2026-08-16-cs230-career-advice-in-ai)
+> :globe: [中文版](/posts/career/2026-08-16-cs230-career-advice-in-ai)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -27,6 +27,11 @@ This post covers **[Lecture 9: Career Advice in AI](https://www.youtube.com/watc
 **Time anchor**: **Gemini 3 launched** the morning of this class, and Ng says live, "it came out this morning, I haven't had a chance to play with it yet."
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=AuZoDsNmG_s
+title: Stanford CS230 | Autumn 2025 | Lecture 9: Career Advice in AI
+```
 
 ## Has AI progress slowed down?
 
@@ -118,7 +123,7 @@ Then a passage he flags himself as politically incorrect:
 
 ---
 
-# Part two: Laurence Moroney
+## Part two: Laurence Moroney
 
 ## Opening: the 10x engineer who failed 300 applications
 
@@ -201,9 +206,9 @@ The framing shift: "responsible AI went from a very loose definition, 'make AI w
 
 | Input | Result |
 |---|---|
-| Asian, Indian, Black, Latino | ✅ All generated normally |
-| **Caucasian** | ❌ Refused: **"this could lead to harmful stereotypes and bias"** |
-| **white** | ❌ And **it said "I don't currently generate images of people" — having just generated a pile of images of people** |
+| Asian, Indian, Black, Latino | ✓ All generated normally |
+| **Caucasian** | ✗ Refused: **"this could lead to harmful stereotypes and bias"** |
+| **white** | ✗ And **it said "I don't currently generate images of people" — having just generated a pile of images of people** |
 
 **His workaround**: type "**Irish woman**" → generates fine. **But every image had red hair.**
 
@@ -282,7 +287,7 @@ The goal becomes "make sales 20% more effective," **and only then does AI enter 
 
 He cites a number along the way: **a McKinsey report showing about 85% of enterprise AI projects fail**, with poorly defined scope among the main causes.
 
-> **⚠️ I can't find a report matching this citation.** I couldn't find any McKinsey figure of "85% of AI projects fail."
+> **:warning: I can't find a report matching this citation.** I couldn't find any McKinsey figure of "85% of AI projects fail."
 > The widely cited failure rate around that time is **MIT NANDA's *The GenAI Divide: State of AI in Business 2025*:
 > roughly 95% of enterprise GenAI pilots produced no measurable P&L impact** — that's MIT, not McKinsey, and 95%, not 85%.
 > McKinsey's own *The state of AI in 2025* says something different: **enterprise-level EBIT impact "continues to be rare,"
@@ -337,7 +342,7 @@ His deliberate word choice: "**I hate the term open source.** Let me call them *
 
 He cites a data point: "I recently read an article about Y Combinator — **80% of companies at YC are using small models, especially Chinese models.**"
 
-> **⚠️ Neither the source nor the number checks out.** That 80% doesn't come from a Y Combinator article.
+> **:warning: Neither the source nor the number checks out.** That 80% doesn't come from a Y Combinator article.
 > The original is **The Economist quoting a16z partner Martin Casado** on startups pitching a16z:
 > **"I'd say there's an 80% chance they're using a Chinese open-source model"** — that's a16z's deal flow, not YC's portfolio.
 > And **Casado publicly corrected the version that had spread**:
@@ -366,7 +371,7 @@ He worked in Hollywood and sold a film to a studio.
 
 The same logic applies to **law firms and healthcare providers** — anywhere privacy matters.
 
-### ⚠️ This directly contradicts the previous post
+### :warning: This directly contradicts the previous post
 
 > "I see the skill developers on this side will need most over the next two or three years being **fine-tuning** — take an open source model and tune it for a specific downstream task."
 
@@ -449,11 +454,6 @@ The videos below come from Stanford Online’s official CS230 Autumn 2025 playli
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 9 (1:45:09, matching "1 hour 45 minutes"). The captions have Andrew Ng speaking first and then introducing Laurence Moroney (Ng's part is roughly the first quarter of the captions, Moroney the rest). Checked item by item against the captions, all appear: Gemini 3 released that morning, METR and "doubling every seven months", engineer:PM ratios of 4:1/7:1/8:1, the student assigned to the Java payment backend, the 300+ job spreadsheet and the 10x engineer, 996, baseball and writing books, the Irish-woman image test, technical debt with the mortgage analogy, macOS Swift UI, Replit and "so what", the bubble and Titanic, pets.com, today's 7B being as smart as yesterday's 50B, Alipay photo search, the ice hockey video, the Syrian certificate ($100,000 a year), the ice-rink nonprofit ($150,000 a year), the Welsh brain-cancer researcher, and failing Google twice with 20+ books. The speaker really does cite "McKinsey 85%" and "YC 80%"; the article already adds its own verification notes on both. Two corrections: (1) view count and rank: the page showed about 458,000 views on 2026-10-10, behind Lecture 1 (about 731,000) and Lecture 8 (about 511,000), so "second most-watched" was changed; (2) "first 20 minutes" has no timestamp support in the captions, so it now reads as roughly the first 20-plus minutes, estimated from caption position. Nothing else needed changing.
 
-```youtube
-url: https://www.youtube.com/watch?v=AuZoDsNmG_s
-title: Stanford CS230 | Autumn 2025 | Lecture 9: Career Advice in AI
-```
-
 Original videos: [Stanford CS230 | Autumn 2025 | Lecture 9: Career Advice in AI](https://www.youtube.com/watch?v=AuZoDsNmG_s)
 
 Course and recording entries:
@@ -462,8 +462,6 @@ Course and recording entries:
 - [Official course / lecture source](https://cs230.stanford.edu/syllabus/)
 
 Checked: 2026-10-10.
-
-# Part one: Andrew Ng
 
 ## Update Log
 

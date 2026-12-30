@@ -22,7 +22,7 @@ glossary:
     context: "6.5940 Lecture 5 places it next to FP32 and FP16 to show that exponent bits set range and fraction bits set precision."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-quantization-basics)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-quantization-basics)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -33,6 +33,11 @@ glossary:
 Pruning cuts the *number* of weights. Quantization cuts the *bits* per weight. Lecture 5 is the first half of the quantization unit, and the Lecture Plan on page 2 lists three goals: review number formats, learn the basic concept of quantization, and learn three common methods (K-means, linear, and binary/ternary).
 
 In practice, Lecture 5 covers only the first two methods. The summary on page 69 lists K-means and linear quantization only, and the comparison table on page 68 has a question mark in the binary/ternary column. The Lecture Plan of [Lecture 6](/posts/ai/2026-09-30-mit-65940-quantization-ptq-qat-en) is where binary and ternary quantization appear as a formal item. This post follows what the slides actually cover and leaves binary/ternary for the next one.
+
+```youtube
+url: https://www.youtube.com/watch?v=ymAzUz3qlIA
+title: EfficientML.ai Lecture 5 - Quantization Part I (MIT 6.5940, Fall 2024)
+```
 
 ## Why bit width matters
 
@@ -205,11 +210,6 @@ Fall 2026's Lab 2 is labeled Quantization and had not been released as of 2026-0
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=ymAzUz3qlIA
-title: EfficientML.ai Lecture 5 - Quantization Part I (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 5 - Quantization Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=ymAzUz3qlIA)
 

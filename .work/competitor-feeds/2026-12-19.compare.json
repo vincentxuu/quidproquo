@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-19",
+  "signals": 16,
+  "referenceItems": 427,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "Claude's new quick write beta",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-s-100m-science-experiment"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-s-100m-science-experiment"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "The Verge's Robert Hart",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-s-100m-science-experiment"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "Krisp's new Voice Isolation API",
+      "url": "https://krisp.ai/blog/introducing-voice-isolation-api/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=google-s-cyber-ai-found-100-zero-days-in-48-hours"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya"
+      ],
+      "title": "Google is pursuing a similar approach.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=anthropic-s-100m-science-experiment"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "FROM OUR PARTNERS Stop typing what you could say in 10 seconds.",
+      "url": "https://wisprflow.ai/?utm_source=beehiiv&utm_medium=newsletter&utm_campaign=2026-10-beehiiv&utm_term=newsletter&utm_content=YJ4ZPRQDHV-fl_biz_s1_q4&_bhiiv=opp_e2d6ed95-021a-48e6-9649-0d4364e3aade_7e8bd3f0&bhcl_id=fd066ef8-f6c2-48d6-ab6d-f8ff269fcf8b_{{subscriber_id}}_{{email_address_id}}"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "Perplexity 推出编程 agent，支持跨设备执行任务",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+    },
+    {
+      "feeds": [
+        "juya",
+        "ithome-ai"
+      ],
+      "title": "Arm 与 Anthropic 合作推进 MHS 标准，连接 AI agent 和物理设备",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "Anthropic 为部分 Claude 插件推出账号登录测试版",
+      "url": "https://claude.com/blog/connect-plugins-with-claude-account"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends"
+      ],
+      "title": "Nous Research 的 Hermes Agent 应用上架谷歌商店",
+      "url": "https://play.google.com/store/apps/details?id=ai.nousresearch.hermes.mobile"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "> Use our training",
+      "url": "https://docs.fireworks.ai/fine-tuning/agent/use-with-coding-agents?utm_source=tldr&utm_medium=newsletter"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "opentrends"
+      ],
+      "title": "SGLang-Omni (Website)",
+      "url": "https://sgl-project.github.io/sglang-omni/?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal / Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "India's deep tech ambitions collide with its VCs' risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends-cn"
+      ],
+      "title": "California police nab more than $200 million in stolen Nvidia chips",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)",
+      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 (Neil Callanan/Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
+      "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Has the AI assistant set us free, or just done a lot for us? | 2026 Tomorrow's Product Rankings Annual Dialogue",
+      "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Cloudflare allows websites to provide search endpoints for AI proxies",
+      "url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "The Other Side of AI Infrastructure: From Capability Building to Value System Construction",
+      "url": "https://www.tmtpost.com/8246124.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Hugging Face launches container repository for hosting OCI images and models",
+      "url": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "600,000 RMB Porsche priced at 130,000 RMB with no buyers! Netizens: You can afford the car but not the maintenance; New standard power banks sold for over 400 RMB, price increased by 60 to 100 RMB; Huang Renxun admits having relationships with more women",
+      "url": "https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "A blogger taught me AI, but ChatGPT says this is ruining me?",
+      "url": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Zhang Fan of Yuntu Zhihang: Abandoning ground data collection, betting on AI-generated maps | World Models 50",
+      "url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Seedance's Client Ecosystem, Spanning Hollywood Studios, Automotive Firms, and Robotics Teams, Unveiled at FORCE Conference",
+      "url": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html"
+    },
+    {
+      "feeds": [
+        "opentrends"
+      ],
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+    }
+  ],
+  "noHits": [
+    "sig-004",
+    "sig-005",
+    "sig-006",
+    "sig-007",
+    "sig-008",
+    "sig-010",
+    "sig-012",
+    "sig-013"
+  ],
+  "regionItems": {
+    "us": 97,
+    "china": 100,
+    "middle-east": 7,
+    "europe": 44,
+    "africa": 1,
+    "japan": 20,
+    "india": 63,
+    "korea": 15,
+    "taiwan": 30,
+    "global": 50
+  },
+  "regionMatchedItems": {
+    "us": 23,
+    "china": 7,
+    "europe": 3,
+    "japan": 1,
+    "india": 8,
+    "taiwan": 1,
+    "global": 6
+  },
+  "regionCoveredSignals": {
+    "us": 6,
+    "global": 4,
+    "china": 3,
+    "europe": 2,
+    "india": 3
+  }
+}

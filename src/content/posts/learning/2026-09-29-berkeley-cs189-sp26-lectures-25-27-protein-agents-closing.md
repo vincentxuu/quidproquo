@@ -23,7 +23,7 @@ glossary:
     context: "Lec 27 把它和 SFT、RL 並列為三種用環境改進 agent 的方式，特別適合只能用閉源模型的情況。"
 ---
 
-> 🌏 [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-25-27-protein-agents-closing-en)
+> :globe: [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-25-27-protein-agents-closing-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -32,6 +32,16 @@ glossary:
 [上一篇 Lec 23–24](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-23-24-llm-training-ssl) 把 transformer 接成 LLM，也把自監督學習講完。最後三講不再引入新的基本工具，而是把整學期的東西拿到兩個前線去用：蛋白質設計，以及 agent。兩講的主題看起來不相干，卻有同一個問題：**當你要模型替你做決定，而不只是預測時，要怎麼知道它可信？**
 
 這三講排程頁都沒有列 Bishop 指定閱讀。
+
+```youtube
+url: https://www.youtube.com/watch?v=V-SJk4AJ-xc
+title: Lecture 25 錄影：AI for Protein Engineering
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=yRgSQCXr8M0
+title: Lecture 27 錄影：LLMs, Agents, Environments
+```
 
 ## Lec 25：蛋白質工程的 AI
 
@@ -213,16 +223,6 @@ Spring 2026 的期末考在 5/11（syllabus 寫 11:30 AM – 2:30 PM，占 CS189
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。官方課表沒有列第 26 講（guest lecture）的錄影。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=V-SJk4AJ-xc
-title: Lecture 25 錄影：AI for Protein Engineering
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=yRgSQCXr8M0
-title: Lecture 27 錄影：LLMs, Agents, Environments
-```
 
 原始影片：[Lecture 25 錄影：AI for Protein Engineering](https://www.youtube.com/watch?v=V-SJk4AJ-xc)、[Lecture 27 錄影：LLMs, Agents, Environments](https://www.youtube.com/watch?v=yRgSQCXr8M0)
 

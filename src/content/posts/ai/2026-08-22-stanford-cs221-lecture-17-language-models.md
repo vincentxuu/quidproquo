@@ -13,13 +13,18 @@ description: "逐講讀 Stanford CS221 Autumn 2025 Lecture 17：官方 agenda、
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-17-language-models-en)
+> :globe: [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-17-language-models-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇只依 **Stanford CS221 Autumn 2025 Lecture 17** 的官方投影片 `language_models.pdf` 重寫。PDF 封面標示日期為 2025-11-17、講者為 Ken Liu；它開頭先提醒本講不會出現在當週考試，接著依序介紹語言模型的定義、建模理由、架構與系統，最後放回當時的產業與研究脈絡。
 
 > 材料缺口：以下以這份 PDF 的靜態投影片為準。投影片沒有完整 Transformer 推導、可重現訓練程式、系統 benchmark 表、課堂互動紀錄或 Canvas 內容；這些地方不以一般教科書內容補寫。
+
+```youtube
+url: https://www.youtube.com/watch?v=3orP3u2-jcg
+title: Stanford CS221 | Autumn 2025 | Lecture 17: Language Models
+```
 
 ## 本講的地圖
 
@@ -141,11 +146,6 @@ PDF 把 agents 定義成能產生 tool token 使用 web search 或 command line�
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 17 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 17 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=3orP3u2-jcg
-title: Stanford CS221 | Autumn 2025 | Lecture 17: Language Models
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 17: Language Models](https://www.youtube.com/watch?v=3orP3u2-jcg)
 

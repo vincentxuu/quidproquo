@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-17"
 date: 2026-09-17
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-security, agent-memory, agent-framework]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 33
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-17-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending projects split into two threads. One extends what agents can sense and remember — a CLI that reads the whole internet, a virtual filesystem that unifies knowledge, memory, and skills. The other adds a mechanism for agents to doubt themselves: Cloudflare splits security auditing into six phases and hard-codes a rule that the agent that finds a vulnerability can never be the one that confirms it — a different agent has to try to disprove it first. Capability is expanding outward at the same time verification is tightening inward.
 
 ## Trending Repos
 
-### cloudflare/security-audit-skill ⭐ 6,504 (+1,249 today)
+### cloudflare/security-audit-skill ★ 6,504 (+1,249 today)
 
 [GitHub](https://github.com/cloudflare/security-audit-skill)　·　JavaScript　·　MIT
 
@@ -28,7 +31,7 @@ Today's trending projects split into two threads. One extends what agents can se
 
 ---
 
-### vercel/eve ⭐ 5,191
+### vercel/eve ★ 5,191
 
 [GitHub](https://github.com/vercel/eve)　·　TypeScript　·　Apache-2.0
 
@@ -39,7 +42,7 @@ Today's trending projects split into two threads. One extends what agents can se
 
 ---
 
-### volcengine/OpenViking ⭐ 37,736
+### volcengine/OpenViking ★ 37,736
 
 [GitHub](https://github.com/volcengine/OpenViking)　·　Python　·　AGPL-3.0
 
@@ -50,7 +53,7 @@ Today's trending projects split into two threads. One extends what agents can se
 
 ---
 
-### anthropics/knowledge-work-plugins ⭐ 24,221
+### anthropics/knowledge-work-plugins ★ 24,221
 
 [GitHub](https://github.com/anthropics/knowledge-work-plugins)　·　Python　·　Apache-2.0
 
@@ -61,7 +64,7 @@ Today's trending projects split into two threads. One extends what agents can se
 
 ---
 
-### Panniantong/Agent-Reach ⭐ 82,445
+### Panniantong/Agent-Reach ★ 82,445
 
 [GitHub](https://github.com/Panniantong/Agent-Reach)　·　Python　·　MIT
 

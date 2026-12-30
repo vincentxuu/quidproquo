@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | One Trailing Dot Let Copilot in Visual Studio and SSMS Rewrite Its Own Settings — CVE-2026-103572"
 date: 2026-10-15
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection, privilege-escalation]
 lang: en
@@ -11,7 +12,7 @@ series:
   order: 53
 ---
 
-> 🌏 [繁體中文版](/posts/daily/2026-10-15-security-visual-studio-copilot-trailing-dot-rce)
+> :globe: [繁體中文版](/posts/daily/2026-10-15-security-visual-studio-copilot-trailing-dot-rce)
 
 ## Incident Overview
 

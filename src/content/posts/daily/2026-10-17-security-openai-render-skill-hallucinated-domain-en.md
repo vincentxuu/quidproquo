@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | OpenAI's Official Render Deploy Skill Hallucinated a Domain — Production Tokens Leaked for Nearly 5 Months"
 date: 2026-10-17
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: en
@@ -11,7 +12,7 @@ series:
   order: 56
 ---
 
-> 🌏 [繁體中文版](/posts/daily/2026-10-17-security-openai-render-skill-hallucinated-domain)
+> :globe: [繁體中文版](/posts/daily/2026-10-17-security-openai-render-skill-hallucinated-domain)
 
 ## What Happened
 

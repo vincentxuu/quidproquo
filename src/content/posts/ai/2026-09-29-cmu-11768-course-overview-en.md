@@ -13,7 +13,7 @@ description: "Series guide to CMU 11-768 AI Agents (Fall 2026): what the course 
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cmu-11768-course-overview)
+> :globe: [中文版](/posts/ai/2026-09-29-cmu-11768-course-overview)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -22,6 +22,11 @@ draft: false
 The course website defines its subject in one sentence: systems that use large language models to perceive, reason, plan, and act over many steps. What separates it from the usual "build an agent with a framework" course is that it asks you to **train agents yourself**. Neubig says it plainly in lecture 1: building an agent isn't hard, making it actually work is — and very few people know how to train agents well. The instructors want everyone who finishes the course to be in that small group.
 
 This post is the entry point for the series: first the format and the bar to get in, then the 23-lecture schedule, the three assignments, and the project, and finally how the 27 posts in this series are laid out and where they stand.
+
+```youtube
+url: https://www.youtube.com/watch?v=UwfjzyLnvMg
+title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
+```
 
 ## Format: the prerequisite is enforced
 
@@ -145,11 +150,6 @@ If you only plan to read a few, start with [lecture 1](/posts/ai/2026-09-29-cmu-
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 1, published on course instructor Graham Neubig’s channel; its title and description identify this course. This overview links the introductory first lecture.
-
-```youtube
-url: https://www.youtube.com/watch?v=UwfjzyLnvMg
-title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
-```
 
 Original videos: [CMU AI Agents 2026: 1. What are Agents and How Do They Work?](https://www.youtube.com/watch?v=UwfjzyLnvMg)
 

@@ -23,7 +23,7 @@ glossary:
     context: "Lec 20 用它對照前半學期的 bias-variance tradeoff，並引用 Nakkiran 等人（ICLR 2020）的實驗。"
 ---
 
-> 🌏 [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-19-20-cnn-generalization-en)
+> :globe: [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-19-20-cnn-generalization-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -37,6 +37,16 @@ glossary:
 |---|---|
 | Lec 19 | 7.2.5 NN 初始化；7.4 到 7.4.2（資料正規化、batch norm）；第 10 章到 10.2.8，以及 10.3.2（CNN） |
 | Lec 20 | 9.1.2 no free lunch；9.3.1 early stopping；9.3.2 double descent |
+
+```youtube
+url: https://www.youtube.com/watch?v=-4PpBUsB_S4
+title: Lecture 19 錄影：Neural Networks, Backpropagation (ctnd.) & Convolutional Neural Networks
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=4LrCyN7URuY
+title: Lecture 20 錄影：Convolutional Neural Networks (ctnd.)
+```
 
 ## Lec 19 前段：收尾反向傳播
 
@@ -153,16 +163,6 @@ Discussion 9 兩題都沿用 Fall 2025 的 discussion（講義標注 F25 Dis8 Q1
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=-4PpBUsB_S4
-title: Lecture 19 錄影：Neural Networks, Backpropagation (ctnd.) & Convolutional Neural Networks
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=4LrCyN7URuY
-title: Lecture 20 錄影：Convolutional Neural Networks (ctnd.)
-```
 
 原始影片：[Lecture 19 錄影：Neural Networks, Backpropagation (ctnd.) & Convolutional Neural Networks](https://www.youtube.com/watch?v=-4PpBUsB_S4)、[Lecture 20 錄影：Convolutional Neural Networks (ctnd.)](https://www.youtube.com/watch?v=4LrCyN7URuY)
 

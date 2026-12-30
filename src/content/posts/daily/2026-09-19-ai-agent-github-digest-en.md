@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-19"
 date: 2026-09-19
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, code-review, security, agent-skills]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 35
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-19-ai-agent-github-digest)
+
 ## Today's Highlights
 
 An interesting coincidence today: Alibaba, Cloudflare, and Microsoft all open-sourced internal AI tools they'd already run at scale — and none of them is a new framework. What the three cases share is that they add guardrails to a general-purpose agent rather than building a new one: Open Code Review locks down the steps in code review that can't afford to go wrong with deterministic engineering, security-audit-skill hard-codes Cloudflare's own vulnerability-hunting process into six fixed phases, and microsoft/skills packages SDK domain knowledge into skills you can plug straight in. Rather than "switch to a new framework," this looks more like taking guardrails that already proved themselves in production and dropping them directly into the agent you're already running.
 
 ## Trending Repos
 
-### alibaba/open-code-review ⭐ 36,974
+### alibaba/open-code-review ★ 36,974
 
 [GitHub](https://github.com/alibaba/open-code-review)　·　Go　·　Apache-2.0
 
@@ -28,7 +31,7 @@ An interesting coincidence today: Alibaba, Cloudflare, and Microsoft all open-so
 
 ---
 
-### cloudflare/security-audit-skill ⭐ 14,418
+### cloudflare/security-audit-skill ★ 14,418
 
 [GitHub](https://github.com/cloudflare/security-audit-skill)　·　JavaScript　·　MIT
 
@@ -39,7 +42,7 @@ An interesting coincidence today: Alibaba, Cloudflare, and Microsoft all open-so
 
 ---
 
-### microsoft/skills ⭐ 3,032
+### microsoft/skills ★ 3,032
 
 [GitHub](https://github.com/microsoft/skills)　·　TypeScript　·　MIT
 

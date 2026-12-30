@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-06"
 date: 2026-09-06
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-security, context-engineering, voice-ai]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 22
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-06-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending projects span agent security scanning, context compression, and voice cloning — seemingly unrelated, but they share a common thread: trust boundaries. Should you scan a skill before installing it? Should tool output go straight into your context? Should voice data be sent to the cloud? All three are converging on "default to distrust, process locally first."
 
 ## Trending Repos
 
-### NVIDIA/SkillSpector ⭐ 16,316
+### NVIDIA/SkillSpector ★ 16,316
 
 [GitHub](https://github.com/NVIDIA/SkillSpector)　·　Python　·　Apache-2.0
 
@@ -28,7 +31,7 @@ Today's trending projects span agent security scanning, context compression, and
 
 ---
 
-### mksglu/context-mode ⭐ 20,428
+### mksglu/context-mode ★ 20,428
 
 [GitHub](https://github.com/mksglu/context-mode)　·　TypeScript　·　ELv2
 
@@ -39,7 +42,7 @@ Today's trending projects span agent security scanning, context compression, and
 
 ---
 
-### debpalash/VoiceStudio ⭐ 19,130
+### debpalash/VoiceStudio ★ 19,130
 
 [GitHub](https://github.com/debpalash/VoiceStudio)　·　Python　·　AGPL-3.0
 
@@ -50,7 +53,7 @@ Today's trending projects span agent security scanning, context compression, and
 
 ---
 
-### ruvnet/ruflo ⭐ 70,745
+### ruvnet/ruflo ★ 70,745
 
 [GitHub](https://github.com/ruvnet/ruflo)　·　TypeScript　·　MIT
 

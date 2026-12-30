@@ -13,13 +13,18 @@ description: "逐講讀 Stanford CS221 Autumn 2025 Lecture 10：官方 agenda、
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-10-games-minimax-alpha-beta-en)
+> :globe: [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-10-games-minimax-alpha-beta-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **Stanford CS221, Autumn 2025, Lecture 10**，2025-10-22 由 Percy Liang 主講。課程版本與作業以[官方網站](https://stanford-cs221.github.io/autumn2025/)為準，本講主要材料是 [games](https://stanford-cs221.github.io/autumn2025-lectures/?trace=games)。以下不把賽局搜尋寫成一串脫離程式的名詞，而是沿著 `.work/stanford-cs221-notes/source/games.py` 裡 `main()` 的執行順序，從一個可執行的賽局介面一路走到精確剪枝與近似評估。
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。
+
+```youtube
+url: https://www.youtube.com/watch?v=SMOD_GiRzb8
+title: Stanford CS221 | Autumn 2025 | Lecture 10: Games I
+```
 
 ## 這一講先把 MDP 的問題改寫成 games
 
@@ -147,11 +152,6 @@ Minimax 的 recurrence 要遞迴所有分支，通常是指數時間。Alpha-bet
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 10 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 10 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=SMOD_GiRzb8
-title: Stanford CS221 | Autumn 2025 | Lecture 10: Games I
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 10: Games I](https://www.youtube.com/watch?v=SMOD_GiRzb8)
 

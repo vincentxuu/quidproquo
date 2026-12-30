@@ -23,6 +23,8 @@ export interface McpServerConfig {
   url: string | null
   command: string | null
   env: Record<string, string>
+  /** Allowlist of tool names to expose; null or empty exposes every tool the server lists. */
+  tools?: string[] | null
   toolPermissions: Record<string, ToolPermission>
   enabled: boolean
 }

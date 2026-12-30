@@ -12,13 +12,15 @@ series:
   order: 17
 ---
 
+> :globe: [English version](/posts/daily/2026-09-01-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天的關鍵字是「長時間運行的個人 Agent」正在從展示型專案走向長期依賴——nanobot 和 CowAgent 都主打「小核心、多聊天管道、長期記憶」的自架個人助理路線；而基礎設施端也在跟上：conductor 把耐久執行的圖形引擎接上原生 MCP 工具呼叫，讓 agent 的 think-act 迴圈撐過當機甚至等人審核數週，context-mode 則直接點出多數重度 MCP 使用者的共同痛點——工具呼叫把 context window 塞爆。
 
 ## Trending Repos
 
-### HKUDS/nanobot ⭐ 47,574
+### HKUDS/nanobot ★ 47,574
 
 [GitHub](https://github.com/HKUDS/nanobot)　·　Python　·　MIT
 
@@ -29,7 +31,7 @@ series:
 
 ---
 
-### conductor-oss/conductor ⭐ 32,152
+### conductor-oss/conductor ★ 32,152
 
 [GitHub](https://github.com/conductor-oss/conductor)　·　Java　·　Apache-2.0
 
@@ -40,7 +42,7 @@ series:
 
 ---
 
-### mksglu/context-mode ⭐ 20,281
+### mksglu/context-mode ★ 20,281
 
 [GitHub](https://github.com/mksglu/context-mode)　·　TypeScript　·　ELv2
 
@@ -51,7 +53,7 @@ series:
 
 ---
 
-### zhayujie/CowAgent ⭐ 46,740
+### zhayujie/CowAgent ★ 46,740
 
 [GitHub](https://github.com/zhayujie/CowAgent)　·　Python　·　MIT
 

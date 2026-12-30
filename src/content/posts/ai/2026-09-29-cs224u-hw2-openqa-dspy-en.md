@@ -21,7 +21,7 @@ glossary:
     context: "Assignment 2 ships a prebuilt ColBERT index so students don't have to build a retrieval system."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cs224u-hw2-openqa-dspy)
+> :globe: [中文版](/posts/ai/2026-09-29-cs224u-hw2-openqa-dspy)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -34,6 +34,11 @@ The previous two posts covered [information retrieval](/posts/ai/2026-09-29-cs22
 In the [Assignment 2 overview screencast](https://www.youtube.com/watch?v=NQUxBVOJM14), Potts says this task probably couldn't even have been posed in 2018. When the course first ran it in 2022, he worried it was too hard.
 
 This post covers the question structure, points, required resources, and where the notebook breaks if you run it as-is today. **It gives no solutions.**
+
+```youtube
+url: https://www.youtube.com/watch?v=NQUxBVOJM14
+title: Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023
+```
 
 ## Where it sits in the course
 
@@ -186,11 +191,6 @@ One thing to do tonight: clone the repo, download only the 600 MB index, start t
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=NQUxBVOJM14
-title: Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023
-```
 
 Original videos: [Stanford XCS224U: Natural Language Understanding I Homework 2 I Spring 2023](https://www.youtube.com/watch?v=NQUxBVOJM14)
 

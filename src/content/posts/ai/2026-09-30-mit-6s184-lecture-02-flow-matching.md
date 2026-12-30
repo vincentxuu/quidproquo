@@ -26,7 +26,7 @@ glossary:
     context: "講義 Algorithm 3 用的就是這條路徑，條件向量場化簡成 z − ε。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-6s184-lecture-02-flow-matching-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-6s184-lecture-02-flow-matching-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -39,6 +39,11 @@ glossary:
 這一講回答一個問題：**要怎麼調 θ，讓 ODE 的終點 `X_1` 服從資料分佈 `p_data`？** 講義給的答案叫 flow matching，§3 開頭形容它簡單、可規模化，而且代表目前最先進的做法。
 
 先記住時間方向：這門課的 **t=0 是雜訊，t=1 是資料**。很多 diffusion 文獻剛好相反，後面對照其他教材時要小心。
+
+```youtube
+url: https://www.youtube.com/watch?v=PNkMKWW8Khw
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 02: Flow Matching (2026)
+```
 
 ## 一張表先看懂整講
 
@@ -262,11 +267,6 @@ L_CFM(θ) = E_{t~Unif, z~p_data, ε~N(0,I_d)} ‖u_t^θ(α_t z + β_t ε) − (�
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=PNkMKWW8Khw
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 02: Flow Matching (2026)
-```
 
 原始影片：[MIT 6.S184: Flow Matching and Diffusion Models - Lecture 02: Flow Matching (2026)](https://www.youtube.com/watch?v=PNkMKWW8Khw)
 

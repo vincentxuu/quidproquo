@@ -22,7 +22,7 @@ glossary:
     context: "Used to train the VAE in MIT 6.S184 notes §6.2.2."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-6s184-lecture-04-latent-spaces-architectures)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-6s184-lecture-04-latent-spaces-architectures)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -38,6 +38,11 @@ Switch to a 1024×1024 color image and two things break at once:
 2. **The space is huge.** The notes do the arithmetic: 1024×1024×3 is about 3 million dimensions, and video multiplies that by the number of frames.
 
 Lecture 4 solves these two problems separately. Notes §6 covers architectures first and latent space second; Slides 4 reverses the order (Section 6 latent spaces, Section 7 architectures). This post follows the notes.
+
+```youtube
+url: https://www.youtube.com/watch?v=g0MB1CCBmsI
+title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)
+```
 
 ## Problem one: how the network takes three inputs
 
@@ -278,11 +283,6 @@ Slides 4 also lists LAION as SD3's dataset, which the notes don't mention. The n
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=g0MB1CCBmsI
-title: MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)
-```
 
 Original videos: [MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026)](https://www.youtube.com/watch?v=g0MB1CCBmsI)
 

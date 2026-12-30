@@ -13,11 +13,16 @@ description: "A bilingual study note for MIT 6.S191 2026 Lecture 7: core ideas, 
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-mit-6s191-l07-three-laws-ai)
+> :globe: [中文版](/posts/ai/2026-08-22-mit-6s191-l07-three-laws-ai)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 Lecture 7 of [MIT 6.S191 2026](https://introtodeeplearning.com/) is **The Three Laws of AI: Safety Through Observability and Evaluation**. It Starts from Asimov’s literary laws and examines modern safety protocols through traces, test data, and continuous evaluation. This note uses only the official 2026 slides and video; it does not mix in similarly named material from 2025.
+
+```youtube
+url: https://www.youtube.com/watch?v=XKOpA7iaJvg
+title: MIT 6.S191: The Three Laws of AI
+```
 
 ## What to take away
 
@@ -46,11 +51,6 @@ Save ten representative cases with inputs, outputs, and version metadata, then r
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=XKOpA7iaJvg
-title: MIT 6.S191: The Three Laws of AI
-```
 
 Original videos: [MIT 6.S191: The Three Laws of AI](https://www.youtube.com/watch?v=XKOpA7iaJvg)
 

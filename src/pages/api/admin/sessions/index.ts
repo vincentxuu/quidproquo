@@ -7,8 +7,10 @@ import { ensureAgentOsEnabled } from './_guard'
 import type { Env } from '@/lib/config/env'
 import { env } from 'cloudflare:workers'
 import { createSessionManager } from '@/lib/agent/session-manager'
+import { getWaitUntil } from '@/lib/agent/routine-run'
 import type { SessionEvent } from '@/lib/agent/events'
 import { fromSessionEvent } from '@/lib/agent/events'
+import { loadFailureSummaries } from '@/lib/agent/failure-summary'
 
 interface CreateChatBody {
   instruction?: unknown
@@ -19,17 +21,6 @@ interface CreateChatBody {
   repo?: unknown
   branch?: unknown
   runner_provider?: unknown
-}
-
-function getWaitUntil(locals: unknown): ((promise: Promise<unknown>) => void) | undefined {
-  const typedLocals = locals as {
-    cfContext?: { waitUntil?: (promise: Promise<unknown>) => void }
-    runtime?: { ctx?: { waitUntil?: (promise: Promise<unknown>) => void } }
-  }
-  const cfContext = typedLocals.cfContext
-  if (cfContext?.waitUntil) return cfContext.waitUntil.bind(cfContext)
-  const runtimeCtx = typedLocals.runtime?.ctx
-  return runtimeCtx?.waitUntil?.bind(runtimeCtx)
 }
 
 function getAgentSessionStub(e: Env, id: string): DurableObjectStub {
@@ -153,7 +144,8 @@ export const GET: APIRoute = async ({ cookies, request }) => {
     limit: readNumberParam(url, 'limit', 50, 200),
     offset: readNumberParam(url, 'offset', 0, 10000),
   })
-  return json({ sessions })
+  const failures = await loadFailureSummaries(e.DB, sessions.filter((s) => s.status === 'failed').map((s) => s.id))
+  return json({ sessions: sessions.map((s) => (failures.has(s.id) ? { ...s, failure: failures.get(s.id) } : s)) })
 }
 
 export const POST: APIRoute = async ({ cookies, request, locals }) => {
