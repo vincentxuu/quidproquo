@@ -25,7 +25,7 @@ glossary:
     context: "BrowseComp-Plus deliberately adds such documents to its fixed corpus."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-10-deep-research-agents)
+> :globe: [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-10-deep-research-agents)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -34,6 +34,11 @@ glossary:
 [CMU 11-768 AI Agents](https://www.cmu-agents.com/) is Daniel Fried and Graham Neubig's Fall 2026 course on agents. Its Domains module covers coding agents, then computer use agents, and the third domain is deep research. Lecture 10 (Sep 24) is a guest lecture by [Akari Asai](https://akariasai.github.io/), first author of [OpenScholar](https://arxiv.org/abs/2411.14199) (arXiv:2411.14199, Nature 2026) and joint first author of [DR Tulu](https://arxiv.org/abs/2511.19399) (arXiv:2511.19399, ICML 2026), so half of this lecture is her explaining how she built these systems.
 
 A deep research agent takes a research question that needs many searches and synthesis across many documents, then plans, searches, reflects, searches again, and finally hands back a long answer with citations. The slides split the lecture into three parts: **evaluation** (benchmarks, rubrics, citation support), **modeling** (learning to search and synthesize), and **retrieval** (finding evidence for the agent's next step). This post follows the same order.
+
+```youtube
+url: https://www.youtube.com/watch?v=nKUBrXFQBUM
+title: CMU AI Agents 2026: 10. Deep Research
+```
 
 ## One search versus many
 
@@ -323,16 +328,11 @@ Related posts on this site to read alongside the lecture:
 - [How to Build a Deep Research Agent: Multi-Turn Search Planning, Conflict Resolution, and Verifiable Conclusions](/posts/ai/2026-06-04-autonomous-deep-research-agent-en)
 - [From Search Results to Reliable Citations: URL Deduplication, Source Tiers, and Claim-Source Mapping](/posts/ai/2026-08-22-search-results-reliable-citations-en)
 - [CS336 Lecture 16: RLVR Scales Reasoning with Verifiable Rewards, but GRPO Is Not Free PPO](/posts/ai/2026-08-22-cs336-rlvr-en)
-- [Reading Stanford CS329Z Week 7: Score Honestly, Scale Data — Midterm Checkpoint](/posts/ai/2026-09-10-stanford-cs329z-week7-eval-benchmarks-en)
+- [Reading Stanford CS329Z Lecture 13: don't let the score fool you](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks-en) and [Lecture 12: data selection](/posts/ai/2026-09-10-stanford-cs329z-lecture-12-data-selection-en)
 
 ## Course video sources
 
 Checked the public recording of CMU 11-768 Fall 2026 Lecture 10 (speaker: Akari Asai); it is published on instructor Graham Neubig's channel, and the title and description match this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=nKUBrXFQBUM
-title: CMU AI Agents 2026: 10. Deep Research
-```
 
 Original video: [CMU AI Agents 2026: 10. Deep Research](https://www.youtube.com/watch?v=nKUBrXFQBUM)
 

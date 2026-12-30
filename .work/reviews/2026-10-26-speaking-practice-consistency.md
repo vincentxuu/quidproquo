@@ -18,3 +18,5 @@
 兩篇合計15個外鏈無壞鏈；其中Tandem help自動403需人工確認，CUA Chrome已開啟並讀到原文（刪帳/封禁/封鎖三原因），來源可用。四稿order/draft及同語前後篇互鏈已核對。最終pnpm verify全綠，原始log留本機journeys/split-verify.log；隔離發布會重新跑閘門。
 
 發布範圍：精簡研究/來源索引與審稿納入Git，第三方完整抓取與工具回應只留本機；文內公開來源可直接核對。
+
+發布（2026-12-19）：draft 改 false，隨品味修煉系列 order 2 與 4-14 一併上線；重新跑 verify 全綠紀錄見本次 commit。

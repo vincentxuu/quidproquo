@@ -12,6 +12,8 @@ series:
   order: 8
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-18-region-us)
+
 ## Region: United States
 
 The big US labs — Anthropic, OpenAI, Google — already get daily coverage in this series. What deserves a region-level look this week isn't another model release, but a structural pattern showing up on the policy and capital sides at once: Congress is seriously discussing agent safety standards for the first time, states keep passing their own rules, and AI-native funding keeps concentrating in fewer places even as the regulatory landscape fragments.

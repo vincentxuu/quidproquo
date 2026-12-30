@@ -15,6 +15,8 @@ export interface Env {
   VOCABULARY_ACCESS_AUD?: string
   SESSION: KVNamespace
   AGENT_SESSION_DO: DurableObjectNamespace
+  /** agent runtime 的 cf-agents 框架（src/server/agents/framework-agent.ts） */
+  FRAMEWORK_AGENT?: DurableObjectNamespace
   SANDBOX?: unknown
   RATE: KVNamespace
   DEEP_RESEARCH_KV?: KVNamespace
@@ -65,7 +67,6 @@ export interface Env {
   AGENT_PROVIDERS_LLM_OPENAI?: string
   AGENT_PROVIDERS_LLM_ANTHROPIC?: string
   AGENT_PROVIDERS_LLM_GEMINI?: string
-  AGENT_PROVIDERS_LLM_GROQ?: string
   AGENT_PROVIDERS_LLM_OPENROUTER?: string
   AGENT_PROVIDERS_LLM_OPENCODE?: string
   AGENT_PROVIDERS_SEARCH_TAVILY?: string
@@ -99,24 +100,14 @@ export interface Env {
   AGENT_FLOW_ENABLED?: string
   AGENT_FLOW_DURABLE_EXECUTION?: string
   AGENT_FLOW_DEEP_RESEARCH?: string
-  // agent-pipelines-unify
-  PIPELINES_PORTED_TO_FLOW?: string
-  ADMIN_PIPELINES_REDIRECT_TO_FLOW?: string
-  ADMIN_JOBS_WRITES_ENABLED?: string
-  PIPELINE_CONTENT_OPS_USE_FLOW?: string
-  PIPELINE_POST_QUALITY_USE_FLOW?: string
-  PIPELINE_EMBED_SYNC_USE_FLOW?: string
-  PIPELINE_CRAWL_SYNC_USE_FLOW?: string
-  PIPELINE_TRANSLATION_USE_FLOW?: string
-  PIPELINE_RESEARCH_BRIEF_USE_FLOW?: string
-  PIPELINE_ARXIV_READING_USE_FLOW?: string
-  PIPELINE_YOUTUBE_BRIEF_USE_FLOW?: string
-  PIPELINE_GLOSSARY_GAP_USE_FLOW?: string
-  PIPELINE_FRESHNESS_REVIEW_USE_FLOW?: string
-  PIPELINE_SERIES_SUGGESTIONS_USE_FLOW?: string
-  PIPELINE_KNOWLEDGE_GRAPH_PROTOTYPE_USE_FLOW?: string
-  PIPELINE_METADATA_SUGGESTIONS_USE_FLOW?: string
-  PIPELINE_INTERNAL_LINKS_USE_FLOW?: string
+  // routine runner on GitHub Actions (ADR 0009): flag in vars, the two credentials are secrets
+  AGENT_ROUTINE_RUNNER_ACTIONS?: string
+  /** "true" or a comma-separated list of routine ids: a successful run's agent/<sessionId> branch is merged into main, which deploys it. */
+  AGENT_ROUTINE_AUTO_MERGE?: string
+  /** Routines whose model calls never fall back to another provider: "true", "false" or a comma-separated list of routine ids. */
+  AGENT_ROUTINE_STRICT_MODEL?: string
+  ROUTINE_RUNNER_GITHUB_TOKEN?: string
+  ROUTINE_RUNNER_SECRET?: string
   // GitHub App integration for admin repo access
   GITHUB_APP_ID?: string
   GITHUB_APP_SLUG?: string
@@ -124,6 +115,24 @@ export interface Env {
   // routine notifications (option A: secrets live in env; unset = no global channels = no-op)
   NOTIFICATION_DISCORD_WEBHOOK_URL?: string
   NOTIFICATION_NTFY_TOPIC?: string
+  // site analytics（docs/product/analytics/analytics-setup.md）：公開 ID 在 vars，憑證是 secret
+  ANALYTICS_GA_ENABLED?: string
+  ANALYTICS_GA_MEASUREMENT_ID?: string
+  ANALYTICS_GA_PROPERTY_ID?: string
+  ANALYTICS_CLARITY_ENABLED?: string
+  ANALYTICS_CLARITY_PROJECT_ID?: string
+  ANALYTICS_POSTHOG_ENABLED?: string
+  ANALYTICS_POSTHOG_PROJECT_KEY?: string
+  ANALYTICS_POSTHOG_INGEST_HOST?: string
+  ANALYTICS_POSTHOG_SESSION_RECORDING?: string
+  ANALYTICS_POSTHOG_PROJECT_ID?: string
+  ANALYTICS_POSTHOG_API_HOST?: string
+  ANALYTICS_CF_ACCOUNT_ID?: string
+  ANALYTICS_CF_SITE_TAG?: string
+  CF_ANALYTICS_API_TOKEN?: string
+  GA_SERVICE_ACCOUNT_JSON?: string
+  CLARITY_API_TOKEN?: string
+  POSTHOG_PERSONAL_API_KEY?: string
 }
 
 export function getEnv(): Env {

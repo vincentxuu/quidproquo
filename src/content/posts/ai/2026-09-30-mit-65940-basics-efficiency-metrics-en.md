@@ -26,7 +26,7 @@ glossary:
     context: "Page 74 of L2 separates the two with FLOPS = FLOPs / second."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-basics-efficiency-metrics)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-basics-efficiency-metrics)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -39,6 +39,16 @@ Official materials covered here:
 - [Lab 0: PyTorch Tutorial](https://colab.research.google.com/drive/1gvxq7mIAeIBAtmLKH1Q1GknA-GRsK7Q6) (Colab)
 
 Page numbers below are PDF page numbers. The number printed in the slide corner is sometimes off by one or two.
+
+```youtube
+url: https://www.youtube.com/watch?v=U7EPZv8Kh9w
+title: EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=I0nKjPpZmMU
+title: EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2024)
+```
 
 ## The problem: models grow faster than hardware
 
@@ -211,16 +221,6 @@ The [Fall 2026 Lab 0](https://colab.research.google.com/drive/1PfVYxikSaVpCSD-cn
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=U7EPZv8Kh9w
-title: EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=I0nKjPpZmMU
-title: EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=U7EPZv8Kh9w), [EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=I0nKjPpZmMU)
 

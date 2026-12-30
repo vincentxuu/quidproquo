@@ -26,7 +26,7 @@ glossary:
     context: "The trick that makes QAT work."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-quantization-ptq-qat)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-quantization-ptq-qat)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -37,6 +37,11 @@ glossary:
 **Official materials**: [Lec06-Quantization-II.pdf](https://www.dropbox.com/scl/fi/qt970xoje5d1btek4a8cl/Lec06-Quantization-II.pdf?rlkey=lalxz5ed2hez0olwu4e4gokbj&dl=0) (82 pages; all page numbers below refer to this PDF) and the [Lecture 6 recording](https://youtu.be/wrcgWm_nUeE). Access grade **A3**: slides and recordings are public, and the exercises are in [Lab 2](/posts/ai/2026-09-30-mit-65940-lab2-quantization-en). Everything below follows the slides, checked on 2026-09-30.
 
 **Fall 2026 comparison**: The Fall 2026 [Lecture 6 slides](https://www.dropbox.com/scl/fi/4zry0dea0hrykoa2aoqp0/Lec06-Quantization-II.pdf?rlkey=cb7gol6t8jcrb8kyyxpxwjzfb&dl=0) (80 pages) and [recording](https://www.youtube.com/watch?v=_sHTMuOQY5A) are already up. The five-item Lecture Plan is word-for-word identical. A page-by-page comparison finds only two pages missing: a duplicate linear-quantization recap, and the chart of HAQ's bit allocation on edge versus cloud hardware (F24 page 80).
+
+```youtube
+url: https://www.youtube.com/watch?v=wrcgWm_nUeE
+title: EfficientML.ai Lecture 6 - Quantization Part II (MIT 6.5940, Fall 2024)
+```
 
 ## The question Lecture 5 left open
 
@@ -222,11 +227,6 @@ One thing you can do tonight: open the table on page 26 and work out VS-Quant's 
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=wrcgWm_nUeE
-title: EfficientML.ai Lecture 6 - Quantization Part II (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 6 - Quantization Part II (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=wrcgWm_nUeE)
 

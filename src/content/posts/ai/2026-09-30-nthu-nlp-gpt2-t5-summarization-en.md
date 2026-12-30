@@ -20,7 +20,7 @@ glossary:
     context: "The GPT-2 notebook sets padding labels to −100 by hand; for T5, DataCollatorForSeq2Seq does it."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-gpt2-t5-summarization)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-gpt2-t5-summarization)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -35,6 +35,16 @@ The previous part covered decoding strategies and ROUGE. This one puts both into
 The [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md) lists this deck together with the PEFT deck in the W9 row, and doesn't say which of the two recordings is the tutorial. How I checked: at minutes 10, 40, and 75, Week 9 Tue. shows pages 9, 26, and 50 of this deck, so that one is the tutorial. In the captions of [Week 9 Thu.](https://www.youtube.com/live/zWMHxXc0QvA), the professor opens by saying "these slides are the PEFT material originally scheduled for week nine," which is the subject of [part 13](/posts/ai/2026-09-30-nthu-nlp-peft-en). The row's Topics column ("BERT and its Family") is a syllabus template, so I don't cite it.
 
 Like the [HF BERT tutorial](/posts/ai/2026-09-30-nthu-nlp-huggingface-bert-hw3-en), this tutorial is the 2024 version. It has no assignment attached; treat it as a reference implementation.
+
+```youtube
+url: https://www.youtube.com/watch?v=zgjO_t5eu_E
+title: Week 9 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=zWMHxXc0QvA
+title: Week 9 Thu.
+```
 
 ## One task, two architectures
 
@@ -155,16 +165,6 @@ Both notebooks pin the same versions: `torch==2.3.1` (cu121), `transformers==4.3
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=zgjO_t5eu_E
-title: Week 9 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=zWMHxXc0QvA
-title: Week 9 Thu.
-```
 
 Original videos: [Week 9 Tue.](https://www.youtube.com/watch?v=zgjO_t5eu_E)、[Week 9 Thu.](https://www.youtube.com/watch?v=zWMHxXc0QvA)
 

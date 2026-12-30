@@ -1,0 +1,43 @@
+{
+  "id": "competitors",
+  "title": "quidproquo 競品追蹤（持續更新來源）",
+  "category": "marketing",
+  "topic": "content",
+  "tags": [
+    "competitor",
+    "ai-content",
+    "zh-TW",
+    "bilingual"
+  ],
+  "article_paths": [],
+  "context_terms": [
+    "AI 日報",
+    "AI 電子報",
+    "中英雙語",
+    "Stanford CS 導讀",
+    "繁體中文 AI 深度文章"
+  ],
+  "query_limit": 2,
+  "source_limit": 4,
+  "enabled": true,
+  "known_pages": [
+    "https://cs.xuyili.com/",
+    "https://aidaily.fyi/zh",
+    "https://ai.briefnewsletter.com/",
+    "https://www.communeify.com/tw/"
+  ],
+  "queries": [
+    {
+      "id": "zh-ai-daily",
+      "query": "繁體中文 AI 日報 每日更新 電子報 2026"
+    },
+    {
+      "id": "bilingual-ai-news",
+      "query": "中英雙語 AI 每日摘要 電子報 RSS 2026"
+    },
+    {
+      "id": "course-guide-zh",
+      "query": "Stanford AI 課程 中文導讀 持續更新 2026"
+    }
+  ]
+}

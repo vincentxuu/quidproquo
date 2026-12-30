@@ -21,13 +21,18 @@ series:
   order: 27
 ---
 
-> 🌏 [English version](/posts/tech/2026-10-13-mit-67960-l23-metrized-deep-learning-en)
+> :globe: [English version](/posts/tech/2026-10-13-mit-67960-l23-metrized-deep-learning-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**（對應 OCW Lec 23 Metrized Deep Learning，Jeremy Bernstein 主講）。本文依 OCW 官方逐字稿與投影片整理；逐字稿沒有時間戳，引用以段落內容定位。這堂講的是講者自己進行中的研究，他開場就請聽眾保持懷疑。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=zBvsoxC6tAo
+title: MIT 6.7960 Fall 2024 — Lec 23. Metrized Deep Learning
+```
 
 ## 這一堂要回答的問題
 
@@ -320,11 +325,6 @@ Bernstein 認為這個想法還沒有擴散開，但可以更廣泛地用：
 ## 課程影片來源
 
 2026-10-13 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=zBvsoxC6tAo
-title: MIT 6.7960 Fall 2024 — Lec 23. Metrized Deep Learning
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 23. Metrized Deep Learning](https://www.youtube.com/watch?v=zBvsoxC6tAo)
 

@@ -22,7 +22,7 @@ glossary:
     context: "HW2 的 TODO6 用它評估驗證集，且規定要用生成函式產生完整答案再比對。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-pytorch-hw2-arithmetic-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-pytorch-hw2-arithmetic-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -34,6 +34,16 @@ glossary:
 - **Assignment 2**：[資料夾](https://github.com/IKMLab/NTHU_Natural_Language_Processing/tree/main/2025/Assignments/Assignment2)裡有題目說明 [NLP_HW2_arithmetic.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment2/NLP_HW2_arithmetic.pdf)、起始碼 [main.ipynb](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Assignments/Assignment2/main.ipynb)、`arithmetic_train.csv`、`arithmetic_eval.csv`，另有[說明影片](https://youtu.be/nFQCFaRs0kE)（標題「Week 5 Thu. - Assignment 2」；[2025 課表](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md)把 HW2 掛在 W5 那一列）。
 
 存取等級是 **A3**：題目、起始碼和完整資料都公開，缺的是解答與評分腳本（在 NTU COOL）。Fall 2026 的 HW2 還沒公布，本篇內容全部是 2025 版。
+
+```youtube
+url: https://www.youtube.com/watch?v=INIrdjLVMEU
+title: Fall 2025 W4 Tue 助教課錄影
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=nFQCFaRs0kE
+title: 2025 HW2 說明影片
+```
 
 ## 助教課：交作業前的工具箱
 
@@ -136,16 +146,6 @@ PDF 建議數據盡量用文字呈現，不要只貼圖，方便批改。繳交�
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=INIrdjLVMEU
-title: Fall 2025 W4 Tue 助教課錄影
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=nFQCFaRs0kE
-title: 2025 HW2 說明影片
-```
 
 原始影片：[Fall 2025 W4 Tue 助教課錄影](https://www.youtube.com/watch?v=INIrdjLVMEU)、[2025 HW2 說明影片](https://www.youtube.com/watch?v=nFQCFaRs0kE)
 

@@ -13,7 +13,7 @@ description: "MIT 6.S191 Introduction to Deep Learning 2026 完整導讀：九�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-21-mit-6s191-introduction-to-deep-learning-en)
+> :globe: [English version](/posts/ai/2026-08-21-mit-6s191-introduction-to-deep-learning-en)
 
 **影片狀態：僅附官方入口或錄影清單。** [影片來源與說明](#課程影片來源)
 
@@ -146,24 +146,26 @@ Labs 的概念延續，但檔案不是完全相同。最明顯的是 Lab 3：202
 給自己九十分鐘。九十分鐘後如果你能說清楚 tensor shape、gradient 與下一個 TODO 在做什麼，就接 Lecture 2 與音樂生成；如果時間都花在 Python syntax，先補 Python／NumPy，再回來。這個小測試比「我有沒有數學天分」更能預測你是否適合現在開始。
 
 ## 課程影片來源
-本篇涵蓋多個講次，請由官方錄影索引依主題與講次選擇影片。2026-10-10 已即時回官方課程頁核對：2026 版列有九講的公開 YouTube 錄影（與官方播放清單前九支一致）；三個 labs 沒有專屬錄影。逐講影片附在各講文章。
+本篇涵蓋多個講次，請由官方錄影索引依主題與講次選擇影片。2026-11-09 已即時回官方課程頁核對：2026 版列有九講的公開 YouTube 錄影（與官方播放清單前九支一致）；三個 labs 沒有專屬錄影。逐講影片附在各講文章。
 
 課程與錄影入口：
 
-- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/)
+- [mit-6s191 — official course materials and recording index](https://introtodeeplearning.com/2026/index.html)
 
-查核日期：2026-10-10。
+查核日期：{{course-check}}。
 
 ## 更新紀錄
 
 
+- 2026-12-06：即時重查影片來源。課程首頁已換成 2027 年版，2026 版的連結改指向 2026 封存頁（仍列九講公開錄影）；狀態不變。
+- 2026-11-09：即時重查影片來源，官方頁面與公開頻道的狀態不變，只更新查核日期。
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-10-10：重查影片狀態。即時核對官方入口，各講錄影列在官方頁，逐講影片附在各講文章；狀態維持「僅附官方入口或錄影清單」。
 - 2026-08-22：新增九講與三個 labs 的雙語系列，並將所有 lab 連結固定到官方 `2026` branch。
 
 ## 參考資料
 
-- [MIT 6.S191 2026 課程官網](https://introtodeeplearning.com/) — 日期、九講影片與投影片、三個 labs、先修、學分、評量與公開授權
+- [MIT 6.S191 2026 課程官網](https://introtodeeplearning.com/2026/index.html) — 日期、九講影片與投影片、三個 labs、先修、學分、評量與公開授權
 - [MIT 6.S191 2025 封存站](https://introtodeeplearning.com/2025/index.html) — 十講結構與年度比較
 - [MITDeepLearning/introtodeeplearning](https://github.com/MITDeepLearning/introtodeeplearning) — 2026 labs、Colab／Google 帳號與 GPU runtime 說明、MIT License
 - [Lab 1：PyTorch 與 Music Generation](https://github.com/MITDeepLearning/introtodeeplearning/tree/2026/lab1) — RNN／LSTM、Comet 與公開解答

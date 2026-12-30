@@ -29,7 +29,7 @@ glossary:
     context: "DMM Dragon uses a thumb press instead; the Metolius Ultralight Master Cam has neither."
 ---
 
-> 🌏 [中文版](/posts/climbing/2026-10-24-climbing-cams)
+> :globe: [中文版](/posts/climbing/2026-10-24-climbing-cams)
 
 Cams are the most expensive thing on a trad rack: common sizes run about US$70–160 each. They cover what nuts can't: cracks with parallel sides and no constriction to wedge into. Taiwanese climbers just call them cams, and some shops list them as 岩楔 (nuts), so check the model name before you buy.
 
@@ -314,7 +314,11 @@ Take the cams out and wipe them that night. Longdong's salt rusts the metal part
 
 ## Next
 
-That covers everything you need to buy. The last post covers how to check your gear once you own it, and when to replace it: [Part 12: Inspection and Retirement](/posts/climbing/2026-10-19-climbing-gear-inspection-retirement-en).
+That covers the protection you need to buy. The next two posts cover the communication gear you carry once you go further: [Part 12: Satellite Messengers and PLBs](/posts/climbing/2026-11-01-satellite-messengers-plb-en) and [Part 13: Radios](/posts/climbing/2026-11-01-climbing-radios-en). The last post covers how to check your gear once you own it, and when to replace it: [Part 14: Inspection and Retirement](/posts/climbing/2026-10-19-climbing-gear-inspection-retirement-en).
+
+## Update Log
+
+- 2026-11-01: Added two posts to the series, satellite messengers and PLBs, and radios; the next-step links now point to them, and inspection and retirement is now part 14
 
 ## References
 

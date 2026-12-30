@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-16"
 date: 2026-09-16
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, developer-tools, mcp, code-review]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 32
 ---
 
+> :globe: [English version](/posts/daily/2026-09-16-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天上榜的專案有志一同地把焦點從「agent 有多聰明」移到「agent 留下的東西怎麼管」：Open Code Review 賭的是純語言模型驅動的審查不穩定，答案是把能寫死的規則寫死、只把該交給模型的部分交給模型；atlas 賭的是多個 coding agent 輪流上工時，真正流失的不是程式碼而是「為什麼這樣改」的推理過程；OpenResearch 則是把同一套「留下可查證紀錄」的邏輯，從程式碼審查搬到跑實驗。三個角度不同，處理的其實是同一種焦慮——agent 跑得越快，人類想事後追溯就越難。
 
 ## Trending Repos
 
-### alibaba/open-code-review ⭐ 28,008（今日 GitHub Trending 第一名）
+### alibaba/open-code-review ★ 28,008（今日 GitHub Trending 第一名）
 
 [GitHub](https://github.com/alibaba/open-code-review)　·　Go　·　Apache-2.0
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### pacifio/atlas ⭐ 4,545
+### pacifio/atlas ★ 4,545
 
 [GitHub](https://github.com/pacifio/atlas)　·　Rust　·　MIT
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### alphaXiv/OpenResearch ⭐ 3,168
+### alphaXiv/OpenResearch ★ 3,168
 
 [GitHub](https://github.com/alphaXiv/OpenResearch)　·　Rust　·　MIT
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### melgarafael/DeskcommCRM ⭐ 2,714
+### melgarafael/DeskcommCRM ★ 2,714
 
 [GitHub](https://github.com/melgarafael/DeskcommCRM)　·　TypeScript　·　MIT
 
@@ -61,7 +64,7 @@ series:
 
 ---
 
-### JustVugg/colibri ⭐ 33,463
+### JustVugg/colibri ★ 33,463
 
 [GitHub](https://github.com/JustVugg/colibri)　·　C　·　Apache-2.0
 

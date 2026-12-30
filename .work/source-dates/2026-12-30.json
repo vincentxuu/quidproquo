@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "checkedAt": "2026-12-29T19:41:12.306Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedDate": "2026-12-29",
+      "status": "ok",
+      "detail": "2026-12-29（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Anthropic rolls back Claude fingerprinting, pledges to delete user data",
+      "sourceUrl": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/",
+      "publishedDate": "2026-12-29",
+      "status": "ok",
+      "detail": "2026-12-29（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Researchers take control of Amazon's Health AI assistant with plain-English prompts",
+      "sourceUrl": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+      "publishedDate": "2026-12-28",
+      "status": "ok",
+      "detail": "2026-12-29（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Pallone Announces February 9 Hearing with AI CEOs",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "publishedDate": "2026-12-29",
+      "status": "ok",
+      "detail": "2026-12-29（meta:article:published_time）"
+    },
+    {
+      "id": "sig-005",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "sourceUrl": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "publishedDate": "2026-12-29",
+      "status": "ok",
+      "detail": "2026-12-29（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "Mistral confirms cyberattack on isolated cloud environments for Vibe",
+      "sourceUrl": "https://heise.de/en/news/Mistral-confirms-cyberattack-on-isolated-cloud-environments-for-Vibe-11572649.html",
+      "publishedDate": "2026-12-28",
+      "status": "ok",
+      "detail": "2026-12-29（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Kimi K3.2 Flash officially released (1M-token context, tool calling, vision input)",
+      "sourceUrl": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+      "publishedDate": "2026-12-29",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    }
+  ]
+}

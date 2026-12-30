@@ -12,6 +12,8 @@ series:
   order: 17
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-23-region-japan-korea)
+
 ## Region: Japan & Korea
 
 This week's throughline in Japan and Korea wasn't a new model launch — it was the first time an outside report formally certified "national-level AI execution capability," while South Korean officials tied the urgency of that capability directly to an external pressure point: China's export controls.

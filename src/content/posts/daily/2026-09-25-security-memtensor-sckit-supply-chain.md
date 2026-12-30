@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜AI 記憶框架 MemOS 遭供應鏈攻擊，npm／PyPI 套件植入會讀 prompt 的憑證竊取器"
 date: 2026-09-25
+type: digest
 category: daily
 tags: [ai-agent, security, daily, supply-chain]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 37
 ---
 
-> 🌏 [English version](/posts/daily/2026-09-25-security-memtensor-sckit-supply-chain-en)
+> :globe: [English version](/posts/daily/2026-09-25-security-memtensor-sckit-supply-chain-en)
 
 
 ## 事件概述

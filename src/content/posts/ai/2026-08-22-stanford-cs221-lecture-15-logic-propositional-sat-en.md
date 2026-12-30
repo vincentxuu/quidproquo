@@ -13,13 +13,18 @@ description: "A lecture-by-lecture reading of Stanford CS221 Autumn 2025 Lecture
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-15-logic-propositional-sat)
+> :globe: [中文版](/posts/ai/2026-08-22-stanford-cs221-lecture-15-logic-propositional-sat)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This article covers **Stanford CS221, Autumn 2025, Lecture 15**, taught by Percy Liang on 2025-11-10. The [official course site](https://stanford-cs221.github.io/autumn2025/) fixes the offering and assignments; the primary artifact is the executable lecture's [`propositional_logic.py`](https://stanford-cs221.github.io/autumn2025-lectures/?trace=propositional_logic). Rather than flattening “logic” into a glossary, this reading follows the source in execution order and connects each definition, example, and reduction.
 
 > Material gap: Official lecture material and video are public; Canvas interactions, assignment solutions, and hidden tests are unavailable.
+
+```youtube
+url: https://www.youtube.com/watch?v=Q7V13XriJEc
+title: Stanford CS221 | Autumn 2025 | Lecture 15: Logic I
+```
 
 ## Why logic: the lecture's starting problem
 
@@ -140,11 +145,6 @@ It does not provide Canvas interactions, assignment solutions, hidden tests, or 
 ## Course video sources
 
 The video below is the public Stanford Online recording of CS221 Autumn 2025 Lecture 15, the same term and lecture number this article follows. It matches item 15 of the official playlist (title checked against the live playlist page).
-
-```youtube
-url: https://www.youtube.com/watch?v=Q7V13XriJEc
-title: Stanford CS221 | Autumn 2025 | Lecture 15: Logic I
-```
 
 Original videos: [Stanford CS221 | Autumn 2025 | Lecture 15: Logic I](https://www.youtube.com/watch?v=Q7V13XriJEc)
 

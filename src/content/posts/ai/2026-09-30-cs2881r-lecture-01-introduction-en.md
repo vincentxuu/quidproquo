@@ -24,7 +24,7 @@ glossary:
     context: "Boaz uses it to separate capability-based from impact-based definitions of AGI."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-cs2881r-lecture-01-introduction)
+> :globe: [中文版](/posts/ai/2026-09-30-cs2881r-lecture-01-introduction)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -35,6 +35,11 @@ glossary:
 The hardest part of the first class in an AI safety course is not listing risks. It is agreeing on what you are worried about. Some people expect superhuman AI within five years; others think AI is the next electricity. Their definitions of "safety" are far apart.
 
 The first lecture of [CS 2881R](https://boazbk.github.io/mltheoryseminar/fall2025/) (2025-09-04) handles this by assigning two readings with opposite views plus one on measurement, then taking the definitions apart in class. This post follows the same three pieces: what to read, what Boaz covered, and what the student experiment found.
+
+```youtube
+url: https://www.youtube.com/watch?v=-NCiWaRS6So
+title: CS2881R Fall 2025 L1: Introduction
+```
 
 ## Materials for this lecture
 
@@ -162,11 +167,6 @@ One thing to do tonight: write one sentence each for a capability-based and an i
 ## Course video sources
 
 The corresponding public YouTube recording was verified against the official Fall 2025 lecture schedule.
-
-```youtube
-url: https://www.youtube.com/watch?v=-NCiWaRS6So
-title: CS2881R Fall 2025 L1: Introduction
-```
 
 Original videos: [CS2881R Fall 2025 L1: Introduction](https://www.youtube.com/watch?v=-NCiWaRS6So)
 

@@ -28,7 +28,7 @@ glossary:
         url: "https://aclanthology.org/2021.acl-long.186/"
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cs224u-hw1-multidomain-sentiment)
+> :globe: [中文版](/posts/ai/2026-09-29-cs224u-hw1-multidomain-sentiment)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -41,6 +41,11 @@ The previous two posts covered the Transformer and its model families. This one 
 It is also the template for every assignment in the course. At the start of the [Homework 1 overview video](https://www.youtube.com/watch?v=PzvvtyK0QOk), Potts says the later assignments follow the same rhythm and philosophy. Understanding this one's structure pays off.
 
 This post covers the question structure, the points, the resources you need, and where the notebook breaks if you run it unchanged today. **It gives no solutions.**
+
+```youtube
+url: https://www.youtube.com/watch?v=PzvvtyK0QOk
+title: Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off
+```
 
 ## Where it sits in the course
 
@@ -156,11 +161,6 @@ One thing to do tonight: open the notebook, read only the four directions in Que
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=PzvvtyK0QOk
-title: Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off
-```
 
 Original videos: [Stanford XCS224U: Natural Language Understanding I Homework 1 I Overview: Bake Off](https://www.youtube.com/watch?v=PzvvtyK0QOk)
 

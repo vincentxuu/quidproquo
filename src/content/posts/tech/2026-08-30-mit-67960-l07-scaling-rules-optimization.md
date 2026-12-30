@@ -19,13 +19,18 @@ series:
   order: 12
 ---
 
-> 🌏 [English version](/posts/tech/2026-08-30-mit-67960-l07-scaling-rules-optimization-en)
+> :globe: [English version](/posts/tech/2026-08-30-mit-67960-l07-scaling-rules-optimization-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**。影片、投影片、作業全公開於 [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/)。本講由 **Jeremy Bernstein** 授課，必讀材料為他的筆記 *Steepest Descent*。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=VcGPE4s_oNw
+title: MIT 6.7960 Fall 2024 — Lec 07. Scaling Rules for Optimization
+```
 
 ## 為什麼要單獨講「優化的縮放定律」
 
@@ -103,11 +108,6 @@ class LinearMUP(nn.Module):
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=VcGPE4s_oNw
-title: MIT 6.7960 Fall 2024 — Lec 07. Scaling Rules for Optimization
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 07. Scaling Rules for Optimization](https://www.youtube.com/watch?v=VcGPE4s_oNw)
 

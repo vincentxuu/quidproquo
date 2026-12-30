@@ -13,7 +13,7 @@ description: "Stanford CS230（2025 秋季）Lecture 6 完整導讀：喚醒詞�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-16-cs230-ai-project-strategy-en)
+> :globe: [English version](/posts/ai/2026-08-16-cs230-ai-project-strategy-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -24,6 +24,11 @@ draft: false
 **先提醒一件事**：[官網 syllabus](https://cs230.stanford.edu/syllabus/) 的 Lecture 6 條目寫的是「職涯建議／論文閱讀／醫療 AI 客座」配 2024 年的投影片——**那是過期的**。實際錄下來的整堂課是 AI Project Strategy，開場第一句就是 "continue our discussion on AI project strategy"。職涯是 Lecture 9。
 
 這一講用兩個例子：前半是**語音控制檯燈的喚醒詞偵測**（end-to-end 單一模型），後半是 **AI deep researcher**（多元件 pipeline）。後半那段是全系列最能直接搬到 LLM 應用的內容。
+
+```youtube
+url: https://www.youtube.com/watch?v=s6JVGzABKho
+title: Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy
+```
 
 ## 為什麼要教這個
 
@@ -57,9 +62,9 @@ draft: false
 
 **怎麼做文獻搜尋**（很具體，可直接抄）：
 
-❌ 錯的做法：把論文一讀到 100% 讀完，再把論文二讀到 100%。
+✗ 錯的做法：把論文一讀到 100% 讀完，再把論文二讀到 100%。
 
-✅ 他的做法：幾次搜尋拉出一把資源 → **全部只略讀** → 略讀過程中發現引用，順藤摸瓜 → 找到那篇真正關鍵的（可能是第七篇）→ **才投入時間讀透**。
+✓ 他的做法：幾次搜尋拉出一把資源 → **全部只略讀** → 略讀過程中發現引用，順藤摸瓜 → 找到那篇真正關鍵的（可能是第七篇）→ **才投入時間讀透**。
 
 > 「你真正讀完的資源數量非常少，但你花大量時間在**跳來跳去**、對更廣的一批論文建立粗略理解。」
 
@@ -124,7 +129,7 @@ overfitting → 先試 regularization，然後補資料。
 
 **聲音會相加**——把兩段波形直接相加，聽起來就像那句話在那個背景噪音下被說出來。所以：背景噪音（線上大量存在，**要看授權條款**）+ 幾段乾淨的「Robert turn on」→ 相加 → 大量正例。
 
-**⚠️ 但這裡有個陷阱，是本講最漂亮的一個洞見：**
+**:warning: 但這裡有個陷阱，是本講最漂亮的一個洞見：**
 
 > 「如果你完全照我剛講的做，你**不會得到一個 Robert turn on 偵測器，你會得到一個語音活動偵測器**。因為背景噪音很多，而唯一有人說話的時候說的都是 Robert turn on，那模型只要判斷『**是不是有人在講話**』就好了，那比真的辨識詞容易太多。」
 
@@ -251,11 +256,6 @@ Ng 用的例子已經是 LLM pipeline 了，所以幾乎不用轉譯。真正值
 下列影片取自 Stanford Online 的 CS230 Autumn 2025 官方播放清單；2026-10-10 已即時對照播放清單的講次標題與影片 ID，兩者相符。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 6（Andrew Ng 主講，長度 1:15:18 與文中「1 小時 15 分」相符；開場字幕即「continue our discussion on AI project strategy」）。逐項對過字幕，皆有對應：Robert 檯燈、先做文獻搜尋與略讀、寄信給論文作者（約 10 分鐘、約 50% 回覆）、電玩只有約 20 種車、100 個訓練音檔／25 個 dev／0 個 test、97% 準確率等同 print zero、1:10 與 1:30 的不平衡說法、複製正例與拉長窗口、「語音活動偵測器」陷阱、debugging 而非 development、一天修一個問題與 4 小時／3 週的訓練週期、「慢兩倍」、nasa.gov 對 bobsbackyardastronomyblog.com、10 到 100 個查詢、百分比不必加總到 100%、「三四個小時」的 error analysis。字幕全程未提到投影片，「無專屬投影片」無法由字幕證實，但與字幕不矛盾。無需修改正文。
-
-```youtube
-url: https://www.youtube.com/watch?v=s6JVGzABKho
-title: Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy
-```
 
 原始影片：[Stanford CS230 | Autumn 2025 | Lecture 6: AI Project Strategy](https://www.youtube.com/watch?v=s6JVGzABKho)
 

@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-27",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/new and cs.MA/new, announcement batch Friday 2026-12-25 (same batch as 2026-12-26; weekend, no new announcement); cs.AI first ~49 titles, cs.MA all 16, cs.CL not read",
+    "layerB": [
+      "HF Daily Papers API first 100k chars (RSIBench, 2612.39025, 2612.37946)",
+      "Semantic Scholar not queried (papers too new for citations)"
+    ],
+    "layerC": "watch entries from 2026-12-26 re-read (39801, 39815, 40277); no new signals"
+  },
+  "generatedAt": "2026-12-26T19:10:00Z",
+  "toolDegradation": "groundlane refused (sign-in required); Exa/Tavily not used; used built-in WebFetch for arXiv listing, abs, html and HF API",
+  "candidates": [
+    {
+      "arxivId": "2612.40097",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "selected",
+      "reason": "selected: 360 tasks/1,440 handoffs with paired full-record baseline; 16.8% status drift, 32.7% reversals at full recall; conditional pass (no human validation of judges, appendix truncated)",
+      "venue": "arXiv preprint",
+      "institution": "not listed",
+      "credibility": "conditional-pass",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-confirmed",
+      "hiddenAssumption": "action change reflects reinterpretation, and LLM-judge drift labels match human judgment",
+      "hiddenAssumptionImpact": "drift rate may shift but omission and reversal numbers stand",
+      "presentation": "clear",
+      "todayImportance": "high"
+    },
+    {
+      "arxivId": "2612.39946",
+      "title": "What Makes an LLM Swarm Police Itself?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "decision": "selected",
+      "reason": "selected: 178-swarm factorial with strict verifier labels, CIs and released logs; conditional pass (reporting judge failed human check kappa 0.30)",
+      "venue": "arXiv preprint",
+      "institution": "University of Maryland",
+      "credibility": "conditional-pass",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "partial-artifacts",
+      "hiddenAssumption": "planted-cheat small swarms represent real incidents",
+      "hiddenAssumptionImpact": "magnitudes may not scale; model-dependence of reporting still informative",
+      "presentation": "clear",
+      "todayImportance": "medium"
+    },
+    {
+      "arxivId": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "decision": "selected",
+      "reason": "selected: held-out evaluation of harness self-improvement, 7 models x 4 domains, 177 HF upvotes; conditional pass (single search per cell, small held-out sets)",
+      "venue": "arXiv preprint",
+      "institution": "UBC, Vector Institute, Waterloo",
+      "credibility": "conditional-pass",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "partial-artifacts",
+      "hiddenAssumption": "one search per cell represents expected lift",
+      "hiddenAssumptionImpact": "per-model ranking unstable; mean lift interval still positive",
+      "presentation": "clear",
+      "todayImportance": "high"
+    },
+    {
+      "arxivId": "2612.39801",
+      "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
+      "source": [
+        "layerA",
+        "layerC"
+      ],
+      "sourceCount": 2,
+      "decision": "watch",
+      "reason": "watch: monitor paper not read in depth again; weaker than swarm/handoff papers on a concrete measured finding",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed"
+    },
+    {
+      "arxivId": "2612.39815",
+      "title": "Safe Automated Research",
+      "source": [
+        "layerA",
+        "layerC"
+      ],
+      "sourceCount": 2,
+      "decision": "watch",
+      "reason": "watch: title relevant, body not read this round; revisit",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed"
+    },
+    {
+      "arxivId": "2612.40277",
+      "title": "Improving Attacks on Agents with Adversarial Decision Support",
+      "source": [
+        "layerA",
+        "layerC"
+      ],
+      "sourceCount": 2,
+      "decision": "watch",
+      "reason": "watch: security-relevant but body not read; weaker signal than RSIBench",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed"
+    },
+    {
+      "arxivId": "2612.39025",
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "decision": "rejected",
+      "reason": "rejected: seen only as HF Daily title with 12 upvotes, abstract not read; weaker than RSIBench signal",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.37946",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "decision": "watch",
+      "reason": "watch: relevant to multi-agent security; only title and 6 upvotes seen, abstract not read",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed"
+    }
+  ]
+}

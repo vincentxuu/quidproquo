@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-18",
+  "checkedAt": "2026-12-17T19:37:02.213Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Perplexity releases Hydra 1 Flash, a 321B open-weight web-research model (MIT)",
+      "sourceUrl": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+      "publishedDate": "2026-12-16",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-002",
+      "title": "Adobe unveils CX Enterprise tools for brands to engage personal AI agents (Commerce Business Agent)",
+      "sourceUrl": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+      "publishedDate": "2026-12-16",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-003",
+      "title": "Palo Alto Networks to acquire Clutch Security to secure AI agent identities",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+      "publishedDate": "2026-12-17",
+      "status": "ok",
+      "detail": "2026-12-17（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Four states sue OpenAI, Anthropic, Google, Meta and others to halt high-risk AI development",
+      "sourceUrl": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（time）"
+    },
+    {
+      "id": "sig-005",
+      "title": "House Democrats release 'AI Bill of Rights' framework for the 120th Congress",
+      "sourceUrl": "https://foushee.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（meta:date）"
+    },
+    {
+      "id": "sig-006",
+      "title": "Anthropic in talks to raise about $17B to buy Nvidia chips under Nvidia's financing platform",
+      "sourceUrl": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
+      "publishedDate": "2026-12-16",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-007",
+      "title": "Physical Intelligence raises $1.5B at $20.6B valuation and launches π1 robot model",
+      "sourceUrl": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+      "publishedDate": "2026-12-16",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-008",
+      "title": "Maincode releases Matilda Quokka 1, a 40B open-weights model stitched from Qwen layers",
+      "sourceUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+      "publishedDate": "2026-12-17",
+      "status": "ok",
+      "detail": "2026-12-17（time）"
+    },
+    {
+      "id": "sig-009",
+      "title": "Omnigent CVE-2026-62674: shared agent bundle overwrite leads to authenticated runner RCE",
+      "sourceUrl": "https://github.com/advisories/GHSA-jrrm-9hc7-2v3h",
+      "publishedDate": "2026-12-17",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-010",
+      "title": "Zscaler's Z-Agent earns AIUC-1 certification for AI agent security",
+      "sourceUrl": "https://www.zscaler.com/blogs/product-insights/zscaler-s-z-agent-earns-independent-aiuc-1-certification-ai-security",
+      "publishedDate": "2026-12-17",
+      "status": "ok",
+      "detail": "2026-12-17（json-ld）"
+    },
+    {
+      "id": "sig-011",
+      "title": "Brazil's Chamber of Deputies fast-tracks AI bill PL 2338 with copyright pay and larger fines",
+      "sourceUrl": "https://www.riotimesonline.com/brazil-chamber-fast-tracks-ai-law-pl-2338",
+      "publishedDate": "2026-12-17",
+      "status": "ok",
+      "detail": "2026-12-17（json-ld）"
+    },
+    {
+      "id": "sig-012",
+      "title": "Mexico's Senate unveils AI bill with mandatory certification for high-risk systems",
+      "sourceUrl": "https://www.bnamericas.com/en/news/mexicos-senate-unveils-ai-bill-with-mandatory-certification-for-high-risk-systems",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（json-ld）"
+    },
+    {
+      "id": "sig-013",
+      "title": "South Korea launches 'AI for All' giving citizens free AI agents built on homegrown models",
+      "sourceUrl": "https://fortune.com/2026/12/16/south-korea-free-ai-agents-homegrown-models/",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（json-ld）"
+    },
+    {
+      "id": "sig-014",
+      "title": "German-led proposal would make AI providers pay creators, exposing EU copyright reform divisions",
+      "sourceUrl": "https://www.mlex.com/mlex/artificial-intelligence/articles/2568522",
+      "publishedDate": "2026-12-17",
+      "status": "ok",
+      "detail": "2026-12-17（json-ld）"
+    },
+    {
+      "id": "sig-015",
+      "title": "Google announces Gemini Live 1 and Gemini Live Duplex 1 real-time audio-video models",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-17（json-ld）"
+    },
+    {
+      "id": "sig-016",
+      "title": "Meta introduces Muse Video 2 and Muse Image 2 with API for creation agents",
+      "sourceUrl": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（json-ld）"
+    },
+    {
+      "id": "sig-017",
+      "title": "Cyera raises $1B Series H at $20B valuation to secure the agentic enterprise",
+      "sourceUrl": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+      "publishedDate": "2026-12-16",
+      "status": "ok",
+      "detail": "2026-12-16（json-ld）"
+    }
+  ]
+}

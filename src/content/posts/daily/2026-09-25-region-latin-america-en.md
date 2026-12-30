@@ -12,6 +12,8 @@ series:
   order: 11
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-25-region-latin-america)
+
 ## Region: Latin America
 
 This week brought concrete moves across three layers of Latin America's AI landscape at once — corporate, policy, and cross-regional cooperation. This is the first time this series covers Latin America, and the timing follows three clear "firsts" landing in the same week: a Silicon Valley unicorn setting up its first local office, Chile's Congress passing its first reading of an anti-deepfake bill, and the EU launching its first transatlantic AI supercomputing network.

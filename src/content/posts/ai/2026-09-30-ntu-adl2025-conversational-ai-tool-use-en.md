@@ -25,7 +25,7 @@ glossary:
     context: "The first topic of ADL videos 13.6/13.7."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-adl2025-conversational-ai-tool-use)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-adl2025-conversational-ai-tool-use)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -53,6 +53,26 @@ Videos 13.6 and 13.7 show the same picture, carry an identical original audio tr
 Examples marked "made up for this post" are not from the lecture.
 
 After reading you should be able to do five things: say what each of the four modules of a task-oriented dialogue system does and map them to the steps a language model takes when using tools; explain why a language model without external tools "acts out" a lookup; compare how LaMDA, BlenderBot, WebGPT, and Toolformer teach a model to use tools and where each one's training data comes from; say what giving an agent a "speak" action is good for; and list the ways conversations are evaluated and what each costs.
+
+```youtube
+url: https://www.youtube.com/watch?v=8EV-Qw2iYYE
+title: ADL 13.1: Learning to Converse and Interact
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=LHhxbXKfnKs
+title: ADL 13.2: Tool Use in LLMs – LaMDA
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=fzzOlH0t0_w
+title: ADL 13.7: User Interaction
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=rThWbHBA6e4
+title: ADL 13.8: Theory-of-Mind
+```
 
 ## Two kinds of "conversation"
 
@@ -365,26 +385,6 @@ Previous lecture: [Lecture 12, Reasoning](/posts/ai/2026-09-30-ntu-adl2025-reaso
 ## Course video sources
 
 These videos were checked on 2026-10-10 against the official YouTube playlist (lecture numbers and titles match); no timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=8EV-Qw2iYYE
-title: ADL 13.1: Learning to Converse and Interact
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=LHhxbXKfnKs
-title: ADL 13.2: Tool Use in LLMs – LaMDA
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=fzzOlH0t0_w
-title: ADL 13.7: User Interaction
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=rThWbHBA6e4
-title: ADL 13.8: Theory-of-Mind
-```
 
 Original videos: [13.1 Learning to Converse and Interact](https://www.youtube.com/watch?v=8EV-Qw2iYYE), [13.2 Tool Use in LLMs – LaMDA](https://www.youtube.com/watch?v=LHhxbXKfnKs), [13.3 Tool Use in LLMs – BlenderBot](https://www.youtube.com/watch?v=B5s3XJIbQtc), [13.4 Tool Use in LLMs – WebGPT](https://www.youtube.com/watch?v=SVIgPfF16pE), [13.5 Toolformer](https://www.youtube.com/watch?v=PdPK_f-aH3I), [13.6 Plan-and-Execute](https://www.youtube.com/watch?v=FK-r_-dVHcI), [13.7 User Interaction](https://www.youtube.com/watch?v=fzzOlH0t0_w), [13.8 Theory-of-Mind](https://www.youtube.com/watch?v=rThWbHBA6e4), [13.9 Conversation Evaluation](https://www.youtube.com/watch?v=gjiKrxiAyNI)
 

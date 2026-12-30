@@ -26,7 +26,7 @@ glossary:
     context: "L10 投影片第 51–72 頁。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-mcunet-tinyml-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-mcunet-tinyml-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -39,6 +39,11 @@ glossary:
 前九講的壓縮手法——剪枝、量化、NAS、蒸餾——都在回答「模型怎麼變小」。L10 換一個問法：小到多小才夠？答案取決於你要部署的那顆晶片。這一講把目標設在最極端的一端：微控制器（MCU），一顆可能只賣幾塊美元、沒有作業系統、SRAM 以 kB 計的晶片。
 
 投影片第 2 頁的 Lecture Plan 有四項：什麼是 tinyML、tinyML 的挑戰、tiny 神經網路設計、應用（視覺、語音、時間序列／異常偵測）。本篇照這個順序走。
+
+```youtube
+url: https://www.youtube.com/watch?v=uR1KKhIhHEk
+title: EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940, Fall 2024)
+```
 
 ## 什麼是 tinyML：從雲端一路縮到 IoT
 
@@ -152,11 +157,6 @@ Song Han 用一條光譜開場（第 5–8 頁）：**Cloud AI → Mobile AI →
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=uR1KKhIhHEk
-title: EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=uR1KKhIhHEk)
 

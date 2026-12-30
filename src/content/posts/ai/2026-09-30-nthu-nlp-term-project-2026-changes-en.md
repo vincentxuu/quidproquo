@@ -13,7 +13,7 @@ description: "The closing post of the NTHU Hung-Yu Kao NLP series: Fall 2025 ter
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-term-project-2026-changes)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-term-project-2026-changes)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -22,6 +22,16 @@ draft: false
 The first 18 posts walked through one semester of Fall 2025 materials. This one covers two things they skipped: what the 2025 term project, worth 30% of the grade, asked for, and what changed in 2026.
 
 Official materials used: the 2025 [W0_Syllabus.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W0_Syllabus.pdf) and [Course_summary.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/Course_summary.pdf), the recordings in rows W14–W16 of the [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md), the 2026 [Syllabus-115.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2026/Slides/Syllabus-115.pdf), and the schedule on the [repo's front page](https://github.com/IKMLab/NTHU_Natural_Language_Processing). Access ratings: Fall 2025 is **A3, enough for self-study**, though the term project only reaches syllabus level; Fall 2026 is **A2 (in progress)**. The scale is defined in the [global AI/CS course map](/posts/learning/2026-08-21-global-ai-cs-course-map-en).
+
+```youtube
+url: https://www.youtube.com/watch?v=_hzMv789JQ8
+title: Week 14 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=03_BDLu3DDU
+title: Week 15 Tue.
+```
 
 ## 2025: the term project is worth 30%
 
@@ -157,16 +167,6 @@ Series navigation: previous, [course summary and LLM reasoning notes](/posts/ai/
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=_hzMv789JQ8
-title: Week 14 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=03_BDLu3DDU
-title: Week 15 Tue.
-```
 
 Original videos: [Week 14 Tue.](https://www.youtube.com/watch?v=_hzMv789JQ8)、[Week 15 Tue.](https://www.youtube.com/watch?v=03_BDLu3DDU)、[Week 15 Thu.](https://www.youtube.com/watch?v=w48WxRz6LXE)、[Week 16 Tue.](https://www.youtube.com/watch?v=3AsbuOlSWpQ)、[Week 16 Thu.](https://www.youtube.com/watch?v=jQUHM3MQisw)
 

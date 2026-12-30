@@ -23,7 +23,7 @@ glossary:
     context: "Lec 27 lists it alongside SFT and RL as the three ways to improve an agent with environments, and notes it works for closed-weight models."
 ---
 
-> 🌏 [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-25-27-protein-agents-closing)
+> :globe: [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-25-27-protein-agents-closing)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -32,6 +32,16 @@ This guide is based on the official materials of [CS189 Spring 2026](https://eec
 [The previous post on Lec 23–24](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-23-24-llm-training-ssl-en) turned the transformer into an LLM and finished self-supervised learning. The final three lectures introduce no new basic tools. Instead they carry the semester's material to two frontiers, protein design and agents. The topics look unrelated, but they share one question: **when you ask a model to make decisions for you, not just predictions, how do you know it can be trusted?**
 
 The schedule lists no Bishop readings for these three lectures.
+
+```youtube
+url: https://www.youtube.com/watch?v=V-SJk4AJ-xc
+title: Lecture 25 video
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=yRgSQCXr8M0
+title: Lecture 27 video
+```
 
 ## Lec 25: AI for protein engineering
 
@@ -213,16 +223,6 @@ These directions follow the threads CS189's last lectures leave open, using guid
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. The official schedule lists no recording for Lecture 26 (the guest lecture). No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=V-SJk4AJ-xc
-title: Lecture 25 video
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=yRgSQCXr8M0
-title: Lecture 27 video
-```
 
 Original videos: [Lecture 25 video](https://www.youtube.com/watch?v=V-SJk4AJ-xc)、[Lecture 27 video](https://www.youtube.com/watch?v=yRgSQCXr8M0)
 

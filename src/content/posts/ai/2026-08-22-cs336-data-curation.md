@@ -13,13 +13,18 @@ description: "Stanford CS336 Spring 2026 Lecture 14 導讀：document filtering�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-cs336-data-curation-en)
+> :globe: [English version](/posts/ai/2026-08-22-cs336-data-curation-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **CS336 Spring 2026 Lecture 14: Data (filtering, deduplication, mixing, synthetic data)**，2026 年 5 月 13 日由 Percy Liang 主講。主要來源是官方可執行講義 [`lecture_14.py`](https://github.com/stanford-cs336/lectures/blob/main/lecture_14.py)。
 
 Lecture 13 找 raw sources；這一講決定哪些內容真正進入 token stream。Filtering、dedup 與 mixing 常被叫做 preprocessing，實際上每一步都在定義模型會學到的分布。
+
+```youtube
+url: https://www.youtube.com/watch?v=5sxHosTLPF8
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data
+```
 
 ## Filtering 是多個低精度判斷的組合
 
@@ -64,11 +69,6 @@ Software-engineering data 更難。可從 GitHub PR 建真實 tasks、讓模型�
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 14（Data，第二天）。字幕涵蓋 language ID、品質分類器（fastText）、toxicity filtering、hash／near duplicates（MinHash、Jaccard）、mixing、epoch cap、regression-based mixing、teacher 產生的 reasoning 資料與 SWE 合成任務。字幕只講到 toxicity filtering，沒有 PII、成人內容等類別，已把該句改為標明本站補充；其餘逐句未比對。
-
-```youtube
-url: https://www.youtube.com/watch?v=5sxHosTLPF8
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data](https://www.youtube.com/watch?v=5sxHosTLPF8)
 

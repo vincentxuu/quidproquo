@@ -13,7 +13,7 @@ description: "Stanford CS230（2025 秋季）Lecture 8 完整導讀：從 prompt
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-16-cs230-agents-prompts-rag-en)
+> :globe: [English version](/posts/ai/2026-08-16-cs230-agents-prompts-rag-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -24,6 +24,11 @@ draft: false
 這是全系列流量偏高的一講（2026-10-10 頁面顯示約 51 萬觀看，次於 Lecture 1 的約 73 萬）。而且它在 2024 年還只是 Lecture 9 的一行標題「RAG and AI Agents」、**沒有投影片**；2025 年才擴成 110 分鐘的完整一講。這個變化本身就是這幾年重心移動的縮影。
 
 （**這一講和站上既有的 [Agent 生產線](/series/agent)、[AI Agent 實戰](/series/ai-agent-systems)、[RAG 技法大全](/series/rag-techniques) 三個系列有大量重疊。** 本文照課堂內容完整寫，重疊的段落會在結尾指向站上更深的展開。）
+
+```youtube
+url: https://www.youtube.com/watch?v=k1njvbBmfsw
+title: Stanford CS230 | Autumn 2025 | Lecture 8: Agents, Prompts, and RAG
+```
 
 ## 開場：兩個軸
 
@@ -157,7 +162,7 @@ Katanforoosh 補充：LLM **極難控制**。他舉的例子——2016 年微軟
 
 > 「他本來是想讓模型講話像公司裡的人，**結果它真的變得像人——而不是照指令做事。**」
 
-**⚠️ 這個立場在下一篇會被正面挑戰。** Lecture 9 的客座講者 Laurence Moroney 說「未來兩三年開發者最需要的技能就是 fine-tuning」——兩人講的其實是不同市場，這條張力留到下一篇處理。
+**:warning: 這個立場在下一篇會被正面挑戰。** Lecture 9 的客座講者 Laurence Moroney 說「未來兩三年開發者最需要的技能就是 fine-tuning」——兩人講的其實是不同市場，這條張力留到下一篇處理。
 
 ## RAG
 
@@ -247,7 +252,7 @@ McKinsey 研究的一家金融機構，做一份信用風險備忘錄要**一到
 
 加入 GenAI agent 後**時間減少 20–60%**：關係經理直接與 agent 系統合作，agent 把專案拆成任務指派給專門 agent、收集分析、起草，兩位人類再一起審閱給回饋。
 
-> **⚠️ 這個案例是真的，但數字要小心。** McKinsey 確實有這個信用風險備忘錄的 agentic 案例，
+> **:warning: 這個案例是真的，但數字要小心。** McKinsey 確實有這個信用風險備忘錄的 agentic 案例，
 > 不過**它的網站擋掉我的擷取工具**，我只能從轉述查到內容，無法核對原文。而轉述版本和課堂說法有兩處出入：
 > 資料來源是**「至少十個」**不是十五個以上；20–60% 是**「生產力提升」**不是「時間減少」
 > （另有「信用周轉時間改善 30%」是分開的一個數字）。**生產力提升 60% 和時間減少 60% 不是同一件事。**
@@ -335,11 +340,6 @@ McKinsey 研究的一家金融機構，做一份信用風險備忘錄要**一到
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 8（長度 1:49:54 與文中「1 小時 50 分」相符；開場字幕即「another lecture for CS230…beyond LLM」）。逐項對過字幕，皆有對應：Microsoft 2016 Twitter bot 16 小時下架、Altman 與 Musk 的 LLM 宣傳機器之爭、needle in a haystack（聖經）、BCG 的 jagged frontier 與「falling asleep at the wheel」、centaur／cyborg、「prompt engineer」的看法、reflection 與 chain of thought、Jane 的 prompt template、八輪之後的對話切章、chaining 為最受歡迎的技巧、Prompt Fu（Promptfoo）並排五個 LLM、不建議 fine-tuning 與 Slack fine-tuning 笑話（字幕歸於 Ross Lazerowitz 的實驗）、HyDE 與 chunking、退款的 agentic 對照、工作記憶／長期記憶與三秒、MCP、決定論與模糊、human-in-the-loop 申訴、McKinsey 信用風險案例、LLM traces、客觀／主觀評估、multi-agent 的平行與重用、智慧家庭與冰箱、architecture search、嬰兒比喻、「不教第 17 種 RAG 優化」。一處修正：原寫「全系列流量最高、46 萬觀看、是第二名的三倍」不成立，2026-10-10 頁面顯示約 51 萬觀看，次於 Lecture 1 的約 73 萬，已更正。
 
-```youtube
-url: https://www.youtube.com/watch?v=k1njvbBmfsw
-title: Stanford CS230 | Autumn 2025 | Lecture 8: Agents, Prompts, and RAG
-```
-
 原始影片：[Stanford CS230 | Autumn 2025 | Lecture 8: Agents, Prompts, and RAG](https://www.youtube.com/watch?v=k1njvbBmfsw)
 
 課程與錄影入口：
@@ -364,7 +364,7 @@ title: Stanford CS230 | Autumn 2025 | Lecture 8: Agents, Prompts, and RAG
 - [模型只是元件，harness 才是系統](/posts/ai/2026-08-10-model-component-harness-system) — 站上文章，模糊工程的工程版本
 - [Navigating the Jagged Technological Frontier](https://www.hbs.edu/faculty/Pages/item.aspx?num=64700) — Dell'Acqua et al., HBS Working Paper 24-013（2023/09，後刊於 Organization Science）。**鋸齒狀邊界的原始研究**：758 位 BCG 顧問、18 項任務；邊界內多完成 12.2% 的任務、快 25.1%、品質評分高 40%，**邊界外用 AI 答對的機率反而低 19%**
 - [Promptfoo](https://promptfoo.dev/) — 課堂點名團隊在用的 LLM eval 工具
-- [Embracing generative AI in credit risk](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/embracing-generative-ai-in-credit-risk) — McKinsey。信用風險備忘錄案例的出處。**注意：mckinsey.com 擋掉我的擷取工具，我沒能核對原文數字**，上面 ⚠️ 那段的出入是從轉述比對出來的
+- [Embracing generative AI in credit risk](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/embracing-generative-ai-in-credit-risk) — McKinsey。信用風險備忘錄案例的出處。**注意：mckinsey.com 擋掉我的擷取工具，我沒能核對原文數字**，上面 :warning: 那段的出入是從轉述比對出來的
 - **Slack fine-tuning 那個笑話的出處**：OpenAI DevDay 2023 上 John Allard 的演講 "Maximizing LLM Performance"，投影片內容是**拿 14 萬則內部 Slack 訊息微調 GPT-3.5** 的結果。同期另有一篇獨立實驗（Ross Lazerowitz，同樣是 14 萬則）得到類似結果
 
 **仍未附連結**：關於長 context 取代 RAG 的那則討論——課堂只說「有這個論證」，沒有點名出處，我也無法定位到單一來源。

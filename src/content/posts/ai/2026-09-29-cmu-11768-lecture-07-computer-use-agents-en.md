@@ -30,7 +30,7 @@ glossary:
     context: "Long-horizon tasks almost never reach a perfect score; rubrics are what keep the signal non-zero."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-07-computer-use-agents)
+> :globe: [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-07-computer-use-agents)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -40,6 +40,11 @@ A computer use agent (CUA) differs from the text agents in earlier lectures at b
 
 - Course page: [cmu-agents.com schedule](https://www.cmu-agents.com/) (slides and [recording](https://www.youtube.com/watch?v=jwGluLrrqjQ&list=PLSN0qpDfUvTM&index=7) for Lecture 7)
 - This guide is based on the Sep 15, 2026 slides and recording. Where the speaker's claims about GPT-6 Astra and other products have no public source (Fable / Opus 5 appear only in the slide's action-format table; he does not comment on them in the recording), the text marks them as his; where an official number exists (for example [OpenAI's GPT-6 Astra announcement](https://openai.com/index/gpt-6-astra/)), it is added alongside.
+
+```youtube
+url: https://www.youtube.com/watch?v=jwGluLrrqjQ
+title: CMU AI Agents 2026: 7. Computer Use Agents
+```
 
 ## What a CUA is: observe, reason, act, repeat
 
@@ -240,7 +245,7 @@ Then ask: if you kept only check 2, which "looks successful" trajectories would 
 ## Further reading
 
 - Same series: [L6 Coding Agents](/posts/ai/2026-09-29-cmu-11768-lecture-06-coding-agents-en), [L8 SFT](/posts/ai/2026-09-29-cmu-11768-lecture-08-sft-en) (the details behind this lecture's SFT stage)
-- Evaluation design and benchmark contamination: [Stanford CS329Z Week 7](/posts/ai/2026-09-10-stanford-cs329z-week7-eval-benchmarks-en)
+- Evaluation design and benchmark contamination: [Stanford CS329Z Lecture 13](/posts/ai/2026-09-10-stanford-cs329z-lecture-13-eval-benchmarks-en)
 - Background for the RL stage: [CS336 Lecture 16: RLVR and GRPO](/posts/ai/2026-08-22-cs336-rlvr-en)
 - SFT basics: [CS336 Lecture 15: SFT and RLHF](/posts/ai/2026-08-22-cs336-sft-rlhf-en)
 - Biases of LLM judges: [Self-Reflection and LLM-as-Judge](/posts/ai/2026-03-12-self-reflection-llm-as-judge-en)
@@ -248,11 +253,6 @@ Then ask: if you kept only check 2, which "looks successful" trajectories would 
 ## Course video sources
 
 Checked the public recording of CMU 11-768 Fall 2026 Lecture 7; it is published on instructor Graham Neubig's channel, and the title and description match this course (speaker: Jing Yu Koh).
-
-```youtube
-url: https://www.youtube.com/watch?v=jwGluLrrqjQ
-title: CMU AI Agents 2026: 7. Computer Use Agents
-```
 
 Original video: [CMU AI Agents 2026: 7. Computer Use Agents](https://www.youtube.com/watch?v=jwGluLrrqjQ)
 

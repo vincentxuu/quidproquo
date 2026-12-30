@@ -26,7 +26,7 @@ glossary:
     context: "MIT 6.5940 L20 投影片第 26–52 頁，出自 Lin et al., ICLR 2018。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-distributed-training-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-distributed-training-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -46,6 +46,16 @@ L19 第 6 頁的表格說明了為什麼非分散不可：在 A100 上，ResNet-
 
 - **模型放不進一張卡**：要把模型切開（L19）。
 - **切開之後卡跟卡要講話**：通訊變成瓶頸（L20）。
+
+```youtube
+url: https://www.youtube.com/watch?v=LcOM-nZdqxw
+title: EfficientML.ai Lecture 19 - Distributed Training Part 1 (MIT 6.5940, Fall 2024)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=lOVcPooetrM
+title: EfficientML.ai Lecture 20 - Distributed Training Part 2 (MIT 6.5940, Fall 2024)
+```
 
 ## 四種切法一覽
 
@@ -217,16 +227,6 @@ for iter in range(1, max_iters + 1):
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=LcOM-nZdqxw
-title: EfficientML.ai Lecture 19 - Distributed Training Part 1 (MIT 6.5940, Fall 2024)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=lOVcPooetrM
-title: EfficientML.ai Lecture 20 - Distributed Training Part 2 (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 19 - Distributed Training Part 1 (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=LcOM-nZdqxw)、[EfficientML.ai Lecture 20 - Distributed Training Part 2 (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=lOVcPooetrM)
 

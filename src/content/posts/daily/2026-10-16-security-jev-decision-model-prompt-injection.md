@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜決策式模型 Jev 也躲不過 Prompt Injection——HiddenLayer 實測「一個廣告劫持購物車結帳」"
 date: 2026-10-16
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 55
 ---
 
-> 🌏 [English version](/posts/daily/2026-10-16-security-jev-decision-model-prompt-injection-en)
+> :globe: [English version](/posts/daily/2026-10-16-security-jev-decision-model-prompt-injection-en)
 
 ## 事件概述
 

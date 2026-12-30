@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-20"
 date: 2026-09-20
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-harness, mcp-server, agent-memory]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 36
 ---
 
+> :globe: [English version](/posts/daily/2026-09-20-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天的 trending 榜可以分成兩條線：一邊是把 agent 本身武裝起來——affaan-m/ECC 做 harness 效能優化、Graphify-Labs/graphify 把 codebase 轉成知識圖譜、tinyhumansai/openhuman 主打「先認識你再幹活」的記憶層；另一邊是把 agent 的觸角伸進過去搆不到的地方——cactus-compute/needle 把工具呼叫模型塞進 8-29MB 塞進手機和機器人，IvanMurzak/Godot-MCP 讓 agent 直接操作遊戲引擎編輯器。比起單純「多一個框架」，這更像是 agent 生態往「更深」和「更廣」兩個方向同時擴張。
 
 ## Trending Repos
 
-### affaan-m/ECC ⭐ 262,767
+### affaan-m/ECC ★ 262,767
 
 [GitHub](https://github.com/affaan-m/ECC)　·　JavaScript　·　MIT
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### cactus-compute/needle ⭐ 11,533
+### cactus-compute/needle ★ 11,533
 
 [GitHub](https://github.com/cactus-compute/needle)　·　Python　·　Apache-2.0
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### Graphify-Labs/graphify ⭐ 119,589
+### Graphify-Labs/graphify ★ 119,589
 
 [GitHub](https://github.com/Graphify-Labs/graphify)　·　Python　·　Apache-2.0
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### tinyhumansai/openhuman ⭐ 39,887
+### tinyhumansai/openhuman ★ 39,887
 
 [GitHub](https://github.com/tinyhumansai/openhuman)　·　Rust　·　GPL-3.0
 
@@ -61,7 +64,7 @@ series:
 
 ---
 
-### IvanMurzak/Godot-MCP ⭐ 247
+### IvanMurzak/Godot-MCP ★ 247
 
 [GitHub](https://github.com/IvanMurzak/Godot-MCP)　·　C#　·　Apache-2.0
 

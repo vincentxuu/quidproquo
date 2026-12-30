@@ -32,7 +32,7 @@ glossary:
         url: "https://arxiv.org/abs/2110.08890"
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-knowledge-distillation)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-knowledge-distillation)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -42,6 +42,11 @@ This is part 11 of the [Reading MIT 6.5940](/posts/ai/2026-09-30-mit-65940-cours
 - Video: [EfficientML.ai Lecture 9 - Knowledge Distillation](https://www.youtube.com/watch?v=Ubj3QXv4rjw)
 
 The access grade from the [course map](/posts/learning/2026-08-21-global-ai-cs-course-map-en) is **A3, enough for self-study**, though this lecture has no lab. **Fall 2026 comparison**: as of 2026-09-30, the [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) has released only L1–L6. This lecture is not up yet.
+
+```youtube
+url: https://www.youtube.com/watch?v=Ubj3QXv4rjw
+title: EfficientML.ai Lecture 9 - Knowledge Distillation (MIT 6.5940, Fall 2024)
+```
 
 ## Why a course on efficiency covers distillation
 
@@ -157,11 +162,6 @@ If you came from [Lab 3](/posts/ai/2026-09-30-mit-65940-lab3-nas-en): the lab ex
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=Ubj3QXv4rjw
-title: EfficientML.ai Lecture 9 - Knowledge Distillation (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 9 - Knowledge Distillation (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=Ubj3QXv4rjw)
 

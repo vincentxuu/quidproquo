@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | SalesBleed — Three Salesforce Agentforce Flaws Enable Zero-Click CRM Data Theft and Turn the Agent Into an Anonymous Phishing Tool"
 date: 2026-09-26
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en
@@ -11,7 +12,7 @@ series:
   order: 38
 ---
 
-> 🌏 [中文版](/posts/daily/2026-09-26-security-salesforce-agentforce-salesbleed)
+> :globe: [中文版](/posts/daily/2026-09-26-security-salesforce-agentforce-salesbleed)
 
 ## Summary
 

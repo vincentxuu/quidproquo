@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-15",
+  "signals": 10,
+  "referenceItems": 279,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "the-decoder",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Google Search Live",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=open-weight-models-took-62-of-ai-traffic"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-decoder",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Brandfetch for ChatGPT",
+      "url": "https://www.producthunt.com/products/brandfetch?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=open-weight-models-took-62-of-ai-traffic"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in",
+        "heise-ki"
+      ],
+      "title": "Google’s Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=open-weight-models-took-62-of-ai-traffic"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Start with this blueprint.",
+      "url": "https://www.atlassian.com/whitepapers/90-day-ai-expansion-playbook?utm_source=tldr&utm_medium=email&utm_campaign=P:twc*O:gdc*C:gated-pdf*H:fy27q2*I:tldr-aws-ai-ql-dec14*&utm_sfdc-campaign_id=701QB00001FW2gSYAT"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "develop AI more safely",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=claude-users-want-safer-ai"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "built a legal-help product",
+      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=claude-users-want-safer-ai"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme"
+      ],
+      "title": "Nico for Mac",
+      "url": "https://nico.app/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=open-weight-models-took-62-of-ai-traffic"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "密码学研究者呼吁 Anthropic、OpenAI 向同行开放前沿 AI 模型",
+      "url": "https://cryptography-letter.ai/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+      "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+      "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+      "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+      "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more (Juli Clover/MacRumors)",
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (Zac Hall/9to5Mac)",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans (Claude)",
+      "url": "https://claude.com/resources/articles/make-widgets"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Dou Bao Phone Failed to Survive 2026",
+      "url": "http://www.geekpark.net/news/375362"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Physical AI empowers zero-carbon new city construction, Cangzhou Zero-Carbon Industry Conference draws global attention",
+      "url": "https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Maserati rebrands as Zunjie — who is actually doing the favor?",
+      "url": "https://www.ifanr.com/1701143?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Baiyao Technology completes four financings within half a year, launches 'Moon Landing Plan' to overcome three major challenges of virtual cells",
+      "url": "https://www.qbitai.com/2026/12/517193.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Database Architecture and Engineering Practices Behind AI Applications | Tencent Cloud Database DBTalk",
+      "url": "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "TDSQL-C New Architecture 2.0: A Cloud Database Foundation Fully Upgraded for the AI Era",
+      "url": "https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "App Review | Recently worth-watching Apps",
+      "url": "https://sspai.com/post/120675"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Amazon Web Services launches Greenlight for generating AI agent strategies and completing formal verification",
+      "url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "From capable to controllable: AI Harness-driven AI-native architecture governance | AICon Beijing",
+      "url": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Viewing the Year of AI Imagery Through 'Armed Entry into Song': AI Reconstructs Production, and Also Who Produces",
+      "url": "http://www.geekpark.net/news/375370"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Real-world test of SenseNova 6.9 Flash: AI creates an animated short film by writing code without any material input",
+      "url": "https://www.ifanr.com/1701221?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "World's smallest mass-produced full-color light engine is only 0.15 cm³, LeParty Innovation unveils fourth-generation color optical system",
+      "url": "https://www.qbitai.com/2026/12/517161.html"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "Too Many AI Video Models to Choose From? OiiOii Model Arena Launches a '大众点评'-Style Platform",
+      "url": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "IDEs relegated to secondary role, in-house Coding Agent fails to match Claude Code: JetBrains reflects on defeat and paths forward",
+      "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends-cn",
+        "opentrends"
+      ],
+      "title": "[Fintech Weekly Report] Goldman Sachs Expects Chinese Bank Stocks to Continue Outperforming the Market; Funds Intensify Risk Level Upgrades",
+      "url": "https://www.tmtpost.com/8239986.html"
+    }
+  ],
+  "noHits": [
+    "sig-002",
+    "sig-003",
+    "sig-004",
+    "sig-005",
+    "sig-006",
+    "sig-008",
+    "sig-009",
+    "sig-010"
+  ],
+  "regionItems": {
+    "us": 89,
+    "china": 46,
+    "middle-east": 2,
+    "europe": 23,
+    "india": 30,
+    "japan": 13,
+    "korea": 9,
+    "taiwan": 17,
+    "global": 50
+  },
+  "regionMatchedItems": {
+    "us": 7,
+    "china": 1,
+    "global": 2
+  },
+  "regionCoveredSignals": {
+    "us": 2,
+    "global": 1
+  }
+}

@@ -13,11 +13,16 @@ description: "MIT 6.S191 2026 Lecture 7 雙語學習筆記：核心概念、觀�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-mit-6s191-l07-three-laws-ai-en)
+> :globe: [English version](/posts/ai/2026-08-22-mit-6s191-l07-three-laws-ai-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 [MIT 6.S191 2026](https://introtodeeplearning.com/) 第 7 講是 **AI 三法則：安全要落在可觀測與評估**。從 Asimov 的文學法則出發，討論現代 AI 安全協定的限制，以及 trace、測試資料與持續評估。這篇只依 2026 官方投影片與影片整理；不把 2025 的同名內容混進來。
+
+```youtube
+url: https://www.youtube.com/watch?v=XKOpA7iaJvg
+title: MIT 6.S191: The Three Laws of AI
+```
 
 ## 這一講要帶走什麼
 
@@ -46,11 +51,6 @@ draft: false
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=XKOpA7iaJvg
-title: MIT 6.S191: The Three Laws of AI
-```
 
 原始影片：[MIT 6.S191: The Three Laws of AI](https://www.youtube.com/watch?v=XKOpA7iaJvg)
 

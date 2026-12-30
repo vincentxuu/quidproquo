@@ -5,7 +5,7 @@ description: "Routine J (Stage 2): daily news scan producing intermediate signal
 
 # daily-digest-signals
 
-Stage 2 routine。掃描所有新聞來源，篩出 30-50 則與 AI 生態相關的信號，存入中繼檔 JSON 供 Stage 3 日報組裝使用。**輸出是 JSON，不是文章。**
+Stage 2 routine。掃描所有新聞來源，篩出當天所有通過門檻的 AI 生態信號（上限 50 則，沒有下限），存入中繼檔 JSON 供 Stage 3 日報組裝使用。**輸出是 JSON，不是文章。**
 
 **⚠️ 重要：不要使用 Agent tool / subagent 來平行搜尋。** CCR 雲端環境的 session 不會等 background agent 完成，會導致主 session 提前結束、無產出。所有搜尋查詢都在主 session 中執行——可以在同一個 message 裡同時發出多個 Groundlane tool call（平行 tool call），但不可以派 subagent。
 
@@ -29,14 +29,22 @@ cat src/data/agent-watchlist.json | jq '.companies | length'
 # Step 4: 讀 schema（確認 JSON 結構和 category 枚舉）
 cat src/data/daily-signals/schema.ts
 
-# Step 5: 執行「搜尋方法」逐個來源掃描
+# Step 4.5: 收集參考源快照（17 個競品／參考源的 RSS 與 API，約 30 秒）
+#   寫 .work/competitor-feeds/${TODAY}.jsonl 與 .status.json；有 ✗ 的來源照常繼續，記進 Step 9 daily-log
+node scripts/competitor-feeds.mjs collect --date "${TODAY}"
+
+# Step 5: 執行「搜尋方法」逐個來源掃描（第二層開始前先讀 references/official-blog-urls.md）
 # Step 6: 執行「信號處理」過濾、分類、交叉驗證
-# Step 7: 寫入 JSON
+# Step 7: 寫入 JSON（動筆前先讀 references/output-example.md）
 # Step 8: 更新跨天去重檔案
 #   把本次收錄的所有 sourceUrl 追加到 seen-signal-urls.txt
 echo "${TODAY}: $(jq -r '[.signals[].sourceUrl] | join(", ")' src/data/daily-signals/${TODAY}.json)" >> src/data/daily-signals/seen-signal-urls.txt
-# Step 9: 提交（含 push 失敗 retry）
+# Step 9: 有例外（toolDegradation、來源掛掉）才寫 .work/daily-log/${TODAY}/daily-digest-signals.md；不碰 progress.txt（見 daily-digest-common E3）
+# Step 10: 提交（含 push 失敗 retry）
 git add src/data/daily-signals/${TODAY}.json src/data/daily-signals/seen-signal-urls.txt
+git add .work/competitor-feeds/${TODAY}.jsonl .work/competitor-feeds/${TODAY}.status.json .work/competitor-feeds/${TODAY}.compare.md 2>/dev/null || true
+git add .work/source-dates/${TODAY}.json 2>/dev/null || true
+[ -f ".work/daily-log/${TODAY}/daily-digest-signals.md" ] && git add ".work/daily-log/${TODAY}/daily-digest-signals.md"
 git commit -m "chore(daily): signals ${TODAY}"
 git push origin main || { git pull --rebase origin main && git push origin main; }
 ```
@@ -51,21 +59,7 @@ git push origin main || { git pull --rebase origin main && git push origin main;
 | **特定頁面抓取** | Groundlane `web_fetch` | 已知 URL 的頁面內容擷取 |
 | **結構化 API** | 直接呼叫（arxiv API、GitHub `gh` CLI） | 有 API 的來源不用搜尋工具 |
 
-### 搜尋工具 fallback 鏈（遵循全域規則）
-
-依環境可用性自動選擇，優先順序：
-1. **Groundlane MCP**（`web_search` / `web_fetch` / `web_extract`）— 首選
-2. **Groundlane 直接 HTTP**（MCP connector 不可用時）— 用 `WebFetch` POST `https://groundlane.vincent-xu-work.workers.dev/mcp`，繞過 claude.ai connector 層
-3. **Keenable keyless API**（`GET https://api.keenable.ai/v1/search/public`，Header: `X-Keenable-Title: quidproquo`）— 10 萬次/月免費，不需要 API key
-4. **You.com keyless**（`GET https://api.you.com/mcp?profile=free`）— 100 次/天免費，不需要 API key
-5. **雲端 MCP fallback**（以上皆不可用時）— 依序嘗試：`Exa`、`Tavily`、`linkup`、`jina`、`firecrawl`
-6. **內建 `WebFetch`** — 最後手段
-
-判斷方式：先 `ToolSearch` 查 Groundlane MCP 工具是否存在且可呼叫；若不存在或認證失敗，嘗試直接 HTTP POST Groundlane；再失敗則嘗試 Keenable/You.com keyless API；仍失敗才用雲端 MCP 和內建 WebFetch。降級時在 screening record 或輸出中記錄 `toolDegradation: "groundlane unavailable, using Keenable keyless"` 等資訊，確保可追溯。
-
-**禁止的是**：不使用 `stealth_fetch`、`web-fetch/fetch_page`（已退役工具）。
-**不禁止的是**：在 Groundlane 不可用時使用 Exa/Tavily/linkup/jina/firecrawl 作為 fallback——這是全域規則允許的正常降級。
-**Groundlane 失效不是 blocker**：只有整條 fallback 鏈都失敗才登錄 escalation-queue；Keenable keyless 上限 10 RPS，同批最多 3 個 query，遇 429 等 1 秒再單發。完整契約見 `daily-digest` skill。
+搜尋工具 fallback：Groundlane 優先；Groundlane 失效不是 blocker，要依序走完整條 fallback 鏈（降級時記錄 `toolDegradation`），整條都失敗才登錄 escalation-queue；`stealth_fetch`、`web-fetch/fetch_page` 已退役，不得使用。完整順序、判斷方式與限速見 `.agents/skills/daily-digest-common/SKILL.md` 的「搜尋工具 fallback 鏈」一節——第一次要降級前先讀該節。
 
 ---
 
@@ -75,7 +69,7 @@ git push origin main || { git pull --rebase origin main && git push origin main;
 
 三層策略，總共約 94 次呼叫（搜尋 API 19 次，其餘為已知 URL 直讀）：
 
-1. **廣域主題查詢**（8 個 Groundlane `web_search`）— 不限特定公司，按主題掃全網
+1. **廣域主題查詢**（9 個 Groundlane `web_search`）— 不限特定公司，按主題掃全網
 2. **官方 blog 直讀**（約 75 個 Groundlane `web_fetch`）— 直接抓 blog 列表頁讀日期，0 搜尋配額
 3. **社群 + 全球區域來源**（Groundlane `web_search`）— HN、Reddit，加上東亞、東南亞、南亞、歐洲、中東、非洲、拉丁美洲與大洋洲
 
@@ -100,6 +94,7 @@ git push origin main || { git pull --rebase origin main && git push origin main;
 | 6 | `AI agent tool MCP server open source` | 工具/開源 |
 | 7 | `AI agent enterprise deployment case study` | 企業落地 |
 | 8 | `AI regulation policy government` | 法規治理 |
+| 9 | `AI agent governance identity permissions audit` | 企業 agent 治理（身分、權限、稽核）；category 依內容判斷，不一律標 `regulation` |
 
 ### 第二層：官方 blog 直讀（Groundlane `web_fetch`，0 搜尋配額）
 
@@ -110,149 +105,7 @@ git push origin main || { git pull --rebase origin main && git push origin main;
 prompt: "List the 5 most recent articles with their title and published date. Format: DATE | TITLE"
 ```
 
-**A1 大廠**
-
-| # | URL | 公司 | 工具 |
-|---|-----|------|------|
-| 1 | `https://www.anthropic.com/news` | Anthropic | Groundlane `web_fetch` |
-| 2 | `https://www.anthropic.com/research` | Anthropic | Groundlane `web_fetch` |
-| 3 | `https://openai.com/news` | OpenAI | Groundlane `web_fetch` |
-| 4 | `https://openai.com/research/index` | OpenAI | Groundlane `web_fetch` |
-| 5 | `https://deepmind.google/blog` | Google DeepMind | Groundlane `web_fetch` |
-| 5b | `https://research.google/blog` | Google Research | Groundlane `web_fetch` |
-| 6 | `https://devblogs.microsoft.com/ai` | Microsoft | Groundlane `web_fetch` |
-| 7 | `https://www.microsoft.com/en-us/ai/blog` | Microsoft | Groundlane `web_fetch` |
-| 8 | `https://devblogs.microsoft.com/agent-framework` | Microsoft | Groundlane `web_fetch` |
-| 9 | `https://azure.microsoft.com/en-us/blog/category/ai-machine-learning` | Microsoft Azure | Groundlane `web_fetch` |
-| 9b | `https://www.microsoft.com/en-us/research/blog` | Microsoft Research | Groundlane `web_fetch` |
-| 10 | `https://about.fb.com/news` | Meta | Groundlane `web_fetch` |
-| 11 | `https://ai.meta.com/blog` | Meta | Groundlane `web_fetch` |
-| 12 | `https://aws.amazon.com/blogs/aws/category/artificial-intelligence/amazon-machine-learning/amazon-bedrock` | AWS | Groundlane `web_fetch` |
-| 13 | `https://aws.amazon.com/blogs/aws` | AWS | Groundlane `web_fetch` |
-| 14 | `https://aws.amazon.com/blogs/machine-learning` | AWS ML | Groundlane `web_fetch` |
-| 14b | `https://www.amazon.science/blog` | Amazon Science | Groundlane `web_fetch` |
-| 15 | `https://blogs.nvidia.com/blog/category/generative-ai` | NVIDIA | Groundlane `web_fetch` |
-| 16 | `https://developer.nvidia.com/blog` | NVIDIA Developer | Groundlane `web_fetch` |
-| 16b | `https://research.nvidia.com/publications` | NVIDIA Research | Groundlane `web_fetch` |
-| 17 | `https://x.ai/news` | xAI/SpaceXAI | Groundlane `web_fetch` |
-| 18 | `https://blog.cloudflare.com/tag/ai` | Cloudflare | Groundlane `web_fetch` |
-| 19 | `https://blog.cloudflare.com/tag/developers` | Cloudflare | Groundlane `web_fetch` |
-| 20 | `https://www.snowflake.com/blog` | Snowflake | Groundlane `web_fetch` |
-| 21 | `https://www.databricks.com/blog` | Databricks | Groundlane `web_fetch` |
-| 22 | `https://research.ibm.com/blog` | IBM | Groundlane `web_fetch` |
-| 23 | `https://www.apple.com/newsroom/topics/apple-intelligence` | Apple | Groundlane `web_fetch` |
-| 24 | `https://news.sap.com/topics/artificial-intelligence` | SAP | Groundlane `web_fetch` |
-| 25 | `https://writer.com/blog` | Writer | Groundlane `web_fetch` |
-| 26 | `https://blog.palantir.com` | Palantir | Groundlane `web_fetch` |
-
-**HuggingFace 社群 + 模型 trending**
-
-| # | URL | 說明 | 工具 |
-|---|-----|------|------|
-| HF0a | `https://huggingface.co/blog` | HF 官方 blog（每日更新） | Groundlane `web_fetch` |
-| HF0b | `https://huggingface.co/models?sort=trending` | 模型 trending 排行 | Groundlane `web_fetch` |
-
-**HuggingFace + GitHub 模型/repo 動態追蹤**
-
-| # | URL | 公司 | 工具 |
-|---|-----|------|------|
-| HF1 | `https://huggingface.co/google` | Google | Groundlane `web_fetch` |
-| HF2 | `https://huggingface.co/microsoft` | Microsoft | Groundlane `web_fetch` |
-| HF3 | `https://huggingface.co/nvidia` | NVIDIA | Groundlane `web_fetch` |
-| HF4 | `https://huggingface.co/mistralai` | Mistral | Groundlane `web_fetch` |
-| HF5 | `https://huggingface.co/MiniMaxAI` | MiniMax | Groundlane `web_fetch` |
-| GH1 | `https://github.com/anthropics` | Anthropic | Groundlane `web_fetch` |
-| GH2 | `https://github.com/openai` | OpenAI | Groundlane `web_fetch` |
-| GH3 | `https://github.com/google-deepmind` | Google DeepMind | Groundlane `web_fetch` |
-| GH4 | `https://github.com/meta-llama` | Meta Llama | Groundlane `web_fetch` |
-| GH5 | `https://github.com/microsoft` | Microsoft | Groundlane `web_fetch` |
-| GH6 | `https://github.com/NVIDIA` | NVIDIA | Groundlane `web_fetch` |
-| GH7 | `https://github.com/mistralai` | Mistral | Groundlane `web_fetch` |
-| GH8 | `https://github.com/MiniMax-AI` | MiniMax | Groundlane `web_fetch` |
-| HF6 | `https://huggingface.co/meta-llama` | Meta Llama | Groundlane `web_fetch` |
-| HF7 | `https://huggingface.co/openai` | OpenAI | Groundlane `web_fetch` |
-| HF8 | `https://huggingface.co/ibm-granite` | IBM Granite | Groundlane `web_fetch` |
-| HF9 | `https://huggingface.co/Snowflake` | Snowflake | Groundlane `web_fetch` |
-| HF10 | `https://huggingface.co/apple` | Apple | Groundlane `web_fetch` |
-| HF11 | `https://huggingface.co/amazon` | Amazon | Groundlane `web_fetch` |
-| HF12 | `https://huggingface.co/Salesforce` | Salesforce | Groundlane `web_fetch` |
-| HF13 | `https://huggingface.co/cohere` | Cohere (CohereLabs) | Groundlane `web_fetch` |
-| GH9 | `https://github.com/cohere-ai` | Cohere | Groundlane `web_fetch` |
-| GH10 | `https://github.com/aws` | AWS | Groundlane `web_fetch` |
-| GH11 | `https://github.com/apple` | Apple | Groundlane `web_fetch` |
-| GH12 | `https://github.com/cloudflare` | Cloudflare | Groundlane `web_fetch` |
-| GH13 | `https://github.com/IBM` | IBM | Groundlane `web_fetch` |
-| GH14 | `https://github.com/salesforce` | Salesforce | Groundlane `web_fetch` |
-| GH15 | `https://github.com/snowflakedb` | Snowflake | Groundlane `web_fetch` |
-| GH16 | `https://github.com/databricks` | Databricks | Groundlane `web_fetch` |
-| GH17 | `https://github.com/xai-org` | xAI | Groundlane `web_fetch` |
-| GH18 | `https://github.com/palantir` | Palantir | Groundlane `web_fetch` |
-| GH19 | `https://github.com/SAP` | SAP | Groundlane `web_fetch` |
-| HF7 | `https://huggingface.co/SakanaAI` | Sakana AI | Groundlane `web_fetch` |
-| HF8 | `https://huggingface.co/allenai` | AI2 / Allen Institute | Groundlane `web_fetch` |
-
-**A2 模型公司**
-
-| # | URL | 公司 | 工具 |
-|---|-----|------|------|
-| 22 | `https://mistral.ai/news` | Mistral | Groundlane `web_fetch` |
-| 23 | `https://cohere.com/blog` | Cohere | Groundlane `web_fetch` |
-| 24 | `https://www.ai21.com/blog` | AI21 Labs | Groundlane `web_fetch` |
-| 25 | `https://www.reka.ai/news` | Reka AI | Groundlane `web_fetch` |
-| 26 | `https://www.upstage.ai/blog` | Upstage | Groundlane `web_fetch` |
-| 27 | `https://sakana.ai/blog` | Sakana AI | Groundlane `web_fetch` |
-| 28 | `https://allenai.org/blog` | AI2 | Groundlane `web_fetch` |
-
-**B1/B2 開發工具與框架**
-
-| # | URL | 公司 | 工具 |
-|---|-----|------|------|
-| 29 | `https://cursor.com/changelog` | Cursor | Groundlane `web_fetch` |
-| 30 | `https://cursor.com/blog` | Cursor | Groundlane `web_fetch` |
-| 31 | `https://www.langchain.com/blog` | LangChain | Groundlane `web_fetch` |
-| 32 | `https://cognition.com/blog` | Cognition/Devin | Groundlane `web_fetch` |
-| 33 | `https://replit.com/blog` | Replit | Groundlane `web_fetch` |
-| 34 | `https://vercel.com/blog` | Vercel | Groundlane `web_fetch` |
-| 35 | `https://mastra.ai/blog` | Mastra | Groundlane `web_fetch` |
-| 36 | `https://sourcegraph.com/blog` | Sourcegraph | Groundlane `web_fetch` |
-| 37 | `https://www.pydantic.dev/articles` | Pydantic AI | Groundlane `web_fetch` |
-| 38 | `https://agno.com/blog` | Agno | Groundlane `web_fetch` |
-
-**中國大廠**
-
-| # | URL | 公司 | 工具 |
-|---|-----|------|------|
-| 39 | `https://www.alibabacloud.com/blog` | Alibaba Cloud（技術） | Groundlane `web_fetch` |
-| 39b | `https://www.alibabagroup.com/en-US/news-and-resource` | Alibaba Group（集團公告） | Groundlane `web_fetch` |
-| 40 | `https://huggingface.co/Qwen` | Qwen/阿里（模型發佈） | Groundlane `web_fetch` |
-| 41 | `https://github.com/QwenLM` | Qwen/阿里（repo 動態） | Groundlane `web_fetch` |
-| 42 | `https://seed.bytedance.com/en/research` | ByteDance/Seed（研究） | Groundlane `web_fetch` |
-| 42b | `https://www.byteplus.com/en/blog` | BytePlus（海外雲） | Groundlane `web_fetch` |
-| 43 | `https://www.deepseek.com/en/news` | DeepSeek | Groundlane `web_fetch` |
-| 44 | `https://huggingface.co/deepseek-ai` | DeepSeek（模型發佈） | Groundlane `web_fetch` |
-| 45 | `https://www.minimaxi.com/news` | MiniMax | Groundlane `web_fetch` |
-| 46 | `https://www.kimi.com/blog` | Moonshot/Kimi | Groundlane `web_fetch` |
-| 47 | `https://www.sensetime.com/cn/news` | 商湯 SenseTime | Groundlane `web_fetch` |
-| 48 | `https://manus.im/blog` | Manus | Groundlane `web_fetch` |
-| 49 | `https://www.tencent.com/zh-cn/newsroom` | 騰訊（集團公告） | Groundlane `web_fetch` |
-| 50 | `https://huggingface.co/tencent` | 騰訊（模型發佈） | Groundlane `web_fetch` |
-| 50b | `https://github.com/Tencent` | 騰訊（repo 動態） | Groundlane `web_fetch` |
-| 51 | `https://huggingface.co/baidu` | 百度（模型發佈） | Groundlane `web_fetch` |
-| 52 | `https://github.com/baidu` | 百度（repo 動態） | Groundlane `web_fetch` |
-
-**AI 生態 / VC / 獨立媒體**
-
-| # | URL | 說明 | 工具 |
-|---|-----|------|------|
-| M1 | `https://www.ycombinator.com/blog` | Y Combinator blog | Groundlane `web_fetch` |
-| M1b | `https://a16z.com/ai` | a16z AI（投資 + podcast + 文章） | Groundlane `web_fetch` |
-| M1c | `https://www.bvp.com/atlas` | Bessemer Atlas（AI 分析） | Groundlane `web_fetch` |
-| M1d | `https://lsvp.com/stories` | Lightspeed Stories | Groundlane `web_fetch` |
-| M2 | `https://the-decoder.com` | AI 新聞（每日更新） | Groundlane `web_fetch` |
-| M3 | `https://www.artificialintelligence-news.com` | AI 產業新聞 | Groundlane `web_fetch` |
-| M4 | `https://www.marktechpost.com` | AI 技術新聞（每日更新） | Groundlane `web_fetch` |
-| M5 | `https://simonwillison.net` | AI 開發者生態 blogger | Groundlane `web_fetch` |
-| M6 | `https://www.latent.space/archive` | Latent Space（AI 深度分析） | Groundlane `web_fetch` |
+**開始第二層前，先完整讀 `references/official-blog-urls.md`**——約 75 個列表頁 URL 全在那份檔案（A1 大廠、HuggingFace 社群 + 模型 trending、HuggingFace + GitHub 模型/repo 動態追蹤、A2 模型公司、B1/B2 開發工具與框架、中國大廠、AI 生態 / VC / 獨立媒體，共七組），每一列都要抓，不可憑記憶挑幾家。
 
 處理方式：
 1. 抓回最近 5 篇的日期和標題
@@ -294,7 +147,7 @@ max_results: 5 each
 | 7 | 拉丁美洲 | `(Latin America OR Brazil OR Mexico OR Chile OR Colombia OR Argentina) AI agent launch regulation funding` |
 | 8 | 大洋洲 | `(Australia OR New Zealand) AI agent launch regulation funding` |
 
-北美不另開第九個區域查詢：第一層 8 個英文廣域查詢與第二層美國／加拿大公司官方來源已高度覆蓋北美。信號處理時仍要把北美列入覆蓋稽核，不能把它當成不需檢查的預設基準。
+北美不另開第九個區域查詢：第一層 9 個英文廣域查詢與第二層美國／加拿大公司官方來源已高度覆蓋北美。信號處理時仍要把北美列入覆蓋稽核，不能把它當成不需檢查的預設基準。
 
 這是**檢索覆蓋要求，不是收錄配額**。每組都必須真的查過；找不到 48 小時內、來源可靠且跟 AI 直接相關的事件時，0 筆是正確結果，不得拿舊聞、泛市場報告或薄弱轉載補數量。以色列歸入中東；澳洲與紐西蘭歸入大洋洲。
 
@@ -302,11 +155,11 @@ max_results: 5 each
 
 | 工具 | 查詢數 | 說明 |
 |------|--------|------|
-| Groundlane `web_search`（廣域） | 8 | AI 生態主題 |
+| Groundlane `web_search`（廣域） | 9 | AI 生態主題 |
 | Groundlane `web_search`（區域） | 8 | 全球區域矩陣 |
 | Groundlane `web_search`（社群） | 3 | HN + Reddit |
 | Groundlane `web_fetch` | 約 75 | 官方 blog/research/HF/GitHub 直讀（0 搜尋配額） |
-| **總計** | **約 94** | 搜尋 API 共 19 次，其餘為已知 URL 直讀 |
+| **總計** | **約 95** | 搜尋 API 共 20 次，其餘為已知 URL 直讀 |
 
 ### 去重與時間過濾
 
@@ -381,14 +234,58 @@ max_results: 5 each
 
 ### Step 6e：交叉驗證
 
-掃描所有信號，找出描述**同一事件**的信號（不同來源報導同一件事）：
-- 若 2+ 個獨立來源報導同一事件 → `crossValidated: true`，`crossValidationSources: ["source2", "source3"]`
-- 若只有 1 個來源 → `crossValidated: false`
-- **社群來源（Reddit/HN）不算獨立來源**——即使 HN 和 Reddit 都在討論，也只算 1 個社群來源
+**先找一手來源。** 每則信號都要追到發出這件事的源頭：官方 blog、新聞稿、模型卡、監管文件、論文。找到就把 `source`／`sourceUrl` 換成一手來源，原本搜到的報導可放進 `crossValidationSources`。發佈、募資、價格這類本來就該有官方公告的事件，找不到一手來源就不收，或 relevance 降到 0.7 以下並在 summary 寫「據 X 報導，未見官方公告」。外洩、訴訟、內部消息這類靠報導的事件，至少要一家有編輯台的媒體原始報導。
 
-### Step 6f：篩選最終 30-50 則
+**來源分級**（名單在 `scripts/config/news-source-tiers.json`）：
 
-按 relevance 排序，取 top 30-50。若不足 30 則，放寬到 relevance ≥ 0.4。
+| 級 | 是什麼 | 能當主來源 | 能當佐證 |
+|---|---|---|---|
+| A | 官方、監管機關、論文、模型卡 | 是 | 是 |
+| B | 有自己編輯台、會自己採訪或查證的媒體 | 是 | 是 |
+| C | 聚合站、SEO 站、轉載站、廠商行銷頁 | 否 | 否 |
+| community | X、Reddit、HN、LinkedIn、Instagram、YouTube、Medium | 否（官方帳號本人發的公告除外，算 A） | 否 |
+
+- `crossValidated: true` 的條件：除了主來源之外，至少 1 個 A 或 B 級來源，且這個來源不是轉述主來源（同一篇新聞稿的轉載不算）。
+- `crossValidationSources` 只放 A／B 級。C 級、社群一律不放。
+- **模型發佈、框架發佈、價格變動**（`model-release`／`framework-release`／`pricing-change`）：發佈方就是 `companies` 裡的公司，`sourceUrl` 必須是它自己的網域（官方部落格、文件、價格頁、GitHub release、Hugging Face 頁面），對照表在 `scripts/config/official-domains.json`。官方頁找不到就是還沒正式發佈，不收或改成其他類別並在 summary 寫明消息來源。表裡沒有的公司不檢查，`check-sources` 會印「官方網域待補」：把那行原樣抄進 daily-log，週報前由人或 agent 連線確認網域後補表。自己補也可以，但要實際打開網域確認是該公司所有（看頁面標題、GitHub 組織名稱），同一個 commit 送出。
+- 名單沒列到的來源由你判斷，判不出來就當 C。看到新的 C 級來源，加進 `news-source-tiers.json` 的 `c` 陣列，同一個 commit 送出。
+
+**比對參考源**（Step 7 寫完 JSON 之後跑）：
+
+```bash
+node scripts/competitor-feeds.mjs compare --date "${TODAY}"        # 寫 .work/competitor-feeds/${TODAY}.compare.md
+node scripts/competitor-feeds.mjs check-sources --date "${TODAY}"  # 列出 C 級主來源與假佐證
+```
+
+讀 `compare.md`，依序處理：
+
+1. **「先重查」節**：主來源是 C 級或社群、而且沒有任何參考源提到的訊號。逐則找一手來源；找不到就移除。
+2. **「漏報候選」節**：2 個以上參考源都提到、我們當天與前兩天都沒收的事件。逐條判斷是真的漏了（照 Step 6a–6d 評估後補進來，來源用一手，不要用參考源的頁面）還是刻意不收（不符範圍、舊聞），兩種都不用寫理由進 JSON。
+3. **數字或日期和參考源對不上**：回一手來源確認，不要以多數決改數字。
+
+參考源只用來發現漏報和觸發重查，**永遠不當事實來源，也不算佐證**：它們彼此轉載，十家都寫一樣也不代表是真的。比對只看網址和標題用詞，跨語言同一事件常比不到，「無命中」不代表錯。
+
+**對照原文日期**（同樣在 Step 7 寫完 JSON 之後跑）：
+
+```bash
+node scripts/source-dates.mjs check --date "${TODAY}"   # 寫 .work/source-dates/${TODAY}.json
+```
+
+腳本打開每則的 `sourceUrl`，從頁面 metadata（JSON-LD `datePublished`、`article:published_time`、`<time datetime>`）讀發佈日期，和 `publishedDate` 對照。日期以腳本讀到的為準，不要自己從內文猜：
+
+| 狀態 | 處理 |
+|---|---|
+| `mismatch`（差超過 1 天） | 打開頁面確認讀到的是這篇文章本身的日期（不是側欄別篇），確認後把 `publishedDate` 改成頁面日期、`dateConfidence: "verified"` |
+| `stale`（頁面比今天早 7 天以上） | 舊聞，移除。例外：頁面是持續更新的頁面（價格頁、排行榜），而且內容裡寫得出這次變動的日期，才保留並寫進 summary |
+| `not-found`／`fetch-failed` | 頁面上看得到明確日期才 `verified`，否則 `unverified`；不要把報導日、抓取日當事件日 |
+
+改完 JSON 重跑 `check-sources` 和 `source-dates`：`check-sources` 要 0 問題，`source-dates` 不能有 `mismatch` 或 `stale`，才進 Step 8。快照若因網路全失敗（`.status.json` 全部 `ok: false`），跳過比對、照舊做來源分級，並在 daily-log 記 `toolDegradation: competitor-feeds 全部無法連線`。
+
+### Step 6f：決定最終數量
+
+按 relevance 排序，超過 50 則取前 50。**沒有下限**：合格幾則就收幾則，不為了湊數多搜、不放寬 relevance 門檻、不收來源只有 C 級的訊號。數量下限會逼人在品質不夠時降低品質，2026-12-06 的 run 就是為了「reach the 30-50 range」補進只有 SEO 站來源的訊號。
+
+少於 10 則時，在 daily-log 寫一句當天數量和原因，分清楚是「搜尋工具降級或來源掛掉」還是「查過了，今天合格的就這些」。前者是要修的問題，後者是正常的淡日。
 
 ---
 
@@ -430,94 +327,12 @@ max_results: 5 each
 `dateConfidence` 值：
 - `"verified"` — 搜尋結果有明確的 published date，且在 48h 內
 - `"unverified"` — 搜尋結果的 published date 為 N/A，無法確認時效性
-```
 
 ---
 
 ## 完整範例
 
-以下是一個寫好的 signals JSON（5 則，實際應有 30-50 則）：
-
-```json
-{
-  "date": "2026-08-17",
-  "generatedAt": "2026-08-17T03:12:00Z",
-  "routineId": "J",
-  "signalCount": 5,
-  "signals": [
-    {
-      "id": "sig-001",
-      "title": "Anthropic launches Claude Agent SDK 2.0 with native MCP orchestration",
-      "source": "anthropic-blog",
-      "sourceUrl": "https://www.anthropic.com/news/agent-sdk-2",
-      "category": "vendor-update",
-      "companies": ["anthropic"],
-      "section": "A1",
-      "ring": 1,
-      "summary": "Anthropic 發佈 Agent SDK 2.0，原生支援 MCP 編排，可跨多個 MCP server 做 tool routing，並內建 session 記憶管理。",
-      "relevance": 0.98,
-      "crossValidated": true,
-      "crossValidationSources": ["techcrunch", "hn"]
-    },
-    {
-      "id": "sig-002",
-      "title": "Cursor hits $500M ARR, launches Background Agents for enterprise",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/08/16/cursor-500m-arr/",
-      "category": "vendor-update",
-      "companies": ["cursor"],
-      "section": "B1",
-      "ring": 1,
-      "summary": "Cursor 年化營收達 $500M，同時發佈企業版 Background Agents：可在雲端持續跑 coding task，無需開發者盯著 IDE。",
-      "relevance": 0.92,
-      "crossValidated": true,
-      "crossValidationSources": ["venturebeat"]
-    },
-    {
-      "id": "sig-003",
-      "title": "Baseten raises $150M Series C at $13B valuation",
-      "source": "businesswire",
-      "sourceUrl": "https://www.businesswire.com/news/baseten-series-c",
-      "category": "funding",
-      "companies": ["baseten"],
-      "section": "A3",
-      "ring": 2,
-      "summary": "推理基礎設施公司 Baseten 完成 $150M C 輪，估值 $13B。客戶包括 Cursor、Notion、Mercor。Lightspeed 領投。",
-      "relevance": 0.78,
-      "crossValidated": false,
-      "crossValidationSources": []
-    },
-    {
-      "id": "sig-004",
-      "title": "台智雲推出企業 Agent 開發平台，整合 NVIDIA NIM",
-      "source": "ithome",
-      "sourceUrl": "https://www.ithome.com.tw/news/12345",
-      "category": "vendor-update",
-      "companies": ["twcc"],
-      "section": "F2",
-      "ring": 3,
-      "summary": "台智雲發佈企業級 Agent 開發平台，整合 NVIDIA NIM 微服務。可在台灣 GPU 叢集上跑 Agent workflow，強調資料主權。",
-      "relevance": 0.72,
-      "crossValidated": false,
-      "crossValidationSources": []
-    },
-    {
-      "id": "sig-005",
-      "title": "Discussion: Is MCP replacing function calling? Community debate",
-      "source": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=12345678",
-      "category": "community-signal",
-      "companies": ["anthropic"],
-      "section": "A1",
-      "ring": 1,
-      "summary": "HN 熱帖：MCP 是否正在取代 function calling？主流意見認為 MCP 是 transport 層，function calling 是語意層，兩者互補而非替代。",
-      "relevance": 0.55,
-      "crossValidated": false,
-      "crossValidationSources": []
-    }
-  ]
-}
-```
+**Step 7 寫入 JSON 前，先讀 `references/output-example.md`**（一份寫好的 5 則 signals JSON，對照欄位寫法、摘要長度與 `crossValidationSources` 的填法）。沒讀過不要動筆。
 
 ---
 
@@ -531,8 +346,8 @@ FILE="src/data/daily-signals/${TODAY}.json"
 # 1. JSON 可解析 + signalCount 正確
 node -e "const d=require('./${FILE}'); console.assert(d.signalCount===d.signals.length, 'count mismatch'); console.log('✅ count:', d.signalCount)"
 
-# 2. 數量在 30-50
-node -e "const d=require('./${FILE}'); const n=d.signals.length; console.assert(n>=30&&n<=50, 'count out of range: '+n); console.log('✅ range:', n)"
+# 2. 數量不超過 50（沒有下限；少於 10 則要在 daily-log 寫原因）
+node -e "const d=require('./${FILE}'); const n=d.signals.length; console.assert(n<=50, 'count over 50: '+n); console.log(n<10 ? '⚠ only '+n+' signals: write the reason in daily-log' : '✅ count: '+n)"
 
 # 3. relevance >= 0.5（硬門檻，不可放寬）
 node -e "const d=require('./${FILE}'); const bad=d.signals.filter(s=>s.relevance<0.5); console.assert(bad.length===0, 'low relevance: '+bad.map(s=>s.id+':'+s.relevance).join(',')); console.log('✅ relevance all >= 0.5')"
@@ -541,7 +356,7 @@ node -e "const d=require('./${FILE}'); const bad=d.signals.filter(s=>s.relevance
 node -e "const d=require('./${FILE}'); const missing=d.signals.filter(s=>!s.publishedDate||!s.dateConfidence); console.assert(missing.length===0, 'missing date fields: '+missing.length); console.log('✅ date fields complete')"
 
 # 5. unverified 比例 < 50%
-node -e "const d=require('./${FILE}'); const uv=d.signals.filter(s=>s.dateConfidence==='unverified').length; const pct=Math.round(uv/d.signals.length*100); console.assert(pct<50, 'unverified too high: '+pct+'%'); console.log('✅ unverified:', pct+'%')"
+node -e "const d=require('./${FILE}'); const uv=d.signals.filter(s=>s.dateConfidence==='unverified').length; const pct=d.signals.length?Math.round(uv/d.signals.length*100):0; console.assert(pct<50, 'unverified too high: '+pct+'%'); console.log('✅ unverified:', pct+'%')"
 
 # 6. category 合法
 node -e "const cats=new Set(['vendor-update','model-release','pricing-change','benchmark-shift','framework-release','funding','acquisition','security-incident','regulation','tool-launch','open-source','enterprise-deployment','region-news','community-signal']); const d=require('./${FILE}'); const bad=d.signals.filter(s=>!cats.has(s.category)); console.assert(bad.length===0, 'bad category: '+bad.map(s=>s.category)); console.log('✅ categories valid')"
@@ -550,6 +365,9 @@ node -e "const cats=new Set(['vendor-update','model-release','pricing-change','b
 任何一項失敗就修改 JSON 後重跑，不可跳過。
 
 額外人工檢查：
+- [ ] `node scripts/competitor-feeds.mjs check-sources --date "${TODAY}"` 0 問題
+- [ ] `node scripts/source-dates.mjs check --date "${TODAY}"` 沒有 `mismatch`、`stale`
+- [ ] `compare.md` 的「先重查」逐則處理過，「漏報候選」逐條看過
 - [ ] 社群來源（HN/Reddit）不算獨立來源做交叉驗證
 - [ ] 中文來源涉及具體數字的信號，已嘗試用英文來源交叉驗證
 - [ ] `companies` slug 與 watchlist 一致（不是自己編的 slug）
@@ -557,5 +375,5 @@ node -e "const cats=new Set(['vendor-update','model-release','pricing-change','b
 - [ ] `seen-signal-urls.txt` 已追加本次所有 URL
 - [ ] 全球區域矩陣 8 組皆已實際查詢；以色列歸中東、澳洲／紐西蘭歸大洋洲，0 筆區域是查無合格事件而非漏搜
 - [ ] `region-news` 沒有只集中在東亞；若最終仍只有 1-2 個宏觀區域，已重新檢查其他區域候選的日期、來源與排除理由
-- [ ] commit 包含 JSON + seen-signal-urls.txt 兩個檔案
+- [ ] commit 包含 JSON + seen-signal-urls.txt，以及 `.work/competitor-feeds/${TODAY}.*` 三個快照檔
 - [ ] commit message 是 `chore(daily): signals ${TODAY}`（不是 `post(daily)`）

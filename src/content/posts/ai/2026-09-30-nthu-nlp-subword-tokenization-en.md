@@ -22,7 +22,7 @@ glossary:
     context: "Sub-word tokenization exists mainly to handle OOV words, misspellings and compounds."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-nthu-nlp-subword-tokenization)
+> :globe: [中文版](/posts/ai/2026-09-30-nthu-nlp-subword-tokenization)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -31,6 +31,11 @@ glossary:
 The official material for this lecture is [W3_subword.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W3_subword.pdf) (43 slides), with the recording [Week 5 Thu.](https://www.youtube.com/live/FB0fgRTEbJE) (in Mandarin). The [Week 5 Tue.](https://www.youtube.com/live/Dpswwk6UMCc) recording in the same row, whose captions I read, covers the second half of the Transformer (positional encoding, multi-head, decoder) rather than this lecture, so it is now embedded in the [Transformer post](/posts/ai/2026-09-30-nthu-nlp-transformers-en) instead. As with the previous lecture, the W3 in the file name is an old week number; the [2025 schedule](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md) places it in W5, the same row where HW2 is released. That row's Topics column is a syllabus template and is not cited here.
 
 The slides have three parts: recap, word segmentation, and sub-word tokenization.
+
+```youtube
+url: https://www.youtube.com/watch?v=FB0fgRTEbJE
+title: Week 5 Thu.
+```
 
 ## Recap: the model outputs a probability over the whole vocabulary
 
@@ -175,11 +180,6 @@ Slides 42–43 wrap up. Sub-word tokenization handles unknown, misspelled and co
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: the YouTube video is public and embeddable. After reading the captions, only Week 5 Thu. belongs to this lecture (it starts with assignment 2 and only then turns to subword tokenization). No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=FB0fgRTEbJE
-title: Week 5 Thu.
-```
 
 Original videos: [Week 5 Thu.](https://www.youtube.com/watch?v=FB0fgRTEbJE)
 

@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-13T19:37:04Z",
+  "routineId": "J",
+  "signalCount": 7,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "AI agent Instinct gets its own app ahead of WhatsApp ban on third-party AI agents",
+      "source": "times-of-india",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/ai-agent-instinct-gets-its-own-app-ahead-of-whatsapp-ban-ceo-noah-shinn-says-its-so-important-for-us-to-be-able-to-allow-users-to-choose-/articleshow/136708123.cms",
+      "publishedDate": "2026-12-13",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Meta 自 12 月 14 日起把第三方 AI agent 擋在 WhatsApp 之外（歐洲、巴西、土耳其因監管要求豁免）；估值 100 億美元的 Instinct 先推出 Android 獨立 app，並轉進 Signal、Telegram 與 RCS。依賴 WhatsApp 通路的 agent 產品得另找分發管道。",
+      "relevance": 0.85,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "tv10"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Competition Authority Targets Meta, Seeks to Halt Blocking of AI Agents on WhatsApp",
+      "source": "tv10",
+      "sourceUrl": "https://tv10.news/news/tech/ai/128641/competition-authority-seeks-halt-to-meta-ai-agent-blocking",
+      "publishedDate": "2026-12-13",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "以色列競爭主管機關 12 月 13 日向競爭法庭緊急聲請暫時禁制令，要求 Meta／WhatsApp 在審查完成前不得變更 AI agent 的運作條款。理由是限制接入會讓 Meta 自家 AI 服務取得優勢，損害競爭對手與消費者；起因是上週五收到數十件申訴。",
+      "relevance": 0.8,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "times-of-india"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "South Korea to Launch Free Nationwide AI Agent 'AI for Everyone' on Dec. 15",
+      "source": "globaleconomictimes",
+      "sourceUrl": "https://globaleconomictimes.kr/article/1065584250553758",
+      "publishedDate": "2026-12-13",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "南韓 12 月 15 日推出免費、不限量的全民 AI agent 服務「AI for Everyone」，建在國產主權基礎模型上，由 SK Telecom、Kakao、KT 三個財團各出介面；科技部與 KORAIL 已談妥讓使用者用語音或文字訂 KTX 車票，醫療與社福整合隨後跟進。對手是已進韓國市場的 OpenAI Dots 與 Meta Muse。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-004",
+      "title": "Naver readies Bird AI agent to defend its grip on Korean internet",
+      "source": "korea-herald",
+      "sourceUrl": "https://koreaherald.com/article/10967822",
+      "publishedDate": "2026-12-13",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "naver"
+      ],
+      "section": "F3",
+      "ring": 3,
+      "summary": "Naver 準備在近日推出個人 AI agent「Bird」，以 HyperClova X 驅動、先做獨立 app，串接自家購物、預約與支付，並可在 Naver 以外的網站代使用者操作。韓媒報導最快週三上線，尚無官方確切日期。",
+      "relevance": 0.65,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "edaily"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "Aleph Alpha releases Bienenelfe-Mini, an open English-German research model with every training-stage checkpoint",
+      "source": "aleph-alpha",
+      "sourceUrl": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+      "publishedDate": "2026-12-12",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "aleph-alpha"
+      ],
+      "section": "A2",
+      "ring": 2,
+      "summary": "Aleph Alpha 在 Hugging Face 以 Apache 2.0 釋出 Bienenelfe-Mini：英德雙語 MoE，總參數約 11.9B、每 token 啟用 0.65B，原生 262K context，並公開預訓練、SFT、RL 各階段 checkpoint。官方明講僅供語言模型研究，不建議用於生產；benchmark 為廠商自報。",
+      "relevance": 0.72,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-006",
+      "title": "PM demands AI companies help solve hacking wave ahead of G20",
+      "source": "abc-news-au",
+      "sourceUrl": "https://abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938",
+      "publishedDate": "2026-12-13",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "澳洲總理 Albanese 抵達邁阿密 G20 前表示，AI 公司必須是 AI 網路攻擊的「解方而非助燃劑」；12 月 14–15 日的 G20 預期以 AI 安全與監管為主軸，澳洲上月已宣布針對先進 AI 開發商的強制安全標準與新監管機構，立法預計 2027 年。美國政府則主張較寬鬆的路線。",
+      "relevance": 0.6,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "smh"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "OpenAI releases 12 new math manuscripts, including a ~150-page proposed proof of the extended Riemann hypothesis",
+      "source": "openai-math-github",
+      "sourceUrl": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "publishedDate": "2026-12-12",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 在 GitHub 釋出 12 篇新數學手稿，其中一篇約 150 頁、主張證明廣義黎曼猜想。MIT 數學家 Sutherland 用 Claude Code 獨立檢查其 Lean 形式化版本，ERH 與 abc 猜想多個版本都通過，但僅驗證 Lean 陳述本身；數學界仍質疑可讀性，尚無同儕審查結論。",
+      "relevance": 0.78,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-decoder"
+      ]
+    }
+  ]
+}

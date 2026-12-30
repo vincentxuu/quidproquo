@@ -25,7 +25,7 @@ glossary:
     context: "OpenAI Preparedness Framework 分 High 與 Critical，Anthropic RSP 用 ASL 等級對應；兩者都為「AI 自我改進」設了門檻。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-cs2881r-lecture-07-capabilities-vs-safety-en)
+> :globe: [English version](/posts/ai/2026-09-30-cs2881r-lecture-07-capabilities-vs-safety-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -40,6 +40,11 @@ glossary:
 - OpenAI Preparedness Framework 與其他 responsible scaling policy
 
 錄影裡的實際情況要先說清楚：Becker 的演講涵蓋了前兩項；第三項沒有講到。Boaz 在錄影最後說，他原本打算談 responsible scaling policy 與 Preparedness Framework，但時間不夠，會另外找時間。本篇最後一節依閱讀清單補上這兩份框架，並明確標出那部分不是課堂內容。
+
+```youtube
+url: https://www.youtube.com/watch?v=fuRmxFZ-umE
+title: AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker
+```
 
 ## 一個謎：實驗室證據與田野證據說的不一樣
 
@@ -220,7 +225,7 @@ Becker 說這部分之後會有經濟學家客座（見 [L9 經濟衝擊](/posts
 ## 延伸閱讀（本站）
 
 - [CS336 評測](/posts/ai/2026-08-22-cs336-evaluation)：語言模型評測的基本方法與陷阱
-- [Stanford CS329Z Week 8：LLM 評審與評測安全](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety)
+- [Stanford CS329Z 第 15 堂：LLM 評審](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)與[第 15 堂：安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)
 - [Stanford CS329A 自我改進 agent](/posts/ai/2026-08-20-stanford-cs329a-self-improving-agents)
 
 ## 系列導覽
@@ -232,11 +237,6 @@ Becker 說這部分之後會有經濟學家客座（見 [L9 經濟衝擊](/posts
 ## 課程影片來源
 
 官方 Fall 2025 課表與官方 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，本講錄影在清單中。
-
-```youtube
-url: https://www.youtube.com/watch?v=fuRmxFZ-umE
-title: AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker
-```
 
 原始影片：[AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker](https://www.youtube.com/watch?v=fuRmxFZ-umE)
 

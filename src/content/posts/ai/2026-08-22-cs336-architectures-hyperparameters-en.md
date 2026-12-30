@@ -13,13 +13,18 @@ description: "A guide to Stanford CS336 Spring 2026 Lecture 3: normalization, ac
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-cs336-architectures-hyperparameters)
+> :globe: [中文版](/posts/ai/2026-08-22-cs336-architectures-hyperparameters)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This post covers **CS336 Spring 2026 Lecture 3: Architectures, hyperparameters**, taught by Tatsunori Hashimoto on April 6, 2026. Its primary source is the official [`lecture_03.pdf`](https://github.com/stanford-cs336/lectures/blob/main/lecture_03.pdf).
 
 The lecture is deliberately titled “Everything You Didn't Want to Know.” Recent model papers expose a large number of architectural variants, but the useful question is not how to memorize every name. It is which choices have converged across models, which remain local tradeoffs, and which differ because scale or systems constraints differ.
+
+```youtube
+url: https://www.youtube.com/watch?v=lVynu4bo1rY
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 3: Architectures
+```
 
 ## Start from a simplified modern Transformer
 
@@ -78,11 +83,6 @@ This lecture has a Spring 2026 schedule entry and a complete official PDF. This 
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 3 (Architectures). The captions open with "everything you didn't want to know about architectures and hyperparameters" and cover each section here: pre-norm vs post-norm, RMSNorm, bias, SwiGLU, RoPE, aspect ratio, vocabulary, dropout/weight decay, QK norm, z-loss, soft-capping, GQA and sliding window. The lecturer (Tatsu) matches the official schedule. Checked by keyword and passage sampling, not line by line; the article makes no other specific claims about the video, so no changes were needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=lVynu4bo1rY
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 3: Architectures
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 3: Architectures](https://www.youtube.com/watch?v=lVynu4bo1rY)
 

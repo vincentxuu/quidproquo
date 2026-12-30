@@ -17,9 +17,16 @@ const tabs = [
 ---
 
 <AdminV2Layout title="Extensions" section="settings" breadcrumb={breadcrumb}>
-  <nav class="flex flex-wrap gap-2 mb-4">
-    {tabs.map(t => (
-      <a href={t.href} class="px-4 py-2 rounded-md border border-border bg-card text-foreground no-underline text-sm font-medium transition-colors hover:border-primary hover:bg-accent">{t.label}</a>
+  <!-- 分頁外觀跟 access／cost 的分段控制一致；這裡是導向子頁的連結，不是 tablist，所以沒有選取態 -->
+  <nav class="mb-4 flex w-fit overflow-hidden rounded-md border border-border max-sm:w-full" aria-label="Extensions">
+    {tabs.map((t, i) => (
+      <a
+        href={t.href}
+        class:list={[
+          'inline-flex min-h-[2.75rem] items-center justify-center px-4 text-sm text-muted-foreground no-underline transition-colors hover:bg-muted hover:text-foreground whitespace-nowrap max-sm:flex-1 max-sm:px-2',
+          i < tabs.length - 1 && 'border-r border-border',
+        ]}
+      >{t.label}</a>
     ))}
   </nav>
   <div class="admin-panel">

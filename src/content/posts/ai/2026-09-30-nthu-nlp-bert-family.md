@@ -22,7 +22,7 @@ glossary:
     context: "T5 的預設設定是遮 15% 的 token、平均片段長度 3。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-bert-family-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-bert-family-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -31,6 +31,16 @@ glossary:
 這一講的官方材料是 [W4_bert_and_its_family.pdf](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/Slides/W4_bert_and_its_family.pdf)（58 頁），標題是「ELMo, BERT, GPT, and T5 (BERT and its Family)」，錄影是 [Week 6 Tue.](https://www.youtube.com/live/U5HypcXrIgY) 和 [Week 6 Thu.](https://www.youtube.com/live/RNlcZjzbhDo)。[2025 課表](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md)把它掛在 W6；W9 那一列的 Topics 欄雖然寫著「ELMo, BERT, GPT, and T5」，實際掛的卻是 PEFT 投影片。Topics 欄是課綱模板，本篇以實際掛的檔案為準。
 
 投影片大綱：回顧詞向量與 RNN → 從詞向量走到預訓練語言模型（ELMo）→ 用 Transformer 預訓練（encoder 的 BERT、encoder-decoder 的 T5、decoder 的 GPT）→ GPT-3 的 in-context learning 與大型語言模型。
+
+```youtube
+url: https://www.youtube.com/watch?v=U5HypcXrIgY
+title: Week 6 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=RNlcZjzbhDo
+title: Week 6 Thu.
+```
 
 ## 起點：同一個 record，兩種意思
 
@@ -229,16 +239,6 @@ GPT-4 那一列的參數量要保留看待：[GPT-4 技術報告](https://arxiv.
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=U5HypcXrIgY
-title: Week 6 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=RNlcZjzbhDo
-title: Week 6 Thu.
-```
 
 原始影片：[Week 6 Tue.](https://www.youtube.com/watch?v=U5HypcXrIgY)、[Week 6 Thu.](https://www.youtube.com/watch?v=RNlcZjzbhDo)
 

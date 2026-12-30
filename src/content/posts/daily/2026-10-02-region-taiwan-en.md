@@ -12,6 +12,8 @@ series:
   order: 12
 ---
 
+> :globe: [中文版](/posts/daily/2026-10-02-region-taiwan)
+
 ## Region: Taiwan
 
 This is the first time this series covers Taiwan as a region — not because this is the first week Taiwan has had anything going on, but because three threads landed in the same week: a Taiwanese company's foundational research reaching a top global venue, a government policy pivot becoming official, and a security report quantifying Taiwan's exposure in the region. Offense, defense, and policy all showing up in the same week makes this a natural entry point for the series.
@@ -22,7 +24,7 @@ This is the first time this series covers Taiwan as a region — not because thi
 
 AI-native company Appier (TSE: 4180) published a paper, "Joint Optimization of Tool Creation and Use for Large Language Model Agents," introducing SMITH (Schema-grounded Multi-task Iterative Tool Honing), a reinforcement-learning framework that trains a single model to both build tools and use them correctly — rather than splitting the two jobs across separate models with no feedback loop between them, as prior approaches did. The paper has been accepted at NeurIPS, a top international AI conference. ([iThome](https://www.ithome.com.tw/pr/179293) · [arXiv:2608.24571](https://arxiv.org/abs/2608.24571))
 
-The arXiv paper confirms the key numbers: a 4B-parameter Qwen3 model trained with SMITH reaches a macro-average accuracy of 79.8 on held-out tasks across 13 procedural reasoning benchmarks, beating an untrained 30B-class (30B-A3B) tool-writer model; it scores 42.6 on out-of-domain GQA, 7.6 points ahead of the best same-backbone baseline; and tools built by the 4B model also lift the performance of a 350M-parameter lightweight model (LFM-2.5-350M) as well as a 30B-class model. iThome separately cites Appier's own claim that output token count drops from roughly 3,206 (for traditional step-by-step reasoning) to about 100 — a roughly 32x efficiency gain — ⚠️ a figure from Appier's own measurement that still awaits independent reproduction.
+The arXiv paper confirms the key numbers: a 4B-parameter Qwen3 model trained with SMITH reaches a macro-average accuracy of 79.8 on held-out tasks across 13 procedural reasoning benchmarks, beating an untrained 30B-class (30B-A3B) tool-writer model; it scores 42.6 on out-of-domain GQA, 7.6 points ahead of the best same-backbone baseline; and tools built by the 4B model also lift the performance of a 350M-parameter lightweight model (LFM-2.5-350M) as well as a 30B-class model. iThome separately cites Appier's own claim that output token count drops from roughly 3,206 (for traditional step-by-step reasoning) to about 100 — a roughly 32x efficiency gain — :warning: a figure from Appier's own measurement that still awaits independent reproduction.
 
 ### Ministry of Digital Affairs Lays Out a Public-Sector AI Path at DevDays Asia 2026, Confirming a Pivot Toward Private-Sector-Led Infrastructure
 

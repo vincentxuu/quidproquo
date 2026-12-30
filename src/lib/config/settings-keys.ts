@@ -16,6 +16,7 @@ export const RETENTION_KEYS = [
 
 export const MANAGED_RAG_KEYS = [
   'rag_pipeline_engine',
+  'agent_framework',
   'rag_default_provider',
   'rag_default_model',
   'rag_stage_overrides',

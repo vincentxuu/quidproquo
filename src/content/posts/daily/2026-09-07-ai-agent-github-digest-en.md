@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-07"
 date: 2026-09-07
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-harness, prompt-engineering, mcp, local-inference]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 23
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-07-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's biggest signal is DeepSeek stepping into agent harness territory itself — not the model, but the execution layer wrapped around it, going head to head with Claude Code and OpenCode. Meanwhile the community is working the opposite direction: ponytail turns "tell the agent to write less code" into something you can actually verify with data, while wigolo and Magnitude package "search the web" and "run a local model" into drop-in plugins. Big labs are building platforms; the community is building parts. Both sides are converging on the same idea: the harness is the new battleground.
 
 ## Trending Repos
 
-### deepseek-ai/deepseek-harness ⭐ 213,907
+### deepseek-ai/deepseek-harness ★ 213,907
 
 [GitHub](https://github.com/deepseek-ai/deepseek-harness)　·　TypeScript　·　MIT
 
@@ -28,7 +31,7 @@ Today's biggest signal is DeepSeek stepping into agent harness territory itself 
 
 ---
 
-### DietrichGebert/ponytail ⭐ 129,035
+### DietrichGebert/ponytail ★ 129,035
 
 [GitHub](https://github.com/DietrichGebert/ponytail)　·　JavaScript　·　MIT
 
@@ -39,7 +42,7 @@ Today's biggest signal is DeepSeek stepping into agent harness territory itself 
 
 ---
 
-### magnitudedev/magnitude ⭐ 3,580
+### magnitudedev/magnitude ★ 3,580
 
 [GitHub](https://github.com/magnitudedev/magnitude)　·　TypeScript　·　Apache-2.0
 
@@ -50,7 +53,7 @@ Today's biggest signal is DeepSeek stepping into agent harness territory itself 
 
 ---
 
-### KnockOutEZ/wigolo ⭐ 5,123
+### KnockOutEZ/wigolo ★ 5,123
 
 [GitHub](https://github.com/KnockOutEZ/wigolo)　·　TypeScript　·　AGPL-3.0 (GitHub's license field shows unlicensed/Other, which doesn't match the README's claim — worth confirming the actual terms before adopting)
 

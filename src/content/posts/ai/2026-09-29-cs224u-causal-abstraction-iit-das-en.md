@@ -25,7 +25,7 @@ glossary:
     context: "CS224U uses it to give a graded score for how well an alignment hypothesis holds."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cs224u-causal-abstraction-iit-das)
+> :globe: [中文版](/posts/ai/2026-09-29-cs224u-causal-abstraction-iit-das)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -34,6 +34,16 @@ glossary:
 I used four official sources: slides 41–61 of the [Analysis methods in NLP deck](https://web.stanford.edu/class/cs224u/slides/cs224u-analysis-2023-handout.pdf), videos 36–37 of the playlist, [`iit_equality.ipynb`](https://github.com/cgpotts/cs224u/blob/main/iit_equality.ipynb) in the repo, and the two files it depends on, [`iit.py`](https://github.com/cgpotts/cs224u/blob/main/iit.py) and [`torch_deep_neural_classifier_iit.py`](https://github.com/cgpotts/cs224u/blob/main/torch_deep_neural_classifier_iit.py). Access level: **A3 (historical offering)**.
 
 This is the steepest post in the series. I stick to intuition, use the notebook's equality task as the running example, and keep the formal definitions in a collapsed block.
+
+```youtube
+url: https://www.youtube.com/watch?v=6pwpOOj33aw
+title: Stanford XCS224U I Analysis NLU, Pt 4: Casual Abstraction & Interchange Intervention Training (IIT)
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=fSx1Vj0BZj0
+title: Stanford XCS224U: Analysis NLU, Part 5: Distributed Alignment Search (DAS) & Conclusion I Spring 23
+```
 
 ## Remember where the last post got stuck
 
@@ -186,9 +196,9 @@ The last point ties back to the COGS/ReCOGS discussion in the [compositionality 
 
 **What to do**: tonight, open `iit_equality.ipynb` and run it only through the "Evaluation" section. It imports only repo modules (`torch_deep_neural_classifier`, `torch_deep_neural_classifier_iit`, `iit`, `utils`) plus PyTorch and scikit-learn, and needs no dataset or pretrained model downloads. You'll watch a 0.99-accuracy network get an IIA of about 0.5. Then run the IIT section and watch the same number go to 1.00.
 
-## What this post can and can't confirm
+## What this post leaves out
 
-Confirmed: the schedule's reading list, the slide content, videos 36–37, and the notebook's code and saved outputs. Your numbers will vary slightly with random seeds and environment when you rerun it. Not confirmed: Quiz 4's questions (Canvas requires a login) and any extended classroom discussion. The slides list the DAS paper as "Ms., Stanford University," its manuscript status at the time of the course; this post doesn't evaluate later published versions.
+The notebook numbers come from its saved outputs; yours will vary slightly with random seeds and environment when you rerun it. Quiz 4 is on Canvas, which requires a login, and extended classroom discussion in the recordings is not included. The slides list the DAS paper as "Ms., Stanford University," its manuscript status at the time of the course; this post doesn't evaluate later published versions.
 
 Further reading: the site's [CS224N interpretability guide](/posts/ai/2026-08-22-cs224n-interpretability-en) follows the agentic interpretability and concept discovery line, which makes a useful contrast.
 
@@ -197,16 +207,6 @@ Series navigation: previous, [Analysis Methods I: probing and feature attributio
 ## Course video sources
 
 The videos below are the corresponding Spring 2023 recordings published by Stanford Online, matching the 2023 course version this article uses. Titles and video IDs were checked against the official 50-video playlist on 2026-10-10.
-
-```youtube
-url: https://www.youtube.com/watch?v=6pwpOOj33aw
-title: Stanford XCS224U I Analysis NLU, Pt 4: Casual Abstraction & Interchange Intervention Training (IIT)
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=fSx1Vj0BZj0
-title: Stanford XCS224U: Analysis NLU, Part 5: Distributed Alignment Search (DAS) & Conclusion I Spring 23
-```
 
 Original videos: [Stanford XCS224U I Analysis NLU, Pt 4: Casual Abstraction & Interchange Intervention Training (IIT)](https://www.youtube.com/watch?v=6pwpOOj33aw), [Stanford XCS224U: Analysis NLU, Part 5: Distributed Alignment Search (DAS) & Conclusion I Spring 23](https://www.youtube.com/watch?v=fSx1Vj0BZj0)
 
@@ -222,6 +222,7 @@ Course and recording entries:
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Checked video IDs and lecture numbers against the official playlist; they are correct, and video titles now use the original titles.
 - 2026-10-10: Checked the video content against its transcript. No mismatches with the transcripts were found; only the check note was added.
+- 2026-11-23: Rewrote the closing verification notes as the limits that matter to readers.
 
 ## References
 

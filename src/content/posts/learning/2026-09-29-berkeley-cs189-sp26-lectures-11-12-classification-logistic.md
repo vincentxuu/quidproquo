@@ -14,7 +14,7 @@ description: "Berkeley CS189 Spring 2026（Listgarten／Dimakis）Lecture 11–1
 draft: false
 ---
 
-> 🌏 [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-11-12-classification-logistic-en)
+> :globe: [English version](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-11-12-classification-logistic-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -27,6 +27,16 @@ draft: false
 1. 為什麼 LDA 的邊界是直線，QDA 是曲線。
 2. 為什麼 logistic regression 比 LDA「更一般」，卻不一定比較好。
 3. 為什麼 95% 準確率可能代表一個完全沒用的分類器。
+
+```youtube
+url: https://www.youtube.com/watch?v=oid6SvXy8Kw
+title: Lecture 11 錄影：Classification
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=xBCpwQt8A5w
+title: Lecture 12 錄影：Logistic Regression, Classifier Accuracy
+```
 
 ## 三種做分類器的方式
 
@@ -196,16 +206,6 @@ Discussion 5 雖然排在 Lec 11 那週，三題的內容都是回歸與估計�
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（Spring 2026 Lectures，25 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影都在清單中。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=oid6SvXy8Kw
-title: Lecture 11 錄影：Classification
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=xBCpwQt8A5w
-title: Lecture 12 錄影：Logistic Regression, Classifier Accuracy
-```
 
 原始影片：[Lecture 11 錄影：Classification](https://www.youtube.com/watch?v=oid6SvXy8Kw)、[Lecture 12 錄影：Logistic Regression, Classifier Accuracy](https://www.youtube.com/watch?v=xBCpwQt8A5w)
 

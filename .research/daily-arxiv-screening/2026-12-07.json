@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-07",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/new batch announced Friday 4 December 2026 (still latest as of 2026-12-07 Taipei; no weekend announcement); cs.AI new submissions titles extracted via selector; already screened on 2026-12-06",
+    "layerB": [
+      "HF Daily Papers API date=2026-12-05 returned empty",
+      "Semantic Scholar: 429 for 2612.06002; HarnessTax and 2612.04866 retrieved"
+    ],
+    "layerC": "lookback 2026-11-23 to 2026-12-06; re-entered the 12-06 watch/stronger-competitor candidates 2612.05657, 2612.06002, 2612.04866 (all watch, stronger-competitor, none previously selected)"
+  },
+  "toolDegradation": "web_fetch of arxiv HTML for 2612.06002 failed OUTPUT_LIMIT and PDF exceeded page limit; used abs page, GitHub README (results summary) and search snippets only; RLVR paper body not read in full",
+  "generatedAt": "2026-12-07T09:00:00+08:00",
+  "candidates": [
+    {
+      "arxivId": "2612.05657",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "source": [
+        "layerA",
+        "layerC"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": 1,
+      "citationVelocity": "1 citation in 4 days",
+      "institution": "UC Berkeley + Arena",
+      "communitySignals": [
+        "TLDR newsletter"
+      ],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Sec.3 study design: 7,092 runs, paired sign-flip tests",
+        "Sec.4 RQ1 / Table 2: 51/72 cost gaps vs 2/72 success gaps",
+        "Sec.8 controlled component studies"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "controlled single-component ablations and equivalence tests; only 30-63 tasks per benchmark",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "contribution 4: releases 11,887 runs, trajectories, per-call records, analysis scripts (links not checked)"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "claims scoped to these harnesses/benchmarks, numbers trace to tables",
+      "primaryLimitation": "30-63 tasks; pass/fail ignores code quality",
+      "hiddenAssumption": "benchmark pass/fail on 30-63 tasks represents real development outcomes",
+      "hiddenAssumptionImpact": "cost conclusion stands; the 'success unaffected' claim narrows to benchmark-measured success",
+      "presentation": "clear",
+      "presentationReason": "definitions of similar/detectable are explicit",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "selected"
+    },
+    {
+      "arxivId": "2612.06002",
+      "title": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "source": [
+        "layerA",
+        "layerC"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "conflicting: arXiv comment EACL 2026; author page Findings of EACL 2027; repo NeurIPS 2026 workshops",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429",
+      "institution": "University of Hamburg",
+      "communitySignals": [
+        "official repo tracerigor"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "abstract + GitHub results summary: 465 doubly annotated turns, agreement >=0.79",
+        "full body not read"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "five 3B-7B agents, four environments",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "MIT-licensed tracerigor repo"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "body only partly checked",
+      "primaryLimitation": "small PPO-trained agents only",
+      "hiddenAssumption": "findings on 3B-7B PPO agents transfer to larger or differently trained agents",
+      "hiddenAssumptionImpact": "the measurement method survives; the generality claim does not",
+      "presentation": "clear",
+      "presentationReason": "rubrics defined per turn",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "speculative",
+      "decision": "selected",
+      "reason": "selected"
+    },
+    {
+      "arxivId": "2612.04866",
+      "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It",
+      "source": [
+        "layerA",
+        "layerC"
+      ],
+      "sourceCount": 2,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": 0,
+      "citationVelocity": "0 citations in 4 days",
+      "institution": "Independent researcher + Shanghai Maritime University",
+      "communitySignals": [],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Table 1 primary test 11/12 cells reject",
+        "Sec.4.3 parser validation kappa 0.32",
+        "Sec.4.7 probe leak post-mortem"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "<=8B models plus one 4-bit 32B point; heterogeneity I2 98-100%",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "hashed analysis script mentioned, no public link found"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "effect present but dataset-dependent",
+      "primaryLimitation": "judgment and action elicited by separate prompts",
+      "hiddenAssumption": "a separate trust query reflects what the model knows when acting",
+      "hiddenAssumptionImpact": "if false, the knowledge-action gap shrinks to ordinary prompt sensitivity",
+      "presentation": "mixed",
+      "presentationReason": "weak acceptance parser, a broken position ANOVA",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "selected"
+    },
+    {
+      "arxivId": "2612.05155",
+      "title": "Garbage In, Verified Out When the Verifier Is Wrong",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "not queried",
+      "institution": "not-assessed",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "relevance": "indirect",
+      "novelty": "not-assessed",
+      "todayImportance": "low",
+      "practicalLink": "none",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Single travel-data repair pipeline case study (10,090 repairs, six models); the knowledge-action framing of the selected 2612.04866 covers the same 'model complies despite faulty input' failure with pre-registered statistics across 12 cells."
+    },
+    {
+      "arxivId": "2612.04613",
+      "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "not queried",
+      "institution": "not-assessed",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Also a coding-agent study, but HarnessTax already fills today's coding-agent slot with a harness-level cost angle; two coding-agent papers would narrow the day's angle mix."
+    },
+    {
+      "arxivId": "2612.05742",
+      "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Reviewers",
+      "source": [
+        "layerC"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "not queried",
+      "institution": "not-assessed",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "relevance": "indirect",
+      "novelty": "not-assessed",
+      "todayImportance": "medium",
+      "practicalLink": "speculative",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "LLM-judge shared-error result is about AI paper review, not agent construction; weaker link to the day's success-rate-hides-things theme than the three selected."
+    }
+  ]
+}

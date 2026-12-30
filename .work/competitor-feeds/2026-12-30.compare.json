@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-30",
+  "signals": 8,
+  "referenceItems": 329,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-first-job-might-be-managing-ai"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "前瞻与传闻 马斯克晒出 Grok 4.8 候选模型内部 AA 跑分",
+      "url": "https://testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "middle-east-ai"
+      ],
+      "title": "developed a test",
+      "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-first-job-might-be-managing-ai"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "itmedia-aiplus"
+      ],
+      "title": "Claude 3D Builds",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=your-first-job-might-be-managing-ai"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "AI's gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
+      "url": "https://x.com/addyosmani"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed \"penetration speed far exceeding expectations\" (Minxiao Chang/South China Morning Post)",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
+      "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&reflink=desktopwebshare_permalink"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Zhou Hongyi: Intelligent agents will become the main actors in future cyber attacks and defenses; 360 launches AI automated defense system",
+      "url": "https://www.qbitai.com/2026/12/520070.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "AI-Generated Content Appears More Frequently in Mainstream Media Opinion Sections",
+      "url": "https://www.solidot.org/story?sid=86289"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "AI attack speed exceeds patch deployment speed, Cisco and OpenAI decide to entrust defense to AI",
+      "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "From 'whose model is stronger' to 'who remembers best' | Interview with Clipto's Chief Scientist Han Mei",
+      "url": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "LibTV, updream, and Jiameng: Are video models becoming the new suppliers in the era?",
+      "url": "https://www.tmtpost.com/8256717.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Community Dispatch 172｜Leica Q2 Monochrom, China Release of Apple Intelligence, and Paitou AI Billing",
+      "url": "https://sspai.com/post/121846"
+    }
+  ],
+  "noHits": [
+    "sig-005"
+  ],
+  "regionItems": {
+    "china": 46,
+    "us": 124,
+    "middle-east": 6,
+    "europe": 29,
+    "india": 30,
+    "taiwan": 20,
+    "japan": 20,
+    "korea": 9,
+    "global": 45
+  },
+  "regionMatchedItems": {
+    "china": 3,
+    "us": 22,
+    "middle-east": 1,
+    "europe": 5,
+    "india": 7,
+    "global": 8
+  },
+  "regionCoveredSignals": {
+    "india": 4,
+    "us": 4,
+    "global": 3,
+    "china": 2,
+    "europe": 1
+  }
+}

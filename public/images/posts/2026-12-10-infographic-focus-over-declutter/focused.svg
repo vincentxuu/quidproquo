@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="PingFang TC, Noto Sans TC, Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#fbfaf7"/>
+<text x="24" y="40" font-size="21" font-weight="700" fill="#1a1918">D 的 p95 延遲是其他五家的兩倍以上</text>
+<text x="24" y="66" font-size="15" fill="#5c5853">p95 延遲，毫秒；每個服務 1,000 次請求（虛構資料）</text>
+<text x="58" y="124.0" font-size="16" fill="#c8102e" text-anchor="end" font-weight="700">D</text>
+<rect x="70" y="104" width="320.0" height="30" fill="#c8102e"/>
+<text x="398.0" y="124.0" font-size="15" fill="#c8102e" font-weight="700">620</text>
+<text x="450.0" y="124.0" font-size="14" fill="#c8102e" font-weight="700">我們目前用的服務</text>
+<text x="58" y="170.0" font-size="16" fill="#3d3a36" text-anchor="end" font-weight="400">F</text>
+<rect x="70" y="150" width="154.8" height="30" fill="#c9c5bd"/>
+<text x="232.8" y="170.0" font-size="15" fill="#5c5853" font-weight="400">300</text>
+<text x="58" y="216.0" font-size="16" fill="#3d3a36" text-anchor="end" font-weight="400">E</text>
+<rect x="70" y="196" width="134.2" height="30" fill="#c9c5bd"/>
+<text x="212.2" y="216.0" font-size="15" fill="#5c5853" font-weight="400">260</text>
+<text x="58" y="262.0" font-size="16" fill="#3d3a36" text-anchor="end" font-weight="400">C</text>
+<rect x="70" y="242" width="123.9" height="30" fill="#c9c5bd"/>
+<text x="201.9" y="262.0" font-size="15" fill="#5c5853" font-weight="400">240</text>
+<text x="58" y="308.0" font-size="16" fill="#3d3a36" text-anchor="end" font-weight="400">B</text>
+<rect x="70" y="288" width="108.4" height="30" fill="#c9c5bd"/>
+<text x="186.4" y="308.0" font-size="15" fill="#5c5853" font-weight="400">210</text>
+<text x="58" y="354.0" font-size="16" fill="#3d3a36" text-anchor="end" font-weight="400">A</text>
+<rect x="70" y="334" width="92.9" height="30" fill="#c9c5bd"/>
+<text x="170.9" y="354.0" font-size="15" fill="#5c5853" font-weight="400">180</text>
+<text x="218.9" y="354.0" font-size="14" fill="#5c5853">換成 A（180 ms）可少等 440 ms</text>
+<line x1="70" y1="96" x2="70" y2="366" stroke="#3d3a36" stroke-width="1"/>
+<text x="24" y="400" font-size="13" fill="#8a857d">資料：示範用虛構數字</text>
+</svg>

@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-10-04"
 date: 2026-10-04
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, coding-agent, browser-agent, mcp]
 lang: zh-TW
@@ -11,7 +12,7 @@ series:
   order: 50
 ---
 
-> 🌏 [English version](/posts/daily/2026-10-04-ai-agent-github-digest-en)
+> :globe: [English version](/posts/daily/2026-10-04-ai-agent-github-digest-en)
 
 ## 今日亮點
 
@@ -19,7 +20,7 @@ series:
 
 ## Trending Repos
 
-### AIHOT ⭐ 5,360
+### AIHOT ★ 5,360
 
 [GitHub](https://github.com/KKKKhazix/AIHOT)　·　TypeScript　·　MIT
 
@@ -30,7 +31,7 @@ series:
 
 ---
 
-### coucou ⭐ 3,180
+### coucou ★ 3,180
 
 [GitHub](https://github.com/Louis-CFM/coucou)　·　Swift　·　MIT
 
@@ -41,7 +42,7 @@ series:
 
 ---
 
-### dots ⭐ 2,572
+### dots ★ 2,572
 
 [GitHub](https://github.com/feder-cr/dots)　·　Python　·　MIT
 

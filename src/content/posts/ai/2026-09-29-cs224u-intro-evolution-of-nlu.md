@@ -22,7 +22,7 @@ glossary:
     context: "本文用它說明「表現好」和「理解」為什麼要分開量。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cs224u-intro-evolution-of-nlu-en)
+> :globe: [English version](/posts/ai/2026-09-29-cs224u-intro-evolution-of-nlu-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -31,6 +31,16 @@ glossary:
 [CS224U: Natural Language Understanding](https://web.stanford.edu/class/cs224u/) 是 Christopher Potts 教的專案導向 NLP 課，先修是 CS224N。2023 年 4 月 3 日的第一堂先說明 NLU 怎麼走到現在，並用這段歷史推出前兩個單元；整學期課程地圖的其餘部分與課務，Potts 在第二支錄影（開頭就說「day two」，並回顧「上次」的投影片）接著講完。
 
 本文依據的公開材料有四份：[intro 投影片](https://web.stanford.edu/class/cs224u/slides/cs224u-intro-2023-handout.pdf)（98 頁 handout）、YouTube 上 [XCS224U 播放清單](https://www.youtube.com/playlist?list=PLoROMvodv4rOwvldxftJTmoR3kRcWkJBp)的第 [01](https://www.youtube.com/watch?v=K_Dh0Sxujuc) 與 [02](https://www.youtube.com/watch?v=J52Dtu40esQ) 支錄影、講次表在 Apr 3 那一格列的三篇讀物，以及 repo 裡的 [setup.ipynb](https://github.com/cgpotts/cs224u/blob/main/setup.ipynb)。這些材料都公開，屬於課程地圖分級裡的 A3（足以自學）歷史版本；Canvas 上的 quiz 和教室錄影拿不到。
+
+```youtube
+url: https://www.youtube.com/watch?v=K_Dh0Sxujuc
+title: Stanford XCS224U: NLU I Intro & Evolution of Natural Language Understanding, Pt. 1 I Spring 2023
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=J52Dtu40esQ
+title: Stanford XCS224U: Natural Language Understanding I Course Overview, Part 2 I Spring 2023
+```
 
 ## 一個問題問了四十年
 
@@ -192,16 +202,6 @@ pip install -r requirements.txt
 ## 課程影片來源
 
 下列影片是 Stanford Online 發布的 Spring 2023 對應講次錄影，與本文採用的 2023 年春季版課程一致。2026-10-10 已對照官方播放清單（50 支）比較影片標題與影片 ID。
-
-```youtube
-url: https://www.youtube.com/watch?v=K_Dh0Sxujuc
-title: Stanford XCS224U: NLU I Intro & Evolution of Natural Language Understanding, Pt. 1 I Spring 2023
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=J52Dtu40esQ
-title: Stanford XCS224U: Natural Language Understanding I Course Overview, Part 2 I Spring 2023
-```
 
 原始影片：[Stanford XCS224U: NLU I Intro & Evolution of Natural Language Understanding, Pt. 1 I Spring 2023](https://www.youtube.com/watch?v=K_Dh0Sxujuc)、[Stanford XCS224U: Natural Language Understanding I Course Overview, Part 2 I Spring 2023](https://www.youtube.com/watch?v=J52Dtu40esQ)
 

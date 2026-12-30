@@ -17,13 +17,18 @@ glossary:
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-cs2881r-final-projects-retrospective)
+> :globe: [中文版](/posts/ai/2026-09-30-cs2881r-final-projects-retrospective)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This post is based on the Fall 2025 term of Harvard CS 2881R.** It is part 15, the last part, of the [Reading Harvard CS2881R](/posts/ai/2026-09-30-cs2881r-course-overview-en) series. The previous part, [L12 AI 2035](/posts/ai/2026-09-30-cs2881r-lecture-12-ai-2035-en), covered the final lecture. This one answers two questions. What research did students produce over the semester? And where did the "reproduce, then extend" course design work, and where does it need fixing?
 
 The first half is for readers who want to run a final project themselves: the spec, the rubric, the topic list, and how the 19 results are spread. The second half is for anyone planning a similar course, or deciding whether this one is worth following: how the TAs and students judged it afterward.
+
+```youtube
+url: https://www.youtube.com/watch?v=Xr9FNl0S66Q
+title: AI Safety (CS 2881) Oral presentations of student projects
+```
 
 ## The final project spec
 
@@ -204,7 +209,7 @@ If you've followed the series this far, the next step is running a final project
 
 - Research-project methodology → [CS224U Final Project Workflow: Lit Review and Experiment Protocol](/posts/ai/2026-09-29-cs224u-lit-review-experiment-protocol-en)
 - Interpretability tools (probing, attribution) → [CS224U analysis methods](/posts/ai/2026-09-29-cs224u-analysis-probing-attribution-en)
-- Evaluation risks of LLM-as-judge → [CS329Z Week 8: judges and safety](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety-en)
+- Evaluation risks of LLM-as-judge → [CS329Z Lecture 15: judges](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en) and [Lecture 15: safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en)
 - How open each school's courses are → [Global AI/CS course map](/posts/learning/2026-08-21-global-ai-cs-course-map-en)
 
 ## Series navigation
@@ -216,11 +221,6 @@ If you've followed the series this far, the next step is running a final project
 ## Course video sources
 
 The official Fall 2025 YouTube playlist (AI Safety, 17 videos) was checked live on 2026-10-10 and lists the final-project oral presentations recording (about 75 minutes). The section on the oral presentations in this article is based on that video.
-
-```youtube
-url: https://www.youtube.com/watch?v=Xr9FNl0S66Q
-title: AI Safety (CS 2881) Oral presentations of student projects
-```
 
 Original videos: [AI Safety (CS 2881) Oral presentations of student projects](https://www.youtube.com/watch?v=Xr9FNl0S66Q)
 

@@ -14,11 +14,16 @@ series:
   order: 7
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-cmu-11785-07-sgd-second-order-en)
+> :globe: [English version](/posts/ai/2026-08-22-cmu-11785-07-sgd-second-order-en)
 
 **影片狀態：已附影片；播放未逐支確認。** [影片來源與說明](#課程影片來源)
 
 本篇對應 CMU 11-785 Spring 2026 的 **Lecture 7: Training V: SGD and Second-order Methods**。主要證據是[官方投影片](https://deeplearning.cs.cmu.edu/S26/documents/slides/lec7.stochastic_gradient.pdf)與[官方 YouTube 錄影](https://youtu.be/55EiuST418c)；下文只整理兩者能支持的內容，不補寫課堂問答或未公開的講者說法。
+
+```youtube
+url: https://www.youtube.com/watch?v=55EiuST418c
+title: Lecture 7 official YouTube recording
+```
 
 ## 這一講處理什麼
 
@@ -51,11 +56,6 @@ series:
 ## 課程影片來源
 
 影片連結已與本文採用版本的官方課程頁核對。
-
-```youtube
-url: https://www.youtube.com/watch?v=55EiuST418c
-title: Lecture 7 official YouTube recording
-```
 
 原始影片：[Lecture 7 official YouTube recording](https://www.youtube.com/watch?v=55EiuST418c)
 

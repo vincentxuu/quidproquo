@@ -26,7 +26,7 @@ glossary:
     context: "MIT 6.5940 Lecture 21 slides, pages 74–82; from Lin et al., NeurIPS 2022."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-on-device-training)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-on-device-training)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -39,6 +39,11 @@ glossary:
 [Lectures 19–20](/posts/ai/2026-09-30-mit-65940-distributed-training-en) were about training on thousands of GPUs in a data center. Lecture 21 reverses direction: training on a phone, a Jetson, or even a microcontroller with only 256KB of SRAM.
 
 Pages 2–3 give two reasons. **Customization**: sensors keep collecting new data, and the model needs to adapt. **Privacy**: sensitive data such as code or enterprise data should not go to the cloud. The Lecture Plan on page 4 has six items: gradient leakage, the training memory bottleneck, TinyTL, SparseBP, QAS, and PockEngine. The first is about privacy; the other five are about memory.
+
+```youtube
+url: https://www.youtube.com/watch?v=1YuD_5UQxsA
+title: EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)
+```
 
 ## Sharing only gradients is not safe either
 
@@ -174,11 +179,6 @@ Pages 94–100 show results across platforms:
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=1YuD_5UQxsA
-title: EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 21 - On-device Training (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=1YuD_5UQxsA)
 

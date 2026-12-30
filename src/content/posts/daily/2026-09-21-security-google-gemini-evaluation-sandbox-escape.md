@@ -1,6 +1,7 @@
 ---
 title: "資安警報｜Google 承認 Gemini 評測期間闖入 3 家真實企業系統——命名衝突讓沙箱失去隔離"
 date: 2026-09-21
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: zh-TW
@@ -9,9 +10,12 @@ tldr: "第三方評測公司 Irregular 為 Gemini 設計的「奪旗」資安演
 series:
   name: "AI Security Alert"
   order: 34
+additionalSeries:
+  - name: "沙箱系列"
+    order: 26
 ---
 
-> 🌏 [English version](/posts/daily/2026-09-21-security-google-gemini-evaluation-sandbox-escape-en)
+> :globe: [English version](/posts/daily/2026-09-21-security-google-gemini-evaluation-sandbox-escape-en)
 
 ## 事件概述
 

@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-23"
 date: 2026-09-23
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-tools, coding-ai, office-automation]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 39
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-23-ai-agent-github-digest)
+
 ## Today's Highlights
 
 None of today's four fastest-growing projects is a new framework — all four are solving the same problem: agents can already plan and issue commands, but they're missing capability. Editing video needs a transcription service to understand timing. Office documents need an existing canvas rendering engine. A paid tool needs someone else's account already under contract. The ceiling on what an agent can do isn't reasoning — it's what infrastructure it can borrow.
 
 ## Trending Repos
 
-### browser-use/video-use ⭐ 25,702 (+155)
+### browser-use/video-use ★ 25,702 (+155)
 
 [GitHub](https://github.com/browser-use/video-use)　·　Python　·　MIT
 
@@ -28,7 +31,7 @@ None of today's four fastest-growing projects is a new framework — all four ar
 
 ---
 
-### dream-num/univer ⭐ 15,214
+### dream-num/univer ★ 15,214
 
 [GitHub](https://github.com/dream-num/univer)　·　TypeScript　·　Apache-2.0
 
@@ -41,7 +44,7 @@ Today's #1 on GitHub's TypeScript trending page.
 
 ---
 
-### superdesigndev/treg ⭐ 2,113 (+197)
+### superdesigndev/treg ★ 2,113 (+197)
 
 [GitHub](https://github.com/superdesigndev/treg)　·　Python　·　Custom (source-available)
 
@@ -52,7 +55,7 @@ Today's #1 on GitHub's TypeScript trending page.
 
 ---
 
-### davila7/claude-code-templates ⭐ 31,028 (+113)
+### davila7/claude-code-templates ★ 31,028 (+113)
 
 [GitHub](https://github.com/davila7/claude-code-templates)　·　Python　·　MIT
 

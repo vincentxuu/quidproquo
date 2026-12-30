@@ -1,5 +1,5 @@
 ---
-title: "台大李宏毅 ML 2026 導讀：Context Engineering——壓縮、過濾、按需載入，以及要不要把 context 整個交給 LLM｜台大李宏毅 機器學習 主題單元"
+title: "Context Engineering——壓縮、過濾、按需載入，以及要不要把 context 整個交給 LLM｜台大李宏毅 機器學習 主題單元"
 date: 2026-09-30
 category: ai
 type: guide
@@ -22,13 +22,18 @@ glossary:
     context: "投影片用 C(t+1) ← F(C(t), I(t), O(t)) 表示，並把 F 交給 LLM。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-ml2026-context-engineering-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-ml2026-context-engineering-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 **本文依據[台大李宏毅《機器學習 2026 Spring》](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php)3/13 那一週的教材。** 這是[台大李宏毅 機器學習 2026 Spring 導讀](/posts/ai/2026-09-30-ntu-ml2026-course-overview)系列第 3 篇。上一篇是 [HW1：防禦惡意指令](/posts/ai/2026-09-30-ntu-ml2026-hw1-malicious-instruction-defense)，第 1 篇[解剖小龍蝦](/posts/ai/2026-09-30-ntu-ml2026-openclaw-anatomy)已經看過 OpenClaw 會把 SOUL.md、MEMORY.md 塞進 system prompt，也會壓縮與修剪對話。這一篇回答接下來的問題：**context 放不下的時候，該留什麼、丟什麼、誰來決定？**
 
 用到的官方材料：講義 [agent_era.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/agent_era.pdf) 第 1–33 頁（整份 61 頁，後半是下一篇的內容），以及課程頁列出的影片 [AI Agent (1/3)：核心技術 Context Engineering 基本概念解說](https://youtu.be/urwDLyNa9FU)。存取等級是 **A3**：投影片 pdf／pptx 與錄影都公開，本講沒有對應的測驗或排行榜。
+
+```youtube
+url: https://www.youtube.com/watch?v=urwDLyNa9FU
+title: 影片：AI Agent (1/3)：核心技術 Context Engineering 基本概念解說
+```
 
 ## 為什麼需要 Context Engineering
 
@@ -110,11 +115,9 @@ glossary:
 
 第 33 頁以一個問號收尾：**把一切交給 LLM？**投影片沒有給答案。我的讀法是：前面的 ACON 需要成功與失敗軌跡來對照，AgentFold 需要微調，Context-Folding 需要設計過程獎勵。把 F 交給 LLM 不代表人可以不管，人的工作變成設計 LLM 學會管 context 的訓練訊號。
 
-## 這一篇可以確認與不能確認的
+## 讀完之後
 
-可以確認：講義第 1–33 頁的結構、圖表標題與引用來源，以及上面提到的每篇論文標題與摘要（都在 arXiv 核對過）。影片標題與上傳者已經用 YouTube oEmbed 核對。
-
-不能確認：本文沒有逐字聽寫影片，所以老師口頭補充的例子、數字與評論沒有寫進來。投影片上的圖表數字依論文原圖轉述，實驗條件請以論文為準。
+這篇依講義第 1–33 頁整理，老師在影片裡口頭補充的例子、數字與評論沒有收進來。圖表數字轉述自投影片上的論文原圖，實驗條件以論文為準。
 
 **怎麼做**：挑你最常用的一個 agent 工作流，把一次長任務的 context 按「系統提示／工具說明／工具輸出／對話」分類估一下各佔多少。如果工具輸出佔大宗，先試 Hard Clear 或卸載到檔案；如果工具說明佔大宗，就該考慮按需載入。
 
@@ -125,11 +128,6 @@ glossary:
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=urwDLyNa9FU
-title: 影片：AI Agent (1/3)：核心技術 Context Engineering 基本概念解說
-```
 
 原始影片：[影片：AI Agent (1/3)：核心技術 Context Engineering 基本概念解說](https://www.youtube.com/watch?v=urwDLyNa9FU)
 
@@ -146,6 +144,7 @@ title: 影片：AI Agent (1/3)：核心技術 Context Engineering 基本概念�
 - 2026-10-10：標註影片狀態，核對錄影來源與取得方式。
 - 2026-10-10：重查影片狀態。對照官方課程頁與 YouTube，講次與嵌入影片一致、可公開嵌入，狀態改為已附影片。
 - 2026-10-10：依字幕核對影片內容。影片主題與文中說法相符，無需修改內文。
+- 2026-11-23：文末的查證說明改寫成讀者用得到的限制。
 
 ## 參考資料
 

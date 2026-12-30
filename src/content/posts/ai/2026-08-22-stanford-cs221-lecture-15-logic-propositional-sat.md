@@ -13,13 +13,18 @@ description: "逐講讀 Stanford CS221 Autumn 2025 Lecture 15：官方 agenda、
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-15-logic-propositional-sat-en)
+> :globe: [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-15-logic-propositional-sat-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **Stanford CS221, Autumn 2025, Lecture 15**，2025-11-10 由 Percy Liang 主講。課程版本與作業以[官方網站](https://stanford-cs221.github.io/autumn2025/)為準，本講主要材料是官方可執行講義裡的 [`propositional_logic.py`](https://stanford-cs221.github.io/autumn2025-lectures/?trace=propositional_logic)。以下不是把「logic」濃縮成幾個名詞，而是沿著程式的執行順序，把每一個定義、例子與轉換接起來。
 
 > 材料缺口：官方講義與影片公開；Canvas 課堂互動、作業解答與隱藏測資不公開。
+
+```youtube
+url: https://www.youtube.com/watch?v=Q7V13XriJEc
+title: Stanford CS221 | Autumn 2025 | Lecture 15: Logic I
+```
 
 ## 這一講的問題：為什麼需要邏輯
 
@@ -137,11 +142,6 @@ Forward inference 的輸入是 inference rules 的集合 `Rules` 與初始 KB。
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 15 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 15 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=Q7V13XriJEc
-title: Stanford CS221 | Autumn 2025 | Lecture 15: Logic I
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 15: Logic I](https://www.youtube.com/watch?v=Q7V13XriJEc)
 

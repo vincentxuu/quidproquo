@@ -1,0 +1,16 @@
+{
+  "end": "2026-12-17",
+  "auditedAt": "2026-12-18T02:10:00Z",
+  "items": [
+    {"key":"2026-12-12/sig-006","verdict":"correct","primarySource":true,"evidenceUrl":"https://focustaiwan.tw/business/202612110015"},
+    {"key":"2026-12-11/sig-015","verdict":"correct","primarySource":false,"evidenceUrl":"https://advisories.gitlab.com/pypi/hermes-agent/CVE-2026-144411"},
+    {"key":"2026-12-14/sig-005","verdict":"correct","primarySource":true,"evidenceUrl":"https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini"},
+    {"key":"2026-12-15/sig-006","verdict":"correct","primarySource":true,"evidenceUrl":"https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity"},
+    {"key":"2026-12-11/sig-026","verdict":"correct","primarySource":true,"evidenceUrl":"https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"},
+    {"key":"2026-12-13/sig-010","verdict":"correct","primarySource":true,"evidenceUrl":"https://docs.langchain.com/langsmith/python/managed-agents-changelog"},
+    {"key":"2026-12-11/sig-003","verdict":"correct","primarySource":true,"evidenceUrl":"https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"},
+    {"key":"2026-12-13/sig-002","verdict":"correct","primarySource":true,"evidenceUrl":"https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"},
+    {"key":"2026-12-13/sig-008","verdict":"correct","primarySource":true,"evidenceUrl":"https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.346"},
+    {"key":"2026-12-15/sig-003","verdict":"correct","primarySource":true,"evidenceUrl":"https://claude.com/resources/articles/make-widgets"}
+  ]
+}

@@ -19,13 +19,18 @@ series:
   order: 13
 ---
 
-> 🌏 [English version](/posts/tech/2026-08-30-mit-67960-l08-transformers-en)
+> :globe: [English version](/posts/tech/2026-08-30-mit-67960-l08-transformers-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**。影片、投影片、作業全公開於 [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/)。本講由 **Phillip Isola** 授課，必讀材料為 *Transformers* 講義（以視覺為例，但架構適用於任意資料）。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=Q1HOKrNeh2M
+title: MIT 6.7960 Fall 2024 — Lec 08. Architectures: Transformers
+```
 
 ## 三個核心想法
 
@@ -95,11 +100,6 @@ def scaled_dot_product_attention(q, k, v):
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=Q1HOKrNeh2M
-title: MIT 6.7960 Fall 2024 — Lec 08. Architectures: Transformers
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 08. Architectures: Transformers](https://www.youtube.com/watch?v=Q1HOKrNeh2M)
 

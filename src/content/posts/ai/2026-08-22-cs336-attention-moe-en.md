@@ -13,13 +13,18 @@ description: "A guide to Stanford CS336 Spring 2026 Lecture 4: linear attention,
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-cs336-attention-moe)
+> :globe: [中文版](/posts/ai/2026-08-22-cs336-attention-moe)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This post covers **CS336 Spring 2026 Lecture 4: Attention alternatives and mixture of experts**, taught by Tatsunori Hashimoto on April 8, 2026. Its primary source is the official [`lecture_04.pdf`](https://github.com/stanford-cs336/lectures/blob/main/lecture_04.pdf).
 
 The lecture places two topics together that are often discussed separately: attention alternatives and mixture of experts (MoE). They share a question: can a model gain longer context or more parameters without making every token pay the full cost? Structured sparsity can do that, but saved arithmetic becomes a new optimization and systems problem.
+
+```youtube
+url: https://www.youtube.com/watch?v=cKSwj_qZ8Jg
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 4: Attention Alternatives
+```
 
 ## Linear attention changes multiplication order
 
@@ -80,11 +85,6 @@ This lecture has a Spring 2026 schedule entry and a complete official PDF. This 
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 4 (Attention Alternatives). The captions cover linear attention, Mamba, delta-rule recurrent models, sparse attention with a lightweight indexer (DeepSeek DSA), MoE and routers, load balancing, router z-loss, upcycling, shared experts, MLA and multi-token prediction. Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=cKSwj_qZ8Jg
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 4: Attention Alternatives
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 4: Attention Alternatives](https://www.youtube.com/watch?v=cKSwj_qZ8Jg)
 

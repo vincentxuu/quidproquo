@@ -14,11 +14,16 @@ description: "Berkeley CS188 Spring 2026 MDP、value iteration、Q-learning 與 
 draft: false
 ---
 
-> 🌏 [English version](/posts/learning/2026-08-22-berkeley-cs188-mdp-reinforcement-learning-en)
+> :globe: [English version](/posts/learning/2026-08-22-berkeley-cs188-mdp-reinforcement-learning-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 搜尋假設你能列出 successor；強化學習則要在不確定結果與延遲 reward 下學會行動。[Lecture 9–12](https://inst.eecs.berkeley.edu/~cs188/sp26/)先建立 MDP，再進入 RL；[Project 3](https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj3/)依序實作 value iteration、Q-learning、epsilon-greedy 與 approximate Q-learning。
+
+```youtube
+url: https://www.youtube.com/watch?v=0CDpYf1KpOc
+title: CS188 Spring 2026 Lecture 9: MDPs I
+```
 
 ## 先分清 planning 和 learning
 
@@ -37,11 +42,6 @@ Tabular Q-learning 每個 state-action pair 各自學值，遇到大型 Pacman s
 ## 課程影片來源
 
 官方 Spring 2026 課表與官方 YouTube 播放清單（[CS188 SP26] Live Lectures，28 支）已於 2026-10-10 即時核對，本文嵌入的講課錄影在清單中（課表標為 Recording）。此處不提供未核對的時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=0CDpYf1KpOc
-title: CS188 Spring 2026 Lecture 9: MDPs I
-```
 
 原始影片：[CS188 Spring 2026 Lecture 9: MDPs I](https://www.youtube.com/watch?v=0CDpYf1KpOc)
 

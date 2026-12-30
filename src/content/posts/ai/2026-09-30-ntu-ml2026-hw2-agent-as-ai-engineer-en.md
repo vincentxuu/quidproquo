@@ -1,5 +1,5 @@
 ---
-title: "Reading NTU ML 2026: HW2, AI Agent as an AI Engineer — an AIDE-Style Tree Search That Lets an Open LLM Build a MyGO & Ave Mujica Face Classifier | NTU Hung-yi Lee Machine Learning Topic Guide"
+title: "HW2, AI Agent as an AI Engineer — an AIDE-Style Tree Search That Lets an Open LLM Build a MyGO & Ave Mujica Face Classifier | NTU Hung-yi Lee Machine Learning Assignment 2"
 date: 2026-09-30
 category: ai
 type: guide
@@ -22,13 +22,18 @@ glossary:
     context: "HW2's Colab starter code is adapted from WecoAI's aideml project."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-ml2026-hw2-agent-as-ai-engineer)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-ml2026-hw2-agent-as-ai-engineer)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This post covers HW2 of [NTU Hung-yi Lee's Machine Learning 2026 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php).** It is part 5 of the [Reading NTU Hung-yi Lee Machine Learning 2026 Spring](/posts/ai/2026-09-30-ntu-ml2026-course-overview-en) series. The previous two posts covered [Context Engineering](/posts/ai/2026-09-30-ntu-ml2026-context-engineering-en) and [how agents change research work](/posts/ai/2026-09-30-ntu-ml2026-agent-interaction-and-work-en). This assignment has you build a small version yourself: **let an agent be your AI engineer for once**.
 
 Official materials used: the homework slides [hw2.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw2.pdf) (59 pages, in English), the [Colab starter code](https://colab.research.google.com/drive/1hAT97f4GmBQFpWKHiRymIDJiXEsPlXS1?usp=sharing) (32 cells), and the TA's [homework video](https://youtu.be/3xhwSsuNTM0). The assignment was released on 3/13 and was due 2026/4/2 23:59 (UTC+8).
+
+```youtube
+url: https://www.youtube.com/watch?v=3xhwSsuNTM0
+title: Video: ML 2026 Spring hw2 AI Agent as an AI Engineer
+```
 
 ## What outside readers can do
 
@@ -125,11 +130,9 @@ A first violation means 0 on that assignment and the final grade multiplied by 0
 
 The rule is the teaching goal. Your deliverable isn't a classifier. It is **a set of prompts and a pipeline that make an agent reliably produce a classifier**.
 
-## What this post can and cannot confirm
+## After reading
 
-Confirmed: every rule and number in hw2.pdf, the structure and defaults of the Colab starter (read cell by cell), and that the dataset link still worked on 2026-09-30. The homework video's title and uploader were checked via YouTube oEmbed.
-
-Not confirmed: I did not transcribe the homework video and did not run the full pipeline on a T4, so there are no accuracy numbers of my own. Private baseline thresholds, the JudgeBoi leaderboard, and TA grading are not available outside NTU.
+The rules and numbers here follow hw2.pdf and the Colab starter; spoken hints in the homework video are not included. This post did not run the full pipeline on a T4, so it gives no accuracy numbers. Private baseline thresholds, the JudgeBoi leaderboard, and TA grading are not available outside NTU.
 
 **Try this**: open the Colab tonight and don't switch models yet. Do two things only: make `parse_exec_result` actually extract validation accuracy from the run output, and raise `steps` to 5. When it finishes, check which nodes in the Journal are marked buggy and which one is best. Get this step right, and every later prompt change will have feedback to look at.
 
@@ -140,11 +143,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=3xhwSsuNTM0
-title: Video: ML 2026 Spring hw2 AI Agent as an AI Engineer
-```
 
 Original videos: [Video: ML 2026 Spring hw2 AI Agent as an AI Engineer](https://www.youtube.com/watch?v=3xhwSsuNTM0)
 
@@ -161,6 +159,7 @@ Video transcript: attempted on 2026-10-10, but no transcript could be obtained f
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Matched against the official course page and YouTube: lecture and embedded videos agree and are publicly embeddable, so status is now Videos included.
 - 2026-10-10: Tried to check the video content against its transcript, but no transcript was available for this video, so the spoken content was not checked; the post's description of the assignment relies only on the PDF and the Colab.
+- 2026-11-23: Rewrote the closing verification notes as the limits that matter to readers.
 
 ## References
 

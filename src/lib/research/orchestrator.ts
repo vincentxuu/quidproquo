@@ -103,6 +103,8 @@ export type DeepResearchResult = {
   persisted: boolean
   cached: boolean
   notes: Record<string, SearchResult[]>
+  /** Critic 對最終報告的評分；Critic 或 Writer 關閉時沒有 */
+  critique?: GraphState['critique']
 }
 
 const MAX_QUERIES = 10
@@ -274,12 +276,13 @@ export async function runDeepResearch(params: {
     finalReport = typeof writeResult.final_response === 'string' ? writeResult.final_response : finalReport
   }
 
+  let critique: GraphState['critique'] | undefined
   if (isCriticEnabled && isWriterEnabled) {
     const critiqueState = {
       ...writeState,
       draft: finalReport,
     } as GraphState
-    await criticNode(withSearchToolConfig('critic', critiqueState), {
+    const critiqueResult = await criticNode(withSearchToolConfig('critic', critiqueState), {
       apiKeys,
       maxTokens: deriveStageTokens({
         stage: 'critic',
@@ -288,6 +291,7 @@ export async function runDeepResearch(params: {
       }),
       skillInstructions: skillInstructions.critic,
     })
+    critique = critiqueResult.critique
   }
 
   const summary = finalReport.slice(0, 200) + (finalReport.length > 200 ? '…' : '')
@@ -351,6 +355,7 @@ export async function runDeepResearch(params: {
     persisted: dbSaved,
     cached: cacheSaved,
     notes,
+    ...(critique ? { critique } : {}),
   }
 }
 
@@ -485,7 +490,7 @@ function safeLoadRagSettings(db?: D1Database): Promise<RagRuntimeConfig> {
 function normalizeProvider(raw: string): Provider {
   const provider = raw.toLowerCase().trim()
   if (SUPPORTED_PROVIDERS.includes(provider as Provider)) return provider as Provider
-  return SUPPORTED_PROVIDERS[0] ?? 'groq'
+  return SUPPORTED_PROVIDERS[0] ?? 'cloudflare'
 }
 
 function normalizeModel(

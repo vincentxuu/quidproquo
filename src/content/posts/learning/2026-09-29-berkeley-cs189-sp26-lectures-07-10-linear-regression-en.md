@@ -1,5 +1,5 @@
 ---
-title: "Linear Regression, the Geometry of Least Squares, and Regularization | Berkeley CS189 Lectures 7–10"
+title: "Linear Regression, the Geometry of Least Squares, and Regularization | Berkeley CS189 Lectures 8–10"
 date: 2026-09-29
 category: learning
 tags: [berkeley, cs189, machine-learning, course-guide, linear-regression, regularization]
@@ -14,7 +14,7 @@ description: "A guide to Berkeley CS189 Spring 2026 (Listgarten / Dimakis), seco
 draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-07-10-linear-regression)
+> :globe: [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-07-10-linear-regression)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -27,6 +27,16 @@ Linear regression itself is not hard. The hard part is that these four lectures 
 3. **Regularization**: when the solution is not unique or too sensitive, add a penalty. That penalty can also be read as a prior on the parameters.
 
 All three meet in one formula. By the end you should be able to derive `w = (XᵀX + λI)⁻¹Xᵀy` yourself and say where each term comes from.
+
+```youtube
+url: https://www.youtube.com/watch?v=0YLmbbERr0g
+title: Lecture 7 recording: Mixture of Gaussians & Linear Regression
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=202aSB1p8do
+title: Lecture 8 recording: Linear Regression
+```
 
 ## Lec 7, second half: regression estimates p(y|x)
 
@@ -203,16 +213,6 @@ On this site:
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=0YLmbbERr0g
-title: Lecture 7 recording: Mixture of Gaussians & Linear Regression
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=202aSB1p8do
-title: Lecture 8 recording: Linear Regression
-```
 
 Original videos: [Lecture 7 recording: Mixture of Gaussians & Linear Regression](https://www.youtube.com/watch?v=0YLmbbERr0g)、[Lecture 8 recording: Linear Regression](https://www.youtube.com/watch?v=202aSB1p8do)
 

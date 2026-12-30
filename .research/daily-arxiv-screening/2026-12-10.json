@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-10",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv /new batch (259 papers, cs.AI listing incl. 2612.13797-2612.15396 range)",
+    "layerB": [
+      "Semantic Scholar (429, unavailable)"
+    ],
+    "layerC": "本次補跑未執行 Layer C 回溯；以最新批次 + 短名單候選替代，watch 候選留待後續"
+  },
+  "generatedAt": "2026-12-10T22:01:00.303660+08:00",
+  "candidates": [
+    {
+      "arxivId": "2612.15333",
+      "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "未取得（Semantic Scholar API 回 429）",
+      "institution": "Trilemma Foundation; Florida Atlantic University",
+      "communitySignals": [],
+      "credibility": "pass",
+      "credibilityEvidence": [
+        "Three pre-registered studies, 328 sessions Study 1/2 + 656 sessions Study 3, four frontier models + two local open-weight models",
+        "Null-warehouse sessions 28 per arm: unassisted 18/28 spurious vs SignalGuard 0/28 and statistician 0/28, Fisher p=6.2e-8; replication on new seeds 21 vs 4 of 28",
+        "SignalGuard recall 55.6% vs statistician 13.9%, non-inferiority pre-registered; 74/77 reports replicated out-of-sample"
+      ],
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "Pre-registered confirmatory studies with ground-truth synthetic warehouses plus exploratory real-data benchmarks; scope limited to declared-driver subgroup hypotheses",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "Repository with pre-registration and phase artifacts referenced in paper (Phases 1-2); full rerun needs warehouse + model access"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "Claims are narrow (declared-driver subgroup hunting) and numbers traceable to pre-registered tests",
+      "primaryLimitation": "Synthetic warehouses with planted signals; gate adjusts only for declared drivers",
+      "hiddenAssumption": "Declared drivers cover the hypotheses the agent actually explores; undeclared/semantic-layer exploration is outside the ledger",
+      "hiddenAssumptionImpact": "If agents explore undeclared dimensions, multiplicity protection does not apply and spurious findings return",
+      "presentation": "clear",
+      "presentationReason": "Hypotheses, arms, and tests are pre-registered and reported with exact counts",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "rejectionCategory": "",
+      "reason": "Pre-registered experimental evidence on a failure mode (multiplicity) that directly affects data-agent deployments; strongest evidence design in today's pool"
+    },
+    {
+      "arxivId": "2612.15367",
+      "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "未取得（Semantic Scholar API 回 429）",
+      "institution": "Beihang University; Shanghai Jiao Tong University; Renmin University of China",
+      "communitySignals": [],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "14 routes x 3 access envelopes x 8 relation families, 32K-128K token trajectories, 160 counterfactual pairs per split with clustered bootstrap CIs",
+        "Pre-probe routes PCS 0-26.3% vs post-probe raw-history retrieval 81.3-98.8% on source-native split; Fresh Semantic-Hard lexical/dense retrieval 13.8-21.3% vs generated-query 86.3%"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "Synthetic trajectory benchmark; cross-envelope comparisons are descriptive by the authors' own estimand statement, not shared-resource leaderboard",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "Route/resource contracts in supplement (Table 9); data generation details in Appendix D"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "Within-envelope paired comparisons are sound; cross-envelope gaps mix access privilege with route quality",
+      "primaryLimitation": "Access-envelope privilege differs by design; headline gap partly reflects information asymmetry, not route quality",
+      "hiddenAssumption": "Counterfactual pair variants differing in one necessary event adequately represent real trajectory state changes",
+      "hiddenAssumptionImpact": "If real state changes are multi-event and entangled, PCS may overstate route differences",
+      "presentation": "mixed",
+      "presentationReason": "Estimand and contracts are explicit but dense; supplement carries key route definitions",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "rejectionCategory": "",
+      "reason": "Reframes long-context evaluation around late-bound probes; the availability/readout/actionability split is directly actionable for memory-route design"
+    },
+    {
+      "arxivId": "2612.15271",
+      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "未取得（Semantic Scholar API 回 429）",
+      "institution": "未標示（29 位作者，arXiv 頁未列 affiliation）",
+      "communitySignals": [],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "75 tasks (25 public / 50 private), simulated property-management company, 11 office services, 287 tools; 22 models x 12 providers x 3 runs",
+        "Best model GPT-6.2 Astra solves 38.7% under pass3 (all runs), 57.3% pass@1; 9/22 models solve none; median 217 tool calls, up to 2,449 in passing runs"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "Single simulated company; simulated colleagues not yet validated against human behavior (authors state this); judge calibration against humans is future work",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "25 public tasks released (Appendix E); 50 private tasks held out by design"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "Failure-family analysis (not asking / not waiting / not telling) is traceable to rubric criteria; absolute solve rates depend on simulated colleagues",
+      "primaryLimitation": "Simulated colleagues and single-company setting; reliability measured against simulation, not real workplace",
+      "hiddenAssumption": "Simulated colleagues' reply latency and information-holding behavior approximate real colleagues",
+      "hiddenAssumptionImpact": "If real colleagues differ (faster, more forthcoming, or organizational politics), both difficulty and failure mix change",
+      "presentation": "clear",
+      "presentationReason": "Task design, rubric, cost accounting (list prices) and failure taxonomy are explicitly reported",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "rejectionCategory": "",
+      "reason": "First benchmark grading the people-side of office agent work; failure taxonomy (ask/wait/tell) is a new evaluation lens"
+    },
+    {
+      "arxivId": "2612.15395",
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "未取得（Semantic Scholar API 回 429）",
+      "institution": "未查（watch，僅摘要初篩）",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "本機補跑：僅讀摘要初篩，未讀正文核對"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "未讀正文",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "未評估",
+      "primaryLimitation": "未讀正文",
+      "hiddenAssumption": "not-assessed（補跑時間受限，僅摘要掃描）",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "未評估",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "not-assessed",
+      "practicalLink": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Single-author study; striking but narrower tooling implication than today's evaluation theme, and threat model (agent with direct weight-edit access) is less deployable today"
+    },
+    {
+      "arxivId": "2612.15230",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "未取得（Semantic Scholar API 回 429）",
+      "institution": "未查（watch，僅摘要初篩）",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "本機補跑：僅讀摘要初篩，未讀正文核對"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "未讀正文",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "未評估",
+      "primaryLimitation": "未讀正文",
+      "hiddenAssumption": "not-assessed（補跑時間受限，僅摘要掃描）",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "未評估",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "not-assessed",
+      "practicalLink": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Positive RSI claims on 4 benchmarks, but same-day 2612.14010 shows gains fluctuate across generations; needs the skeptical counterpoint read together, deferred to watch"
+    },
+    {
+      "arxivId": "2612.14010",
+      "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "未取得（Semantic Scholar API 回 429）",
+      "institution": "未查（watch，僅摘要初篩）",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "本機補跑：僅讀摘要初篩，未讀正文核對"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "未讀正文",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "未評估",
+      "primaryLimitation": "未讀正文",
+      "hiddenAssumption": "not-assessed（補跑時間受限，僅摘要掃描）",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "未評估",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "not-assessed",
+      "practicalLink": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Measurement-protocol contribution overlaps today's evaluation theme; kept as watch because CATCH/15333 have more transferable methods"
+    },
+    {
+      "arxivId": "2612.14773",
+      "title": "A2SI: Designing Agent-to-Software Interfaces",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "未取得（Semantic Scholar API 回 429）",
+      "institution": "未查（watch，僅摘要初篩）",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "本機補跑：僅讀摘要初篩，未讀正文核對"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "未讀正文",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "未評估",
+      "primaryLimitation": "未讀正文",
+      "hiddenAssumption": "not-assessed（補跑時間受限，僅摘要掃描）",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "未評估",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "not-assessed",
+      "practicalLink": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "evidence-insufficient",
+      "reason": "Abstract reports mixed results (full UNIFIED -0.040 vs bare, loss concentrated in 7 denied tasks); full-text verification not completed in backfill window"
+    },
+    {
+      "arxivId": "2612.15113",
+      "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 1,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "未取得（Semantic Scholar API 回 429）",
+      "institution": "未查（watch，僅摘要初篩）",
+      "communitySignals": [],
+      "credibility": "not-assessed",
+      "credibilityEvidence": [
+        "本機補跑：僅讀摘要初篩，未讀正文核對"
+      ],
+      "evidenceMaturity": "not-assessed",
+      "evidenceMaturityReason": "未讀正文",
+      "reproducibility": "not-assessed",
+      "reproducibilityEvidence": [],
+      "editorialConfidence": "not-assessed",
+      "editorialConfidenceReason": "未評估",
+      "primaryLimitation": "未讀正文",
+      "hiddenAssumption": "not-assessed（補跑時間受限，僅摘要掃描）",
+      "hiddenAssumptionImpact": "not-assessed",
+      "presentation": "not-assessed",
+      "presentationReason": "未評估",
+      "relevance": "direct",
+      "novelty": "not-assessed",
+      "todayImportance": "not-assessed",
+      "practicalLink": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Strong topic fit (refusal-leak paradox) but today's three slots went to evaluation-validity papers with verified bodies; recheck in Layer C if venue/code signals appear"
+    }
+  ]
+}

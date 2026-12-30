@@ -1,5 +1,5 @@
 ---
-title: "條件注入：attention、DiT與Q-Former怎麼分工｜CMU 10-423 主題單元"
+title: "條件注入：attention、DiT與Q-Former怎麼分工｜CMU 10-423 統整 第 14 堂"
 date: 2026-09-30
 category: ai
 type: guide
@@ -20,7 +20,7 @@ glossary:
     context: "L14 用它展示 cross-attention 權重的用途。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-cmu10423-cross-attention-dit-qformer-en)
+> :globe: [English version](/posts/ai/2026-09-30-cmu10423-cross-attention-dit-qformer-en)
 
 **影片狀態：錄影需登入或課程授權。** [影片來源與說明](#課程影片來源)
 

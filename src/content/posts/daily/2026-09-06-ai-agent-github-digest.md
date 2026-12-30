@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-06"
 date: 2026-09-06
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-security, context-engineering, voice-ai]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 22
 ---
 
+> :globe: [English version](/posts/daily/2026-09-06-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天 trending 的幾個專案看似領域各異——安全掃描、context 壓縮、語音克隆——但背後共通的主題是「信任邊界」：skill 裝之前要不要掃？工具輸出該不該全塞進 context？語音克隆的資料要不要送雲端？這三個問題的答案都在往「預設不信任，本地先處理」的方向收斂。
 
 ## Trending Repos
 
-### NVIDIA/SkillSpector ⭐ 16,316
+### NVIDIA/SkillSpector ★ 16,316
 
 [GitHub](https://github.com/NVIDIA/SkillSpector)　·　Python　·　Apache-2.0
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### mksglu/context-mode ⭐ 20,428
+### mksglu/context-mode ★ 20,428
 
 [GitHub](https://github.com/mksglu/context-mode)　·　TypeScript　·　ELv2
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### debpalash/VoiceStudio ⭐ 19,130
+### debpalash/VoiceStudio ★ 19,130
 
 [GitHub](https://github.com/debpalash/VoiceStudio)　·　Python　·　AGPL-3.0
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### ruvnet/ruflo ⭐ 70,745
+### ruvnet/ruflo ★ 70,745
 
 [GitHub](https://github.com/ruvnet/ruflo)　·　TypeScript　·　MIT
 

@@ -25,7 +25,7 @@ glossary:
         url: "https://ai-2027.com/"
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-cs2881r-lecture-06-recursive-self-improvement)
+> :globe: [中文版](/posts/ai/2026-09-30-cs2881r-lecture-06-recursive-self-improvement)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -34,6 +34,11 @@ glossary:
 A note on the change in register. [The previous post on L10](/posts/ai/2026-09-30-cs2881r-lecture-10-interpretability-en) looked inside a single model: activations, steering vectors, CoT. This one pulls back to the speed of the whole industry: if AI starts doing AI research for us, what does the progress curve look like? The tools change too, from linear algebra to the differential equations of growth economics. This series places official Lecture 6 after Lecture 10 because detection tools and timelines are different kinds of questions, so it finishes the first before taking on the second.
 
 The course site gives this lecture a single framing question: Is AI R&D an "AI-complete" task? In other words, to automate AI research, do you first need a general AI that can do everything, or is a narrow AI that writes code and runs experiments enough?
+
+```youtube
+url: https://www.youtube.com/watch?v=wzep3Rnv6iw
+title: AI Safety (CS 2881) Lecture 6: Recursive Self Improvement
+```
 
 ## Opening discussion: the more numbers in a forecast, the more careful you should be
 
@@ -190,11 +195,6 @@ Asked what the labs actually want, he cited OpenAI's charter (AI that benefits h
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=wzep3Rnv6iw
-title: AI Safety (CS 2881) Lecture 6: Recursive Self Improvement
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 6: Recursive Self Improvement](https://www.youtube.com/watch?v=wzep3Rnv6iw)
 

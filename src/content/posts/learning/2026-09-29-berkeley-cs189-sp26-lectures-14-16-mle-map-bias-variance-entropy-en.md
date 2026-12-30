@@ -14,7 +14,7 @@ description: "Guide to Berkeley CS189 Spring 2026 Lectures 14 and 16: MLE and MA
 draft: false
 ---
 
-> 🌏 [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-14-16-mle-map-bias-variance-entropy)
+> :globe: [中文版](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-14-16-mle-map-bias-variance-entropy)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -26,6 +26,16 @@ The [previous post](/posts/learning/2026-09-29-berkeley-cs189-sp26-lectures-13-1
 - **The logistic regression loss**: introduced as maximum likelihood. Lec 16 recasts it as cross-entropy, a measure in bits of how far apart two distributions are.
 
 The midterm (3/17) comes the week after these lectures, so the end of this post lays out a self-check using the official exam.
+
+```youtube
+url: https://www.youtube.com/watch?v=Z1KuNG9HyiQ
+title: Lecture 14 recording: MLE, MAP and Bias-Variance Trade-off
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=ArSadC8hY-Q
+title: Lecture 16 recording: Entropy, Information, and Logistic Regression
+```
 
 ## Where the materials are
 
@@ -146,16 +156,6 @@ Previous: [Lec 13 & 15: convergence, momentum, Adam, SGD](/posts/learning/2026-0
 ## Course video sources
 
 The official Spring 2026 schedule and the official YouTube playlist (Spring 2026 Lectures, 25 videos) were checked live on 2026-10-10; the lecture recordings embedded here are listed there. No unverified timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=Z1KuNG9HyiQ
-title: Lecture 14 recording: MLE, MAP and Bias-Variance Trade-off
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=ArSadC8hY-Q
-title: Lecture 16 recording: Entropy, Information, and Logistic Regression
-```
 
 Original videos: [Lecture 14 recording: MLE, MAP and Bias-Variance Trade-off](https://www.youtube.com/watch?v=Z1KuNG9HyiQ)、[Lecture 16 recording: Entropy, Information, and Logistic Regression](https://www.youtube.com/watch?v=ArSadC8hY-Q)
 

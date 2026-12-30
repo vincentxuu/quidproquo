@@ -26,13 +26,18 @@ glossary:
     context: "平行呼叫時結果會亂序回來，全靠 call ID 對回去。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-lecture-02-tool-use-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-lecture-02-tool-use-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 [CMU 11-768 AI Agents](https://www.cmu-agents.com/) 是 Carnegie Mellon 語言技術研究所（LTI）2026 秋季開的研究所課程，由 Daniel Fried 與 Graham Neubig 主授，從工具、context、記憶、規劃一路講到訓練、安全與互動。第 2 講（8 月 27 日，[投影片](https://www.cmu-agents.com/slides/lecture-02-tool-use.pdf)、[錄影](https://www.youtube.com/watch?v=jXChFB4JSyw)）由 Neubig 主講 Tool Use。他開場就下了定義：會呼叫工具，是 agent 跟語言模型之間最根本的差別。
 
 這一講不是教你「怎麼在 API 裡加 `tools` 參數」。它把工具呼叫從上到下剖開：模型為什麼需要工具、工具呼叫在 token 層長什麼樣、harness 怎麼解析與派送、怎麼保證格式正確、REST 和 MCP 差在哪、多個呼叫怎麼平行、最後怎麼評測。這些內容正是[作業 A1（Harness）](/posts/ai/2026-09-29-cmu-11768-assignment-1-harness)要你親手寫出來的部分。本篇照講課順序走，每節最後標出它在 A1 裡對應到哪裡。
+
+```youtube
+url: https://www.youtube.com/watch?v=jXChFB4JSyw
+title: CMU AI Agents 2026: 2. Tool Use for Language Model Agents
+```
 
 ## 工具是什麼，什麼時候值得叫
 
@@ -212,7 +217,7 @@ Neubig 提了一個現在 agent 圈的怪現象：**更貴的模型按任務計�
 ## 延伸閱讀
 
 - [CMU 11-768 導讀系列總覽](/posts/ai/2026-09-29-cmu-11768-course-overview)：整門課的地圖與各篇索引
-- [Stanford CS329Z 導讀 Week 3：工具接進來，框架拆開看](/posts/ai/2026-09-10-stanford-cs329z-week3-tools-dspy)：另一門課從系統設計角度談工具與 DSPy
+- [Stanford CS329Z 第 4 堂：工具](/posts/ai/2026-09-10-stanford-cs329z-lecture-04-tool-use)與[第 5 堂：框架](/posts/ai/2026-09-10-stanford-cs329z-lecture-05-frameworks)：另一門課從系統設計角度談工具與 DSPy
 - [MCP（Model Context Protocol）：AI Agent 工具呼叫的標準化協定](/posts/ai/2026-03-22-mcp-model-context-protocol)
 - [MCP vs CLI vs API：Agent 工具介面的真實分界](/posts/ai/2026-04-18-mcp-vs-cli-vs-api-agent-tool-interface)：和本講 REST vs MCP 一節互補
 - [Code Mode：把 tool definition 從 context 搬進 code](/posts/ai/2026-05-10-code-mode-mcp-runtime-pattern)：CodeAct 想法在 MCP 上的實作
@@ -220,11 +225,6 @@ Neubig 提了一個現在 agent 圈的怪現象：**更貴的模型按任務計�
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 2 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=jXChFB4JSyw
-title: CMU AI Agents 2026: 2. Tool Use for Language Model Agents
-```
 
 原始影片：[CMU AI Agents 2026: 2. Tool Use for Language Model Agents](https://www.youtube.com/watch?v=jXChFB4JSyw)
 

@@ -26,7 +26,7 @@ glossary:
     context: "本講把它列為 SFT 的第三個缺口，on-policy RL 讓模型在訓練時就面對自己的錯。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-lecture-09-rl-basics-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-lecture-09-rl-basics-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -35,6 +35,11 @@ glossary:
 本篇依[影片](https://www.youtube.com/watch?v=paAcPaaYZGM)與[投影片](https://www.cmu-agents.com/slides/lecture-09-rl-basics.pdf)撰寫。Fried 開場就說，這一講是從上一講的 SFT 搭一座橋，走到 policy gradient 這個他認為最簡單、也最優雅的 RL 形式。整講的主線可以濃縮成一句話：**每一種方法都是對 agent 自己做過的動作算 log 機率，差別只在乘上什麼權重。**
 
 這篇照講者的順序走，數學一律放在折疊區。只想抓直覺的讀者，跳過所有「機制」折疊區也讀得完。
+
+```youtube
+url: https://www.youtube.com/watch?v=paAcPaaYZGM
+title: CMU AI Agents 2026: 9. Reinforcement Learning Basics
+```
 
 ## 場景：在 1 到 16 之間猜一個數字
 
@@ -369,11 +374,6 @@ $$\nabla_\theta J = \sum_t w_t\, \nabla_\theta \log \pi_\theta(a_t \mid h_t)$$
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 9 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。
-
-```youtube
-url: https://www.youtube.com/watch?v=paAcPaaYZGM
-title: CMU AI Agents 2026: 9. Reinforcement Learning Basics
-```
 
 原始影片：[CMU AI Agents 2026: 9. Reinforcement Learning Basics](https://www.youtube.com/watch?v=paAcPaaYZGM)
 

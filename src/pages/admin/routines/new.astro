@@ -1,10 +1,5 @@
 ---
 export const prerender = false
-import AdminV2Layout from '@/layouts/AdminV2Layout.astro'
-import RoutineNew from '@/components/admin/RoutineNew.tsx'
-import '@/styles/globals.css'
+// 新增改成列表頁的對話框；舊連結轉到列表並自動開啟「新排程任務」。
+return Astro.redirect('/admin/routines?new=1')
 ---
-
-<AdminV2Layout title="New routine" section="routines">
-  <RoutineNew client:load />
-</AdminV2Layout>

@@ -13,13 +13,18 @@ description: "A guide to Stanford CS336 Spring 2026 Lecture 8: ZeRO stages 1–3
 draft: false
 ---
 
-> 🌏 [中文版](/posts/ai/2026-08-22-cs336-parallelism-strategies)
+> :globe: [中文版](/posts/ai/2026-08-22-cs336-parallelism-strategies)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 This post covers **CS336 Spring 2026 Lecture 8: Parallelism**, taught by Tatsunori Hashimoto on April 22, 2026. Its primary source is the official [`lecture_08.pdf`](https://github.com/stanford-cs336/lectures/blob/main/lecture_08.pdf).
 
 Lecture 7 builds parallelism from collectives. Lecture 8 asks how to compose it for a large model. It treats the datacenter as the new compute unit: GPU memory, NVLink domains, cross-node fabric, and batch size jointly determine sharding. No strategy solves every limit alone.
+
+```youtube
+url: https://www.youtube.com/watch?v=6-cXp-aOmdg
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 8: Parallelism
+```
 
 ## ZeRO removes replicated state in stages
 
@@ -75,11 +80,6 @@ This lecture has a Spring 2026 schedule entry and a complete official PDF. This 
 The video below is the corresponding Spring 2026 lecture published by Stanford Online. Lecture number and video ID were checked against the official playlist on 2026-10-10.
 
 Content check: verified against the video transcript (2026-10-10): The video is Lecture 8 (Parallelism, Tatsu). The captions open with "last lecture Percy covered…underlying mechanics" and cover ZeRO/FSDP, tensor/pipeline/sequence/context/expert parallelism, activation checkpointing, pipeline bubbles, and 3D/4D combinations in large-model case studies. Not checked line by line; no body changes needed.
-
-```youtube
-url: https://www.youtube.com/watch?v=6-cXp-aOmdg
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 8: Parallelism
-```
 
 Original videos: [Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 8: Parallelism](https://www.youtube.com/watch?v=6-cXp-aOmdg)
 

@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-23",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.MA new listing Tuesday 2026-12-22 (cs.AI 220 new submissions, cs.MA 18); first 100 cs.AI titles screened via web_extract",
+    "layerB": [
+      "HF Daily Papers API (first page only; no relevant paper matched)",
+      "Semantic Scholar (429 rate limited)"
+    ],
+    "layerC": "lookback not run in depth: no watch entries re-entered"
+  },
+  "generatedAt": "2026-12-22T18:37:43.765523Z",
+  "toolDegradation": "Semantic Scholar API 429; background signals (citations) unavailable. arxiv list page too large for web_fetch, used web_extract with selector for titles/ids (only first 100 cs.AI titles; cs.MA and rest not title-screened).",
+  "candidates": [
+    {
+      "arxivId": "2612.31782",
+      "title": "Prompt Injection That Survives Recovery in LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "AAAI 2027 Workshop LLM Agents Under Threat in Cyberspace (accepted per comments)",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not listed",
+      "communitySignals": [
+        "not found on HF Daily Papers first page"
+      ],
+      "credibility": "conditional",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-provided",
+      "editorialConfidence": "medium",
+      "primaryLimitation": "perfect detection assumed; coverage/end-to-end figures computed",
+      "hiddenAssumption": "attacks and strategies written by authors are representative of real adaptive attackers",
+      "hiddenAssumptionImpact": "matched naive twins reduce but do not remove author bias; core claim (snapshot restore leaves harm) still holds in the simulated setting",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "selected: only one of the day that tests recovery under an attacker who plans for cleanup; high importance"
+    },
+    {
+      "arxivId": "2612.32722",
+      "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not listed",
+      "communitySignals": [
+        "not found on HF Daily Papers first page"
+      ],
+      "credibility": "conditional",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-provided",
+      "editorialConfidence": "medium",
+      "primaryLimitation": "largest effect from one model (DeepSeek-V4.1-Flash) in one cleanup scenario",
+      "hiddenAssumption": "simulated desktop/file-share scenarios transfer to real deployments",
+      "hiddenAssumptionImpact": "effect would shrink to the controlled-setting finding only; Opus 5.5/GPT-6.1 already showed 0 violations",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "selected: separates attempts, executions and recovery; complements paper one with memory-update risk"
+    },
+    {
+      "arxivId": "2612.32088",
+      "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "Peking University Shenzhen + Peng Cheng Laboratory",
+      "communitySignals": [
+        "not found on HF Daily Papers first page"
+      ],
+      "credibility": "pass",
+      "evidenceMaturity": "preliminary",
+      "reproducibility": "not-provided",
+      "editorialConfidence": "medium",
+      "primaryLimitation": "hand-set thresholds, labelled validation needed, 3 seeds per setting",
+      "hiddenAssumption": "ADAS-MM baseline received comparable tuning to EGM",
+      "hiddenAssumptionImpact": "if baseline under-tuned, gap over ADAS-MM shrinks; gain over ReAct and single-vs-repeated ablation remain",
+      "relevance": "direct",
+      "novelty": "adaptation",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "selected: explains why single validation scores mislead self-improvement; clean ablation"
+    },
+    {
+      "arxivId": "2612.32257",
+      "title": "Runtime Intervention for Reliable Coding Agents (ProcPilot)",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "ICSE 2027 accepted (per comments)",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not assessed",
+      "communitySignals": [
+        "not found on HF Daily Papers first page"
+      ],
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "primaryLimitation": "body not read this run",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "rejected",
+      "reason": "strong abstract (SWE-bench Verified/Pro +5.73%-17.39%) but only abstract read; selected papers share a tighter safety-net theme and had body evidence checked",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.31884",
+      "title": "Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not listed",
+      "communitySignals": [
+        "not found on HF Daily Papers first page"
+      ],
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "primaryLimitation": "body not read this run",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "watch",
+      "reason": "pre-registered, reports 3 unmet criteria; overlaps yesterday's gate theme (2612.29776/29806), so lower marginal value today; abstract only",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.32428",
+      "title": "Measuring Trust in Persistent AI Memory (Cognoscenti)",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "Achiral",
+      "communitySignals": [
+        "not found on HF Daily Papers first page"
+      ],
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "partial-artifacts",
+      "editorialConfidence": "not-assessed",
+      "primaryLimitation": "vendor built benchmark, streams and the only product tested",
+      "hiddenAssumption": "benchmark neutral to its builder's system",
+      "hiddenAssumptionImpact": "vendor-favourable results possible",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "rejected",
+      "reason": "authors state benchmark and the only memory system tested are by same vendor; weaker independence than selected papers",
+      "rejectionCategory": "evidence-insufficient"
+    },
+    {
+      "arxivId": "2612.32716",
+      "title": "AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; no data",
+      "institution": "not listed",
+      "communitySignals": [
+        "not found on HF Daily Papers first page"
+      ],
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "partial-artifacts",
+      "editorialConfidence": "not-assessed",
+      "primaryLimitation": "body not read this run",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not-assessed",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "watch",
+      "reason": "code and data linked; benchmark with 518 claims; not read beyond abstract so cannot be credited over selected papers",
+      "rejectionCategory": "stronger-competitor"
+    }
+  ]
+}

@@ -48,6 +48,7 @@ export const englishContentEntries: readonly EnglishContentEntry[] = [
   { id: 'learning/2026-10-19-tandem-speaking-practice', section: 'courses', order: 31 },
   { id: 'learning/2026-10-19-speaking-practice-review-routine', section: 'courses', order: 32 },
   { id: 'learning/2026-10-19-speaking-practice-selection-guide', section: 'courses', order: 33 },
+  { id: 'learning/2026-12-06-english-listening-focus', section: 'methods', order: 34 },
 ];
 
 const entriesById = new Map(englishContentEntries.map(entry => [entry.id, entry]));

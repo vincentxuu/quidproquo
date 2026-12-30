@@ -13,13 +13,18 @@ description: "台大李宏毅《機器學習 2026 Spring》HW6「Model Editing�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-ntu-ml2026-hw6-model-editing-en)
+> :globe: [English version](/posts/ai/2026-09-30-ntu-ml2026-hw6-model-editing-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 **本文依據 [機器學習 2026 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php) 的 HW6。** 這是[台大李宏毅 機器學習 2026 Spring 導讀](/posts/ai/2026-09-30-ntu-ml2026-course-overview)系列第 14 篇。官方材料有三份：作業投影片 [hw6.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/hw6.pdf)、[作業 Colab](https://colab.research.google.com/drive/1gnaowsSzOT3VSw8j_MIDnksQiaZeKikA?usp=sharing)（47 個 cell），以及助教的[說明影片](https://youtu.be/AR1bNACLOAU)。助教是鄭安妤、楊樂霖、尹廷安、林育正。4/24 公告，截止時間 2026/05/14 23:59:59（UTC+8），不收遲交，成績在 2026/05/17 23:59:59 前公布。
 
 存取分級是 **A3 減評分**：投影片與 Colab 公開，照著做得出實驗結果；但**測驗題目本身**在 NTU COOL 上，需要台大帳號，hw6.pdf 只寫了題數與配分，沒有印出題目。
+
+```youtube
+url: https://www.youtube.com/watch?v=AR1bNACLOAU
+title: HW6 說明影片（YouTube）
+```
 
 ## 先備：本學期沒有講 Model Editing
 
@@ -126,11 +131,6 @@ hw6.pdf 有兩處看得出是沿用舊版：single editing 的兩頁寫「report
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=AR1bNACLOAU
-title: HW6 說明影片（YouTube）
-```
 
 原始影片：[HW6 說明影片（YouTube）](https://www.youtube.com/watch?v=AR1bNACLOAU)
 

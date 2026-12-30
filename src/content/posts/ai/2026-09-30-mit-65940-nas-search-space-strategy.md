@@ -22,7 +22,7 @@ glossary:
     context: "第 7 講強調搜尋空間設計本身就決定了 NAS 的上限。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-mit-65940-nas-search-space-strategy-en)
+> :globe: [English version](/posts/ai/2026-09-30-mit-65940-nas-search-space-strategy-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -33,6 +33,11 @@ glossary:
 **官方材料**：[Lec07-Neural-Architecture-Search-I.pdf](https://www.dropbox.com/scl/fi/hxhjhxonwqyw2hfoywzcp/Lec07-Neural-Architecture-Search-I.pdf?rlkey=o6s5dglazyb2o2nrc897ccppg&dl=0)（76 頁，以下頁碼皆指這份 PDF）、[第 7 講錄影](https://www.youtube.com/watch?v=3W146_T8eCs)。存取等級 **A3**：投影片與錄影公開，練習在 [Lab 3](/posts/ai/2026-09-30-mit-65940-lab3-nas)。以下內容以投影片為準，2026-09-30 核對。
 
 **Fall 2026 對照**：Fall 2026 的第 7 講排在 10 月 1 日，2026-10-01 查課程頁時投影片與錄影都還沒有連結。
+
+```youtube
+url: https://www.youtube.com/watch?v=3W146_T8eCs
+title: EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)
+```
 
 ## 這講在整個 NAS 單元的位置
 
@@ -190,11 +195,6 @@ Network-level 固定 block 的種類，搜整個網路的形狀。第 49–53 �
 
 ## 課程影片來源
 2026-10-10 已即時回官方課程頁核對講次與影片連結，影片公開且允許嵌入。
-
-```youtube
-url: https://www.youtube.com/watch?v=3W146_T8eCs
-title: EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)
-```
 
 原始影片：[EfficientML.ai Lecture 7 - Neural Architecture Search Part I (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=3W146_T8eCs)
 

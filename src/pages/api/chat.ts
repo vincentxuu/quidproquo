@@ -10,11 +10,13 @@ import { agentFromStage, getStepKind, getStepLabel } from '../../lib/conversatio
 import { createSpan, createTrace, scoreTrace, updateTrace } from '../../lib/langfuse'
 import { loadRagSettings, buildShadowBaselineConfig } from '../../lib/retrieval/settings'
 import { loadLatestCheckpoint, maybeSaveCheckpoint } from '../../lib/conversation/checkpoints'
-import { lookupSemanticCache, storeSemanticCache } from '../../lib/conversation/cache'
+import { embedSemanticCacheQuery, lookupSemanticCache, storeSemanticCache } from '../../lib/conversation/cache'
 import { pageCacheNamespace, resolvePageContext } from '../../lib/conversation/page-context'
 import { parseRecentTurns, recentTurnsCacheNamespace, renderRecentTurns } from '../../lib/conversation/recent-turns'
-import type { GraphState, RagRuntimeConfig } from '../../lib/retrieval/state'
-import { resolveProviderApiKeys } from '../../lib/retrieval/provider-key-store'
+import { isRagProvider } from '../../lib/retrieval/providers'
+import { isRagPipelineEngine, type GraphState, type RagRuntimeConfig } from '../../lib/retrieval/state'
+import { isAgentFramework } from '../../lib/agent-runtime/types'
+import { resolveProviderKeySets } from '../../lib/retrieval/provider-key-store'
 import type { Env } from '@/lib/config/env'
 import { getSetting } from '@/lib/db/settings-store'
 import { normalizeAnswerLanguage } from '../../lib/retrieval/language'
@@ -35,6 +37,13 @@ type ChatBody = {
   /** 最近幾輪對話（前端逐字稿）；伺服器一律重新驗證與裁切，見 conversation/recent-turns.ts */
   history?: unknown
   pipelineEngine?: PipelineEngineOverride
+  /** 站主專用：agent 引擎這次用哪個框架（比較框架用），值見 agent-runtime 的 AGENT_FRAMEWORKS */
+  agentFramework?: string
+  /** 站主專用：單次指定模型供應商與模型（不改全域 D1 設定） */
+  provider?: string
+  model?: string
+  /** 站主專用：鎖定指定引擎與模型，失敗直接報錯不偷換備援 */
+  disableFallback?: boolean
   traceScope?: TraceScope
   cacheMode?: ChatCacheMode
 }
@@ -62,6 +71,8 @@ type BuiltStepSpan = {
     startTime?: string
     endTime?: string
     metadata?: Record<string, unknown>
+    model?: string
+    usage?: { input: number; output: number }
   }
   stepIndex: number
   mappingMode: SpanMappingMode
@@ -126,11 +137,40 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   const traceId = crypto.randomUUID()
   const ip = clientAddress ?? request.headers.get('CF-Connecting-IP') ?? 'unknown'
   const ragConfig = await loadRagSettings()
-  const providerApiKeys = await resolveProviderApiKeys((env as unknown as Env).DB)
-  const requestedEngine = body.pipelineEngine
-  if (requestedEngine && ['langgraph', 'manual', 'agent'].includes(requestedEngine)) {
+  const { apiKeys: providerApiKeys, keyLists: providerKeyLists } = await resolveProviderKeySets((env as unknown as Env).DB)
+  // 指定引擎只給站主（離線評測、A/B）；訪客一律走設定值，避免挑較貴的引擎
+  const requestedEngine = isAdmin ? body.pipelineEngine : undefined
+  if (isRagPipelineEngine(requestedEngine)) {
     ragConfig.pipelineEngine = requestedEngine
   }
+  const requestedFramework = isAdmin ? body.agentFramework : undefined
+  if (isAgentFramework(requestedFramework)) {
+    ragConfig.agentFramework = requestedFramework
+  }
+  const requestedProvider = isAdmin && isRagProvider(body.provider) ? body.provider : undefined
+  const requestedModel = isAdmin && typeof body.model === 'string' && body.model.trim() ? body.model.trim() : undefined
+  const hasModelOverride = Boolean(requestedProvider || requestedModel)
+  if (requestedProvider) {
+    ragConfig.defaultProvider = requestedProvider
+  }
+  if (requestedModel) {
+    ragConfig.defaultModel = requestedModel
+  }
+  if (hasModelOverride) {
+    ragConfig.stageOverrides = {
+      ...ragConfig.stageOverrides,
+      agent: {
+        ...ragConfig.stageOverrides?.agent,
+        ...(requestedProvider ? { provider: requestedProvider } : {}),
+        ...(requestedModel ? { model: requestedModel } : {}),
+      },
+    }
+  }
+  const disableFallback = isAdmin && body.disableFallback === true
+  if (disableFallback) {
+    ragConfig.disableFallback = true
+  }
+  const effectiveBypassCache = bypassSemanticCache || hasModelOverride || disableFallback
   const checkpointSummary = scope.ownerId ? await loadLatestCheckpoint(thread_id) : undefined
   // 最近幾輪由前端逐字稿帶上來；只驗證、裁切、渲染成純文字，內容不落 D1
   const recentTurns = parseRecentTurns(body.history)
@@ -146,12 +186,18 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   const pageContext = await resolvePageContext((env as unknown as Env).DB, body.page_context, ragConfig.pageContextEnabled)
     .catch(() => null)
   // agent 引擎的答案風格不同，快取分開放，避免 A/B 時互相污染；帶文章脈絡時再依文章分開
-  const cacheNamespace = await pageCacheNamespace(ragConfig.pipelineEngine === 'agent' ? 'agent' : undefined, pageContext)
-  // 同一句追問在不同上下文是不同問題（「那正2呢？」），再把最近的對話併進快取命名空間
-  const cacheScope = await recentTurnsCacheNamespace(`${cacheNamespace ?? 'public'}-${thread_id}`, recentTurns)
-  const cached = bypassSemanticCache
-    ? null
-    : await lookupSemanticCache(message, ragConfig.semanticCacheThreshold, cacheScope).catch(() => null)
+  // 非 native 框架的答案也分開放，比較框架時不會吃到別的框架的快取
+  const cacheNamespace = await pageCacheNamespace(agentCacheNamespace(ragConfig), pageContext)
+  // 同一句追問在不同上下文是不同問題（「那正2呢？」），再把最近的對話併進快取命名空間。
+  // 登入者的回答可能用到私人 checkpoint，快取綁在自己的 thread；訪客不讀 checkpoint，
+  // 回答只由問題、近期對話、文章脈絡與引擎決定（都已在命名空間裡），訪客之間共用才會命中。
+  const cacheBase = scope.ownerId ? `${cacheNamespace ?? 'public'}-${thread_id}` : cacheNamespace
+  const cacheScope = await recentTurnsCacheNamespace(cacheBase, recentTurns)
+  const cacheVector = effectiveBypassCache ? null : embedSemanticCacheQuery(message)
+  cacheVector?.catch(() => {})
+  const cached = cacheVector
+    ? await cacheVector.then(vector => lookupSemanticCache(message, ragConfig.semanticCacheThreshold, cacheScope, vector)).catch(() => null)
+    : null
   if (cached) {
     return new Response(new ReadableStream({
       start(controller) {
@@ -179,18 +225,21 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
   enqueueTraceOp(createTrace({
     id: traceId,
     name: 'blog-rag',
-    userId: isAdmin ? 'owner' : ip,
+    // 訪客不記 IP（個資）；以對話 thread 當 session 串起同一段對話
+    userId: isAdmin ? 'owner' : undefined,
+    sessionId: thread_id,
     input: { message },
     metadata: {
       request_path: '/api/chat',
       trace_scope: traceScope,
       cache_mode: cacheMode,
       pipeline_engine: ragConfig.pipelineEngine,
+      agent_framework: ragConfig.pipelineEngine === 'agent' ? (ragConfig.agentFramework ?? 'native') : undefined,
       thread_id,
       page_context_slug: pageContext?.slug ?? null,
       recent_turns: recentTurns.length,
       started_at: new Date(startedAt).toISOString(),
-      request_user: isAdmin ? 'owner' : ip,
+      request_user: isAdmin ? 'owner' : 'visitor',
     },
   }))
 
@@ -288,7 +337,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
               sendStep({ id, kind: 'tool', label: getStepLabel('Research'), status: 'complete', output: { count: resultsData.length, results: resultsData } })
             },
           },
-          { providerApiKeys }
+          { providerApiKeys, providerKeyLists }
         )
 
         if (ragConfig.shadowModeEnabled) {
@@ -306,7 +355,7 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
               onToken: () => {},
               onRelated: () => {},
             },
-            { providerApiKeys }
+            { providerApiKeys, providerKeyLists }
           )
 
           const { DB } = env as unknown as Env
@@ -345,11 +394,13 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
             })()
           : null
 
+        const runMeta = buildRunMeta(state, ragConfig, startedAt)
         send('done', {
           usage: state.token_usage,
           confidence: state.critique?.confidence ?? 1,
           thread_id: clientThreadId,
           cached: false,
+          ...(isAdmin ? { run_meta: runMeta } : {}),
           ...(remainingQuota !== null ? { remaining: remainingQuota } : {}),
         })
         const builtSpans = buildStepSpans({
@@ -408,8 +459,9 @@ export const POST: APIRoute = async ({ request, cookies, clientAddress }) => {
         if (intentAlignmentScore !== null) {
           enqueueTraceOp(scoreTrace(traceId, 'intent_alignment', intentAlignmentScore))
         }
-        if (!bypassSemanticCache && state.final_response?.trim()) {
-          await storeSemanticCache(message, state.final_response ?? '', state.critique?.confidence ?? 0, cacheScope).catch(() => {})
+        if (cacheVector && state.final_response?.trim()) {
+          const response = state.final_response
+          await cacheVector.then(vector => storeSemanticCache(message, response, state.critique?.confidence ?? 0, cacheScope, vector)).catch(() => {})
         }
         if (scope.ownerId) await maybeSaveCheckpoint(state, ragConfig.checkpointThresholdRatio).catch(() => {})
         await persistTraceSteps(traceId, thread_id, state, traceScope, stepSpanMapping).catch(() => {})
@@ -617,6 +669,12 @@ function buildStepSpans({
     }
 
     consumed.add(chosen.index)
+    // 呼叫模型的步驟（有 token 數）送成 generation，帶上該 stage 最後一次使用的模型
+    const tokens = chosen.step.tokens
+    const modelUsed = state.model_usage.filter((u) => u.stage === chosen.step.stage).at(-1)?.model
+    const generation = tokens && (tokens.input || tokens.output) && modelUsed
+      ? { model: modelUsed, usage: { input: tokens.input, output: tokens.output } }
+      : {}
 
     return [{
       span: {
@@ -642,9 +700,49 @@ function buildStepSpans({
           pipeline_engine: pipelineEngine,
           request_path: '/api/chat',
         },
+        ...generation,
       },
       stepIndex: chosen.index,
       mappingMode: usedMapped ? 'mapped' : 'fallback',
     }]
   })
+}
+
+function agentCacheNamespace(config: RagRuntimeConfig): string | undefined {
+  if (config.pipelineEngine !== 'agent') return undefined
+  const framework = config.agentFramework ?? 'native'
+  return framework === 'native' ? 'agent' : `agent-${framework}`
+}
+
+function buildRunMeta(
+  state: Awaited<ReturnType<typeof runPipeline>>,
+  config: RagRuntimeConfig,
+  startedAt: number,
+) {
+  const nativeMeta = state.native_trace?.metadata as Record<string, unknown> | undefined
+  const agentStepMeta = state.trace_steps.find(step => step.stage === 'agent_loop')?.metadata
+  const routeEntry = typeof nativeMeta?.route_entry === 'number'
+    ? nativeMeta.route_entry
+    : typeof agentStepMeta?.route_entry === 'number'
+      ? agentStepMeta.route_entry
+      : null
+  const model = typeof nativeMeta?.model === 'string'
+    ? nativeMeta.model
+    : typeof agentStepMeta?.model === 'string'
+      ? agentStepMeta.model
+      : state.model_usage.at(-1)
+        ? `${state.model_usage.at(-1)!.provider}/${state.model_usage.at(-1)!.model}`
+        : null
+  return {
+    engine: state.native_trace?.engine ?? config.pipelineEngine,
+    framework: config.pipelineEngine === 'agent' ? (config.agentFramework ?? 'native') : null,
+    model,
+    routeEntry,
+    isFallback: routeEntry !== null ? routeEntry > 0 : state.model_usage.some(item => item.fallback),
+    disableFallback: config.disableFallback === true,
+    durationMs: Date.now() - startedAt,
+    turns: typeof agentStepMeta?.turns === 'number' ? agentStepMeta.turns : null,
+    toolCalls: typeof agentStepMeta?.tool_calls === 'number' ? agentStepMeta.tool_calls : null,
+    forcedFinish: typeof agentStepMeta?.forced_finish === 'boolean' ? agentStepMeta.forced_finish : null,
+  }
 }

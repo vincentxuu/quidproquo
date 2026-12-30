@@ -1,5 +1,5 @@
 ---
-title: "Reading NTU ML 2026: Positional Embedding — How Models Know Token Order and Handle Very Long Inputs | NTU Hung-yi Lee Machine Learning Topic Guide"
+title: "Positional Embedding — How Models Know Token Order and Handle Very Long Inputs | NTU Hung-yi Lee Machine Learning Topic Guide"
 date: 2026-09-30
 category: ai
 type: guide
@@ -22,13 +22,18 @@ glossary:
     context: "The slides point out that it \"still requires fine-tuning the model\", which motivates the frequency-based methods that only compress low-frequency dimensions."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-ml2026-positional-embedding)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-ml2026-positional-embedding)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This guide follows the 3/27 materials of [NTU Machine Learning 2026 Spring by Hung-yi Lee](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php).** It is part 9 of the [Reading NTU Hung-yi Lee Machine Learning 2026 Spring](/posts/ai/2026-09-30-ntu-ml2026-course-overview-en) series. The two previous lectures asked why generation is slow: [Flash Attention](/posts/ai/2026-09-30-ntu-ml2026-flash-attention-en) deals with memory traffic, [KV Cache](/posts/ai/2026-09-30-ntu-ml2026-kv-cache-en) deals with repeated computation, and [HW3](/posts/ai/2026-09-30-ntu-ml2026-hw3-fast-inference-en) measured both on a GPU. This lecture asks a different question. **Agents routinely feed models hundreds of thousands of tokens. How does the model know where each token sits? And why does it break on inputs longer than anything it saw in training?**
 
 The course schedule titles this row "inside the model: how models handle very long inputs". The official materials are the slides [pos.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/pos.pdf) (64 pages, also as [pptx](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/pos.pptx)) and the video [How does a Transformer know the order of input tokens? Absolute, Relative, RoPE, and no Positional Embedding](https://youtu.be/Ll-wk8x3G_g) (in Mandarin). Access level is **A3**: slides and recording are public, and this lecture has no quiz or leaderboard.
+
+```youtube
+url: https://www.youtube.com/watch?v=Ll-wk8x3G_g
+title: Video: How does a Transformer know the order of input tokens? Absolute, Relative, RoPE, and no Positional Embedding
+```
 
 ## The problem: "you hit me" vs. "I hit you"
 
@@ -120,11 +125,9 @@ Back to the opening question. Most modern LLMs encode position with RoPE because
 
 **Try this**: open the `config.json` of an open-weight model you use and find `rope_theta` and `rope_scaling`. If `rope_scaling` is set, match it against the table above and work out how many times longer the advertised context is than the training length.
 
-## What this guide can and cannot confirm
+## What this guide leaves out
 
-Confirmed: the structure of the 64 slides, each slide's title, the labels on the figures and the cited sources. Every paper title and abstract was checked on arXiv, and the video title and uploader were checked via YouTube oEmbed.
-
-Not confirmed: I did not transcribe the video, so examples and numbers the lecturer only said aloud are not included. NTK-Aware and Dynamic Scaling come from Reddit posts. The slides only reuse their charts, and I did not independently verify those numbers.
+This guide follows the 64 slides; examples and numbers the lecturer only said aloud in the video are not included. NTK-Aware and Dynamic Scaling come from Reddit posts. The slides only reuse their charts, and the numbers on them come from the posters' own tests.
 
 ## Further reading
 
@@ -136,11 +139,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=Ll-wk8x3G_g
-title: Video: How does a Transformer know the order of input tokens? Absolute, Relative, RoPE, and no Positional Embedding
-```
 
 Original videos: [Video: How does a Transformer know the order of input tokens? Absolute, Relative, RoPE, and no Positional Embedding](https://www.youtube.com/watch?v=Ll-wk8x3G_g)
 
@@ -157,6 +155,7 @@ Content check: verified against the video transcript (2026-10-10): video Ll-wk8x
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Matched against the official course page and YouTube: lecture and embedded videos agree and are publicly embeddable, so status is now Videos included.
 - 2026-10-10: Checked the video content against its transcript. The video matches what the post says; no body text needed changing.
+- 2026-11-23: Rewrote the closing verification notes as the limits that matter to readers.
 
 ## References
 

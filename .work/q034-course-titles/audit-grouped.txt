@@ -1,0 +1,114 @@
+
+=== scope-overlap (22) ===
+  Harvard CS181 (16)
+    tech/2026-09-29-harvard-cs181-hw4-transformer-en.md
+    tech/2026-09-29-harvard-cs181-hw4-transformer.md
+    tech/2026-09-29-harvard-cs181-hw4-trees-forests-moe-en.md
+    tech/2026-09-29-harvard-cs181-hw4-trees-forests-moe.md
+    tech/2026-09-29-harvard-cs181-hw5-clustering-pca-en.md
+    tech/2026-09-29-harvard-cs181-hw5-clustering-pca.md
+    tech/2026-09-29-harvard-cs181-hw5-contrastive-gans-en.md
+    tech/2026-09-29-harvard-cs181-hw5-contrastive-gans-en.md
+    tech/2026-09-29-harvard-cs181-hw5-contrastive-gans.md
+    tech/2026-09-29-harvard-cs181-hw5-contrastive-gans.md
+    tech/2026-09-29-harvard-cs181-hw6-hmm-kalman-en.md
+    tech/2026-09-29-harvard-cs181-hw6-hmm-kalman.md
+    tech/2026-09-29-harvard-cs181-hw6-mdp-planning-en.md
+    tech/2026-09-29-harvard-cs181-hw6-mdp-planning.md
+    tech/2026-09-29-harvard-cs181-hw6-q-learning-ethics-en.md
+    tech/2026-09-29-harvard-cs181-hw6-q-learning-ethics.md
+  MIT 6.5940 (2)
+    ai/2026-09-30-mit-65940-lab1-pruning-en.md
+    ai/2026-09-30-mit-65940-lab1-pruning.md
+  MIT 6.S184 (2)
+    ai/2026-09-30-mit-6s184-lecture-03b-classifier-free-guidance-en.md
+    ai/2026-09-30-mit-6s184-lecture-03b-classifier-free-guidance.md
+  Berkeley CS189 (2)
+    learning/2026-09-29-berkeley-cs189-sp26-lectures-07-10-linear-regression-en.md
+    learning/2026-09-29-berkeley-cs189-sp26-lectures-07-10-linear-regression.md
+
+=== homework-主題單元 (7) ===
+  cs224u-compositionality-recogs (2)
+    ai/2026-09-29-cs224u-compositionality-recogs-hw3-en.md
+    ai/2026-09-29-cs224u-compositionality-recogs-hw3.md
+  NTHU NLP (2)
+    ai/2026-09-30-nthu-nlp-huggingface-bert-hw3-en.md
+    ai/2026-09-30-nthu-nlp-huggingface-bert-hw3.md
+  Harvard CS181 (2)
+    tech/2026-09-29-harvard-cs181-midterm-checkpoint-en.md
+    tech/2026-09-29-harvard-cs181-midterm-checkpoint.md
+  NTU ML2026 (1)
+    ai/2026-09-30-ntu-ml2026-hw3-fast-inference-en.md
+
+=== description-堂次 (23) ===
+  CS234 (18)
+    ai/2026-09-30-cs234-dqn-deep-q-learning-en.md
+    ai/2026-09-30-cs234-dqn-deep-q-learning.md
+    ai/2026-09-30-cs234-fast-rl-mdps-exploration-en.md
+    ai/2026-09-30-cs234-fast-rl-mdps-exploration.md
+    ai/2026-09-30-cs234-mcts-alphazero-en.md
+    ai/2026-09-30-cs234-mcts-alphazero.md
+    ai/2026-09-30-cs234-model-free-control-function-approx-en.md
+    ai/2026-09-30-cs234-model-free-control-function-approx.md
+    ai/2026-09-30-cs234-model-free-policy-evaluation-en.md
+    ai/2026-09-30-cs234-model-free-policy-evaluation.md
+    ai/2026-09-30-cs234-policy-gradient-reinforce-en.md
+    ai/2026-09-30-cs234-policy-gradient-reinforce.md
+    ai/2026-09-30-cs234-ppo-gae-monotonic-improvement-en.md
+    ai/2026-09-30-cs234-ppo-gae-monotonic-improvement.md
+    ai/2026-09-30-cs234-rlhf-dpo-en.md
+    ai/2026-09-30-cs234-rlhf-dpo.md
+    ai/2026-09-30-cs234-value-alignment-ethics-en.md
+    ai/2026-09-30-cs234-value-alignment-ethics.md
+  cmu10423-audio-video (2)
+    ai/2026-09-30-cmu10423-audio-video-world-models-en.md
+    ai/2026-09-30-cmu10423-audio-video-world-models.md
+  cmu10423-cross-attention (1)
+    ai/2026-09-30-cmu10423-cross-attention-dit-qformer-en.md
+  cmu10423-peft-in (1)
+    ai/2026-09-30-cmu10423-peft-in-context-learning-en.md
+  cmu10423-risks-alignment (1)
+    ai/2026-09-30-cmu10423-risks-alignment-en.md
+
+=== topic-導讀 (33) ===
+  NTU ML2026 (21)
+    ai/2026-09-30-ntu-ml2026-agent-interaction-and-work-en.md
+    ai/2026-09-30-ntu-ml2026-agent-interaction-and-work.md
+    ai/2026-09-30-ntu-ml2026-context-engineering-en.md
+    ai/2026-09-30-ntu-ml2026-context-engineering.md
+    ai/2026-09-30-ntu-ml2026-flash-attention.md
+    ai/2026-09-30-ntu-ml2026-harness-engineering-en.md
+    ai/2026-09-30-ntu-ml2026-harness-engineering.md
+    ai/2026-09-30-ntu-ml2026-hw10-spoken-language-model-en.md
+    ai/2026-09-30-ntu-ml2026-hw10-spoken-language-model.md
+    ai/2026-09-30-ntu-ml2026-hw2-agent-as-ai-engineer-en.md
+    ai/2026-09-30-ntu-ml2026-hw2-agent-as-ai-engineer.md
+    ai/2026-09-30-ntu-ml2026-hw3-fast-inference.md
+    ai/2026-09-30-ntu-ml2026-hw9-flow-matching-en.md
+    ai/2026-09-30-ntu-ml2026-hw9-flow-matching.md
+    ai/2026-09-30-ntu-ml2026-kv-cache.md
+    ai/2026-09-30-ntu-ml2026-positional-embedding-en.md
+    ai/2026-09-30-ntu-ml2026-positional-embedding.md
+    ai/2026-09-30-ntu-ml2026-self-improving-part1-en.md
+    ai/2026-09-30-ntu-ml2026-self-improving-part1.md
+    ai/2026-09-30-ntu-ml2026-self-improving-part2-en.md
+    ai/2026-09-30-ntu-ml2026-self-improving-part2.md
+  NTHU NLP (6)
+    ai/2026-09-30-nthu-nlp-gpt3-instructgpt-rlhf-en.md
+    ai/2026-09-30-nthu-nlp-gpt3-instructgpt-rlhf.md
+    ai/2026-09-30-nthu-nlp-peft-en.md
+    ai/2026-09-30-nthu-nlp-peft.md
+    ai/2026-09-30-nthu-nlp-rag-retrievers-en.md
+    ai/2026-09-30-nthu-nlp-rag-retrievers.md
+  MIT 6.S184 (1)
+    ai/2026-09-30-mit-6s184-flow-matching-diffusion-overview-en.md
+  nccu-genai-course (1)
+    ai/2026-09-30-nccu-genai-course-overview-en.md
+  Stanford (1)
+    learning/2026-08-20-stanford-cs-course-map.md
+  berkeley-ai-ml (1)
+    learning/2026-08-21-berkeley-ai-ml-course-map.md
+  cmu-ai-ml (1)
+    learning/2026-08-21-cmu-ai-ml-course-map.md
+  Berkeley CS189 (1)
+    learning/2026-09-29-berkeley-cs189-sp26-hw5-ssl-diffusion-finetuning.md

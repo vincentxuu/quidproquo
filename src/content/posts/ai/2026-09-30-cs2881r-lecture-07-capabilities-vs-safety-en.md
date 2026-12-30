@@ -25,7 +25,7 @@ glossary:
     context: "OpenAI's Preparedness Framework uses High and Critical; Anthropic's RSP maps thresholds to ASL levels. Both set thresholds for AI self-improvement."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-cs2881r-lecture-07-capabilities-vs-safety)
+> :globe: [中文版](/posts/ai/2026-09-30-cs2881r-lecture-07-capabilities-vs-safety)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -40,6 +40,11 @@ The course site's outline for this lecture:
 - The OpenAI Preparedness Framework and other responsible scaling policies
 
 What actually happened in the video needs saying up front. Becker's talk covered the first two items; the third was not covered. At the end of the video, Boaz says he had planned to talk about responsible scaling policies and the Preparedness Framework but ran out of time and would find another slot. The last section of this post fills in those two frameworks from the reading list and is clearly marked as not coming from the lecture.
+
+```youtube
+url: https://www.youtube.com/watch?v=fuRmxFZ-umE
+title: AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker
+```
 
 ## The puzzle: lab evidence and field evidence disagree
 
@@ -220,7 +225,7 @@ The further readings also list the DeepMind Frontier Safety Framework, METR's Co
 ## Further reading on this site
 
 - [CS336 evaluation](/posts/ai/2026-08-22-cs336-evaluation-en): basic methods and pitfalls in evaluating language models
-- [Stanford CS329Z Week 8: LLM judges and evaluation safety](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety-en)
+- [Stanford CS329Z Lecture 15: LLM judges](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge-en) and [Lecture 15: safety](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety-en)
 - [Stanford CS329A: self-improving agents](/posts/ai/2026-08-20-stanford-cs329a-self-improving-agents-en)
 
 ## Series navigation
@@ -232,11 +237,6 @@ The further readings also list the DeepMind Frontier Safety Framework, METR's Co
 ## Course video sources
 
 The official Fall 2025 schedule and the official YouTube playlist (AI Safety, 17 videos) were checked live on 2026-10-10; the recording for this lecture is listed there.
-
-```youtube
-url: https://www.youtube.com/watch?v=fuRmxFZ-umE
-title: AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker
-```
 
 Original videos: [AI Safety (CS 2881) Lecture 7: Lab vs Field: Guest lecture by Joel Becker](https://www.youtube.com/watch?v=fuRmxFZ-umE)
 

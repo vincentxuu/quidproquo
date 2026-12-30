@@ -18,13 +18,18 @@ glossary:
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-cs2881r-final-projects-retrospective-en)
+> :globe: [English version](/posts/ai/2026-09-30-cs2881r-final-projects-retrospective-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 **本文依據 Harvard CS 2881R 的 Fall 2025 學期。** 這是 [Harvard CS2881R 導讀](/posts/ai/2026-09-30-cs2881r-course-overview)系列的第 15 篇，也是最後一篇。上一篇 [L12 AI 2035](/posts/ai/2026-09-30-cs2881r-lecture-12-ai-2035) 收掉了課程的最後一講；這一篇回答兩個問題：一學期下來，學生做出了什麼研究？這種「重現 + 延伸」的課程設計，哪裡有效、哪裡要改？
 
 前半篇是給想自己跑一次期末專題的讀者：規格、評分表、題目清單、19 份成果怎麼分布。後半篇是給想開類似課程、或想判斷這門課值不值得跟的讀者：助教與學生事後怎麼評價它。
+
+```youtube
+url: https://www.youtube.com/watch?v=Xr9FNl0S66Q
+title: AI Safety (CS 2881) Oral presentations of student projects
+```
 
 ## 期末專題的規格
 
@@ -205,7 +210,7 @@ Q-report 的文字意見與 head TA 回顧附的 Google 表單摘要（21 份）
 
 - 研究專題的流程方法論 → [CS224U 期末專案流程：文獻回顧與實驗計畫](/posts/ai/2026-09-29-cs224u-lit-review-experiment-protocol)
 - 可解釋性工具（probing、attribution）→ [CS224U 分析方法](/posts/ai/2026-09-29-cs224u-analysis-probing-attribution)
-- LLM-as-judge 的評測風險 → [CS329Z 第 8 週：judge 與安全](/posts/ai/2026-09-10-stanford-cs329z-week8-judge-safety)
+- LLM-as-judge 的評測風險 → [CS329Z 第 15 堂：judge](/posts/ai/2026-09-10-stanford-cs329z-lecture-15-llm-as-judge)與[第 15 堂：安全](/posts/ai/2026-09-10-stanford-cs329z-lecture-17-agent-safety)
 - 各校課程公開程度 → [全球 AI／CS 課程地圖](/posts/learning/2026-08-21-global-ai-cs-course-map)
 
 ## 系列導航
@@ -217,11 +222,6 @@ Q-report 的文字意見與 head TA 回顧附的 Google 表單摘要（21 份）
 ## 課程影片來源
 
 官方 Fall 2025 YouTube 播放清單（AI Safety，17 支）已於 2026-10-10 即時核對，列有期末口頭報告錄影（約 75 分鐘）；本文「口頭報告影片」一節即依這支影片整理。
-
-```youtube
-url: https://www.youtube.com/watch?v=Xr9FNl0S66Q
-title: AI Safety (CS 2881) Oral presentations of student projects
-```
 
 原始影片：[AI Safety (CS 2881) Oral presentations of student projects](https://www.youtube.com/watch?v=Xr9FNl0S66Q)
 

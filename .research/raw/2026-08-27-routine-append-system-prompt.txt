@@ -276,6 +276,6 @@ Stop following up the moment the user asks you to — call
 
 GitHub access for this session is currently scoped to:
 
-- `playma-co-ltd/maiagent-api-examples`
+- `example-org/example-repo`
 
 Do NOT read from, write to, or search across any repository not listed above — calls targeting them will be denied, and search/list tools that don't take a repo argument can reach beyond this scope, so do not use them to look outside it.

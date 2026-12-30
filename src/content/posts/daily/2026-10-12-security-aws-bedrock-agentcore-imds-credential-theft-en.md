@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | One Prompt Hijacks an Entire AI Agent Fleet — AWS Bedrock AgentCore's 'AgentCorruption' IMDS Credential Chain"
 date: 2026-10-12
+type: digest
 category: daily
 tags: [ai-agent, security, daily, prompt-injection]
 lang: en
@@ -11,7 +12,7 @@ series:
   order: 51
 ---
 
-> 🌏 [中文版](/posts/daily/2026-10-12-security-aws-bedrock-agentcore-imds-credential-theft)
+> :globe: [中文版](/posts/daily/2026-10-12-security-aws-bedrock-agentcore-imds-credential-theft)
 
 ## What happened
 

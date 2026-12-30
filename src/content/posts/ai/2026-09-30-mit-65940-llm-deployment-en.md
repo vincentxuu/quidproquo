@@ -29,7 +29,7 @@ glossary:
     context: "The first technique in the quantization part of Lecture 13, representing weight-activation quantization."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-mit-65940-llm-deployment)
+> :globe: [中文版](/posts/ai/2026-09-30-mit-65940-llm-deployment)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -40,6 +40,11 @@ glossary:
 **Official materials**: [Lec13-LLM-Deployment.pdf](https://www.dropbox.com/scl/fi/aa5ea0hrc68cn3fh18nan/Lec13-LLM-Deployment.pdf?rlkey=gzq9yiddx4bnh14bxomtfmcoj&dl=0) (93 pages; every page number below refers to this PDF) and the [Lecture 13 recording](https://youtu.be/sTz2tXG1T0c). Access level **A3**: slides and recording are public, and the matching exercises are [Lab 4 and Lab 5](/posts/ai/2026-09-30-mit-65940-lab4-lab5-llm-on-laptop-en). Everything below follows the slides, checked on 2026-09-30.
 
 **Fall 2026 status**: the [Fall 2026 course page](https://hanlab.mit.edu/courses/2026-fall-65940) renames Lecture 13 (October 27) to "LLM Quantization and Deployment". As of 2026-09-30 its slides and recording aren't up, so the content can't be compared yet.
+
+```youtube
+url: https://www.youtube.com/watch?v=sTz2tXG1T0c
+title: EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940, Fall 2024)
+```
 
 ## What this lecture is solving
 
@@ -211,11 +216,6 @@ Put side by side, one thread runs through everything: **look at the activations*
 
 ## Course video sources
 Rechecked against the live official course page on 2026-10-10: the lecture numbers and recording links match and the videos are public and embeddable.
-
-```youtube
-url: https://www.youtube.com/watch?v=sTz2tXG1T0c
-title: EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940, Fall 2024)
-```
 
 Original videos: [EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940, Fall 2024)](https://www.youtube.com/watch?v=sTz2tXG1T0c)
 

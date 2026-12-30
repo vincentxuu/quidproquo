@@ -1,0 +1,13 @@
+
+> quidproquo@0.0.1 check:links /Users/xiaoxu/Projects/quidproquo
+> node scripts/check-external-links.mjs src/content/posts/ai/2026-12-02-daodao-skills-development-workflow.md src/content/posts/ai/2026-12-02-daodao-skills-development-workflow-en.md
+
+Checking 24 external link(s) across 2 file(s)（預設只掃 14 天內改過的，加 --all 掃全站）...
+
+壞掉的連結：1
+  404  https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/references/synthesizer.md
+        src/content/posts/ai/2026-12-02-daodao-skills-development-workflow.md
+        src/content/posts/ai/2026-12-02-daodao-skills-development-workflow-en.md
+
+Summary: 1 broken / 0 needs-review / 24 checked.
+ ELIFECYCLE  Command failed with exit code 1.

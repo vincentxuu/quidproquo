@@ -13,7 +13,7 @@ tldr: "候選搜尋解決選擇問題，文件檢索補知識缺口；兩者都�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-10-11-stanford-cs329a-lecture-08-search-deep-research-en)
+> :globe: [English version](/posts/ai/2026-10-11-stanford-cs329a-lecture-08-search-deep-research-en)
 
 **影片狀態：已附影片。** 官方錄影文字轉錄已取得；字幕類型、原音回聽與跟讀播放器尚待核對。
 
@@ -22,6 +22,12 @@ draft: false
 本文以官方當堂閱讀 [AlphaCode](https://arxiv.org/html/2203.07814)、[AlphaCode 2](https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf) 與 [Search-o1](https://arxiv.org/html/2501.05366) 為底本，並對照官方錄影的文字轉錄。適合會讀基本程式、知道搜尋結果不等於可信答案的讀者。目標是設計一條能篩選與檢查候選的流程，而不是把工具呼叫數當成研究深度。
 
 需要先補先備概念，可先讀[工具回饋](/posts/ai/2026-10-11-stanford-cs329a-lecture-04-tool-code-feedback)與[多步規劃](/posts/ai/2026-10-11-stanford-cs329a-lecture-05-reasoning-planning)。
+
+```youtube
+url: https://www.youtube.com/watch?v=Uni9dqyuuDM
+title: Stanford CS329A — Lecture 8
+captions: en
+```
 
 ## 在解答空間搜尋：生成、篩選、分群
 
@@ -64,12 +70,6 @@ Search-o1 讓推理模型遇到知識缺口時產生檢索查詢，再由獨立�
 ## 課程影片來源
 
 [Stanford Online — Part 7](https://www.youtube.com/watch?v=Uni9dqyuuDM)
-
-```youtube
-url: https://www.youtube.com/watch?v=Uni9dqyuuDM
-title: Stanford CS329A — Lecture 8
-captions: en
-```
 
 ## 參考資料
 

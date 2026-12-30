@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-07"
 date: 2026-09-07
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-harness, prompt-engineering, mcp, local-inference]
 lang: zh-TW
@@ -11,13 +12,15 @@ series:
   order: 23
 ---
 
+> :globe: [English version](/posts/daily/2026-09-07-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天最大的訊號是 DeepSeek 親自下場做 agent harness——不是模型，是包在模型外面的那層執行環境，跟 Claude Code、OpenCode 正面對打。同一天，社群端則在做相反方向的事：ponytail 用實測數據把「叫 agent 少寫程式」這件事變成可驗證的 skill，wigolo 和 Magnitude 則分別把「上網搜尋」和「跑本地模型」做成隨插即用的外掛。大廠在蓋平台，社群在蓋零件，兩邊都往「harness 是新戰場」這個方向收斂。
 
 ## Trending Repos
 
-### deepseek-ai/deepseek-harness ⭐ 213,907
+### deepseek-ai/deepseek-harness ★ 213,907
 
 [GitHub](https://github.com/deepseek-ai/deepseek-harness)　·　TypeScript　·　MIT
 
@@ -28,7 +31,7 @@ series:
 
 ---
 
-### DietrichGebert/ponytail ⭐ 129,035
+### DietrichGebert/ponytail ★ 129,035
 
 [GitHub](https://github.com/DietrichGebert/ponytail)　·　JavaScript　·　MIT
 
@@ -39,7 +42,7 @@ series:
 
 ---
 
-### magnitudedev/magnitude ⭐ 3,580
+### magnitudedev/magnitude ★ 3,580
 
 [GitHub](https://github.com/magnitudedev/magnitude)　·　TypeScript　·　Apache-2.0
 
@@ -50,7 +53,7 @@ series:
 
 ---
 
-### KnockOutEZ/wigolo ⭐ 5,123
+### KnockOutEZ/wigolo ★ 5,123
 
 [GitHub](https://github.com/KnockOutEZ/wigolo)　·　TypeScript　·　AGPL-3.0（GitHub 授權欄位顯示為 unlicensed/Other，與 README 標示不一致，採用前建議先確認實際授權條款）
 

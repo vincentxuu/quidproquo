@@ -13,13 +13,18 @@ description: "Stanford CS336 Spring 2026 Lecture 4 導讀：linear attention、M
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-cs336-attention-moe-en)
+> :globe: [English version](/posts/ai/2026-08-22-cs336-attention-moe-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇對應 **CS336 Spring 2026 Lecture 4: Attention alternatives and mixture of experts**，2026 年 4 月 8 日由 Tatsunori Hashimoto 主講。主要來源是官方 [`lecture_04.pdf`](https://github.com/stanford-cs336/lectures/blob/main/lecture_04.pdf)。
 
 這一講把兩個常被分開談的主題放在一起：attention alternatives 與 mixture of experts（MoE）。共同問題是能否增加 context 或參數，卻不讓每個 token 支付完整成本。結構化稀疏可以做到，但省下的運算會轉化成新的最佳化與系統問題。
+
+```youtube
+url: https://www.youtube.com/watch?v=cKSwj_qZ8Jg
+title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 4: Attention Alternatives
+```
 
 ## Linear attention 改變乘法順序
 
@@ -80,11 +85,6 @@ MoE 不一定從頭訓練。Upcycling 會複製既有 dense feed-forward weights
 下列為 Stanford Online 發布的 Spring 2026 對應講次錄影。2026-10-10 已依官方播放清單逐講核對講次編號與影片 ID。
 
 內容核對：已依字幕核對（2026-10-10）：影片是 Lecture 4（Attention Alternatives）。字幕涵蓋 linear attention、Mamba、delta rule 類 recurrent 模型、以 lightweight indexer 做的 sparse attention（DeepSeek DSA）、MoE 與 router、load balancing、router z-loss、upcycling、shared experts、MLA 與 multi-token prediction。逐句未比對，正文無需修改。
-
-```youtube
-url: https://www.youtube.com/watch?v=cKSwj_qZ8Jg
-title: Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 4: Attention Alternatives
-```
 
 原始影片：[Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 4: Attention Alternatives](https://www.youtube.com/watch?v=cKSwj_qZ8Jg)
 

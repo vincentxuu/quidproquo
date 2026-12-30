@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Any Logged-In Langflow User Can Take Over the Whole Server — CVE-2026-105740 Under Active Mass Exploitation"
 date: 2026-10-15
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en
@@ -11,7 +12,7 @@ series:
   order: 54
 ---
 
-> 🌏 [中文版](/posts/daily/2026-10-15-security-langflow-mcp-stdio-rce)
+> :globe: [中文版](/posts/daily/2026-10-15-security-langflow-mcp-stdio-rce)
 
 ## What happened
 

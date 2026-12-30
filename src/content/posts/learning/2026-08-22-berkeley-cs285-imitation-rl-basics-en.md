@@ -13,11 +13,21 @@ series:
   order: 2
 ---
 
-> 🌏 [中文版](/posts/learning/2026-08-22-berkeley-cs285-imitation-rl-basics)
+> :globe: [中文版](/posts/learning/2026-08-22-berkeley-cs285-imitation-rl-basics)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 The [official schedule](https://rail.eecs.berkeley.edu/deeprlcourse/) starts with Introduction, Behavioral Cloning, Behavioral Cloning Part 2, and RL Basics. The point is not to memorize an RL algorithm first. It is to see where a supervised controller fails, then introduce learning from reward.
+
+```youtube
+url: https://www.youtube.com/watch?v=yatA09E0J00
+title: CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=FcpIul7rAEE
+title: CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics
+```
 
 ## L1–2: control as supervised learning
 
@@ -39,17 +49,7 @@ Public code is enough to implement the work, but it is not the complete enrolled
 
 ## Course video sources
 
-Checked live on 2026-10-10: the instructor published the Spring 2026 lecture recordings on the RAIL YouTube channel (playlist “CS 185/285: Deep Reinforcement Learning (Spring 2026)”, 27 videos, public since 2026-08-15). Lecture numbers match the official slide list, so these recordings correspond to the lectures this post covers. The course syllabus still says recordings are on bCourses and the course site still links the Fall 2023 playlist; neither is needed to watch these. Two of the lectures are embedded here; the rest are in the playlist.
-
-```youtube
-url: https://www.youtube.com/watch?v=yatA09E0J00
-title: CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=FcpIul7rAEE
-title: CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics
-```
+Checked live on 2026-10-10: the instructor published the Spring 2026 lecture recordings on the RAIL YouTube channel (playlist “CS 185/285: Deep Reinforcement Learning (Spring 2026)”, 27 videos, public since 2026-08-15). Lecture numbers match the official slide list, so these recordings correspond to the lectures this post covers. The course syllabus still says recordings are on bCourses, but you do not need it to watch these; when rechecked on 2026-12-06, the course home page linked straight to this Spring 2026 playlist. Two of the lectures are embedded here; the rest are in the playlist.
 
 Original videos: [CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors](https://www.youtube.com/watch?v=yatA09E0J00)、[CS 185/285 (Spring 2026): Lecture 4, Reinforcement Learning Basics](https://www.youtube.com/watch?v=FcpIul7rAEE)
 
@@ -67,6 +67,7 @@ Content check: verified against the video transcript (2026-10-10): the Lecture 2
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Found the public Spring 2026 CS 185/285 YouTube playlist on the RAIL channel; embedded two matching lectures and changed the status from official entry only to Videos included.
 - 2026-10-10: Checked the video content against its transcript. Confirmed the two videos are Lectures 2 and 4 and match the note; noted the term "credit assignment" does not appear in the video.
+- 2026-12-06: Rechecked the video sources. The playlist still has 27 videos; the course home page now links straight to the Spring 2026 playlist, so the claim that it still linked the Fall 2023 playlist was corrected.
 
 ## References
 

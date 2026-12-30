@@ -12,13 +12,15 @@ series:
   order: 16
 ---
 
+> :globe: [English version](/posts/daily/2026-08-31-ai-agent-github-digest-en)
+
 ## 今日亮點
 
 今天串起來的主線是「MCP 正在變成 agent 互相曝露能力的標準層」——agno v3.0.2 直接讓 `Agent`、`Team`、`Workflow` 一鍵發布成具名 MCP tool；GitHub 熱門榜同時擠出兩份完全不同受眾的 Agent Skills 套件庫，一個把資深工程師的標準作業流程打包給 coding agent，另一個把兩百多個科研資料庫打包給科學家用的 agent；而 oh-my-pi 這支個人 fork 用更狠的 benchmark 調校反超原版 Pi，提醒我們 coding agent 的工具呼叫格式這塊地基還遠沒有收斂。
 
 ## Trending Repos
 
-### can1357/oh-my-pi ⭐ 28,455
+### can1357/oh-my-pi ★ 28,455
 
 [GitHub](https://github.com/can1357/oh-my-pi)　·　TypeScript + Rust　·　MIT
 
@@ -29,7 +31,7 @@ series:
 
 ---
 
-### K-Dense-AI/scientific-agent-skills ⭐ 38,894
+### K-Dense-AI/scientific-agent-skills ★ 38,894
 
 [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills)　·　Python　·　MIT
 
@@ -40,7 +42,7 @@ series:
 
 ---
 
-### addyosmani/agent-skills ⭐ 90,900
+### addyosmani/agent-skills ★ 90,900
 
 [GitHub](https://github.com/addyosmani/agent-skills)　·　JavaScript　·　MIT
 
@@ -51,7 +53,7 @@ series:
 
 ---
 
-### THU-MAIC/OpenMAIC ⭐ 23,594
+### THU-MAIC/OpenMAIC ★ 23,594
 
 [GitHub](https://github.com/THU-MAIC/OpenMAIC)　·　TypeScript　·　MIT
 

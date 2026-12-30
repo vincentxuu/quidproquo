@@ -12,6 +12,8 @@ series:
   order: 4
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-04-region-europe)
+
 ## Region: Europe
 
 Two storylines converged in Europe's AI ecosystem this week: the EU AI Act's transparency obligations officially went into enforcement, and Mistral continued expanding its footprint through an open-source-first strategy. Where these two lines intersect — whether Europe can be both the rule-maker and a technology exporter — is the most important structural question to watch.

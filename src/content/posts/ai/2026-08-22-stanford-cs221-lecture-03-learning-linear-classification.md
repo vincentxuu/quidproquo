@@ -13,13 +13,18 @@ description: "逐講讀 Stanford CS221 Autumn 2025 Lecture 3，依官方可執�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-03-learning-linear-classification-en)
+> :globe: [English version](/posts/ai/2026-08-22-stanford-cs221-lecture-03-learning-linear-classification-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 本篇只沿著官方可執行 artifact 的程式流程讀 Learning II：linear classification。source 的 main() 先回顧線性迴歸，再依序進入 prediction task、machine-learning problem、hypothesis class、zero-one loss、zero-one loss optimization、logistic loss、logistic-loss optimization、multiclass classification，以及 representing text。這個順序不是名詞清單：每一次改變表示法或 loss，都是在回應前一步暴露出的問題。
 
 > 公開材料缺口：source 明確連到 Autumn 2023 的線性分類模組；課程入口、artifact、repository 與 playlist 列在文末。source 只呈現 sentiment classification 的任務例子，沒有提供 sentiment 作業的隱藏測資或解答，因此本文不補寫那些內容。
+
+```youtube
+url: https://www.youtube.com/watch?v=Mbe5ICIUw5Q
+title: Stanford CS221 | Autumn 2025 | Lecture 3: Learning II
+```
 
 ## 從線性迴歸換成線性分類
 
@@ -111,11 +116,6 @@ bag-of-words 把每個 token 看成 one-hot，再取所有 token vectors 的平�
 ## 課程影片來源
 
 下方影片是 Stanford Online 公開的 CS221 Autumn 2025 第 3 講錄影，學期與講次編號都與本文採用的課程版本一致；標題已對照即時抓取的官方播放清單第 3 支。
-
-```youtube
-url: https://www.youtube.com/watch?v=Mbe5ICIUw5Q
-title: Stanford CS221 | Autumn 2025 | Lecture 3: Learning II
-```
 
 原始影片：[Stanford CS221 | Autumn 2025 | Lecture 3: Learning II](https://www.youtube.com/watch?v=Mbe5ICIUw5Q)
 

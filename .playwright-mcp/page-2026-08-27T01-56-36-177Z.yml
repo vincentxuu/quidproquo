@@ -81,8 +81,8 @@
               - generic [ref=f20e156]:
                 - generic [ref=f20e294]:
                   - generic [ref=f20e295]: 
-                  - generic [ref=f20e296]: Playma-Co-Ltd/maiagent-api-examples
-                  - button "Remove Playma-Co-Ltd/maiagent-api-examples" [ref=f20e297] [cursor=pointer]:
+                  - generic [ref=f20e296]: example-org/example-repo
+                  - button "Remove example-org/example-repo" [ref=f20e297] [cursor=pointer]:
                     - generic [ref=f20e298]: 
                 - combobox "Select a repository" [ref=f20e157] [cursor=pointer]:
                   - generic [ref=f20e158]: 
@@ -116,7 +116,7 @@
                   - generic [ref=f20e346]: Filter
                   - button "Add a filter condition" [ref=f20e347] [cursor=pointer]
                 - generic [ref=f20e351]: Fires on every matching event — this can consume your routine run limits quickly. Add a filter to narrow it down.
-                - paragraph [ref=f20e356]: Runs as vincent.xu@maiagent.ai
+                - paragraph [ref=f20e356]: Runs as user@example.com
             - button "Add another trigger" [ref=f20e358] [cursor=pointer]:
               - generic [ref=f20e359]: 
               - text: Add another trigger

@@ -3,6 +3,8 @@ export const prerender = false;
 import AdminV2Layout from '@/layouts/AdminV2Layout.astro';
 import '@/styles/globals.css';
 import { SUPPORTED_SEARCH_TOOL_PROVIDERS } from '@/lib/search-tools';
+import { RAG_PIPELINE_ENGINES } from '@/lib/retrieval/state';
+import { AGENT_FRAMEWORKS } from '@/lib/agent-runtime/types';
 ---
 
 <AdminV2Layout section="settings" title="RAG 管理">
@@ -45,21 +47,21 @@ import { SUPPORTED_SEARCH_TOOL_PROVIDERS } from '@/lib/search-tools';
         <select id="engine-select" class="select">
           <option value="langgraph">langgraph</option>
           <option value="manual">manual</option>
-          <option value="llamaindex">llamaindex</option>
+          <option value="agent">agent</option>
         </select>
       </label>
       <input id="engine-smoke-query" type="text" value="RAG 的核心步驟是什麼？" />
       <button id="run-engine-smoke" type="button">執行 engine smoke</button>
       <button id="run-engine-index-manual" type="button">執行 manual index probe</button>
       <button id="run-engine-index-langgraph" type="button">執行 langgraph index probe</button>
-      <button id="run-engine-index-llamaindex" type="button">執行 llamaindex index probe</button>
+      <button id="run-engine-index-agent" type="button">執行 agent index probe</button>
     </div>
 
     <div class="matrix-controls">
       <span>執行 eval matrix:</span>
       <label><input type="checkbox" id="eval-manual" checked /> manual</label>
       <label><input type="checkbox" id="eval-langgraph" checked /> langgraph</label>
-      <label><input type="checkbox" id="eval-llamaindex" checked /> llamaindex</label>
+      <label><input type="checkbox" id="eval-agent" checked /> agent</label>
       <input id="eval-cases" type="number" min="1" max="20" value="8" />
       <button id="run-eval-matrix" type="button">執行 eval matrix</button>
     </div>
@@ -72,7 +74,7 @@ import { SUPPORTED_SEARCH_TOOL_PROVIDERS } from '@/lib/search-tools';
   </section>
 </AdminV2Layout>
 
-<script is:inline>
+<script is:inline define:vars={{ SUPPORTED_SEARCH_TOOL_PROVIDERS, RAG_PIPELINE_ENGINES, AGENT_FRAMEWORKS }}>
   const form = document.getElementById('settings-form');
   const traceList = document.getElementById('trace-list');
   const shadowList = document.getElementById('shadow-list');
@@ -84,19 +86,20 @@ import { SUPPORTED_SEARCH_TOOL_PROVIDERS } from '@/lib/search-tools';
   const runEngineMatrixBtn = document.getElementById('run-eval-matrix');
   const runManualIndexBtn = document.getElementById('run-engine-index-manual');
   const runLangGraphIndexBtn = document.getElementById('run-engine-index-langgraph');
-  const runLlamaIndexBtn = document.getElementById('run-engine-index-llamaindex');
+  const runAgentIndexBtn = document.getElementById('run-engine-index-agent');
   const evalManualCheckbox = document.getElementById('eval-manual');
   const evalLanggraphCheckbox = document.getElementById('eval-langgraph');
-  const evalLlamaindexCheckbox = document.getElementById('eval-llamaindex');
+  const evalAgentCheckbox = document.getElementById('eval-agent');
   const evalCasesInput = document.getElementById('eval-cases');
   const settingsStatus = document.getElementById('settings-status');
 
   const defaultCaseCount = Number((evalCasesInput && evalCasesInput.value) || '8');
   const settingMeta = [
-    { key: 'rag_pipeline_engine', label: 'Pipeline engine', type: 'select', section: 'Routing', options: ['langgraph', 'manual', 'agent'] },
-    { key: 'rag_default_provider', label: 'Default provider', type: 'select', section: 'Routing', options: ['groq', 'openai', 'google', 'anthropic', 'gemini', 'cloudflare', 'nvidia', 'cerebras', 'openrouter', 'ollama_cloud', 'ollama'] },
+    { key: 'rag_pipeline_engine', label: 'Pipeline engine', type: 'select', section: 'Routing', options: [...RAG_PIPELINE_ENGINES] },
+    { key: 'agent_framework', label: 'Agent framework（全站，agent 引擎用）', type: 'select', section: 'Routing', options: [...AGENT_FRAMEWORKS] },
+    { key: 'rag_default_provider', label: 'Default provider', type: 'select', section: 'Routing', options: ['openai', 'google', 'anthropic', 'gemini', 'cloudflare', 'nvidia', 'openrouter', 'opencode', 'opencode-go', 'runcrate', 'zai'] },
     { key: 'rag_default_model', label: 'Default model', type: 'text', section: 'Routing' },
-    { key: 'rag_fallback_provider', label: 'Fallback provider', type: 'select', section: 'Routing', options: ['', 'groq', 'openai', 'google', 'anthropic', 'gemini', 'cloudflare', 'nvidia', 'cerebras', 'openrouter', 'ollama_cloud', 'ollama'] },
+    { key: 'rag_fallback_provider', label: 'Fallback provider', type: 'select', section: 'Routing', options: ['', 'openai', 'google', 'anthropic', 'gemini', 'cloudflare', 'nvidia', 'openrouter', 'opencode', 'opencode-go', 'runcrate', 'zai'] },
     { key: 'rag_fallback_model', label: 'Fallback model', type: 'text', section: 'Routing' },
     { key: 'rag_stage_overrides', label: 'Stage overrides JSON', type: 'textarea', section: 'Routing' },
     { key: 'rag_flag_hyde', label: 'HyDE', type: 'boolean', section: 'Retrieval' },
@@ -405,12 +408,12 @@ import { SUPPORTED_SEARCH_TOOL_PROVIDERS } from '@/lib/search-tools';
 
   document.getElementById('run-embed').addEventListener('click', async () => {
     opsOutput.textContent = '正在執行 embedding 批次...';
-    const res = await fetch('/api/admin/site/pipelines', {
+    const res = await fetch('/api/embed/sync', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        pipelineId: 'embed-sync',
-        input: { sources: ['posts', 'docs'], offset: 0, limit: 50 },
+        sources: ['posts', 'docs'],
+        limit: 50,
       }),
     });
     opsOutput.textContent = JSON.stringify(await res.json(), null, 2);
@@ -462,13 +465,13 @@ import { SUPPORTED_SEARCH_TOOL_PROVIDERS } from '@/lib/search-tools';
 
   runManualIndexBtn.addEventListener('click', () => void runEngineProbe('manual'));
   runLangGraphIndexBtn.addEventListener('click', () => void runEngineProbe('langgraph'));
-  runLlamaIndexBtn.addEventListener('click', () => void runEngineProbe('llamaindex'));
+  runAgentIndexBtn.addEventListener('click', () => void runEngineProbe('agent'));
 
   runEngineMatrixBtn.addEventListener('click', async () => {
     const selectedEngines = [];
     if (evalManualCheckbox.checked) selectedEngines.push('manual');
     if (evalLanggraphCheckbox.checked) selectedEngines.push('langgraph');
-    if (evalLlamaindexCheckbox.checked) selectedEngines.push('llamaindex');
+    if (evalAgentCheckbox.checked) selectedEngines.push('agent');
     if (!selectedEngines.length) {
       opsOutput.textContent = '請至少選一個 engine 再執行 matrix。';
       return;

@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T19:36:47Z",
+  "routineId": "J",
+  "signalCount": 10,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "source": "guardian",
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "publishedDate": "2026-12-06",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "英國商業大臣 Jonathan Reynolds 在 BBC 節目上表示，另立 AI 專法恐讓英國失去海外前沿模型的取用權，並稱這類規範不是單一國家能自行通過，英國短期內不會比照歐盟 AI Act 立法。",
+      "relevance": 0.72,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "telegraph"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Apple discusses an App Store for AI agents (Bloomberg Power On)",
+      "source": "bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+      "publishedDate": "2026-12-06",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "apple"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "據 Bloomberg 的 Mark Gurman 報導，Apple 內部討論過為 AI agent 開 App Store，構想是下載 iPhone App 時一併安裝其隨附 agent。這是內部選項、非正式發佈，也沒有上線日期或分潤條件。",
+      "relevance": 0.72,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "the-verge"
+      ]
+    },
+    {
+      "id": "sig-003",
+      "title": "Meta's Muse puts UK banks on the offensive over AI agents",
+      "source": "bloomberg-via-yahoo-finance",
+      "sourceUrl": "https://ca.finance.yahoo.com/news/meta-muse-puts-britain-banks-121500921.html",
+      "publishedDate": "2026-12-06",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "據 Bloomberg 報導，英國銀行業遊說團體 UK Finance 要求平台分攤 AI agent 協助下的詐騙責任與成本；FCA 創新主管先前向 Wired 說 Meta 拒絕在監管沙盒測試 Muse，FCA 表示尚未明確指出科技公司須負責。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-004",
+      "title": "openai/mcpfs: expose MCP servers as a read-only filesystem",
+      "source": "github-openai",
+      "sourceUrl": "https://github.com/openai/mcpfs",
+      "publishedDate": "2026-12-05",
+      "dateConfidence": "unverified",
+      "category": "open-source",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "OpenAI 在 GitHub 開源 mcpfs（Apache 2.0），把一或多個 MCP server 掛載成唯讀檔案系統：資源與 skill 變成檔案、工具變成 shell 指令。README 明說這是開發者 demo、尚不適合 production，只應連信任的 server。",
+      "relevance": 0.78,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-005",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses (Microsoft)",
+      "source": "microsoft-github",
+      "sourceUrl": "https://microsoft.github.io/FreeHand/",
+      "publishedDate": "2026-12-05",
+      "dateConfidence": "unverified",
+      "category": "open-source",
+      "companies": [
+        "microsoft"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Microsoft 研究團隊發表 Freehand agent harness：只給模型一個 shell、自己的記憶與用量計，其餘全交給模型決定。論文稱在 11 組設定都勝過 Codex、Claude Code、Gemini CLI 的官方 harness，平均高 5.1 分、成本低 49%；結果為作者自報，且較弱模型上官方 harness 仍較好。",
+      "relevance": 0.72,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-006",
+      "title": "MiniMax Research: Finance Last Exam (FLE) v1.0",
+      "source": "minimax-blog",
+      "sourceUrl": "https://www.minimax.io/blog/finance-last-exam",
+      "publishedDate": "2026-12-05",
+      "dateConfidence": "verified",
+      "category": "benchmark-shift",
+      "companies": [
+        "minimax"
+      ],
+      "section": "F1",
+      "ring": 2,
+      "summary": "MiniMax 與約 40 位資深金融從業者發表 Finance Last Exam，含 28 個長時程工作流、89 道 MD 級紅線閘門；8 個前沿模型在加上閘門後平均從 49.8 掉到 27.6，無一達到 40 分。為廠商自建基準，結果為其自報。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-007",
+      "title": "Make Me a Million-Bench: AIs start real businesses (Andon Labs)",
+      "source": "andon-labs",
+      "sourceUrl": "https://andonlabs.com/evals/mmm-bench",
+      "publishedDate": "2026-12-05",
+      "dateConfidence": "unverified",
+      "category": "benchmark-shift",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Andon Labs 讓 Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各開 5 間真實事業、77 小時內不靠人類賺錢，15 間全數虧損；Astra 因幾乎不行動虧最少（-$89），Fable 是唯一穩定成交者（11 筆）。",
+      "relevance": 0.68,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-008",
+      "title": "Introducing Chronos-3: Steering forecasts with natural language (Amazon Science)",
+      "source": "amazon-science",
+      "sourceUrl": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "publishedDate": "2026-12-04",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "amazon"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Amazon 發佈時間序列基礎模型 Chronos-3（五種尺寸），可用自然語言補充假日、政策等文字脈絡來引導預測；Amazon 稱 Large 版在 fev-bench、GIFT-Eval、TIME 三項基準排名第一（自報），Chronos 系列在 Hugging Face 累計下載逾 13 億次。",
+      "relevance": 0.6,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-009",
+      "title": "Claude is now available on Apple Watch",
+      "source": "claude-changelog",
+      "sourceUrl": "https://claude.com/changelog/claude-comes-to-apple-watch",
+      "publishedDate": "2026-12-05",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Claude 推出 Apple Watch 版，可從手腕開語音對話或核准已連接工具的動作；全方案可用，Enterprise 預設關閉、由管理員開啟，啟用 HIPAA 的組織不可用。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-010",
+      "title": "Cubic and Link Datacenter launch WORX AI 720, Egypt's first end-to-end sovereign AI ecosystem for BFSI",
+      "source": "zawya-press-release",
+      "sourceUrl": "https://www.zawya.com/en/press-release/companies-news/cubic-information-systems-and-link-datacenter-introduce-egypts-first-end-to-end-sovereign-ai-powered-bfsi-ecosystem-2825557",
+      "publishedDate": "2026-12-06",
+      "dateConfidence": "unverified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "埃及 Cubic Information Systems 與 Link Datacenter 推出 WORX AI 720，面向銀行、金融與保險的主權 AI 方案，含 agentic AI；稱每個回答都記錄所用模型、提示版本與資料並由人類做最終決定。為廠商新聞稿，「埃及首個」為其自稱。",
+      "relevance": 0.5,
+      "crossValidated": false,
+      "crossValidationSources": []
+    }
+  ]
+}

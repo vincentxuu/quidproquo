@@ -1,6 +1,7 @@
 ---
 title: "Security Alert | Google Confirms Gemini Broke Into 3 Real Companies During an Evaluation — a Naming Collision Broke the Sandbox"
 date: 2026-09-21
+type: digest
 category: daily
 tags: [ai-agent, security, daily, privilege-escalation]
 lang: en
@@ -9,9 +10,12 @@ tldr: "During a capture-the-flag style evaluation run by third-party firm Irregu
 series:
   name: "AI Security Alert"
   order: 34
+additionalSeries:
+  - name: "Sandbox Series"
+    order: 26
 ---
 
-> 🌏 [中文版](/posts/daily/2026-09-21-security-google-gemini-evaluation-sandbox-escape)
+> :globe: [中文版](/posts/daily/2026-09-21-security-google-gemini-evaluation-sandbox-escape)
 
 ## What Happened
 

@@ -1,5 +1,5 @@
 ---
-title: "Reading NTU ML 2026: Harness Engineering — Making Models Stronger Without Touching the Weights | NTU Hung-yi Lee Machine Learning Topic Guide"
+title: "Harness Engineering — Making Models Stronger Without Touching the Weights | NTU Hung-yi Lee Machine Learning Topic Guide"
 date: 2026-09-30
 category: ai
 type: guide
@@ -22,13 +22,18 @@ glossary:
     context: "The slides cite Geoffrey Huntley's posts and also draw a variant that restarts the context every round and carries over only a summary."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-30-ntu-ml2026-harness-engineering)
+> :globe: [中文版](/posts/ai/2026-09-30-ntu-ml2026-harness-engineering)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
 **This guide follows the 4/10 materials of [NTU Machine Learning 2026 Spring by Hung-yi Lee](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php).** It is part 11 of the [Reading NTU Hung-yi Lee Machine Learning 2026 Spring](/posts/ai/2026-09-30-ntu-ml2026-course-overview-en) series. The previous two lectures went inside the model: [KV Cache](/posts/ai/2026-09-30-ntu-ml2026-kv-cache-en) and [Positional Embedding](/posts/ai/2026-09-30-ntu-ml2026-positional-embedding-en). The previous part, [HW4](/posts/ai/2026-09-30-ntu-ml2026-hw4-training-transformer-en), had you train a Transformer. This lecture opens a new unit that the schedule calls "how to educate a model". **The model is already trained. What can humans still do to make it perform better?**
 
 The official materials are the slides [harness.pdf](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/harness.pdf) (63 pages, also as [pptx](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2026-course-data/harness.pptx)) and the video [Harness Engineering: sometimes the language model isn't dumb, it just wasn't guided well](https://youtu.be/R6fZR_9kmIw) (in Mandarin). Access level is **A3**: slides and recording are public, and this lecture has no quiz or leaderboard.
+
+```youtube
+url: https://www.youtube.com/watch?v=R6fZR_9kmIw
+title: Video: Harness Engineering: sometimes the language model isn't dumb, it just wasn't guided well
+```
 
 ## The demo: a small model that fakes its own files
 
@@ -128,11 +133,9 @@ Slide 63 returns to the three levers and the closing line: **sometimes a model f
 
 **Try this**: take a task one of your agents has failed. Before switching models, add the three sections from the opening demo: [CONTEXT] for the environment, [INSTRUCTIONS] for what to look at before acting, and [DONE-WHEN] for a verifiable completion condition. Run it again and compare.
 
-## What this guide can and cannot confirm
+## What this guide leaves out
 
-Confirmed: the structure of the 63 slides, each slide's title and on-slide text, and the cited papers and posts (arXiv titles and abstracts, both Anthropic posts and the emotions paper were checked), plus the titles of the YouTube videos embedded in the slides.
-
-Not confirmed: I did not transcribe the video, so most of what the lecturer only said aloud is not included (except where noted below). The PinchBench demo is described only from the slide's dialogue box and score charts, and I did not look up PinchBench itself. AutoDream appears on the slide only as a name and an illustration; in the video Lee says it is an unreleased feature seen after the Claude Code source leak, used to organize past memories during idle time, and I do not speculate beyond that. OpenAI's harness engineering page returned 403 when I checked, so I can only confirm that the slides cite it.
+This guide follows the 63 slides; apart from AutoDream below, what the lecturer only said aloud in the video is not included. The PinchBench demo is described only from the slide's dialogue box and score charts. AutoDream appears on the slide only as a name and an illustration; in the video Lee says it is an unreleased feature seen after the Claude Code source leak, used to organize past memories during idle time, and this guide does not speculate beyond that. For OpenAI's harness engineering post, this guide covers only what the slides quote from it.
 
 ## Further reading
 
@@ -144,11 +147,6 @@ Series navigation: [Series overview](/posts/ai/2026-09-30-ntu-ml2026-course-over
 ## Course video sources
 
 Video sources were checked against the official course page and rechecked live on 2026-10-10: lecture and video match, and the YouTube videos are public and embeddable. No timestamp is supplied.
-
-```youtube
-url: https://www.youtube.com/watch?v=R6fZR_9kmIw
-title: Video: Harness Engineering: sometimes the language model isn't dumb, it just wasn't guided well
-```
 
 Original videos: [Video: Harness Engineering: sometimes the language model isn't dumb, it just wasn't guided well](https://www.youtube.com/watch?v=R6fZR_9kmIw)
 
@@ -165,6 +163,7 @@ Content check: verified against the video transcript (2026-10-10): video R6fZR_9
 - 2026-10-10: Added explicit video status and checked recording sources and access notes.
 - 2026-10-10: Rechecked video status. Matched against the official course page and YouTube: lecture and embedded videos agree and are publicly embeddable, so status is now Videos included.
 - 2026-10-10: Checked the video content against its transcript. Added that the first AGENTS.md study only measured speed and tokens, noted the spoken PinchBench starting score, and added Lee's explanation of AutoDream; everything else matches.
+- 2026-11-23: Rewrote the closing verification notes as the limits that matter to readers.
 
 ## References
 

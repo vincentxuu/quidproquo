@@ -13,7 +13,7 @@ description: "CMU 11-768 AI Agents（Fall 2026）系列導讀：課程定位、�
 draft: false
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-29-cmu-11768-course-overview-en)
+> :globe: [English version](/posts/ai/2026-09-29-cmu-11768-course-overview-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -22,6 +22,11 @@ draft: false
 官網一句話定義這門課研究的對象：用大型語言模型去感知、推理、規劃、並在多步驟中行動的系統。它跟一般「教你用框架搭 agent」的課不一樣的地方在於，它要你**自己訓練 agent**。第一講 Neubig 講得很直接：做一個 agent 不難，難的是讓它真的做得好，而會把 agent 訓練好的人很少，他們希望修完這門課的人都在那一小群裡。
 
 這篇是整個導讀系列的入口：先講課程形式和門檻，再把 23 講課表、三份作業和專題攤開，最後是這個系列的 27 篇怎麼排、現在寫到哪裡。
+
+```youtube
+url: https://www.youtube.com/watch?v=UwfjzyLnvMg
+title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
+```
 
 ## 課程形式：先修會被嚴格執行
 
@@ -145,11 +150,6 @@ Lecture highlights 是每講結束後 24 小時內，交一則你自己寫的心
 ## 課程影片來源
 
 已核對 CMU 11-768 Fall 2026 第 1 講的公開錄影；影片由課程教師 Graham Neubig 的頻道發布，影片標題與說明對應本課程。本篇是課程總覽，以下為第 1 講介紹影片。
-
-```youtube
-url: https://www.youtube.com/watch?v=UwfjzyLnvMg
-title: CMU AI Agents 2026: 1. What are Agents and How Do They Work?
-```
 
 原始影片：[CMU AI Agents 2026: 1. What are Agents and How Do They Work?](https://www.youtube.com/watch?v=UwfjzyLnvMg)
 

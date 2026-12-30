@@ -22,13 +22,18 @@ series:
   order: 21
 ---
 
-> 🌏 [English version](/posts/tech/2026-08-30-mit-67960-l16-conditional-generative-en)
+> :globe: [English version](/posts/tech/2026-08-30-mit-67960-l16-conditional-generative-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
 > **教材版本**：基於 **MIT 6.7960 Fall 2024 OCW**（對應 OCW Lec 16）。影片、投影片、作業全公開於 [MIT OCW](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/)。本講由 **Phillip Isola** 授課。
 
 ---
+
+```youtube
+url: https://www.youtube.com/watch?v=zaMcHuJwe1w
+title: MIT 6.7960 Fall 2024 — Lec 16. Generative Models: Conditional Models
+```
 
 ## 從「生成」到「條件生成」
 
@@ -112,11 +117,6 @@ x_{t−1} ← x_t − γ · ∇_{x_t} log p(y | x_t) + 噪聲
 
 ## 課程影片來源
 2026-10-10 已即時回 MIT OCW Fall 2024 官方錄影列表核對講次，影片公開且允許嵌入；講次與主題以 OCW 的標示為準。
-
-```youtube
-url: https://www.youtube.com/watch?v=zaMcHuJwe1w
-title: MIT 6.7960 Fall 2024 — Lec 16. Generative Models: Conditional Models
-```
 
 原始影片：[MIT 6.7960 Fall 2024 — Lec 16. Generative Models: Conditional Models](https://www.youtube.com/watch?v=zaMcHuJwe1w)
 

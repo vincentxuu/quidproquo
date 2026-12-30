@@ -1,6 +1,7 @@
 ---
 title: "AI Agent GitHub Digest — 2026-09-20"
 date: 2026-09-20
+type: digest
 category: daily
 tags: [ai-agent, github, open-source, daily, agent-harness, mcp-server, agent-memory]
 lang: en
@@ -11,13 +12,15 @@ series:
   order: 36
 ---
 
+> :globe: [中文版](/posts/daily/2026-09-20-ai-agent-github-digest)
+
 ## Today's Highlights
 
 Today's trending repos split into two directions. One arms the agent itself: affaan-m/ECC optimizes harness performance, Graphify-Labs/graphify turns a codebase into a knowledge graph, and tinyhumansai/openhuman makes "get to know you first" its memory layer's core pitch. The other pushes the agent's reach into places it couldn't go before: cactus-compute/needle squeezes a tool-calling model into 8-29MB for phones and robots, and IvanMurzak/Godot-MCP lets agents drive a game engine's editor directly. Rather than "one more framework," this looks like the agent ecosystem expanding deeper and wider at the same time.
 
 ## Trending Repos
 
-### affaan-m/ECC ⭐ 262,767
+### affaan-m/ECC ★ 262,767
 
 [GitHub](https://github.com/affaan-m/ECC)　·　JavaScript　·　MIT
 
@@ -28,7 +31,7 @@ Today's trending repos split into two directions. One arms the agent itself: aff
 
 ---
 
-### cactus-compute/needle ⭐ 11,533
+### cactus-compute/needle ★ 11,533
 
 [GitHub](https://github.com/cactus-compute/needle)　·　Python　·　Apache-2.0
 
@@ -39,7 +42,7 @@ Today's trending repos split into two directions. One arms the agent itself: aff
 
 ---
 
-### Graphify-Labs/graphify ⭐ 119,589
+### Graphify-Labs/graphify ★ 119,589
 
 [GitHub](https://github.com/Graphify-Labs/graphify)　·　Python　·　Apache-2.0
 
@@ -50,7 +53,7 @@ Today's trending repos split into two directions. One arms the agent itself: aff
 
 ---
 
-### tinyhumansai/openhuman ⭐ 39,887
+### tinyhumansai/openhuman ★ 39,887
 
 [GitHub](https://github.com/tinyhumansai/openhuman)　·　Rust　·　GPL-3.0
 
@@ -61,7 +64,7 @@ Today's trending repos split into two directions. One arms the agent itself: aff
 
 ---
 
-### IvanMurzak/Godot-MCP ⭐ 247
+### IvanMurzak/Godot-MCP ★ 247
 
 [GitHub](https://github.com/IvanMurzak/Godot-MCP)　·　C#　·　Apache-2.0
 

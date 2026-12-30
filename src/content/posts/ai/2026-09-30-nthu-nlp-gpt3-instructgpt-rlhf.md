@@ -1,5 +1,5 @@
 ---
-title: "清大高宏宇 NLP 導讀：GPT-3、InstructGPT 與 RLHF——會接話的模型怎麼變成聽話的助理｜清大高宏宇 自然語言處理 主題單元"
+title: "GPT-3、InstructGPT 與 RLHF——會接話的模型怎麼變成聽話的助理｜清大高宏宇 自然語言處理 主題單元"
 date: 2026-09-30
 category: ai
 type: guide
@@ -29,7 +29,7 @@ glossary:
     context: "投影片把它列為 Llama-2 和 InstructGPT 的差異之一，用來加速推論。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-gpt3-instructgpt-rlhf-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-gpt3-instructgpt-rlhf-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -42,6 +42,16 @@ glossary:
 這篇回答一個問題：**會接話的 GPT-3，怎麼變成聽得懂指令的助理？**
 
 投影片的目錄只有五項：從 GPT-1 到 GPT-3 的回顧、Sparse Transformer、InstructGPT、RLHF，以及 Meta 的 Llama 和 Llama-2。
+
+```youtube
+url: https://www.youtube.com/watch?v=w-M9plRRVQc
+title: Week 8 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=h-m9wVSx0_s
+title: Week 8 Thu.
+```
 
 ## 從 GPT-1 到 GPT-3：架構只改了幾個地方
 
@@ -203,16 +213,6 @@ y_c 是被選中的回答，y_r 是被拒絕的回答，m(r) 依標註的好壞�
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=w-M9plRRVQc
-title: Week 8 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=h-m9wVSx0_s
-title: Week 8 Thu.
-```
 
 原始影片：[Week 8 Tue.](https://www.youtube.com/watch?v=w-M9plRRVQc)、[Week 8 Thu.](https://www.youtube.com/watch?v=h-m9wVSx0_s)
 

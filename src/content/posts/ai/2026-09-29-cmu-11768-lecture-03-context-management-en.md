@@ -30,7 +30,7 @@ glossary:
     context: "The last piece of the harness layer here, and what Assignment 1 Part 2 asks you to implement."
 ---
 
-> 🌏 [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-03-context-management)
+> :globe: [中文版](/posts/ai/2026-09-29-cmu-11768-lecture-03-context-management)
 
 **Video status: Videos included.** [Source details](#course-video-sources)
 
@@ -39,6 +39,11 @@ Lecture 3 of [CMU 11-768 AI Agents](https://www.cmu-agents.com/) (Sep 1; [slides
 The problem is easy to state: every tool call from [last lecture](/posts/ai/2026-09-29-cmu-11768-lecture-02-tool-use-en) grows the history, and the next call sends the whole history to the model again. The lecture asks two questions: can the model **use** input this long (capacity), and can the system **afford** it (efficiency)?
 
 **How to read this post**: the lecture has two layers. The model layer covers attention architectures, position encoding, and training data — the concern of people who build models. The harness layer covers prompt caching and compaction — what anyone writing an agent deals with every day. If you build agents but don't train models, you can skip ahead to "The harness layer." Every model-layer section opens with the intuition and tucks formulas into collapsible blocks. For background on attention and inference, the site's [CS336 Lecture 4: Attention and MoE](/posts/ai/2026-08-22-cs336-attention-moe-en) and [CS336 Lecture 10: Inference](/posts/ai/2026-08-22-cs336-inference-en) are good prerequisites.
+
+```youtube
+url: https://www.youtube.com/watch?v=AiwCCvFW1uE
+title: CMU AI Agents 2026: 3. Long Context Modeling for Agents
+```
 
 ## Why agent context grows so fast
 
@@ -77,7 +82,7 @@ Neubig pointed to OpenRouter: for the same model, output speed ranges from about
 
 ---
 
-# The model layer: fitting a million tokens
+## The model layer: fitting a million tokens
 
 ## Intuition: cap the comparisons per step
 
@@ -309,7 +314,7 @@ Neubig shared a team tension: modeling people say "I want Kimi Delta Attention,"
 
 ---
 
-# The harness layer: what agent builders manage every day
+## The harness layer: what agent builders manage every day
 
 ## Prompt caching: same prefix, no recompute
 
@@ -454,16 +459,11 @@ The schedule lists no required reading for this lecture, only a long reference l
 - [CS336 Lecture 4: attention variants and MoE](/posts/ai/2026-08-22-cs336-attention-moe-en): prerequisite for this post's model layer
 - [CS336 Lecture 10: inference is about reading less weight and KV cache](/posts/ai/2026-08-22-cs336-inference-en): prefill/decode and the KV cache from a systems view
 - [Context Engineering: Why Your AI Agent's Problem Is Information, Not the Model](/posts/ai/2026-03-24-context-engineering-guide-en): practical notes for the harness layer
-- [Reading Stanford CS329Z Week 4: ReAct and MemGPT](/posts/ai/2026-09-10-stanford-cs329z-week4-react-memory-en): another take on MemGPT's external memory
+- [Reading Stanford CS329Z Lecture 6: ReAct](/posts/ai/2026-09-10-stanford-cs329z-lecture-06-design-patterns-en) and [Lecture 7: MemGPT](/posts/ai/2026-09-10-stanford-cs329z-lecture-07-memory-en): another take on MemGPT's external memory
 
 ## Course video sources
 
 Verified public recording for CMU 11-768 Fall 2026 lecture 3, published on course instructor Graham Neubig’s channel; its title and description identify this course.
-
-```youtube
-url: https://www.youtube.com/watch?v=AiwCCvFW1uE
-title: CMU AI Agents 2026: 3. Long Context Modeling for Agents
-```
 
 Original videos: [CMU AI Agents 2026: 3. Long Context Modeling for Agents](https://www.youtube.com/watch?v=AiwCCvFW1uE)
 

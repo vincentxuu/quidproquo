@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-09",
+  "signals": 42,
+  "referenceItems": 510,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "opentrends",
+        "the-neuron",
+        "tldr-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://www.producthunt.com/products/human-required?utm_source=theneuron"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-decoder",
+        "the-ai-daily-in"
+      ],
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-neuron",
+        "the-decoder"
+      ],
+      "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-wants-your-ai-setup-to-travel"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "the-ai-daily-in"
+      ],
+      "title": "Rocket Learning",
+      "url": "https://fellowship.sites.openaifoundation.org/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    },
+    {
+      "feeds": [
+        "juya",
+        "tldr-ai"
+      ],
+      "title": "蚂蚁数科发布并开源 LingDT-Decision-Fast-1.0",
+      "url": "https://mp.weixin.qq.com/s/kOi9hOz-WiZU2Lm5LRhrvQ"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "Claude Fable 5.2 辅助发现矮行星候选体 TESS TNO-2",
+      "url": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "相关链接： https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "url": "http://deepmind.google/models/nano-banana/nano-banana-3"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "Google Labs 为 Pomelli 新增 3 种视频格式",
+      "url": "https://labs.google/pomelli"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-ai-daily-in"
+      ],
+      "title": "Google 推出 5-Day AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "美国国家安全局据报考虑广泛限制 AI 企业借助 AI 开展密码学研究",
+      "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06"
+    },
+    {
+      "feeds": [
+        "itmedia-aiplus",
+        "the-neuron"
+      ],
+      "title": "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=microsoft-wants-ai-limits-in-law"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "the-ai-daily-in"
+      ],
+      "title": "Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee (Reuters)",
+      "url": "https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "tldr-ai"
+      ],
+      "title": "AI capabilities in \"unverifiable\" fuzzy domains like social judgment are progressing rapidly, although hard-to-verify tasks may still bottleneck AI progress (Benjamin Todd)",
+      "url": "https://benjamintodd.org/p/verifiable-tasks"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-ai-daily-in"
+      ],
+      "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
+      "url": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-neuron"
+      ],
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=microsoft-wants-ai-limits-in-law"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-neuron"
+      ],
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=microsoft-wants-ai-limits-in-law"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "the-neuron"
+      ],
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=microsoft-wants-ai-limits-in-law"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "drew new scrutiny",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-wants-your-ai-setup-to-travel"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "asked courts to dismiss",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-wants-your-ai-setup-to-travel"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "proposed an AI pause",
+      "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-wants-your-ai-setup-to-travel"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "prompting guide",
+      "url": "https://www-cdn.anthropic.com/62df988c101af71291b06843b63d39bbd600bed8.pdf?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=deepmind-turned-28-000-papers-into-code"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "A new study estimated that 3.22% of 2026 state supreme court opinions show signs of AI-assisted writing, the highest of any court level studied.",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=deepmind-turned-28-000-papers-into-code"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "train 10,000 engineers",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=openai-foundation-funds-nonprofit-ai-jobs"
+    }
+  ],
+  "noHits": [
+    "sig-014",
+    "sig-015",
+    "sig-019",
+    "sig-022",
+    "sig-026",
+    "sig-029",
+    "sig-032",
+    "sig-036",
+    "sig-037",
+    "sig-040",
+    "sig-041",
+    "sig-042"
+  ],
+  "regionItems": {
+    "china": 91,
+    "taiwan": 30,
+    "japan": 23,
+    "us": 184,
+    "global": 29,
+    "europe": 58,
+    "middle-east": 17,
+    "korea": 9,
+    "india": 69
+  },
+  "regionMatchedItems": {
+    "china": 14,
+    "taiwan": 1,
+    "us": 42,
+    "global": 5,
+    "europe": 2,
+    "middle-east": 1,
+    "india": 8
+  },
+  "regionCoveredSignals": {
+    "china": 12,
+    "global": 4,
+    "us": 25,
+    "europe": 1,
+    "taiwan": 1,
+    "india": 6,
+    "middle-east": 1
+  }
+}

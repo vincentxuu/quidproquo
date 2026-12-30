@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-19",
+  "checkedAt": "2026-12-18T19:38:27.683Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Google introduces Gemini Helium: $1.50/$7.50 per 1M tokens, 1M context, rolling out in API, AI Studio and Gemini app",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-19（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video in ChatGPT and the API",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-18（time）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Mistral 5 Nano and Flash: open-weight models claim 2 of top 5 open spots on Artificial Analysis index",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "publishedDate": "2026-12-17",
+      "status": "ok",
+      "detail": "2026-12-17（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Morgan Stanley works with Claude: reconciliation agent in production, Opus 5.5 agents across fund administration",
+      "sourceUrl": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-18（json-ld）"
+    },
+    {
+      "id": "sig-005",
+      "title": "JPMorgan rolls out 25+ specialised AI agents to nearly 11,000 wealth advisors",
+      "sourceUrl": "https://cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "publishedDate": "2026-12-17",
+      "status": "ok",
+      "detail": "2026-12-17（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "ServiceNow patches critical unauthenticated sandbox escape in AI Platform (CVE-2026-138442, CVSS 9.3)",
+      "sourceUrl": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+      "publishedDate": "2026-12-17",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-007",
+      "title": "Box and Anthropic expand partnership: Box plugin for Claude adds MCP file uploads and industry skills",
+      "sourceUrl": "https://blog.box.com/box-and-anthropic-expand-partnership-power-secure-agentic-work-across-enterprise-content",
+      "publishedDate": "2026-12-17",
+      "status": "ok",
+      "detail": "2026-12-18（json-ld）"
+    },
+    {
+      "id": "sig-008",
+      "title": "Microsoft Agent Framework python-1.29.0: loop budgets and signals, ag-ui and Claude package breaking changes",
+      "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0",
+      "publishedDate": "2026-12-18",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-009",
+      "title": "Ellipsis Health raises $70M Series B led by CVS Health Ventures and Salesforce for Sage AI care manager",
+      "sourceUrl": "https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care",
+      "publishedDate": "2026-12-17",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-010",
+      "title": "South Korea to pilot AI-agent shopping and payment services and open an 'AI Agent Open Lab' in 2027",
+      "sourceUrl": "https://yna.co.kr/view/AKR20261218058500017",
+      "publishedDate": "2026-12-18",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-011",
+      "title": "India to summon Meta over WhatsApp ban on rival general-purpose AI assistants after Muse launch",
+      "sourceUrl": "https://hindustantimes.com/business/govt-to-summon-meta-over-whatsapp-restrictions-on-rival-ai-assistants-amid-muse-launch-101797610359409.html",
+      "publishedDate": "2026-12-18",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-012",
+      "title": "Schumer: AI guardrails will be top priority for new Democratic-controlled Congress",
+      "sourceUrl": "https://channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146",
+      "publishedDate": "2026-12-18",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-013",
+      "title": "LINE Thailand plans AI agent service by mid-2027 inside group chats, eyes 1-2 acquisitions",
+      "sourceUrl": "https://bangkokpost.com/business/general/3374375/line-to-introduce-ai-agents-revive-startup-investment",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-18（json-ld）"
+    },
+    {
+      "id": "sig-014",
+      "title": "Anthropic launches Claude Conjectures: open catalog of biology hypotheses found by Claude, up to $100M in grants, VIA-align open-sourced",
+      "sourceUrl": "https://www.anthropic.com/conjectures",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-17（time）"
+    },
+    {
+      "id": "sig-015",
+      "title": "Thinking Machines Lab releases Inkling Interaction, a full-duplex real-time voice, video and screen model",
+      "sourceUrl": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-17（meta:datepublished）"
+    },
+    {
+      "id": "sig-016",
+      "title": "Google to require permission for AI agents and autonomous browsers on its ad platforms from January 2027 (The Decoder)",
+      "sourceUrl": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
+      "publishedDate": "2026-12-18",
+      "status": "ok",
+      "detail": "2026-12-18（json-ld）"
+    }
+  ]
+}

@@ -21,7 +21,7 @@ glossary:
     context: "GPT-2 notebook 手動把 padding 位置的標籤換成 −100；T5 由 DataCollatorForSeq2Seq 代勞。"
 ---
 
-> 🌏 [English version](/posts/ai/2026-09-30-nthu-nlp-gpt2-t5-summarization-en)
+> :globe: [English version](/posts/ai/2026-09-30-nthu-nlp-gpt2-t5-summarization-en)
 
 **影片狀態：已附影片。** [影片來源與說明](#課程影片來源)
 
@@ -36,6 +36,16 @@ glossary:
 [2025 課表](https://github.com/IKMLab/NTHU_Natural_Language_Processing/blob/main/2025/README.md)把這份投影片和 PEFT 投影片一起掛在 W9 列，兩支錄影沒標哪支是助教課。我的確認方式：Week 9 Tue. 在第 10、40、75 分鐘的畫面分別是這份投影片的第 9、26、50 頁，所以這一支是助教課。[Week 9 Thu.](https://www.youtube.com/live/zWMHxXc0QvA) 的字幕開頭教授說「這部分的投影片是本來排定在第九週上的這個 PEFT」，是[下下篇](/posts/ai/2026-09-30-nthu-nlp-peft)的內容。W9 列 Topics 欄寫的「BERT and its Family」是課綱模板，不引用。
 
 這份助教課和 [HF BERT 助教課](/posts/ai/2026-09-30-nthu-nlp-huggingface-bert-hw3)一樣是 2024 年版，沒有對應的作業，定位是參考實作。
+
+```youtube
+url: https://www.youtube.com/watch?v=zgjO_t5eu_E
+title: Week 9 Tue.
+```
+
+```youtube
+url: https://www.youtube.com/watch?v=zWMHxXc0QvA
+title: Week 9 Thu.
+```
 
 ## 一個任務、兩種架構
 
@@ -156,16 +166,6 @@ labels = torch.where(
 ## 課程影片來源
 
 影片來源已對照官方課程頁，並於 2026-10-10 即時查核：講次與影片一致，YouTube 公開且可嵌入。不提供時間跳轉。
-
-```youtube
-url: https://www.youtube.com/watch?v=zgjO_t5eu_E
-title: Week 9 Tue.
-```
-
-```youtube
-url: https://www.youtube.com/watch?v=zWMHxXc0QvA
-title: Week 9 Thu.
-```
 
 原始影片：[Week 9 Tue.](https://www.youtube.com/watch?v=zgjO_t5eu_E)、[Week 9 Thu.](https://www.youtube.com/watch?v=zWMHxXc0QvA)
 
