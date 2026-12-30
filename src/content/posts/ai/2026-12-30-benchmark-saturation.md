@@ -183,7 +183,7 @@ GPQA Diamond 的數字特別有警示性：74 個模型都在報它，採用度�
 
 判準：能說出「要看頂端模型能否被統計區分」以及「要看天花板或雜訊上限在哪裡」，而不是只看 50% 這個數字，就算過關。若還覺得過半就快沒用了，回頭看開頭四象限圖裡飽和與黃金期的分界。
 
-下一篇〈量到的是不是你想量的〉繼續拆失真機制。就算考卷沒污染、沒飽和、題數夠大，一個名叫「推理」的考卷，量到的真的是推理，還是只量到模型會不會照格式填空？
+下一篇[〈量到的是不是你想量的〉](/posts/ai/2026-12-30-benchmark-construct-validity)繼續拆失真機制。就算考卷沒污染、沒飽和、題數夠大，一個名叫「推理」的考卷，量到的真的是推理，還是只量到模型會不會照格式填空？
 
 ## 參考資料
 
@@ -194,3 +194,7 @@ GPQA Diamond 的數字特別有警示性：74 個模型都在報它，採用度�
 - [ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems（Chollet et al., 2025）](https://arxiv.org/abs/2505.11831)：2025-05 半私有集基線 3.0% 基準
 - [Why SWE-bench Verified no longer measures frontier coding capabilities（OpenAI, 2026-02）](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/)：74.9%→80.9% 平台期與 138 題審查中 59.4% 測試瑕疵案例
 - 站內：[污染：考題被看過了](/posts/ai/2026-12-30-benchmark-data-contamination)、[一個分數的誤差有多大](/posts/ai/2026-12-30-benchmark-score-error-bars)、[認識 benchmark 總覽](/posts/ai/2026-11-24-understanding-benchmarks-overview)
+
+## 更新紀錄
+
+- 2026-12-30：第 5 篇〈量到的是不是你想量的〉上線，文末補上連結。

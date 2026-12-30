@@ -183,7 +183,7 @@ Answer: Not yet. Passing 50% does not mean saturation. Check both conditions: wh
 
 Criterion: naming both statistical separation among top models and proximity to the ceiling (or error floor), rather than judging by the 50% number alone, is enough. If passing 50% still sounded close to saturated, revisit the four-quadrant diagram separating prime benchmarks, stagnation, and saturation.
 
-Next, Part 5, "Measuring what you mean to measure," examines construct validity: even with no contamination, no saturation, and plenty of items, how do you know a benchmark named "reasoning" is not mostly grading answer formatting?
+Next, Part 5, [Measuring What You Mean to Measure](/posts/ai/2026-12-30-benchmark-construct-validity-en), examines construct validity: even with no contamination, no saturation, and plenty of items, how do you know a benchmark named "reasoning" is not mostly grading answer formatting?
 
 ## References
 
@@ -194,3 +194,7 @@ Next, Part 5, "Measuring what you mean to measure," examines construct validity:
 - [ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems (Chollet et al., 2025)](https://arxiv.org/abs/2505.11831)
 - [Why SWE-bench Verified no longer measures frontier coding capabilities (OpenAI, 2026-02)](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/)
 - On this site: [Contamination: How Models See the Exam](/posts/ai/2026-12-30-benchmark-data-contamination-en), [How Big Is the Error on a Benchmark Score?](/posts/ai/2026-12-30-benchmark-score-error-bars-en), [Understanding AI Benchmarks overview](/posts/ai/2026-11-24-understanding-benchmarks-overview-en)
+
+## Update Log
+
+- 2026-12-30: Part 5 (Measuring What You Mean to Measure) is published; added link at the end.
