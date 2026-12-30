@@ -213,7 +213,7 @@ Answer: an agent. GAIA's questions require browsing the web, reading files, and 
 
 Criterion: answering "agent" with the reason "it needs tools and multi-step interaction" is enough. If your reason was "it is graded by matching, so it measures a model", go back to the section on whether the thing under test is a model or a model plus scaffold: the grading method and the subject under test are two independent components.
 
-Next, part 2, "How large is the error on one score?", picks up from here: with all the components in order, does a 3-point gap on an 89-task benchmark mean anything?
+Next, part 2, [How Big Is the Error on a Benchmark Score?](/posts/ai/2026-12-30-benchmark-score-error-bars-en), picks up from here: with all the components in order, does a 3-point gap on an 89-task benchmark mean anything?
 
 ## References
 
@@ -228,4 +228,8 @@ Next, part 2, "How large is the error on one score?", picks up from here: with a
 - [Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825) (ABC, NeurIPS 2025)
 - [Are We Done with MMLU?](https://arxiv.org/abs/2406.04127) (MMLU-Redux)
 - [GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)
-- On this site: [Understanding AI Benchmarks overview](/posts/ai/2026-11-24-understanding-benchmarks-overview-en), [CS329Z Lecture 10: Terminal-Bench](/posts/ai/2026-09-10-stanford-cs329z-lecture-10-terminal-bench-en), [How to Read a Model's Report Card](/posts/ai/2026-08-26-understanding-ai-models-evaluation-en)
+- On this site: [Understanding AI Benchmarks overview](/posts/ai/2026-11-24-understanding-benchmarks-overview-en), [How Big Is the Error on a Benchmark Score?](/posts/ai/2026-12-30-benchmark-score-error-bars-en), [CS329Z Lecture 10: Terminal-Bench](/posts/ai/2026-09-10-stanford-cs329z-lecture-10-terminal-bench-en), [How to Read a Model's Report Card](/posts/ai/2026-08-26-understanding-ai-models-evaluation-en)
+
+## Changelog
+
+- 2026-12-30: Added link to Part 2, "How Big Is the Error on a Benchmark Score?".

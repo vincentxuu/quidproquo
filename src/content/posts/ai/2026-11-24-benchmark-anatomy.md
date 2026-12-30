@@ -213,7 +213,7 @@ Anthropic 的文章從另一個方向說同一件事：對前沿模型來說，�
 
 判準：答出「agent」並說明理由在「需要工具、多步互動」即可。如果你的理由是「因為它用比對評分，所以量的是模型」，回頭看「受測的是模型，還是模型加 scaffold」那節：評分方式和受測對象是兩個獨立的零件。
 
-下一篇〈一個分數的誤差有多大〉從這裡往下走：零件都對了，一個 89 題的 benchmark 上差 3 分，算不算真的有差。
+下一篇[〈一個分數的誤差有多大〉](/posts/ai/2026-12-30-benchmark-score-error-bars)從這裡往下走：零件都對了，一個 89 題的 benchmark 上差 3 分，算不算真的有差。
 
 ## 參考資料
 
@@ -228,4 +228,8 @@ Anthropic 的文章從另一個方向說同一件事：對前沿模型來說，�
 - [Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825)（ABC，NeurIPS 2025）
 - [Are We Done with MMLU?](https://arxiv.org/abs/2406.04127)（MMLU-Redux）
 - [GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)
-- 站內：[認識 benchmark 總覽](/posts/ai/2026-11-24-understanding-benchmarks-overview)、[CS329Z 第 10 堂：Terminal-Bench](/posts/ai/2026-09-10-stanford-cs329z-lecture-10-terminal-bench)、[模型成績單怎麼看](/posts/ai/2026-08-26-understanding-ai-models-evaluation)
+- 站內：[認識 benchmark 總覽](/posts/ai/2026-11-24-understanding-benchmarks-overview)、[一個分數的誤差有多大](/posts/ai/2026-12-30-benchmark-score-error-bars)、[CS329Z 第 10 堂：Terminal-Bench](/posts/ai/2026-09-10-stanford-cs329z-lecture-10-terminal-bench)、[模型成績單怎麼看](/posts/ai/2026-08-26-understanding-ai-models-evaluation)
+
+## 更新紀錄
+
+- 2026-12-30：補上第 2 篇〈一個分數的誤差有多大〉連結。

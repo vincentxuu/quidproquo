@@ -156,7 +156,7 @@ step: 排行榜：把很多分數排成名次
 |---|---|---|
 | 0 | 總覽：一個分數的一生（本篇） | 一個 benchmark 分數從出題到上排行榜經過哪些環節，每個環節會怎麼出錯？ |
 | 1 | [拆開一個 benchmark](/posts/ai/2026-11-24-benchmark-anatomy) | 一個 benchmark 由哪幾個零件組成，各自負責什麼？ |
-| 2 | 一個分數的誤差有多大 | 兩個模型差 3 分，算不算真的有差？ |
+| 2 | [一個分數的誤差有多大](/posts/ai/2026-12-30-benchmark-score-error-bars) | 兩個模型差 3 分，算不算真的有差？ |
 | 3 | 污染：考題被看過了 | 模型怎麼會「看過考題」，看過之後分數會灌多少，怎麼偵測？ |
 | 4 | 飽和：考卷太簡單了 | 為什麼大家都 90 分以上時分數就沒用了，哪些設計能延後這一天？ |
 | 5 | 量到的是不是你想量的 | 一個叫「推理」的 benchmark，量到的真的是推理嗎？ |
@@ -230,3 +230,7 @@ step: 排行榜：把很多分數排成名次
 - [模型成績單怎麼看](/posts/ai/2026-08-26-understanding-ai-models-evaluation)
 - [2026 Coding Benchmark 怎麼讀](/posts/ai/2026-08-26-coding-benchmarks-how-to-read)
 - [AI 模型評測來源指南](/posts/tech/2026-08-24-ai-model-evaluation-sources)
+
+## 更新紀錄
+
+- 2026-12-30：補上第 2 篇〈一個分數的誤差有多大〉連結。
