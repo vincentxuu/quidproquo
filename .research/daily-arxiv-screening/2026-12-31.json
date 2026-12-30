@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-31",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.CL/cs.MA new, announcement batch Wednesday 2026-12-30 (listings read directly; AI 81 + CL 65 + MA 1 titles parsed, abstracts read for 14, bodies read for 3)",
+    "layerB": [
+      "HF Daily Papers API (limit=100) read directly",
+      "Semantic Scholar queried, 429 rate limited"
+    ],
+    "layerC": "lookback 2026-12-17 to 2026-12-30; earlier watch entries not re-read, no new signals checked"
+  },
+  "generatedAt": "2026-12-31T02:50:00+08:00",
+  "toolDegradation": "groundlane sign-in refused (OAuth) -> direct curl for arXiv listing, abs, HTML and PDF pages and HF API; Semantic Scholar 429",
+  "candidates": [
+    {
+      "arxivId": "2612.45641",
+      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "selected",
+      "reason": "Selected: 28,500 graded conversations, predictions recorded before runs, shows a 2-point single-run check misjudges 52-73% of unchanged reruns.",
+      "institution": "eBay",
+      "credibility": "pass",
+      "evidenceMaturity": "substantial",
+      "evidenceMaturityReason": "two agent models, same rates; one benchmark domain",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "GitHub tanukansalgit/tau2-change-eval",
+        "Zenodo 10.5281/zenodo.25724290"
+      ],
+      "editorialConfidence": "high",
+      "editorialConfidenceReason": "Tables 4 and 6 support the stated claims within tau-bench retail",
+      "primaryLimitation": "hidden per-type regression detection rests on simulation and planted drops; no real change produced one",
+      "hiddenAssumption": "The noise structure of tau-bench retail with a gpt-4.1 simulated user resembles the noise in a reader's own agent evaluation",
+      "hiddenAssumptionImpact": "The 52-73% figure would shift with another benchmark, but the point that totals hide per-type drops is structural and stays",
+      "presentation": "clear",
+      "presentationReason": "design, thresholds and limits stated plainly",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.45789",
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "selected",
+      "reason": "Selected: scores wrong commits and completion on the same decision; 22 of 65 zero-wrong-commit cells fail a 90% completion bar.",
+      "institution": "Independent researchers",
+      "credibility": "conditional",
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "simulated tau-bench-style binary decisions, 2 domains, zero-failure bound 2.0% per model on 150 items; search set was easy",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "GitHub lalitdv9/stale-handoff-artifact"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "rates trace to Tables 2 and 5; fix depends on author-set premise",
+      "primaryLimitation": "fix assumes controller read is later than handoff; stale lookup not tested",
+      "hiddenAssumption": "The controller's fresh read is always later than the handoff note, so asserting it is more recent is true",
+      "hiddenAssumptionImpact": "If the lookup is itself stale the added sentence would mislead; only the two-objective scoring finding remains",
+      "presentation": "mixed",
+      "presentationReason": "dense, many factors and tie-break rules written after round 1",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.46553",
+      "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "selected",
+      "reason": "Selected: holds the replacement rule fixed and varies the schema; names-only schema loses 16.7-82.2% of valid list items vs 0.6-31.7% with none.",
+      "institution": "Independent researcher; TU Munich",
+      "credibility": "conditional",
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "three extractors, author-written conversations plus 200 StaleBench facts, mixed results on real facts",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "GitHub ac12644/vayl, benchmarks/evaluations/schema_live.py, PLAN.md commit 8fc28ab"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "abstract numbers consistent with Figure 1; authors built the system under test",
+      "primaryLimitation": "substring-match scoring with unquantified error; author-built system",
+      "hiddenAssumption": "Author-written conversations and 200 StaleBench facts represent how real users update list-like facts",
+      "hiddenAssumptionImpact": "The rule-level finding stays, but the size of the names-only penalty may differ on real conversations",
+      "presentation": "clear",
+      "presentationReason": "contributions, predictions and failures are separated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.45506",
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "Qualifying on abstract (benchmark labels disagree with human labels on 23% of sampled runs) but overlaps the evaluation-validity angle already covered by the selected single-run paper and the evidence there is more complete; body not read in full.",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "credibility": "not-assessed",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.45716",
+      "title": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "rejected",
+      "reason": "Training-method paper (RL gradient masking); only indirectly about agent construction, below today's agent evaluation and handoff items.",
+      "rejectionCategory": "off-topic",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.45911",
+      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "Memory formation/reuse finding is relevant, but one finance domain and the same memory-quality theme is already covered by the selected schema paper with released artifacts; body not read.",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.46899",
+      "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "60.8% gap over 356 cases and 12 models, but depends on a rubric and judge whose agreement with humans I did not check; body not read, so below the selected safety paper.",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.45996",
+      "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "Benchmark validity audit on one platform corpus; narrower than the selected single-run testing paper and body not read.",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.46964",
+      "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "New multi-turn coding benchmark (22% of scenarios fully satisfied); a benchmark release without body reading, ranked below the evaluation-method papers selected.",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.47006",
+      "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "18 models, 191 cases, but the authors state it does not isolate risky spans or establish future harm; memory topic already covered by the selected schema paper.",
+      "rejectionCategory": "stronger-competitor",
+      "hiddenAssumption": "not-assessed",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.45484",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "rejected",
+      "reason": "Practical AWS Support routing result on an internal dataset; not reproducible by readers and evidence is internal, so weaker than the selected released-artifact papers.",
+      "rejectionCategory": "stronger-competitor",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.46119",
+      "title": "Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "rejected",
+      "reason": "Post-training evaluation of base-model behavior rather than agent systems.",
+      "rejectionCategory": "off-topic",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ]
+    },
+    {
+      "arxivId": "2612.43788",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 4,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "HF Daily Papers (44 votes); noise-aware validation is on theme but it is a method claim (35% fewer evaluation tokens) whose body I did not read, while the selected paper measures the noise problem itself.",
+      "rejectionCategory": "stronger-competitor",
+      "communitySignals": [
+        "HF Daily Papers 44 upvotes"
+      ],
+      "hiddenAssumption": "not-assessed"
+    },
+    {
+      "arxivId": "2612.44245",
+      "title": "When Agents Can Rewrite Model Weights",
+      "source": [
+        "layerB"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 4,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429 rate limited; too new",
+      "decision": "watch",
+      "reason": "HF Daily Papers (83 votes); 48 matched editing sessions and a MATH-500 re-evaluation, but it is about agents editing model weights, not agent construction or evaluation; body not read.",
+      "rejectionCategory": "stronger-competitor",
+      "communitySignals": [
+        "HF Daily Papers 83 upvotes"
+      ],
+      "hiddenAssumption": "not-assessed"
+    }
+  ]
+}
