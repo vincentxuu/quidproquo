@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-31",
+  "signals": 16,
+  "referenceItems": 314,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)",
+      "url": "https://qwen.ai/"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "面壁智能正式开源 MiniCPM-o 5.5 权重",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "产品应用 摩尔线程发布 MTT S180、T1000 等多款全功能 GPU",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "opentrends"
+      ],
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture (2 minute read)",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Anthropic's apology fails to calm the controversy over Claude's 'eavesdropping'",
+      "url": "https://www.tmtpost.com/8257122.html"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
+      "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
+      "url": "http://www.reuters.com/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
+      "url": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian)",
+      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "行业动态 Anthropic 就 Claude 设备检查测试发布说明并致歉",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "feeds": [
+        "juya",
+        "the-neuron"
+      ],
+      "title": "模型发布 三呆科技开源 MAGI-2 音视频生成基础模型",
+      "url": "https://huggingface.co/sand-ai/MAGI-2"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "too big for the software they use",
+      "url": "https://math.mit.edu/~drew/gln/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends"
+      ],
+      "title": "scheduled to testify",
+      "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "notified PlayStation users",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "Stem Fission",
+      "url": "https://github.com/facebookresearch/stem-fission?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "opentrends-cn"
+      ],
+      "title": "open-source tools",
+      "url": "https://outshift.cisco.com/blog/ai-ml/the-internet-of-cognition-is-here?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=watch-his-ai-made-plans-while-he-slept"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "the-ai-daily-in"
+      ],
+      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+      "feeds": [
+        "opentrends"
+      ],
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "ZHOU Hongyi: Future cyberattacks could increase tenfold or more; the payment industry must shift from 'human monitoring alerts' to autonomous agent operations",
+      "url": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Anthropic Engineering Lead Warns: Every Large Model Upgrade Results in the Disappearance of a Batch of Startups",
+      "url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "AI says 'it's done,' but why should the client pay?",
+      "url": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "The shining moment for domestic GPUs: This wafer is entirely domestic!",
+      "url": "https://www.qbitai.com/2026/12/520127.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Build an App in 5 Minutes on iPhone, OpenAI Wants You to Forget the App Store",
+      "url": "http://www.geekpark.net/news/376182"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "OpenAI's original robot lead 'defected': Ten years of end-to-end learning is less effective than letting large models write code for people",
+      "url": "https://www.qbitai.com/2026/12/520043.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Silicon Valley NEX-T 2026 Summit Focuses on the Next Wave of AI Transformation and Investment Opportunities",
+      "url": "https://www.tmtpost.com/8258506.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Plans to invest another 7 billion yuan in Thailand, Chao Ying Electronics expanding production heavily during AI PCB upcycle",
+      "url": "https://www.tmtpost.com/8258587.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Copilot Fusion optimizes intelligent agent coding tasks per interaction to reduce costs",
+      "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Wang Tao, Head of Meta AI, Called Humans Foolish Compared to AI in Closed-Door Meeting",
+      "url": "https://www.solidot.org/story?sid=86297"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Real-world test of Kimi Flash: pricing aligned with DeepSeek, Moonshot closes the gap in small models",
+      "url": "http://www.geekpark.net/news/376140"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Embodied brain won't die, but can't preserve its valuation",
+      "url": "https://www.tmtpost.com/8256960.html"
+    }
+  ],
+  "noHits": [
+    "sig-002",
+    "sig-005",
+    "sig-010",
+    "sig-011",
+    "sig-015"
+  ],
+  "regionItems": {
+    "us": 89,
+    "china": 55,
+    "europe": 30,
+    "india": 49,
+    "japan": 14,
+    "korea": 8,
+    "taiwan": 16,
+    "middle-east": 4,
+    "global": 49
+  },
+  "regionMatchedItems": {
+    "us": 9,
+    "china": 3,
+    "europe": 4,
+    "india": 6,
+    "taiwan": 3,
+    "global": 5
+  },
+  "regionCoveredSignals": {
+    "china": 3,
+    "us": 3,
+    "india": 2,
+    "europe": 3,
+    "global": 4,
+    "taiwan": 3
+  }
+}
