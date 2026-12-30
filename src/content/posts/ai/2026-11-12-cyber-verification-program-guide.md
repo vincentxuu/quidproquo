@@ -8,7 +8,7 @@ tags: [anthropic, claude, security, ai-security, cyber-verification-program]
 lang: zh-TW
 tldr: "審自家程式、修已知漏洞、整理資安告警，一般 Claude 帳號就能做，不必申請。分析惡意程式、驗證漏洞、事件應變要申請 Defense Access（個人可申請）；授權滲透測試與攻擊工具開發要 Red Team Access（僅限組織）。2027-02-28 起（原訂 2026-12-15）Defense Access 須用 passkey 等防釣魚 MFA，並停用長效 API Key。"
 description: "Anthropic Cyber Verification Program（CVP）的 Defense、Red Team、Specialized 三個層級各自能做什麼、誰能申請、申請前要準備的帳號安全設定，以及資料保留等限制。"
-draft: true
+draft: false
 ---
 
 > :globe: [English version](/posts/ai/2026-11-12-cyber-verification-program-guide-en)

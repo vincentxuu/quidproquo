@@ -1,5 +1,5 @@
 # quidproquo progress
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## Current focus
 - **RAG P0 live baseline（Q-009）**：2026-12-29 實查 production D1 `post_chunks` 已達 **100.00% 同步**（153,663 / 153,663 synced、0 NULL、0 stale）；嵌入門檻已達標，只剩已核准的 20 題 live eval 待執行。
@@ -16,12 +16,12 @@ Last updated: 2026-12-29
 - **Ask AI 驗證與評估**：多輪對話連續性三個入口待瀏覽器實測；後台切換 `agent` 引擎後的 golden eval／shadow 對照待跑；Cloudflare AI Search shadow rollout 待索引完成與 golden eval（`.work/cloudflare-ai-search-evaluation.md`）。
 
 ## Next steps
-1. 執行 Q-009 的 20 題 live eval 並保存結果（top-k、來源、失敗案例），完成後結案 Q-009。
-2. 盤點 4 個開著的舊 PR（`#215` Screenpipe、`#223` Serena、`#224` Opik、`#225` Google ADK）與 3 篇 `draft: true` 文章（`ai/2026-11-01-llm-api-key-leaks{,-en}.md`、`ai/2026-11-12-cyber-verification-program-guide.md`）。
-3. 決定 OCR 實測第二輪 GPU 預算（`docs/content-plan-ocr-benchmark-round2.md`）。
-4. 補跑 Lighthouse / axe 無障礙與效能驗證並回填 `docs/TODO.md`；收尾 `design-system.md §5.2` 後台元件規格。
+1. 執行 Q-009 的 20 題 live eval（需正式站登入後的 `RAG_EVAL_COOKIE`）並保存結果（top-k、來源、失敗案例），完成後結案 Q-009。
+2. 決定 OCR 實測第二輪 GPU 預算（`docs/content-plan-ocr-benchmark-round2.md`）。
+3. 補跑 Lighthouse / axe 無障礙與效能驗證並回填 `docs/TODO.md`；收尾 `design-system.md §5.2` 後台元件規格。
 
 ## Recently completed
+- **2026-12-30**：重查 `cs2680` 與 `stanford-cs329z` 並更新 `checkedAt` 至 `2026-12-30` 解除 CI `check:course-videos` 紅燈；合併 4 個舊 PR（`#215` Screenpipe、`#223` Serena、`#224` Opik、`#225` Google ADK，皆已修 `:globe:` 並通過全站 CI）；發布 `llm-api-key-leaks` 中英雙版與 `cyber-verification-program-guide` 中英雙版（Cutoff Date 更新為 `2027-02-28`），全站 `draft: true` 清零；調整 `scripts/verify.mjs` 使本機 `--staged` 跳過 `astro check` 與瀏覽器截圖（交由 CI 跑完整驗證）。
 - **2026-12-25**（PR #297）：收斂 Claude Code 權限至安全指令清單。
 - **2026-12-24**（PR #293／#294）：去識別化 agent 工具與 skill 文章範例；整理測試紀錄、研究筆記與英文關於頁。
 - **2026-12-21–22**（PR #290、`c830ff449`、`acbbe3064`、`9358aa1fb`、`3b4fff767`、`72a0e6a82`）：合併 Ask AI 系統提示避免 Gemini 拒收；結案 Q-002、Q-034（最後 38 筆課程標題重疊）、Q-035（529 篇播放器搬移）、Q-057（標記自動 PR 開關未實作並暫緩）、Q-058（日報連續 11 天正常）；發布路由器上線流程與失效專文。

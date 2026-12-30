@@ -7,7 +7,7 @@ tags: [ai-security, security, llm, supply-chain]
 lang: en
 tldr: "A customer's LLM API key can escape through logs, malicious packages, proxy settings, or a hosting platform even when the credential database is encrypted. Reduce the services that can obtain the raw key, then restrict where the provider will accept it."
 description: "Compare credential incidents and vulnerability research involving OpenCode Console, LiteLLM, DeepSeek, Hugging Face, and others, then assess encryption, secret stores, isolated model callers, fixed egress IPs, and short-lived identities."
-draft: true
+draft: false
 ---
 
 > :globe: [中文版](/posts/ai/2026-11-01-llm-api-key-leaks)

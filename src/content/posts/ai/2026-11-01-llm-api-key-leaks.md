@@ -7,7 +7,7 @@ tags: [ai-security, security, llm, supply-chain]
 lang: zh-TW
 tldr: "客戶的 LLM API key 存進資料庫後，仍可能從日誌、惡意套件、代理設定或託管平台流出。縮小能取得原始 key 的服務，再加上供應商端來源限制，才能同時處理外洩入口與複製後的使用。"
 description: "比較 OpenCode Console、LiteLLM、DeepSeek、Hugging Face 等憑證事件與漏洞研究，說明資料庫加密、Secret Manager、獨立模型呼叫服務、固定出口 IP 與短效身分各自能守住什麼。"
-draft: true
+draft: false
 ---
 
 > :globe: [English version](/posts/ai/2026-11-01-llm-api-key-leaks-en)

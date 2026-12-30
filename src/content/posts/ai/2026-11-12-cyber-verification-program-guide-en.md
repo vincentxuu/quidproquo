@@ -8,7 +8,7 @@ tags: [anthropic, claude, security, ai-security, cyber-verification-program]
 lang: en
 tldr: "Code reviews, patching known issues, and triaging alerts work on a standard Claude account with no application. Malware analysis, exploit validation, and incident response require Defense Access (individuals can apply); authorized pentesting and offensive tooling require Red Team Access (organizations only). Starting February 28, 2027 (extended from December 15, 2026), Defense Access requires phishing-resistant MFA such as passkeys and bans long-lived API keys."
 description: "What Anthropic's Cyber Verification Program (CVP) Defense, Red Team, and Specialized tiers allow, who can apply, required account security settings before the cutoff date, and data-retention limits."
-draft: true
+draft: false
 ---
 
 > :globe: [中文版](/posts/ai/2026-11-12-cyber-verification-program-guide)
