@@ -1,0 +1,316 @@
+{
+  "date": "2027-01-01",
+  "signals": 9,
+  "referenceItems": 312,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "He and",
+      "url": "https://apiiro.com/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=watch-his-ai-made-plans-while-he-slept"
+    },
+    {
+      "feeds": [
+        "tldr-ai",
+        "opentrends"
+      ],
+      "title": "Grok 5 (1 minute read)",
+      "url": "https://threadreaderapp.com/thread/2138440381725319215.html?utm_source=tldrai"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Google's Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "China Plans to Enact AI Law, Presenting New Challenges for Major Tech Companies",
+      "url": "https://www.tmtpost.com/8259269.html"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya"
+      ],
+      "title": "fended off similar hacking attempts",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=did-claude-teach-grok-to-code-here-s-what-musk-says"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "pulling Camera Coach",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=did-claude-teach-grok-to-code-here-s-what-musk-says"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Nvidia agreed to buy unused computing power from some of the companies that rent out its chips.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=did-claude-teach-grok-to-code-here-s-what-musk-says"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "too big for the software they use",
+      "url": "https://math.mit.edu/~drew/gln/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "scheduled to testify",
+      "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya"
+      ],
+      "title": "confirmed a similar device check",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "notified PlayStation users",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai"
+      ],
+      "title": "Stem Fission",
+      "url": "https://github.com/facebookresearch/stem-fission?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "feeds": [
+        "juya",
+        "opentrends"
+      ],
+      "title": "产品应用 摩尔线程发布 MTT S180、T1000 等多款全功能 GPU",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+      "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "opentrends"
+      ],
+      "title": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)",
+      "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?accessToken=zwAAAaLK16Q8kdOQdHU1xbRKgNOHH3kvTfVQZg.MEQCIDk-tyuZvvVsx_dUgEMMGepXei5iPxlI_8y-_trzQjKvAiB2eGquNgaYXANeCvWYs_Ng_8lB4seHdpq1YBK1qTAHRg&sharetype=gift&token=b358e486-2da8-4069-a3b0-47524225da53"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+    },
+    {
+      "feeds": [
+        "the-decoder",
+        "opentrends"
+      ],
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+    },
+    {
+      "feeds": [
+        "the-ai-daily-in",
+        "opentrends"
+      ],
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "The founder of Claude Code wants to use AI to solve the century-old problem of legacy code maintenance, but reality delivered a heavy blow",
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Microsoft Launches Win11 Built-in App for 1 Billion Users Based on One-Week Vibe from Claude",
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Coding Agent Makes a Bold Entry: OpenAI Chinese Researcher Solves Dextrous Hand Pen-Twisting Challenge with a Single Line of Code",
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "InfoQ 2026 Java Trends Report: Java Is Not Obsolete, Stable APIs Make It Easier for AI to Write Better Code",
+      "url": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Anthropic's Year-End Chaos: Amodei's End-of-Year Statement Calls 'Empty Words,' Developer Dilemma Continues into Next Year",
+      "url": "https://www.infoq.cn/article/kBF3Us7OeLiPCrhyIW9s?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Langlands Program may have been partially solved",
+      "url": "https://www.solidot.org/story?sid=86305"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Hackers have already adopted Agents; are enterprises still running 20-year-old code? Tencent Cloud expert discusses the imbalance in cyber defense and offense in the AI era",
+      "url": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Anthropic reduces rollbacks by two-thirds using result-based strategies for code review",
+      "url": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "After Half a Year of New Ownership, Golden Sea Tech Secures 3.161 Billion Yuan AI Computing Deal, Second Growth Curve Awaiting Verification",
+      "url": "https://www.tmtpost.com/8259607.html"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "groundcover Launches Investigations Feature for On-Call Engineers and AI Agents",
+      "url": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "Zhuangzhuan AI Business Data Migration into OceanBase: Three-Step Optimization Practice – From 1200GB to 200GB",
+      "url": "https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "The Most Reliable Offline Backup in the AI Era: Hidden in 100-Year-Old Film Negatives",
+      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "AI Competes for Access, Instant Retail Competes for Supply: Internet Giants Enter the Efficiency Competition Era",
+      "url": "https://www.tmtpost.com/8255337.html"
+    },
+    {
+      "feeds": [
+        "opentrends"
+      ],
+      "title": "Google attacked, models Carbon and others data stolen; SpaceX reportedly planning to deploy 'Moonlink' satellites; Tencent launches personal AI assistant 'Xiao Yuan'",
+      "url": "http://www.geekpark.net/news/376122"
+    }
+  ],
+  "noHits": [],
+  "regionItems": {
+    "us": 95,
+    "china": 61,
+    "middle-east": 3,
+    "europe": 26,
+    "india": 42,
+    "japan": 13,
+    "korea": 10,
+    "taiwan": 19,
+    "global": 43
+  },
+  "regionMatchedItems": {
+    "us": 10,
+    "china": 7,
+    "europe": 4,
+    "india": 4,
+    "taiwan": 2,
+    "global": 3
+  },
+  "regionCoveredSignals": {
+    "us": 4,
+    "europe": 2,
+    "global": 1,
+    "india": 2,
+    "china": 3
+  }
+}

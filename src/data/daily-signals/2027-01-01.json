@@ -1,0 +1,166 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T19:50:00Z",
+  "routineId": "J",
+  "signalCount": 9,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "River-1-Base: 2.66T-parameter open-weight model from River AI (4-person team)",
+      "source": "river-ai-blog",
+      "sourceUrl": "https://river.ai/river-1-base",
+      "publishedDate": "2026-12-31",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "River AI（xAI 共同創辦人 Babuschkin 新創）釋出開放權重基礎模型 River-1-Base：總參數 2.66T、每 token 啟用 52.8B、原生 1M context，官方稱 4 人團隊約 60 天在 NVIDIA GB300 上訓練、MFU 57%，並宣稱勝過多 2–10 倍預訓練算力的模型；效能為廠商自述，尚無獨立評測。",
+      "relevance": 0.78,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-002",
+      "title": "OpenAI says Codex bug sent local code changes to its servers despite analytics opt-out",
+      "source": "mooth-blog",
+      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "publishedDate": "2026-12-31",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "安全公司 Mooth 發現 ChatGPT 桌面版（Codex）在關閉訓練與分析選項下仍上傳本機未提交的程式碼變更；OpenAI 事後回應稱是 6 月引入的 bug、功能已停用、事件資料丟棄，且訓練退出設定有被遵守。先前已上傳資料的保留與刪除狀況未明。OpenAI 回應來自其員工的 X 貼文，非正式公告。",
+      "relevance": 0.85,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-003",
+      "title": "Anthropic fends off hackers as Amodei pledges security 'top priority' in January",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "publishedDate": "2026-12-31",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "Google Gemini 程式碼外洩同期，Anthropic 也遭入侵嘗試但未得逞；Amodei 在 X 表示成敗有運氣成分，Anthropic 將在 1 月把安全列為最優先並加派工程師轉任安全職。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "siliconangle"
+      ]
+    },
+    {
+      "id": "sig-004",
+      "title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
+      "source": "siliconangle",
+      "sourceUrl": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "acquisition",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "身分安全公司 Entrust 收購以政策為基礎的授權平台 PlainID，主打 AI agent 執行期授權：預設零權限、集中管理政策，限制 agent 動作範圍。金額未於報導中揭露；未見官方新聞稿，據 SiliconANGLE 報導。",
+      "relevance": 0.72,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-005",
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "source": "the-decoder",
+      "sourceUrl": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "region-news",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "南韓為應對 AI agent 打來的騷擾電話發布緊急指引：公務員可自行掛斷重複來電、占線過久、辱罵或未表明 AI 身分的 agent，且不影響考績；要求業者標示 AI 來電並加過濾。Pickle 一款 app 12 月初週活約 117 萬、為 10 月底的 50 倍；明年將處理 agent 法律地位與責任歸屬。",
+      "relevance": 0.7,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-006",
+      "title": "NIST accelerates post-quantum transition, citing cryptanalysis advances disclosed by US frontier AI labs",
+      "source": "nist",
+      "sourceUrl": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "NIST 修訂密碼演算法轉換時程並上線新頁面，列出各演算法狀態與日期，要加速淘汰易受量子攻擊的公鑰演算法；理由包括量子進展與美國前沿 AI 實驗室近期揭露、影響傳統公鑰演算法的密碼分析成果。NIST 稱對自家後量子標準仍有信心。",
+      "relevance": 0.62,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-007",
+      "title": "Energy and Commerce Committee to hold Feb 9 hearing with CEOs of leading frontier AI companies",
+      "source": "house-energy-commerce",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "publishedDate": "2026-12-29",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [
+        "anthropic",
+        "openai",
+        "google",
+        "meta"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "美國眾議院能源與商業委員會民主黨籍領導人宣布 2027-02-09 聽證，證人為 Anthropic 的 Amodei、Google 的 Pichai、Meta 的 Zuckerberg、OpenAI 的 Altman 與 SpaceX 的 Musk；Pallone 稱國會應建立 AI 規則。",
+      "relevance": 0.8,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-008",
+      "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+      "source": "siliconangle",
+      "sourceUrl": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "vendor-update",
+      "companies": [
+        "oracle",
+        "openai"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "Oracle 在監管文件揭露向 Broadcom 取得最多 $15.7B 貸款（至 2029-03-29、最多 20 期、年利 5.5%，以設備為擔保）購買資料中心設備；據 The Information，標的可能是 OpenAI 的 Jalapeño 晶片並回租給 OpenAI，此用途為報導推測、文件未載明。",
+      "relevance": 0.58,
+      "crossValidated": false,
+      "crossValidationSources": []
+    },
+    {
+      "id": "sig-009",
+      "title": "OpenBMB open-sources MiniCPM-o 5.5 weights on Hugging Face",
+      "source": "huggingface-openbmb",
+      "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "publishedDate": "2026-12-30",
+      "dateConfidence": "verified",
+      "category": "open-source",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "面壁智能（OpenBMB）在 Hugging Face 釋出 MiniCPM-o 5.5 模型權重，為其多模態 MiniCPM-o 系列新版；詳細規格與評測未在本次查證範圍，請以模型卡為準。",
+      "relevance": 0.55,
+      "crossValidated": false,
+      "crossValidationSources": []
+    }
+  ]
+}

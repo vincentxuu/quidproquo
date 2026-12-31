@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-01",
+  "checkedAt": "2026-12-31T19:36:05.511Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "River-1-Base: 2.66T-parameter open-weight model from River AI (4-person team)",
+      "sourceUrl": "https://river.ai/river-1-base",
+      "publishedDate": "2026-12-31",
+      "status": "ok",
+      "detail": "2026-12-31（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "OpenAI says Codex bug sent local code changes to its servers despite analytics opt-out",
+      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "publishedDate": "2026-12-31",
+      "status": "ok",
+      "detail": "2026-12-31（json-ld）"
+    },
+    {
+      "id": "sig-003",
+      "title": "Anthropic fends off hackers as Amodei pledges security 'top priority' in January",
+      "sourceUrl": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "publishedDate": "2026-12-31",
+      "status": "ok",
+      "detail": "2026-12-31（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
+      "sourceUrl": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-30（json-ld）"
+    },
+    {
+      "id": "sig-005",
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "sourceUrl": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-31（json-ld）"
+    },
+    {
+      "id": "sig-006",
+      "title": "NIST accelerates post-quantum transition, citing cryptanalysis advances disclosed by US frontier AI labs",
+      "sourceUrl": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-30（meta:article:published_time）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Energy and Commerce Committee to hold Feb 9 hearing with CEOs of leading frontier AI companies",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "publishedDate": "2026-12-29",
+      "status": "ok",
+      "detail": "2026-12-29（meta:article:published_time）"
+    },
+    {
+      "id": "sig-008",
+      "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+      "sourceUrl": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-31（json-ld）"
+    },
+    {
+      "id": "sig-009",
+      "title": "OpenBMB open-sources MiniCPM-o 5.5 weights on Hugging Face",
+      "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "publishedDate": "2026-12-30",
+      "status": "ok",
+      "detail": "2026-12-30（time）"
+    }
+  ]
+}
