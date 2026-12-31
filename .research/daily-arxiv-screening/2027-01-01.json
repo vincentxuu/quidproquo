@@ -1,0 +1,342 @@
+{
+  "date": "2027-01-01",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.CL/cs.MA new, announcement batch Thursday 2026-12-31 (listings read directly; 174 new-submission titles parsed, 78 agent-keyword matches, abstracts read for 12, bodies read for 3)",
+    "layerB": [
+      "HF Daily Papers API (limit=100) read directly; no selected paper in it",
+      "Semantic Scholar queried, 429 rate limited"
+    ],
+    "layerC": "lookback 2026-12-18 to 2026-12-31; earlier watch entries not re-read, no new signals checked"
+  },
+  "generatedAt": "2027-01-01T03:00:00+08:00",
+  "toolDegradation": "groundlane not signed in -> direct curl for arXiv listing, abs, HTML pages and HF API; Semantic Scholar 429",
+  "candidates": [
+    {
+      "arxivId": "2612.47719",
+      "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced 2 days ago",
+      "institution": "University of Southern Mississippi",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 4.2 Table 6",
+        "Sec 5",
+        "Sec 7 Table 13",
+        "Sec 9 Limitations"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "real/fictional contrast complete on ToolHop only",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "github.com/aimsresearchlab/fictional-toolhop"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "fictional-name design may add its own gap",
+      "primaryLimitation": "flag is perfect; only upper bound under ideal monitoring",
+      "hiddenAssumption": "Invented names make the fictional tasks differ from real ones only in memorability",
+      "hiddenAssumptionImpact": "Part of the 45% vs 6% gap may come from unnatural names, but the flag recovery and false-alarm results stand",
+      "presentation": "clear",
+      "presentationReason": "settings, models, limits stated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "Selected: see article."
+    },
+    {
+      "arxivId": "2612.48948",
+      "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced 2 days ago",
+      "institution": "University of Oklahoma, INRIA",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Fig 1",
+        "Sec 4-5",
+        "Limitations"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "randomized decomposition solid; full policy unreliable on tau-bench retail",
+      "reproducibility": "not-provided",
+      "reproducibilityEvidence": [
+        "only third-party gecko code cited; no own release found"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "decomposition credible; small open-weight non-thinking models only",
+      "primaryLimitation": "dry run needs copyable environment; headline analysis shaped the policy",
+      "hiddenAssumption": "Open-weight non-thinking agents up to 32B behave like the agents a reader deploys",
+      "hiddenAssumptionImpact": "For thinking agents the paper itself found no gain from per-call checks, so the headline 18.1 to 39.3 would not transfer",
+      "presentation": "clear",
+      "presentationReason": "design and limits stated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "Selected: see article."
+    },
+    {
+      "arxivId": "2612.47592",
+      "title": "Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced 2 days ago",
+      "institution": "University of Pennsylvania",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 1 ladder",
+        "Sec 6 Limitations",
+        "Sec 7 Conclusion"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "one closed model; high effort reduced design",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "github.com/StevenWang-CY/once-the-model-reasons"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "scope limited to cooperative same-model systems",
+      "primaryLimitation": "high-effort code gain rests on four contexts, interval crosses zero",
+      "hiddenAssumption": "Results on gpt-5-nano generalize to other reasoning models",
+      "hiddenAssumptionImpact": "The ladder shape may differ for other models; the voting baseline advice still holds",
+      "presentation": "clear",
+      "presentationReason": "ladder, estimates and limits stated",
+      "relevance": "indirect",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear",
+      "decision": "selected",
+      "reason": "Selected: see article."
+    },
+    {
+      "arxivId": "2612.47830",
+      "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not assessed: abstract only",
+      "presentation": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Abstract only; 0.975 AUROC is on 12,000 simulated episodes with injected errors, weaker evidence than the real-benchmark randomized design of 2612.48948 on the same pre-execution-check question"
+    },
+    {
+      "arxivId": "2612.47713",
+      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not assessed: abstract only",
+      "presentation": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Abstract only; guardrail topic overlaps 2612.48948 but the HeadNote rules are an engineering system without a decomposition of why it works"
+    },
+    {
+      "arxivId": "2612.48915",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not assessed: abstract only",
+      "presentation": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Abstract only; the 63-fix retest finding is interesting but the method gain (6.3 and 8.6 points over Meta-Harness) is a search-method result, less direct than the three selected for the today theme"
+    },
+    {
+      "arxivId": "2612.47899",
+      "title": "When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not assessed: abstract only",
+      "presentation": "not-assessed",
+      "decision": "watch",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Abstract only; cost-saving cascade, narrower than the credit-attribution theme of the selected three"
+    },
+    {
+      "arxivId": "2612.48205",
+      "title": "Uncertainty-Aware Risk Control for AI Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not assessed: abstract only",
+      "presentation": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "evidence-insufficient",
+      "reason": "Abstract only; benchmarks are short reasoning tasks with simulated expert review, so the guarantee is not shown on real multi-step agent deployments"
+    },
+    {
+      "arxivId": "2612.48111",
+      "title": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not assessed: abstract only",
+      "presentation": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Abstract only; one product-layout task and a RL-training audit, more specialist than the selected papers"
+    },
+    {
+      "arxivId": "2612.48887",
+      "title": "What Must an Agent Remember to Undo Its Work?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not assessed: abstract only",
+      "presentation": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "evidence-insufficient",
+      "reason": "Abstract only; 19 vs 5 exact repairs on 32 LLM-generated histories is too small and synthetic"
+    },
+    {
+      "arxivId": "2612.47560",
+      "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not assessed: abstract only",
+      "presentation": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "off-topic",
+      "reason": "Agentic SFT memory-saving technique on Huawei accelerators; training method, not agent behavior"
+    },
+    {
+      "arxivId": "2612.48433",
+      "title": "Can LLM agents collaborate rationally under a budget?",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "credibility": "not-assessed",
+      "evidenceMaturity": "not-assessed",
+      "reproducibility": "not-assessed",
+      "editorialConfidence": "not-assessed",
+      "hiddenAssumption": "not-assessed",
+      "hiddenAssumptionImpact": "not assessed: abstract only",
+      "presentation": "not-assessed",
+      "decision": "rejected",
+      "rejectionCategory": "stronger-competitor",
+      "reason": "Abstract only; self-play maze with two agents, narrower practical link than the selected three"
+    }
+  ]
+}
