@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T19:50:00Z",
+  "routineId": "J",
+  "signalCount": 7,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Introducing Grok 5",
+      "source": "spacexsi-news",
+      "sourceUrl": "https://spacexsi.com/news/grok-5",
+      "publishedDate": "2026-12-31",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [
+        "xai"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "SpaceXSI 於 12/31 發佈 Grok 5（定位為程式與知識工作的前沿模型），以申請制早期 beta 開放。廠商自稱在 Tesla、SpaceX 內部工程測試勝過 Claude Opus 5.6；第三方基準需另行確認。",
+      "relevance": 0.9,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "livemint"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Anthropic says it mistakenly shared Claude chat, project and artifact titles with fraud vendor Sift",
+      "source": "cybersecuritynews",
+      "sourceUrl": "https://cybersecuritynews.com/claude-shared-private-chat-titles",
+      "publishedDate": "2027-01-01",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 1,
+      "summary": "據報導，Anthropic 承認 2024 年 6 月至 2026 年 12 月間，誤將 Claude 對話、專案與 artifact 標題傳給防詐騙供應商 Sift，部分情況含行動裝置位置資料。來源為 Claude Support 公告的轉述，未取得官方頁原文。",
+      "relevance": 0.8,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-003",
+      "title": "Plaud discloses data breach: recordings, transcriptions and AI summaries accessed",
+      "source": "9to5mac",
+      "sourceUrl": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed",
+      "publishedDate": "2027-01-01",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "AI 筆記硬體廠 Plaud 通報，未授權者存取了部分客戶工作區內的錄音、逐字稿與 AI 摘要；事件於 12/15 發現，公司正以 email 通知受影響客戶。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "engadget"
+      ]
+    },
+    {
+      "id": "sig-004",
+      "title": "China proposes law to curb runaway AI models",
+      "source": "theguardian",
+      "sourceUrl": "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "publishedDate": "2027-01-01",
+      "dateConfidence": "verified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "中國公布 AI 法草案，賦予政府關閉 AI 系統的權力，並把跨產業基礎角色的「關鍵 AI」納入政府管控，但不強制獨立安全測試。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "latimes"
+      ]
+    },
+    {
+      "id": "sig-005",
+      "title": "Hakeem Jeffries calls for pause of advanced AI models",
+      "source": "financial-times",
+      "sourceUrl": "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+      "publishedDate": "2027-01-01",
+      "dateConfidence": "unverified",
+      "category": "regulation",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "即將接任美國眾議院議長的 Jeffries 呼籲暫停先進 AI 模型開發，直到能確保美國人民與人類的安全；為目前最高階、主張減速的美國官員。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "politico",
+        "bloomberg"
+      ]
+    },
+    {
+      "id": "sig-006",
+      "title": "New York RAISE Act takes effect: 72-hour AI safety incident reporting",
+      "source": "cnbc",
+      "sourceUrl": "http://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "publishedDate": "2027-01-01",
+      "dateConfidence": "unverified",
+      "category": "regulation",
+      "companies": [
+        "anthropic"
+      ],
+      "section": "A1",
+      "ring": 2,
+      "summary": "紐約 RAISE Act 於 1/1 生效，OpenAI、Anthropic、Google、Meta 等大型 AI 開發商須依法在 72 小時內通報安全事件，並向州政府登記。",
+      "relevance": 0.7,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "theverge"
+      ]
+    },
+    {
+      "id": "sig-007",
+      "title": "Introducing Apodex Flash 1.0, the first foundation model of 2027",
+      "source": "prnewswire",
+      "sourceUrl": "https://prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html",
+      "publishedDate": "2027-01-01",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [],
+      "section": "",
+      "ring": 4,
+      "summary": "Apodex 發佈從零訓練、面向科學發現的基礎模型 Apodex Flash 1.0（新聞稿）；僅單一廠商來源，效能主張未經第三方驗證。",
+      "relevance": 0.55,
+      "crossValidated": false
+    }
+  ]
+}

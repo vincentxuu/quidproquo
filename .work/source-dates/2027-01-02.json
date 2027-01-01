@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-02",
+  "checkedAt": "2027-01-01T19:36:31.376Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Introducing Grok 5",
+      "sourceUrl": "https://spacexsi.com/news/grok-5",
+      "publishedDate": "2026-12-31",
+      "status": "ok",
+      "detail": "2026-12-31（json-ld）"
+    },
+    {
+      "id": "sig-002",
+      "title": "Anthropic says it mistakenly shared Claude chat, project and artifact titles with fraud vendor Sift",
+      "sourceUrl": "https://cybersecuritynews.com/claude-shared-private-chat-titles",
+      "publishedDate": "2027-01-01",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-003",
+      "title": "Plaud discloses data breach: recordings, transcriptions and AI summaries accessed",
+      "sourceUrl": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed",
+      "publishedDate": "2027-01-01",
+      "status": "ok",
+      "detail": "2027-01-01（json-ld）"
+    },
+    {
+      "id": "sig-004",
+      "title": "China proposes law to curb runaway AI models",
+      "sourceUrl": "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "publishedDate": "2027-01-01",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-005",
+      "title": "Hakeem Jeffries calls for pause of advanced AI models",
+      "sourceUrl": "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+      "publishedDate": "2027-01-01",
+      "status": "fetch-failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "id": "sig-006",
+      "title": "New York RAISE Act takes effect: 72-hour AI safety incident reporting",
+      "sourceUrl": "http://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "publishedDate": "2027-01-01",
+      "status": "ok",
+      "detail": "2027-01-01（json-ld）"
+    },
+    {
+      "id": "sig-007",
+      "title": "Introducing Apodex Flash 1.0, the first foundation model of 2027",
+      "sourceUrl": "https://prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html",
+      "publishedDate": "2027-01-01",
+      "status": "ok",
+      "detail": "2027-01-01（json-ld）"
+    }
+  ]
+}

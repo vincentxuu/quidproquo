@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-02",
+  "signals": 7,
+  "referenceItems": 220,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "the-neuron",
+        "tldr-ai",
+        "the-ai-daily-in",
+        "geeknews"
+      ],
+      "title": "running that test",
+      "url": "https://github.com/openai/codex/issues/71902?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=my-ai-predictions-for-2027"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "techmeme"
+      ],
+      "title": "according to The New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=did-claude-teach-grok-to-code-here-s-what-musk-says"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "juya"
+      ],
+      "title": "fended off similar hacking attempts",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=did-claude-teach-grok-to-code-here-s-what-musk-says"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "pulling Camera Coach",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=did-claude-teach-grok-to-code-here-s-what-musk-says"
+    },
+    {
+      "feeds": [
+        "the-neuron",
+        "the-ai-daily-in"
+      ],
+      "title": "Nvidia agreed to buy unused computing power from some of the companies that rent out its chips.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing?utm_source=www.theneurondaily.com&utm_medium=newsletter&utm_campaign=did-claude-teach-grok-to-code-here-s-what-musk-says"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "tldr-ai"
+      ],
+      "title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+      "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+    },
+    {
+      "feeds": [
+        "opentrends",
+        "opentrends-cn"
+      ],
+      "title": "The founder of Claude Code wants to use AI to solve the century-old problem of legacy code maintenance, but reality delivered a heavy blow",
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article"
+    }
+  ],
+  "noHits": [
+    "sig-004",
+    "sig-006",
+    "sig-007"
+  ],
+  "regionItems": {
+    "us": 92,
+    "china": 33,
+    "middle-east": 2,
+    "europe": 18,
+    "india": 36,
+    "japan": 6,
+    "korea": 14,
+    "taiwan": 18,
+    "global": 1
+  },
+  "regionMatchedItems": {
+    "us": 19,
+    "china": 6,
+    "europe": 4,
+    "india": 4,
+    "taiwan": 2
+  },
+  "regionCoveredSignals": {
+    "us": 4,
+    "china": 1,
+    "europe": 2,
+    "india": 1,
+    "taiwan": 1
+  }
+}
