@@ -1,0 +1,291 @@
+{
+  "date": "2027-01-02",
+  "status": "published",
+  "selectedCount": 3,
+  "candidateSources": {
+    "layerA": "arXiv cs.AI/cs.CL/cs.MA new, announcement batch Friday 2027-01-01 (144 new-submission entries parsed, 63 agent-keyword matches, abstracts read for 14, bodies read for 3)",
+    "layerB": [
+      "HF Daily Papers API (limit=100) read directly; no selected paper in it",
+      "Semantic Scholar queried, 429 rate limited"
+    ],
+    "layerC": "lookback 2026-12-19 to 2027-01-01; earlier watch entries not re-read, no new signals checked"
+  },
+  "generatedAt": "2027-01-02T03:00:00+08:00",
+  "toolDegradation": "groundlane not signed in -> direct curl for arXiv listing, abs, HTML pages and HF API; Semantic Scholar 429",
+  "candidates": [
+    {
+      "arxivId": "2612.50941",
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "selected",
+      "reason": "Selected: measures the auditor on 1,580 labeled tasks before auditing 15 benchmarks, and reports that its own removal check could not detect score shifts",
+      "institution": "Gradient Network + Lehigh University",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 3 known-flaw set (1,580 tasks)",
+        "Sec 5 RQ1 recall 70% vs 51%",
+        "Sec 6 RQ2 Fig 3 serious-flaw rates",
+        "Sec 7 re-grading table, removal power simulation"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "recall is measured against documented flaws; precision is only a consistency check (63/70 upheld correct) and no independent annotators",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "github.com/bbsngg/verifier2 linked; paper says instructions, labels and code are planned for release; not opened"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "direction of findings is cautious and self-limited; exact serious-flaw rates depend on the severity rule and an LLM judge",
+      "primaryLimitation": "Precision not measured with independent annotators; serious-flaw rates depend on an LLM judge and severity rules",
+      "hiddenAssumption": "A finding upheld by a second LLM judge is a real grading flaw",
+      "hiddenAssumptionImpact": "If the judge over-upholds, the 17%-96% rates shrink, but the recall result and the weak-removal-check result stand",
+      "presentation": "clear",
+      "presentationReason": "definitions, splits, limits stated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "high",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.49512",
+      "title": "Orch2Act: Is There Anything to Orchestrate? Bounding the Value of Expert Orchestration",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "Findings of AAMAS 2027 (accepted, per the paper's note); arXiv extended version",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "selected",
+      "reason": "Selected: gives a schedule and hindsight-bound reference that separates feedback gain from schedule gain",
+      "institution": "Toronto Metropolitan University",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 1 protocol",
+        "Sec 3 propositions",
+        "Sec 5.1 96 frozen configurations",
+        "Sec 5.5 LLM routing"
+      ],
+      "evidenceMaturity": "preliminary",
+      "evidenceMaturityReason": "calibrated on simulated markets with known optimum; LLM routing section is marked open",
+      "reproducibility": "full-artifacts",
+      "reproducibilityEvidence": [
+        "github.com/r2barati/orch2act",
+        "pypi orch2act",
+        "Zenodo archive"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "method claims are limited to what the protocol certifies; LLM-routing result is small and partly split-dependent",
+      "primaryLimitation": "Certified answers come from simulated problems with known optimum; 58 of 96 questions stayed open",
+      "hiddenAssumption": "Hindsight bounds computed in simulated markets and benchmarks transfer to real LLM routing",
+      "hiddenAssumptionImpact": "The logic of the two references stays valid, but the headline that routers add nothing may not hold on other router and task mixes",
+      "presentation": "clear",
+      "presentationReason": "two references and margin defined up front",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.49782",
+      "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "selected",
+      "reason": "Selected: a controlled intervention shows stable retrieval and accuracy can hide changed decisions",
+      "institution": "University of Nevada, Las Vegas",
+      "communitySignals": [
+        "not in HF Daily Papers top 100"
+      ],
+      "credibility": "conditional",
+      "credibilityEvidence": [
+        "Sec 1 design",
+        "Table 2 retrieval depth",
+        "Limitations section"
+      ],
+      "evidenceMaturity": "proof-of-concept",
+      "evidenceMaturityReason": "one domain (occupational-incident narratives), short-horizon decisions, five repeats",
+      "reproducibility": "partial-artifacts",
+      "reproducibilityEvidence": [
+        "appendices list prompts, settings and statistics; no code link found in the text"
+      ],
+      "editorialConfidence": "medium",
+      "editorialConfidenceReason": "claim limited to this setting",
+      "primaryLimitation": "Single domain, short-horizon, consolidation method changes together with dataset in the second task",
+      "hiddenAssumption": "Disagreement with the original-memory decision counts as harm, not as correction",
+      "hiddenAssumptionImpact": "If some changed decisions are improvements, the instability is a measurement of change, not of damage; accuracy stayed about equal so net harm is not shown",
+      "presentation": "clear",
+      "presentationReason": "intervention and limits stated",
+      "relevance": "direct",
+      "novelty": "substantive",
+      "todayImportance": "medium",
+      "practicalLink": "clear"
+    },
+    {
+      "arxivId": "2612.49496",
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "watch",
+      "reason": "Same theme as Verifier2 (whether an evaluation environment is faithful), but 14 builds over 8 models is a narrower setup and Verifier2 covers 15 production benchmarks; revisit if builders' drift is replicated",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.50504",
+      "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "watch",
+      "reason": "Same 'aggregate score hides failures' point as the selected memory paper, in a multimodal setting; the selected paper has a cleaner paired intervention with a repeat-variability control",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.50914",
+      "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "watch",
+      "reason": "Interesting failure (agents delete the source before saving the aggregate), but the method gain is mixed (+9.8 pp on one model, -1.2 on another) and simulated workflows only",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.49931",
+      "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "watch",
+      "reason": "Good counterfactual design (kappa 0.850), but a benchmark on one narrow behavior; less decision-relevant today than the evaluation-validity papers",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.50070",
+      "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "watch",
+      "reason": "New benchmark (139 paired tasks, 15 models) with a clear finding on unauthorized modifications, but benchmark-introduction only; no body read beyond abstract",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.51184",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "watch",
+      "reason": "Uses a 7B generator and 8B-32B open scorers only; the effect on real multi-agent deployments is not shown",
+      "rejectionCategory": "evidence-insufficient"
+    },
+    {
+      "arxivId": "2612.49260",
+      "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "rejected",
+      "reason": "Single simulated fermentation domain; 7B fails and 14B needs four hand-written repair rules, so generality is weaker than the selected papers",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.49652",
+      "title": "Progress-Aware Action Generation and Selection for Web Agents",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "rejected",
+      "reason": "Add-on method paper with the usual 'outperforms SOTA' claim; abstract only read, no new evaluation insight",
+      "rejectionCategory": "stronger-competitor"
+    },
+    {
+      "arxivId": "2612.49404",
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "source": [
+        "layerA"
+      ],
+      "sourceCount": 1,
+      "daysSinceFirstSeen": 0,
+      "topicGate": "pass",
+      "venue": "arXiv preprint",
+      "citationCount": null,
+      "citationVelocity": "Semantic Scholar 429; announced today",
+      "decision": "rejected",
+      "reason": "Benchmark with 16-18% pass rates; benchmark-introduction only, and today's selected papers ask whether such scores can be trusted",
+      "rejectionCategory": "stronger-competitor"
+    }
+  ]
+}
