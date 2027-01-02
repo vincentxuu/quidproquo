@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-03",
+  "generatedAt": "2027-01-02T19:35:55Z",
+  "routineId": "J",
+  "signalCount": 3,
+  "signals": [
+    {
+      "id": "sig-001",
+      "title": "Post-mortem: our AI red-team test and the 1 January 2027 supply-chain incident",
+      "source": "projectdiscovery-blog",
+      "sourceUrl": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+      "publishedDate": "2027-01-01",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 2,
+      "summary": "ProjectDiscovery 公布事後檢討：元旦當天內部紅隊測試使用未發佈的 AI agent，串接 GitHub Actions（pull_request_target）漏洞取得寫入 token，並以 pipeline 簽章推出 nuclei-templates v10.5.6，其中含可在雲端 retest API 執行的測試模板。公司表示無外部攻擊者，並列出四項防護缺口。",
+      "relevance": 0.85,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "thehackernews"
+      ]
+    },
+    {
+      "id": "sig-002",
+      "title": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability",
+      "source": "github-advisory",
+      "sourceUrl": "https://github.com/advisories/GHSA-pqhw-jc48-cx24",
+      "publishedDate": "2027-01-01",
+      "dateConfidence": "verified",
+      "category": "security-incident",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "GitHub Advisory Database 公告 Data-Analysis-Agent 1.7.2 以前版本有未驗證遠端程式碼執行漏洞（Critical），網路攻擊者可透過開放端點啟動 stdio MCP server；修補版為 1.7.2。",
+      "relevance": 0.6,
+      "crossValidated": false
+    },
+    {
+      "id": "sig-003",
+      "title": "Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs",
+      "source": "arcee-blog",
+      "sourceUrl": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "publishedDate": "2027-01-01",
+      "dateConfidence": "verified",
+      "category": "model-release",
+      "companies": [],
+      "section": "",
+      "ring": 3,
+      "summary": "Arcee AI 發佈開放權重基礎模型 Neo-Flash-Base（426B，約 19 天、2,016 張 GB300 訓練 18T tokens）與 Neo-Lite-Base（206B、每 token 啟用約 4B 參數、65T tokens），採 looped 超稀疏 MoE 架構。",
+      "relevance": 0.75,
+      "crossValidated": true,
+      "crossValidationSources": [
+        "techmeme"
+      ]
+    }
+  ]
+}

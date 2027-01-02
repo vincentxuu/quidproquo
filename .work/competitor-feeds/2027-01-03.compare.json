@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-03",
+  "signals": 3,
+  "referenceItems": 150,
+  "recheck": [],
+  "missedCandidates": [
+    {
+      "feeds": [
+        "juya",
+        "techmeme"
+      ],
+      "title": "模型发布 Arcee AI 发布 Neo-Flash-Base 和 Neo-Lite-Base",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "the-ai-daily-in"
+      ],
+      "title": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+    },
+    {
+      "feeds": [
+        "techmeme",
+        "the-ai-daily-in"
+      ],
+      "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    }
+  ],
+  "noHits": [
+    "sig-002",
+    "sig-003"
+  ],
+  "regionItems": {
+    "china": 20,
+    "us": 57,
+    "middle-east": 1,
+    "europe": 14,
+    "japan": 3,
+    "korea": 11,
+    "taiwan": 10,
+    "india": 34
+  },
+  "regionMatchedItems": {
+    "china": 4,
+    "us": 12,
+    "europe": 1,
+    "korea": 1,
+    "taiwan": 1,
+    "india": 4
+  },
+  "regionCoveredSignals": {
+    "us": 1
+  }
+}

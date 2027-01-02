@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "checkedAt": "2027-01-02T19:35:56.629Z",
+  "results": [
+    {
+      "id": "sig-001",
+      "title": "Post-mortem: our AI red-team test and the 1 January 2027 supply-chain incident",
+      "sourceUrl": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+      "publishedDate": "2027-01-01",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-002",
+      "title": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability",
+      "sourceUrl": "https://github.com/advisories/GHSA-pqhw-jc48-cx24",
+      "publishedDate": "2027-01-01",
+      "status": "not-found",
+      "detail": "頁面沒有可讀的發佈日期 metadata"
+    },
+    {
+      "id": "sig-003",
+      "title": "Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs",
+      "sourceUrl": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "publishedDate": "2027-01-01",
+      "status": "ok",
+      "detail": "2027-01-02（meta:article:published_time）"
+    }
+  ]
+}
