@@ -1,0 +1,331 @@
+{
+ "date": "2027-01-03",
+ "status": "published",
+ "selectedCount": 3,
+ "candidateSources": {
+  "layerA": "arXiv cs.AI/cs.CL/cs.MA new, announcement batch Friday 2027-01-01 (no weekend announcement; same batch as 2027-01-02, 177 agent-keyword matches excluding seen ids, 22 abstracts read, 3 bodies read)",
+  "layerB": [
+   "HF Daily Papers API limit=100, none of selected appear",
+   "Semantic Scholar 429 rate limited"
+  ],
+  "layerC": "not re-read; earlier watch entries not rechecked"
+ },
+ "generatedAt": "2027-01-02T19:10:00Z",
+ "toolDegradation": "groundlane needs sign-in -> direct HTTP to arxiv.org and huggingface.co (no search tool used)",
+ "candidates": [
+  {
+   "arxivId": "2612.49975",
+   "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "conditional",
+   "decision": "selected",
+   "reason": "",
+   "credibilityEvidence": [
+    "Exp 1-5, replay experiment, 500-agent causal manipulations"
+   ],
+   "evidenceMaturity": "preliminary",
+   "evidenceMaturityReason": "mostly impossible author-written tasks, one model as most agents and monitors",
+   "reproducibility": "not-provided",
+   "reproducibilityEvidence": [
+    "code promised upon publication, no link"
+   ],
+   "editorialConfidence": "medium",
+   "editorialConfidenceReason": "consistent mechanism across experiments; magnitudes not transferable",
+   "primaryLimitation": "impossible tasks by design",
+   "hiddenAssumption": "cheating on planted impossible tasks resembles cheating on real checker flaws",
+   "hiddenAssumptionImpact": "exposure mechanism likely holds, rates do not transfer",
+   "presentationReason": "design and limits stated clearly",
+   "relevance": "direct",
+   "novelty": "substantive",
+   "todayImportance": "high",
+   "practicalLink": "clear",
+   "presentation": "clear"
+  },
+  {
+   "arxivId": "2612.50560",
+   "title": "Valid but Not Intended: Evaluating AI Payment Agents",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "conditional",
+   "decision": "selected",
+   "reason": "",
+   "credibilityEvidence": [
+    "Sec 4-6, OSF registration, Table 4, blind hand check of 144 answers"
+   ],
+   "evidenceMaturity": "preliminary",
+   "evidenceMaturityReason": "16 errors from 7 scenarios; simulated bank and customer",
+   "reproducibility": "full-artifacts",
+   "reproducibilityEvidence": [
+    "Zenodo 10.5281/zenodo.25795714 code + data"
+   ],
+   "editorialConfidence": "medium",
+   "editorialConfidenceReason": "rules-miss finding supported; rate not externally valid",
+   "primaryLimitation": "hard scenario set, simulated bank",
+   "hiddenAssumption": "customers at read-back catch errors",
+   "hiddenAssumptionImpact": "paper does not claim it; protection at confirmation step is unmeasured",
+   "presentationReason": "limitations explicit",
+   "relevance": "direct",
+   "novelty": "adaptation",
+   "todayImportance": "medium",
+   "practicalLink": "clear",
+   "presentation": "clear"
+  },
+  {
+   "arxivId": "2612.41889",
+   "title": "Counted as Human: How Agent Pull Requests from Personal Accounts Inflate Estimated Effects",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint; ACM TOSEM under review",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "conditional",
+   "decision": "selected",
+   "reason": "",
+   "credibilityEvidence": [
+    "Abstract, Table 2, Sec 5.4-6.6 read from PDF text, two registered samples"
+   ],
+   "evidenceMaturity": "preliminary",
+   "evidenceMaturityReason": "measurement error shown; true adoption effect not established (CI includes 0 in sample 2)",
+   "reproducibility": "partial-artifacts",
+   "reproducibilityEvidence": [
+    "OSF registrations osf.io/wzv67, osf.io/xy5us"
+   ],
+   "editorialConfidence": "medium",
+   "editorialConfidenceReason": "label-shift direction solid, size not",
+   "primaryLimitation": "remaining effect not established",
+   "hiddenAssumption": "the corrected identifier finds all agent PRs",
+   "hiddenAssumptionImpact": "if agent PRs remain hidden the bias is larger, core claim stands",
+   "presentationReason": "clear",
+   "relevance": "indirect",
+   "novelty": "adaptation",
+   "todayImportance": "medium",
+   "practicalLink": "speculative",
+   "presentation": "clear"
+  },
+  {
+   "arxivId": "2612.42393",
+   "title": "Teaching Coding Agents Engineering Judgment",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "not-assessed",
+   "decision": "watch",
+   "reason": "Rubric-RL gains (14.4% to 30.3%) are graded by an agent judge whose agreement with engineers is not read here; weaker evidence than selected preregistered studies",
+   "rejectionCategory": "stronger-competitor",
+   "hiddenAssumption": "grading agent verdicts match engineer judgment",
+   "hiddenAssumptionImpact": "reward signal could be noisy; gains on external benchmarks would remain"
+  },
+  {
+   "arxivId": "2612.50163",
+   "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "not-assessed",
+   "decision": "watch",
+   "reason": "Method paper; abstract-level read only, cost-saving claims not checked against baselines",
+   "rejectionCategory": "stronger-competitor",
+   "hiddenAssumption": "not-assessed"
+  },
+  {
+   "arxivId": "2612.50226",
+   "title": "When Memory Misleads: Learning Task-Conditioned Applicability",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "not-assessed",
+   "decision": "watch",
+   "reason": "Overlaps yesterday's memory papers; abstract read only",
+   "rejectionCategory": "stronger-competitor",
+   "hiddenAssumption": "not-assessed"
+  },
+  {
+   "arxivId": "2612.49572",
+   "title": "Competitive Agentic Shopping May Hurt Consumers",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "not-assessed",
+   "decision": "rejected",
+   "reason": "Economic model with no empirical agent evidence; position-like",
+   "rejectionCategory": "evidence-insufficient"
+  },
+  {
+   "arxivId": "2612.50644",
+   "title": "What Benchmarks Measure and What They Miss",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "not-assessed",
+   "decision": "rejected",
+   "reason": "Review paper, no new evidence on agents",
+   "rejectionCategory": "evidence-insufficient"
+  },
+  {
+   "arxivId": "2612.50530",
+   "title": "A Codebook for Benchmark Lineage",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "not-assessed",
+   "decision": "rejected",
+   "reason": "Benchmark documentation codebook, not agent-specific",
+   "rejectionCategory": "off-topic"
+  },
+  {
+   "arxivId": "2612.51150",
+   "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists?",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "not-assessed",
+   "decision": "watch",
+   "reason": "Relevant to multi-agent handoff, but only abstract read; swarm paper has stronger causal evidence on multi-agent failure",
+   "rejectionCategory": "stronger-competitor",
+   "hiddenAssumption": "not-assessed"
+  },
+  {
+   "arxivId": "2612.49497",
+   "title": "Protocol and Agreement State for Multi-Agent LLM Conflict Resolution",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "not-assessed",
+   "decision": "rejected",
+   "reason": "11 scenarios with one small model; self-reported cost savings",
+   "rejectionCategory": "evidence-insufficient"
+  },
+  {
+   "arxivId": "2612.45911",
+   "title": "Experience Mirage in Financial LLM Agents",
+   "source": [
+    "layerA"
+   ],
+   "sourceCount": 1,
+   "daysSinceFirstSeen": 0,
+   "topicGate": "pass",
+   "venue": "arXiv preprint",
+   "citationCount": null,
+   "citationVelocity": "Semantic Scholar 429, not retrieved",
+   "institution": "see abstract page",
+   "communitySignals": [
+    "not in HF Daily Papers top 100"
+   ],
+   "credibility": "not-assessed",
+   "decision": "rejected",
+   "reason": "Seen in earlier screening",
+   "rejectionCategory": "stale"
+  }
+ ]
+}
